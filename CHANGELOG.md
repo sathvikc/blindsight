@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] — Unreleased
+
+- Report omitted OCR word centers explicitly and optionally return up to 2000 centers in JSON through Python, CLI and MCP (including region inspection). The default cap, recognition and derived layout are unchanged. See the [word-location evaluation](benchmark/ocr_locations/README.md).
+
 ## [0.6.3] — Unreleased
 
 - Reject full alignment runs whose edge span exceeds the existing tolerance even when all neighboring edges are close. See the [rendered chart evidence benchmark](benchmark/charts/README.md).

@@ -160,3 +160,20 @@ def test_region_masks_are_aligned_and_only_large_sparse_regions_are_checked():
     region, mask = selected[0]
     assert region["bbox"] == [0, 0, 1, 1]
     assert mask[10, 210] and mask[200, 20] and not mask[200, 210]
+
+
+def test_expanded_word_centers_do_not_change_derived_layout():
+    group = {"baseline": .85, "elements": [
+        {"name": "blue", "height_frac": .3, "x0": .10, "x1": .25},
+        {"name": "red", "height_frac": .5, "x0": .40, "x1": .55},
+        {"name": "green", "height_frac": .4, "x0": .70, "x1": .85},
+    ]}
+    reg = _regions_result([_WHITE_BG], baseline_groups=[group])
+    lines = [{"text": "Chart", "x0": .3, "y0": .01, "x1": .7, "y1": .05}]
+    prefix = [{"text": "Q1", "cx": .17, "cy": .92}, {"text": "Q2", "cx": .47, "cy": .92}] + [
+        {"text": "unrelated", "cx": .9, "cy": .1} for _ in range(78)]
+    expanded = prefix + [{"text": "Q3", "cx": .77, "cy": .92}]
+    a = layout.build([_ocr_result(lines, prefix), reg])
+    b = layout.build([_ocr_result(lines, expanded), reg])
+    assert a.data == b.data
+    assert [entry["label"] for entry in a.data["baseline_labels"][0]["labels"]] == ["Q1", "Q2", None]

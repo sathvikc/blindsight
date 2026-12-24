@@ -1,0 +1,430 @@
+[
+  {
+    "id": "cotton-6",
+    "category": "ruled-statistical-table",
+    "word_count": 1272,
+    "returned": 1272,
+    "reported": 1272,
+    "truncated": false,
+    "non_center_hash": "bae55eb5193be9dcff29b97a9e79508a178b35ae59c482d2516e75e04feb5629",
+    "prefix_hash": "86da12b71a4110918678858bc06852a8a13e1678423c85dfd252afd490a6f397",
+    "center_bytes": 48891,
+    "labels": [
+      {
+        "expected": "PRODUCTION",
+        "state": "wrong",
+        "nearby": [
+          [
+            2,
+            "2.\u2014PRODUCTION,"
+          ]
+        ]
+      },
+      {
+        "expected": "STATES,",
+        "state": "exact",
+        "nearby": [
+          [
+            4,
+            "STATES,"
+          ]
+        ]
+      },
+      {
+        "expected": "COTTON",
+        "state": "exact",
+        "nearby": [
+          [
+            47,
+            "COTTON"
+          ]
+        ]
+      },
+      {
+        "expected": "United",
+        "state": "exact",
+        "nearby": [
+          [
+            128,
+            "United"
+          ]
+        ]
+      },
+      {
+        "expected": "Alabama",
+        "state": "wrong",
+        "nearby": [
+          [
+            251,
+            "AlADSING"
+          ],
+          [
+            252,
+            ".."
+          ]
+        ]
+      },
+      {
+        "expected": "Arkansas",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Louisiana",
+        "state": "wrong",
+        "nearby": [
+          [
+            572,
+            "Louisiana..."
+          ]
+        ]
+      },
+      {
+        "expected": "Mississippi",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Oklahoma",
+        "state": "wrong",
+        "nearby": [
+          [
+            845,
+            "Oklahoma,.......05"
+          ]
+        ]
+      },
+      {
+        "expected": "Tennessee",
+        "state": "wrong",
+        "nearby": [
+          [
+            960,
+            "Tennesgee,"
+          ]
+        ]
+      },
+      {
+        "expected": "Texas",
+        "state": "wrong",
+        "nearby": [
+          [
+            1034,
+            "TOXAS..ccsesscences"
+          ]
+        ]
+      },
+      {
+        "expected": "Virginia",
+        "state": "wrong",
+        "nearby": [
+          [
+            1114,
+            "Virginia."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cotton-8",
+    "category": "mixed-two-column-prose-and-table",
+    "word_count": 828,
+    "returned": 828,
+    "reported": 828,
+    "truncated": false,
+    "non_center_hash": "87808044994382f7a90ce3bb5a5a6662041267eb519be2d410831838ad9eca1a",
+    "prefix_hash": "f0debfa87c465cbed0f9f799b17c142ac61599e5266068547a9b24c56aa67d3e",
+    "center_bytes": 32294,
+    "labels": [
+      {
+        "expected": "Notwithstanding",
+        "state": "exact",
+        "nearby": [
+          [
+            0,
+            "Notwithstanding"
+          ]
+        ]
+      },
+      {
+        "expected": "spread",
+        "state": "exact",
+        "nearby": [
+          [
+            1,
+            "the"
+          ],
+          [
+            2,
+            "spread"
+          ]
+        ]
+      },
+      {
+        "expected": "cotton",
+        "state": "wrong",
+        "nearby": [
+          [
+            27,
+            "that"
+          ]
+        ]
+      },
+      {
+        "expected": "Estimates",
+        "state": "exact",
+        "nearby": [
+          [
+            95,
+            "Estimates"
+          ]
+        ]
+      },
+      {
+        "expected": "Table",
+        "state": "exact",
+        "nearby": [
+          [
+            155,
+            "Table"
+          ]
+        ]
+      },
+      {
+        "expected": "Linter",
+        "state": "exact",
+        "nearby": [
+          [
+            220,
+            "Linter"
+          ]
+        ]
+      },
+      {
+        "expected": "manufacture",
+        "state": "exact",
+        "nearby": [
+          [
+            264,
+            "the"
+          ],
+          [
+            265,
+            "manufacture"
+          ]
+        ]
+      },
+      {
+        "expected": "quantity",
+        "state": "exact",
+        "nearby": [
+          [
+            311,
+            "quantity"
+          ]
+        ]
+      },
+      {
+        "expected": "Periodic",
+        "state": "wrong",
+        "nearby": [
+          [
+            354,
+            "Periodical"
+          ]
+        ]
+      },
+      {
+        "expected": "published.",
+        "state": "wrong",
+        "nearby": [
+          [
+            753,
+            "cotton,"
+          ]
+        ]
+      },
+      {
+        "expected": "statistics",
+        "state": "wrong",
+        "nearby": [
+          [
+            445,
+            "Ginning.-"
+          ],
+          [
+            446,
+            "Supply"
+          ],
+          [
+            447,
+            "and"
+          ],
+          [
+            448,
+            "distribalion."
+          ]
+        ]
+      },
+      {
+        "expected": "season",
+        "state": "wrong",
+        "nearby": [
+          [
+            810,
+            "season,"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "census-3",
+    "category": "dense-county-statistics",
+    "word_count": 823,
+    "returned": 823,
+    "reported": 823,
+    "truncated": false,
+    "non_center_hash": "ce32987358f335e2072fa1a91edefa6e80128a238026056f3cbc85de50d650a0",
+    "prefix_hash": "49a13aa4846862f7cabf2b5477ae7331d97514d85d4ce3d5eb077f73b9d050cc",
+    "center_bytes": 31191,
+    "labels": [
+      {
+        "expected": "STATISTICS,",
+        "state": "exact",
+        "nearby": [
+          [
+            0,
+            "STATISTICS,"
+          ],
+          [
+            1,
+            "BY"
+          ]
+        ]
+      },
+      {
+        "expected": "COUNTIES.",
+        "state": "wrong",
+        "nearby": [
+          [
+            2,
+            "COUNTIES,"
+          ]
+        ]
+      },
+      {
+        "expected": "FARM",
+        "state": "exact",
+        "nearby": [
+          [
+            3,
+            "FARM"
+          ]
+        ]
+      },
+      {
+        "expected": "ENGLAND.",
+        "state": "exact",
+        "nearby": [
+          [
+            12,
+            "ENGLAND."
+          ]
+        ]
+      },
+      {
+        "expected": "Tobacco.",
+        "state": "wrong",
+        "nearby": [
+          [
+            135,
+            "."
+          ],
+          [
+            136,
+            "."
+          ],
+          [
+            141,
+            "\u2018obacco"
+          ]
+        ]
+      },
+      {
+        "expected": "MAINE.",
+        "state": "wrong",
+        "nearby": [
+          [
+            157,
+            "MAINE,"
+          ]
+        ]
+      },
+      {
+        "expected": "NEW",
+        "state": "exact",
+        "nearby": [
+          [
+            173,
+            "NEW"
+          ]
+        ]
+      },
+      {
+        "expected": "HAMPSHIRE.",
+        "state": "wrong",
+        "nearby": [
+          [
+            174,
+            "HAMPS"
+          ],
+          [
+            175,
+            "WIRE."
+          ]
+        ]
+      },
+      {
+        "expected": "VERMONT.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "MASSACHUSETTS.",
+        "state": "exact",
+        "nearby": [
+          [
+            574,
+            "MASSACHUSETTS."
+          ],
+          [
+            575,
+            "."
+          ]
+        ]
+      },
+      {
+        "expected": "737",
+        "state": "wrong",
+        "nearby": [
+          [
+            188,
+            "787"
+          ]
+        ]
+      },
+      {
+        "expected": "48381\u00b0\u201413\u201447",
+        "state": "wrong",
+        "nearby": [
+          [
+            68,
+            "4381\u00b013\u2014\u2014-417"
+          ]
+        ]
+      }
+    ]
+  }
+]

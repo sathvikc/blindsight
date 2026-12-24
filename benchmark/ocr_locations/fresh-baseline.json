@@ -1,0 +1,284 @@
+[
+  {
+    "id": "cotton-6",
+    "category": "ruled-statistical-table",
+    "word_count": 1272,
+    "returned": 80,
+    "reported": null,
+    "truncated": null,
+    "non_center_hash": "bae55eb5193be9dcff29b97a9e79508a178b35ae59c482d2516e75e04feb5629",
+    "prefix_hash": "86da12b71a4110918678858bc06852a8a13e1678423c85dfd252afd490a6f397",
+    "center_bytes": 3092,
+    "labels": [
+      {
+        "expected": "PRODUCTION",
+        "state": "wrong",
+        "nearby": [
+          [
+            2,
+            "2.\u2014PRODUCTION,"
+          ]
+        ]
+      },
+      {
+        "expected": "STATES,",
+        "state": "exact",
+        "nearby": [
+          [
+            4,
+            "STATES,"
+          ]
+        ]
+      },
+      {
+        "expected": "COTTON",
+        "state": "exact",
+        "nearby": [
+          [
+            47,
+            "COTTON"
+          ]
+        ]
+      },
+      {
+        "expected": "United",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Alabama",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Arkansas",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Louisiana",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Mississippi",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Oklahoma",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Tennessee",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Texas",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Virginia",
+        "state": "missing",
+        "nearby": []
+      }
+    ]
+  },
+  {
+    "id": "cotton-8",
+    "category": "mixed-two-column-prose-and-table",
+    "word_count": 828,
+    "returned": 80,
+    "reported": null,
+    "truncated": null,
+    "non_center_hash": "87808044994382f7a90ce3bb5a5a6662041267eb519be2d410831838ad9eca1a",
+    "prefix_hash": "f0debfa87c465cbed0f9f799b17c142ac61599e5266068547a9b24c56aa67d3e",
+    "center_bytes": 3135,
+    "labels": [
+      {
+        "expected": "Notwithstanding",
+        "state": "exact",
+        "nearby": [
+          [
+            0,
+            "Notwithstanding"
+          ]
+        ]
+      },
+      {
+        "expected": "spread",
+        "state": "exact",
+        "nearby": [
+          [
+            1,
+            "the"
+          ],
+          [
+            2,
+            "spread"
+          ]
+        ]
+      },
+      {
+        "expected": "cotton",
+        "state": "wrong",
+        "nearby": [
+          [
+            27,
+            "that"
+          ]
+        ]
+      },
+      {
+        "expected": "Estimates",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Table",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Linter",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "manufacture",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "quantity",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Periodic",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "published.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "statistics",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "season",
+        "state": "missing",
+        "nearby": []
+      }
+    ]
+  },
+  {
+    "id": "census-3",
+    "category": "dense-county-statistics",
+    "word_count": 823,
+    "returned": 80,
+    "reported": null,
+    "truncated": null,
+    "non_center_hash": "ce32987358f335e2072fa1a91edefa6e80128a238026056f3cbc85de50d650a0",
+    "prefix_hash": "49a13aa4846862f7cabf2b5477ae7331d97514d85d4ce3d5eb077f73b9d050cc",
+    "center_bytes": 3047,
+    "labels": [
+      {
+        "expected": "STATISTICS,",
+        "state": "exact",
+        "nearby": [
+          [
+            0,
+            "STATISTICS,"
+          ],
+          [
+            1,
+            "BY"
+          ]
+        ]
+      },
+      {
+        "expected": "COUNTIES.",
+        "state": "wrong",
+        "nearby": [
+          [
+            2,
+            "COUNTIES,"
+          ]
+        ]
+      },
+      {
+        "expected": "FARM",
+        "state": "exact",
+        "nearby": [
+          [
+            3,
+            "FARM"
+          ]
+        ]
+      },
+      {
+        "expected": "ENGLAND.",
+        "state": "exact",
+        "nearby": [
+          [
+            12,
+            "ENGLAND."
+          ]
+        ]
+      },
+      {
+        "expected": "Tobacco.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "MAINE.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "NEW",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "HAMPSHIRE.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "VERMONT.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "MASSACHUSETTS.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "737",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "48381\u00b0\u201413\u201447",
+        "state": "wrong",
+        "nearby": [
+          [
+            68,
+            "4381\u00b013\u2014\u2014-417"
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -51,6 +51,32 @@ Use `codes_backend="zxing"` with `extract` or add `"codes_backend":"zxing"` to M
 - A checksum can pass on a wrong label. OpenCV checks for repeated UPC-A bar-width contradictions. ZXing filters weaker conflicting EAN-13 readings on continuous bars. Both can miss real labels. Verify important reads against the package.
 - A missed or damaged label may need a closer crop. [See the decoder evaluation](benchmark/codes/README.md) for the exact test images, errors, timing and limits.
 
+## Locate words in dense documents
+
+OCR returns full recognized text and line boxes. Individual word centers in JSON
+are limited to 80 by default. `word_count` is the total recognized word count;
+`word_boxes_count` is the number of centers returned, and
+`word_boxes_truncated` tells you whether more recognized words lack returned
+centers. This is not an estimate of unread or misrecognized words.
+
+Use a higher limit (80–2000) when you need a word's location:
+
+```sh
+blindsight document.png -m ocr -f json --ocr-word-limit 2000
+```
+
+In Python: `extract("document.png", modules=["ocr"], ocr_word_limit=2000)`.
+For MCP, use `ocr_word_limit: 2000` and `format: "json"` in
+`describe_image` or `inspect_region`. Crop coordinates stay local to the
+crop. If the expanded result is still truncated, inspect the region you need.
+
+Centers are normalized fractions, not bounding rectangles, and follow the
+OCR engine's word order. Expanding the limit does not rerun OCR, alter
+recognized text, or change existing derived layout. The cap only bounds the
+number of returned word centers, not the size of the entire descriptor.
+A confidently recognized number may still be wrong. Verify important text
+and amounts against the image.
+
 ## Full descriptor example
 
 > **Blindsight** is a neurological condition in which people with damage to the

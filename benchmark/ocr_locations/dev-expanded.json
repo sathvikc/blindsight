@@ -1,0 +1,454 @@
+[
+  {
+    "id": "title",
+    "category": "title",
+    "word_count": 17,
+    "returned": 17,
+    "reported": 17,
+    "truncated": false,
+    "non_center_hash": "c97a8b9ba82a330b2060a9e11797ba4662f792197cca39f8e709dd0783d4aea8",
+    "prefix_hash": "8b054f206067207b2ab3f19171654b88aef53a5d36a701290ad5049b051fea8e",
+    "center_bytes": 698,
+    "labels": []
+  },
+  {
+    "id": "columns",
+    "category": "prose",
+    "word_count": 1232,
+    "returned": 1232,
+    "reported": 1232,
+    "truncated": false,
+    "non_center_hash": "388707fcc26742fa0f85c1f6277f356ceca5871d8af740ae7b99cc23b7c66343",
+    "prefix_hash": "95e78e74f22a753782199701a65c0ee9322af824ed9a198223ce8197cff0bc1c",
+    "center_bytes": 47519,
+    "labels": []
+  },
+  {
+    "id": "cotton-table",
+    "category": "statistical-table",
+    "word_count": 738,
+    "returned": 738,
+    "reported": 738,
+    "truncated": false,
+    "non_center_hash": "c0da9647e3cc94fd8fcd034565195d519c315fb49ce4a2250eb8f482699ca113",
+    "prefix_hash": "3d8bd64c2037453fc17657762083dd1b767d24a98873dc72353bdcda668b43d1",
+    "center_bytes": 28459,
+    "labels": [
+      {
+        "expected": "1910",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "11,965,962",
+        "state": "wrong",
+        "nearby": [
+          [
+            98,
+            "11,965,"
+          ],
+          [
+            99,
+            "962"
+          ]
+        ]
+      },
+      {
+        "expected": "12,005,688",
+        "state": "wrong",
+        "nearby": [
+          [
+            101,
+            "12,005,"
+          ],
+          [
+            102,
+            "688"
+          ]
+        ]
+      },
+      {
+        "expected": "112,887",
+        "state": "exact",
+        "nearby": [
+          [
+            110,
+            "112,887"
+          ]
+        ]
+      },
+      {
+        "expected": "90,368",
+        "state": "wrong",
+        "nearby": [
+          [
+            112,
+            "90,368}"
+          ]
+        ]
+      },
+      {
+        "expected": "397,628",
+        "state": "wrong",
+        "nearby": [
+          [
+            113,
+            "307,"
+          ],
+          [
+            114,
+            "628"
+          ]
+        ]
+      },
+      {
+        "expected": "1899",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "9,507,786",
+        "state": "exact",
+        "nearby": [
+          [
+            290,
+            "|"
+          ],
+          [
+            291,
+            "9,507,786"
+          ]
+        ]
+      },
+      {
+        "expected": "114,544",
+        "state": "wrong",
+        "nearby": [
+          [
+            302,
+            "114,"
+          ],
+          [
+            303,
+            "544"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cotton-table-crop",
+    "category": "statistical-table-crop",
+    "word_count": 202,
+    "returned": 202,
+    "reported": 202,
+    "truncated": false,
+    "non_center_hash": "5ddde9e3dab9a2607bd39529afbfc363c71cbb9630320439165a65113752e75d",
+    "prefix_hash": "e3d6adda906cbf42032225c75839c03e84a4947de736bd22d9d31737196bdb01",
+    "center_bytes": 7572,
+    "labels": [
+      {
+        "expected": "1910",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "11,965,962",
+        "state": "wrong",
+        "nearby": [
+          [
+            0,
+            "11,965,"
+          ],
+          [
+            1,
+            "962"
+          ]
+        ]
+      },
+      {
+        "expected": "12,005,688",
+        "state": "wrong",
+        "nearby": [
+          [
+            30,
+            "12,"
+          ],
+          [
+            31,
+            "005,"
+          ],
+          [
+            32,
+            "688"
+          ]
+        ]
+      },
+      {
+        "expected": "112,887",
+        "state": "wrong",
+        "nearby": [
+          [
+            128,
+            "112,"
+          ],
+          [
+            129,
+            "887"
+          ]
+        ]
+      },
+      {
+        "expected": "90,368",
+        "state": "wrong",
+        "nearby": [
+          [
+            157,
+            "90,"
+          ],
+          [
+            158,
+            "368"
+          ]
+        ]
+      },
+      {
+        "expected": "397,628",
+        "state": "wrong",
+        "nearby": [
+          [
+            179,
+            "307,"
+          ],
+          [
+            180,
+            "628"
+          ]
+        ]
+      },
+      {
+        "expected": "1899",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "9,507,786",
+        "state": "wrong",
+        "nearby": [
+          [
+            27,
+            "9,"
+          ],
+          [
+            28,
+            "507,"
+          ],
+          [
+            29,
+            "786"
+          ]
+        ]
+      },
+      {
+        "expected": "114,544",
+        "state": "wrong",
+        "nearby": [
+          [
+            200,
+            "114)"
+          ],
+          [
+            201,
+            "54d"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "county-table",
+    "category": "statistical-table",
+    "word_count": 1232,
+    "returned": 1232,
+    "reported": 1232,
+    "truncated": false,
+    "non_center_hash": "3283d8c71d0e05b48fc615e589d638d4b86a83fa8f0c770a5c62314d836225a9",
+    "prefix_hash": "035f66f00a77afb9c960c6fa14f68937fca9a90132500d8b3826281c44f0f3bf",
+    "center_bytes": 46450,
+    "labels": [
+      {
+        "expected": "MAINE.",
+        "state": "exact",
+        "nearby": [
+          [
+            66,
+            "MAINE."
+          ]
+        ]
+      },
+      {
+        "expected": "$199,271,998",
+        "state": "wrong",
+        "nearby": [
+          [
+            80,
+            "$190,"
+          ],
+          [
+            81,
+            "271,908"
+          ]
+        ]
+      },
+      {
+        "expected": "$434,834",
+        "state": "wrong",
+        "nearby": [
+          [
+            87,
+            "\u2014g454,e94|"
+          ]
+        ]
+      },
+      {
+        "expected": "203,760",
+        "state": "wrong",
+        "nearby": [
+          [
+            93,
+            "203,"
+          ],
+          [
+            94,
+            "700"
+          ]
+        ]
+      },
+      {
+        "expected": "20,053",
+        "state": "wrong",
+        "nearby": [
+          [
+            123,
+            "Bai"
+          ]
+        ]
+      },
+      {
+        "expected": "$103,704,196",
+        "state": "wrong",
+        "nearby": [
+          [
+            434,
+            "9103,"
+          ],
+          [
+            435,
+            "704,196"
+          ]
+        ]
+      },
+      {
+        "expected": "$621,306",
+        "state": "wrong",
+        "nearby": [
+          [
+            442,
+            "$621,308"
+          ],
+          [
+            443,
+            "|"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "general-form",
+    "category": "blank-form",
+    "word_count": 931,
+    "returned": 931,
+    "reported": 931,
+    "truncated": false,
+    "non_center_hash": "1a934e3d4f0208187f0af93f976c0c3523ef74b61f1a73af00a312c768e123f0",
+    "prefix_hash": "f5b185a8d4106921676bef2b13f570b334a767d38083f55bc0884bb9e2e9612d",
+    "center_bytes": 36585,
+    "labels": []
+  },
+  {
+    "id": "plantation-form",
+    "category": "blank-form",
+    "word_count": 198,
+    "returned": 198,
+    "reported": 198,
+    "truncated": false,
+    "non_center_hash": "a8b533240a057f213721bf1dfaeea13d3c7583b537a63239cd3381c8d7235f45",
+    "prefix_hash": "01eb50d4a143d7a77ca06e42150c20e0c8c53464bb45a637b8e00fb411d0e216",
+    "center_bytes": 7483,
+    "labels": [
+      {
+        "expected": "ACRES.",
+        "state": "wrong",
+        "nearby": [
+          [
+            93,
+            "i"
+          ],
+          [
+            97,
+            "\u00a7"
+          ],
+          [
+            98,
+            "4"
+          ]
+        ]
+      },
+      {
+        "expected": "VALUES.",
+        "state": "exact",
+        "nearby": [
+          [
+            64,
+            "VALUES."
+          ]
+        ]
+      },
+      {
+        "expected": "Cotton.",
+        "state": "missing",
+        "nearby": []
+      },
+      {
+        "expected": "Corn.",
+        "state": "missing",
+        "nearby": []
+      }
+    ]
+  },
+  {
+    "id": "paper-margin",
+    "category": "negative-blank",
+    "word_count": 0,
+    "returned": 0,
+    "reported": 0,
+    "truncated": false,
+    "non_center_hash": "7d0acf6ce6807b3a9e00d5f5887eed7acd7d918085f191aae6e09a41d2b2dd8d",
+    "prefix_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "center_bytes": 2,
+    "labels": []
+  },
+  {
+    "id": "blank-grid",
+    "category": "negative-blank-grid",
+    "word_count": 0,
+    "returned": 0,
+    "reported": 0,
+    "truncated": false,
+    "non_center_hash": "7d0acf6ce6807b3a9e00d5f5887eed7acd7d918085f191aae6e09a41d2b2dd8d",
+    "prefix_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "center_bytes": 2,
+    "labels": []
+  }
+]
