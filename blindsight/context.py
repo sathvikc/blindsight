@@ -40,6 +40,7 @@ class ImageContext:
     layout_region_masks: list[np.ndarray | None] | None = None
 
     ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT
+    ocr_word_extents: bool = False
 
     @property
     def bgr(self) -> np.ndarray:

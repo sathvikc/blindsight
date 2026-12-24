@@ -13,6 +13,8 @@ A candidate replaces the first pass only if it scores strictly higher on total c
 
 from __future__ import annotations
 
+import json
+import math
 from typing import Any, Callable, Iterator
 
 import cv2
@@ -140,13 +142,13 @@ def _to_gray(pil: Image.Image) -> np.ndarray:
 
 
 def _map_words(words: list[dict[str, Any]],
-               mapper: PointMapper) -> list[dict[str, Any]]:
+               mapper: PointMapper, *, extent_limit: int = 0) -> list[dict[str, Any]]:
     """Rewrite word boxes from candidate-pass space into original space.
 
     All four corners are mapped and re-boxed, which stays exact for scaling and gives the axis-aligned hull under rotation — close enough at the small angles the deskew pass permits for layout linking to keep working.
     """
     mapped: list[dict[str, Any]] = []
-    for w in words:
+    for i, w in enumerate(words):
         corners = [
             mapper(w["left"], w["top"]),
             mapper(w["left"] + w["width"], w["top"]),
@@ -156,6 +158,8 @@ def _map_words(words: list[dict[str, Any]],
         xs = [c[0] for c in corners]
         ys = [c[1] for c in corners]
         mapped.append({**w,
+                       **({"_extent_quad": [corners[i] for i in (0, 1, 3, 2)]
+                           if w["width"] > 0 and w["height"] > 0 else None} if i < extent_limit else {}),
                        "left": int(min(xs)), "top": int(min(ys)),
                        "width": int(max(xs) - min(xs)),
                        "height": int(max(ys) - min(ys))})
@@ -293,6 +297,23 @@ def _numeric_conflicts(first: list[dict[str, Any]],
     return conflicts
 
 
+def _word_extent(word: dict[str, Any], width: int, height: int) -> dict[str, Any]:
+    """Expose the engine rectangle, before integer re-boxing of transformed words."""
+    l, t, w, h = (word[k] for k in ("left", "top", "width", "height"))
+    corners = word.get("_extent_quad", [(l, t), (l+w, t), (l+w, t+h), (l, t+h)]
+                       if w > 0 and h > 0 else None)
+    quad = None
+    bbox = None
+    if corners is not None and all(math.isfinite(v) for pair in corners for v in pair):
+        quad = [[float(x / width), float(y / height)] for x, y in corners]
+        bbox = [min(p[0] for p in quad), min(p[1] for p in quad),
+                max(p[0] for p in quad), max(p[1] for p in quad)]
+    return {"text": word["text"],
+            "confidence": word["conf"] if math.isfinite(word["conf"]) else None,
+            "quad": quad, "bbox": bbox,
+            "within_image": bbox is not None and all(0 <= value <= 1 for value in bbox)}
+
+
 def run(ctx: ImageContext) -> dict[str, Any]:
     if pytesseract is None:
         raise ModuleUnavailable("pytesseract is not installed (pip install pytesseract)")
@@ -316,7 +337,7 @@ def run(ctx: ImageContext) -> dict[str, Any]:
                 alt = _extract_words(image)
             except Exception:  # pragma: no cover - candidates are best-effort
                 continue
-            alt = _map_words(alt, mapper)
+            alt = _map_words(alt, mapper, extent_limit=ctx.ocr_word_limit if ctx.ocr_word_extents else 0)
             for conflict in _numeric_conflicts(original_words, alt):
                 if conflict not in conflicts and len(conflicts) < 20:
                     conflicts.append(conflict)
@@ -327,7 +348,8 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         return {"text": "", "lines": [], "paragraphs": [], "line_boxes": [],
                 "word_boxes": [], "word_count": 0, "word_boxes_count": 0,
                 "word_boxes_truncated": False, "confidence": None,
-                "position": None, "size": None, "pass": used_pass}
+                "position": None, "size": None, "pass": used_pass,
+                **({"word_extents": []} if ctx.ocr_word_extents else {})}
 
     line_records = _order_lines(words)
     line_texts = [r["text"] for r in line_records]
@@ -368,6 +390,8 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         "paragraphs": paragraphs,
         "line_boxes": line_boxes,
         "word_boxes": word_boxes,
+        **({"word_extents": [_word_extent(w, img_w, img_h)
+                            for w in words[:ctx.ocr_word_limit]]} if ctx.ocr_word_extents else {}),
         "word_count": len(words),
         "word_boxes_count": len(word_boxes),
         "word_boxes_truncated": len(word_boxes) < len(words),
@@ -401,4 +425,12 @@ def render(data: dict[str, Any]) -> list[str]:
         # Worth a token: the model learns the text was recovered from an
         # inverted or tilted image, which explains residual oddities.
         lines.append(f"recovered_via: {data['pass']} pass")
+    if "word_extents" in data:
+        lines.append("word extents (normalized engine boxes, not glyph bounds):")
+        for word in data["word_extents"]:
+            box = word["bbox"]
+            bounds = "unavailable" if box is None else ", ".join(f"{v:.6f}" for v in box)
+            flag = "" if word["within_image"] else " (not wholly inside image)"
+            lines.append(f"  {json.dumps(word['text'], ensure_ascii=False)}: [{bounds}]; "
+                         f"engine confidence {word['confidence']}{flag}")
     return lines

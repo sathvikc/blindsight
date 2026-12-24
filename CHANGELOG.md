@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.15.0] — Unreleased
+
+### Added
+
+- Optional `ocr_word_extents` reports Tesseract word quadrilaterals, enclosing boxes and native confidence from the chosen OCR pass. The existing word centers, text and derived layout are unchanged. [Usage](docs/reference/reading-images.md#measure-word-bounds); [evidence](benchmark/ocr-extents/README.md).
+
 ## [0.14.1] — Unreleased
 
 ### Fixed

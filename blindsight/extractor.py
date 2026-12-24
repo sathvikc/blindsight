@@ -17,7 +17,8 @@ from .modules import OPT_IN, codes, load_registry
 
 def extract(path: str, modules: Iterable[str] | None = None,
             enable_plugins: bool = False, *, codes_backend: str = "opencv",
-            ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT) -> ImageDescriptor:
+            ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
+            ocr_word_extents: bool = False) -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -32,14 +33,17 @@ def extract(path: str, modules: Iterable[str] | None = None,
         codes_backend: "opencv" (default) or "zxing" (requires the codes extra).
         ocr_word_limit: Limit returned OCR word centers (80–2000, default 80).
             Does not limit recognized text or line boxes.
+        ocr_word_extents: Include measured word quadrilaterals and native confidence.
 
     Returns:
         An :class:`ImageDescriptor` with one result per requested module.
     """
     validate_ocr_word_limit(ocr_word_limit)
+    validate_ocr_word_extents(ocr_word_extents)
     registry = load_registry(enable_plugins=enable_plugins)
     selected = resolve_modules(registry, modules, codes_backend)
-    return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit)
+    return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
+                            ocr_word_extents=ocr_word_extents)
 
 
 class SelectionError(ValueError):
@@ -49,6 +53,11 @@ class SelectionError(ValueError):
 def validate_ocr_word_limit(value: int) -> None:
     if type(value) is not int or not DEFAULT_OCR_WORD_LIMIT <= value <= MAX_OCR_WORD_LIMIT:
         raise SelectionError(f"ocr_word_limit must be an integer from {DEFAULT_OCR_WORD_LIMIT} to {MAX_OCR_WORD_LIMIT}")
+
+
+def validate_ocr_word_extents(value: bool) -> None:
+    if type(value) is not bool:
+        raise SelectionError("ocr_word_extents must be a boolean")
 
 
 def resolve_modules(registry: list, modules: Iterable[str] | None,
@@ -76,12 +85,15 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
 
 
 def extract_selected(path: str, selected: list, codes_backend: str, *,
-                     ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT) -> ImageDescriptor:
+                     ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
+                     ocr_word_extents: bool = False) -> ImageDescriptor:
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
+    validate_ocr_word_extents(ocr_word_extents)
     ctx = load_context(path)
     ctx.codes_backend = codes_backend
     ctx.ocr_word_limit = ocr_word_limit
+    ctx.ocr_word_extents = ocr_word_extents
     results = [_run_module(module, ctx) for module in selected]
 
     # Derived cross-module section: link OCR text to the regions it sits in.

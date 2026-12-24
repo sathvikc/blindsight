@@ -39,6 +39,8 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="decoder for codes (zxing requires blindsight[codes])")
     parser.add_argument("--ocr-word-limit", type=int, default=DEFAULT_OCR_WORD_LIMIT,
                         help=f"maximum OCR word centers in JSON ({DEFAULT_OCR_WORD_LIMIT}–{MAX_OCR_WORD_LIMIT})")
+    parser.add_argument("--ocr-word-extents", action="store_true",
+                        help="include measured OCR word bounds and confidence")
     parser.add_argument("--enable-plugins", action="store_true",
                         help="also discover and run third-party modules registered "
                              "under the 'blindsight.modules' entry-point group")
@@ -56,7 +58,7 @@ def main(argv: list[str] | None = None) -> int:
         pair_label="comparison" if is_compare else "location"
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins
-                or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT):
+                or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents):
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
@@ -82,7 +84,8 @@ def main(argv: list[str] | None = None) -> int:
     modules = args.modules.split(",") if args.modules is not None else None
     try:
         descriptor = extract(args.image, modules=modules, codes_backend=args.codes_backend,
-                             enable_plugins=args.enable_plugins, ocr_word_limit=args.ocr_word_limit)
+                             enable_plugins=args.enable_plugins, ocr_word_limit=args.ocr_word_limit,
+                             ocr_word_extents=args.ocr_word_extents)
     except SelectionError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

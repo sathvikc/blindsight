@@ -58,3 +58,31 @@ Select stats, colors, regions, structure and shapes to inspect ordinary photogra
 In JSON, `colors.grid` is a row-major matrix with one to three rows and one to three columns, based on the working raster (which may be downscaled). Each axis is partitioned without overlap or empty cells. On three-cell axes the text labels mean top/middle/bottom or left/center/right thirds; on two-cell axes the outer labels mean halves. A missing axis label means that cell spans that whole axis, and `ALL` is the single cell of a 1×1 grid. Ordinary 3×3 grids keep their existing text and JSON format.
 
 [See the public-domain photo and diagram benchmark](../../benchmark/natural_photos/README.md) for per-category measurements and examples of the limitations.
+
+
+## Measure word bounds
+
+To find which recognized words fit entirely inside a region, request their actual OCR boxes rather than just their centers.
+
+```python
+from blindsight import extract
+
+ocr = extract("document.png", modules=["ocr"], ocr_word_extents=True).get("ocr").data
+inside = []
+for word in ocr["word_extents"]:
+    if word["within_image"]:
+        x0, y0, x1, y1 = word["bbox"]
+        if 0 <= x0 and 0 <= y0 and x1 <= 0.5 and y1 <= 0.5:
+            inside.append(word["text"])
+```
+
+CLI: `blindsight document.png -m ocr -f json --ocr-word-extents`. MCP: set `ocr_word_extents: true` and `format: "json"` in `describe_image` or `inspect_region`.
+
+- `quad`: four normalized points, starting at the native OCR rectangle's top left and following its corners clockwise. They are mapped back to the decoded image (or the crop for MCP).
+- `bbox`: the quadrilateral's axis-aligned envelope, `[x0, y0, x1, y1]`. If it spans a region boundary, do not assign the word solely based on its center.
+- `confidence`: the native engine's score, not a probability of correct recognition.
+- `within_image`: false when a mapped box falls outside the input or the box is unavailable. Coordinates are not clipped.
+
+The array follows the existing word-center order and uses the same 80–2000 cap. Empty OCR returns an empty array. Unavailable OCR remains unavailable. No extra OCR pass, semantic labeling or recognition change. The bounds describe the engine's rectangle, not exact glyph outlines. JSON preserves the quadrilateral; text shows a rounded envelope.
+
+See the [frozen comparison](../../benchmark/ocr-extents/README.md).
