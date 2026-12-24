@@ -342,3 +342,21 @@ def test_code_negative_and_crop_boolean_rejected(scene_path):
         {**args, "x0": False, "y0": 0, "x1": 1, "y1": 1}))[0]["result"]
     assert result["isError"]
     assert "number between" in result["content"][0]["text"]
+
+
+def test_color_grid_on_downsampled_thin_crop(tmp_path):
+    path = tmp_path / "strip_crop.png"
+    Image.new("RGB", (100, 6400), "red").save(path)
+    args = {"source": str(path), "x0": .21, "x1": .25, "y0": 0, "y1": 1,
+            "modules": ["stats", "colors"], "format": "json"}
+    result = _roundtrip(_call(1, "inspect_region", args))[0]["result"]
+    assert not result["isError"]
+    data = json.loads(result["content"][0]["text"])
+    assert data["region"]["box_pixels"] == [21, 0, 25, 6400]
+    assert (data["width"], data["height"]) == (4, 6400)
+    color = data["modules"]["colors"]
+    assert color["available"], color["note"]
+    assert color["data"]["grid"] == [[{"hex": "#FF0000", "name": "red"}]] * 3
+    # The existing crop minimum is independent of working-grid dimensions.
+    denied = _roundtrip(_call(2, "inspect_region", {**args, "x1": .22}))[0]["result"]
+    assert denied["isError"] and "smaller than 4x4" in denied["content"][0]["text"]
