@@ -9,12 +9,13 @@ Extract checkable facts from images as text or JSON on a local CPU. No hosted in
 | Task | Select | What to check |
 |---|---|---|
 | Trace box connections and arrowheads | `diagram` | Inspect the path and check gaps or crossings. Select explicitly. |
+| Find which visible frames share a panel | `containment` | Inspect the four sides and parent IDs. Select explicitly. |
 | Read a QR or product label | `codes` | Check both the decoded value and the reported format. Printed digits are separate OCR evidence. |
 | Read a receipt or drawn grid | `ocr` or `ocr,tables` | Verify critical digits against the original. OCR confidence can be misleading. |
 | Compare chart bars or locate a label | `regions` or `ocr,regions,colors` | Layout is derived when OCR text and regions overlap. |
 | Check size or capture metadata | `stats,exif` | Metadata can be missing or wrong. |
 
-Omit the selector for the default descriptor. Add `diagram` to an explicit selection for box connections. Selecting fewer modules saves work and omits other evidence. Unknown names and empty selections are errors. Use `ocr,regions` to request the inputs for `layout`. Plugins remain opt-in.
+Omit the selector for the default descriptor. Select `diagram` for box connections or `containment` for nested rectangular outlines. Selecting fewer modules saves work and omits other evidence. Unknown names and empty selections are errors. Use `ocr,regions` to request the inputs for `layout`. Plugins remain opt-in.
 
 ### Follow a route through a diagram
 
@@ -48,6 +49,33 @@ For MCP use `{"source":"demo-routes/whole.png","modules":["diagram"],"format":"j
 This opt-in module uses only local pixel geometry. It needs no OCR, model, color key, region hint or extra dependency. Selecting `ocr` separately invokes a trained recognizer. Blindsight makes no claim about the boxes' meanings or the real-world process.
 
 On [21 held-out cases](benchmark/diagrams/README.md), it found 25/31 synthetic and 7/19 public connections with zero extra connections and two extra box candidates. [Design and next steps](docs/design/DIAGRAMS.md).
+
+### Find nested rectangular enclosures
+
+Which small control sits inside which panel? The [offline example](examples/containment_paths.py) draws faint rectangular outlines. Moving the small rectangle changes its measured parent; removing the outside border changes the root set. No text, caller-supplied boxes, or model is used.
+
+```sh
+PYTHONPATH=. python examples/containment_paths.py demo-panels
+blindsight demo-panels/nested.png -m containment -f json
+```
+
+```python
+from blindsight import extract
+
+d = extract("demo-panels/nested.png", modules=["containment"])
+print(d.containment_children(0))  # [1, 2]
+print(d.containment_path(1, 3))   # [1, 3]
+print(d.get("containment").data["frames"][3])  # actual coordinates and stroke evidence
+```
+
+MCP: use `{"source":"demo-panels/nested.png","modules":["containment"],"format":"json"}` with `describe_image`. Crops return crop-local coordinates.
+
+- Each frame has an ID, outer `box`, `inner` bounds defined by its four side strips, `sides` (top, right, bottom, left), the actual luma threshold and polarity, and a nearest observed `parent` ID or null. All boxes are normalized half-open bounds [left, top, right, bottom]. Side strips may contain some background; they each contain a contiguous ink run. The inner bounds are **not** a promise of empty pixels.
+- `containment_path(ancestor, child)` returns all frame IDs on the observed path, including endpoints; no supported path gives `None`. `containment_children(parent)` returns immediate child IDs. Both return `None` if the module was omitted or unavailable; invalid IDs on available data raise `ValueError`. IDs can change after cropping or rescaling.
+- `ambiguous_parents` lists candidates when no unique nearest enclosure exists. `overlapping_or_touching` records potentially conflicting boundaries. Shared-border cells, curved shapes, filled panels without an outline, partial occlusion, photos and text-heavy images can defeat detection. If the frame/segment budget is exceeded, the module returns no partial hierarchy and marks `frame_budget_exceeded`.
+- These are visible geometric enclosures, **not** reconstructed DOM, semantic groups, UI roles, labels or event handlers. A missed frame can change the nearest observed parent. A missing parent or path is not proof that a container doesn't exist.
+
+On [fresh tests](benchmark/containment/README.md), it recovered all 57 immediate parent relationships on 18 original synthetic images and 9/12 on four public diagrams, without extra relationships in those cases. The four public images are not a benchmark of arbitrary screenshots.
 
 ### Read a code
 
@@ -207,6 +235,7 @@ A text-only client can use the measured facts without receiving the image. For s
 | `layout`*   | links OCR text to the region it sits in; labels baseline elements with the text below them |
 | `structure` | edge density, dominant line orientations, layout character        |
 | `diagram`   | opt-in box graph with normalized polylines, detected arrowheads and unresolved contact counts |
+| `containment` | opt-in rectangular frame bounds, four measured side strips and nearest enclosing frames |
 | `shapes`    | reported contour count, shape class, size, position                         |
 | `faces`     | face count and rough positions (classical Haar cascades)          |
 | `codes`     | QR / barcode values                                               |

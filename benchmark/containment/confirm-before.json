@@ -1,0 +1,1243 @@
+{
+  "nested_controls": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      6,
+      0,
+      0
+    ],
+    "edges": [
+      5,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 9,
+      "positive_correct": 9,
+      "false": 0,
+      "abstain": 0,
+      "negative": 21,
+      "negative_correct": 21
+    },
+    "exact": true,
+    "payload": 432,
+    "median_ms": 33.621,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.1390625,
+            0.25,
+            0.3296875,
+            0.3416666666666667
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5625,
+            0.25,
+            0.8328125,
+            0.3333333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "rearranged_controls": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      6,
+      0,
+      0
+    ],
+    "edges": [
+      5,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 8,
+      "positive_correct": 8,
+      "false": 0,
+      "abstain": 0,
+      "negative": 22,
+      "negative_correct": 22
+    },
+    "exact": true,
+    "payload": 435,
+    "median_ms": 13.247,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.5625,
+            0.25,
+            0.8328125,
+            0.3333333333333333
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5703125,
+            0.4270833333333333,
+            0.7609375,
+            0.51875
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "removed_border": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      5,
+      0,
+      0
+    ],
+    "edges": [
+      4,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 6,
+      "positive_correct": 6,
+      "false": 0,
+      "abstain": 0,
+      "negative": 14,
+      "negative_correct": 14
+    },
+    "exact": true,
+    "payload": 357,
+    "median_ms": 17.251,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1390625,
+            0.25,
+            0.3296875,
+            0.3416666666666667
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.5625,
+            0.25,
+            0.8328125,
+            0.3333333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "quiet_outline": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      5
+    ],
+    "edges": [
+      0,
+      0,
+      4
+    ],
+    "answers": {
+      "positive": 6,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 20,
+      "negative": 14,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 37,
+    "median_ms": 11.169,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "muted_panel": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      1,
+      0,
+      3
+    ],
+    "edges": [
+      0,
+      0,
+      3
+    ],
+    "answers": {
+      "positive": 4,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 12,
+      "negative": 8,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 111,
+    "median_ms": 10.462,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "dark_mode": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      6,
+      0,
+      0
+    ],
+    "edges": [
+      5,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 9,
+      "positive_correct": 9,
+      "false": 0,
+      "abstain": 0,
+      "negative": 21,
+      "negative_correct": 21
+    },
+    "exact": true,
+    "payload": 432,
+    "median_ms": 18.473,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.1390625,
+            0.25,
+            0.3296875,
+            0.3416666666666667
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5625,
+            0.25,
+            0.8328125,
+            0.3333333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "light_mode_thin_scale": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      1,
+      0,
+      4
+    ],
+    "edges": [
+      0,
+      0,
+      4
+    ],
+    "answers": {
+      "positive": 6,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 20,
+      "negative": 14,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 130,
+    "median_ms": 28.142,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0781456953642384,
+            0.13427561837455831,
+            0.4913907284768212,
+            0.8533568904593639
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "thicker_scale": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      5,
+      0,
+      0
+    ],
+    "edges": [
+      4,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 6,
+      "positive_correct": 6,
+      "false": 0,
+      "abstain": 0,
+      "negative": 14,
+      "negative_correct": 14
+    },
+    "exact": true,
+    "payload": 479,
+    "median_ms": 11.974,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.04,
+            0.0532994923857868,
+            0.9523809523809523,
+            0.9365482233502538
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.07809523809523809,
+            0.13451776649746192,
+            0.49142857142857144,
+            0.8553299492385786
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.539047619047619,
+            0.15736040609137056,
+            0.8914285714285715,
+            0.8553299492385786
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1180952380952381,
+            0.20812182741116753,
+            0.44,
+            0.39593908629441626
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.5619047619047619,
+            0.2512690355329949,
+            0.8323809523809523,
+            0.33248730964467005
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "siblings_and_descendants": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      7,
+      0,
+      0
+    ],
+    "edges": [
+      6,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 9,
+      "positive_correct": 9,
+      "false": 0,
+      "abstain": 0,
+      "negative": 33,
+      "negative_correct": 33
+    },
+    "exact": true,
+    "payload": 432,
+    "median_ms": 17.06,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0234375,
+            0.13541666666666666,
+            0.9765625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.046875,
+            0.1875,
+            0.328125,
+            0.625
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.359375,
+            0.1875,
+            0.640625,
+            0.625
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.671875,
+            0.1875,
+            0.953125,
+            0.625
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.1015625,
+            0.2916666666666667,
+            0.2734375,
+            0.5
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.421875,
+            0.3020833333333333,
+            0.5703125,
+            0.5
+          ]
+        },
+        {
+          "id": 6,
+          "box": [
+            0.734375,
+            0.3020833333333333,
+            0.90625,
+            0.5
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "offset_nesting": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      6,
+      0,
+      0
+    ],
+    "edges": [
+      5,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 9,
+      "positive_correct": 9,
+      "false": 0,
+      "abstain": 0,
+      "negative": 21,
+      "negative_correct": 21
+    },
+    "exact": true,
+    "payload": 469,
+    "median_ms": 15.835,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.046875,
+            0.052083333333333336,
+            0.9375,
+            0.9166666666666666
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.0703125,
+            0.14583333333333334,
+            0.4453125,
+            0.8854166666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.0859375,
+            0.17708333333333334,
+            0.421875,
+            0.5208333333333334
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1015625,
+            0.20416666666666666,
+            0.4015625,
+            0.3229166666666667
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.5,
+            0.5416666666666666,
+            0.8984375,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5546875,
+            0.5729166666666666,
+            0.8359375,
+            0.78125
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "attached_diagonals": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      5,
+      0,
+      0
+    ],
+    "edges": [
+      4,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 6,
+      "positive_correct": 6,
+      "false": 0,
+      "abstain": 0,
+      "negative": 14,
+      "negative_correct": 14
+    },
+    "exact": true,
+    "payload": 371,
+    "median_ms": 21.171,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.5625,
+            0.25,
+            0.8328125,
+            0.3333333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "distractors": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      4,
+      0,
+      0
+    ],
+    "edges": [
+      3,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 4,
+      "positive_correct": 4,
+      "false": 0,
+      "abstain": 0,
+      "negative": 8,
+      "negative_correct": 8
+    },
+    "exact": true,
+    "payload": 313,
+    "median_ms": 14.109,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "open_parent": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      3,
+      0,
+      0
+    ],
+    "edges": [
+      1,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 1,
+      "positive_correct": 1,
+      "false": 0,
+      "abstain": 0,
+      "negative": 5,
+      "negative_correct": 5
+    },
+    "exact": true,
+    "payload": 235,
+    "median_ms": 17.363,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.1390625,
+            0.25,
+            0.3296875,
+            0.3416666666666667
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "blank_controls": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      4
+    ],
+    "edges": [
+      0,
+      0,
+      3
+    ],
+    "answers": {
+      "positive": 4,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 12,
+      "negative": 8,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 37,
+    "median_ms": 15.973,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "white_blank": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      0
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": true,
+    "payload": 37,
+    "median_ms": 10.358,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "black_blank": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      0
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": true,
+    "payload": 37,
+    "median_ms": 11.13,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "partial_border_occlusion": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      2,
+      0,
+      0
+    ],
+    "edges": [
+      1,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 1,
+      "positive_correct": 1,
+      "false": 0,
+      "abstain": 0,
+      "negative": 1,
+      "negative_correct": 1
+    },
+    "exact": true,
+    "payload": 186,
+    "median_ms": 14.19,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "joined_grid": {
+    "split": "confirm",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      4,
+      1
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 280,
+    "median_ms": 12.887,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.503125,
+            0.47291666666666665
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.5,
+            0.052083333333333336,
+            0.953125,
+            0.47291666666666665
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.0390625,
+            0.46875,
+            0.503125,
+            0.9375
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.5,
+            0.46875,
+            0.953125,
+            0.9375
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "negative_space": {
+    "split": "confirm",
+    "ambiguity": "same raster may be two boxes plus two links or three shared-edge boxes; semantic scoring excluded",
+    "boxes": [
+      0,
+      3,
+      0
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 244,
+    "median_ms": 12.42,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0765625,
+            0.14583333333333334,
+            0.39375,
+            0.8354166666666667
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.6078125,
+            0.14583333333333334,
+            0.925,
+            0.8354166666666667
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.390625,
+            0.3125,
+            0.6109375,
+            0.6291666666666667
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "overlap": {
+    "split": "confirm",
+    "ambiguity": "crossing outlines have no unique semantic hierarchy; inspect geometric output only",
+    "boxes": [
+      0,
+      1,
+      0
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 108,
+    "median_ms": 11.824,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.3421875,
+            0.3333333333333333,
+            0.6125,
+            0.6270833333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "touching": {
+    "split": "confirm",
+    "ambiguity": "child boundary shares edge with outer frame; parent assignment cannot be determined",
+    "boxes": [
+      0,
+      1,
+      1
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 98,
+    "median_ms": 9.409,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.1875,
+            0.440625,
+            0.5854166666666667
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  }
+}

@@ -382,3 +382,25 @@ def test_diagram_is_explicit_and_crop_local(tmp_path):
         assert graph["nodes"][0]["box"][0] == pytest.approx(fraction)
         assert graph["links"][0]["ends"] == [0, 1]
         assert graph["links"][0]["heads"] == []
+
+
+def test_containment_module_full_and_crop(tmp_path):
+    from blindsight import extract
+    image = Image.new("RGB", (400, 300), "white")
+    d = ImageDraw.Draw(image)
+    for box in ((40,40,359,259), (70,70,329,229), (110,100,289,199)):
+        d.rectangle(box, outline=(220,220,220), width=3)
+    path=tmp_path/"nest.png"
+    image.save(path)
+    args={"source":str(path),"format":"json","modules":["containment"]}
+    replies=_roundtrip(
+        _call(1,"describe_image",args),
+        _call(2,"inspect_region",dict(args,x0=.1,y0=.1,x1=.9,y1=.9)),
+        _call(3,"capabilities",{}),
+    )
+    full,crop,caps=[r["result"]["content"][0]["text"] for r in replies]
+    assert "opt-in rectangular enclosures" in caps
+    assert json.loads(full)==extract(str(path),modules=["containment"]).to_json()
+    cropped=json.loads(crop)["modules"]["containment"]["data"]
+    assert cropped["frames"][0]["box"][0]==pytest.approx(0)
+    assert [f["parent"] for f in cropped["frames"]]==[None,0,1]

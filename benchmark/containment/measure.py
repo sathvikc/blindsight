@@ -1,6 +1,6 @@
 """Measure actual installed API output, not synthetic layout metadata."""
 from __future__ import annotations
-import argparse, hashlib, json, time
+import argparse, json, time
 from pathlib import Path
 from statistics import median
 from blindsight import extract
@@ -58,7 +58,7 @@ def evaluate(root, mode, split):
             if overlap>=.85 and i not in matches and j not in used:
                 matches[i]=j; used.add(j)
         true_edges={(p,i) for i,p in enumerate(c['parents']) if p is not None}
-        pred_edges={(matches.get(p,-1),matches.get(i,-1)) for i,p in enumerate(parents) if p is not None}
+        pred_edges={(matches.get(p,-p-1),matches.get(i,-i-1)) for i,p in enumerate(parents) if p is not None}
         inverse={j:i for i,j in matches.items()}
         answers={'positive':0,'positive_correct':0,'false':0,'abstain':0,'negative':0,'negative_correct':0}
         for a in range(len(expected)):

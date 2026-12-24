@@ -76,6 +76,27 @@ A box connection can be located and checked independently from text.
    no causality or process behavior. Neither the boxes nor the links have
    calibrated confidence. See the [actual misses](../../benchmark/diagrams/README.md).
 
+## Nested outlines (0.9.0)
+
+The separate opt-in `containment` module makes geometry usable without OCR and
+leaves the existing diagram graph unchanged. It opens directional masks on
+fixed luminance thresholds in both polarities, retains narrow runs with a
+contiguous row or column, and joins four actual corner intersections only.
+Long shared lines are not sliced into arbitrary frames. Repeated threshold
+observations within two working pixels are represented by a witnessed medoid,
+not an averaged box. Each emitted frame contains all four side strip bounds
+and the threshold/polarity. The working raster has the existing maximum
+1600-pixel side; antialiasing, gaps, color contrasts, resampling and the minimum
+19-pixel interior span are limitations. No OCR ownership or semantic labels
+are inferred. If two nearest candidates overlap rather than nest, the caller
+gets both and no immediate parent. Extreme candidate counts cause an explicit
+whole-tree abstention.
+
+The [separate fresh evaluation](../../benchmark/containment/README.md) shows
+where this works and fails, with a direct 0.8.0 box-nesting baseline. It is
+not sufficient evidence to auto-enable the module or to infer general UI
+structure.
+
 ## What to test next
 
 1. **Recover thin paths without inventing bridges.** On new renderers and
@@ -84,8 +105,7 @@ A box connection can be located and checked independently from text.
    against this version and require compatible geometry. Report contacts, pair
    and head errors separately. Keep ambiguous branches unresolved. A fresh
    evaluation must improve public recall without increasing false links.
-2. **Separate containers, text and links.** Retain nested contour boundaries
-   and test containment independently of connectivity. For OCR-enabled calls,
+2. **Associate text without guessing ownership.** Independent rectangular containment is now measured. For OCR-enabled calls,
    reference original word indices and crop transforms and preserve multiple
    candidate associations. Measure box recall, exact text, unique ownership
    and incorrect ownership on new labeled diagrams and nested UI screenshots.

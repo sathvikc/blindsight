@@ -1,0 +1,152 @@
+{
+  "Nestedsets.svg": {
+    "split": "public",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      10
+    ],
+    "edges": [
+      0,
+      0,
+      9
+    ],
+    "answers": {
+      "positive": 19,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 90,
+      "negative": 71,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 37,
+    "median_ms": 10.934,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "Computer_structure.svg": {
+    "split": "public",
+    "ambiguity": null,
+    "boxes": [
+      3,
+      0,
+      3
+    ],
+    "edges": [
+      0,
+      0,
+      3
+    ],
+    "answers": {
+      "positive": 3,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 24,
+      "negative": 27,
+      "negative_correct": 6
+    },
+    "exact": false,
+    "payload": 323,
+    "median_ms": 18.441,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.20416666666666666,
+            0.07481296758104738,
+            0.38958333333333334,
+            0.341645885286783
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.08125,
+            0.5511221945137157,
+            0.2677083333333333,
+            0.8179551122194514
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.3385416666666667,
+            0.5511221945137157,
+            0.5239583333333333,
+            0.8179551122194514
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {
+        "contact_count": 1
+      }
+    }
+  },
+  "Computer_abstraction_layers-sat.svg": {
+    "split": "public",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      1
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 37,
+    "median_ms": 37.695,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "Lattice_of_rectangles.svg": {
+    "split": "public",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      1
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 37,
+    "median_ms": 13.057,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  }
+}

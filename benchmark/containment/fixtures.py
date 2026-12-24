@@ -1,7 +1,7 @@
 """Original rasters and manually annotated public diagrams; ground truth never enters extraction."""
 from pathlib import Path
 import hashlib, json, sys
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageDraw
 
 HERE = Path(__file__).parent
 
@@ -15,7 +15,7 @@ def build(root):
                            rgb=hashlib.sha256(im.tobytes()).hexdigest(), **extra)
 
     def draw(name, split, frames, parents, *, bg=255, width=2, extras=(), erase=(),
-             scale=1, public=False, ambiguity=None):
+             scale=1, ambiguity=None):
         im = Image.new('L', (640,480), bg)
         d = ImageDraw.Draw(im)
         for box, color in frames:

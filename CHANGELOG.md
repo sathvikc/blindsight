@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.9.0] — Unreleased
+
+- Select `containment` to measure independently outlined rectangles, nearest observed enclosures and inspectable four-side pixel witnesses. Query with `ImageDescriptor.containment_path()` and `containment_children()`. It uses local geometry only; no labels or semantic roles are inferred. Default extraction and the existing diagram payload are unchanged. The built-in reserves the plugin name `containment`. [Measured coverage and limitations](benchmark/containment/README.md).
+
 ## [0.8.0] — Unreleased
 
 - Select `diagram` in Python, CLI or MCP to trace orthogonal box connections and arrowheads. Query a route with `ImageDescriptor.diagram_path()`. Default extraction stays unchanged. The new built-in reserves the plugin name `diagram`. [Measured coverage and errors](benchmark/diagrams/README.md).
