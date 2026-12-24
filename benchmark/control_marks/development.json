@@ -1,0 +1,78 @@
+[
+  {
+    "attempt": 1,
+    "synthetic": {
+      "supported": 77,
+      "located": 75,
+      "correct": 68,
+      "wrong": 2,
+      "extra": 11,
+      "negative_scene_accepts": 0
+    },
+    "negative": {
+      "supported": 0,
+      "located": 0,
+      "correct": 0,
+      "wrong": 0,
+      "extra": 80,
+      "negative_scene_accepts": 2
+    }
+  },
+  {
+    "attempt": 2,
+    "synthetic": {
+      "supported": 77,
+      "located": 75,
+      "correct": 74,
+      "wrong": 0,
+      "extra": 0,
+      "negative_scene_accepts": 0
+    },
+    "negative": {
+      "supported": 0,
+      "located": 0,
+      "correct": 0,
+      "wrong": 0,
+      "extra": 0,
+      "negative_scene_accepts": 0
+    }
+  },
+  {
+    "attempt": 3,
+    "synthetic": {
+      "supported": 77,
+      "located": 40,
+      "correct": 38,
+      "wrong": 0,
+      "extra": 37,
+      "negative_scene_accepts": 0
+    },
+    "negative": {
+      "supported": 0,
+      "located": 0,
+      "correct": 0,
+      "wrong": 0,
+      "extra": 8,
+      "negative_scene_accepts": 1
+    }
+  },
+  {
+    "attempt": 4,
+    "synthetic": {
+      "supported": 77,
+      "located": 77,
+      "correct": 76,
+      "wrong": 0,
+      "extra": 0,
+      "negative_scene_accepts": 0
+    },
+    "negative": {
+      "supported": 0,
+      "located": 0,
+      "correct": 0,
+      "wrong": 0,
+      "extra": 0,
+      "negative_scene_accepts": 0
+    }
+  }
+]
