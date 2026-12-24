@@ -14,4 +14,4 @@ from .image_relation import locate_image
 from .image_changes import compare_images
 
 __all__ = ["extract", "locate_image", "compare_images", "ImageDescriptor", "ModuleResult"]
-__version__ = "0.12.0"
+__version__ = "0.13.0"

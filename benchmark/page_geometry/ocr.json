@@ -1,0 +1,730 @@
+[
+  {
+    "id": "sheet-1500",
+    "expected": [
+      "FIELD SAMPLE 1500",
+      "STANDARD CHECK 45",
+      "ITEM 01 VALUE 1933",
+      "ITEM 02 VALUE 1518",
+      "ITEM 03 VALUE 8261",
+      "ITEM 04 VALUE 1771",
+      "ITEM 05 VALUE 9706",
+      "ITEM 06 VALUE 5082",
+      "ITEM 07 VALUE 2812",
+      "ITEM 08 VALUE 6403"
+    ],
+    "before": [
+      "Xe",
+      "me",
+      "S Me",
+      "ng \u201c",
+      "rm,\" \u201ci :",
+      "ree es va 7,",
+      "nwo u a",
+      "& ce",
+      "ie tet ;",
+      "Mm Se < ,",
+      "ng aa Meg rare",
+      "mm! tad = his, Se 7",
+      "Re ita ie",
+      "ea Pll",
+      "\\",
+      "ey > >",
+      "e?",
+      "Cag",
+      "ad"
+    ],
+    "after": [
+      "FIELD SAMPLE 1500",
+      "STANDARD CHECK 45",
+      "ITEM 01 VALUE 19335",
+      "ITEM O02 VALUE 1518",
+      "ITEM O03 VALUE 8261",
+      "ITEM 04 VALUE 1771",
+      "ITEM OS VALUE 9706",
+      "ITEM 06 VALUE S082",
+      "ITEM O7 VALUE 2812",
+      "ITEM O08 VALUE 64035"
+    ],
+    "before_exact": 0,
+    "after_exact": 3
+  },
+  {
+    "id": "sheet-1501",
+    "expected": [
+      "FIELD SAMPLE 1501",
+      "STANDARD CHECK 46"
+    ],
+    "before": [
+      "FIELD SAM \u2014_",
+      "STANDary, CHE, te"
+    ],
+    "after": [
+      "FIELD SAMPLE 1501",
+      "STANDARD CHECK 46"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1502",
+    "expected": [
+      "FIELD SAMPLE 1502",
+      "STANDARD CHECK 47",
+      "ITEM 01 VALUE 2096",
+      "ITEM 02 VALUE 6817",
+      "ITEM 03 VALUE 6168",
+      "ITEM 04 VALUE 5945",
+      "ITEM 05 VALUE 6095",
+      "ITEM 06 VALUE 8807",
+      "ITEM 07 VALUE 2993",
+      "ITEM 08 VALUE 1544"
+    ],
+    "before": [
+      "Fc",
+      "0 Q Q 9 \u00a5",
+      "\u2018at a \u201c",
+      "\" aN * ae LV",
+      "a\\a\\8"
+    ],
+    "after": [
+      "EFFEEEELE",
+      "EPEEBEPELT",
+      "ELLERAEERL"
+    ],
+    "before_exact": 0,
+    "after_exact": 0
+  },
+  {
+    "id": "sheet-1503",
+    "expected": [
+      "FIELD SAMPLE 1503",
+      "STANDARD CHECK 48",
+      "ITEM 01 VALUE 2939",
+      "ITEM 02 VALUE 9301",
+      "ITEM 03 VALUE 5133",
+      "ITEM 04 VALUE 6792",
+      "ITEM 05 VALUE 1816",
+      "ITEM 06 VALUE 3020",
+      "ITEM 07 VALUE 7146",
+      "ITEM 08 VALUE 7907"
+    ],
+    "before": [
+      "iti,",
+      "HU",
+      "bhtig; ?}",
+      "yy seal",
+      "TTY"
+    ],
+    "after": [
+      "Bdeddeeeee",
+      "senntenely"
+    ],
+    "before_exact": 0,
+    "after_exact": 0
+  },
+  {
+    "id": "sheet-1504",
+    "expected": [
+      "FIELD SAMPLE 1504",
+      "STANDARD CHECK 49"
+    ],
+    "before": [
+      "ery Ane \"50,",
+      "ANOan Hee, as"
+    ],
+    "after": [
+      "FIELD SAMPLE 1504",
+      "- STANDARD CHECK 49"
+    ],
+    "before_exact": 0,
+    "after_exact": 1
+  },
+  {
+    "id": "sheet-1505",
+    "expected": [
+      "FIELD SAMPLE 1505",
+      "STANDARD CHECK 50",
+      "ITEM 01 VALUE 6574",
+      "ITEM 02 VALUE 9549",
+      "ITEM 03 VALUE 3900",
+      "ITEM 04 VALUE 5897",
+      "ITEM 05 VALUE 3195",
+      "ITEM 06 VALUE 7802",
+      "ITEM 07 VALUE 8878",
+      "ITEM 08 VALUE 7715"
+    ],
+    "before": [
+      "en"
+    ],
+    "after": [
+      "ETELELEF ES",
+      "Bagge asa",
+      "EL UAL EERE"
+    ],
+    "before_exact": 0,
+    "after_exact": 0
+  },
+  {
+    "id": "sheet-1506",
+    "expected": [
+      "FIELD SAMPLE 1506",
+      "STANDARD CHECK 51",
+      "ITEM 01 VALUE 4044",
+      "ITEM 02 VALUE 1734",
+      "ITEM 03 VALUE 3466",
+      "ITEM 04 VALUE 9369",
+      "ITEM 05 VALUE 3463",
+      "ITEM 06 VALUE 6260",
+      "ITEM 07 VALUE 6270",
+      "ITEM 08 VALUE 4514"
+    ],
+    "before": [
+      "Qe,",
+      "to",
+      "SS",
+      "ea ee",
+      "Gp ays a.",
+      "Tee oT, NE, OS",
+      "My OF Ue <s,",
+      "Ma, Os | ug You,",
+      "Mra,\u2019 On ug 73.",
+      "ig OS ue eg",
+      "Me,\" Pe Ata. a",
+      "me, EO Ste,",
+      "Pa Nu, 82",
+      "la, VE @ 80",
+      "hug oe",
+      "*S70"
+    ],
+    "after": [
+      "| FIELD SAMPLE 1506",
+      "STANDARD CHECK 51",
+      "ITEM 01 VALUE 4044",
+      "ITEM O02 VALUE 1734",
+      "ITEM O53 VALUE 3466",
+      "ITEM 04 VALUE 9369",
+      "ITEM O5 VALUE 3463",
+      "ITEM O6 VALUE 6260",
+      "ITEM O7 VALUE 6270",
+      "ITEM O8 VALUE 4514"
+    ],
+    "before_exact": 0,
+    "after_exact": 3
+  },
+  {
+    "id": "sheet-1507",
+    "expected": [
+      "FIELD SAMPLE 1507",
+      "STANDARD CHECK 52"
+    ],
+    "before": [
+      "FIELD SAMPLE 1507",
+      "DARD CHECK S2"
+    ],
+    "after": [
+      "FIELD SAMPLE 1507",
+      "STANDARD CHECK 52"
+    ],
+    "before_exact": 1,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1508",
+    "expected": [
+      "FIELD SAMPLE 1508",
+      "STANDARD CHECK 53",
+      "ITEM 01 VALUE 4092",
+      "ITEM 02 VALUE 2741",
+      "ITEM 03 VALUE 1101",
+      "ITEM 04 VALUE 6758",
+      "ITEM 05 VALUE 5306",
+      "ITEM 06 VALUE 1451",
+      "ITEM 07 VALUE 9132",
+      "ITEM 08 VALUE 6071"
+    ],
+    "before": [
+      "FIELD SAMPLe 1s08",
+      "STANDARD CHECK =",
+      "'TEM 67 VALUE \u2014",
+      "ITEM o2 VALUE 374;",
+      "'TEM os VALUE Vie3",
+      "'TEM 64 VALUE dom.",
+      "\u2018TEM OS VALUE 3306",
+      "TEM O06 VaLuc tas",
+      "'TEM o> VALUE diss",
+      "\u2014\u2014 VALUE 60>;"
+    ],
+    "after": [
+      "FIELD SAMPLE 1508",
+      "STANDARD ss",
+      "TEM O1 VALUE 2",
+      "ITEM O2 VALUE 2741",
+      "ITEM OS VALUE 1101",
+      "ITEM O04 VALUE 6758",
+      "ITEM OS VALUE",
+      "ITEM O6 VALUE 1451",
+      "TEM O7 VALUE 132",
+      "ITEM O8 VALUE 71"
+    ],
+    "before_exact": 0,
+    "after_exact": 1
+  },
+  {
+    "id": "sheet-1509",
+    "expected": [
+      "FIELD SAMPLE 1509",
+      "STANDARD CHECK 54",
+      "ITEM 01 VALUE 1826",
+      "ITEM 02 VALUE 2746",
+      "ITEM 03 VALUE 3606",
+      "ITEM 04 VALUE 6944",
+      "ITEM 05 VALUE 6127",
+      "ITEM 06 VALUE 7273",
+      "ITEM 07 VALUE 4833",
+      "ITEM 08 VALUE 2677"
+    ],
+    "before": [
+      "FIELD sampLe ase",
+      "STANDARD CHECK mr",
+      "'TEM 01 VALUE foe",
+      "'TEM o> VALUE ze",
+      "BEM OS Varin Seicee",
+      "TEM 04 VALUE 6044",
+      "ITEM os VALUE 6125",
+      "'TEM o6 VALUE 72>5",
+      "'TEM o> VALUE",
+      "TEM os VALUE a"
+    ],
+    "after": [
+      "| FIELD SAMPLE 1509",
+      "| STANDARD CHECK 54",
+      "TEM O1 VALUE 1826",
+      "ITEM O2 VALUE 2746",
+      "ITEM OS VALUE 3606",
+      "TEM O4 VALUE 6944",
+      "ITEM OS VALUE 6127",
+      "TEM O6 VALUE 7273",
+      "ITEM O7 VALUE 4833",
+      "ITEM O8 VALUE 2677"
+    ],
+    "before_exact": 0,
+    "after_exact": 0
+  },
+  {
+    "id": "sheet-1510",
+    "expected": [
+      "FIELD SAMPLE 1510",
+      "STANDARD CHECK 55"
+    ],
+    "before": [
+      "FIELD SAMPLE 1510",
+      "STANDARD CHECK 5\u00b0"
+    ],
+    "after": [
+      "FIELD SAMPLE 1510",
+      "STANDARD CHECK 55"
+    ],
+    "before_exact": 1,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1511",
+    "expected": [
+      "FIELD SAMPLE 1511",
+      "STANDARD CHECK 56",
+      "ITEM 01 VALUE 2351",
+      "ITEM 02 VALUE 2701",
+      "ITEM 03 VALUE 5679",
+      "ITEM 04 VALUE 1808",
+      "ITEM 05 VALUE 8994",
+      "ITEM 06 VALUE 6118",
+      "ITEM 07 VALUE 7359",
+      "ITEM 08 VALUE 6922"
+    ],
+    "before": [
+      "FIELD SAMPLE 1511",
+      "STANDARD CHEG se",
+      "ITEM 071 VALUE se",
+      "ITEM 02 VALUE 2701",
+      "ITEM O3 VALUE 5679. 0\u2014~\u2014~\u2014~\u2014CSOSS",
+      "ITEM 04 VALUE 1808",
+      "ITEM OS VALUE 4",
+      "1TEM O6 VALUE 61158 .}~\u2014",
+      "TTEM O7 VALUE 73590",
+      "TEM 08 VALUE 6922 \u2014\u2014="
+    ],
+    "after": [
+      "FIELD SAMPLE 1511",
+      "STANDARD CHECK 56",
+      "ITEM 01 VALUE 2351",
+      "ITEM O2 VALUE 2701 } }|",
+      "ITEM O3 VALUE 5679 ~\u2014",
+      "ITEM 04 VALUE 1808",
+      "ITEM OS VALUE 4",
+      "ITEM O6 VALUE 6118 }~\u2014",
+      "ITEM O7 VALUE 7359 }~\u2014>",
+      "ITEM O8 VALUE 6922"
+    ],
+    "before_exact": 3,
+    "after_exact": 4
+  },
+  {
+    "id": "sheet-1512",
+    "expected": [
+      "FIELD SAMPLE 1512",
+      "STANDARD CHECK 57",
+      "ITEM 01 VALUE 9402",
+      "ITEM 02 VALUE 8483",
+      "ITEM 03 VALUE 3551",
+      "ITEM 04 VALUE 6301",
+      "ITEM 05 VALUE 4637",
+      "ITEM 06 VALUE 8863",
+      "ITEM 07 VALUE 4978",
+      "ITEM 08 VALUE 9335"
+    ],
+    "before": [
+      "FIELD SAMPLE ses\"",
+      "ane cueck 57",
+      "mens o1 VALUE 0407",
+      "rem 02 VALUE",
+      "cnet 8 VALUE 3551",
+      "prem 04 VALUE =",
+      "prem 05 VALUE ane",
+      "prem 06 VALUE",
+      "rem 07 VALUE ae",
+      "\u2014 os VALUE 9355"
+    ],
+    "after": [
+      "\u201cFIELD SAMPLE 1512",
+      "STANDARD CHECK 57",
+      "ITEM 01 VALUE 9402 |",
+      "ITEM 02 VALUE 8483 |",
+      "ITEM O03 VALUE 3551",
+      "| ITEM 04 VALUE 6301",
+      "TEM OS VALUE 4637",
+      "FTEM 06 VALUE 8863",
+      "TEM 07 VALUE 4978",
+      "ITEM O8 VALUE 93355"
+    ],
+    "before_exact": 0,
+    "after_exact": 1
+  },
+  {
+    "id": "sheet-1513",
+    "expected": [
+      "FIELD SAMPLE 1513",
+      "STANDARD CHECK 58"
+    ],
+    "before": [
+      "aoe Mey m .",
+      "ane Nee, Se"
+    ],
+    "after": [
+      "FIELD SAMPLE 1513",
+      "STANDARD CHECK 58"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1514",
+    "expected": [
+      "FIELD SAMPLE 1514",
+      "STANDARD CHECK 59",
+      "ITEM 01 VALUE 4331",
+      "ITEM 02 VALUE 5714",
+      "ITEM 03 VALUE 3329",
+      "ITEM 04 VALUE 6398",
+      "ITEM 05 VALUE 8795",
+      "ITEM 06 VALUE 9272",
+      "ITEM 07 VALUE 5834",
+      "ITEM 08 VALUE 9348"
+    ],
+    "before": [
+      "FIELD Samm 1814",
+      "jh Tey are ="
+    ],
+    "after": [
+      "| FIELD SAMPLE 1514",
+      "we 07 WaE 4ST ee",
+      "ITEM O2 VALUE 5714",
+      "ITEM O3 VALUE 3329 8 ~\u2014",
+      "ITEM O07 VALUE 5834",
+      "|"
+    ],
+    "before_exact": 0,
+    "after_exact": 0
+  },
+  {
+    "id": "sheet-1515",
+    "expected": [
+      "FIELD SAMPLE 1515",
+      "STANDARD CHECK 60",
+      "ITEM 01 VALUE 1039",
+      "ITEM 02 VALUE 6172",
+      "ITEM 03 VALUE 5385",
+      "ITEM 04 VALUE 8875",
+      "ITEM 05 VALUE 6332",
+      "ITEM 06 VALUE 4011",
+      "ITEM 07 VALUE 8936",
+      "ITEM 08 VALUE 6450"
+    ],
+    "before": [
+      "pep SAMPLE 1515",
+      "STANDARD CHECK SO",
+      "rem 01 VALUE eas",
+      "\u2014 oe VALUE 6172",
+      "prem 03 VALUE canoe",
+      "prem 04 VALUE 9575",
+      "rem O05 VALUE Cae",
+      "prem 06 VALUE 40%?",
+      "prem 07 VALUE ae",
+      "rem 08 VALUE 6450"
+    ],
+    "after": [
+      "FIELD SAMPLE 1515",
+      "STANDARD CHECK 60",
+      "ITEM O1 VALUE 1039",
+      "ITEM O2 VALUE 6172",
+      "ITEM O3 VALUE 5385 |",
+      "ITEM O4 VALUE 8875",
+      "ITEM OS VALUE 6332",
+      "\u00abITEM 06 VALUE 4011",
+      "| ITEM O7 VALUE 8936",
+      "ITEM O8 VALUE 6450"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1516",
+    "expected": [
+      "FIELD SAMPLE 1516",
+      "STANDARD CHECK 61"
+    ],
+    "before": [
+      "ever? apne rere",
+      "WS sso cn|e* oe"
+    ],
+    "after": [
+      "FIELD SAMPLE 1516",
+      "STANDARD CHECK 61"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1517",
+    "expected": [
+      "FIELD SAMPLE 1517",
+      "STANDARD CHECK 62",
+      "ITEM 01 VALUE 5861",
+      "ITEM 02 VALUE 3171",
+      "ITEM 03 VALUE 6648",
+      "ITEM 04 VALUE 6866",
+      "ITEM 05 VALUE 9096",
+      "ITEM 06 VALUE 2466",
+      "ITEM 07 VALUE 6549",
+      "ITEM 08 VALUE 1614"
+    ],
+    "before": [
+      "FIELD SAMPLE 1si>",
+      "[TEM o2 VALUE paral",
+      "[TEM og VALUE 6866",
+      "i",
+      "a",
+      "ed",
+      "Pas sae fees"
+    ],
+    "after": [
+      "FIELD SAMPLE 1517",
+      "ITEM 01 VALUE 5861",
+      "{ITEM O02 VALUE 3171 0",
+      "ITEM O05 VALUE 9096",
+      "ITEM O08 VALUE 1614"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1518",
+    "expected": [
+      "FIELD SAMPLE 1518",
+      "STANDARD CHECK 63",
+      "ITEM 01 VALUE 4081",
+      "ITEM 02 VALUE 3913",
+      "ITEM 03 VALUE 2856",
+      "ITEM 04 VALUE 6196",
+      "ITEM 05 VALUE 2005",
+      "ITEM 06 VALUE 4628",
+      "ITEM 07 VALUE 1232",
+      "ITEM 08 VALUE 2380"
+    ],
+    "before": [
+      "FIELD SAMPLE 1518",
+      "STANDARD CHECK 6s",
+      "TEM O17 VALUE 4081",
+      "TEM \u00a92 VALUE 39 s",
+      "ITEM \u00a93 VALUE 2asc",
+      "TEM 04 Value 6196",
+      "TEM O5 Value 2005",
+      "ie ea",
+      "TEM oF VALUE 1232",
+      "TEM \u00a98 Value 2380"
+    ],
+    "after": [
+      "FIELD SAMPLE 1518",
+      "STANDARD CHECK 635",
+      "ITEM 01 VALUE 4081",
+      "ITEM O02 VALUE 39135",
+      "- ITEM O3 VALUE 2856",
+      "ITEM 04 VALUE 6196",
+      "ITEM O05 VALUE 2005",
+      "ITEM O06 VALUE 4628",
+      "ITEM O7 VALUE 1232",
+      "ITEM 08 VALUE 2380"
+    ],
+    "before_exact": 1,
+    "after_exact": 4
+  },
+  {
+    "id": "sheet-1519",
+    "expected": [
+      "FIELD SAMPLE 1519",
+      "STANDARD CHECK 64"
+    ],
+    "before": [
+      "FIELD \u201cAhr 5 \"S36",
+      "AND an SNe) 84"
+    ],
+    "after": [
+      "| FIELD SAMPLE 1519",
+      "STANDARD CHECK 64"
+    ],
+    "before_exact": 0,
+    "after_exact": 1
+  },
+  {
+    "id": "sheet-1520",
+    "expected": [
+      "FIELD SAMPLE 1520",
+      "STANDARD CHECK 65",
+      "ITEM 01 VALUE 1942",
+      "ITEM 02 VALUE 7446",
+      "ITEM 03 VALUE 3642",
+      "ITEM 04 VALUE 1400",
+      "ITEM 05 VALUE 3576",
+      "ITEM 06 VALUE 6096",
+      "ITEM 07 VALUE 8545",
+      "ITEM 08 VALUE 4313"
+    ],
+    "before": [
+      "peLD SAMPLE 1520",
+      "STANDARD cneck 6>",
+      "| rexs OF VALUE qo",
+      "irem 02 VALUE ae",
+      "bres OS VALUE so",
+      "\\ rena 0% VALUE (Ree",
+      "frem 05 VALVE see",
+      "| wrem 06 VALUE G se .",
+      "lrem 07 value 9545",
+      "frre 08 VALVE ae"
+    ],
+    "after": [
+      "FIELD SAMPLE 1520",
+      "STANDARD 6s",
+      "TEM 07 VALUE 1942",
+      "TEM 02 VALUE 7446 |",
+      "ITEM 03 VALUE 2",
+      "TEM 04 VALUE 1400",
+      "ITEM 05 VALUE 3576 |",
+      "TEM 06 VALUE",
+      "TEM 07 VALUE",
+      "ITEM 08 VALUE 4313"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1521",
+    "expected": [
+      "FIELD SAMPLE 1521",
+      "STANDARD CHECK 66",
+      "ITEM 01 VALUE 4852",
+      "ITEM 02 VALUE 5285",
+      "ITEM 03 VALUE 4049",
+      "ITEM 04 VALUE 1867",
+      "ITEM 05 VALUE 6540",
+      "ITEM 06 VALUE 9231",
+      "ITEM 07 VALUE 2952",
+      "ITEM 08 VALUE 6598"
+    ],
+    "before": [
+      "eee oe. ra",
+      "on nw pe Pg",
+      "al o% ae \u2018oo",
+      "Pal o? oe \u201cee",
+      "-, \u00bb Sag 408",
+      ", me pe oo",
+      ", a us p7k oF",
+      ", ~_ pe gon",
+      "~, _ pee oo"
+    ],
+    "after": [
+      "FIELD SAMPLE 1521",
+      "STANDARD CHECK 66",
+      "ITEM O01 VALUE 4852",
+      "ITEM O02 VALUE 5285",
+      "ITEM O3 VALUE 4049",
+      "TEM 04 VALUE 1867",
+      "ITEM O5 VALUE 6540",
+      "ITEM O6 VALUE 9231",
+      "ITEM O7 VALUE 2952",
+      "ITEM 08 VALUE 6595",
+      ":"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1522",
+    "expected": [
+      "FIELD SAMPLE 1522",
+      "STANDARD CHECK 67"
+    ],
+    "before": [
+      "pierD > aaa \u2014",
+      "SrANDARD neck \u00a9\u201d"
+    ],
+    "after": [
+      "FIELD SAMPLE 1522",
+      "STANDARD CHECK 67"
+    ],
+    "before_exact": 0,
+    "after_exact": 2
+  },
+  {
+    "id": "sheet-1523",
+    "expected": [
+      "FIELD SAMPLE 1523",
+      "STANDARD CHECK 68",
+      "ITEM 01 VALUE 4998",
+      "ITEM 02 VALUE 5894",
+      "ITEM 03 VALUE 1994",
+      "ITEM 04 VALUE 5914",
+      "ITEM 05 VALUE 4251",
+      "ITEM 06 VALUE 4323",
+      "ITEM 07 VALUE 8579",
+      "ITEM 08 VALUE 8878"
+    ],
+    "before": [
+      "pauentes yy",
+      "aa 888g",
+      "WA"
+    ],
+    "after": [],
+    "before_exact": 0,
+    "after_exact": 0
+  }
+]

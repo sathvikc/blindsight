@@ -39,3 +39,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** a strong small change can correctly cause the strict locator to reject a crop. Allowing a separately named, limited comparison avoids weakening that API or mistaking JPEG and interpolation artifacts for widespread changes.
 - **Alternatives:** require strict agreement first (0/14 opaque development cases reached comparison), naive absolute RGB thresholds (19 benign alarms on 29 aligned confirmation controls), unconstrained alignment, learned fraud classifiers. The latter two do not provide the bounded evidence contract or are out of scope.
 - **Trade-off:** conservative noise suppression intentionally misses all 16 mild tint challenges and some sparse/poorly aligned images. No new dependencies, default module changes, semantic/identity or authenticity claims. See [measured evidence and failures](../../benchmark/aligned_changes/README.md).
+
+## Photographed page outline (0.13.0)
+
+- **Decision:** provide separate opt-in quad evidence requiring four measured bright-inward steps and compact interior marks, with explicit ambiguous/abstain states. Do not alter OCR.
+- **Reason:** a skew angle alone cannot locate an oblique page. Largest-contour detection can confidently select a decorative frame, texture, or ambiguous sheet.
+- **Alternatives:** largest contour with no evidence, guessed missing corners, automatic rectification everywhere, trained page classifier.
+- **Trade-off:** narrow supported geometry; deliberately reject low contrast, blank, and unsupported ambiguity, and never distinguish visually identical paper/screens. The rectified aspect ratio and text orientation are not known. [Frozen evidence](../../benchmark/page_geometry/README.md).

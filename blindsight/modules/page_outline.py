@@ -5,10 +5,14 @@ an occluded or off-image edge and it does not change the OCR input.
 """
 from __future__ import annotations
 
-import cv2
 import numpy as np
 
-from ..context import ImageContext
+try:
+    import cv2
+except ImportError:  # compatible with graceful module degradation
+    cv2 = None
+
+from ..context import ImageContext, ModuleUnavailable
 
 NAME = "page_outline"
 TITLE = "Page outline"
@@ -149,6 +153,8 @@ def _proposals(gray: np.ndarray):
 
 
 def run(ctx: ImageContext) -> dict:
+    if cv2 is None:
+        raise ModuleUnavailable("needs opencv-python")
     gray=ctx.gray
     if min(gray.shape)<80:return {"status":"not_found","reason":"image_too_small"}
     h,w=gray.shape

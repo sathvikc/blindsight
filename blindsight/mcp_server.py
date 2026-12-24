@@ -103,7 +103,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run "
-                                    "(diagram, containment and scoped_diagram require explicit selection)."),
+                                    "(diagram, containment, scoped_diagram and page_outline require explicit selection)."),
                 },
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "format": _FORMAT_PROP,
@@ -166,7 +166,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run on "
-                                    "the crop (diagram, containment and scoped_diagram require explicit selection)."),
+                                    "the crop (diagram, containment, scoped_diagram and page_outline require explicit selection)."),
                 },
             },
             "required": ["source", "x0", "y0", "x1", "y1"],
@@ -478,6 +478,8 @@ def _probe_module(module) -> tuple[bool, str]:
         return True, "opt-in rectangular enclosures"
     if module.NAME == "scoped_diagram":
         return True, "opt-in diagram routes inside witnessed frames"
+    if module.NAME == "page_outline":
+        return True, "opt-in marked bright quadrilateral geometry"
     return True, "ready"
 
 

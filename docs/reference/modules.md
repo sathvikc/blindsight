@@ -7,12 +7,13 @@
 | How are visible boxes connected? | `diagram` | Follow paths and inspect gaps or crossings. |
 | Which visible rectangles enclose others? | `containment` | Inspect side strips and parent IDs. |
 | Is there a route inside a measured outline? | `scoped_diagram` | Check frame ancestry and local links. Experimental. |
+| Where are the observed corners of a marked sheet? | `page_outline` | Check all four boundary witnesses; opt-in. |
 | What does a QR or product label encode? | `codes` | Check format and value; printed text is separate OCR evidence. |
 | What text appears in a drawn grid? | `ocr,tables` | Confirm important digits and cell associations. |
 | Which colored regions and labels are present? | `ocr,regions,colors` | Inspect positions and confirm label/value pairings. |
 | What's the size or capture metadata? | `stats,exif` | Metadata can be missing or wrong. |
 
-Omit the selector for the default descriptor. `diagram`, `containment` and `scoped_diagram` run only when explicitly selected. Choosing fewer modules omits other evidence; unknown names and empty selections fail before image loading. To request derived layout, select `ocr,regions`. Plugins remain opt-in.
+Omit the selector for the default descriptor. `diagram`, `containment`, `scoped_diagram` and `page_outline` run only when explicitly selected. Choosing fewer modules omits other evidence; unknown names and empty selections fail before image loading. To request derived layout, select `ocr,regions`. Plugins remain opt-in.
 
 ## What it extracts
 

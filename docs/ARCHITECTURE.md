@@ -50,7 +50,7 @@ Three load-bearing decisions:
 
 The explicit pairwise operations live outside this extraction pipeline: `image_relation.py` provides strict crop location, and `image_changes.py` provides bounded alignment and local residual differences. Both share working-image loading and geometric fitting, release decoded PIL originals before opening the next image, and do not change the module registry. See [comparison contract](reference/image-changes.md).
 
-The opt-in `diagram`, `containment` and `scoped_diagram` modules run only when explicitly named. [Design, limitations and roadmap](design/DIAGRAMS.md).
+The opt-in `diagram`, `containment`, `scoped_diagram` and `page_outline` modules run only when explicitly named. Page outline measures a quadrilateral without changing OCR or other modules. [Design, limitations and roadmap](design/DIAGRAMS.md).
 
 The diagram above shows the built-in path (`modules.REGISTRY`); when a caller opts into `enable_plugins=True`, `extract()` iterates `modules.load_registry(enable_plugins=True)` instead, which is `REGISTRY` with validated third-party modules appended after it (§3, `plugins.py`) — the loop body is otherwise identical, including the same per-module `ModuleUnavailable`/`Exception` handling.
 
@@ -94,6 +94,7 @@ Third-party packages can satisfy this same contract from outside the repo and re
 | `structure` | Auto-Canny (thresholds from median intensity) + probabilistic Hough | edge density, line orientations present (h/v/diagonal), layout character (minimal/structured/busy) |
 | `diagram` | Two-level contours, component contacts and orthogonal stroke tracing | Explicit selection only. Boxes, endpoint IDs, normalized paths and arrowheads. `ImageDescriptor.diagram_path()` returns link indices. |
 | `containment` | Six luma thresholds and both polarities; directional morphology; four-corner stroke witnesses | Explicit selection only. Geometric frame and inner bounds, nearest observed enclosure and conflicts. `containment_path()`/ `containment_children()` return frame IDs. |
+| `page_outline` | Bright-region and edge proposals with inward-step and dark interior mark witnesses | Explicit opt-in, geometric corners only, no automatic OCR change. |
 | `scoped_diagram` | Reuse measured frame interiors and the diagram stroke detector on bounded local crops | Experimental, explicit selection only. Local graphs mapped back to descriptor-image coordinates; `scoped_diagram_path()` returns frame ancestry and local link indices. No cross-scope joins. |
 | `shapes` | Canny → dilate → external contours → Douglas-Peucker + circularity | reported contour count, class (triangle/square/rectangle/circle/polygon(n)/blob), size bucket, position. Large (≥15%) irregular polygons/blobs and blob contours with a minimum-area rectangle aspect ratio ≥12:1 are dropped. This favors precision over recall, can omit thin filled rectangles, and does not count physical objects |
 | `faces` | OpenCV Haar cascades, frontal + profile, IoU>0.5 dedup | count + rough positions only; never identity |
