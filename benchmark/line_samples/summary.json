@@ -1,0 +1,466 @@
+{
+  "dev": {
+    "totals": {
+      "synthetic": {
+        "agreement": 44,
+        "nonunique_no_midpoint": 26
+      },
+      "public-domain": {
+        "agreement": 4,
+        "mismatch": 1,
+        "abstained": 6
+      }
+    },
+    "rows": [
+      {
+        "id": "dev-rising",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-falling",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-oscillating",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-cross_color",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-gaps",
+        "counts": {
+          "agreement": 5,
+          "nonunique_no_midpoint": 2
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-same_color",
+        "counts": {
+          "nonunique_no_midpoint": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-band",
+        "counts": {
+          "nonunique_no_midpoint": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 1,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-scattered",
+        "counts": {
+          "agreement": 4,
+          "nonunique_no_midpoint": 3
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-decoration",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "dev-blank",
+        "counts": {
+          "nonunique_no_midpoint": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "real-water",
+        "counts": {
+          "agreement": 4,
+          "mismatch": 1,
+          "abstained": 1
+        },
+        "mismatches": [
+          {
+            "expected": {
+              "x": 210,
+              "y": 180,
+              "status": "unique",
+              "tolerance": 13
+            },
+            "actual": {
+              "status": "sample",
+              "y": 208.0,
+              "span": [
+                208,
+                208
+              ]
+            }
+          }
+        ],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "real-smith",
+        "counts": {
+          "abstained": 5
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      }
+    ]
+  },
+  "confirm": {
+    "totals": {
+      "synthetic": {
+        "agreement": 44,
+        "nonunique_no_midpoint": 26
+      },
+      "public-domain": {
+        "agreement": 9,
+        "mismatch": 3
+      }
+    },
+    "rows": [
+      {
+        "id": "confirm-rising",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-falling",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-oscillating",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-cross_color",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-gaps",
+        "counts": {
+          "agreement": 5,
+          "nonunique_no_midpoint": 2
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-same_color",
+        "counts": {
+          "nonunique_no_midpoint": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-band",
+        "counts": {
+          "nonunique_no_midpoint": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 1,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-scattered",
+        "counts": {
+          "agreement": 4,
+          "nonunique_no_midpoint": 3
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-decoration",
+        "counts": {
+          "agreement": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": true
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "confirm-blank",
+        "counts": {
+          "nonunique_no_midpoint": 7
+        },
+        "mismatches": [],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 1,
+        "ocr_available": true
+      },
+      {
+        "id": "real-stream",
+        "counts": {
+          "agreement": 5,
+          "mismatch": 1
+        },
+        "mismatches": [
+          {
+            "expected": {
+              "x": 656,
+              "y": 274,
+              "status": "unique",
+              "tolerance": 13
+            },
+            "actual": {
+              "status": "sample",
+              "y": 292.0,
+              "span": [
+                287,
+                297
+              ]
+            }
+          }
+        ],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 0,
+        "ocr_available": true
+      },
+      {
+        "id": "real-baseflow",
+        "counts": {
+          "agreement": 4,
+          "mismatch": 2
+        },
+        "mismatches": [
+          {
+            "expected": {
+              "x": 960,
+              "y": 663,
+              "status": "unique",
+              "tolerance": 39
+            },
+            "actual": {
+              "status": "sample",
+              "y": 702.5,
+              "span": [
+                697,
+                708
+              ]
+            }
+          },
+          {
+            "expected": {
+              "x": 2211,
+              "y": 696,
+              "status": "unique",
+              "tolerance": 39
+            },
+            "actual": {
+              "status": "sample",
+              "y": 786.5,
+              "span": [
+                770,
+                803
+              ]
+            }
+          }
+        ],
+        "near_color_nonbackground_regions": 0,
+        "orientation_flags": {
+          "horizontal": true,
+          "vertical": true,
+          "diagonal": false
+        },
+        "shape_count": 2,
+        "ocr_available": true
+      }
+    ]
+  }
+}
