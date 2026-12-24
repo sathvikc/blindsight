@@ -399,7 +399,7 @@ For each image you get a `*.descriptor.txt` and a `*.packet.txt`. Feed the packe
 
 ### What the scores cover
 
-The [decoder evaluation](benchmark/codes/README.md) compares exact payloads and symbologies with v0.3.0. It uses local extraction only. It does not measure a language model's answers.
+The [synthetic decoder evaluation](benchmark/codes/README.md) compares exact payloads and symbologies with v0.3.0. The [product-photo follow-up](benchmark/photos/README.md) compares 169 actual photographed labels and documents two confirmed wrong reads. Both use local extraction only; neither measures a language model's answers.
 
 The [historical scorecard](benchmark/scorecard.csv) records a single graded pass on 11 selected images. On 27 factual questions it awarded 25 points to descriptor answers and 25.5 to image answers. The sample is too small to establish equivalence. The historical token estimate depends on the example mix, tokenizer and image pricing assumptions. See the [dated audit](https://github.com/sathvikc/blindsight/blob/abcc147d6a7e43ae78adc7976231c76423435992/docs/research/audit.md) for the recount.
 

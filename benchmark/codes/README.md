@@ -2,7 +2,7 @@
 
 Compared [main v0.3.0](https://github.com/sathvikc/blindsight/tree/b1d77c8895b145d71b052fdd1d9476ca1639ae5b) and the 0.4.0 candidate in this tree. This measures extraction only. No hosted inference, image uploads, URL visits from payloads or private image sets. The historical question scorecard played no role.
 
-**Recommendation.** Keep OpenCV as the compatible default. It recovered some EAN-13s and preserved the baseline QR successes, with a latency penalty. Choose the optional ZXing-C++ reader explicitly for linear or mixed work. It recovered many more labels here but missed a QR that main read. Neither reader is dependable for exact physical counts. We have no camera-label test set.
+**Recommendation.** Keep OpenCV as the compatible default. It recovered some EAN-13s and preserved the baseline QR successes, with a latency penalty. Choose the optional ZXing-C++ reader explicitly for linear or mixed work. It recovered many more labels here but missed a QR that main read. Neither reader is dependable for exact physical counts. No camera-label test set was used in this experiment; see the subsequent [product-photo follow-up](../photos/README.md).
 
 ## Confirmation set
 
