@@ -77,6 +77,12 @@ number of returned word centers, not the size of the entire descriptor.
 A confidently recognized number may still be wrong. Verify important text
 and amounts against the image.
 
+## Ordinary photographs and diagrams
+
+Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the encoded raster. The grid describes a representative color in each third of the image; the dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. An elongated two-vertex blob now abstains rather than appearing as a closed shape. Use structure for line evidence instead.
+
+[See the public-domain photo and diagram benchmark](benchmark/natural_photos/README.md) for per-category measurements and examples of the limitations.
+
 ## Full descriptor example
 
 > **Blindsight** is a neurological condition in which people with damage to the
