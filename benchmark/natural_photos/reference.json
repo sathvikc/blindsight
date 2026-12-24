@@ -1,0 +1,356 @@
+[
+  {
+    "id": "produce",
+    "split": "dev",
+    "group": "produce",
+    "kind": "photograph",
+    "size": [
+      1280,
+      1024
+    ],
+    "truth": null,
+    "sample_sha256": "f0d2b674b99875277fa90d031d9c669e035b8497fbfed04fb8313ce92d891c28"
+  },
+  {
+    "id": "radishes",
+    "split": "confirm",
+    "group": "produce",
+    "kind": "photograph",
+    "size": [
+      1280,
+      1024
+    ],
+    "truth": null,
+    "sample_sha256": "8abc8366bd4b61a7f9fb6ee060454c866aadab895827db0b27df351c4b8b3acf"
+  },
+  {
+    "id": "fruit",
+    "split": "confirm",
+    "group": "produce",
+    "kind": "photograph",
+    "size": [
+      1280,
+      800
+    ],
+    "truth": null,
+    "sample_sha256": "762a59de6c631fe29120a6acf4c7cf04528b1b78f9373c987c1515ee68089ab2"
+  },
+  {
+    "id": "pears",
+    "split": "dev",
+    "group": "produce",
+    "kind": "photograph",
+    "size": [
+      1280,
+      1024
+    ],
+    "truth": null,
+    "sample_sha256": "dd01f9c9ae70332f0e1d425cf2a3ba1fb35edd18d50c130cda5a3ed3fb555009"
+  },
+  {
+    "id": "peaches",
+    "split": "confirm",
+    "group": "produce",
+    "kind": "photograph",
+    "size": [
+      1280,
+      1024
+    ],
+    "truth": null,
+    "sample_sha256": "f9515d78bbc69f7a246a4fcae0dd30138abe437ea316b3af028b1d88fe3b79e9"
+  },
+  {
+    "id": "rose",
+    "split": "dev",
+    "group": "flower",
+    "kind": "photograph",
+    "size": [
+      1336,
+      891
+    ],
+    "truth": null,
+    "sample_sha256": "d09894c0bdfcec94672049fff888590de5add915ddacaaa0cfea6639edecb8e9"
+  },
+  {
+    "id": "sunflower",
+    "split": "confirm",
+    "group": "flower",
+    "kind": "photograph",
+    "size": [
+      1336,
+      1002
+    ],
+    "truth": null,
+    "sample_sha256": "91767d788aa2f28adce71caf6d9616f14104273ab6901324263040f66647b3b4"
+  },
+  {
+    "id": "garden",
+    "split": "confirm",
+    "group": "flower",
+    "kind": "photograph",
+    "size": [
+      1336,
+      1002
+    ],
+    "truth": null,
+    "sample_sha256": "17d127553133c998308416f0fa7116734c2411e99cd33364e60a0ef890d54c15"
+  },
+  {
+    "id": "rocks",
+    "split": "dev",
+    "group": "landscape",
+    "kind": "photograph",
+    "size": [
+      1336,
+      1968
+    ],
+    "truth": null,
+    "sample_sha256": "12bad9c07f1decae3f0bc04375bab2b6ac6ae4cf3a0fc21dd0ec15914d3c228e"
+  },
+  {
+    "id": "balanced",
+    "split": "confirm",
+    "group": "landscape",
+    "kind": "photograph",
+    "size": [
+      1336,
+      1781
+    ],
+    "truth": null,
+    "sample_sha256": "f1ee148e5b17304f52f72f555734584a5b17a74c98208a730318f93b65718cd5"
+  },
+  {
+    "id": "plains",
+    "split": "confirm",
+    "group": "landscape",
+    "kind": "photograph",
+    "size": [
+      1336,
+      904
+    ],
+    "truth": null,
+    "sample_sha256": "7cab8477ed0eac079da4e9f9164a6a2ede86d5675b93a1b59b5f0550c38e15c4"
+  },
+  {
+    "id": "diagram_00",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "rectangle",
+        "bottom-right"
+      ],
+      [
+        "triangle",
+        "top-right"
+      ],
+      [
+        "circle",
+        "top-center"
+      ]
+    ],
+    "sample_sha256": "c7d770fab73f1a3079970e74e15553c0580e14e43a48cfc59db4b857b38899a9"
+  },
+  {
+    "id": "diagram_01",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [
+      [
+        "triangle",
+        "top-left"
+      ],
+      [
+        "rectangle",
+        "top-right"
+      ],
+      [
+        "circle",
+        "right"
+      ]
+    ],
+    "sample_sha256": "ad2ab85136af193ebccf147a3331850d908cdbba5ad433ff9de4c04ab2cd6136"
+  },
+  {
+    "id": "diagram_02",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "triangle",
+        "left"
+      ],
+      [
+        "rectangle",
+        "right"
+      ],
+      [
+        "circle",
+        "top-center"
+      ]
+    ],
+    "sample_sha256": "e0ff84183281934e7d9ea2925b782bfd3888fa4abb47273670a90185f1dc83e7"
+  },
+  {
+    "id": "diagram_03",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sample_sha256": "0614db55b8849d3c456cfe2401149ac6f23ff2cb607c3c9c93858d780fd27a85"
+  },
+  {
+    "id": "diagram_04",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [],
+    "sample_sha256": "2e9e2f372db291a3c03a4cb5bfaa9f7dc80b638862e49f9446f16635dc74c3a8"
+  },
+  {
+    "id": "diagram_05",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "ambiguous",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sample_sha256": "1a721ae8111a4a73ff557f7b08e48fa1bd24c49900ae8d676e46094ea1ca1886"
+  },
+  {
+    "id": "diagram_06",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "rectangle",
+        "right"
+      ],
+      [
+        "circle",
+        "top-right"
+      ],
+      [
+        "triangle",
+        "center"
+      ]
+    ],
+    "sample_sha256": "b01e4be2e2b91870e3259dd4b4d19e34d514025e7ed6d8f468f01c2bf3aef3b5"
+  },
+  {
+    "id": "diagram_07",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [
+      [
+        "triangle",
+        "top-left"
+      ],
+      [
+        "rectangle",
+        "right"
+      ],
+      [
+        "circle",
+        "bottom-right"
+      ]
+    ],
+    "sample_sha256": "9df84f869eefff94d6311123a1e37f41cad656cc71be43677507e0d72293ed66"
+  },
+  {
+    "id": "diagram_08",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "triangle",
+        "bottom-left"
+      ],
+      [
+        "rectangle",
+        "top-right"
+      ],
+      [
+        "circle",
+        "bottom-right"
+      ]
+    ],
+    "sample_sha256": "eac6314940c4dbdce7a3874f2488d17fb38b2020e421b4fdf38e0712564cc57c"
+  },
+  {
+    "id": "diagram_09",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sample_sha256": "2bc1c554ad7325727185fcd6042116a97edd9e459c75c7d200b32f497236c73a"
+  },
+  {
+    "id": "diagram_10",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [],
+    "sample_sha256": "2e9e2f372db291a3c03a4cb5bfaa9f7dc80b638862e49f9446f16635dc74c3a8"
+  },
+  {
+    "id": "diagram_11",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "ambiguous",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sample_sha256": "1a721ae8111a4a73ff557f7b08e48fa1bd24c49900ae8d676e46094ea1ca1886"
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "diagram_00",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "rectangle",
+        "bottom-right"
+      ],
+      [
+        "triangle",
+        "top-right"
+      ],
+      [
+        "circle",
+        "top-center"
+      ]
+    ],
+    "sha256": "41b64b9521939557bac1bcbba73440ee82dbe4292c3fb21eca6126b231aa0e31"
+  },
+  {
+    "id": "diagram_01",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [
+      [
+        "triangle",
+        "top-left"
+      ],
+      [
+        "rectangle",
+        "top-right"
+      ],
+      [
+        "circle",
+        "right"
+      ]
+    ],
+    "sha256": "77e5b52880d891a33912252cadc5e7f39800946a2f3bbbc62b7d7fa08066743b"
+  },
+  {
+    "id": "diagram_02",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "triangle",
+        "left"
+      ],
+      [
+        "rectangle",
+        "right"
+      ],
+      [
+        "circle",
+        "top-center"
+      ]
+    ],
+    "sha256": "df60d188b5a6c94eff2593d33341d647df784a0e96bb36db636242e454630aee"
+  },
+  {
+    "id": "diagram_03",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sha256": "057ad01e4d7fa009cb0cbd4db5be26650b64213112950481f6d3f1418aa0555c"
+  },
+  {
+    "id": "diagram_04",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [],
+    "sha256": "bbbdbd08a87d71b748726656f9e223ee53fd10918a7f73be62631b14815c1234"
+  },
+  {
+    "id": "diagram_05",
+    "split": "dev",
+    "group": "diagram",
+    "kind": "ambiguous",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sha256": "2bf8241025cff9c937b46a610321b4286d36de94229881bf2ba8c89aa51f6cfa"
+  },
+  {
+    "id": "diagram_06",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "rectangle",
+        "right"
+      ],
+      [
+        "circle",
+        "top-right"
+      ],
+      [
+        "triangle",
+        "center"
+      ]
+    ],
+    "sha256": "82774f28f8cc54bffad63a0b985b438c153accf1546da4551230d7cbccbac314"
+  },
+  {
+    "id": "diagram_07",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [
+      [
+        "triangle",
+        "top-left"
+      ],
+      [
+        "rectangle",
+        "right"
+      ],
+      [
+        "circle",
+        "bottom-right"
+      ]
+    ],
+    "sha256": "50db8d98f39c41994be2aafd9c82cf8efa93072127f3499c50ba27a4e74d4d2b"
+  },
+  {
+    "id": "diagram_08",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "isolated",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [
+      [
+        "triangle",
+        "bottom-left"
+      ],
+      [
+        "rectangle",
+        "top-right"
+      ],
+      [
+        "circle",
+        "bottom-right"
+      ]
+    ],
+    "sha256": "1ffa208ca8719a7cb1d4a074cb39155eb8df077070b420d71a7452793b77439b"
+  },
+  {
+    "id": "diagram_09",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sha256": "b36b77bc85ee4b5fe1216f9934c5b860a76a2b2eaf1bdfe6c209d8459fad58ea"
+  },
+  {
+    "id": "diagram_10",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "negative",
+    "size": [
+      630,
+      480
+    ],
+    "truth": [],
+    "sha256": "bbbdbd08a87d71b748726656f9e223ee53fd10918a7f73be62631b14815c1234"
+  },
+  {
+    "id": "diagram_11",
+    "split": "confirm",
+    "group": "diagram",
+    "kind": "ambiguous",
+    "size": [
+      480,
+      630
+    ],
+    "truth": [],
+    "sha256": "2bf8241025cff9c937b46a610321b4286d36de94229881bf2ba8c89aa51f6cfa"
+  }
+]
