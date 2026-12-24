@@ -101,7 +101,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run "
-                                    "(default: all of them)."),
+                                    "(diagram requires explicit selection)."),
                 },
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "format": _FORMAT_PROP,
@@ -164,7 +164,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run on "
-                                    "the crop (default: all)."),
+                                    "the crop (diagram requires explicit selection)."),
                 },
             },
             "required": ["source", "x0", "y0", "x1", "y1"],
@@ -430,7 +430,7 @@ def _probe_module(module) -> tuple[bool, str]:
         import cv2  # noqa: F401 - probing the import is the point
     except ImportError:
         return False, "needs opencv-python"
-    return True, "ready"
+    return True, "opt-in box connections" if module.NAME == "diagram" else "ready"
 
 
 def _tool_capabilities(_args: dict[str, Any]) -> str:

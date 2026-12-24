@@ -12,7 +12,7 @@ from collections.abc import Iterable, Mapping
 from . import layout
 from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context
 from .descriptor import ImageDescriptor, ModuleResult
-from .modules import codes, load_registry
+from .modules import OPT_IN, codes, load_registry
 
 
 def extract(path: str, modules: Iterable[str] | None = None,
@@ -23,7 +23,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
     Args:
         path: Filesystem path to the image.
         modules: Optional subset of module names to run (e.g. ``["ocr",
-            "colors"]``). ``None`` runs all registered modules.
+            "colors"]``). ``None`` runs the default modules. Select "diagram" explicitly.
         enable_plugins: Also discover and run third-party modules registered
             via the ``blindsight.modules`` entry-point group (see
             :mod:`blindsight.plugins`). Off by default: a plugin runs
@@ -57,7 +57,7 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
     if codes_backend not in codes.BACKENDS:
         raise SelectionError("codes_backend must be opencv or zxing")
     if modules is None:
-        return registry
+        return [module for module in registry if module not in OPT_IN]
     if isinstance(modules, (str, bytes, Mapping)) or not isinstance(modules, Iterable):
         raise SelectionError("modules must be an iterable of module names")
     available = [m.NAME for m in registry]
@@ -71,7 +71,7 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
             raise SelectionError(f"unknown module(s): {name!r}{hint}. Available: {', '.join(available)}")
         selected.add(name)
     if not selected:
-        raise SelectionError("select at least one module or omit modules for all")
+        raise SelectionError("select at least one module or omit modules for defaults")
     return [m for m in registry if m.NAME in selected]
 
 

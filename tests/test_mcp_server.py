@@ -360,3 +360,25 @@ def test_color_grid_on_downsampled_thin_crop(tmp_path):
     # The existing crop minimum is independent of working-grid dimensions.
     denied = _roundtrip(_call(2, "inspect_region", {**args, "x1": .22}))[0]["result"]
     assert denied["isError"] and "smaller than 4x4" in denied["content"][0]["text"]
+
+def test_diagram_is_explicit_and_crop_local(tmp_path):
+    image = Image.new("RGB", (480, 200), "white")
+    draw = ImageDraw.Draw(image)
+    for x in (100, 295):
+        draw.rectangle((x, 70, x + 80, 130), outline="black", width=2)
+    draw.line((180, 100, 295, 100), fill="black", width=3)
+    path = tmp_path / "diagram.png"
+    image.save(path)
+    args = {"source": str(path), "format": "json", "modules": ["diagram"]}
+    replies = _roundtrip(
+        _call(1, "describe_image", args),
+        _call(2, "inspect_region", dict(args, x0=.125, y0=.25, x1=.875, y1=.75)),
+        _call(3, "capabilities", {}),
+    )
+    full, crop, caps = [r["result"]["content"][0]["text"] for r in replies]
+    assert "opt-in box connections" in caps
+    for raw, fraction in [(full, 100/480), (crop, 40/360)]:
+        graph = json.loads(raw)["modules"]["diagram"]["data"]
+        assert graph["nodes"][0]["box"][0] == pytest.approx(fraction)
+        assert graph["links"][0]["ends"] == [0, 1]
+        assert graph["links"][0]["heads"] == []

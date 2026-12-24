@@ -1,0 +1,397 @@
+{
+  "version": "0.7.4",
+  "split": "dev",
+  "rows": {
+    "Simple_feedback_control_loop": {
+      "ms": [
+        22.247,
+        16.337,
+        19.431,
+        16.218,
+        16.735
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.024,
+            "lines": {
+              "horizontal": true,
+              "vertical": true,
+              "diagonal": false
+            },
+            "line_count": 27,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 1,
+            "shapes": [
+              {
+                "shape": "rectangle",
+                "size": "large",
+                "position": "center",
+                "area_frac": 0.432
+              }
+            ]
+          }
+        }
+      }
+    },
+    "Block_Diagram_for_Feedback": {
+      "ms": [
+        23.891,
+        24.73,
+        27.552,
+        24.98,
+        21.9
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.021,
+            "lines": {
+              "horizontal": true,
+              "vertical": true,
+              "diagonal": true
+            },
+            "line_count": 27,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 0,
+            "shapes": []
+          }
+        }
+      }
+    },
+    "switch": {
+      "ms": [
+        27.076,
+        25.325,
+        24.708,
+        20.703,
+        24.165
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.01,
+            "lines": {
+              "horizontal": true,
+              "vertical": true,
+              "diagonal": false
+            },
+            "line_count": 14,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 1,
+            "shapes": [
+              {
+                "shape": "polygon(6)",
+                "size": "medium",
+                "position": "center",
+                "area_frac": 0.071
+              }
+            ]
+          }
+        }
+      }
+    },
+    "step": {
+      "ms": [
+        22.172,
+        24.534,
+        21.35,
+        17.491,
+        23.645
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.004,
+            "lines": {
+              "horizontal": true,
+              "vertical": true,
+              "diagonal": false
+            },
+            "line_count": 7,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 1,
+            "shapes": [
+              {
+                "shape": "polygon(6)",
+                "size": "medium",
+                "position": "center",
+                "area_frac": 0.039
+              }
+            ]
+          }
+        }
+      }
+    },
+    "corner": {
+      "ms": [
+        22.311,
+        30.866,
+        32.369,
+        23.602,
+        27.261
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.007,
+            "lines": {
+              "horizontal": true,
+              "vertical": true,
+              "diagonal": false
+            },
+            "line_count": 12,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 1,
+            "shapes": [
+              {
+                "shape": "polygon(5)",
+                "size": "medium",
+                "position": "center",
+                "area_frac": 0.039
+              }
+            ]
+          }
+        }
+      }
+    },
+    "break": {
+      "ms": [
+        19.448,
+        16.654,
+        16.491,
+        17.276,
+        16.455
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.004,
+            "lines": {
+              "horizontal": true,
+              "vertical": false,
+              "diagonal": false
+            },
+            "line_count": 6,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 2,
+            "shapes": [
+              {
+                "shape": "triangle",
+                "size": "small",
+                "position": "left",
+                "area_frac": 0.017
+              },
+              {
+                "shape": "polygon(5)",
+                "size": "small",
+                "position": "center",
+                "area_frac": 0.016
+              }
+            ]
+          }
+        }
+      }
+    },
+    "cross": {
+      "ms": [
+        18.07,
+        21.524,
+        55.079,
+        22.585,
+        19.956
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.011,
+            "lines": {
+              "horizontal": true,
+              "vertical": true,
+              "diagonal": false
+            },
+            "line_count": 16,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 1,
+            "shapes": [
+              {
+                "shape": "polygon(8)",
+                "size": "medium",
+                "position": "center",
+                "area_frac": 0.072
+              }
+            ]
+          }
+        }
+      }
+    },
+    "absent": {
+      "ms": [
+        25.894,
+        17.391,
+        18.095,
+        23.683,
+        16.082
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "low",
+            "edge_ratio": 0.006,
+            "lines": {
+              "horizontal": true,
+              "vertical": false,
+              "diagonal": false
+            },
+            "line_count": 8,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 3,
+            "shapes": [
+              {
+                "shape": "rectangle",
+                "size": "small",
+                "position": "right",
+                "area_frac": 0.016
+              },
+              {
+                "shape": "rectangle",
+                "size": "small",
+                "position": "center",
+                "area_frac": 0.016
+              },
+              {
+                "shape": "rectangle",
+                "size": "small",
+                "position": "left",
+                "area_frac": 0.016
+              }
+            ]
+          }
+        }
+      }
+    },
+    "run": {
+      "ms": [
+        4.876,
+        4.13,
+        2.852,
+        4.276,
+        3.371
+      ],
+      "modules": {
+        "structure": {
+          "title": "Structure",
+          "available": true,
+          "note": null,
+          "data": {
+            "edge_density": "medium",
+            "edge_ratio": 0.067,
+            "lines": {
+              "horizontal": true,
+              "vertical": false,
+              "diagonal": false
+            },
+            "line_count": 9,
+            "layout": "structured"
+          }
+        },
+        "shapes": {
+          "title": "Shapes",
+          "available": true,
+          "note": null,
+          "data": {
+            "count": 0,
+            "shapes": []
+          }
+        }
+      }
+    }
+  }
+}
