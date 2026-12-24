@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.2] — Unreleased
+
+- Faster grayscale detection by comparing the three uint8 channels directly, with exactly the same channel-spread threshold. [Local performance measurements](benchmark/performance/README.md) cover repeated paired timings, all RGB triplets and unchanged descriptor output; OCR still dominates many requests.
+
 ## [0.7.1] — Unreleased
 
 - Suppress extremely elongated contours classified as blobs. This precision-biased filter can also omit genuine thin filled bars; it does not determine whether a contour represents a closed object. See the [natural photograph and diagram benchmark](benchmark/natural_photos/README.md) for the narrowly measured gains and limits.

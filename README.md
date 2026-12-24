@@ -436,6 +436,8 @@ The [synthetic decoder evaluation](benchmark/codes/README.md) compares exact pay
 
 The [0.6.1 regression check](benchmark/holdout/RESULTS.md) removed those two wrong outputs in the exposed set. Results on 231 fresh cases were unchanged. ZXing reported UPC-A targets as zero-prefixed EAN-13 when it read them, and one photographed package still produced a suspected wrong extra.
 
+The [local performance profile](benchmark/performance/README.md) separates startup, extraction and rendering; it records output bytes and per-module timings on selected images. A faster grayscale check preserves identical output in paired tests. It is not a claim that all image extraction is faster.
+
 The [historical scorecard](benchmark/scorecard.csv) records a single graded pass on 11 selected images. On 27 factual questions it awarded 25 points to descriptor answers and 25.5 to image answers. The sample is too small to establish equivalence. The historical token estimate depends on the example mix, tokenizer and image pricing assumptions. See the [dated audit](https://github.com/sathvikc/blindsight/blob/abcc147d6a7e43ae78adc7976231c76423435992/docs/research/audit.md) for the recount.
 
 ## Design notes

@@ -26,7 +26,13 @@ _ACCENT_MIN_CHROMA = 45  # max-min channel spread; below this it is ~neutral
 
 def _is_grayscale(rgb: np.ndarray) -> bool:
     # Largest per-pixel spread between channels; tiny spread => effectively gray.
-    spread = rgb.max(axis=2).astype(np.int16) - rgb.min(axis=2).astype(np.int16)
+    # ImageContext guarantees three uint8 channels. Comparing channels
+    # elementwise avoids two generic reductions over a length-three axis.
+    # The subtraction cannot underflow: every maximum is >= its minimum.
+    r, g, b = np.moveaxis(rgb, -1, 0)
+    highest = np.maximum(np.maximum(r, g), b)
+    lowest = np.minimum(np.minimum(r, g), b)
+    spread = highest - lowest
     return float(spread.mean()) < 10.0
 
 
