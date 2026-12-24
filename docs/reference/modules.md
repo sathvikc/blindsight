@@ -1,0 +1,38 @@
+# Module reference
+
+## Start with the question
+
+| Question | Select | Verify |
+|---|---|---|
+| How are visible boxes connected? | `diagram` | Follow paths and inspect gaps or crossings. |
+| Which visible rectangles enclose others? | `containment` | Inspect side strips and parent IDs. |
+| Is there a route inside a measured outline? | `scoped_diagram` | Check frame ancestry and local links. Experimental. |
+| What does a QR or product label encode? | `codes` | Check format and value; printed text is separate OCR evidence. |
+| What text appears in a drawn grid? | `ocr,tables` | Confirm important digits and cell associations. |
+| Which colored regions and labels are present? | `ocr,regions,colors` | Inspect positions and confirm label/value pairings. |
+| What's the size or capture metadata? | `stats,exif` | Metadata can be missing or wrong. |
+
+Omit the selector for the default descriptor. `diagram`, `containment` and `scoped_diagram` run only when explicitly selected. Choosing fewer modules omits other evidence; unknown names and empty selections fail before image loading. To request derived layout, select `ocr,regions`. Plugins remain opt-in.
+
+## What it extracts
+
+| Module      | Output                                                            |
+|-------------|-------------------------------------------------------------------|
+| `stats`     | resolution, orientation, aspect ratio, brightness, contrast       |
+| `ocr`       | text in reading-order lines and paragraphs, confidence, position, size; extra recovery passes for small/faint, light-on-dark, and tilted text *(optional)* |
+| `tables`    | ruled tables reconstructed cell by cell — rows of pipe-separated values with row/column associations intact |
+| `colors`    | dominant + accent palette (hex + name), up to 3×3 colour grid, grayscale |
+| `regions`   | coloured regions with geometry, plus relations: bands, gradients, row stacks, shared baselines/left edges with per-element sizes |
+| `layout`*   | links OCR text to the region it sits in; labels baseline elements with the text below them |
+| `structure` | edge density, dominant line orientations, layout character        |
+| `diagram`   | opt-in box graph with normalized polylines, detected arrowheads and unresolved contact counts |
+| `containment` | opt-in rectangular frame bounds, four measured side strips and nearest enclosing frames |
+| `scoped_diagram` | experimental opt-in local diagram graphs and frame ancestry |
+| `shapes`    | reported contour count, shape class, size, position                         |
+| `faces`     | face count and rough positions (classical Haar cascades)          |
+| `codes`     | QR / barcode values                                               |
+| `exif`      | capture date, device, GPS presence, orientation                   |
+
+\* `layout` is derived from OCR and regions after extraction. It can withhold a line association when the pixels of a large, sparse region do not support it. Missing links do not imply that text is absent; see the [UI benchmark](../../benchmark/ui-occupancy/README.md). It appears only when both produced content, and cannot be selected directly.
+
+This set is extensible: third-party packages can add their own modules to the list — see [Plugins](plugins.md).

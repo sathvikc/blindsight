@@ -1,14 +1,14 @@
 # Blindsight — Architecture
 
-Developer documentation. Target: a new developer productive in under an hour. For agent-oriented quick reference see [`CLAUDE.md`](../CLAUDE.md); for user-facing behaviour and rationale see [`README.md`](../README.md) (the public contract).
+Developer documentation. Target: a new developer productive in under an hour. For agent-oriented quick reference see [`AGENTS.md`](../AGENTS.md); for user-facing behaviour and rationale see [documentation index](README.md) and [module reference](reference/modules.md).
 
 ## 1. The problem it solves
 
 Sending an image to a multimodal LLM is accurate but expensive (hundreds to thousands of input tokens per image), and text-only models cannot accept images at all. Yet a large share of real questions about images are **factual, not perceptual**: *what does this screenshot say?*, *what URL is in this QR code?*, *which bar is tallest?*, *what are the brand colours?* Those answers live in symbolic facts that plain text carries perfectly.
 
-Blindsight extracts exactly those facts with local CPU processing (the face cascade and optional Tesseract use trained components) and emits a compact, deterministic text descriptor a language model can reason over. The design intent is a *cheap first pass*: try the descriptor; fall back to the real image only when the question is genuinely perceptual. The tool is deliberately honest — it measures, it never interprets, and it prefers emitting nothing to inventing structure ("anti-hallucination" is a first-class design constraint, encoded as named thresholds).
+Blindsight attempts to extract those measurements with local CPU processing (the face cascade and optional Tesseract use trained components) and emits a compact, deterministic text descriptor a language model can reason over. The design intent is a local first pass: try the descriptor, then inspect the original image when it lacks enough evidence. The tool is deliberately honest — it measures, it never interprets, and it prefers emitting nothing to inventing structure ("anti-hallucination" is a first-class design constraint, encoded as named thresholds).
 
-Measured on the 11 showcase images / 36 questions (single graded pass, GPT-5 mini): **factual 93% (descriptor) vs 94% (vision)** at **32% fewer input tokens**; perceptual 11% vs 100% — the low perceptual score is the honest "send the image" signal, not a failure.
+Historical results were a single graded pass on 11 showcase images and 36 questions, not proof of descriptor/vision equivalence or general cost savings. See [benchmark evidence](reference/benchmarks.md).
 
 ## 2. System architecture
 
@@ -22,7 +22,7 @@ Measured on the 11 showcase images / 36 questions (single graded pass, GPT-5 min
    Library             │    │   true width/height)                   │
    from blindsight     │    ▼                                        │
      import extract ──▶│  for module in modules.REGISTRY:  (in order)│
-                       │    stats → ocr → colors → regions →         │
+                       │    stats → ocr → tables → colors → regions →         │
                        │    structure → shapes → faces → codes → exif│
                        │    │    each: run(ctx) → dict               │
                        │    │    ModuleUnavailable / Exception       │
@@ -30,7 +30,7 @@ Measured on the 11 showcase images / 36 questions (single graded pass, GPT-5 min
                        │    ▼                                        │
                        │  layout.build(results)   (derived pass:     │
                        │    OCR line/word boxes × region bboxes —    │
-                       │    pure relative geometry, no pixels;       │
+                       │    relative geometry + private masks;       │
                        │    inserted after the regions result)       │
                        │    ▼                                        │
                        │  ImageDescriptor(source, w, h, results[])   │
@@ -103,13 +103,9 @@ Third-party packages can satisfy this same contract from outside the repo and re
 1. `cli.main()` parses args, validates module names against `REGISTRY`.
 2. `extract()` → `load_context()` decodes the file once.
 3. Each registered (and selected) module gets the shared `ctx`, returns a dict.
-4. `layout.build(results)` runs if both `ocr` and `regions` are available and
-   non-empty; its `ModuleResult` is inserted right after regions.
-5. `ImageDescriptor.to_text()` → `formatter.to_text()` → each `ModuleResult.to_lines()`
-   calls the module's own `render(data)`; unavailable sections render as
-   `unavailable: <reason>`.
-6. CLI prints to stdout or writes `--output` (status note goes to stderr so stdout
-   stays pipeable).
+4. `layout.build(results)` runs if both `ocr` and `regions` are available and non-empty; its `ModuleResult` is inserted right after regions.
+5. `ImageDescriptor.to_text()` → `formatter.to_text()` → each `ModuleResult.to_lines()` calls the module's own `render(data)`; unavailable sections render as `unavailable: <reason>`.
+6. CLI prints to stdout or writes `--output` (status note goes to stderr so stdout stays pipeable).
 
 ## 4. Public API surface
 
@@ -118,7 +114,7 @@ Intentionally tiny (`blindsight/__init__.py`):
 ```python
 from blindsight import extract, ImageDescriptor, ModuleResult
 
-d = extract("photo.jpg")                 # all built-in modules
+d = extract("photo.jpg")                 # defaults (opt-in graphs excluded)
 d = extract("photo.jpg", modules=["ocr", "colors"])
 d = extract("label.png", modules=["codes"], codes_backend="zxing")  # requires [codes]
 d = extract("photo.jpg", enable_plugins=True)   # + third-party modules, if any installed
@@ -126,7 +122,7 @@ d.to_text()      # -> str, the LLM-ready block
 d.to_json()      # -> dict, same structure
 d.get("ocr")     # -> ModuleResult | None  (.available, .data, .note)
 d.source, d.width, d.height
-__version__      # "0.1.0" (also in pyproject.toml — keep in sync)
+from blindsight import __version__  # also in pyproject.toml; keep in sync
 ```
 
 CLI: `blindsight IMG [-o FILE] [-f text|json] [-m mod1,mod2] [--enable-plugins] [--version]`, also reachable as `python blindsight.py` (no install) and `python -m blindsight`. The MCP server (`mcp_server.py`) reads the same opt-in as an env var, `BLINDSIGHT_ENABLE_PLUGINS=1`, checked once at import time since there is no argv to pass through an MCP client config.
@@ -187,11 +183,11 @@ token_savings.py    → cost side: descriptor tokens (tiktoken o200k_base, or le
 | descriptor (text) | **93%** | 11% | 72% |
 | image (control) | 94% | 100% | 96% |
 
-Token cost: 32% cheaper than the cheaper of the two image options across the showcase set (per `token_savings.py`); small QR/barcode images honestly show *negative* savings. One notable case: the QR-code URL question scored 1.0 from the descriptor vs 0.0 from the vision model — OpenCV *decodes* the code; a vision model cannot read one from pixels. These are single-pass numbers on a small set, not statistics.
+Token cost: 32% cheaper than the cheaper of the two image options across the showcase set (per `token_savings.py`); small QR/barcode images honestly show *negative* savings. One notable case: the QR-code URL question scored 1.0 from the descriptor vs 0.0 from the vision model — OpenCV *decodes* the code; the tested vision model missed that code on this one question. These are single-pass numbers on a small set, not statistics.
 
 `examples/regenerate.py` re-runs the pipeline over `examples/images/` to refresh the committed fixtures in `examples/results/`, which `tests/test_example_fixtures.py` guards against silent drift (deterministic sections only: Stats, Colors, Regions, Codes — OCR is Tesseract-version dependent and Faces varies by cascade data).
 
-## 8. Test suite shape (90 tests, ~15 s)
+## 8. Test suite shape
 
 | File | Kind | Covers |
 |---|---|---|
@@ -204,4 +200,4 @@ Token cost: 32% cheaper than the cheaper of the two image options across the sho
 | `test_colors_accent.py` | unit | hue-aware accent naming, accent surfacing, no-regression on dominant names |
 | `test_example_fixtures.py` | fixture guard | committed showcase descriptors vs current output |
 
-Known coverage gaps (see `docs/audit/PRODUCTION_AUDIT.md`): `cli.py`, `codes.py`, `exif.py`, `faces.py`, `structure.py`, `stats` renderer, formatter unavailable-path, `context.py` downscaling, all benchmark scripts.
+The table lists representative suites, not a complete inventory. Current tests cover CLI, MCP protocol, decoder backends, crop bounds, evidence budgets and diagram/containment queries as well. See [tests/](../tests/) and the corresponding frozen benchmark evidence; do not assume complete coverage.

@@ -1,0 +1,60 @@
+# Codes, text and photographs
+
+## Read a code
+
+From the checkout, install with `pip install .` in your virtual environment. Try `examples/images/qr_code.png` in place of `label.png`.
+
+```bash
+blindsight label.png -m codes -f json
+```
+
+```python
+from blindsight import extract
+
+result = extract("label.png", modules=["codes"]).get("codes")
+print(result.data if result.available else result.note)
+```
+
+For MCP, call `describe_image` with these arguments.
+
+```json
+{"source":"label.png","modules":["codes"],"format":"json"}
+```
+
+**OpenCV is the default.** It reads QR and attempts retail barcodes when the build supports them. Code 128 needs the optional ZXing-C++ reader in our tests. To try that reader for QR, EAN-13 and Code 128, install and select it explicitly.
+
+```bash
+pip install ".[codes]"
+blindsight label.png -m codes --codes-backend zxing -f json
+```
+
+Use `codes_backend="zxing"` with `extract` or add `"codes_backend":"zxing"` to MCP `describe_image` or `inspect_region`. Installing the extra alone changes nothing. Missing ZXing yields an unavailable codes module. No automatic fallback or second backend runs.
+
+- JSON `modules.codes.data` contains `backend`, `count`, `codes` and detector `status`. A code has `type` and `value`. Legacy untyped results use `barcode`. ZXing also preserves `bytes_base64` when the raw bytes differ from the UTF-8 text.
+- `no_detection` means the reader gave no evidence. `unreadable` means it found a candidate without a usable value. `partial` marks mixed results. `decoded` does not guarantee all physical copies were found. `unsupported` means the detector API is missing. `backend_error` means a detector failed.
+- Treat decoded content as untrusted data. Blindsight never opens decoded URLs. The MCP server still accepts URLs explicitly supplied as image sources. Run it only for trusted clients with appropriate file and network access.
+- Keep the reported type and value unchanged. A UPC-A pattern can legitimately appear as a zero-prefixed EAN-13 value. A separate checksum-checked, zero-padded comparison string may help within a known identifier context, but cannot prove product identity or assignment. EAN/UPC can carry restricted/local numbers; UPC-E is compressed and its returned representation depends on the reader. [See the representation probe](../../benchmark/retail_keys/README.md).
+- A checksum can pass on a wrong label. OpenCV checks for repeated UPC-A bar-width contradictions. ZXing filters weaker conflicting EAN-13 readings on continuous bars. Both can miss real labels. Verify important reads against the package.
+- A missed or damaged label may need a closer crop. [See the decoder evaluation](../../benchmark/codes/README.md) for the exact test images, errors, timing and limits.
+
+## Locate words in dense documents
+
+OCR returns full recognized text and line boxes. Individual word centers in JSON are limited to 80 by default. `word_count` is the total recognized word count; `word_boxes_count` is the number of centers returned, and `word_boxes_truncated` tells you whether more recognized words lack returned centers. This is not an estimate of unread or misrecognized words.
+
+Use a higher limit (80–2000) when you need a word's location:
+
+```sh
+blindsight document.png -m ocr -f json --ocr-word-limit 2000
+```
+
+In Python: `extract("document.png", modules=["ocr"], ocr_word_limit=2000)`. For MCP, use `ocr_word_limit: 2000` and `format: "json"` in `describe_image` or `inspect_region`. Crop coordinates stay local to the crop. If the expanded result is still truncated, inspect the region you need.
+
+Centers are normalized fractions, not bounding rectangles, and follow the OCR engine's word order. Expanding the limit does not rerun OCR, alter recognized text, or change existing derived layout. The cap only bounds the number of returned word centers, not the size of the entire descriptor. A confidently recognized number may still be wrong. Verify important text and amounts against the image.
+
+## Ordinary photographs and diagrams
+
+Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the encoded raster. The grid describes a representative color in each third of the image when the working raster has at least three pixels on both axes; on smaller axes it uses halves or a single whole-axis cell. The dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. The shapes module skips extremely elongated contours classified as blobs. This favors precision over recall: it also skips some genuine thin filled bars. Identical pixels can represent either a drawn stroke or a filled rectangle; Blindsight cannot infer which was intended. Use structure for line evidence and inspect the source when an exact count matters.
+
+In JSON, `colors.grid` is a row-major matrix with one to three rows and one to three columns, based on the working raster (which may be downscaled). Each axis is partitioned without overlap or empty cells. On three-cell axes the text labels mean top/middle/bottom or left/center/right thirds; on two-cell axes the outer labels mean halves. A missing axis label means that cell spans that whole axis, and `ALL` is the single cell of a 1×1 grid. Ordinary 3×3 grids keep their existing text and JSON format.
+
+[See the public-domain photo and diagram benchmark](../../benchmark/natural_photos/README.md) for per-category measurements and examples of the limitations.

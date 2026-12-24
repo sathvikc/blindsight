@@ -1,0 +1,26 @@
+# Blindsight documentation
+
+Blindsight gives a caller measured image evidence without sending the image to a hosted model. Choose the modules that answer your question; use text for a compact descriptor and JSON when you need exact fields or coordinates.
+
+## Start here
+
+- [Installation](guides/installation.md): install for Python, CLI or MCP.
+- [Python and command line](guides/usage.md): select modules, read output, set a text budget.
+- [MCP](guides/mcp.md): configure the server, request a crop and inspect its result.
+
+## Examples
+
+- [Trace arrows inside nested frames](../examples/scoped-diagram/README.md): observe how a cut changes a measured path.
+- [Follow box connections, measure containment and query a local graph](reference/geometry.md): runnable Python, CLI and MCP examples.
+- [Codes, word positions and photos](reference/reading-images.md): choose the right evidence.
+- [Historical showcase](../examples/SHOWCASE.md): original images and descriptor results; not a current accuracy claim.
+
+## Reference
+
+- [Modules](reference/modules.md): which modules are available and what each reports.
+- [Plugins](reference/plugins.md): explicit opt-in for trusted third-party code.
+- [Benchmarks](reference/benchmarks.md): results and limitations, with reproducible methods.
+- [Design principles](design/PRINCIPLES.md) and [architecture](ARCHITECTURE.md): developer reference.
+- [Changelog](../CHANGELOG.md).
+
+If an answer depends on perception or an exact fact that the extractor did not measure, inspect the source image instead. A result being unavailable, omitted or empty is not proof that something does not exist.

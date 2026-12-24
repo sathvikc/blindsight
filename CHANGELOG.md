@@ -7,7 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.10.1] — Unreleased
 
-- Validate mutable scoped diagram forests, scope IDs and graph references before rendering text, using the same parent snapshot as route queries. Cycles and invalid or duplicate IDs raise `ValueError` rather than hanging, aliasing frames or leaking an index error. Valid extraction, queries and text are unchanged.
+### Fixed
+
+- **Scoped diagram queries and text rendering reject invalid frame or graph references** (including cycles) with `ValueError`, rather than hanging or displaying false results. Valid output is unchanged.
+
+### Documentation
+
+- **Shorter README and focused guides** with a real before/after route example, installation, usage, references and the original benchmark evidence.
 
 ## [0.10.0] — Unreleased
 

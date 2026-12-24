@@ -1,126 +1,87 @@
-# AGENTS.md
+# AGENTS.md: how to work on Blindsight
 
-Guidance for AI coding agents working in this repository.
+Instructions for every coding agent and human changing this repository. This is the only root copy; `CLAUDE.md` imports it. Read [the documentation index](docs/README.md), [design principles](docs/design/PRINCIPLES.md), [architecture](docs/ARCHITECTURE.md) and the relevant benchmark before designing a change.
 
-**The definitive onboarding file is [`CLAUDE.md`](CLAUDE.md)** — everything that used to live here (project summary, layout, module contract, commands, testing and code conventions, honest constraints) has moved there, corrected and expanded. Read it first. `docs/ARCHITECTURE.md` has the full developer walkthrough, and `docs/audit/` holds the production-readiness audit and roadmap.
+## What this is
 
-The three rules that matter most, restated so they are never missed:
-
-1. **Graceful degradation.** One module failing never aborts extraction; missing optional deps raise `ModuleUnavailable` and are reported `unavailable`. 2. **Honesty over coverage.** Modules measure, they don't interpret. Prefer emitting nothing to inventing structure — the thresholds in `blindsight/relations.py` each reject a named false positive; keep that bar. 3. **Relative coordinates.** All geometry is fractions of width/height (0.0–1.0), never raw pixels.
-
-Quick commands (details and gotchas in CLAUDE.md — note there is no committed `.venv`):
-
-```bash
-python3.12 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
-.venv/bin/python -m pytest tests/ -q       # ~90 tests, ~15 s
-python blindsight.py image.jpg             # run without installing
-```
-
-## Layout
-
-```
-blindsight.py            # zero-install entry point: `python blindsight.py img`
-blindsight/
-  __init__.py            # public API: `from blindsight import extract`
-  cli.py                 # argparse CLI (also the `blindsight` console script)
-  mcp_server.py          # MCP stdio server (stdlib JSON-RPC, no SDK) — gives
-                         #   text-only models tool access to the descriptors
-  extractor.py           # orchestrator: runs modules, then derives layout
-  context.py             # ImageContext: image decoded once into PIL/RGB/gray
-  descriptor.py          # ImageDescriptor + ModuleResult data model
-  formatter.py           # render descriptor -> text block or JSON
-  geometry.py            # shared position/size naming helpers
-  colornames.py          # RGB -> human colour name (nearest_name / accent_name)
-  layout.py              # cross-module pass: links OCR text to regions
-  modules/               # one file per extractor (see contract below)
-    __init__.py          # REGISTRY list = output order
-    stats, ocr, tables, colors, regions, structure, shapes, faces, codes, exif
-tests/                   # pytest unit + property-based suites
-benchmark/               # scoring harness (no API key needed)
-examples/                # sample images + committed descriptor/packet outputs
-.github/workflows/ci.yml # CI: pytest on py3.10 + py3.12, installs tesseract
-```
-
-## The module contract
-
-Every file in `blindsight/modules/` exposes exactly this interface — match it when adding a module:
-
-```python
-NAME = "ocr"                       # stable machine key (JSON + --modules)
-TITLE = "OCR"                      # section label in text output
-def run(ctx: ImageContext) -> dict # serializable data; may raise ModuleUnavailable
-def render(data: dict) -> list[str]# data -> body lines (no [Header]; no leading indent)
-```
-
-Register the module in `modules/__init__.py`'s `REGISTRY` — **list position is the output order**. The order is intentional: cheap factual signals first (stats, ocr, tables, colors), then structural, then metadata.
-
-Core invariants — do not break these:
-
-- **Graceful degradation.** A module that hits a missing dependency raises
-`ModuleUnavailable`; any other exception is caught by the orchestrator. One module failing never aborts extraction — it is reported `unavailable` with a reason. Keep optional imports (`cv2`, `pytesseract`) guarded.
-- **Decode once.** Read pixels from `ctx` (`ctx.pil`, `ctx.rgb`, `ctx.gray`,
-`ctx.bgr`). Never re-open the file inside a module.
-- **Relative coordinates.** Geometry is reported as fractions of width/height
-(0.0–1.0), never raw pixels — `ctx.rgb` may be a downscaled working copy while `ctx.width/height` stay the true size. This is what lets `layout.py` link module geometry; the derived layout also uses private masks for large, sparse components.
-- **Honesty over coverage.** Modules *measure*; they do not interpret. Prefer
-emitting nothing to inventing structure. The regions filters and the shapes noise filter exist specifically to avoid hallucinated facts — keep that bar.
-- **Named colours.** Surface colours through `colornames` so output carries both
-hex and a human-readable name (the name is what the LLM reasons with).
-
-`layout` is special: it is **not** a module. It is derived in `extractor.py`
-*after* all modules run, from the `ocr` and `regions` results, so it never affects module independence. It appears only when both produced content.
+Blindsight extracts measured facts from images on a local CPU. It never infers identities, scene meaning, semantic roles or unobserved paths. The face cascade and optional Tesseract OCR use trained components; do not claim that the whole library uses no learned components. Useful defaults, explicit opt-ins and honest evidence matter more than coverage.
 
 ## Commands
 
 ```bash
-# Setup (Python 3.10–3.13; 3.14 lacks OpenCV wheels)
 python3.12 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-brew install tesseract          # optional: enables the OCR module
-
-# Run the tool
-python blindsight.py image.jpg
-python blindsight.py image.jpg --format json
-python blindsight.py image.jpg --modules ocr,colors,codes
-python blindsight.py image.jpg --output descriptor.txt
-
-# Run the MCP server (stdio transport; wire it into any MCP client)
+pip install -e ".[ocr,dev]"
+python -m pytest tests/ -q
+python -m blindsight examples/images/qr_code.png
 python -m blindsight.mcp_server
-
-# Tests (this repo's venv is at .venv)
-.venv/bin/python -m pytest tests/ -q
-
-# Benchmark loop (see benchmark/README.md)
-python benchmark/run_benchmark.py --images ./images --out benchmark/out --questions benchmark/ground_truth.json
+python examples/regenerate.py  # only after an intentional output change
 ```
 
-Note: a shell hook may rewrite bare commands to `rtk <cmd>`, which can swallow pytest's summary. Invoke `.venv/bin/python -m pytest` directly to see real results.
+For OCR, install the separate Tesseract binary. Optional ZXing-C++ needs `.[codes]` and explicit selection. CI checks Python 3.10 and 3.12 and uses headless OpenCV. Do not rely on GUI calls. No virtual environment is committed.
 
-## Testing conventions
+## Hard constraints
 
-- `tests/test_*.py` are standard pytest unit tests against synthesized images.
-- Tests that need Tesseract to *read* synthetic text draw it with the DejaVu
-fonts (`/usr/share/fonts/truetype/dejavu/…`, installed in CI) and skip when Tesseract is missing. `tests/test_mcp_server.py` drives the MCP server with real newline-delimited JSON-RPC frames through `serve()` — add protocol tests there, not against internal handlers.
-- `tests/test_random_property.py` is **property-based**: each test draws random
-instances of an image *family* (vertical/horizontal bars, gradients, UI rows, flat/noise) from seeded RNGs and asserts the regions module recovers counts, orderings and proportions — and **invents no structure** on featureless images. New seeds are new images, so add families rather than fixed fixtures.
-- CI installs `opencv-python-headless` (no display libs on runners) — the `cv2`
-API is identical, so don't rely on GUI functions.
-- When you change extractor output, the committed files under
-`examples/results/*.descriptor.txt` and `*.packet.txt` will drift. Regenerate them deliberately (don't hand-edit) and call out the change.
+- Decode once. Modules read `ctx.pil`, `ctx.rgb`, `ctx.gray` or `ctx.bgr`; never reopen the file. The working raster may be downscaled; report normalized geometry (0–1), not working-pixel coordinates. EXIF orientation is not applied and GPS reports presence, never coordinates.
+- Graceful degradation. A missing optional dependency raises `ModuleUnavailable`; the orchestrator catches other module failures and records them as unavailable. Guard optional imports. Ruled table geometry can survive missing OCR.
+- Measure, do not invent. Give named thresholds a rationale and test the false-positive scenario. Report ambiguity, truncation, omitted sections, conflicts and misses; confidence or absence is not proof. Maintain valid graph references and reject malformed or cyclic public query data.
+- Default output order and selection are contractual. New costly or experimental capabilities remain opt-in; `diagram`, `containment` and `scoped_diagram` are explicit. Plugins are disabled by default, append after built-ins, skip invalid/colliding entries with warnings, and reserve all built-in names.
+- Layout is derived after OCR and regions, not directly selectable. Its direct payload-key access must fail loudly on contract drift. Keep component masks private. Named colors carry hex plus readable names.
+- Keep local CPU processing and minimal system dependencies. Justify any new dependency, never install or download models implicitly. OpenCV remains below 5 because APIs used here changed. Treat decoded values, input URLs, files and plugins as untrusted.
+- Text is deterministic and compact. Preserve existing JSON fields, valid output and default behavior unless a justified compatibility change is explicitly documented.
 
-## Conventions to match
+## Directory map
 
-- `from __future__ import annotations` at the top of every module; modern type
-hints (`list[str]`, `X | None`).
-- Module-level tuned constants are named in `UPPER_SNAKE` with a comment
-explaining *why* the threshold is what it is. Keep that habit — these thresholds are the heart of the "don't hallucinate" behaviour.
-- Docstrings explain rationale and trade-offs, not just mechanics. The existing
-ones are unusually thorough; keep new code at the same altitude.
-- Standard library + numpy/Pillow/OpenCV only. Adding a dependency needs a
-strong reason — a design goal is *few* system dependencies. This extends to the MCP server: it speaks the protocol's stdio subset directly on the standard library rather than pulling in an SDK. OpenCV is pinned `<5` (5.0 removes `cv2.CascadeClassifier` and changes APIs the modules use).
-- Keep `render()` output compact and deterministic; token economy is the point
-of the project.
+```
+blindsight/                 extractor, context, descriptor, formatter, CLI, MCP
+blindsight/modules/         independent modules and registry order
+blindsight/relations.py     geometric relations and false-positive thresholds
+blindsight/layout.py        derived OCR/region associations
+blindsight/plugins.py       explicit third-party discovery
+tests/                      unit, protocol, seeded synthetic and fixture tests
+benchmark/                  frozen truth, scoring and reproducible evaluations
+examples/                   inputs, runnable examples, generated descriptor fixtures
+docs/                       guides, reference, design, architecture
+```
 
-## Honest constraints (don't "fix" these — they're intentional)
+## The module contract
 
-The tool deliberately won't interpret scene meaning/mood, identify specific people/brands/landmarks, read handwriting reliably, or detect non-frontal faces. These are escalation signals telling the caller to fall back to a real vision model. Don't add speculative interpretation to close these "gaps".
+```python
+NAME = "colors"                     # JSON and --modules key
+TITLE = "Colors"                    # text section label
+def run(ctx: ImageContext) -> dict: ...      # serializable measured data
+def render(data: dict) -> list[str]: ...    # body lines, no header or indentation
+```
+
+Built-ins register in `modules/__init__.py`. External packages use the `blindsight.modules` entry-point group and explicitly enable plugins in Python, CLI or MCP. See [the plugin reference](docs/reference/plugins.md).
+
+## What each change needs
+
+| Change | Required evidence |
+|---|---|
+| New detector or feature | Tests with positive, negative and ambiguous cases; documentation, example when useful, changelog and dated design rationale |
+| Threshold or performance change | Freeze independent truth before tuning; compare exact baseline and candidate outputs, false positives, recall, cost and limitations |
+| Bug fix | Reproduce the failure, add regression tests, document user-visible behavior |
+| API/output change | Test Python, installed CLI and real MCP stdio as applicable; update reference and changelog |
+| Docs only | Check links, commands and actual example output; prove runtime unchanged |
+
+Do not edit graded `benchmark/scorecard.csv` or overwrite historical data. Freeze new cases, maintain attribution and separate tests from exposed tuning examples. Do not hand-edit `examples/results/*.txt`; regenerate deliberately with `examples/regenerate.py` only when output changes and explain it. Report which tests ran and which checks could not be verified.
+
+## Quality gates
+
+Run the full pytest suite before committing. Use real MCP frames for protocol changes and actual installed-package entry points for CLI/API changes. Seed randomized image families to cover scale, geometry and negatives. Tesseract-dependent tests may skip when missing; do not count skips as passes. Compare deterministic sections against checked-in fixtures; OCR and face detection vary by environment.
+
+Use modern Python annotations and `from __future__ import annotations`; explain trade-offs in concise docstrings. Keep names stable, constants named, and thresholds justified. Avoid duplicated code. Benchmark timing is machine-dependent, not proof of general speed.
+
+## Writing
+
+Write for a developer trying to get a result quickly. Start with a small working example and expected output. Keep the README an entry point; move detailed contracts, failure cases and evidence to focused guides and references. Explain intent with plain sentences and no promotional claims. One paragraph or list item is one line; break lines only for real structure, tables and code. Preserve old links and anchors where possible.
+
+Changelog entries are for a user deciding whether to upgrade. Use Added, Changed, Deprecated, Removed, Fixed, Security or Documentation; say what changed, what the user needs to do, and link detailed evidence. Keep measurements in the benchmark, not the headline. For new or amended design decisions record decision, reasoning, alternatives and trade-off.
+
+## Branches and versions
+
+Use Conventional Commits with one logical change and tests/docs together. `main` is curated; use the authorized development branch, never force-push, merge, create a PR, tag, publish or deploy without explicit authorization. The maintainer authorizes meaningful 0.x increments on the evolution branch; docs-only work does not require an increment. Keep `pyproject.toml` and `blindsight/__init__.py` versions synchronized. Keep private planning files, generated output and secrets out of commits.
+
+## Graphify
+
+If available and `graphify-out/graph.json` is present, use `graphify query`, `graphify path` or `graphify explain` for code questions. Use its wiki index for broad navigation when present; read `GRAPH_REPORT.md` when scoped queries are insufficient. Run `graphify update .` after code changes if installed. For `/graphify`, follow [the project skill](.claude/skills/graphify/SKILL.md) before other graph work. Never fabricate graph updates when the tool is missing.

@@ -1,0 +1,43 @@
+# Benchmarks and evidence
+
+## Question-answering workflow
+
+`benchmark/run_benchmark.py` compares how well a text model answers questions from the descriptor alone versus from the real image. It generates descriptors and ready-to-paste evaluation packets for a folder of images — no model API key required.
+
+```bash
+python benchmark/run_benchmark.py --images ./images --out benchmark/out \
+    --questions questions.json
+```
+
+`questions.json` maps each image filename to its ground-truth questions:
+
+```json
+{
+  "receipt.jpg": ["What is the total?", "What store is this?"],
+  "chart.png":   ["How many bars are shown?"]
+}
+```
+
+For each image you get a `*.descriptor.txt` and a `*.packet.txt`. Feed the packets to your text model, feed the real images to a multimodal model as the control, and score both against your ground truth. `benchmark/make_test_sheet.py` turns the ground truth into a gradeable `scorecard.csv`, `benchmark/score.py` tallies it, and `benchmark/token_savings.py` reports the cost side with no API key. See [`benchmark/README.md`](../../benchmark/README.md) for the full loop.
+
+## What the scores cover
+
+The [synthetic decoder evaluation](../../benchmark/codes/README.md) compares exact payloads and symbologies with v0.3.0. The [product-photo follow-up](../../benchmark/photos/README.md) compares 169 actual photographed labels and documents two confirmed wrong reads. Both use local extraction only; neither measures a language model's answers.
+
+The [0.6.1 regression check](../../benchmark/holdout/RESULTS.md) removed those two wrong outputs in the exposed set. Results on 231 fresh cases were unchanged. ZXing reported UPC-A targets as zero-prefixed EAN-13 when it read them, and one photographed package still produced a suspected wrong extra.
+
+The [local performance profile](../../benchmark/performance/README.md) separates startup, extraction and rendering; it records output bytes and per-module timings on selected images. A faster grayscale check preserves identical output in paired tests. The [OCR skew study](../../benchmark/ocr_skew/README.md) measures a separate reduction in point storage and fitting time on dense masks. Whole-request results vary by image.
+
+The [historical scorecard](../../benchmark/scorecard.csv) records a single graded pass on 11 selected images. On 27 factual questions it awarded 25 points to descriptor answers and 25.5 to image answers. The sample is too small to establish equivalence. The historical token estimate depends on the example mix, tokenizer and image pricing assumptions. See the [dated audit](https://github.com/sathvikc/blindsight/blob/abcc147d6a7e43ae78adc7976231c76423435992/docs/research/audit.md) for the recount.
+
+## More extraction evidence
+
+| Area | Result and method |
+|---|---|
+| Geometry | [Diagram paths](../../benchmark/diagrams/README.md), [containment](../../benchmark/containment/README.md), [scoped diagrams](../../benchmark/scoped_diagrams/README.md), [rejected topology experiment](../../benchmark/diagram_topology/README.md) |
+| Documents | [Ruled tables and OCR](../../benchmark/documents/README.md), [real documents](../../benchmark/real_documents/README.md), [numeric evidence](../../benchmark/numeric_evidence/README.md), [word locations](../../benchmark/ocr_locations/README.md) |
+| Images and layouts | [Ordinary photos](../../benchmark/natural_photos/README.md), [charts](../../benchmark/charts/README.md), [UI occupancy](../../benchmark/ui-occupancy/README.md), [tiny colors](../../benchmark/tiny_colors/README.md) |
+| Codes | [Extended retail evaluation](../../benchmark/extended_retail/README.md), [representation](../../benchmark/retail_keys/README.md), [photo holdout](../../benchmark/holdout/README.md) |
+| Presentation | [Output budgets and crops](../../benchmark/evidence/README.md), [performance](../../benchmark/performance/README.md) |
+
+Each report states its input set, baseline and failures. Synthetic success does not establish public-image accuracy, and shared-machine timings are not general speed claims.

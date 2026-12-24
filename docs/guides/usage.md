@@ -1,0 +1,53 @@
+# Python and command line
+
+## Usage
+
+### Command line
+
+```bash
+# Full descriptor to stdout
+python blindsight.py photo.jpg
+
+# JSON instead of text
+python blindsight.py photo.jpg --format json
+
+# Only specific modules
+python blindsight.py photo.jpg --modules ocr,colors,codes
+
+# Write to a file
+python blindsight.py photo.jpg --output descriptor.txt
+```
+
+If installed (`pipx install .` or `pip install -e .`) the `blindsight` command and `python -m blindsight` work the same way — the `pipx` install works from any directory with no venv activation needed.
+
+### Library
+
+```python
+from blindsight import extract
+
+descriptor = extract("photo.jpg")
+print(descriptor.to_text())      # LLM-friendly text block
+data = descriptor.to_json()      # structured dict
+
+ocr = descriptor.get("ocr")
+if ocr is not None and ocr.available:
+    print(ocr.data["text"])
+```
+
+The committed [full QR-code descriptor](../../examples/results/qr_code.descriptor.txt) shows all default sections on the original example. It is a historical snapshot; output can differ by environment.
+
+## Output budgets and crop coordinates
+
+Full text remains the default. To bound the text passed to a model, use `descriptor.to_text(max_chars=1200)`, `blindsight image.png --max-chars 1200`, or the MCP `describe_image` / `inspect_region` argument `max_chars: 1200`.
+
+The budget counts Python string characters (not tokens or UTF-8 bytes, and excludes the CLI's final newline). Extraction still runs all selected modules. Whole sections are preferred in the order codes, OCR, tables, then the remaining selected modules. No individual result is shortened.
+
+Each omitted module is named together with its availability; omission is not a negative finding. Request a specific module or full output when more evidence is needed. If even the header and omission notice cannot fit, the request fails explicitly.
+
+JSON is always full for the selected modules; a text budget with JSON is rejected.
+
+For MCP `inspect_region`, coordinates are fractions of **encoded** source pixels (EXIF orientation is not applied). Crop boundaries are rounded to integer source pixels. Text includes original size and actual crop bounds; `format: "json"` returns the same information in `region`, alongside the crop-local module output.
+
+For a normalized crop coordinate `(u, v)`, map back using `x=(left + u*(right-left))/original_width` and `y=(top + v*(bottom-top))/original_height`. Right and bottom are exclusive. Reported normalized geometry is approximate and some modules round their positions.
+
+For source EXIF, inspect the original rather than the crop. The crop is converted to RGB, not reoriented; transparency-aware analysis is not provided. [Evaluation and limitations](../../benchmark/evidence/README.md).

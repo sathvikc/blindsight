@@ -1,0 +1,27 @@
+# Design principles
+
+## Design notes
+
+- **Graceful degradation.** A missing dependency or a failing module never aborts extraction; it is reported as `unavailable` with a reason.
+- **Few system dependencies.** QR decoding uses OpenCV's built-in detector rather than zbar. Dominant colours use Pillow's quantiser rather than an extra library. Tesseract is the optional system binary for OCR; ZXing-C++ is an explicitly selected optional Python extra.
+- **Named colours.** Every colour ships with both a hex code and a human-readable name, so callers can choose a name or exact value.
+- **Adaptive thresholds.** Edge detection derives its thresholds from each image's own intensity, so it adapts to dark and bright images alike.
+- **Recovery passes, gated by evidence.** Hard text images get targeted extra OCR passes — binarised for small/faint text, inverted for light-on-dark (slides, terminals), deskewed for tilted scans. A pass only wins by scoring strictly higher on total word confidence, and a pass that starts from *zero* first-pass words must clear a stronger bar (several words at solid confidence), reducing (not eliminating) false text on empty or noisy images. When overlapping numeric words disagree between passes, the descriptor marks the reading uncertain; verify the digits on the image. Each Tesseract call has a 10-second timeout, not a whole-request deadline.
+- **Ruled tables, reconstructed — aligned columns, left alone.** Tables carry the densest facts an image can hold, and flat OCR destroys exactly the row/column associations they depend on. The `tables` module finds ruling lines morphologically, rebuilds the cell grid, removes verified horizontal and vertical rule masks together, and buckets one block-OCR pass's words into cells — but only when the grid is *drawn*: at least three lines each way, spanning, actually crossing, with text-sized cells. Whitespace-only column alignment is deliberately not inferred; inventing an invisible grid is the kind of unmeasured structure this project refuses to emit.
+- **Symbolic geometry, not ASCII art.** The obvious way to give a text model "sight" is to rasterise the image into a character grid — and it fails twice: token count scales with pixel count, and BPE tokenisation destroys the 2D alignment the picture depends on. The `regions` module takes the opposite route: segment the image classically and ship a handful of *measured facts* (region colours, positions, full-width bands, repeated row stacks, elements sharing a baseline with their heights). On a bar chart it emits `baseline: 4 elements aligned at y=86% — left→right: blue h=29%, orange h=48%, green h=39%, red h=66%`, which supplies measured heights without a chart-specific parser. The caller must check that the detected regions correspond to the actual bars; a label-to-value pairing is not guaranteed. The module supplies the measured regions; interpreting a blue band as sky requires other evidence.
+
+## What it deliberately won't do
+
+- Interpret scene meaning, mood, or narrative ("a man running from a dog").
+- Identify specific people, brands (beyond OCR), or landmarks.
+- Reliably read handwriting or heavily stylised fonts.
+- Detect non-frontal faces consistently (Haar cascades miss many profiles).
+
+These are the signals that the descriptor is *insufficient* and the real image should be sent instead.
+
+## Documentation organization
+
+- Decision: lead with one runnable example and a short installation path. Split the old README into installation, usage, MCP, geometry, reading, module, plugin, benchmark and design references. Keep existing entry anchors.
+- Reasoning: developers need a quick way to try the tool before deciding which detailed contracts apply. Lume.js at [d1cb63c7](https://github.com/sathvikc/lume-js/tree/d1cb63c7f87ffd583a1b8b721a8ca17cc2271cfd) demonstrates this organization, along with one canonical AGENTS file and user-facing writing rules.
+- Alternatives: keep a full manual in the README, or remove detailed evidence. The first hides onboarding; the second loses essential caveats and reproducibility.
+- Trade-off: more files and links to maintain, but a smaller first page. Preserve benchmark results and licensing as-is; the new images are exact synthetic outputs of an existing demo, not performance evidence beyond its stated case. No code, version or dependency change.
