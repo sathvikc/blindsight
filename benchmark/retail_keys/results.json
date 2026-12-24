@@ -1,0 +1,1483 @@
+{
+  "versions": {
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "opencv-python": "4.14.0.94",
+    "zxing-cpp": "3.2.2"
+  },
+  "results": [
+    {
+      "file": "UPC-A-0.png",
+      "group": "UPC-A",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 126.526
+    },
+    {
+      "file": "UPC-A-0.png",
+      "group": "UPC-A",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0336594395902"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 1,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 3.906
+    },
+    {
+      "file": "UPC-A-1.png",
+      "group": "UPC-A",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 40.821
+    },
+    {
+      "file": "UPC-A-1.png",
+      "group": "UPC-A",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0602080814968"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 1,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 4.213
+    },
+    {
+      "file": "UPC-A-2.png",
+      "group": "UPC-A",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 99.724
+    },
+    {
+      "file": "UPC-A-2.png",
+      "group": "UPC-A",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0778997083428"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 1,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 4.739
+    },
+    {
+      "file": "UPC-A-3.png",
+      "group": "UPC-A",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 43.528
+    },
+    {
+      "file": "UPC-A-3.png",
+      "group": "UPC-A",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0566974801413"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 1,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 2.879
+    },
+    {
+      "file": "UPC-A-4.png",
+      "group": "UPC-A",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "unreadable"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 106.567
+    },
+    {
+      "file": "UPC-A-4.png",
+      "group": "UPC-A",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0985326714889"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 1,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 3.439
+    },
+    {
+      "file": "EAN-13-0.png",
+      "group": "EAN-13",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 108.082
+    },
+    {
+      "file": "EAN-13-0.png",
+      "group": "EAN-13",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "7562370098085"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 2.508
+    },
+    {
+      "file": "EAN-13-1.png",
+      "group": "EAN-13",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 53.418
+    },
+    {
+      "file": "EAN-13-1.png",
+      "group": "EAN-13",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "7734490070641"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 3.78
+    },
+    {
+      "file": "EAN-13-2.png",
+      "group": "EAN-13",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 114.023
+    },
+    {
+      "file": "EAN-13-2.png",
+      "group": "EAN-13",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "7344000603971"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 5.878
+    },
+    {
+      "file": "EAN-13-3.png",
+      "group": "EAN-13",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 51.614
+    },
+    {
+      "file": "EAN-13-3.png",
+      "group": "EAN-13",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "7560781729123"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 3.685
+    },
+    {
+      "file": "EAN-13-4.png",
+      "group": "EAN-13",
+      "backend": "opencv",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "7524793959299"
+          }
+        ],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 63.104
+    },
+    {
+      "file": "EAN-13-4.png",
+      "group": "EAN-13",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "7524793959299"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 5.413
+    },
+    {
+      "file": "EAN-13-zero-0.png",
+      "group": "EAN-13-zero",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 155.879
+    },
+    {
+      "file": "EAN-13-zero-0.png",
+      "group": "EAN-13-zero",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0128686562398"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 5.022
+    },
+    {
+      "file": "EAN-13-zero-1.png",
+      "group": "EAN-13-zero",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 67.662
+    },
+    {
+      "file": "EAN-13-zero-1.png",
+      "group": "EAN-13-zero",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0042839117610"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 5.836
+    },
+    {
+      "file": "EAN-13-zero-2.png",
+      "group": "EAN-13-zero",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 118.681
+    },
+    {
+      "file": "EAN-13-zero-2.png",
+      "group": "EAN-13-zero",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0230154832077"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 7.08
+    },
+    {
+      "file": "EAN-13-zero-3.png",
+      "group": "EAN-13-zero",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 62.827
+    },
+    {
+      "file": "EAN-13-zero-3.png",
+      "group": "EAN-13-zero",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0538766210857"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 4.394
+    },
+    {
+      "file": "EAN-13-zero-4.png",
+      "group": "EAN-13-zero",
+      "backend": "opencv",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-A",
+            "value": "184298714808"
+          }
+        ],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "decoded"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 1,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 125.342
+    },
+    {
+      "file": "EAN-13-zero-4.png",
+      "group": "EAN-13-zero",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0184298714808"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 5.362
+    },
+    {
+      "file": "EAN-8-0.png",
+      "group": "EAN-8",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 61.58
+    },
+    {
+      "file": "EAN-8-0.png",
+      "group": "EAN-8",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 1.758
+    },
+    {
+      "file": "EAN-8-1.png",
+      "group": "EAN-8",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 66.63
+    },
+    {
+      "file": "EAN-8-1.png",
+      "group": "EAN-8",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 1.861
+    },
+    {
+      "file": "EAN-8-2.png",
+      "group": "EAN-8",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 53.78
+    },
+    {
+      "file": "EAN-8-2.png",
+      "group": "EAN-8",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 3.985
+    },
+    {
+      "file": "EAN-8-3.png",
+      "group": "EAN-8",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 44.564
+    },
+    {
+      "file": "EAN-8-3.png",
+      "group": "EAN-8",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 2.216
+    },
+    {
+      "file": "EAN-8-4.png",
+      "group": "EAN-8",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "unreadable"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 140.85
+    },
+    {
+      "file": "EAN-8-4.png",
+      "group": "EAN-8",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 1,
+      "key_extra": 0,
+      "median_ms": 2.206
+    },
+    {
+      "file": "upce-0.png",
+      "group": "UPC-E",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 35.786
+    },
+    {
+      "file": "upce-0.png",
+      "group": "UPC-E",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 2.466
+    },
+    {
+      "file": "upce-1.png",
+      "group": "UPC-E",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 102.664
+    },
+    {
+      "file": "upce-1.png",
+      "group": "UPC-E",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 4.769
+    },
+    {
+      "file": "upce-2.png",
+      "group": "UPC-E",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 41.238
+    },
+    {
+      "file": "upce-2.png",
+      "group": "UPC-E",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 3.945
+    },
+    {
+      "file": "upce-3.png",
+      "group": "UPC-E",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 59.42
+    },
+    {
+      "file": "upce-3.png",
+      "group": "UPC-E",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 2.471
+    },
+    {
+      "file": "multiple-0.png",
+      "group": "multiple",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 2,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 2,
+      "key_extra": 0,
+      "median_ms": 51.553
+    },
+    {
+      "file": "multiple-0.png",
+      "group": "multiple",
+      "backend": "zxing",
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0826458561616"
+          },
+          {
+            "type": "EAN-13",
+            "value": "7531317618129"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 2,
+      "strict_extra": 1,
+      "key_hits": 2,
+      "key_expected": 2,
+      "key_extra": 0,
+      "median_ms": 11.699
+    },
+    {
+      "file": "multiple-1.png",
+      "group": "multiple",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 2,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 2,
+      "key_extra": 0,
+      "median_ms": 84.188
+    },
+    {
+      "file": "multiple-1.png",
+      "group": "multiple",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "7851802169920"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 2,
+      "strict_extra": 0,
+      "key_hits": 1,
+      "key_expected": 2,
+      "key_extra": 0,
+      "median_ms": 10.899
+    },
+    {
+      "file": "multiple-2.png",
+      "group": "multiple",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 2,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 2,
+      "key_extra": 0,
+      "median_ms": 78.539
+    },
+    {
+      "file": "multiple-2.png",
+      "group": "multiple",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0030023189017"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 2,
+      "strict_extra": 1,
+      "key_hits": 1,
+      "key_expected": 2,
+      "key_extra": 0,
+      "median_ms": 10.162
+    },
+    {
+      "file": "invalid-UPC-A.png",
+      "group": "invalid_checksum",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 76.744
+    },
+    {
+      "file": "invalid-UPC-A.png",
+      "group": "invalid_checksum",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "unreadable"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 6.68
+    },
+    {
+      "file": "invalid-EAN-13.png",
+      "group": "invalid_checksum",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 105.363
+    },
+    {
+      "file": "invalid-EAN-13.png",
+      "group": "invalid_checksum",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "unreadable"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 6.949
+    },
+    {
+      "file": "invalid-EAN-8.png",
+      "group": "invalid_checksum",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 57.295
+    },
+    {
+      "file": "invalid-EAN-8.png",
+      "group": "invalid_checksum",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 1.773
+    },
+    {
+      "file": "numeric-QR.png",
+      "group": "nonretail",
+      "backend": "opencv",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "QR",
+            "value": "592959608821"
+          }
+        ],
+        "backend": "opencv",
+        "status": {
+          "qr": "decoded",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 17.586
+    },
+    {
+      "file": "numeric-QR.png",
+      "group": "nonretail",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "QR",
+            "value": "592959608821"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 0.812
+    },
+    {
+      "file": "numeric-Code 128.png",
+      "group": "nonretail",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 74.187
+    },
+    {
+      "file": "numeric-Code 128.png",
+      "group": "nonretail",
+      "backend": "zxing",
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "Code 128",
+            "value": "023128597924"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "strict_hits": 1,
+      "strict_expected": 1,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 4.6
+    },
+    {
+      "file": "blank.png",
+      "group": "negative",
+      "backend": "opencv",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "opencv",
+        "status": {
+          "qr": "no_detection",
+          "linear": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 32.119
+    },
+    {
+      "file": "blank.png",
+      "group": "negative",
+      "backend": "zxing",
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "strict_hits": 0,
+      "strict_expected": 0,
+      "strict_extra": 0,
+      "key_hits": 0,
+      "key_expected": 0,
+      "key_extra": 0,
+      "median_ms": 3.948
+    }
+  ],
+  "direct_cases": 20
+}

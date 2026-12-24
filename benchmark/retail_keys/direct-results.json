@@ -1,0 +1,254 @@
+[
+  {
+    "file": "UPC-A-0.png",
+    "filter": "UPC-A",
+    "expected": [
+      {
+        "type": "UPC-A",
+        "value": "336594395902"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "UPC-A",
+        "value": "0336594395902",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "UPC-A-1.png",
+    "filter": "UPC-A",
+    "expected": [
+      {
+        "type": "UPC-A",
+        "value": "602080814968"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "UPC-A",
+        "value": "0602080814968",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "UPC-A-2.png",
+    "filter": "UPC-A",
+    "expected": [
+      {
+        "type": "UPC-A",
+        "value": "778997083428"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "UPC-A",
+        "value": "0778997083428",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "UPC-A-3.png",
+    "filter": "UPC-A",
+    "expected": [
+      {
+        "type": "UPC-A",
+        "value": "566974801413"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "UPC-A",
+        "value": "0566974801413",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "UPC-A-4.png",
+    "filter": "UPC-A",
+    "expected": [
+      {
+        "type": "UPC-A",
+        "value": "985326714889"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "UPC-A",
+        "value": "0985326714889",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "EAN-8-0.png",
+    "filter": "EAN-8",
+    "expected": [
+      {
+        "type": "EAN-8",
+        "value": "32008678"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "EAN-8",
+        "value": "32008678",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "EAN-8-1.png",
+    "filter": "EAN-8",
+    "expected": [
+      {
+        "type": "EAN-8",
+        "value": "34010778"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "EAN-8",
+        "value": "34010778",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "EAN-8-2.png",
+    "filter": "EAN-8",
+    "expected": [
+      {
+        "type": "EAN-8",
+        "value": "30638488"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "EAN-8",
+        "value": "30638488",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "EAN-8-3.png",
+    "filter": "EAN-8",
+    "expected": [
+      {
+        "type": "EAN-8",
+        "value": "33607054"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "EAN-8",
+        "value": "33607054",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "EAN-8-4.png",
+    "filter": "EAN-8",
+    "expected": [
+      {
+        "type": "EAN-8",
+        "value": "39864307"
+      }
+    ],
+    "equivalent_full": null,
+    "reads": [
+      {
+        "type": "EAN-8",
+        "value": "39864307",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "upce-0.png",
+    "filter": "UPC-E",
+    "expected": [
+      {
+        "type": "UPC-E",
+        "value": "06482909"
+      }
+    ],
+    "equivalent_full": "064000008299",
+    "reads": [
+      {
+        "type": "UPC-E",
+        "value": "0064000008299",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "upce-1.png",
+    "filter": "UPC-E",
+    "expected": [
+      {
+        "type": "UPC-E",
+        "value": "05396235"
+      }
+    ],
+    "equivalent_full": "053900000625",
+    "reads": [
+      {
+        "type": "UPC-E",
+        "value": "0053900000625",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "upce-2.png",
+    "filter": "UPC-E",
+    "expected": [
+      {
+        "type": "UPC-E",
+        "value": "04721846"
+      }
+    ],
+    "equivalent_full": "047210000086",
+    "reads": [
+      {
+        "type": "UPC-E",
+        "value": "0047210000086",
+        "valid": true
+      }
+    ]
+  },
+  {
+    "file": "upce-3.png",
+    "filter": "UPC-E",
+    "expected": [
+      {
+        "type": "UPC-E",
+        "value": "03867150"
+      }
+    ],
+    "equivalent_full": "038671000050",
+    "reads": [
+      {
+        "type": "UPC-E",
+        "value": "0038671000050",
+        "valid": true
+      }
+    ]
+  }
+]
