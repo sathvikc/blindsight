@@ -66,7 +66,7 @@ def run(folder, checkout, refs):
         assert hashlib.sha256(pixels.astype(np.uint8).tobytes()).hexdigest()==entry["sample_sha256"]
         t=time.perf_counter()
         d=extract(str(file),modules=["stats","colors","regions","structure","shapes"])
-        payload=d.to_dict()
+        payload=d.to_json()
         elapsed=(time.perf_counter()-t)*1000
         mods=payload["modules"]
         st=mods["stats"]["data"]
