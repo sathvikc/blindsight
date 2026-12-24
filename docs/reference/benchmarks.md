@@ -34,6 +34,7 @@ The [historical scorecard](../../benchmark/scorecard.csv) records a single grade
 
 | Area | Result and method |
 |---|---|
+| Pairwise image comparison | [Whole-query image location](../../benchmark/image_relation/README.md), 48/54 controlled confirmation transforms and 17/17 negative abstentions; charts alone 9/14 |
 | Geometry | [Diagram paths](../../benchmark/diagrams/README.md), [containment](../../benchmark/containment/README.md), [scoped diagrams](../../benchmark/scoped_diagrams/README.md), [rejected topology experiment](../../benchmark/diagram_topology/README.md) |
 | Documents | [Ruled tables and OCR](../../benchmark/documents/README.md), [real documents](../../benchmark/real_documents/README.md), [numeric evidence](../../benchmark/numeric_evidence/README.md), [word locations](../../benchmark/ocr_locations/README.md) |
 | Images and layouts | [Ordinary photos](../../benchmark/natural_photos/README.md), [charts](../../benchmark/charts/README.md), [UI occupancy](../../benchmark/ui-occupancy/README.md), [tiny colors](../../benchmark/tiny_colors/README.md) |

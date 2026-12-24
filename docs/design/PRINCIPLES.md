@@ -25,3 +25,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - Reasoning: developers need a quick way to try the tool before deciding which detailed contracts apply. Lume.js at [d1cb63c7](https://github.com/sathvikc/lume-js/tree/d1cb63c7f87ffd583a1b8b721a8ca17cc2271cfd) demonstrates this organization, along with one canonical AGENTS file and user-facing writing rules.
 - Alternatives: keep a full manual in the README, or remove detailed evidence. The first hides onboarding; the second loses essential caveats and reproducibility.
 - Trade-off: more files and links to maintain, but a smaller first page. Preserve benchmark results and licensing as-is; the new images are exact synthetic outputs of an existing demo, not performance evidence beyond its stated case. No code, version or dependency change.
+
+## Pairwise crop location (0.11.0)
+
+- **Decision:** keep two-image location separate from single-image extraction. Use the existing classical OpenCV SIFT features, constrained similarity fit, spread checks, local appearance agreement and bounded competitor check. Emit measured coordinates and correspondence witnesses only on adequate evidence.
+- **Reason:** a transformed snippet can be mapped to a known image without a vision-model call. A global hash has no spatial map; matching a handful of local features without pixel checks can vouch for an unrelated layout or logo.
+- **Alternatives:** whole-image perceptual hashes, arbitrary homographies, exhaustive template search and learned retrieval. The first cannot localize a crop. Unrestricted transforms can fit coincidences; exhaustive search is expensive and still not proof of uniqueness; learned retrieval is outside this feature.
+- **Trade-off:** narrow transformation model, bounded search and conservative abstention favor precision over recall. Actual charts were only 9/14 on confirmation. No extra dependency or changes to default extraction. See [frozen evidence](../../benchmark/image_relation/README.md).

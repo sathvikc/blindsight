@@ -9,6 +9,7 @@ import sys
 from . import __version__
 from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .extractor import SelectionError, extract
+from .image_relation import locate_image, render_location
 from .modules import REGISTRY, codes
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
@@ -20,6 +21,8 @@ def _build_parser() -> argparse.ArgumentParser:
         description="Turn an image into a structured text descriptor for LLMs.",
     )
     parser.add_argument("image", help="path to the input image")
+    parser.add_argument("--locate-in", metavar="REFERENCE",
+                        help="opt-in: locate a whole input query in a reference image")
     parser.add_argument("-o", "--output",
                         help="write the descriptor to this file instead of stdout")
     parser.add_argument("-f", "--format", choices=("text", "json"), default="text",
@@ -42,6 +45,27 @@ def _build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
+
+    if args.locate_in is not None:
+        if (args.modules is not None or args.max_chars is not None
+                or args.codes_backend != "opencv" or args.enable_plugins
+                or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT):
+            print("error: --locate-in does not accept extraction options", file=sys.stderr)
+            return 2
+        try:
+            result = locate_image(args.image, args.locate_in)
+            rendered = (json.dumps(result, indent=2) if args.format == "json"
+                        else render_location(result))
+        except Exception as exc:
+            print(f"error: could not locate image: {exc}", file=sys.stderr)
+            return 1
+        if args.output:
+            with open(args.output, "w", encoding="utf-8") as fh:
+                fh.write(rendered + "\n")
+            print(f"wrote {args.format} location to {args.output}", file=sys.stderr)
+        else:
+            print(rendered)
+        return 0
 
     if args.max_chars is not None and (args.max_chars < 1 or args.format != "text"):
         print("error: --max-chars requires positive text budget", file=sys.stderr)

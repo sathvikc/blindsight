@@ -1,0 +1,5584 @@
+[
+  {
+    "id": "produce-crop",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "crop",
+    "expect": "map",
+    "reference": "produce.png",
+    "query": "produce-crop.png",
+    "query_sha256": "61c1cc9580b75c4516d6baba94a5af33477cae14a0b27a047c24d9903c051190",
+    "reference_sha256": "910bf8fe2e919735b82c0f37c8ca457b20d173f6a660b10e1394627a0f99d4e6",
+    "size": [
+      683,
+      546
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        1.2,
+        -0.0,
+        202.90400000000005
+      ],
+      [
+        0.0,
+        1.2,
+        140.7
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 32,
+    "baseline_ms": 30.609,
+    "verdict": "correct",
+    "corner_error_px": 0.07125,
+    "elapsed_ms": 734.188,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        683,
+        546
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        683,
+        546
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.6403367822,
+          1.09834e-05,
+          0.1583938175
+        ],
+        [
+          -1.71741e-05,
+          0.6398680144,
+          0.1372669638
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.15839382,
+          0.13726696
+        ],
+        [
+          0.7987306,
+          0.13724979
+        ],
+        [
+          0.79874158,
+          0.7771178
+        ],
+        [
+          0.1584048,
+          0.77713498
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 630,
+        "distinct_matches": 638,
+        "median_residual_reference_working_px": 0.10904,
+        "max_residual_reference_working_px": 1.74125,
+        "query_inlier_hull_fraction": 0.75858,
+        "query_occupied_grid_cells": 14,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 0.52648,
+          "max_grid_mean_rgb_error": 0.9043,
+          "edge_mean_rgb_error": 1.01664,
+          "edge_pixel_count": 109385
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.24654718,
+              0.04009251
+            ],
+            "reference": [
+              0.31624438,
+              0.16289304
+            ]
+          },
+          {
+            "query": [
+              0.28558305,
+              0.11565521
+            ],
+            "reference": [
+              0.34123683,
+              0.21137013
+            ]
+          },
+          {
+            "query": [
+              0.73961911,
+              0.10459259
+            ],
+            "reference": [
+              0.63197235,
+              0.20416439
+            ]
+          },
+          {
+            "query": [
+              0.80235279,
+              0.23882509
+            ],
+            "reference": [
+              0.67217524,
+              0.29009612
+            ]
+          },
+          {
+            "query": [
+              0.18595911,
+              0.31943467
+            ],
+            "reference": [
+              0.27750165,
+              0.3416597
+            ]
+          },
+          {
+            "query": [
+              0.44042522,
+              0.38144782
+            ],
+            "reference": [
+              0.44037633,
+              0.38132299
+            ]
+          },
+          {
+            "query": [
+              0.70825691,
+              0.31034066
+            ],
+            "reference": [
+              0.61232493,
+              0.33556414
+            ]
+          },
+          {
+            "query": [
+              0.87200642,
+              0.28107824
+            ],
+            "reference": [
+              0.71674108,
+              0.31714207
+            ]
+          },
+          {
+            "query": [
+              0.04187791,
+              0.67760073
+            ],
+            "reference": [
+              0.18502159,
+              0.57081922
+            ]
+          },
+          {
+            "query": [
+              0.36160193,
+              0.62403831
+            ],
+            "reference": [
+              0.39007645,
+              0.53672263
+            ]
+          },
+          {
+            "query": [
+              0.53346536,
+              0.62988684
+            ],
+            "reference": [
+              0.50005015,
+              0.54048653
+            ]
+          },
+          {
+            "query": [
+              0.30222583,
+              0.85372293
+            ],
+            "reference": [
+              0.35198789,
+              0.68349457
+            ]
+          },
+          {
+            "query": [
+              0.67119584,
+              0.983565
+            ],
+            "reference": [
+              0.58776779,
+              0.76640059
+            ]
+          },
+          {
+            "query": [
+              0.77237703,
+              0.84626351
+            ],
+            "reference": [
+              0.65290848,
+              0.6787405
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "produce-rotate",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "rotate",
+    "expect": "map",
+    "reference": "produce.png",
+    "query": "produce-rotate.jpg",
+    "query_sha256": "d2bdb028cdc42c9eb8fffa0a5bce6ea8b87bcc26edc56c4876b9d71c5321781e",
+    "reference_sha256": "910bf8fe2e919735b82c0f37c8ca457b20d173f6a660b10e1394627a0f99d4e6",
+    "size": [
+      454,
+      363
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        1.4822723717427049,
+        -0.453176142320242,
+        359.4213384354035
+      ],
+      [
+        0.453176142320242,
+        1.4822723717427049,
+        107.30887140406708
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 38,
+    "baseline_ms": 1.816,
+    "verdict": "correct",
+    "corner_error_px": 0.27274,
+    "elapsed_ms": 381.184,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        454,
+        363
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        454,
+        363
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.5256984973,
+          -0.1285242261,
+          0.2808100614
+        ],
+        [
+          0.2009297474,
+          0.5254090158,
+          0.1041164643
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.28081006,
+          0.10411646
+        ],
+        [
+          0.80650856,
+          0.30504621
+        ],
+        [
+          0.67798433,
+          0.83045523
+        ],
+        [
+          0.15228584,
+          0.62952548
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 175,
+        "distinct_matches": 186,
+        "median_residual_reference_working_px": 0.20944,
+        "max_residual_reference_working_px": 2.66294,
+        "query_inlier_hull_fraction": 0.77529,
+        "query_occupied_grid_cells": 13,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 2.49342,
+          "max_grid_mean_rgb_error": 4.2404,
+          "edge_mean_rgb_error": 4.06674,
+          "edge_pixel_count": 48404
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.08680246,
+              0.07881565
+            ],
+            "reference": [
+              0.31624438,
+              0.16289304
+            ]
+          },
+          {
+            "query": [
+              0.29288594,
+              0.06348569
+            ],
+            "reference": [
+              0.4266625,
+              0.19632055
+            ]
+          },
+          {
+            "query": [
+              0.58469663,
+              0.24744714
+            ],
+            "reference": [
+              0.55573939,
+              0.35198574
+            ]
+          },
+          {
+            "query": [
+              0.75543455,
+              0.02583861
+            ],
+            "reference": [
+              0.67463654,
+              0.26966724
+            ]
+          },
+          {
+            "query": [
+              0.06602898,
+              0.47982826
+            ],
+            "reference": [
+              0.25385869,
+              0.36961206
+            ]
+          },
+          {
+            "query": [
+              0.25441703,
+              0.43921331
+            ],
+            "reference": [
+              0.35823758,
+              0.38590841
+            ]
+          },
+          {
+            "query": [
+              0.55515494,
+              0.26441399
+            ],
+            "reference": [
+              0.53859884,
+              0.35413316
+            ]
+          },
+          {
+            "query": [
+              0.94235337,
+              0.25424747
+            ],
+            "reference": [
+              0.74287043,
+              0.42823423
+            ]
+          },
+          {
+            "query": [
+              0.37372226,
+              0.67984059
+            ],
+            "reference": [
+              0.39007645,
+              0.53672263
+            ]
+          },
+          {
+            "query": [
+              0.63348442,
+              0.59946574
+            ],
+            "reference": [
+              0.53671356,
+              0.54642811
+            ]
+          },
+          {
+            "query": [
+              0.07805868,
+              0.88395493
+            ],
+            "reference": [
+              0.20824604,
+              0.58416564
+            ]
+          },
+          {
+            "query": [
+              0.3695309,
+              0.9407336
+            ],
+            "reference": [
+              0.35417514,
+              0.67292767
+            ]
+          },
+          {
+            "query": [
+              0.89553934,
+              0.75457453
+            ],
+            "reference": [
+              0.65290848,
+              0.6787405
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "produce-reencode",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "reencode",
+    "expect": "map",
+    "reference": "produce.png",
+    "query": "produce-reencode.jpg",
+    "query_sha256": "0dd80c22208a4bdc9d2fda618bcb9acb5b36670c3ab13f6f2ab50c698f38c33b",
+    "reference_sha256": "910bf8fe2e919735b82c0f37c8ca457b20d173f6a660b10e1394627a0f99d4e6",
+    "size": [
+      737,
+      590
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        1.65,
+        -0.0,
+        28.6640000000001
+      ],
+      [
+        0.0,
+        1.65,
+        19.91700000000003
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 6,
+    "baseline_ms": 9.374,
+    "verdict": "correct",
+    "corner_error_px": 0.25092,
+    "elapsed_ms": 586.688,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        737,
+        590
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        737,
+        590
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.9500822944,
+          -4.5343e-06,
+          0.0219850545
+        ],
+        [
+          7.0801e-06,
+          0.950726855,
+          0.0189823705
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.02198505,
+          0.01898237
+        ],
+        [
+          0.97206735,
+          0.01898945
+        ],
+        [
+          0.97206281,
+          0.96971631
+        ],
+        [
+          0.02198052,
+          0.96970923
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 514,
+        "distinct_matches": 528,
+        "median_residual_reference_working_px": 0.28806,
+        "max_residual_reference_working_px": 2.72266,
+        "query_inlier_hull_fraction": 0.88321,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 2.77387,
+          "max_grid_mean_rgb_error": 3.66997,
+          "edge_mean_rgb_error": 3.84043,
+          "edge_pixel_count": 142564
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.17473307,
+              0.21312923
+            ],
+            "reference": [
+              0.1880896,
+              0.22146713
+            ]
+          },
+          {
+            "query": [
+              0.45782123,
+              0.2268017
+            ],
+            "reference": [
+              0.45701492,
+              0.23453204
+            ]
+          },
+          {
+            "query": [
+              0.52381203,
+              0.22132157
+            ],
+            "reference": [
+              0.51963826,
+              0.22942883
+            ]
+          },
+          {
+            "query": [
+              0.92765313,
+              0.21637448
+            ],
+            "reference": [
+              0.90333974,
+              0.22473682
+            ]
+          },
+          {
+            "query": [
+              0.10343855,
+              0.30271477
+            ],
+            "reference": [
+              0.12049838,
+              0.30685822
+            ]
+          },
+          {
+            "query": [
+              0.25995811,
+              0.298945
+            ],
+            "reference": [
+              0.26891953,
+              0.30321671
+            ]
+          },
+          {
+            "query": [
+              0.63431507,
+              0.27814256
+            ],
+            "reference": [
+              0.62450653,
+              0.28322716
+            ]
+          },
+          {
+            "query": [
+              0.9638787,
+              0.47546904
+            ],
+            "reference": [
+              0.93763835,
+              0.4711071
+            ]
+          },
+          {
+            "query": [
+              0.02735906,
+              0.73620926
+            ],
+            "reference": [
+              0.04802298,
+              0.71907463
+            ]
+          },
+          {
+            "query": [
+              0.3214344,
+              0.69868609
+            ],
+            "reference": [
+              0.32754898,
+              0.68350919
+            ]
+          },
+          {
+            "query": [
+              0.54184279,
+              0.55477802
+            ],
+            "reference": [
+              0.53671356,
+              0.54642811
+            ]
+          },
+          {
+            "query": [
+              0.91180047,
+              0.53636138
+            ],
+            "reference": [
+              0.88819051,
+              0.52882916
+            ]
+          },
+          {
+            "query": [
+              0.14142062,
+              0.77335562
+            ],
+            "reference": [
+              0.15637369,
+              0.75414238
+            ]
+          },
+          {
+            "query": [
+              0.3585374,
+              0.82372204
+            ],
+            "reference": [
+              0.36277382,
+              0.8023641
+            ]
+          },
+          {
+            "query": [
+              0.58446222,
+              0.87840576
+            ],
+            "reference": [
+              0.57733398,
+              0.8541043
+            ]
+          },
+          {
+            "query": [
+              0.97600954,
+              0.87734303
+            ],
+            "reference": [
+              0.94922618,
+              0.85312227
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "produce-quarter",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "quarter",
+    "expect": "map",
+    "reference": "produce.png",
+    "query": "produce-quarter.png",
+    "query_sha256": "893320eb0838b78eb1df2e24ecb31749a8b3f599e73b8e7ee086af0eff229b27",
+    "reference_sha256": "910bf8fe2e919735b82c0f37c8ca457b20d173f6a660b10e1394627a0f99d4e6",
+    "size": [
+      566,
+      707
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        6.429395695523605e-17,
+        -1.05,
+        978.1279999999999
+      ],
+      [
+        1.05,
+        6.429395695523605e-17,
+        163.78499999999997
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 32,
+    "baseline_ms": 2.874,
+    "verdict": "correct",
+    "corner_error_px": 0.53108,
+    "elapsed_ms": 460.251,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        566,
+        707
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        566,
+        707
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          -5.9327e-06,
+          -0.579972833,
+          0.7653781684
+        ],
+        [
+          0.5803829977,
+          -9.2632e-06,
+          0.1599286086
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.76537817,
+          0.15992861
+        ],
+        [
+          0.76537224,
+          0.74031161
+        ],
+        [
+          0.1853994,
+          0.74030234
+        ],
+        [
+          0.18540534,
+          0.15991935
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 610,
+        "distinct_matches": 617,
+        "median_residual_reference_working_px": 0.0823,
+        "max_residual_reference_working_px": 2.92994,
+        "query_inlier_hull_fraction": 0.66179,
+        "query_occupied_grid_cells": 14,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 1.8243,
+          "max_grid_mean_rgb_error": 3.89192,
+          "edge_mean_rgb_error": 4.23372,
+          "edge_pixel_count": 123033
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.21251042,
+              0.24298046
+            ],
+            "reference": [
+              0.62450653,
+              0.28322716
+            ]
+          },
+          {
+            "query": [
+              0.40132535,
+              0.13889621
+            ],
+            "reference": [
+              0.68480443,
+              0.39284843
+            ]
+          },
+          {
+            "query": [
+              0.07101045,
+              0.32356128
+            ],
+            "reference": [
+              0.57764735,
+              0.20112019
+            ]
+          },
+          {
+            "query": [
+              0.31027254,
+              0.31120777
+            ],
+            "reference": [
+              0.58492971,
+              0.34000769
+            ]
+          },
+          {
+            "query": [
+              0.66605612,
+              0.39422197
+            ],
+            "reference": [
+              0.53671356,
+              0.54642811
+            ]
+          },
+          {
+            "query": [
+              0.78685078,
+              0.44084834
+            ],
+            "reference": [
+              0.50968074,
+              0.61656431
+            ]
+          },
+          {
+            "query": [
+              0.15486013,
+              0.59807435
+            ],
+            "reference": [
+              0.41849497,
+              0.24981472
+            ]
+          },
+          {
+            "query": [
+              0.2899209,
+              0.50669431
+            ],
+            "reference": [
+              0.47160604,
+              0.32817341
+            ]
+          },
+          {
+            "query": [
+              0.65036199,
+              0.65641467
+            ],
+            "reference": [
+              0.38462115,
+              0.53736248
+            ]
+          },
+          {
+            "query": [
+              0.85963629,
+              0.71187901
+            ],
+            "reference": [
+              0.35240107,
+              0.65889161
+            ]
+          },
+          {
+            "query": [
+              0.22660439,
+              0.90884784
+            ],
+            "reference": [
+              0.23827034,
+              0.29148766
+            ]
+          },
+          {
+            "query": [
+              0.30890434,
+              0.76494895
+            ],
+            "reference": [
+              0.32175278,
+              0.33918899
+            ]
+          },
+          {
+            "query": [
+              0.7311438,
+              0.96062749
+            ],
+            "reference": [
+              0.20824604,
+              0.58416564
+            ]
+          },
+          {
+            "query": [
+              0.85974051,
+              0.78033456
+            ],
+            "reference": [
+              0.31277374,
+              0.65870412
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pears-crop",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "crop",
+    "expect": "map",
+    "reference": "pears.png",
+    "query": "pears-crop.png",
+    "query_sha256": "40bb5e00becf4a894e675b8aca212060d92dd86515d34c32f9330318809113fe",
+    "reference_sha256": "71d305d9f73a9c0bb3a1b139d29ed2d746ae527671e6b4cbec86b2e75df44ee9",
+    "size": [
+      683,
+      546
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        1.2,
+        -0.0,
+        257.69599999999997
+      ],
+      [
+        0.0,
+        1.2,
+        199.10000000000002
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 32,
+    "baseline_ms": 5.95,
+    "verdict": "correct",
+    "corner_error_px": 0.07598,
+    "elapsed_ms": 364.841,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        683,
+        546
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        683,
+        546
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.6402876655,
+          8.55e-06,
+          0.2012182395
+        ],
+        [
+          -1.33691e-05,
+          0.6398189337,
+          0.1943255782
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.20121824,
+          0.19432558
+        ],
+        [
+          0.84150591,
+          0.19431221
+        ],
+        [
+          0.84151446,
+          0.83413114
+        ],
+        [
+          0.20122679,
+          0.83414451
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 435,
+        "distinct_matches": 443,
+        "median_residual_reference_working_px": 0.11852,
+        "max_residual_reference_working_px": 1.95257,
+        "query_inlier_hull_fraction": 0.81034,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 0.52897,
+          "max_grid_mean_rgb_error": 0.88408,
+          "edge_mean_rgb_error": 0.91477,
+          "edge_pixel_count": 77530
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.18050899,
+              0.18264635
+            ],
+            "reference": [
+              0.31681755,
+              0.31124674
+            ]
+          },
+          {
+            "query": [
+              0.44410529,
+              0.05190944
+            ],
+            "reference": [
+              0.48548101,
+              0.22759601
+            ]
+          },
+          {
+            "query": [
+              0.55317091,
+              0.12172517
+            ],
+            "reference": [
+              0.55545965,
+              0.27221346
+            ]
+          },
+          {
+            "query": [
+              0.84945344,
+              0.23203138
+            ],
+            "reference": [
+              0.74505819,
+              0.34272814
+            ]
+          },
+          {
+            "query": [
+              0.0458621,
+              0.29489147
+            ],
+            "reference": [
+              0.23072533,
+              0.38283176
+            ]
+          },
+          {
+            "query": [
+              0.31112539,
+              0.3827648
+            ],
+            "reference": [
+              0.40039724,
+              0.43908017
+            ]
+          },
+          {
+            "query": [
+              0.71702381,
+              0.41075009
+            ],
+            "reference": [
+              0.66044113,
+              0.45634047
+            ]
+          },
+          {
+            "query": [
+              0.91229704,
+              0.28776958
+            ],
+            "reference": [
+              0.78544683,
+              0.37847999
+            ]
+          },
+          {
+            "query": [
+              0.02272488,
+              0.73159852
+            ],
+            "reference": [
+              0.2157844,
+              0.66239115
+            ]
+          },
+          {
+            "query": [
+              0.45049115,
+              0.57404157
+            ],
+            "reference": [
+              0.48968099,
+              0.56154677
+            ]
+          },
+          {
+            "query": [
+              0.54041528,
+              0.63054844
+            ],
+            "reference": [
+              0.54726212,
+              0.59797179
+            ]
+          },
+          {
+            "query": [
+              0.9616231,
+              0.62129597
+            ],
+            "reference": [
+              0.81703664,
+              0.59193757
+            ]
+          },
+          {
+            "query": [
+              0.1895071,
+              0.82046268
+            ],
+            "reference": [
+              0.32254308,
+              0.71920013
+            ]
+          },
+          {
+            "query": [
+              0.32776201,
+              0.814801
+            ],
+            "reference": [
+              0.41107175,
+              0.71561286
+            ]
+          },
+          {
+            "query": [
+              0.55841216,
+              0.76736791
+            ],
+            "reference": [
+              0.5587822,
+              0.68527578
+            ]
+          },
+          {
+            "query": [
+              0.97062118,
+              0.86495144
+            ],
+            "reference": [
+              0.82259811,
+              0.74795036
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pears-rotate",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "rotate",
+    "expect": "map",
+    "reference": "pears.png",
+    "query": "pears-rotate.jpg",
+    "query_sha256": "53e3864db239af8628574668ff9807ff2f95c205e0bcf72ca2d796752352a240",
+    "reference_sha256": "71d305d9f73a9c0bb3a1b139d29ed2d746ae527671e6b4cbec86b2e75df44ee9",
+    "size": [
+      454,
+      363
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        1.4267825228512827,
+        0.6056332491583744,
+        231.27983733370098
+      ],
+      [
+        -0.6056332491583744,
+        1.4267825228512827,
+        399.5544088926533
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 30,
+    "baseline_ms": 2.262,
+    "verdict": "correct",
+    "corner_error_px": 0.27745,
+    "elapsed_ms": 323.242,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        454,
+        363
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        454,
+        363
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.5061488633,
+          0.171801311,
+          0.1800675859
+        ],
+        [
+          -0.268587449,
+          0.505870147,
+          0.3902939411
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.18006759,
+          0.39029394
+        ],
+        [
+          0.68621645,
+          0.12170649
+        ],
+        [
+          0.85801776,
+          0.62757664
+        ],
+        [
+          0.3518689,
+          0.89616409
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 177,
+        "distinct_matches": 182,
+        "median_residual_reference_working_px": 0.33269,
+        "max_residual_reference_working_px": 2.85521,
+        "query_inlier_hull_fraction": 0.73889,
+        "query_occupied_grid_cells": 15,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 2.37949,
+          "max_grid_mean_rgb_error": 3.50909,
+          "edge_mean_rgb_error": 3.30827,
+          "edge_pixel_count": 38110
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.20109681,
+              0.02887716
+            ],
+            "reference": [
+              0.28626177,
+              0.35113099
+            ]
+          },
+          {
+            "query": [
+              0.43024804,
+              0.03879632
+            ],
+            "reference": [
+              0.40464559,
+              0.29452028
+            ]
+          },
+          {
+            "query": [
+              0.61068363,
+              0.09754547
+            ],
+            "reference": [
+              0.50608332,
+              0.27589992
+            ]
+          },
+          {
+            "query": [
+              0.79574249,
+              0.2249247
+            ],
+            "reference": [
+              0.62149083,
+              0.29059668
+            ]
+          },
+          {
+            "query": [
+              0.10115514,
+              0.47052994
+            ],
+            "reference": [
+              0.31216064,
+              0.6011624
+            ]
+          },
+          {
+            "query": [
+              0.48825534,
+              0.31410743
+            ],
+            "reference": [
+              0.48094681,
+              0.41797533
+            ]
+          },
+          {
+            "query": [
+              0.55215051,
+              0.49260705
+            ],
+            "reference": [
+              0.54403468,
+              0.49109271
+            ]
+          },
+          {
+            "query": [
+              0.89067817,
+              0.35123687
+            ],
+            "reference": [
+              0.69102488,
+              0.32866112
+            ]
+          },
+          {
+            "query": [
+              0.23231691,
+              0.69006646
+            ],
+            "reference": [
+              0.41617999,
+              0.6771417
+            ]
+          },
+          {
+            "query": [
+              0.48831701,
+              0.60304433
+            ],
+            "reference": [
+              0.53059606,
+              0.56450335
+            ]
+          },
+          {
+            "query": [
+              0.53439395,
+              0.69093718
+            ],
+            "reference": [
+              0.56910517,
+              0.59674594
+            ]
+          },
+          {
+            "query": [
+              0.7638004,
+              0.54170395
+            ],
+            "reference": [
+              0.66044113,
+              0.45634047
+            ]
+          },
+          {
+            "query": [
+              0.22996072,
+              0.95080037
+            ],
+            "reference": [
+              0.46008784,
+              0.80936
+            ]
+          },
+          {
+            "query": [
+              0.46631222,
+              0.83116247
+            ],
+            "reference": [
+              0.5587822,
+              0.68527578
+            ]
+          },
+          {
+            "query": [
+              0.95215603,
+              0.90384542
+            ],
+            "reference": [
+              0.81703664,
+              0.59193757
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pears-reencode",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "reencode",
+    "expect": "map",
+    "reference": "pears.png",
+    "query": "pears-reencode.jpg",
+    "query_sha256": "075c3094407ee5b37d1f864d5f9029c7c650bb8265ad43035935de195d57ea12",
+    "reference_sha256": "71d305d9f73a9c0bb3a1b139d29ed2d746ae527671e6b4cbec86b2e75df44ee9",
+    "size": [
+      737,
+      590
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        1.65,
+        -0.0,
+        35.936000000000035
+      ],
+      [
+        0.0,
+        1.65,
+        27.461000000000013
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 4,
+    "baseline_ms": 6.575,
+    "verdict": "correct",
+    "corner_error_px": 0.28965,
+    "elapsed_ms": 499.483,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        737,
+        590
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        737,
+        590
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.9501906503,
+          1.64017e-05,
+          0.0276600842
+        ],
+        [
+          -2.56103e-05,
+          0.9508352844,
+          0.0263009779
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.02766008,
+          0.02630098
+        ],
+        [
+          0.97785073,
+          0.02627537
+        ],
+        [
+          0.97786714,
+          0.97711065
+        ],
+        [
+          0.02767649,
+          0.97713626
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 454,
+        "distinct_matches": 476,
+        "median_residual_reference_working_px": 0.37333,
+        "max_residual_reference_working_px": 2.10398,
+        "query_inlier_hull_fraction": 0.80808,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 2.6104,
+          "max_grid_mean_rgb_error": 3.72953,
+          "edge_mean_rgb_error": 3.70035,
+          "edge_pixel_count": 95279
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.11983457,
+              0.20884816
+            ],
+            "reference": [
+              0.14121761,
+              0.22529065
+            ]
+          },
+          {
+            "query": [
+              0.28156172,
+              0.04309025
+            ],
+            "reference": [
+              0.29505791,
+              0.06726886
+            ]
+          },
+          {
+            "query": [
+              0.72918304,
+              0.13540735
+            ],
+            "reference": [
+              0.72038045,
+              0.15493457
+            ]
+          },
+          {
+            "query": [
+              0.77322789,
+              0.13801211
+            ],
+            "reference": [
+              0.76300878,
+              0.15769051
+            ]
+          },
+          {
+            "query": [
+              0.05167248,
+              0.37149513
+            ],
+            "reference": [
+              0.07637365,
+              0.37919683
+            ]
+          },
+          {
+            "query": [
+              0.27605493,
+              0.32125053
+            ],
+            "reference": [
+              0.29035784,
+              0.33121608
+            ]
+          },
+          {
+            "query": [
+              0.59081075,
+              0.46153477
+            ],
+            "reference": [
+              0.58950928,
+              0.46423601
+            ]
+          },
+          {
+            "query": [
+              0.93519416,
+              0.38303494
+            ],
+            "reference": [
+              0.9165328,
+              0.39069891
+            ]
+          },
+          {
+            "query": [
+              0.07984954,
+              0.54678836
+            ],
+            "reference": [
+              0.10386443,
+              0.5464791
+            ]
+          },
+          {
+            "query": [
+              0.30646675,
+              0.70957642
+            ],
+            "reference": [
+              0.31861537,
+              0.70114231
+            ]
+          },
+          {
+            "query": [
+              0.61365202,
+              0.50453739
+            ],
+            "reference": [
+              0.61058609,
+              0.50617329
+            ]
+          },
+          {
+            "query": [
+              0.97371621,
+              0.61084538
+            ],
+            "reference": [
+              0.9536498,
+              0.6067578
+            ]
+          },
+          {
+            "query": [
+              0.09858404,
+              0.93315875
+            ],
+            "reference": [
+              0.12149778,
+              0.91370487
+            ]
+          },
+          {
+            "query": [
+              0.27612597,
+              0.82689628
+            ],
+            "reference": [
+              0.28967377,
+              0.81244164
+            ]
+          },
+          {
+            "query": [
+              0.63991539,
+              0.93018251
+            ],
+            "reference": [
+              0.63523397,
+              0.91031335
+            ]
+          },
+          {
+            "query": [
+              0.92760783,
+              0.88536884
+            ],
+            "reference": [
+              0.90901245,
+              0.86799342
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "pears-quarter",
+    "split": "dev",
+    "family": "public-photo-produce",
+    "kind": "quarter",
+    "expect": "map",
+    "reference": "pears.png",
+    "query": "pears-quarter.png",
+    "query_sha256": "59c322b32851b83eeb03a309d0d5ad539b89e1abb2a34747115e86090dfaa6e5",
+    "reference_sha256": "71d305d9f73a9c0bb3a1b139d29ed2d746ae527671e6b4cbec86b2e75df44ee9",
+    "size": [
+      566,
+      707
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "truth": [
+      [
+        6.429395695523605e-17,
+        -1.05,
+        1042.172
+      ],
+      [
+        1.05,
+        6.429395695523605e-17,
+        231.90499999999992
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 30,
+    "baseline_ms": 5.635,
+    "verdict": "correct",
+    "corner_error_px": 0.55736,
+    "elapsed_ms": 492.936,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        566,
+        707
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        566,
+        707
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          -1.84637e-05,
+          -0.5799258403,
+          0.8153975184
+        ],
+        [
+          0.5803359718,
+          -2.88291e-05,
+          0.2265007467
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.81539752,
+          0.22650075
+        ],
+        [
+          0.81537905,
+          0.80683672
+        ],
+        [
+          0.23545321,
+          0.80680789
+        ],
+        [
+          0.23547168,
+          0.22647192
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 453,
+        "distinct_matches": 459,
+        "median_residual_reference_working_px": 0.07302,
+        "max_residual_reference_working_px": 2.67727,
+        "query_inlier_hull_fraction": 0.76401,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 1.53205,
+          "max_grid_mean_rgb_error": 2.44821,
+          "edge_mean_rgb_error": 3.47906,
+          "edge_pixel_count": 93303
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.17610519,
+              0.21455414
+            ],
+            "reference": [
+              0.69102488,
+              0.32866112
+            ]
+          },
+          {
+            "query": [
+              0.26891931,
+              0.17701121
+            ],
+            "reference": [
+              0.71298609,
+              0.38247617
+            ]
+          },
+          {
+            "query": [
+              0.66975009,
+              0.19630022
+            ],
+            "reference": [
+              0.70157974,
+              0.61510518
+            ]
+          },
+          {
+            "query": [
+              0.8108631,
+              0.03197089
+            ],
+            "reference": [
+              0.79701782,
+              0.69691022
+            ]
+          },
+          {
+            "query": [
+              0.13394042,
+              0.39875027
+            ],
+            "reference": [
+              0.58419423,
+              0.30415757
+            ]
+          },
+          {
+            "query": [
+              0.37382866,
+              0.25611647
+            ],
+            "reference": [
+              0.66687897,
+              0.44351632
+            ]
+          },
+          {
+            "query": [
+              0.61321655,
+              0.41490275
+            ],
+            "reference": [
+              0.57478149,
+              0.58238093
+            ]
+          },
+          {
+            "query": [
+              0.79056158,
+              0.44250324
+            ],
+            "reference": [
+              0.5587822,
+              0.68527578
+            ]
+          },
+          {
+            "query": [
+              0.15777092,
+              0.50407377
+            ],
+            "reference": [
+              0.52308695,
+              0.31791614
+            ]
+          },
+          {
+            "query": [
+              0.28513776,
+              0.60221239
+            ],
+            "reference": [
+              0.46614777,
+              0.39191821
+            ]
+          },
+          {
+            "query": [
+              0.61001894,
+              0.59145069
+            ],
+            "reference": [
+              0.47237462,
+              0.58052362
+            ]
+          },
+          {
+            "query": [
+              0.84093289,
+              0.60242606
+            ],
+            "reference": [
+              0.46601166,
+              0.71451435
+            ]
+          },
+          {
+            "query": [
+              0.21479796,
+              0.91238382
+            ],
+            "reference": [
+              0.28626177,
+              0.35113099
+            ]
+          },
+          {
+            "query": [
+              0.27506402,
+              0.80017884
+            ],
+            "reference": [
+              0.35128685,
+              0.38597527
+            ]
+          },
+          {
+            "query": [
+              0.6000852,
+              0.8577533
+            ],
+            "reference": [
+              0.31793411,
+              0.57469978
+            ]
+          },
+          {
+            "query": [
+              0.84300162,
+              0.95388997
+            ],
+            "reference": [
+              0.26211901,
+              0.71562862
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "rose-crop",
+    "split": "dev",
+    "family": "public-photo-flower",
+    "kind": "crop",
+    "expect": "map",
+    "reference": "rose.png",
+    "query": "rose-crop.png",
+    "query_sha256": "763ce8c1d474e394dab2fead5face13a51590c0455126a7eb654595df7fcba59",
+    "reference_sha256": "2da16bbd2d99c936516fffd953a0e2ab0b30968ca323f88e7e3fd46acc188f26",
+    "size": [
+      713,
+      475
+    ],
+    "reference_size": [
+      1336,
+      891
+    ],
+    "truth": [
+      [
+        1.2,
+        -0.0,
+        268.896
+      ],
+      [
+        0.0,
+        1.2,
+        122.536
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 30,
+    "baseline_ms": 6.291,
+    "verdict": "correct",
+    "corner_error_px": 0.14159,
+    "elapsed_ms": 345.128,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        713,
+        475
+      ],
+      "reference_size": [
+        1336,
+        891
+      ],
+      "query_working_size": [
+        713,
+        475
+      ],
+      "reference_working_size": [
+        1200,
+        800
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.6403110723,
+          7.7505e-06,
+          0.2012213184
+        ],
+        [
+          -1.74508e-05,
+          0.6398620463,
+          0.1373294875
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.20122132,
+          0.13732949
+        ],
+        [
+          0.84153239,
+          0.13731204
+        ],
+        [
+          0.84154014,
+          0.77717408
+        ],
+        [
+          0.20122907,
+          0.77719153
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 414,
+        "distinct_matches": 418,
+        "median_residual_reference_working_px": 0.12803,
+        "max_residual_reference_working_px": 2.73548,
+        "query_inlier_hull_fraction": 0.72029,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 0.19717,
+          "max_grid_mean_rgb_error": 0.40122,
+          "edge_mean_rgb_error": 0.47782,
+          "edge_pixel_count": 36815
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.10574429,
+              0.08753417
+            ],
+            "reference": [
+              0.268962,
+              0.19392736
+            ]
+          },
+          {
+            "query": [
+              0.47140019,
+              0.20429543
+            ],
+            "reference": [
+              0.50315877,
+              0.26825808
+            ]
+          },
+          {
+            "query": [
+              0.55670222,
+              0.1908867
+            ],
+            "reference": [
+              0.55754084,
+              0.25954189
+            ]
+          },
+          {
+            "query": [
+              0.88067986,
+              0.18269799
+            ],
+            "reference": [
+              0.76509186,
+              0.25445728
+            ]
+          },
+          {
+            "query": [
+              0.22662174,
+              0.41796425
+            ],
+            "reference": [
+              0.34616936,
+              0.40441723
+            ]
+          },
+          {
+            "query": [
+              0.37059023,
+              0.3502336
+            ],
+            "reference": [
+              0.43863948,
+              0.36146561
+            ]
+          },
+          {
+            "query": [
+              0.54799978,
+              0.44282779
+            ],
+            "reference": [
+              0.55209417,
+              0.42075432
+            ]
+          },
+          {
+            "query": [
+              0.77855555,
+              0.33416735
+            ],
+            "reference": [
+              0.69954564,
+              0.35104546
+            ]
+          },
+          {
+            "query": [
+              0.19089967,
+              0.58207622
+            ],
+            "reference": [
+              0.32347026,
+              0.50958492
+            ]
+          },
+          {
+            "query": [
+              0.335686,
+              0.54642128
+            ],
+            "reference": [
+              0.41606153,
+              0.48704731
+            ]
+          },
+          {
+            "query": [
+              0.65517568,
+              0.5778533
+            ],
+            "reference": [
+              0.6207107,
+              0.50702908
+            ]
+          },
+          {
+            "query": [
+              0.77065231,
+              0.60793528
+            ],
+            "reference": [
+              0.69431351,
+              0.52646145
+            ]
+          },
+          {
+            "query": [
+              0.22249277,
+              0.77561279
+            ],
+            "reference": [
+              0.3438737,
+              0.63311878
+            ]
+          },
+          {
+            "query": [
+              0.36329995,
+              0.86393857
+            ],
+            "reference": [
+              0.43375504,
+              0.69009384
+            ]
+          },
+          {
+            "query": [
+              0.51425128,
+              0.79041285
+            ],
+            "reference": [
+              0.5305397,
+              0.64303497
+            ]
+          },
+          {
+            "query": [
+              0.77953982,
+              0.75676315
+            ],
+            "reference": [
+              0.70040243,
+              0.62149208
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "rose-rotate",
+    "split": "dev",
+    "family": "public-photo-flower",
+    "kind": "rotate",
+    "expect": "map",
+    "reference": "rose.png",
+    "query": "rose-rotate.jpg",
+    "query_sha256": "f10edc828e990725c09969bd3c4fa6bc3bb3aa14b03e59b0ee244c1b11339e3a",
+    "reference_sha256": "2da16bbd2d99c936516fffd953a0e2ab0b30968ca323f88e7e3fd46acc188f26",
+    "size": [
+      474,
+      316
+    ],
+    "reference_size": [
+      1336,
+      891
+    ],
+    "truth": [
+      [
+        1.4267825228512827,
+        0.6056332491583744,
+        262.6001401956151
+      ],
+      [
+        -0.6056332491583744,
+        1.4267825228512827,
+        345.50213866288635
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 36,
+    "baseline_ms": 6.087,
+    "verdict": "correct",
+    "corner_error_px": 0.46958,
+    "elapsed_ms": 284.39,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        474,
+        316
+      ],
+      "reference_size": [
+        1336,
+        891
+      ],
+      "query_working_size": [
+        474,
+        316
+      ],
+      "reference_working_size": [
+        1200,
+        800
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.5059955186,
+          0.1433246315,
+          0.1960370142
+        ],
+        [
+          -0.3224804209,
+          0.5059955186,
+          0.3880723426
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.19603701,
+          0.38807234
+        ],
+        [
+          0.70203253,
+          0.06559192
+        ],
+        [
+          0.84535716,
+          0.57158744
+        ],
+        [
+          0.33936165,
+          0.89406786
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 269,
+        "distinct_matches": 273,
+        "median_residual_reference_working_px": 0.23479,
+        "max_residual_reference_working_px": 1.97309,
+        "query_inlier_hull_fraction": 0.56746,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 1.59982,
+          "max_grid_mean_rgb_error": 2.76563,
+          "edge_mean_rgb_error": 2.78558,
+          "edge_pixel_count": 25268
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.21812819,
+              0.19869585
+            ],
+            "reference": [
+              0.33500122,
+              0.41811134
+            ]
+          },
+          {
+            "query": [
+              0.48228368,
+              0.17389468
+            ],
+            "reference": [
+              0.46484751,
+              0.32063404
+            ]
+          },
+          {
+            "query": [
+              0.70270651,
+              0.20282311
+            ],
+            "reference": [
+              0.58075429,
+              0.26476387
+            ]
+          },
+          {
+            "query": [
+              0.76777012,
+              0.17490246
+            ],
+            "reference": [
+              0.60969416,
+              0.22899048
+            ]
+          },
+          {
+            "query": [
+              0.16743812,
+              0.49374568
+            ],
+            "reference": [
+              0.35142014,
+              0.58375011
+            ]
+          },
+          {
+            "query": [
+              0.33236974,
+              0.27359516
+            ],
+            "reference": [
+              0.40342079,
+              0.41924767
+            ]
+          },
+          {
+            "query": [
+              0.72310545,
+              0.30295609
+            ],
+            "reference": [
+              0.6055603,
+              0.30849964
+            ]
+          },
+          {
+            "query": [
+              0.76187713,
+              0.36615594
+            ],
+            "reference": [
+              0.63383911,
+              0.32766438
+            ]
+          },
+          {
+            "query": [
+              0.10015305,
+              0.56737475
+            ],
+            "reference": [
+              0.32815783,
+              0.64342262
+            ]
+          },
+          {
+            "query": [
+              0.30816422,
+              0.71979021
+            ],
+            "reference": [
+              0.45496923,
+              0.65289246
+            ]
+          },
+          {
+            "query": [
+              0.53826363,
+              0.56952918
+            ],
+            "reference": [
+              0.55010661,
+              0.5028656
+            ]
+          },
+          {
+            "query": [
+              0.84642885,
+              0.50559162
+            ],
+            "reference": [
+              0.69695704,
+              0.37118523
+            ]
+          },
+          {
+            "query": [
+              0.13674716,
+              0.75820112
+            ],
+            "reference": [
+              0.37400805,
+              0.72748474
+            ]
+          },
+          {
+            "query": [
+              0.25450873,
+              0.75987847
+            ],
+            "reference": [
+              0.43375504,
+              0.69009384
+            ]
+          },
+          {
+            "query": [
+              0.73379053,
+              0.92888506
+            ],
+            "reference": [
+              0.70040243,
+              0.62149208
+            ]
+          },
+          {
+            "query": [
+              0.76942032,
+              0.76381456
+            ],
+            "reference": [
+              0.69431351,
+              0.52646145
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "rose-reencode",
+    "split": "dev",
+    "family": "public-photo-flower",
+    "kind": "reencode",
+    "expect": "map",
+    "reference": "rose.png",
+    "query": "rose-reencode.jpg",
+    "query_sha256": "d5e509c36b9fb66ad6b9a363a8355fbfc9113e383ead6f1a52e889f3a6007f2d",
+    "reference_sha256": "2da16bbd2d99c936516fffd953a0e2ab0b30968ca323f88e7e3fd46acc188f26",
+    "size": [
+      769,
+      513
+    ],
+    "reference_size": [
+      1336,
+      891
+    ],
+    "truth": [
+      [
+        1.65,
+        -0.0,
+        37.728000000000065
+      ],
+      [
+        0.0,
+        1.65,
+        17.656000000000006
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 4,
+    "baseline_ms": 7.423,
+    "verdict": "correct",
+    "corner_error_px": 0.47634,
+    "elapsed_ms": 366.89,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        769,
+        513
+      ],
+      "reference_size": [
+        1336,
+        891
+      ],
+      "query_working_size": [
+        769,
+        513
+      ],
+      "reference_working_size": [
+        1200,
+        800
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.9498415236,
+          6.60351e-05,
+          0.027771491
+        ],
+        [
+          -0.0001484824,
+          0.9504591059,
+          0.0190963738
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.02777149,
+          0.01909637
+        ],
+        [
+          0.97761301,
+          0.01894789
+        ],
+        [
+          0.97767905,
+          0.969407
+        ],
+        [
+          0.02783753,
+          0.96955548
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 347,
+        "distinct_matches": 358,
+        "median_residual_reference_working_px": 0.40894,
+        "max_residual_reference_working_px": 2.87423,
+        "query_inlier_hull_fraction": 0.71615,
+        "query_occupied_grid_cells": 14,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 1.67717,
+          "max_grid_mean_rgb_error": 2.63422,
+          "edge_mean_rgb_error": 2.96364,
+          "edge_pixel_count": 40997
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.11506534,
+              0.04335634
+            ],
+            "reference": [
+              0.1369755,
+              0.06161682
+            ]
+          },
+          {
+            "query": [
+              0.25458792,
+              0.18328924
+            ],
+            "reference": [
+              0.268962,
+              0.19392736
+            ]
+          },
+          {
+            "query": [
+              0.61239382,
+              0.2210895
+            ],
+            "reference": [
+              0.60969416,
+              0.22899048
+            ]
+          },
+          {
+            "query": [
+              0.365876,
+              0.39268187
+            ],
+            "reference": [
+              0.37489792,
+              0.39377201
+            ]
+          },
+          {
+            "query": [
+              0.59551927,
+              0.28550863
+            ],
+            "reference": [
+              0.5934553,
+              0.29074638
+            ]
+          },
+          {
+            "query": [
+              0.8142251,
+              0.26777476
+            ],
+            "reference": [
+              0.80153783,
+              0.27388823
+            ]
+          },
+          {
+            "query": [
+              0.06227519,
+              0.69512327
+            ],
+            "reference": [
+              0.0869946,
+              0.67962692
+            ]
+          },
+          {
+            "query": [
+              0.45470045,
+              0.51831531
+            ],
+            "reference": [
+              0.459844,
+              0.51151615
+            ]
+          },
+          {
+            "query": [
+              0.67460571,
+              0.51837444
+            ],
+            "reference": [
+              0.66907511,
+              0.51221619
+            ]
+          },
+          {
+            "query": [
+              0.86325561,
+              0.7027087
+            ],
+            "reference": [
+              0.84780243,
+              0.68783379
+            ]
+          },
+          {
+            "query": [
+              0.1853552,
+              0.81842808
+            ],
+            "reference": [
+              0.20384109,
+              0.79690605
+            ]
+          },
+          {
+            "query": [
+              0.47385394,
+              0.87066615
+            ],
+            "reference": [
+              0.47798793,
+              0.84625023
+            ]
+          },
+          {
+            "query": [
+              0.51204706,
+              0.80497394
+            ],
+            "reference": [
+              0.51402568,
+              0.78386726
+            ]
+          },
+          {
+            "query": [
+              0.79706707,
+              0.7693993
+            ],
+            "reference": [
+              0.78484207,
+              0.74998093
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "rocks-crop",
+    "split": "dev",
+    "family": "public-photo-landscape",
+    "kind": "crop",
+    "expect": "map",
+    "reference": "rocks.png",
+    "query": "rocks-crop.png",
+    "query_sha256": "9d91e320a682dc19a3f3ef34bdfb237cdf0f9cc0f19fcd298b355a67abe0f56d",
+    "reference_sha256": "11547cdce4b0b6222bd8362333a946a18fd191b00cb9879a0e7e4e761632bd90",
+    "size": [
+      713,
+      1050
+    ],
+    "reference_size": [
+      1336,
+      1968
+    ],
+    "truth": [
+      [
+        1.2,
+        -0.0,
+        211.704
+      ],
+      [
+        0.0,
+        1.2,
+        269.596
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 26,
+    "baseline_ms": 12.01,
+    "verdict": "correct",
+    "corner_error_px": 0.26859,
+    "elapsed_ms": 490.57,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        713,
+        1050
+      ],
+      "reference_size": [
+        1336,
+        1968
+      ],
+      "query_working_size": [
+        713,
+        1050
+      ],
+      "reference_working_size": [
+        815,
+        1200
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.6402875476,
+          -1.3759e-05,
+          0.1585463913
+        ],
+        [
+          6.3454e-06,
+          0.6403997999,
+          0.1368767923
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.15854639,
+          0.13687679
+        ],
+        [
+          0.79883394,
+          0.13688314
+        ],
+        [
+          0.79882018,
+          0.77728294
+        ],
+        [
+          0.15853263,
+          0.77727659
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 419,
+        "distinct_matches": 449,
+        "median_residual_reference_working_px": 0.09174,
+        "max_residual_reference_working_px": 1.27599,
+        "query_inlier_hull_fraction": 0.53134,
+        "query_occupied_grid_cells": 12,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 0.54744,
+          "max_grid_mean_rgb_error": 0.98678,
+          "edge_mean_rgb_error": 1.30881,
+          "edge_pixel_count": 147807
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.41435222,
+              0.23333118
+            ],
+            "reference": [
+              0.42376226,
+              0.28634338
+            ]
+          },
+          {
+            "query": [
+              0.1867447,
+              0.43294614
+            ],
+            "reference": [
+              0.27804258,
+              0.41418587
+            ]
+          },
+          {
+            "query": [
+              0.4232863,
+              0.29270453
+            ],
+            "reference": [
+              0.42950219,
+              0.32446368
+            ]
+          },
+          {
+            "query": [
+              0.5475139,
+              0.46477033
+            ],
+            "reference": [
+              0.50890061,
+              0.43459763
+            ]
+          },
+          {
+            "query": [
+              0.14732227,
+              0.62247553
+            ],
+            "reference": [
+              0.25280013,
+              0.53553487
+            ]
+          },
+          {
+            "query": [
+              0.37804979,
+              0.65626639
+            ],
+            "reference": [
+              0.40059987,
+              0.55714706
+            ]
+          },
+          {
+            "query": [
+              0.60047016,
+              0.54787045
+            ],
+            "reference": [
+              0.54307172,
+              0.48773936
+            ]
+          },
+          {
+            "query": [
+              0.78352833,
+              0.62565505
+            ],
+            "reference": [
+              0.66027802,
+              0.5375562
+            ]
+          },
+          {
+            "query": [
+              0.23052506,
+              0.83777123
+            ],
+            "reference": [
+              0.30613476,
+              0.67337697
+            ]
+          },
+          {
+            "query": [
+              0.30178249,
+              0.84244495
+            ],
+            "reference": [
+              0.35171782,
+              0.6763324
+            ]
+          },
+          {
+            "query": [
+              0.60509715,
+              0.80397077
+            ],
+            "reference": [
+              0.54592431,
+              0.65174652
+            ]
+          },
+          {
+            "query": [
+              0.97276865,
+              0.84091111
+            ],
+            "reference": [
+              0.78146538,
+              0.67537277
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "rocks-rotate",
+    "split": "dev",
+    "family": "public-photo-landscape",
+    "kind": "rotate",
+    "expect": "map",
+    "reference": "rocks.png",
+    "query": "rocks-rotate.jpg",
+    "query_sha256": "d4d9d05dd28758ee9c76b142e8748bb6108017bd697552fb4a9c8de16287a4db",
+    "reference_sha256": "11547cdce4b0b6222bd8362333a946a18fd191b00cb9879a0e7e4e761632bd90",
+    "size": [
+      474,
+      698
+    ],
+    "reference_size": [
+      1336,
+      1968
+    ],
+    "truth": [
+      [
+        1.4822723717427049,
+        -0.453176142320242,
+        456.03318586334507
+      ],
+      [
+        0.453176142320242,
+        1.4822723717427049,
+        273.89145979958687
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 32,
+    "baseline_ms": 11.592,
+    "verdict": "correct",
+    "corner_error_px": 0.28098,
+    "elapsed_ms": 394.518,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        474,
+        698
+      ],
+      "reference_size": [
+        1336,
+        1968
+      ],
+      "query_working_size": [
+        474,
+        698
+      ],
+      "reference_working_size": [
+        815,
+        1200
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.5257414012,
+          -0.2367063186,
+          0.3414727283
+        ],
+        [
+          0.1091714636,
+          0.5258061022,
+          0.1388289871
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.34147273,
+          0.13882899
+        ],
+        [
+          0.86721413,
+          0.24800045
+        ],
+        [
+          0.63050781,
+          0.77380655
+        ],
+        [
+          0.10476641,
+          0.66463509
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 349,
+        "distinct_matches": 367,
+        "median_residual_reference_working_px": 0.13205,
+        "max_residual_reference_working_px": 2.07879,
+        "query_inlier_hull_fraction": 0.5711,
+        "query_occupied_grid_cells": 13,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 1.99503,
+          "max_grid_mean_rgb_error": 2.82458,
+          "edge_mean_rgb_error": 3.15058,
+          "edge_pixel_count": 78250
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.22518242,
+              0.24204982
+            ],
+            "reference": [
+              0.40254891,
+              0.29068583
+            ]
+          },
+          {
+            "query": [
+              0.25867325,
+              0.22680358
+            ],
+            "reference": [
+              0.42376226,
+              0.28634338
+            ]
+          },
+          {
+            "query": [
+              0.11418408,
+              0.45044409
+            ],
+            "reference": [
+              0.29509429,
+              0.38786344
+            ]
+          },
+          {
+            "query": [
+              0.34483746,
+              0.3482858
+            ],
+            "reference": [
+              0.44035386,
+              0.35967796
+            ]
+          },
+          {
+            "query": [
+              0.52686262,
+              0.28072779
+            ],
+            "reference": [
+              0.55206437,
+              0.34405627
+            ]
+          },
+          {
+            "query": [
+              0.23299292,
+              0.59923621
+            ],
+            "reference": [
+              0.32211865,
+              0.47945669
+            ]
+          },
+          {
+            "query": [
+              0.49555467,
+              0.63367491
+            ],
+            "reference": [
+              0.45202416,
+              0.52605891
+            ]
+          },
+          {
+            "query": [
+              0.73488891,
+              0.61128161
+            ],
+            "reference": [
+              0.58320942,
+              0.54038829
+            ]
+          },
+          {
+            "query": [
+              0.78324285,
+              0.58921845
+            ],
+            "reference": [
+              0.61388228,
+              0.53419332
+            ]
+          },
+          {
+            "query": [
+              0.16525896,
+              0.77284245
+            ],
+            "reference": [
+              0.24563337,
+              0.56321874
+            ]
+          },
+          {
+            "query": [
+              0.43893838,
+              0.85136978
+            ],
+            "reference": [
+              0.37073117,
+              0.63438828
+            ]
+          },
+          {
+            "query": [
+              0.73554066,
+              0.88298013
+            ],
+            "reference": [
+              0.5192263,
+              0.68338587
+            ]
+          },
+          {
+            "query": [
+              0.75599864,
+              0.85967816
+            ],
+            "reference": [
+              0.53550726,
+              0.67332199
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "rocks-reencode",
+    "split": "dev",
+    "family": "public-photo-landscape",
+    "kind": "reencode",
+    "expect": "map",
+    "reference": "rocks.png",
+    "query": "rocks-reencode.jpg",
+    "query_sha256": "6e7d845d192d018d920fd65e6aacc3170119106aa3d1458896fb2499c76402f3",
+    "reference_sha256": "11547cdce4b0b6222bd8362333a946a18fd191b00cb9879a0e7e4e761632bd90",
+    "size": [
+      769,
+      1133
+    ],
+    "reference_size": [
+      1336,
+      1968
+    ],
+    "truth": [
+      [
+        1.65,
+        -0.0,
+        30.072000000000116
+      ],
+      [
+        0.0,
+        1.65,
+        38.17599999999993
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 6,
+    "baseline_ms": 14.675,
+    "verdict": "correct",
+    "corner_error_px": 0.36851,
+    "elapsed_ms": 625.571,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        769,
+        1133
+      ],
+      "reference_size": [
+        1336,
+        1968
+      ],
+      "query_working_size": [
+        769,
+        1133
+      ],
+      "reference_working_size": [
+        815,
+        1200
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.9495008565,
+          4.88727e-05,
+          0.0223289081
+        ],
+        [
+          -2.25288e-05,
+          0.9501130726,
+          0.0191102574
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.02232891,
+          0.01911026
+        ],
+        [
+          0.97182976,
+          0.01908773
+        ],
+        [
+          0.97187864,
+          0.9692008
+        ],
+        [
+          0.02237778,
+          0.96922333
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 872,
+        "distinct_matches": 879,
+        "median_residual_reference_working_px": 0.1787,
+        "max_residual_reference_working_px": 2.66143,
+        "query_inlier_hull_fraction": 0.57816,
+        "query_occupied_grid_cells": 12,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 2.2596,
+          "max_grid_mean_rgb_error": 3.2927,
+          "edge_mean_rgb_error": 3.66304,
+          "edge_pixel_count": 189424
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.1798441,
+              0.43898254
+            ],
+            "reference": [
+              0.19306586,
+              0.43660309
+            ]
+          },
+          {
+            "query": [
+              0.28746273,
+              0.48694785
+            ],
+            "reference": [
+              0.29528254,
+              0.48176244
+            ]
+          },
+          {
+            "query": [
+              0.52466975,
+              0.49206295
+            ],
+            "reference": [
+              0.52063602,
+              0.48668981
+            ]
+          },
+          {
+            "query": [
+              0.86168957,
+              0.47096838
+            ],
+            "reference": [
+              0.84086772,
+              0.46674342
+            ]
+          },
+          {
+            "query": [
+              0.14115625,
+              0.70367092
+            ],
+            "reference": [
+              0.1564038,
+              0.68769297
+            ]
+          },
+          {
+            "query": [
+              0.37434913,
+              0.66661676
+            ],
+            "reference": [
+              0.37783952,
+              0.65244349
+            ]
+          },
+          {
+            "query": [
+              0.57944051,
+              0.68362968
+            ],
+            "reference": [
+              0.57259608,
+              0.66849467
+            ]
+          },
+          {
+            "query": [
+              0.78290747,
+              0.69641113
+            ],
+            "reference": [
+              0.76583903,
+              0.68079081
+            ]
+          },
+          {
+            "query": [
+              0.06331294,
+              0.79119458
+            ],
+            "reference": [
+              0.08225169,
+              0.77080343
+            ]
+          },
+          {
+            "query": [
+              0.31358951,
+              0.8427249
+            ],
+            "reference": [
+              0.32016134,
+              0.81988622
+            ]
+          },
+          {
+            "query": [
+              0.57974255,
+              0.83900025
+            ],
+            "reference": [
+              0.57280652,
+              0.8160699
+            ]
+          },
+          {
+            "query": [
+              0.79650125,
+              0.97537627
+            ],
+            "reference": [
+              0.77835873,
+              0.94558095
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "reserves-crop",
+    "split": "dev",
+    "family": "public-chart",
+    "kind": "crop",
+    "expect": "map",
+    "reference": "reserves.png",
+    "query": "reserves-crop.png",
+    "query_sha256": "2203e03114bbd5367c68f1cb451cbbce3261bb15c3456d2f34ba09fe97d7a670",
+    "reference_sha256": "2fdbb673c50ea7f2c622ca0f9c037caea6f5b6c28a2c1261ee36a5b54e02d0b8",
+    "size": [
+      512,
+      247
+    ],
+    "reference_size": [
+      960,
+      464
+    ],
+    "truth": [
+      [
+        1.2,
+        -0.0,
+        193.40800000000007
+      ],
+      [
+        0.0,
+        1.2,
+        90.452
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 32,
+    "baseline_ms": 2.646,
+    "verdict": "correct",
+    "corner_error_px": 0.2068,
+    "elapsed_ms": 204.411,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        512,
+        247
+      ],
+      "reference_size": [
+        960,
+        464
+      ],
+      "query_working_size": [
+        512,
+        247
+      ],
+      "reference_working_size": [
+        960,
+        464
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.6397853599,
+          6.1348e-06,
+          0.2013808571
+        ],
+        [
+          -2.63102e-05,
+          0.6385788681,
+          0.1947540152
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.20138086,
+          0.19475402
+        ],
+        [
+          0.84116622,
+          0.1947277
+        ],
+        [
+          0.84117235,
+          0.83330657
+        ],
+        [
+          0.20138699,
+          0.83333288
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 17,
+        "distinct_matches": 21,
+        "median_residual_reference_working_px": 0.1014,
+        "max_residual_reference_working_px": 0.39504,
+        "query_inlier_hull_fraction": 0.27647,
+        "query_occupied_grid_cells": 7,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 0.1062,
+          "max_grid_mean_rgb_error": 0.32439,
+          "edge_mean_rgb_error": 1.43783,
+          "edge_pixel_count": 5327
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.08252162,
+              0.2026965
+            ],
+            "reference": [
+              0.25410843,
+              0.32427617
+            ]
+          },
+          {
+            "query": [
+              0.95442432,
+              0.47354413
+            ],
+            "reference": [
+              0.81210957,
+              0.49696778
+            ]
+          },
+          {
+            "query": [
+              0.24651121,
+              0.59681906
+            ],
+            "reference": [
+              0.35905593,
+              0.57568576
+            ]
+          },
+          {
+            "query": [
+              0.27056473,
+              0.62922817
+            ],
+            "reference": [
+              0.37445997,
+              0.59707227
+            ]
+          },
+          {
+            "query": [
+              0.69360757,
+              0.63519806
+            ],
+            "reference": [
+              0.64526958,
+              0.60027096
+            ]
+          },
+          {
+            "query": [
+              0.76485819,
+              0.56688835
+            ],
+            "reference": [
+              0.69081777,
+              0.55685655
+            ]
+          },
+          {
+            "query": [
+              0.45763564,
+              0.85506912
+            ],
+            "reference": [
+              0.49428873,
+              0.74074081
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "reserves-rotate",
+    "split": "dev",
+    "family": "public-chart",
+    "kind": "rotate",
+    "expect": "map",
+    "reference": "reserves.png",
+    "query": "reserves-rotate.jpg",
+    "query_sha256": "edd2d306c6cdebe20f86017c89d0c0043df9425c8ba4b023cf93514538883efc",
+    "reference_sha256": "2fdbb673c50ea7f2c622ca0f9c037caea6f5b6c28a2c1261ee36a5b54e02d0b8",
+    "size": [
+      341,
+      165
+    ],
+    "reference_size": [
+      960,
+      464
+    ],
+    "truth": [
+      [
+        1.4267825228512827,
+        0.6056332491583744,
+        209.51925004641072
+      ],
+      [
+        -0.6056332491583744,
+        1.4267825228512827,
+        218.22517994466014
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 28,
+    "baseline_ms": 2.369,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 71.904,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        341,
+        165
+      ],
+      "reference_size": [
+        960,
+        464
+      ],
+      "query_working_size": [
+        341,
+        165
+      ],
+      "reference_working_size": [
+        960,
+        464
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_consistent_matches"
+    }
+  },
+  {
+    "id": "reserves-reencode",
+    "split": "dev",
+    "family": "public-chart",
+    "kind": "reencode",
+    "expect": "map",
+    "reference": "reserves.png",
+    "query": "reserves-reencode.jpg",
+    "query_sha256": "170f3ebe76569b35547e69a29e0ba77172af65a074b69ddd9e1e808da4b35194",
+    "reference_sha256": "2fdbb673c50ea7f2c622ca0f9c037caea6f5b6c28a2c1261ee36a5b54e02d0b8",
+    "size": [
+      553,
+      267
+    ],
+    "reference_size": [
+      960,
+      464
+    ],
+    "truth": [
+      [
+        1.65,
+        -0.0,
+        26.75200000000001
+      ],
+      [
+        0.0,
+        1.65,
+        12.854000000000013
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 10,
+    "baseline_ms": 2.131,
+    "verdict": "correct",
+    "corner_error_px": 0.33533,
+    "elapsed_ms": 85.438,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        553,
+        267
+      ],
+      "reference_size": [
+        960,
+        464
+      ],
+      "query_working_size": [
+        553,
+        267
+      ],
+      "reference_working_size": [
+        960,
+        464
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.9506753975,
+          -0.0001933069,
+          0.0276168961
+        ],
+        [
+          0.0008283513,
+          0.9496676353,
+          0.0263019519
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.0276169,
+          0.02630195
+        ],
+        [
+          0.97829229,
+          0.0271303
+        ],
+        [
+          0.97809899,
+          0.97679794
+        ],
+        [
+          0.02742359,
+          0.97596959
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 22,
+        "distinct_matches": 27,
+        "median_residual_reference_working_px": 0.44863,
+        "max_residual_reference_working_px": 2.42277,
+        "query_inlier_hull_fraction": 0.73816,
+        "query_occupied_grid_cells": 10,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 1.38699,
+          "max_grid_mean_rgb_error": 2.48513,
+          "edge_mean_rgb_error": 5.32976,
+          "edge_pixel_count": 17909
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.03219574,
+              0.16459613
+            ],
+            "reference": [
+              0.05827538,
+              0.18262758
+            ]
+          },
+          {
+            "query": [
+              0.45736427,
+              0.02750296
+            ],
+            "reference": [
+              0.46184069,
+              0.05319524
+            ]
+          },
+          {
+            "query": [
+              0.53515023,
+              0.04647362
+            ],
+            "reference": [
+              0.53684279,
+              0.07130995
+            ]
+          },
+          {
+            "query": [
+              0.94505765,
+              0.18554332
+            ],
+            "reference": [
+              0.92556553,
+              0.20416937
+            ]
+          },
+          {
+            "query": [
+              0.23850517,
+              0.31307572
+            ],
+            "reference": [
+              0.25410843,
+              0.32427617
+            ]
+          },
+          {
+            "query": [
+              0.98319624,
+              0.3327835
+            ],
+            "reference": [
+              0.96215572,
+              0.34220146
+            ]
+          },
+          {
+            "query": [
+              0.36499973,
+              0.6101492
+            ],
+            "reference": [
+              0.37443333,
+              0.60591277
+            ]
+          },
+          {
+            "query": [
+              0.03341295,
+              0.77410837
+            ],
+            "reference": [
+              0.05927298,
+              0.76233509
+            ]
+          },
+          {
+            "query": [
+              0.50127583,
+              0.94881065
+            ],
+            "reference": [
+              0.50270624,
+              0.92618475
+            ]
+          },
+          {
+            "query": [
+              0.79141881,
+              0.92896468
+            ],
+            "reference": [
+              0.78020363,
+              0.90915864
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "diagram-feedback-crop",
+    "split": "dev",
+    "family": "public-diagram",
+    "kind": "crop",
+    "expect": "map",
+    "reference": "diagram-feedback.png",
+    "query": "diagram-feedback-crop.png",
+    "query_sha256": "b8a0f3f65adc8b007c2303d8b82d0d3c7cd3c2fef35c0229e94053d0441e1204",
+    "reference_sha256": "3a01b685d252f175e968458bd3ae04a32a74d3abc9c27f972eedac6390bb8de3",
+    "size": [
+      512,
+      168
+    ],
+    "reference_size": [
+      960,
+      315
+    ],
+    "truth": [
+      [
+        1.2,
+        -0.0,
+        152.39200000000005
+      ],
+      [
+        0.0,
+        1.2,
+        43.64800000000001
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 28,
+    "baseline_ms": 1.737,
+    "verdict": "correct",
+    "corner_error_px": 0.19521,
+    "elapsed_ms": 66.274,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        512,
+        168
+      ],
+      "reference_size": [
+        960,
+        315
+      ],
+      "query_working_size": [
+        512,
+        168
+      ],
+      "reference_working_size": [
+        960,
+        315
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.6403295316,
+          1.00091e-05,
+          0.1584649049
+        ],
+        [
+          -9.2964e-05,
+          0.6403295316,
+          0.1382925556
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.1584649,
+          0.13829256
+        ],
+        [
+          0.79879444,
+          0.13819959
+        ],
+        [
+          0.79880445,
+          0.77852912
+        ],
+        [
+          0.15847491,
+          0.77862209
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 38,
+        "distinct_matches": 47,
+        "median_residual_reference_working_px": 0.20961,
+        "max_residual_reference_working_px": 1.28214,
+        "query_inlier_hull_fraction": 0.37897,
+        "query_occupied_grid_cells": 11,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 0.4924,
+          "max_grid_mean_rgb_error": 1.04271,
+          "edge_mean_rgb_error": 2.53986,
+          "edge_pixel_count": 16119
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.20047665,
+              0.20476739
+            ],
+            "reference": [
+              0.28693498,
+              0.26900918
+            ]
+          },
+          {
+            "query": [
+              0.3340418,
+              0.15698561
+            ],
+            "reference": [
+              0.37283125,
+              0.23953392
+            ]
+          },
+          {
+            "query": [
+              0.62371367,
+              0.21108216
+            ],
+            "reference": [
+              0.55779858,
+              0.27328513
+            ]
+          },
+          {
+            "query": [
+              0.81056982,
+              0.20093364
+            ],
+            "reference": [
+              0.67747231,
+              0.26723606
+            ]
+          },
+          {
+            "query": [
+              0.24858749,
+              0.32714662
+            ],
+            "reference": [
+              0.31779731,
+              0.34752829
+            ]
+          },
+          {
+            "query": [
+              0.42613685,
+              0.25185256
+            ],
+            "reference": [
+              0.43135754,
+              0.29957065
+            ]
+          },
+          {
+            "query": [
+              0.71186364,
+              0.30257538
+            ],
+            "reference": [
+              0.61409435,
+              0.33101167
+            ]
+          },
+          {
+            "query": [
+              0.83505565,
+              0.26050177
+            ],
+            "reference": [
+              0.6934199,
+              0.3048528
+            ]
+          },
+          {
+            "query": [
+              0.0455442,
+              0.50002112
+            ],
+            "reference": [
+              0.18765972,
+              0.45859951
+            ]
+          },
+          {
+            "query": [
+              0.46240535,
+              0.50668621
+            ],
+            "reference": [
+              0.45452064,
+              0.46221163
+            ]
+          },
+          {
+            "query": [
+              0.72210813,
+              0.64066092
+            ],
+            "reference": [
+              0.62065678,
+              0.54833297
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "diagram-feedback-rotate",
+    "split": "dev",
+    "family": "public-diagram",
+    "kind": "rotate",
+    "expect": "map",
+    "reference": "diagram-feedback.png",
+    "query": "diagram-feedback-rotate.jpg",
+    "query_sha256": "af0456e0b95e0ed40feacd78a7d55e2029304cecd4bac049b98e2f6da3c8a822",
+    "reference_sha256": "3a01b685d252f175e968458bd3ae04a32a74d3abc9c27f972eedac6390bb8de3",
+    "size": [
+      341,
+      112
+    ],
+    "reference_size": [
+      960,
+      315
+    ],
+    "truth": [
+      [
+        1.4375541033818575,
+        -0.4395043956606289,
+        234.4614993683388
+      ],
+      [
+        0.4395043956606289,
+        1.4375541033818575,
+        2.3799999999999955
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 30,
+    "baseline_ms": 1.326,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 39.159,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        341,
+        112
+      ],
+      "reference_size": [
+        960,
+        315
+      ],
+      "query_working_size": [
+        341,
+        112
+      ],
+      "reference_working_size": [
+        960,
+        315
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_consistent_matches"
+    }
+  },
+  {
+    "id": "diagram-feedback-reencode",
+    "split": "dev",
+    "family": "public-diagram",
+    "kind": "reencode",
+    "expect": "map",
+    "reference": "diagram-feedback.png",
+    "query": "diagram-feedback-reencode.jpg",
+    "query_sha256": "de6df7d691743a7ca9aaad1370c9a0d62bc12e11cc21cc4f0be7c6f9f3810fb7",
+    "reference_sha256": "3a01b685d252f175e968458bd3ae04a32a74d3abc9c27f972eedac6390bb8de3",
+    "size": [
+      553,
+      181
+    ],
+    "reference_size": [
+      960,
+      315
+    ],
+    "truth": [
+      [
+        1.65,
+        -0.0,
+        21.448000000000036
+      ],
+      [
+        0.0,
+        1.65,
+        6.939999999999998
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 8,
+    "baseline_ms": 1.631,
+    "verdict": "correct",
+    "corner_error_px": 0.33212,
+    "elapsed_ms": 97.793,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        553,
+        181
+      ],
+      "reference_size": [
+        960,
+        315
+      ],
+      "query_working_size": [
+        553,
+        181
+      ],
+      "reference_working_size": [
+        960,
+        315
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.9505675374,
+          -5.97394e-05,
+          0.0218749421
+        ],
+        [
+          0.0005562478,
+          0.9481937788,
+          0.0200199986
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.02187494,
+          0.02002
+        ],
+        [
+          0.97244248,
+          0.02057625
+        ],
+        [
+          0.97238274,
+          0.96877003
+        ],
+        [
+          0.0218152,
+          0.96821378
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 52,
+        "distinct_matches": 65,
+        "median_residual_reference_working_px": 0.2418,
+        "max_residual_reference_working_px": 2.42137,
+        "query_inlier_hull_fraction": 0.4773,
+        "query_occupied_grid_cells": 12,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 1.29714,
+          "max_grid_mean_rgb_error": 2.49887,
+          "edge_mean_rgb_error": 5.6323,
+          "edge_pixel_count": 18722
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.04339079,
+              0.16046522
+            ],
+            "reference": [
+              0.06317771,
+              0.17213789
+            ]
+          },
+          {
+            "query": [
+              0.45380629,
+              0.22437708
+            ],
+            "reference": [
+              0.45315886,
+              0.23030141
+            ]
+          },
+          {
+            "query": [
+              0.57069229,
+              0.14940519
+            ],
+            "reference": [
+              0.56438001,
+              0.16105264
+            ]
+          },
+          {
+            "query": [
+              0.86000428,
+              0.13602486
+            ],
+            "reference": [
+              0.83933798,
+              0.14960434
+            ]
+          },
+          {
+            "query": [
+              0.14752738,
+              0.34585828
+            ],
+            "reference": [
+              0.16228849,
+              0.34780935
+            ]
+          },
+          {
+            "query": [
+              0.43177216,
+              0.40573154
+            ],
+            "reference": [
+              0.43239435,
+              0.40428401
+            ]
+          },
+          {
+            "query": [
+              0.58567945,
+              0.31228543
+            ],
+            "reference": [
+              0.57822882,
+              0.31585068
+            ]
+          },
+          {
+            "query": [
+              0.78206812,
+              0.32820416
+            ],
+            "reference": [
+              0.76503169,
+              0.33137146
+            ]
+          },
+          {
+            "query": [
+              0.16917784,
+              0.57687108
+            ],
+            "reference": [
+              0.18274679,
+              0.56706645
+            ]
+          },
+          {
+            "query": [
+              0.26332788,
+              0.5669715
+            ],
+            "reference": [
+              0.27194503,
+              0.55091005
+            ]
+          },
+          {
+            "query": [
+              0.80478479,
+              0.69019988
+            ],
+            "reference": [
+              0.78834597,
+              0.67493892
+            ]
+          },
+          {
+            "query": [
+              0.86720555,
+              0.88318234
+            ],
+            "reference": [
+              0.84612668,
+              0.85797439
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "mock-73-crop",
+    "split": "dev",
+    "family": "synthetic-interface",
+    "kind": "crop",
+    "expect": "map",
+    "reference": "mock-73.png",
+    "query": "mock-73-crop.png",
+    "query_sha256": "27eeff603ced89f3231d66e793e0302d1738b4a30e49ca156bb35a6104eaae03",
+    "reference_sha256": "da10c54e859381896540a01371fa1cb83bd775c1a1a1b1be29b2be9982c16951",
+    "size": [
+      512,
+      341
+    ],
+    "reference_size": [
+      960,
+      640
+    ],
+    "truth": [
+      [
+        1.2,
+        -0.0,
+        152.39200000000005
+      ],
+      [
+        0.0,
+        1.2,
+        88.25999999999999
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 30,
+    "baseline_ms": 2.975,
+    "verdict": "correct",
+    "corner_error_px": 0.10188,
+    "elapsed_ms": 205.76,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        512,
+        341
+      ],
+      "reference_size": [
+        960,
+        640
+      ],
+      "query_working_size": [
+        512,
+        341
+      ],
+      "reference_working_size": [
+        960,
+        640
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.6399973751,
+          7.3374e-06,
+          0.1585821253
+        ],
+        [
+          -1.65253e-05,
+          0.6393723777,
+          0.1376331956
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.15858213,
+          0.1376332
+        ],
+        [
+          0.7985795,
+          0.13761667
+        ],
+        [
+          0.79858684,
+          0.77698905
+        ],
+        [
+          0.15858946,
+          0.77700557
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 92,
+        "distinct_matches": 100,
+        "median_residual_reference_working_px": 0.16229,
+        "max_residual_reference_working_px": 0.66033,
+        "query_inlier_hull_fraction": 0.66962,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 0.40943,
+          "max_grid_mean_rgb_error": 0.62713,
+          "edge_mean_rgb_error": 1.43692,
+          "edge_pixel_count": 44689
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.23876189,
+              0.18513018
+            ],
+            "reference": [
+              0.31127602,
+              0.25616069
+            ]
+          },
+          {
+            "query": [
+              0.47199237,
+              0.2397194
+            ],
+            "reference": [
+              0.46070999,
+              0.29130189
+            ]
+          },
+          {
+            "query": [
+              0.64204758,
+              0.20297445
+            ],
+            "reference": [
+              0.56951319,
+              0.2674881
+            ]
+          },
+          {
+            "query": [
+              0.77469879,
+              0.23990718
+            ],
+            "reference": [
+              0.65443637,
+              0.29142606
+            ]
+          },
+          {
+            "query": [
+              0.22785167,
+              0.29013048
+            ],
+            "reference": [
+              0.30436395,
+              0.32291567
+            ]
+          },
+          {
+            "query": [
+              0.28488642,
+              0.29461912
+            ],
+            "reference": [
+              0.34086959,
+              0.32597082
+            ]
+          },
+          {
+            "query": [
+              0.69989246,
+              0.29449662
+            ],
+            "reference": [
+              0.6065169,
+              0.32589114
+            ]
+          },
+          {
+            "query": [
+              0.87527615,
+              0.29608906
+            ],
+            "reference": [
+              0.71890621,
+              0.32710562
+            ]
+          },
+          {
+            "query": [
+              0.11728811,
+              0.59923171
+            ],
+            "reference": [
+              0.23380319,
+              0.52085681
+            ]
+          },
+          {
+            "query": [
+              0.31839153,
+              0.60249722
+            ],
+            "reference": [
+              0.361999,
+              0.5233952
+            ]
+          },
+          {
+            "query": [
+              0.6253255,
+              0.59906158
+            ],
+            "reference": [
+              0.55887877,
+              0.52088699
+            ]
+          },
+          {
+            "query": [
+              0.81092262,
+              0.60232727
+            ],
+            "reference": [
+              0.67770545,
+              0.52289324
+            ]
+          },
+          {
+            "query": [
+              0.09270347,
+              0.91606019
+            ],
+            "reference": [
+              0.21833604,
+              0.72347574
+            ]
+          },
+          {
+            "query": [
+              0.34796256,
+              0.91595906
+            ],
+            "reference": [
+              0.38141778,
+              0.72344437
+            ]
+          },
+          {
+            "query": [
+              0.60263264,
+              0.91668084
+            ],
+            "reference": [
+              0.5442194,
+              0.72398324
+            ]
+          },
+          {
+            "query": [
+              0.80490237,
+              0.75724018
+            ],
+            "reference": [
+              0.67336032,
+              0.62204947
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "mock-73-rotate",
+    "split": "dev",
+    "family": "synthetic-interface",
+    "kind": "rotate",
+    "expect": "map",
+    "reference": "mock-73.png",
+    "query": "mock-73-rotate.jpg",
+    "query_sha256": "7b4f8cfebe82f68519423156ee06cbf11ddea96c6990086eb1b1426dd8c842b3",
+    "reference_sha256": "da10c54e859381896540a01371fa1cb83bd775c1a1a1b1be29b2be9982c16951",
+    "size": [
+      341,
+      227
+    ],
+    "reference_size": [
+      960,
+      640
+    ],
+    "truth": [
+      [
+        1.4822723717427049,
+        -0.453176142320242,
+        257.8060257593411
+      ],
+      [
+        0.453176142320242,
+        1.4822723717427049,
+        57.45209112696125
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 32,
+    "baseline_ms": 1.178,
+    "verdict": "correct",
+    "corner_error_px": 0.29577,
+    "elapsed_ms": 116.354,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        341,
+        227
+      ],
+      "reference_size": [
+        960,
+        640
+      ],
+      "query_working_size": [
+        341,
+        227
+      ],
+      "reference_working_size": [
+        960,
+        640
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.5264967967,
+          -0.1071689751,
+          0.2685196946
+        ],
+        [
+          0.2414842765,
+          0.5257248073,
+          0.0885960221
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.26851969,
+          0.08859602
+        ],
+        [
+          0.79501649,
+          0.3300803
+        ],
+        [
+          0.68784752,
+          0.85580511
+        ],
+        [
+          0.16135072,
+          0.61432083
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 55,
+        "distinct_matches": 59,
+        "median_residual_reference_working_px": 0.19532,
+        "max_residual_reference_working_px": 0.62948,
+        "query_inlier_hull_fraction": 0.68604,
+        "query_occupied_grid_cells": 16,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 2.5499,
+          "max_grid_mean_rgb_error": 4.11287,
+          "edge_mean_rgb_error": 4.93646,
+          "edge_pixel_count": 23370
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.19672009,
+              0.24933984
+            ],
+            "reference": [
+              0.34540513,
+              0.26735942
+            ]
+          },
+          {
+            "query": [
+              0.27190243,
+              0.06841191
+            ],
+            "reference": [
+              0.40414228,
+              0.19049647
+            ]
+          },
+          {
+            "query": [
+              0.53625068,
+              0.1520747
+            ],
+            "reference": [
+              0.53462524,
+              0.29837761
+            ]
+          },
+          {
+            "query": [
+              0.81445796,
+              0.0642093
+            ],
+            "reference": [
+              0.69042714,
+              0.31943965
+            ]
+          },
+          {
+            "query": [
+              0.23835217,
+              0.27240252
+            ],
+            "reference": [
+              0.36485745,
+              0.2893893
+            ]
+          },
+          {
+            "query": [
+              0.31163255,
+              0.30236591
+            ],
+            "reference": [
+              0.40020952,
+              0.32232687
+            ]
+          },
+          {
+            "query": [
+              0.56205615,
+              0.40202479
+            ],
+            "reference": [
+              0.52126398,
+              0.43566837
+            ]
+          },
+          {
+            "query": [
+              0.87468042,
+              0.28627142
+            ],
+            "reference": [
+              0.6985021,
+              0.45039492
+            ]
+          },
+          {
+            "query": [
+              0.05870683,
+              0.66092026
+            ],
+            "reference": [
+              0.22871133,
+              0.45039482
+            ]
+          },
+          {
+            "query": [
+              0.33810704,
+              0.66500209
+            ],
+            "reference": [
+              0.37474407,
+              0.52037678
+            ]
+          },
+          {
+            "query": [
+              0.69343406,
+              0.6964311
+            ],
+            "reference": [
+              0.55887877,
+              0.62244968
+            ]
+          },
+          {
+            "query": [
+              0.89205637,
+              0.60520612
+            ],
+            "reference": [
+              0.67336032,
+              0.62204947
+            ]
+          },
+          {
+            "query": [
+              0.09271408,
+              0.77988464
+            ],
+            "reference": [
+              0.23380319,
+              0.52085681
+            ]
+          },
+          {
+            "query": [
+              0.34848631,
+              0.85370431
+            ],
+            "reference": [
+              0.36073774,
+              0.62187786
+            ]
+          },
+          {
+            "query": [
+              0.71893176,
+              0.90726992
+            ],
+            "reference": [
+              0.54993273,
+              0.73918796
+            ]
+          },
+          {
+            "query": [
+              0.93888018,
+              0.77694776
+            ],
+            "reference": [
+              0.67982108,
+              0.72376609
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "mock-73-reencode",
+    "split": "dev",
+    "family": "synthetic-interface",
+    "kind": "reencode",
+    "expect": "map",
+    "reference": "mock-73.png",
+    "query": "mock-73-reencode.jpg",
+    "query_sha256": "bc2dbcd9458803ca3392aa56970f36014636f99a2eb1db13ccf3d8fa9dc6e20b",
+    "reference_sha256": "da10c54e859381896540a01371fa1cb83bd775c1a1a1b1be29b2be9982c16951",
+    "size": [
+      553,
+      368
+    ],
+    "reference_size": [
+      960,
+      640
+    ],
+    "truth": [
+      [
+        1.65,
+        -0.0,
+        21.448000000000036
+      ],
+      [
+        0.0,
+        1.65,
+        13.191000000000031
+      ]
+    ],
+    "baseline_exact": false,
+    "baseline_hash_distance": 6,
+    "baseline_ms": 1.726,
+    "verdict": "correct",
+    "corner_error_px": 0.31464,
+    "elapsed_ms": 141.891,
+    "result": {
+      "status": "mapped",
+      "query_size": [
+        553,
+        368
+      ],
+      "reference_size": [
+        960,
+        640
+      ],
+      "query_working_size": [
+        553,
+        368
+      ],
+      "reference_working_size": [
+        960,
+        640
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "query_to_reference": [
+        [
+          0.9503985127,
+          7.55042e-05,
+          0.0217655042
+        ],
+        [
+          -0.0001701923,
+          0.9486798898,
+          0.0201039156
+        ]
+      ],
+      "reference_quad": [
+        [
+          0.0217655,
+          0.02010392
+        ],
+        [
+          0.97216402,
+          0.01993372
+        ],
+        [
+          0.97223952,
+          0.96861361
+        ],
+        [
+          0.02184101,
+          0.96878381
+        ]
+      ],
+      "evidence": {
+        "inlier_count": 115,
+        "distinct_matches": 123,
+        "median_residual_reference_working_px": 0.31406,
+        "max_residual_reference_working_px": 2.57064,
+        "query_inlier_hull_fraction": 0.60081,
+        "query_occupied_grid_cells": 15,
+        "pixels": {
+          "coverage": 1.0,
+          "mean_absolute_rgb_error": 2.41304,
+          "max_grid_mean_rgb_error": 3.37451,
+          "edge_mean_rgb_error": 4.94242,
+          "edge_pixel_count": 54628
+        },
+        "observed_correspondences": [
+          {
+            "query": [
+              0.19808083,
+              0.04575551
+            ],
+            "reference": [
+              0.2114972,
+              0.06419047
+            ]
+          },
+          {
+            "query": [
+              0.26355472,
+              0.04091944
+            ],
+            "reference": [
+              0.27244186,
+              0.0588897
+            ]
+          },
+          {
+            "query": [
+              0.54007256,
+              0.2492275
+            ],
+            "reference": [
+              0.53523935,
+              0.25618763
+            ]
+          },
+          {
+            "query": [
+              0.85307916,
+              0.24348172
+            ],
+            "reference": [
+              0.83260562,
+              0.25092828
+            ]
+          },
+          {
+            "query": [
+              0.05652354,
+              0.32336107
+            ],
+            "reference": [
+              0.07527075,
+              0.32663696
+            ]
+          },
+          {
+            "query": [
+              0.46158949,
+              0.32315493
+            ],
+            "reference": [
+              0.46070728,
+              0.32643077
+            ]
+          },
+          {
+            "query": [
+              0.66586971,
+              0.32298142
+            ],
+            "reference": [
+              0.65443217,
+              0.32638855
+            ]
+          },
+          {
+            "query": [
+              0.91973441,
+              0.32326611
+            ],
+            "reference": [
+              0.8961036,
+              0.32658429
+            ]
+          },
+          {
+            "query": [
+              0.20640564,
+              0.74217946
+            ],
+            "reference": [
+              0.21833604,
+              0.72347574
+            ]
+          },
+          {
+            "query": [
+              0.36633596,
+              0.72385
+            ],
+            "reference": [
+              0.37151912,
+              0.70592499
+            ]
+          },
+          {
+            "query": [
+              0.69263275,
+              0.74177236
+            ],
+            "reference": [
+              0.67982108,
+              0.72376609
+            ]
+          },
+          {
+            "query": [
+              0.86494901,
+              0.56085093
+            ],
+            "reference": [
+              0.84433613,
+              0.55195737
+            ]
+          },
+          {
+            "query": [
+              0.0356018,
+              0.84771123
+            ],
+            "reference": [
+              0.05564425,
+              0.82471809
+            ]
+          },
+          {
+            "query": [
+              0.38094613,
+              0.80999739
+            ],
+            "reference": [
+              0.38476785,
+              0.78913274
+            ]
+          },
+          {
+            "query": [
+              0.54195648,
+              0.84807131
+            ],
+            "reference": [
+              0.53655783,
+              0.82511549
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "produce-vs-pears",
+    "split": "dev",
+    "family": "negative",
+    "kind": "different same-category rasters",
+    "expect": "abstain",
+    "reference": "produce.png",
+    "query": "pears-crop.png",
+    "size": [
+      683,
+      546
+    ],
+    "reference_size": [
+      1280,
+      1024
+    ],
+    "reference_sha256": "910bf8fe2e919735b82c0f37c8ca457b20d173f6a660b10e1394627a0f99d4e6",
+    "query_sha256": "40bb5e00becf4a894e675b8aca212060d92dd86515d34c32f9330318809113fe",
+    "baseline_exact": false,
+    "baseline_hash_distance": 26,
+    "baseline_ms": 2.315,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 277.829,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        683,
+        546
+      ],
+      "reference_size": [
+        1280,
+        1024
+      ],
+      "query_working_size": [
+        683,
+        546
+      ],
+      "reference_working_size": [
+        1200,
+        960
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_distinct_matches"
+    }
+  },
+  {
+    "id": "rocks-vs-rose",
+    "split": "dev",
+    "family": "negative",
+    "kind": "different same-category rasters",
+    "expect": "abstain",
+    "reference": "rocks.png",
+    "query": "rose-crop.png",
+    "size": [
+      713,
+      475
+    ],
+    "reference_size": [
+      1336,
+      1968
+    ],
+    "reference_sha256": "11547cdce4b0b6222bd8362333a946a18fd191b00cb9879a0e7e4e761632bd90",
+    "query_sha256": "763ce8c1d474e394dab2fead5face13a51590c0455126a7eb654595df7fcba59",
+    "baseline_exact": false,
+    "baseline_hash_distance": 34,
+    "baseline_ms": 9.438,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 273.306,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        713,
+        475
+      ],
+      "reference_size": [
+        1336,
+        1968
+      ],
+      "query_working_size": [
+        713,
+        475
+      ],
+      "reference_working_size": [
+        815,
+        1200
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_consistent_matches"
+    }
+  },
+  {
+    "id": "diagram-feedback-vs-reserves",
+    "split": "dev",
+    "family": "negative",
+    "kind": "different same-category rasters",
+    "expect": "abstain",
+    "reference": "diagram-feedback.png",
+    "query": "reserves-crop.png",
+    "size": [
+      512,
+      247
+    ],
+    "reference_size": [
+      960,
+      315
+    ],
+    "reference_sha256": "3a01b685d252f175e968458bd3ae04a32a74d3abc9c27f972eedac6390bb8de3",
+    "query_sha256": "2203e03114bbd5367c68f1cb451cbbce3261bb15c3456d2f34ba09fe97d7a670",
+    "baseline_exact": false,
+    "baseline_hash_distance": 28,
+    "baseline_ms": 1.585,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 62.323,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        512,
+        247
+      ],
+      "reference_size": [
+        960,
+        315
+      ],
+      "query_working_size": [
+        512,
+        247
+      ],
+      "reference_working_size": [
+        960,
+        315
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_distinct_matches"
+    }
+  },
+  {
+    "id": "repeat-11",
+    "split": "dev",
+    "family": "negative",
+    "kind": "ambiguous exact duplicate",
+    "expect": "abstain",
+    "reference": "repeat-11.png",
+    "query": "repeat-11-query.png",
+    "size": [
+      280,
+      200
+    ],
+    "reference_size": [
+      920,
+      530
+    ],
+    "reference_sha256": "4ebe3bc0a8d79febcc3fe1d9b8ddee6e7cef38236ca60d03bbcedb55f6854004",
+    "query_sha256": "9c2a26af9a4cb6ad65a73899fcab3ba64975ed7bb71bc486b8c888bf72ec3fb5",
+    "baseline_exact": false,
+    "baseline_hash_distance": 22,
+    "baseline_ms": 2.408,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 101.712,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        280,
+        200
+      ],
+      "reference_size": [
+        920,
+        530
+      ],
+      "query_working_size": [
+        280,
+        200
+      ],
+      "reference_working_size": [
+        920,
+        530
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_distinct_matches"
+    }
+  },
+  {
+    "id": "lattice-11",
+    "split": "dev",
+    "family": "negative",
+    "kind": "periodic exact crop",
+    "expect": "abstain",
+    "reference": "lattice-11.png",
+    "query": "lattice-11-query.png",
+    "size": [
+      480,
+      320
+    ],
+    "reference_size": [
+      800,
+      500
+    ],
+    "reference_sha256": "1fe3014a6d144aea2892cafcedd462c3d6ec71f8923a702dddb645ad94a83f25",
+    "query_sha256": "a006e822b35cf73265b7714f02335316a8adf713b2fa0b365b925468de475936",
+    "baseline_exact": false,
+    "baseline_hash_distance": 20,
+    "baseline_ms": 2.288,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 281.671,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        480,
+        320
+      ],
+      "reference_size": [
+        800,
+        500
+      ],
+      "query_working_size": [
+        480,
+        320
+      ],
+      "reference_working_size": [
+        800,
+        500
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_distinct_matches"
+    }
+  },
+  {
+    "id": "flat-11",
+    "split": "dev",
+    "family": "negative",
+    "kind": "identical featureless area",
+    "expect": "abstain",
+    "reference": "flat-11.png",
+    "query": "flat-11-query.png",
+    "size": [
+      350,
+      200
+    ],
+    "reference_size": [
+      800,
+      500
+    ],
+    "reference_sha256": "082ea21639cfda4dc72b12b958fc36ed1bc7ebda475fa47ef72d681e00fdd102",
+    "query_sha256": "659e07ecbf7cfe4c686ff5c583bd57f5092369fb7e4f9ef81e7ab810897e33f7",
+    "baseline_exact": false,
+    "baseline_hash_distance": 0,
+    "baseline_ms": 2.089,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 56.813,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        350,
+        200
+      ],
+      "reference_size": [
+        800,
+        500
+      ],
+      "query_working_size": [
+        350,
+        200
+      ],
+      "reference_working_size": [
+        800,
+        500
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_features"
+    }
+  },
+  {
+    "id": "partial-11",
+    "split": "dev",
+    "family": "negative",
+    "kind": "one shared patch; not whole query",
+    "expect": "abstain",
+    "reference": "partial-11.png",
+    "query": "partial-11-query.png",
+    "size": [
+      960,
+      640
+    ],
+    "reference_size": [
+      960,
+      640
+    ],
+    "reference_sha256": "50209c084576b0fb165e6c588a01787d43a27868017ed8234c670837ac0d3ae5",
+    "query_sha256": "1d07b18a364389f8c08215a4d8572663f6e5fc3fdc78ac2ca9aa4a9e0f9d1d89",
+    "baseline_exact": false,
+    "baseline_hash_distance": 8,
+    "baseline_ms": 2.358,
+    "verdict": "abstain",
+    "corner_error_px": null,
+    "elapsed_ms": 261.385,
+    "result": {
+      "status": "abstain",
+      "query_size": [
+        960,
+        640
+      ],
+      "reference_size": [
+        960,
+        640
+      ],
+      "query_working_size": [
+        960,
+        640
+      ],
+      "reference_working_size": [
+        960,
+        640
+      ],
+      "method": "sift_similarity_pixel_check",
+      "coordinate_frame": "encoded-image-normalized",
+      "exif_applied": false,
+      "reason": "insufficient_consistent_matches"
+    }
+  }
+]

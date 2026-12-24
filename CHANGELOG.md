@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.11.0] — Unreleased
+
+### Added
+
+- Explicit `locate_image(query, reference)`, CLI `--locate-in` and local-file MCP `locate_image`: map a textured whole crop, resized or rotated image to normalized reference coordinates, or abstain. Returns geometric and pixel evidence, not identity or provenance. No change to ordinary extraction or dependencies. [Usage and limits](docs/reference/image-location.md); [frozen trial](benchmark/image_relation/README.md).
+
 ## [0.10.1] — Unreleased
 
 ### Fixed

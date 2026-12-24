@@ -21,6 +21,7 @@ For OCR, install the separate Tesseract binary. Optional ZXing-C++ needs `.[code
 
 ## Hard constraints
 
+- Pairwise location is separate from the module registry; keep its local-file boundary, bounded feature search, explicit ambiguity checks and evidence-based abstention. No identity or provenance claims.
 - Decode once. Modules read `ctx.pil`, `ctx.rgb`, `ctx.gray` or `ctx.bgr`; never reopen the file. The working raster may be downscaled; report normalized geometry (0–1), not working-pixel coordinates. EXIF orientation is not applied and GPS reports presence, never coordinates.
 - Graceful degradation. A missing optional dependency raises `ModuleUnavailable`; the orchestrator catches other module failures and records them as unavailable. Guard optional imports. Ruled table geometry can survive missing OCR.
 - Measure, do not invent. Give named thresholds a rationale and test the false-positive scenario. Report ambiguity, truncation, omitted sections, conflicts and misses; confidence or absence is not proof. Maintain valid graph references and reject malformed or cyclic public query data.

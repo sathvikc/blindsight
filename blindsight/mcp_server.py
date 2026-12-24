@@ -6,7 +6,7 @@ The server speaks MCP's stdio transport directly: newline-delimited JSON-RPC 2.0
 
     python -m blindsight.mcp_server        # or the blindsight-mcp script
 
-Four tools, designed as a loop rather than a single shot:
+Extraction tools plus an explicit two-image location tool.
 
 - ``describe_image`` — the full descriptor: the first call for any image. - ``read_text`` — OCR + tables in a document-shaped rendering, for dense text images (receipts, invoices, screenshots of documents). - ``inspect_region`` — re-run extraction on one region of the image. The crop is taken from the full-resolution original, so small text that was unreadable in the overview usually resolves on the second, zoomed look. - ``capabilities`` — what is installed and how to use the loop.
 
@@ -28,6 +28,7 @@ from . import __version__
 from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, check_image_size
 from .formatter import validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit
+from .image_relation import locate_image, render_location
 from .modules import codes, load_registry
 
 # Protocol revisions this server implements. The tools-only subset is
@@ -180,6 +181,26 @@ _TOOLS: list[dict[str, Any]] = [
             "keeps coming back unavailable."
         ),
         "inputSchema": {"type": "object", "properties": {}},
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "locate_image",
+        "description": (
+            "Explicitly compare two local image files. Locate a textured whole "
+            "query inside a reference under crop, uniform scale, rotation and "
+            "translation, with measured feature and pixel agreement. Reports "
+            "normalized coordinates or abstains; not person/object identity, "
+            "source attribution or proof of unique origin."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Local query image path."},
+                "reference": {"type": "string", "description": "Local reference image path."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["query", "reference"],
+        },
         "annotations": {"readOnlyHint": True},
     },
 ]
@@ -458,11 +479,24 @@ def _tool_capabilities(_args: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def _tool_locate_image(args: dict[str, Any]) -> str:
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    for name in ("query", "reference"):
+        path = args[name]
+        if not isinstance(path, str) or not os.path.isfile(path):
+            raise SourceError(f"{name} must be an existing local image file")
+    result = locate_image(args["query"], args["reference"])
+    return json.dumps(result, indent=2) if fmt == "json" else render_location(result)
+
+
 _TOOL_HANDLERS = {
     "describe_image": _tool_describe_image,
     "read_text": _tool_read_text,
     "inspect_region": _tool_inspect_region,
     "capabilities": _tool_capabilities,
+    "locate_image": _tool_locate_image,
 }
 
 

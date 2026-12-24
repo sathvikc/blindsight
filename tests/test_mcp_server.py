@@ -82,13 +82,13 @@ def test_notifications_get_no_response():
     assert responses[0]["result"] == {}
 
 
-def test_tools_list_exposes_all_four_tools():
+def test_tools_list_exposes_all_five_tools():
     responses = _roundtrip(
         {"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}})
     tools = responses[0]["result"]["tools"]
     names = {t["name"] for t in tools}
     assert names == {"describe_image", "read_text", "inspect_region",
-                     "capabilities"}
+                     "capabilities", "locate_image"}
     for tool in tools:
         assert tool["description"]
         assert tool["inputSchema"]["type"] == "object"

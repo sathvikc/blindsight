@@ -36,6 +36,10 @@ if ocr is not None and ocr.available:
 
 The committed [full QR-code descriptor](../../examples/results/qr_code.descriptor.txt) shows all default sections on the original example. It is a historical snapshot; output can differ by environment.
 
+## Locate a crop in an image
+
+Use `blindsight crop.jpg --locate-in original.jpg -f json` or `locate_image("crop.jpg", "original.jpg")`. This is a separate, explicit local two-image operation, not a descriptor module. See [the result contract](../reference/image-location.md).
+
 ## Output budgets and crop coordinates
 
 Full text remains the default. To bound the text passed to a model, use `descriptor.to_text(max_chars=1200)`, `blindsight image.png --max-chars 1200`, or the MCP `describe_image` / `inspect_region` argument `max_chars: 1200`.

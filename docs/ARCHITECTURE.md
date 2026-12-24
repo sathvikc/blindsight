@@ -129,6 +129,8 @@ CLI: `blindsight IMG [-o FILE] [-f text|json] [-m mod1,mod2] [--enable-plugins] 
 
 Everything else (module payload key names, relations dict shapes) is internal but *contractual between modules*: `layout.py` requires `ocr.data["line_boxes"/"word_boxes"]` and `regions.data["regions"/"baseline_groups"]` and fails loudly if they are renamed.
 
+The separate `locate_image(query, reference)` API does not use the module registry or modify the normal descriptor. It decodes each input once, uses existing OpenCV SIFT with a bounded reciprocal match, constrained robust fit, distributed support and a pixel-agreement check. See [its contract](reference/image-location.md).
+
 ## 5. Dependency rationale
 
 | Dependency | Why | Could it go? |

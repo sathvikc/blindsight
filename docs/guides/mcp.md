@@ -44,13 +44,14 @@ claude mcp add blindsight -- /absolute/path/to/blindsight/.venv/bin/python -m bl
 
 Either way, to also load [third-party plugin modules](../reference/plugins.md) in the server, set `BLINDSIGHT_ENABLE_PLUGINS=1` in the client's `env` block for this server.
 
-Four tools: start with an overview and request details as needed.
+Five tools: start with an overview and request details as needed; use the separate location operation for two images.
 
 | Tool | What it does |
 |---|---|
 | `describe_image` | Full descriptor for a path, URL, data URI, or base64 image — the first call for any image |
 | `read_text` | Document-shaped deep read: OCR in reading order with paragraph breaks, plus ruled tables cell by cell |
 | `inspect_region` | Re-runs extraction on one region *from original pixels (subject to the usual analysis-size cap)* — the model's way to "zoom in" on low-confidence text or small detail |
+| `locate_image` | Compare two local image files; locate a whole query or abstain, with measured image-space evidence ([contract](../reference/image-location.md)) |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
 Use `inspect_region` when the overview cannot resolve small details. Missing or uncertain output is not proof a feature is absent. The server accepts explicit file paths, URLs and inline images, so use it only with trusted clients and appropriate file/network permissions. Decoded URLs are never automatically opened. See [output budgets and coordinate conventions](usage.md#output-budgets-and-crop-coordinates).
