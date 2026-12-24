@@ -1,0 +1,739 @@
+[
+  {
+    "id": "title",
+    "class": "title",
+    "labels": [
+      {
+        "state": "exact",
+        "expected": "APPENDICES",
+        "nearby": [
+          [
+            0,
+            "APPENDICES"
+          ]
+        ],
+        "match_indices": [
+          0
+        ]
+      },
+      {
+        "state": "exact",
+        "expected": "PHYSICAL FEATURES AND SOILS",
+        "nearby": [
+          [
+            1,
+            "APPENDIX A.\u2014PHYSICAL FEATURES AND SOILS OF THE UNITED STATES"
+          ]
+        ],
+        "match_indices": [
+          1
+        ]
+      },
+      {
+        "state": "exact",
+        "expected": "AGRICULTURAL SCHEDULES",
+        "nearby": [
+          [
+            2,
+            "APPENDIX B.\u2014AGRICULTURAL SCHEDULES: 1850 TO 1910"
+          ]
+        ],
+        "match_indices": [
+          2
+        ]
+      }
+    ],
+    "order_pairs": [],
+    "ocr_ms": 722.0,
+    "word_count": 17,
+    "confidence": 80.2,
+    "pass": "original",
+    "numeric_disagreements": null,
+    "table_ms": 47.1,
+    "table_count": 0,
+    "tables": []
+  },
+  {
+    "id": "columns",
+    "class": "prose",
+    "labels": [
+      {
+        "state": "exact",
+        "expected": "The production for all the states, except Georgia and",
+        "nearby": [
+          [
+            0,
+            "The production for all the states, except Georgia and"
+          ]
+        ],
+        "match_indices": [
+          0
+        ]
+      },
+      {
+        "state": "exact",
+        "expected": "The unstable condition of cotton production in Texas",
+        "nearby": [
+          [
+            12,
+            "The unstable condition of cotton production in Texas"
+          ]
+        ],
+        "match_indices": [
+          12
+        ]
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "The weather conditions which affected the crop",
+        "nearby": [
+          [
+            51,
+            "the boll weovil or the fear of its advent."
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "exact",
+        "expected": "of improved varieties of cotton; better seed selection;",
+        "nearby": [
+          [
+            60,
+            "of improved varieties of cotton; better seed selection;"
+          ]
+        ],
+        "match_indices": [
+          60
+        ]
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "As a dry season retards the advance of the boll weevil more than",
+        "nearby": [
+          [
+            80,
+            "Asa dry soagon retards the advance of the boll weevil more than"
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "During 1910 the weevil was found in nearly 30 per cent of the",
+        "nearby": [
+          [
+            112,
+            "During 1910 the weevil was found in nearly 80 per cent of the"
+          ]
+        ],
+        "match_indices": []
+      }
+    ],
+    "order_pairs": [
+      "correct",
+      "unresolved",
+      "unresolved",
+      "unresolved",
+      "unresolved"
+    ],
+    "ocr_ms": 9932.5,
+    "word_count": 1232,
+    "confidence": 93.3,
+    "pass": "original",
+    "numeric_disagreements": null,
+    "table_ms": 32.7,
+    "table_count": 0,
+    "tables": []
+  },
+  {
+    "id": "cotton-table",
+    "class": "statistical-table",
+    "labels": [
+      {
+        "state": "wrong-or-fragment",
+        "expected": "COTTON PRODUCTION IN THE UNITED STATES.",
+        "nearby": [
+          [
+            0,
+            "COTTON PRODUCTION"
+          ],
+          [
+            1,
+            "IN THE UNITED STATES."
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "1910",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "11,965,962",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "12,005,688",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "112,887",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "90,368",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "397,628",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "1899",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "9,507,786",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "114,544",
+        "nearby": [],
+        "match_indices": []
+      }
+    ],
+    "order_pairs": [],
+    "ocr_ms": 7164.5,
+    "word_count": 738,
+    "confidence": 83.0,
+    "pass": "original",
+    "numeric_disagreements": null,
+    "table_ms": 42.6,
+    "table_count": 0,
+    "tables": []
+  },
+  {
+    "id": "cotton-table-crop",
+    "class": "statistical-table-crop",
+    "labels": [
+      {
+        "state": "missing-location",
+        "expected": "1910",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "11,965,962",
+        "nearby": [
+          [
+            0,
+            "11,965,"
+          ],
+          [
+            1,
+            "962"
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "12,005,688",
+        "nearby": [
+          [
+            30,
+            "12,"
+          ],
+          [
+            31,
+            "005,"
+          ],
+          [
+            32,
+            "688"
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "112,887",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "90,368",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "397,628",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "1899",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "9,507,786",
+        "nearby": [
+          [
+            27,
+            "9,"
+          ],
+          [
+            28,
+            "507,"
+          ],
+          [
+            29,
+            "786"
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "114,544",
+        "nearby": [],
+        "match_indices": []
+      }
+    ],
+    "order_pairs": [],
+    "ocr_ms": 1253.5,
+    "word_count": 202,
+    "confidence": 76.8,
+    "pass": "original",
+    "numeric_disagreements": null,
+    "table_ms": 10.2,
+    "table_count": 0,
+    "tables": []
+  },
+  {
+    "id": "county-table",
+    "class": "statistical-table",
+    "labels": [
+      {
+        "state": "exact",
+        "expected": "NEW ENGLAND.",
+        "nearby": [
+          [
+            3,
+            "NEW ENGLAND."
+          ]
+        ],
+        "match_indices": [
+          3
+        ]
+      },
+      {
+        "state": "exact",
+        "expected": "MAINE.",
+        "nearby": [
+          [
+            66,
+            "MAINE."
+          ]
+        ],
+        "match_indices": [
+          66
+        ]
+      },
+      {
+        "state": "missing-location",
+        "expected": "$199,271,998",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "$434,834",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "203,760",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "20,053",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "$103,704,196",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "$621,306",
+        "nearby": [],
+        "match_indices": []
+      }
+    ],
+    "order_pairs": [],
+    "ocr_ms": 15474.7,
+    "word_count": 1232,
+    "confidence": 60.3,
+    "pass": "binarized",
+    "numeric_disagreements": [
+      {
+        "original": "110",
+        "alternative": "1010"
+      },
+      {
+        "original": "19,132,800",
+        "alternative": "10,138,800"
+      },
+      {
+        "original": "6,896,850)",
+        "alternative": "0,896,"
+      },
+      {
+        "original": "$29,917,687",
+        "alternative": "$38,917,647"
+      },
+      {
+        "original": "$2,100,008",
+        "alternative": "93,200,008"
+      },
+      {
+        "original": "g494,e24",
+        "alternative": "\u2014g454,e94|"
+      },
+      {
+        "original": "554",
+        "alternative": "584"
+      },
+      {
+        "original": "9,214",
+        "alternative": "0,214,"
+      },
+      {
+        "original": "920",
+        "alternative": "020"
+      },
+      {
+        "original": "430",
+        "alternative": "490"
+      },
+      {
+        "original": "443,",
+        "alternative": "13)"
+      },
+      {
+        "original": "220,",
+        "alternative": "44,220,"
+      },
+      {
+        "original": "1,",
+        "alternative": "1"
+      },
+      {
+        "original": "4)",
+        "alternative": "4"
+      },
+      {
+        "original": "784",
+        "alternative": "704"
+      },
+      {
+        "original": "52,",
+        "alternative": "652,"
+      },
+      {
+        "original": "424",
+        "alternative": "124"
+      },
+      {
+        "original": "4",
+        "alternative": "6"
+      },
+      {
+        "original": "Bo3)",
+        "alternative": "303,"
+      },
+      {
+        "original": "400",
+        "alternative": "460"
+      }
+    ],
+    "table_ms": 38.0,
+    "table_count": 0,
+    "tables": []
+  },
+  {
+    "id": "general-form",
+    "class": "blank-form",
+    "labels": [
+      {
+        "state": "exact",
+        "expected": "CENSUS OF AGRICULTURE, 1909.",
+        "nearby": [
+          [
+            7,
+            "CENSUS OF AGRICULTURE, 1909."
+          ]
+        ],
+        "match_indices": [
+          7
+        ]
+      },
+      {
+        "state": "exact",
+        "expected": "GENERAL SCHEDULE.",
+        "nearby": [
+          [
+            8,
+            "GENERAL SCHEDULE."
+          ]
+        ],
+        "match_indices": [
+          8
+        ]
+      },
+      {
+        "state": "exact",
+        "expected": "INFORMATION CONCERNING FARM OPERATOR:",
+        "nearby": [
+          [
+            27,
+            "INFORMATION CONCERNING FARM OPERATOR:"
+          ]
+        ],
+        "match_indices": [
+          27
+        ]
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "FARM EXPENSES:",
+        "nearby": [
+          [
+            30,
+            "Fanu Expenses:"
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "FARM ACREAGE APRIL 15, 1910:",
+        "nearby": [
+          [
+            55,
+            "Far acrtagnm Arrit 15, 1910:"
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "DOMESTIC ANIMALS ON FARM APRIL 15, 1910:",
+        "nearby": [
+          [
+            56,
+            "DOMESTIC ANDIALS ON FARM APRIL 15, 1910:"
+          ]
+        ],
+        "match_indices": []
+      }
+    ],
+    "order_pairs": [],
+    "ocr_ms": 14643.4,
+    "word_count": 772,
+    "confidence": 73.8,
+    "pass": "original",
+    "numeric_disagreements": null,
+    "table_ms": 980.4,
+    "table_count": 1,
+    "tables": [
+      {
+        "rows": 2,
+        "cols": 4,
+        "cells": [
+          [
+            "Char. Ine,",
+            "Eqh",
+            "Livestock.",
+            "Products. .\u2018Prodnets nat fed."
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plantation-form",
+    "class": "blank-form",
+    "labels": [
+      {
+        "state": "exact",
+        "expected": "PLANTATION SCHEDULE.",
+        "nearby": [
+          [
+            3,
+            "PLANTATION SCHEDULE."
+          ]
+        ],
+        "match_indices": [
+          3
+        ]
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "PLANTATION SCHEDULE: PART II.",
+        "nearby": [
+          [
+            4,
+            "PLANTATION SCHEDULE: PART 36"
+          ]
+        ],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "ACRES.",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "exact",
+        "expected": "VALUES.",
+        "nearby": [
+          [
+            64,
+            "VALUES."
+          ]
+        ],
+        "match_indices": [
+          64
+        ]
+      },
+      {
+        "state": "missing-location",
+        "expected": "Cotton.",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "missing-location",
+        "expected": "Corn.",
+        "nearby": [],
+        "match_indices": []
+      },
+      {
+        "state": "wrong-or-fragment",
+        "expected": "Farms of tenants.",
+        "nearby": [
+          [
+            36,
+            "Fatma of tonants,"
+          ]
+        ],
+        "match_indices": []
+      }
+    ],
+    "order_pairs": [],
+    "ocr_ms": 4631.9,
+    "word_count": 198,
+    "confidence": 47.2,
+    "pass": "binarized",
+    "numeric_disagreements": [
+      {
+        "original": "38",
+        "alternative": "8"
+      },
+      {
+        "original": "Sy100",
+        "alternative": "\u00a3)100"
+      },
+      {
+        "original": "m1.",
+        "alternative": "36"
+      },
+      {
+        "original": "1910,",
+        "alternative": "1910."
+      },
+      {
+        "original": "\u201cyouxT0o",
+        "alternative": "\u201cqouIyH0O"
+      },
+      {
+        "original": "30",
+        "alternative": "10"
+      },
+      {
+        "original": "\u00ab(58K",
+        "alternative": "e594,"
+      }
+    ],
+    "table_ms": 35.9,
+    "table_count": 0,
+    "tables": []
+  },
+  {
+    "id": "paper-margin",
+    "class": "negative-blank",
+    "labels": [],
+    "order_pairs": [],
+    "ocr_ms": 631.8,
+    "word_count": 0,
+    "confidence": null,
+    "pass": "original",
+    "numeric_disagreements": null,
+    "table_ms": 6.4,
+    "table_count": 0,
+    "tables": []
+  },
+  {
+    "id": "blank-grid",
+    "class": "negative-blank-grid",
+    "labels": [],
+    "order_pairs": [],
+    "ocr_ms": 408.9,
+    "word_count": 0,
+    "confidence": null,
+    "pass": "original",
+    "numeric_disagreements": null,
+    "table_ms": 1.4,
+    "table_count": 0,
+    "tables": []
+  }
+]
