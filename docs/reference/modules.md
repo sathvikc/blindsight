@@ -8,12 +8,13 @@
 | Which visible rectangles enclose others? | `containment` | Inspect side strips and parent IDs. |
 | Is there a route inside a measured outline? | `scoped_diagram` | Check frame ancestry and local links. Experimental. |
 | What is the estimated outline of a marked sheet? | `page_outline` | Check sampled contrast along all four edges; opt-in. |
+| Where do repeated small outlines contain visible ink? | `control_marks` | Check outline samples, interior ink and ambiguity; opt-in. |
 | What does a QR or product label encode? | `codes` | Check format and value; printed text is separate OCR evidence. |
 | What text appears in a drawn grid? | `ocr,tables` | Confirm important digits and cell associations. |
 | Which colored regions and labels are present? | `ocr,regions,colors` | Inspect positions and confirm label/value pairings. |
 | What's the size or capture metadata? | `stats,exif` | Metadata can be missing or wrong. |
 
-Omit the selector for the default descriptor. `diagram`, `containment`, `scoped_diagram` and `page_outline` run only when explicitly selected. Choosing fewer modules omits other evidence; unknown names and empty selections fail before image loading. To request derived layout, select `ocr,regions`. Plugins remain opt-in.
+Omit the selector for the default descriptor. `diagram`, `containment`, `scoped_diagram`, `page_outline` and `control_marks` run only when explicitly selected. Choosing fewer modules omits other evidence; unknown names and empty selections fail before image loading. To request derived layout, select `ocr,regions`. Plugins remain opt-in.
 
 ## What it extracts
 
@@ -29,6 +30,8 @@ Omit the selector for the default descriptor. `diagram`, `containment`, `scoped_
 | `diagram`   | opt-in box graph with normalized polylines, detected arrowheads and unresolved contact counts |
 | `containment` | opt-in rectangular frame bounds, four measured side strips and nearest enclosing frames |
 | `scoped_diagram` | experimental opt-in local diagram graphs and frame ancestry |
+| `page_outline` | opt-in estimated quad with sampled boundary contrast |
+| `control_marks` | opt-in small outlined geometry, interior ink state and sampled evidence |
 | `shapes`    | reported contour count, shape class, size, position                         |
 | `faces`     | face count and rough positions (classical Haar cascades)          |
 | `codes`     | QR / barcode values                                               |

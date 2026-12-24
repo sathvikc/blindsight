@@ -46,3 +46,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** a skew angle alone cannot locate an oblique page. Largest-contour detection can confidently select a decorative frame, texture, or ambiguous sheet.
 - **Alternatives:** largest contour with no evidence, guessed edges without contrast support, automatic rectification everywhere, trained page classifier.
 - **Trade-off:** narrow supported geometry; deliberately reject low contrast, blank, and unsupported ambiguity, and never distinguish visually identical paper/screens. Small gaps or corner cuts can still pass; the rectified aspect ratio and text orientation are not known. [Frozen evidence](../../benchmark/page_geometry/README.md).
+
+## Small outlined marks (0.14.0)
+
+- **Decision:** a separate opt-in measures repeated small bright-background outlines with local rim and interior-ink evidence, no OCR association or control semantics.
+- **Reason:** generic shape analysis discards many small regions and cannot distinguish interior ink from an outline. Group and nearby-stroke evidence help avoid isolated contours and text glyphs.
+- **Alternatives:** classify all squares or circles, infer values from OCR, or train a form/UI recognizer. These would make unmeasured assumptions or broaden the task beyond local evidence.
+- **Trade-off:** limited vertical groups, misses small/dark/obscured controls or unsupported fill styles, and cannot distinguish visually identical decorative geometry from a control. No new dependencies. [Frozen evidence](../../benchmark/control_marks/README.md).

@@ -23,7 +23,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
     Args:
         path: Filesystem path to the image.
         modules: Optional subset of module names to run (e.g. ``["ocr",
-            "colors"]``). ``None`` runs the default modules. Select "diagram", "containment", "scoped_diagram" or "page_outline" explicitly.
+            "colors"]``). ``None`` runs the default modules. Select "diagram", "containment", "scoped_diagram", "page_outline" or "control_marks" explicitly.
         enable_plugins: Also discover and run third-party modules registered
             via the ``blindsight.modules`` entry-point group (see
             :mod:`blindsight.plugins`). Off by default: a plugin runs

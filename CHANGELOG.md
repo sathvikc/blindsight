@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.14.0] — Unreleased
+
+### Added
+
+- Explicit `control_marks` finds repeated small outlined squares or circles with adjacent strokes and reports measured interior ink. Includes bounding boxes, sampled outline support and ambiguous states; does not infer selection, consent or text. Default extraction is unchanged. [Usage and limitations](docs/reference/control-marks.md); [frozen evidence](benchmark/control_marks/README.md).
+
 ## [0.13.0] — Unreleased
 
 ### Added
