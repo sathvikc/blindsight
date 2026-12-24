@@ -1,0 +1,66 @@
+flow01 {'oracle_positive': 3, 'oracle_negative': 2, 'oracle_positive_ok': 3, 'oracle_nearest_positive_ok': 3, 'oracle_abstain': 2, 'oracle_negative_ok': 2, 'oracle_nearest_false': 2, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'detector_oracle_positive_ok': 3, 'detector_oracle_abstain': 2, 'detector_oracle_negative_ok': 2, 'actual_ocr_lines': 0, 'exact_text_matches': 0, 'annotated_lines': 5, 'expected_paths': 1}
+problem {'oracle_positive': 10, 'oracle_negative': 2, 'oracle_positive_ok': 10, 'oracle_nearest_positive_ok': 10, 'oracle_abstain': 2, 'oracle_negative_ok': 2, 'oracle_nearest_false': 2, 'annotated_nodes': 10, 'detected_nodes': 10, 'matched_nodes': 10, 'detector_oracle_positive_ok': 9, 'detector_oracle_abstain': 3, 'detector_oracle_negative_ok': 2, 'actual_ocr_lines': 6, 'unrated_ocr_lines': 5, 'unrated_definite_lines': 4, 'actual_exact_positive_ok': 1, 'actual_nearest_positive_ok': 1, 'exact_text_matches': 1, 'annotated_lines': 12, 'expected_paths': 1}
+flow {'oracle_positive': 9, 'oracle_negative': 2, 'oracle_positive_ok': 9, 'oracle_nearest_positive_ok': 9, 'oracle_abstain': 2, 'oracle_negative_ok': 2, 'oracle_nearest_false': 2, 'annotated_nodes': 3, 'detected_nodes': 10, 'matched_nodes': 3, 'detector_oracle_positive_ok': 9, 'detector_oracle_abstain': 2, 'detector_oracle_negative_ok': 2, 'actual_ocr_lines': 33, 'actual_exact_positive_ok': 8, 'actual_nearest_positive_ok': 9, 'actual_exact_abstain': 3, 'actual_exact_negative_ok': 2, 'actual_nearest_false': 2, 'unrated_ocr_lines': 22, 'unrated_definite_lines': 7, 'exact_text_matches': 11, 'annotated_lines': 11}
+example {'oracle_positive': 0, 'oracle_negative': 0, 'annotated_nodes': 0, 'detected_nodes': 0, 'matched_nodes': 0, 'actual_ocr_lines': 0, 'exact_text_matches': 0, 'annotated_lines': 0}
+drawn_0 {'oracle_positive': 3, 'oracle_negative': 0, 'oracle_positive_ok': 3, 'oracle_nearest_positive_ok': 3, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'detector_oracle_positive_ok': 3, 'actual_ocr_lines': 1, 'unrated_ocr_lines': 1, 'exact_text_matches': 0, 'annotated_lines': 3, 'expected_paths': 2, 'observed_paths': 2}
+drawn_1 {'oracle_positive': 3, 'oracle_negative': 1, 'oracle_positive_ok': 3, 'oracle_nearest_positive_ok': 3, 'oracle_abstain': 1, 'oracle_negative_ok': 1, 'oracle_nearest_false': 1, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'detector_oracle_positive_ok': 3, 'detector_oracle_abstain': 1, 'detector_oracle_negative_ok': 1, 'actual_ocr_lines': 0, 'exact_text_matches': 0, 'annotated_lines': 4, 'expected_paths': 2, 'observed_paths': 2}
+drawn_2 {'oracle_positive': 3, 'oracle_negative': 1, 'oracle_positive_ok': 3, 'oracle_nearest_positive_ok': 3, 'oracle_abstain': 1, 'oracle_negative_ok': 1, 'oracle_nearest_false': 1, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'detector_oracle_positive_ok': 3, 'detector_oracle_abstain': 1, 'detector_oracle_negative_ok': 1, 'actual_ocr_lines': 2, 'unrated_ocr_lines': 1, 'actual_exact_abstain': 1, 'actual_exact_negative_ok': 1, 'actual_nearest_false': 1, 'exact_text_matches': 1, 'annotated_lines': 4, 'expected_paths': 2, 'observed_paths': 2}
+drawn_3 {'oracle_positive': 4, 'oracle_negative': 0, 'oracle_positive_ok': 4, 'oracle_nearest_positive_ok': 4, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'detector_oracle_positive_ok': 4, 'actual_ocr_lines': 2, 'actual_exact_positive_ok': 2, 'actual_nearest_positive_ok': 2, 'exact_text_matches': 2, 'annotated_lines': 4, 'expected_paths': 2, 'observed_paths': 2, 'paths_with_some_lines': 1}
+drawn_4 {'oracle_positive': 3, 'oracle_negative': 1, 'oracle_positive_ok': 3, 'oracle_nearest_positive_ok': 3, 'oracle_abstain': 1, 'oracle_negative_ok': 1, 'oracle_nearest_false': 1, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'detector_oracle_positive_ok': 3, 'detector_oracle_abstain': 1, 'detector_oracle_negative_ok': 1, 'actual_ocr_lines': 2, 'unrated_ocr_lines': 1, 'actual_exact_abstain': 1, 'actual_exact_negative_ok': 1, 'actual_nearest_false': 1, 'exact_text_matches': 1, 'annotated_lines': 4}
+drawn_5 {'oracle_positive': 0, 'oracle_negative': 0, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'actual_ocr_lines': 0, 'exact_text_matches': 0, 'annotated_lines': 0}
+drawn_6 {'oracle_positive': 3, 'oracle_negative': 1, 'oracle_positive_ok': 3, 'oracle_nearest_positive_ok': 3, 'oracle_abstain': 1, 'oracle_negative_ok': 1, 'oracle_nearest_false': 1, 'annotated_nodes': 3, 'detected_nodes': 3, 'matched_nodes': 3, 'detector_oracle_positive_ok': 3, 'detector_oracle_abstain': 1, 'detector_oracle_negative_ok': 1, 'actual_ocr_lines': 2, 'unrated_ocr_lines': 1, 'actual_exact_abstain': 1, 'actual_exact_negative_ok': 1, 'actual_nearest_false': 1, 'exact_text_matches': 1, 'annotated_lines': 4, 'expected_paths': 2, 'observed_paths': 2}
+totals {
+  "public": {
+    "actual_exact_abstain": 3,
+    "actual_exact_negative_ok": 2,
+    "actual_exact_positive_ok": 9,
+    "actual_nearest_false": 2,
+    "actual_nearest_positive_ok": 10,
+    "actual_ocr_lines": 39,
+    "annotated_lines": 28,
+    "annotated_nodes": 16,
+    "detected_nodes": 23,
+    "detector_oracle_abstain": 7,
+    "detector_oracle_negative_ok": 6,
+    "detector_oracle_positive_ok": 21,
+    "exact_text_matches": 12,
+    "expected_paths": 2,
+    "matched_nodes": 16,
+    "oracle_abstain": 6,
+    "oracle_nearest_false": 6,
+    "oracle_nearest_positive_ok": 22,
+    "oracle_negative": 6,
+    "oracle_negative_ok": 6,
+    "oracle_positive": 22,
+    "oracle_positive_ok": 22,
+    "unrated_definite_lines": 11,
+    "unrated_ocr_lines": 27
+  },
+  "synthetic": {
+    "actual_exact_abstain": 3,
+    "actual_exact_negative_ok": 3,
+    "actual_exact_positive_ok": 2,
+    "actual_nearest_false": 3,
+    "actual_nearest_positive_ok": 2,
+    "actual_ocr_lines": 9,
+    "annotated_lines": 23,
+    "annotated_nodes": 21,
+    "detected_nodes": 21,
+    "detector_oracle_abstain": 4,
+    "detector_oracle_negative_ok": 4,
+    "detector_oracle_positive_ok": 19,
+    "exact_text_matches": 5,
+    "expected_paths": 10,
+    "matched_nodes": 21,
+    "observed_paths": 10,
+    "oracle_abstain": 4,
+    "oracle_nearest_false": 4,
+    "oracle_nearest_positive_ok": 19,
+    "oracle_negative": 4,
+    "oracle_negative_ok": 4,
+    "oracle_positive": 19,
+    "oracle_positive_ok": 19,
+    "paths_with_some_lines": 1,
+    "unrated_ocr_lines": 4
+  }
+}
