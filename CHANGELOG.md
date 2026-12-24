@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.8.0] — Unreleased
+
+- Select `diagram` in Python, CLI or MCP to trace orthogonal box connections and arrowheads. Query a route with `ImageDescriptor.diagram_path()`. Default extraction stays unchanged. The new built-in reserves the plugin name `diagram`. [Measured coverage and errors](benchmark/diagrams/README.md).
+
 ## [0.7.4] — Unreleased
 
 - Keep color analysis available on tiny images and thin downscaled images by using up to three nonempty grid cells per axis. JSON grids can now have one to three rows and columns; the text labels describe whole axes, halves or thirds without inventing cells. Normal 3×3 output is unchanged. [Regression evidence](benchmark/tiny_colors/README.md).

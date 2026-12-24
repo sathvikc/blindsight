@@ -6,7 +6,7 @@ Developer documentation. Target: a new developer productive in under an hour. Fo
 
 Sending an image to a multimodal LLM is accurate but expensive (hundreds to thousands of input tokens per image), and text-only models cannot accept images at all. Yet a large share of real questions about images are **factual, not perceptual**: *what does this screenshot say?*, *what URL is in this QR code?*, *which bar is tallest?*, *what are the brand colours?* Those answers live in symbolic facts that plain text carries perfectly.
 
-Blindsight extracts exactly those facts with **classical image processing only** (no ML models, no GPU, no model API) and emits a compact, deterministic text descriptor a language model can reason over. The design intent is a *cheap first pass*: try the descriptor; fall back to the real image only when the question is genuinely perceptual. The tool is deliberately honest — it measures, it never interprets, and it prefers emitting nothing to inventing structure ("anti-hallucination" is a first-class design constraint, encoded as named thresholds).
+Blindsight extracts exactly those facts with local CPU processing (the face cascade and optional Tesseract use trained components) and emits a compact, deterministic text descriptor a language model can reason over. The design intent is a *cheap first pass*: try the descriptor; fall back to the real image only when the question is genuinely perceptual. The tool is deliberately honest — it measures, it never interprets, and it prefers emitting nothing to inventing structure ("anti-hallucination" is a first-class design constraint, encoded as named thresholds).
 
 Measured on the 11 showcase images / 36 questions (single graded pass, GPT-5 mini): **factual 93% (descriptor) vs 94% (vision)** at **32% fewer input tokens**; perceptual 11% vs 100% — the low perceptual score is the honest "send the image" signal, not a failure.
 
@@ -48,6 +48,8 @@ Three load-bearing decisions:
 2. **Modules are independent and fallible.** The orchestrator wraps every module call; `ModuleUnavailable` (missing optional dep) and any other exception both become an `available=False` result with a note. A broken module degrades one section, never the descriptor.
 3. **All geometry is relative** (fractions 0.0–1.0 of image extent). This is what lets `layout.py` link OCR text to regions with pure arithmetic even though OCR ran on the original-size image and regions ran on a ≤256px thumbnail.
 
+The opt-in `diagram` module runs only when explicitly named. [Design, limitations and roadmap](design/DIAGRAMS.md).
+
 The diagram above shows the built-in path (`modules.REGISTRY`); when a caller opts into `enable_plugins=True`, `extract()` iterates `modules.load_registry(enable_plugins=True)` instead, which is `REGISTRY` with validated third-party modules appended after it (§3, `plugins.py`) — the loop body is otherwise identical, including the same per-module `ModuleUnavailable`/`Exception` handling.
 
 ## 3. Module-by-module walkthrough
@@ -88,6 +90,7 @@ Third-party packages can satisfy this same contract from outside the repo and re
 | `colors` | Pillow median-cut quantisation (≤200px thumbnail, 8 bins) | dominant palette (≥4% coverage, top 5), *accent* colours (0.4–4% coverage, chromatic, hue not already dominant — catches brand marks), up to 3×3 grid (one cell per working pixel on axes shorter than three pixels, including downscaled thin images) where each cell reports its *most common* colour (bucketed mode, not mean — a mean invents colours that exist nowhere), grayscale flag |
 | `regions` | Quantise ≤256px copy (10 bins) → per-bin connected components (OpenCV), morphological open to kill speckle | Per region: colour name+hex, area fraction, bbox (relative), 3×3 position, smooth/textured, background flag (touches all 4 edges + ≥30% area). Then delegates to `relations.py` for bands / stacks / gradients / baseline groups / left-edge groups |
 | `structure` | Auto-Canny (thresholds from median intensity) + probabilistic Hough | edge density, line orientations present (h/v/diagonal), layout character (minimal/structured/busy) |
+| `diagram` | Two-level contours, component contacts and orthogonal stroke tracing | Explicit selection only. Boxes, endpoint IDs, normalized paths and arrowheads. `ImageDescriptor.diagram_path()` returns link indices. |
 | `shapes` | Canny → dilate → external contours → Douglas-Peucker + circularity | reported contour count, class (triangle/square/rectangle/circle/polygon(n)/blob), size bucket, position. Large (≥15%) irregular polygons/blobs and blob contours with a minimum-area rectangle aspect ratio ≥12:1 are dropped. This favors precision over recall, can omit thin filled rectangles, and does not count physical objects |
 | `faces` | OpenCV Haar cascades, frontal + profile, IoU>0.5 dedup | count + rough positions only; never identity |
 | `codes` | OpenCV QR and optional linear detector, or explicit ZXing-C++ | Values, format, reader and per-detector status. See [measurements and failure modes](../benchmark/codes/README.md) |

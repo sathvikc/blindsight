@@ -287,7 +287,9 @@ def render(data: dict) -> list[str]:
             + "--"
             + (">" if b in link["heads"] else "")
         )
-        lines.append(f"#{a} {arrow} #{b} ({len(link['path']) - 2} bends)")
+        bends = len(link["path"]) - 2
+        shape = "straight" if not bends else ("1 bend" if bends == 1 else f"{bends} bends")
+        lines.append(f"#{a} {arrow} #{b} ({shape})")
     if not data["links"]:
         lines.append("No supported links")
     if data["rejected"]:

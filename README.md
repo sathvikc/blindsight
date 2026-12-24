@@ -8,12 +8,46 @@ Extract checkable facts from images as text or JSON on a local CPU. No hosted in
 
 | Task | Select | What to check |
 |---|---|---|
+| Trace box connections and arrowheads | `diagram` | Inspect the path and check gaps or crossings. Select explicitly. |
 | Read a QR or product label | `codes` | Check both the decoded value and the reported format. Printed digits are separate OCR evidence. |
 | Read a receipt or drawn grid | `ocr` or `ocr,tables` | Verify critical digits against the original. OCR confidence can be misleading. |
 | Compare chart bars or locate a label | `regions` or `ocr,regions,colors` | Layout is derived when OCR text and regions overlap. |
 | Check size or capture metadata | `stats,exif` | Metadata can be missing or wrong. |
 
-Omit the selector for the full descriptor. Selecting fewer modules saves work and omits other evidence. Unknown names and empty selections are errors. Use `ocr,regions` to request the inputs for `layout`. Plugins remain opt-in.
+Omit the selector for the default descriptor. Add `diagram` to an explicit selection for box connections. Selecting fewer modules saves work and omits other evidence. Unknown names and empty selections are errors. Use `ocr,regions` to request the inputs for `layout`. Plugins remain opt-in.
+
+### Follow a route through a diagram
+
+Can you get from box 0 to box 2 by following the arrows? The [runnable example](examples/diagram_paths.py) draws two diagrams with the same boxes. The first has a bent path through box 3. In the second, a gap breaks the path. Both leave box 1 isolated even though it sits between 0 and 2.
+
+```sh
+# From the checkout with dependencies installed. Choose a new directory.
+PYTHONPATH=. python examples/diagram_paths.py demo-routes
+python blindsight.py demo-routes/whole.png -m diagram -f json
+```
+
+```python
+from blindsight import extract
+
+d = extract("demo-routes/whole.png", modules=["diagram"])
+print(d.to_text())
+route = d.diagram_path(0, 2)  # [0, 1] are indices into links
+if route is not None:
+    graph = d.get("diagram").data
+    for index in route:
+        print(graph["links"][index])  # ends, arrowheads and measured path
+```
+
+For MCP use `{"source":"demo-routes/whole.png","modules":["diagram"],"format":"json"}` with `describe_image` or add crop coordinates with `inspect_region`.
+
+- `nodes` have local integer IDs and approximate `box` bounds [left, top, right, bottom], right and bottom exclusive. Box candidates can include table cells and empty loops. IDs can change after cropping or rescaling.
+- A link joins two `ends`. Its ordered `path` runs from the first end to the second and includes bend points. All coordinates are normalized to the image or crop. `heads` lists endpoint IDs where the detector found a filled arrowhead. Either, both or neither can have one. The order in `ends` alone carries no direction.
+- `diagram_path(start, end)` returns a shortest sequence of link indices following heads. Use `directed=False` to follow any supported stroke. The same node gives `[]`. Invalid IDs on an available graph raise `ValueError`. `None` means the route lacks evidence or the module was omitted or unavailable. Check `d.get("diagram")` for status.
+- `rejected` counts unresolved components near detected boxes by reason. It cannot count everything missed. Thin antialiased lines, touching text, crossings, dashed or diagonal routes, nesting and dark fills can defeat tracing.
+
+This opt-in module uses only local pixel geometry. It needs no OCR, model, color key, region hint or extra dependency. Selecting `ocr` separately invokes a trained recognizer. Blindsight makes no claim about the boxes' meanings or the real-world process.
+
+On [21 held-out cases](benchmark/diagrams/README.md), it found 25/31 synthetic and 7/19 public connections with zero extra connections and two extra box candidates. [Design and next steps](docs/design/DIAGRAMS.md).
 
 ### Read a code
 
@@ -172,6 +206,7 @@ A text-only client can use the measured facts without receiving the image. For s
 | `regions`   | coloured regions with geometry, plus relations: bands, gradients, row stacks, shared baselines/left edges with per-element sizes |
 | `layout`*   | links OCR text to the region it sits in; labels baseline elements with the text below them |
 | `structure` | edge density, dominant line orientations, layout character        |
+| `diagram`   | opt-in box graph with normalized polylines, detected arrowheads and unresolved contact counts |
 | `shapes`    | reported contour count, shape class, size, position                         |
 | `faces`     | face count and rough positions (classical Haar cascades)          |
 | `codes`     | QR / barcode values                                               |

@@ -174,4 +174,3 @@ if __name__ == "__main__":
         (HERE / "cases.json").write_text(result)
     elif result != (HERE / "cases.json").read_text():
         raise SystemExit("Rasters differ from freeze. Check fonts and renderer versions.")
-
