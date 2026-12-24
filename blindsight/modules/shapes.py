@@ -24,6 +24,7 @@ except ImportError:  # pragma: no cover
 
 _MIN_AREA_FRAC = 0.005   # ignore contours smaller than 0.5% of the image
 _MAX_SHAPES = 12
+_MIN_LINE_ASPECT = 12.0  # a two-vertex approximation this elongated is a stroke, not supported shape evidence
 
 
 def _classify(contour: np.ndarray) -> str:
@@ -71,8 +72,15 @@ def run(ctx: ImageContext) -> dict[str, Any]:
             continue
         cx = moments["m10"] / moments["m00"]
         cy = moments["m01"] / moments["m00"]
+        kind = _classify(contour)
+        if kind == "blob":
+            # Dilated thin strokes have nonzero contour area, but a nearly
+            # one-dimensional approximation does not support a closed symbol.
+            _, (rw, rh), _ = cv2.minAreaRect(contour)
+            if max(rw, rh) / max(min(rw, rh), 1.0) >= _MIN_LINE_ASPECT:
+                continue
         shapes.append({
-            "shape": _classify(contour),
+            "shape": kind,
             "size": size_bucket(area, image_area),
             "position": region_name(cx, cy, w, h),
             "area_frac": round(area / image_area, 3),
