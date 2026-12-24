@@ -5,7 +5,7 @@ Each module exposes: NAME:  str                      machine key TITLE: str     
 Modules are intentionally independent: one failing never aborts the others.
 """
 
-from . import (codes, colors, diagram, exif, faces, ocr, regions, shapes, stats,
+from . import (codes, colors, containment, diagram, exif, faces, ocr, regions, shapes, stats,
                structure, tables)
 
 # Output order is deliberate: cheap factual signals first (stats, text),
@@ -13,10 +13,10 @@ from . import (codes, colors, diagram, exif, faces, ocr, regions, shapes, stats,
 # because they are the same kind of signal — verbatim text, with its
 # row/column associations preserved.
 REGISTRY = [stats, ocr, tables, colors, regions, structure, shapes, faces,
-            codes, exif, diagram]
+            codes, exif, diagram, containment]
 
 # Explicit selection only. Keep the cost and contents of default requests stable.
-OPT_IN = (diagram,)
+OPT_IN = (diagram, containment)
 
 __all__ = ["REGISTRY", "load_registry"]
 

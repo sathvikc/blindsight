@@ -102,6 +102,37 @@ class ImageDescriptor:
                     queue.append(target)
         return None
 
+    def containment_path(self, ancestor: int, child: int) -> list[int] | None:
+        """Return frame IDs from ancestor to child, or None without a measured path.
+
+        IDs are local to the opt-in containment module. The nearest *observed*
+        enclosing frame need not be the true semantic parent. Omitted/unavailable
+        modules return None. Invalid IDs on available data raise ValueError.
+        """
+        result = self.get("containment")
+        if result is None or not result.available:
+            return None
+        frames = result.data["frames"]
+        if any(type(i) is not int or not 0 <= i < len(frames) for i in (ancestor, child)):
+            raise ValueError("expected containment frame IDs from this descriptor")
+        path = [child]
+        while child != ancestor:
+            child = frames[child]["parent"]
+            if child is None:
+                return None
+            path.append(child)
+        return path[::-1]
+
+    def containment_children(self, parent: int) -> list[int] | None:
+        """Return measured immediate child IDs, or None if omitted/unavailable."""
+        result = self.get("containment")
+        if result is None or not result.available:
+            return None
+        frames = result.data["frames"]
+        if type(parent) is not int or not 0 <= parent < len(frames):
+            raise ValueError("expected containment frame ID from this descriptor")
+        return [f["id"] for f in frames if f["parent"] == parent]
+
     def to_text(self, *, max_chars: int | None = None) -> str:
         """Render the descriptor as a single LLM-friendly text block."""
         from .formatter import to_text
