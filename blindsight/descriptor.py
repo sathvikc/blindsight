@@ -27,17 +27,15 @@ def _valid_id(value: Any, count: int) -> bool:
     return type(value) is int and 0 <= value < count
 
 
-def _diagram_path(data: Any, start: int, end: int, *, directed: bool) -> list[int] | None:
-    """Validate the graph and return its shortest observed link path."""
-    from collections import defaultdict, deque
-
+def _diagram_links(data: Any) -> tuple[int, tuple[tuple[int, int, tuple[int, ...]], ...]]:
+    """Validate node IDs and snapshot each link's endpoints and heads."""
     malformed = "malformed diagram graph data"
     count = len(_indexed_records(data, "nodes", malformed))
     links = data.get("links")
     if not isinstance(links, list):
         raise ValueError(malformed)
-    neighbors = defaultdict(list)
-    for index, link in enumerate(links):
+    validated = []
+    for link in links:
         if not isinstance(link, dict):
             raise ValueError(malformed)
         ends, heads = link.get("ends"), link.get("heads")
@@ -48,6 +46,17 @@ def _diagram_path(data: Any, start: int, end: int, *, directed: bool) -> list[in
                 or len(set(heads)) != len(heads)):
             raise ValueError(malformed)
         a, b = ends
+        validated.append((a, b, tuple(heads)))
+    return count, tuple(validated)
+
+
+def _diagram_path(data: Any, start: int, end: int, *, directed: bool) -> list[int] | None:
+    """Validate the graph and return its shortest observed link path."""
+    from collections import defaultdict, deque
+
+    count, links = _diagram_links(data)
+    neighbors = defaultdict(list)
+    for index, (a, b, heads) in enumerate(links):
         for u, v in ((a, b), (b, a)):
             if not directed or v in heads:
                 neighbors[u].append((v, index))
@@ -92,6 +101,40 @@ def _containment_parents(data: Any) -> list[int | None]:
             node = parents[node]
         settled.update(seen)
     return parents
+
+
+def _scoped_graphs(data: Any) -> tuple[tuple[int | None, ...], dict[int, dict]]:
+    """Validate the forest and scope IDs before any ancestry walk.
+
+    Snapshot parent IDs as a tuple. Neither text rendering nor queries follow
+    mutable dictionaries, and duplicate or non-integer frame IDs cannot alias
+    another graph. Graph-specific fields are validated separately when used.
+    """
+    malformed = "malformed scoped diagram data"
+    if not isinstance(data, dict):
+        raise ValueError(malformed)
+    parents = tuple(_containment_parents(data.get("containment")))
+    scopes = data.get("scopes")
+    if not isinstance(scopes, list):
+        raise ValueError(malformed)
+    by_frame = {}
+    for scope in scopes:
+        if (not isinstance(scope, dict)
+                or not _valid_id(scope.get("frame"), len(parents))
+                or scope["frame"] in by_frame
+                or not isinstance(scope.get("graph"), dict)):
+            raise ValueError(malformed)
+        by_frame[scope["frame"]] = scope["graph"]
+    return parents, by_frame
+
+
+def _frame_ancestry(parents: tuple[int | None, ...], frame: int) -> list[int]:
+    """Return root-to-frame IDs from an already validated parent snapshot."""
+    chain = [frame]
+    while (parent := parents[frame]) is not None:
+        chain.append(parent)
+        frame = parent
+    return chain[::-1]
 
 
 @dataclass
@@ -218,34 +261,15 @@ class ImageDescriptor:
         result = self.get("scoped_diagram")
         if result is None or not result.available:
             return None
-        data = result.data
-        malformed = "malformed scoped diagram data"
-        if not isinstance(data, dict):
-            raise ValueError(malformed)
-        parents = _containment_parents(data.get("containment"))
+        parents, by_frame = _scoped_graphs(result.data)
         if not _valid_id(frame, len(parents)):
             raise ValueError("expected scoped diagram frame ID")
-        scopes = data.get("scopes")
-        if not isinstance(scopes, list):
-            raise ValueError(malformed)
-        by_frame = {}
-        for scope in scopes:
-            if (not isinstance(scope, dict)
-                    or not _valid_id(scope.get("frame"), len(parents))
-                    or scope["frame"] in by_frame
-                    or not isinstance(scope.get("graph"), dict)):
-                raise ValueError(malformed)
-            by_frame[scope["frame"]] = scope["graph"]
         if frame not in by_frame:
             return None
         links = _diagram_path(by_frame[frame], start, end, directed=directed)
         if links is None:
             return None
-        chain = []
-        while frame is not None:
-            chain.append(frame)
-            frame = parents[frame]
-        return {"frames": chain[::-1], "links": links}
+        return {"frames": _frame_ancestry(parents, frame), "links": links}
 
     def to_text(self, *, max_chars: int | None = None) -> str:
         """Render the descriptor as a single LLM-friendly text block."""

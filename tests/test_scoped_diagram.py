@@ -153,3 +153,128 @@ def test_pixel_pass_budget_and_containment_refusal(tmp_path,monkeypatch):
     monkeypatch.setattr(containment,"_MAX_FRAMES",1)
     data=extract(p,modules=["scoped_diagram"]).get("scoped_diagram").data
     assert data["containment"]["frame_budget_exceeded"] and data["scopes"]==[]
+
+
+@pytest.mark.parametrize("bad_id", [-1, True, 123, 0.0, None])
+def test_mutable_scope_ids_rejected_in_render_and_query(tmp_path, bad_id):
+    d = extract(nested(tmp_path), modules=["scoped_diagram"])
+    data = d.get("scoped_diagram").data
+    data["scopes"][0]["frame"] = bad_id
+    with pytest.raises(ValueError, match="malformed scoped diagram data"):
+        d.to_text()
+    with pytest.raises(ValueError, match="malformed scoped diagram data"):
+        d.scoped_diagram_path(1, 0, 2)
+
+
+def test_duplicate_scope_id_rejected_in_render_and_query(tmp_path):
+    d = extract(nested(tmp_path), modules=["scoped_diagram"])
+    data = d.get("scoped_diagram").data
+    data["scopes"].append(data["scopes"][0])
+    with pytest.raises(ValueError, match="malformed scoped diagram data"):
+        d.to_text()
+    with pytest.raises(ValueError, match="malformed scoped diagram data"):
+        d.scoped_diagram_path(1, 0, 2)
+
+
+@pytest.mark.parametrize("bad_parent", [True, -1, 123, 0.0])
+def test_mutable_parent_ids_rejected_in_render_and_query(tmp_path, bad_parent):
+    d = extract(nested(tmp_path), modules=["scoped_diagram"])
+    data = d.get("scoped_diagram").data
+    data["containment"]["frames"][0]["parent"] = bad_parent
+    with pytest.raises(ValueError, match="malformed containment frame data"):
+        d.to_text()
+    with pytest.raises(ValueError, match="malformed containment frame data"):
+        d.scoped_diagram_path(1, 0, 2)
+
+
+@pytest.mark.parametrize("cycle", ["self", "pair", "unvisited"])
+def test_mutable_parent_cycles_terminate_in_render_and_query(tmp_path, cycle):
+    # A subprocess timeout makes a reintroduced infinite loop fail the test
+    # instead of wedging pytest or exhausting memory.
+    import subprocess
+    import sys
+
+    p = nested(tmp_path)
+    code = """
+from blindsight import extract
+import sys
+d = extract(sys.argv[1], modules=["scoped_diagram"])
+frames = d.get("scoped_diagram").data["containment"]["frames"]
+kind = sys.argv[2]
+if kind == "self":
+    frames[1]["parent"] = 1
+elif kind == "pair":
+    frames[0]["parent"] = 1
+else:
+    frames[2]["parent"] = 3
+    frames[3]["parent"] = 2
+for call in (d.to_text, lambda: d.scoped_diagram_path(1, 0, 2)):
+    try:
+        call()
+    except ValueError as exc:
+        assert "malformed containment frame data" in str(exc)
+    else:
+        raise AssertionError("invalid parent cycle accepted")
+"""
+    subprocess.run([sys.executable, "-c", code, p, cycle], check=True, timeout=5)
+
+
+@pytest.mark.parametrize("mutation", ["duplicate_node", "bool_node", "negative_end", "bool_head", "duplicate_head"])
+def test_mutable_graph_ids_rejected_in_render_and_query(tmp_path, mutation):
+    d = extract(nested(tmp_path), modules=["scoped_diagram"])
+    graph = next(s["graph"] for s in d.get("scoped_diagram").data["scopes"] if s["frame"] == 1)
+    if mutation == "duplicate_node":
+        graph["nodes"][1]["id"] = graph["nodes"][0]["id"]
+    elif mutation == "bool_node":
+        graph["nodes"][1]["id"] = True
+    elif mutation == "negative_end":
+        graph["links"][0]["ends"][0] = -1
+    elif mutation == "bool_head":
+        graph["links"][0]["heads"] = [True]
+    else:
+        graph["links"][0]["heads"] *= 2
+    with pytest.raises(ValueError, match="malformed diagram graph data"):
+        d.to_text()
+    with pytest.raises(ValueError, match="malformed diagram graph data"):
+        d.scoped_diagram_path(1, 0, 2)
+
+
+def test_deep_validated_parent_snapshot_is_iterative():
+    # Large, manually assembled payload exercises the shared traversal.
+    # Real extraction has a much smaller frame cap.
+    count = 25_000
+    frames = [{"id": i, "parent": i - 1 if i else None, "box": [0, 0, 1, 1]}
+              for i in range(count)]
+    graph = {"nodes": [{"id": 0, "box": [.1, .1, .2, .2]},
+                       {"id": 1, "box": [.8, .1, .9, .2]}],
+             "links": [{"ends": [0, 1], "heads": [1], "path": [[.2, .15], [.8, .15]]}],
+             "rejected": {}}
+    data = {"containment": {"frames": frames, "frame_budget_exceeded": False},
+            "scopes": [{"frame": count - 1, "graph": graph}],
+            "skipped_frames": [], "scope_budget_exceeded": False}
+    d = ImageDescriptor("x", 1, 1,
+                        [ModuleResult("scoped_diagram", "Scoped", True, data,
+                                      render=scoped_diagram.render)])
+    assert d.scoped_diagram_path(count - 1, 0, 1) == {"frames": list(range(count)), "links": [0]}
+    assert f" / {count - 1} [" in d.to_text()
+    # The prior query result cannot be changed by later data mutation;
+    # recreating the ancestry must validate again rather than cache it.
+    frames[0]["parent"] = count - 1
+    with pytest.raises(ValueError, match="malformed containment frame data"):
+        d.scoped_diagram_path(count - 1, 0, 1)
+    with pytest.raises(ValueError, match="malformed containment frame data"):
+        d.to_text()
+
+
+def test_invalid_containment_output_does_not_hang_scoped_extraction(tmp_path, monkeypatch):
+    original = containment.run
+    def invalid(ctx):
+        data = original(ctx)
+        data["frames"][0]["parent"] = 0
+        return data
+    monkeypatch.setattr(containment, "run", invalid)
+    d = extract(nested(tmp_path), modules=["stats", "scoped_diagram"])
+    assert d.get("stats").available
+    result = d.get("scoped_diagram")
+    assert not result.available
+    assert "malformed containment frame data" in result.note

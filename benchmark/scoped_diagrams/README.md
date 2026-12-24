@@ -184,3 +184,38 @@ JSON payloads matched through installed Python, CLI and actual MCP stdio.
 The source preparation script also reproduced all 22 frozen raster hashes.
 No package was published. The build emitted the pre-existing setuptools
 license-table deprecation warning, unrelated to this feature.
+
+### 0.10.1: validate mutable scoped output
+
+Independent review found a text-rendering safety defect in 0.10.0. On the
+actual extracted branch fixture, changing a measured frame's parent to
+itself made text rendering time out after three seconds. Negative and
+boolean scope IDs produced misleading frame headings; an out-of-range ID
+leaked `IndexError`. The route query already rejected malformed lineage.
+
+This patch uses one validator for the measured forest and scope IDs in both
+rendering and queries. It follows an immutable parent snapshot and validates
+displayed graph node IDs, endpoints and arrowhead references. The internal
+scope extraction ancestor walk also uses the validated snapshot. Malformed
+relationships now raise `ValueError` cleanly, including cycles outside a
+queried branch. No pixel detection, valid output schema or meaning changes.
+
+On all 22 same-path frozen rasters, exact JSON and text hashes were
+unchanged for default, diagram, containment and scoped selection (176
+comparisons). All 650 scoped route answers, including self/negative and
+both direction choices, were byte-equivalent in canonical JSON. The
+[shared hashes](unchanged-0.10.1-render-hashes.json) and
+[parity script](render_regression.py) record this check. The absolute source
+path is included in text/JSON, so compare both versions using the same
+input locations.
+
+A manually assembled reverse-ID forest with 25,000 parents rendered in
+0.032s and queried in 0.025s; 100,000 parents rendered in 0.085s and queried
+in 0.066s. Introducing an end-to-start cycle was rejected in 0.007s and
+0.037s respectively. These are one-host observations, not general extraction
+performance measurements; actual frame extraction is bounded far below
+these counts.
+
+The full 0.10.1 suite passed 398 tests, including 20 added validation
+regressions. The installed wheel matched all 22 scoped Python, CLI and
+actual MCP JSON and text outputs. No package was published.

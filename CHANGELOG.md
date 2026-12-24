@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.1] — Unreleased
+
+- Validate mutable scoped diagram forests, scope IDs and graph references before rendering text, using the same parent snapshot as route queries. Cycles and invalid or duplicate IDs raise `ValueError` rather than hanging, aliasing frames or leaking an index error. Valid extraction, queries and text are unchanged.
+
 ## [0.10.0] — Unreleased
 
 - Select `scoped_diagram` to trace existing box connections inside independently measured rectangular frames, with original-image coordinates and local frame/graph IDs. `scoped_diagram_path()` returns frame ancestry and link indices. The mode is experimental and opt-in; it does not infer cross-frame links or labels. It reserves the built-in plugin name `scoped_diagram`. [Evidence and limitations](benchmark/scoped_diagrams/README.md).

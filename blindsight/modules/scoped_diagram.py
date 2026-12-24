@@ -8,6 +8,7 @@ any marks across frame boundaries. Keep every graph in its own namespace.
 from __future__ import annotations
 
 from ..context import ImageContext, ModuleUnavailable
+from ..descriptor import _containment_parents, _diagram_links, _frame_ancestry, _scoped_graphs
 from . import containment, diagram
 
 NAME = "scoped_diagram"
@@ -24,6 +25,7 @@ def run(ctx: ImageContext) -> dict:
         raise ModuleUnavailable("opencv-python is not installed")
     evidence = containment.run(ctx)
     frames = evidence["frames"]
+    parents = tuple(_containment_parents(evidence))
     out = {"containment": evidence, "scopes": [], "skipped_frames": [],
            "scope_budget_exceeded": False}
     if evidence["frame_budget_exceeded"]:
@@ -38,7 +40,7 @@ def run(ctx: ImageContext) -> dict:
         fid = frame["id"]
         ancestor = fid
         while ancestor is not None and ancestor not in conflicts:
-            ancestor = frames[ancestor]["parent"]
+            ancestor = parents[ancestor]
         if ancestor is not None:
             out["skipped_frames"].append({"frame": fid, "reason": "ambiguous_enclosure"})
             continue
@@ -72,23 +74,34 @@ def run(ctx: ImageContext) -> dict:
 
 
 def render(data: dict) -> list[str]:
+    parents, by_frame = _scoped_graphs(data)
+    malformed = "malformed scoped diagram data"
+    containment_data = data["containment"]
+    frame_budget = containment_data.get("frame_budget_exceeded")
+    scope_budget = data.get("scope_budget_exceeded")
+    skipped = data.get("skipped_frames")
+    if (type(frame_budget) is not bool or type(scope_budget) is not bool
+            or not isinstance(skipped, list)):
+        raise ValueError(malformed)
     lines = ["Within witnessed rectangular frames; IDs are local to each graph. No cross-frame routes."]
-    if data["containment"]["frame_budget_exceeded"] or data["scope_budget_exceeded"]:
+    if frame_budget or scope_budget:
+        if by_frame:
+            raise ValueError(malformed)
         lines.append("Budget exceeded; no scoped graphs returned")
         return lines
-    for scope in data["scopes"]:
-        fid = scope["frame"]
-        ancestry = [fid]
-        parent = data["containment"]["frames"][fid]["parent"]
-        while parent is not None:
-            ancestry.append(parent)
-            parent = data["containment"]["frames"][parent]["parent"]
-        l,t,r,b = data["containment"]["frames"][fid]["box"]
-        chain = " / ".join(str(i) for i in ancestry[::-1])
-        lines.append(f"Frame {chain} [{l:.1%},{t:.1%}–{r:.1%},{b:.1%}]")
-        lines.extend("  " + line for line in diagram.render(scope["graph"]))
-    if not data["scopes"]:
+    for fid, graph in by_frame.items():
+        # Validate graph IDs and references before displaying them; the
+        # ordinary diagram renderer assumes measured, well-formed input.
+        _diagram_links(graph)
+        chain = " / ".join(str(i) for i in _frame_ancestry(parents, fid))
+        try:
+            l, t, r, b = containment_data["frames"][fid]["box"]
+            lines.append(f"Frame {chain} [{l:.1%},{t:.1%}–{r:.1%},{b:.1%}]")
+            lines.extend("  " + line for line in diagram.render(graph))
+        except (KeyError, IndexError, TypeError, ValueError) as exc:
+            raise ValueError(malformed) from exc
+    if not by_frame:
         lines.append("No supported frame graphs")
-    if data["skipped_frames"]:
-        lines.append(f"Frames not traced: {len(data['skipped_frames'])} (see JSON for reasons)")
+    if skipped:
+        lines.append(f"Frames not traced: {len(skipped)} (see JSON for reasons)")
     return lines
