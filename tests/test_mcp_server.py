@@ -404,3 +404,27 @@ def test_containment_module_full_and_crop(tmp_path):
     cropped=json.loads(crop)["modules"]["containment"]["data"]
     assert cropped["frames"][0]["box"][0]==pytest.approx(0)
     assert [f["parent"] for f in cropped["frames"]]==[None,0,1]
+
+
+def test_scoped_diagram_full_and_crop(tmp_path):
+    from blindsight import extract
+    image=Image.new("RGB",(700,280),"white")
+    d=ImageDraw.Draw(image)
+    d.rectangle((70,40,629,239),outline="black",width=3)
+    for x in (115,440):
+        d.rectangle((x,90,x+120,190),outline="black",width=3)
+    d.line((235,140,440,140),fill="black",width=3)
+    p=tmp_path/"scoped.png"
+    image.save(p)
+    args={"source":str(p),"format":"json","modules":["scoped_diagram"]}
+    replies=_roundtrip(
+        _call(1,"describe_image",args),
+        _call(2,"inspect_region",dict(args,x0=.05,y0=.05,x1=.95,y1=.95)),
+        _call(3,"capabilities",{}),
+    )
+    full,crop,caps=[r["result"]["content"][0]["text"] for r in replies]
+    assert "opt-in diagram routes inside witnessed frames" in caps
+    assert json.loads(full)==extract(str(p),modules=["scoped_diagram"]).to_json()
+    graph=json.loads(crop)["modules"]["scoped_diagram"]["data"]["scopes"][0]["graph"]
+    assert graph["nodes"][0]["box"][0]==pytest.approx((115-35)/630)
+    assert graph["links"][0]["ends"]==[0,1]

@@ -83,7 +83,9 @@ def render(data: dict) -> list[str]:
         while parent is not None:
             ancestry.append(parent)
             parent = data["containment"]["frames"][parent]["parent"]
-        lines.append("Frame " + " / ".join(str(i) for i in ancestry[::-1]))
+        l,t,r,b = data["containment"]["frames"][fid]["box"]
+        chain = " / ".join(str(i) for i in ancestry[::-1])
+        lines.append(f"Frame {chain} [{l:.1%},{t:.1%}–{r:.1%},{b:.1%}]")
         lines.extend("  " + line for line in diagram.render(scope["graph"]))
     if not data["scopes"]:
         lines.append("No supported frame graphs")

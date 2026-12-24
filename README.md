@@ -10,12 +10,13 @@ Extract checkable facts from images as text or JSON on a local CPU. No hosted in
 |---|---|---|
 | Trace box connections and arrowheads | `diagram` | Inspect the path and check gaps or crossings. Select explicitly. |
 | Find which visible frames share a panel | `containment` | Inspect the four sides and parent IDs. Select explicitly. |
+| Follow a route inside an outlined panel | `scoped_diagram` | Inspect frame ancestry and each local path. Experimental; select explicitly. |
 | Read a QR or product label | `codes` | Check both the decoded value and the reported format. Printed digits are separate OCR evidence. |
 | Read a receipt or drawn grid | `ocr` or `ocr,tables` | Verify critical digits against the original. OCR confidence can be misleading. |
 | Compare chart bars or locate a label | `regions` or `ocr,regions,colors` | Layout is derived when OCR text and regions overlap. |
 | Check size or capture metadata | `stats,exif` | Metadata can be missing or wrong. |
 
-Omit the selector for the default descriptor. Select `diagram` for box connections or `containment` for nested rectangular outlines. Selecting fewer modules saves work and omits other evidence. Unknown names and empty selections are errors. Use `ocr,regions` to request the inputs for `layout`. Plugins remain opt-in.
+Omit the selector for the default descriptor. Select `diagram` for box connections, `containment` for nested rectangular outlines, or `scoped_diagram` for routes inside measured frames. Selecting fewer modules saves work and omits other evidence. Unknown names and empty selections are errors. Use `ocr,regions` to request the inputs for `layout`. Plugins remain opt-in.
 
 ### Follow a route through a diagram
 
@@ -76,6 +77,61 @@ MCP: use `{"source":"demo-panels/nested.png","modules":["containment"],"format":
 - These are visible geometric enclosures, **not** reconstructed DOM, semantic groups, UI roles, labels or event handlers. A missed frame can change the nearest observed parent. A missing parent or path is not proof that a container doesn't exist.
 
 On [fresh tests](benchmark/containment/README.md), it recovered all 57 immediate parent relationships on 18 original synthetic images and 9/12 on four public diagrams, without extra relationships in those cases. The four public images are not a benchmark of arbitrary screenshots.
+
+### Follow a route inside a frame (experimental)
+
+The whole-image `diagram` detector removes outlined boxes before tracing the
+remaining strokes. This can erase a wire inside a larger frame. Select
+`scoped_diagram` to measure rectangular frames first, then run the same
+diagram detector separately inside their observed interiors.
+
+```sh
+PYTHONPATH=. python examples/scoped_diagram_paths.py demo-scopes
+blindsight demo-scopes/whole.png -m scoped_diagram -f json
+```
+
+```python
+from blindsight import extract
+
+d = extract("demo-scopes/whole.png", modules=["scoped_diagram"])
+answer = d.scoped_diagram_path(1, 0, 2)
+print(answer)  # {"frames": [0, 1], "links": [0, 1]}
+data = d.get("scoped_diagram").data
+graph = next(s["graph"] for s in data["scopes"] if s["frame"] == 1)
+if answer is not None:
+    for index in answer["links"]:
+        print(graph["links"][index])
+```
+
+The example cuts one stroke and repeats extraction. The first-to-last route
+disappears while the second-to-last route remains measurable.
+
+- Frame IDs reference the embedded `containment.frames` evidence. Node and
+  link IDs are local to each scope; the same number in another scope never
+  proves identity. Each graph has a `crop` and uses coordinates normalized
+  to the full descriptor image, **not** to that internal crop. MCP
+  `inspect_region` uses its externally selected region as the descriptor image.
+- `scoped_diagram_path(frame, start, end)` follows visible heads; pass
+  `directed=False` for supported undirected strokes. It returns the measured
+  ancestry and link indices, or `None` if the scope/route is not supported.
+  Invalid frame IDs or invalid node IDs in a returned graph raise
+  `ValueError`. Malformed frame/query graph data also raise `ValueError`.
+- Ambiguous or overlapping frames and descendants are not traced. Crop-edge
+  contacts are not connected. If more than 48 eligible frames or four
+  image-equivalents of crop pixels would be traced, all scope graphs are
+  withheld with `scope_budget_exceeded`. A containment budget refusal is
+  also reported in the embedded evidence. No cross-scope path or text
+  ownership is inferred.
+
+MCP: `{"source":"demo-scopes/whole.png","modules":["scoped_diagram"],"format":"json"}`
+with `describe_image`. No OCR or model is used by this module. The original
+`diagram`, `containment` and default extraction stay unchanged.
+
+On [frozen confirmation cases](benchmark/scoped_diagrams/README.md), 14/15
+complete synthetic route questions were recovered, up from 0/15 for the
+whole-image baseline; all 21 measured negative answers were preserved. On
+eight public sources, no new positive route was recovered. This is a bounded
+geometry capability, not general image or diagram understanding.
 
 ### Read a code
 
@@ -236,6 +292,7 @@ A text-only client can use the measured facts without receiving the image. For s
 | `structure` | edge density, dominant line orientations, layout character        |
 | `diagram`   | opt-in box graph with normalized polylines, detected arrowheads and unresolved contact counts |
 | `containment` | opt-in rectangular frame bounds, four measured side strips and nearest enclosing frames |
+| `scoped_diagram` | experimental opt-in local diagram graphs and frame ancestry |
 | `shapes`    | reported contour count, shape class, size, position                         |
 | `faces`     | face count and rough positions (classical Haar cascades)          |
 | `codes`     | QR / barcode values                                               |

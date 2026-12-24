@@ -117,3 +117,21 @@ structure.
    by image family before adding more automatic passes. Keep chart axes,
    numerical calibration and object identity outside the graph until
    independently evidenced.
+
+## Scoped paths (0.10.0, experimental)
+
+A global graph erases pixels inside every accepted box, so nested frame
+interiors can disappear from the available route evidence. The opt-in
+`scoped_diagram` module instead uses the four-side containment witnesses
+to select local interiors, traces each independently, and translates all
+geometry back to descriptor-image coordinates. This adds a route query with
+frame ancestry without guessing ownership, merging graphs or reconnecting
+across boundaries.
+
+Overlap and parent ambiguity cause scope refusal; a residual component
+touching the crop edge cannot form a supported link. Work is bounded by
+the number and aggregate area of eligible crops. The
+[actual scoped trial](../../benchmark/scoped_diagrams/README.md) found 14 of
+15 complete synthetic routes versus zero in the original global graph, but
+found no new public routes. Keep this opt-in; improve local trace support on
+real layouts before composing text identity or enabling wider defaults.

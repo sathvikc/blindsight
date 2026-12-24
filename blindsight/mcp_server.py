@@ -101,7 +101,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run "
-                                    "(diagram and containment require explicit selection)."),
+                                    "(diagram, containment and scoped_diagram require explicit selection)."),
                 },
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "format": _FORMAT_PROP,
@@ -164,7 +164,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run on "
-                                    "the crop (diagram and containment require explicit selection)."),
+                                    "the crop (diagram, containment and scoped_diagram require explicit selection)."),
                 },
             },
             "required": ["source", "x0", "y0", "x1", "y1"],

@@ -1,0 +1,676 @@
+{
+  "dev": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "dev",
+    "median_ms": 25.27,
+    "module_json_bytes": 3394
+  },
+  "complete": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 29.9,
+    "module_json_bytes": 3396
+  },
+  "reverse": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          2,
+          1,
+          0
+        ],
+        "expected": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 26.05,
+    "module_json_bytes": 3396
+  },
+  "cut": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 30.21,
+    "module_json_bytes": 3343
+  },
+  "branch": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 28.16,
+    "module_json_bytes": 3346
+  },
+  "dot": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "miss",
+        "actual": null,
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 31.6,
+    "module_json_bytes": 3345
+  },
+  "thin": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 37.91,
+    "module_json_bytes": 3448
+  },
+  "wide": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 33.3,
+    "module_json_bytes": 3262
+  },
+  "dark": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 33.51,
+    "module_json_bytes": 3400
+  },
+  "nested": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      1
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 54.01,
+    "module_json_bytes": 4305
+  },
+  "nested_cut": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      }
+    ],
+    "scopes_with_links": [
+      1
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 27.86,
+    "module_json_bytes": 4252
+  },
+  "frame_gap": {
+    "frame_chain": false,
+    "scope": false,
+    "queries": [],
+    "scopes_with_links": [],
+    "control_false_scope": false,
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 34.47,
+    "module_json_bytes": 2208
+  },
+  "touch_boundary": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      }
+    ],
+    "scopes_with_links": [
+      0
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 35.62,
+    "module_json_bytes": 3343
+  },
+  "scaled": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "correct",
+        "actual": [
+          0,
+          1,
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "scopes_with_links": [
+      1
+    ],
+    "group": "synthetic",
+    "split": "confirm",
+    "median_ms": 398.94,
+    "module_json_bytes": 3688
+  },
+  "Approvals.svg": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "positive",
+        "status": "miss",
+        "actual": null,
+        "expected": [
+          0,
+          1
+        ]
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "positive",
+        "status": "miss",
+        "actual": null,
+        "expected": [
+          2,
+          3
+        ]
+      }
+    ],
+    "scopes_with_links": [],
+    "group": "public",
+    "split": "public",
+    "median_ms": 256.01,
+    "module_json_bytes": 6722
+  },
+  "UmlPd Diagram-1.svg": {
+    "frame_chain": true,
+    "scope": true,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      },
+      {
+        "label": "negative",
+        "status": "correct",
+        "actual": null,
+        "expected": null
+      }
+    ],
+    "scopes_with_links": [],
+    "group": "public",
+    "split": "public",
+    "median_ms": 94.61,
+    "module_json_bytes": 1394
+  },
+  "Reactor Pattern - UML 2 Component Diagram.svg": {
+    "frame_chain": false,
+    "scope": false,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "abstain",
+        "actual": null,
+        "expected": null
+      }
+    ],
+    "scopes_with_links": [],
+    "group": "public",
+    "split": "public",
+    "median_ms": 230.21,
+    "module_json_bytes": 3326
+  },
+  "High level object storage architecture.svg": {
+    "frame_chain": false,
+    "scope": false,
+    "queries": [
+      {
+        "label": "negative",
+        "status": "abstain",
+        "actual": null,
+        "expected": null
+      }
+    ],
+    "scopes_with_links": [],
+    "group": "public",
+    "split": "public",
+    "median_ms": 188.57,
+    "module_json_bytes": 3287
+  },
+  "ABasicComputer.svg": {
+    "frame_chain": false,
+    "scope": false,
+    "queries": [],
+    "scopes_with_links": [],
+    "control_false_scope": false,
+    "group": "public",
+    "split": "public",
+    "median_ms": 161.59,
+    "module_json_bytes": 4120
+  },
+  "CPU block diagram.svg": {
+    "frame_chain": false,
+    "scope": false,
+    "queries": [],
+    "scopes_with_links": [],
+    "control_false_scope": false,
+    "group": "public",
+    "split": "public",
+    "median_ms": 450.05,
+    "module_json_bytes": 352
+  },
+  "UML diagrams overview.svg": {
+    "frame_chain": false,
+    "scope": false,
+    "queries": [],
+    "scopes_with_links": [],
+    "control_false_scope": false,
+    "group": "public",
+    "split": "public",
+    "median_ms": 291.79,
+    "module_json_bytes": 10905
+  },
+  "UmlVerteilungsdiagramm.svg": {
+    "frame_chain": false,
+    "scope": false,
+    "queries": [],
+    "scopes_with_links": [],
+    "control_false_scope": false,
+    "group": "public",
+    "split": "public",
+    "median_ms": 125.18,
+    "module_json_bytes": 1460
+  }
+}
