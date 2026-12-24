@@ -7,16 +7,16 @@ module's failure never aborts the descriptor.
 
 from __future__ import annotations
 
-from typing import Iterable
+from collections.abc import Iterable, Mapping
 
 from . import layout
 from .context import ModuleUnavailable, load_context
 from .descriptor import ImageDescriptor, ModuleResult
-from .modules import load_registry
+from .modules import codes, load_registry
 
 
 def extract(path: str, modules: Iterable[str] | None = None,
-            enable_plugins: bool = False) -> ImageDescriptor:
+            enable_plugins: bool = False, *, codes_backend: str = "opencv") -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -28,18 +28,49 @@ def extract(path: str, modules: Iterable[str] | None = None,
             :mod:`blindsight.plugins`). Off by default: a plugin runs
             arbitrary third-party code, so it must be opted into explicitly.
 
+        codes_backend: "opencv" (default) or "zxing" (requires the codes extra).
+
     Returns:
         An :class:`ImageDescriptor` with one result per requested module.
     """
-    ctx = load_context(path)
     registry = load_registry(enable_plugins=enable_plugins)
-    selected = set(modules) if modules is not None else None
+    selected = resolve_modules(registry, modules, codes_backend)
+    return extract_selected(path, selected, codes_backend)
 
-    results: list[ModuleResult] = []
-    for module in registry:
-        if selected is not None and module.NAME not in selected:
-            continue
-        results.append(_run_module(module, ctx))
+
+class SelectionError(ValueError):
+    """Invalid extraction options, independent of the image source."""
+
+
+def resolve_modules(registry: list, modules: Iterable[str] | None,
+                    codes_backend: str) -> list:
+    """Validate before any image I/O, including MCP source resolution."""
+    if codes_backend not in codes.BACKENDS:
+        raise SelectionError("codes_backend must be opencv or zxing")
+    if modules is None:
+        return registry
+    if isinstance(modules, (str, bytes, Mapping)) or not isinstance(modules, Iterable):
+        raise SelectionError("modules must be an iterable of module names")
+    available = [m.NAME for m in registry]
+    selected = set()
+    for name in modules:
+        if not isinstance(name, str) or not name.strip():
+            raise SelectionError("expected a nonempty module name")
+        name = name.strip()
+        if name not in available:
+            hint = " (layout is derived from ocr,regions)" if name == "layout" else ""
+            raise SelectionError(f"unknown module(s): {name!r}{hint}. Available: {', '.join(available)}")
+        selected.add(name)
+    if not selected:
+        raise SelectionError("select at least one module or omit modules for all")
+    return [m for m in registry if m.NAME in selected]
+
+
+def extract_selected(path: str, selected: list, codes_backend: str) -> ImageDescriptor:
+    """Run a validated selection in registry order without rediscovering plugins."""
+    ctx = load_context(path)
+    ctx.codes_backend = codes_backend
+    results = [_run_module(module, ctx) for module in selected]
 
     # Derived cross-module section: link OCR text to the regions it sits in.
     # Built after the modules so it never affects their independence; absent

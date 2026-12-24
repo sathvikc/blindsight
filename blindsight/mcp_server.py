@@ -25,8 +25,9 @@ import urllib.request
 from typing import Any
 
 from . import __version__
-from .extractor import extract
-from .modules import load_registry
+from .context import check_image_size
+from .extractor import SelectionError, extract_selected, resolve_modules
+from .modules import codes, load_registry
 
 # Protocol revisions this server implements. The tools-only subset is
 # identical across them, so we accept any of these and echo it back;
@@ -34,6 +35,9 @@ from .modules import load_registry
 _PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
 
 _MAX_DOWNLOAD = 30 * 1024 * 1024  # refuse image downloads larger than this
+# Allow the base64 expansion plus framing overhead. Drain overlong lines
+# in bounded chunks so the next request can still be served.
+_MAX_FRAME = 4 * ((_MAX_DOWNLOAD + 2) // 3) + 1024 * 1024
 _FETCH_TIMEOUT = 30               # seconds
 
 # Plugins run arbitrary third-party code, so — like the CLI's
@@ -80,7 +84,12 @@ _TOOLS: list[dict[str, Any]] = [
             "type": "object",
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
+                "codes_backend": {
+                    "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
+                    "description": "Reader for codes. zxing requires blindsight[codes].",
+                },
                 "modules": {
+                    "minItems": 1,
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run "
@@ -139,7 +148,12 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 **_REGION_PROPS,
+                "codes_backend": {
+                    "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
+                    "description": "Reader for codes. zxing requires blindsight[codes].",
+                },
                 "modules": {
+                    "minItems": 1,
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run on "
@@ -185,8 +199,13 @@ def _fetch_url(url: str) -> bytes:
 
 
 def _decode_base64(payload: str) -> bytes:
+    if len(payload) > 4 * ((_MAX_DOWNLOAD + 2) // 3):
+        raise SourceError("inline image exceeds byte limit")
     try:
-        return base64.b64decode(payload, validate=True)
+        data = base64.b64decode(payload, validate=True)
+        if len(data) > _MAX_DOWNLOAD:
+            raise SourceError("inline image exceeds byte limit")
+        return data
     except (binascii.Error, ValueError) as exc:
         raise SourceError(f"invalid base64 image data: {exc}") from exc
 
@@ -196,6 +215,8 @@ def _source_bytes(source: str) -> tuple[bytes | None, str]:
 
     ``None`` bytes means the source is already a local path and can be read in place. Everything else — URL, data URI, bare base64 — is materialised to bytes for a temp file.
     """
+    if not isinstance(source, str):
+        raise SourceError("source must be a string")
     if source.startswith("data:"):
         _head, _sep, payload = source.partition(",")
         if not _sep:
@@ -209,21 +230,20 @@ def _source_bytes(source: str) -> tuple[bytes | None, str]:
     # is stripped because clients often wrap long payloads.
     compact = "".join(source.split())
     if len(compact) > 64:
-        try:
-            return _decode_base64(compact), "<base64 image>"
-        except SourceError:
-            pass
+        return _decode_base64(compact), "<base64 image>"
     raise SourceError(
         f"image not found: {source!r} is not an existing file, a URL, "
         "a data: URI, or valid base64")
 
 
 def _extract_from_source(source: str, modules: list[str] | None = None,
+                         codes_backend: str = "opencv",
                          crop: tuple[float, float, float, float] | None = None):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
     """
+    selected = resolve_modules(_REGISTRY, modules, codes_backend)
     data, label = _source_bytes(source)
 
     tmp_path: str | None = None
@@ -240,6 +260,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
             x0, y0, x1, y1 = crop
             with Image.open(path) as img:
+                check_image_size(img)
                 img.load()
                 w, h = img.size
                 box = (round(x0 * w), round(y0 * h),
@@ -259,7 +280,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
             label = (f"{label} [region x={x0:.2f}-{x1:.2f}, "
                      f"y={y0:.2f}-{y1:.2f}]")
 
-        descriptor = extract(path, modules=modules, enable_plugins=_ENABLE_PLUGINS)
+        descriptor = extract_selected(path, selected, codes_backend)
         descriptor.source = label
         return descriptor
     finally:
@@ -271,20 +292,11 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 # Tool implementations (each returns the text the model will read)
 
 
-def _validate_modules(modules: Any) -> list[str] | None:
-    if modules is None:
-        return None
-    unknown = [m for m in modules if m not in _MODULE_NAMES]
-    if unknown:
-        raise SourceError(
-            f"unknown module(s): {', '.join(unknown)} — "
-            f"available: {', '.join(_MODULE_NAMES)}")
-    return list(modules)
-
-
 def _tool_describe_image(args: dict[str, Any]) -> str:
-    modules = _validate_modules(args.get("modules"))
-    descriptor = _extract_from_source(args["source"], modules=modules)
+    if args.get("format", "text") not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
+                                      codes_backend=args.get("codes_backend", "opencv"))
     if args.get("format") == "json":
         return json.dumps(descriptor.to_json(), indent=2)
     return descriptor.to_text()
@@ -344,8 +356,8 @@ def _tool_inspect_region(args: dict[str, Any]) -> str:
     x0, y0, x1, y1 = coords
     if x1 <= x0 or y1 <= y0:
         raise SourceError("region is empty: need x0 < x1 and y0 < y1")
-    modules = _validate_modules(args.get("modules"))
-    descriptor = _extract_from_source(args["source"], modules=modules,
+    descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
+                                      codes_backend=args.get("codes_backend", "opencv"),
                                       crop=(x0, y0, x1, y1))
     return descriptor.to_text()
 
@@ -354,6 +366,11 @@ _BUILTIN_NAMES = frozenset(m.NAME for m in load_registry(enable_plugins=False))
 
 
 def _probe_module(module) -> tuple[bool, str]:
+    if module.NAME == "codes":
+        from importlib.util import find_spec
+
+        extra = "installed" if find_spec("zxingcpp") else "needs blindsight[codes]"
+        return codes.cv2 is not None, f"opencv default, optional zxing {extra}"
     if module.NAME == "ocr":
         try:
             import pytesseract
@@ -439,10 +456,12 @@ def _handle_tools_call(params: dict[str, Any]) -> dict[str, Any]:
     handler = _TOOL_HANDLERS.get(name)
     if handler is None:
         raise KeyError(name)
-    args = params.get("arguments") or {}
+    args = params.get("arguments", {})
+    if not isinstance(args, dict):
+        return _tool_text("error: arguments must be an object", is_error=True)
     try:
         return _tool_text(handler(args))
-    except SourceError as exc:
+    except (SourceError, SelectionError) as exc:
         return _tool_text(f"error: {exc}", is_error=True)
     except KeyError as exc:
         return _tool_text(f"error: missing required argument {exc}",
@@ -491,16 +510,21 @@ def serve(stdin=None, stdout=None) -> int:
     stdout = stdout if stdout is not None else sys.stdout
 
     def send(payload: dict[str, Any]) -> None:
-        stdout.write(json.dumps(payload, ensure_ascii=False) + "\n")
+        stdout.write(json.dumps(payload, ensure_ascii=True) + "\n")
         stdout.flush()
 
-    for raw in stdin:
+    while raw := stdin.readline(_MAX_FRAME + 1):
+        if len(raw) > _MAX_FRAME:
+            while raw and not raw.endswith("\n"):
+                raw = stdin.readline(65536)
+            send(_error(None, -32600, "request exceeds frame limit"))
+            continue
         raw = raw.strip()
         if not raw:
             continue
         try:
             message = json.loads(raw)
-        except json.JSONDecodeError as exc:
+        except (ValueError, RecursionError) as exc:
             send(_error(None, -32700, f"parse error: {exc}"))
             continue
         # A JSON-RPC batch is a list; MCP clients don't usually send them,

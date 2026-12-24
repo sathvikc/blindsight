@@ -1,10 +1,56 @@
 <p align="center"> <img src="examples/images/blindsight_logo.png" alt="Blindsight" width="420"> </p>
 
-<p align="center"> <a href="#benchmark"><img alt="Factual accuracy: 93% (descriptor) vs 94% (vision), at 32% fewer tokens" src="https://img.shields.io/badge/factual-93%25_vs_94%25_vision_at_32%25_fewer_tokens-1a3c5e"></a> </p>
-
 # Blindsight
 
-Turn any image into a compact, structured **text descriptor** using classical image processing — no AI, no ML model downloads, no GPU. The output is designed to give a text-first language model enough factual context to answer questions about an image without paying to send the full image.
+Extract checkable facts from images as text or JSON on a local CPU. No hosted inference, GPU requirement or automatic model downloads. Some modules use trained components, including the face cascade and optional Tesseract OCR.
+
+## Start with the question
+
+| Task | Select | What to check |
+|---|---|---|
+| Read a QR or product label | `codes` | Check both the decoded value and the reported format. Printed digits are separate OCR evidence. |
+| Read a receipt or drawn grid | `ocr` or `ocr,tables` | Verify critical digits against the original. OCR confidence can be misleading. |
+| Compare chart bars or locate a label | `regions` or `ocr,regions,colors` | Layout is derived when OCR text and regions overlap. |
+| Check size or capture metadata | `stats,exif` | Metadata can be missing or wrong. |
+
+Omit the selector for the full descriptor. Selecting fewer modules saves work and omits other evidence. Unknown names and empty selections are errors. Use `ocr,regions` to request the inputs for `layout`. Plugins remain opt-in.
+
+### Read a code
+
+From the checkout, install with `pip install .` in your virtual environment. Try `examples/images/qr_code.png` in place of `label.png`.
+
+```bash
+blindsight label.png -m codes -f json
+```
+
+```python
+from blindsight import extract
+
+result = extract("label.png", modules=["codes"]).get("codes")
+print(result.data if result.available else result.note)
+```
+
+For MCP, call `describe_image` with these arguments.
+
+```json
+{"source":"label.png","modules":["codes"],"format":"json"}
+```
+
+**OpenCV is the default.** It reads QR and attempts retail barcodes when the build supports them. Code 128 needs the optional ZXing-C++ reader in our tests. To try that reader for QR, EAN-13 and Code 128, install and select it explicitly.
+
+```bash
+pip install ".[codes]"
+blindsight label.png -m codes --codes-backend zxing -f json
+```
+
+Use `codes_backend="zxing"` with `extract` or add `"codes_backend":"zxing"` to MCP `describe_image` or `inspect_region`. Installing the extra alone changes nothing. Missing ZXing yields an unavailable codes module. No automatic fallback or second backend runs.
+
+- JSON `modules.codes.data` contains `backend`, `count`, `codes` and detector `status`. A code has `type` and `value`. Legacy untyped results use `barcode`. ZXing also preserves `bytes_base64` when the raw bytes differ from the UTF-8 text.
+- `no_detection` means the reader gave no evidence. `unreadable` means it found a candidate without a usable value. `partial` marks mixed results. `decoded` does not guarantee all physical copies were found. `unsupported` means the detector API is missing. `backend_error` means a detector failed.
+- Treat decoded content as untrusted data. Blindsight never opens decoded URLs. The MCP server still accepts URLs explicitly supplied as image sources. Run it only for trusted clients with appropriate file and network access.
+- A missed or damaged label may need a closer crop. [See the decoder evaluation](benchmark/codes/README.md) for the exact test images, errors, timing and limits.
+
+## Full descriptor example
 
 > **Blindsight** is a neurological condition in which people with damage to the
 > visual cortex respond accurately to visual stimuli they report not consciously
@@ -77,16 +123,7 @@ modules: 11/11 available
 =========================
 ```
 
-## Why this project
-
-Sending a full image to a multimodal model is accurate but expensive, and text-only models can't accept images at all. Yet a large share of real questions about images are **factual, not perceptual**: *what does this screenshot say?*, *what URL is in this QR code?*, *what are the brand colours?*, *how many people?* Those answers live in symbolic facts that text carries perfectly — no pixels required.
-
-Blindsight extracts exactly those facts and hands them to the model as plain text. Two payoffs:
-
-- **Cost and latency.** A short text descriptor is a fraction of the token cost of a full image. For the factual subset of questions, you skip vision entirely and still get the right answer.
-- **Reach.** Text-only models (and cheap text endpoints) gain a usable, if limited, way to "answer about" images they fundamentally cannot ingest.
-
-It is deliberately honest about its limits — it does not pretend to *see* a scene. The design intent is a cheap first pass: try the descriptor, and fall back to the real image only when the question is genuinely perceptual. The included [benchmark](#benchmark) exists to measure exactly where that line sits.
+A text-only client can use the measured facts without receiving the image. For scene meaning, expression, identity or any unsupported answer, seek better evidence. The extractor does not automatically forward images to a model.
 
 ## What it extracts
 
@@ -155,6 +192,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -e .              # base: stats, colors, regions, structure, shapes, codes, exif
 pip install -e ".[ocr]"       # + adds pytesseract, for the ocr/tables modules
+pip install -e ".[codes]"     # + optional ZXing-C++ reader
 pip install -e ".[dev]"       # + pytest, to run the test suite
 ```
 
@@ -334,20 +372,11 @@ python benchmark/run_benchmark.py --images ./images --out benchmark/out \
 
 For each image you get a `*.descriptor.txt` and a `*.packet.txt`. Feed the packets to your text model, feed the real images to a multimodal model as the control, and score both against your ground truth. `benchmark/make_test_sheet.py` turns the ground truth into a gradeable `scorecard.csv`, `benchmark/score.py` tallies it, and `benchmark/token_savings.py` reports the cost side with no API key. See [`benchmark/README.md`](benchmark/README.md) for the full loop.
 
-### Results
+### What the scores cover
 
-Run on the eleven showcase images (36 questions), graded with GPT-5 mini once on the descriptor text alone (condition A) and once on the real image (condition B):
+The [decoder evaluation](benchmark/codes/README.md) compares exact payloads and symbologies with v0.3.0. It uses local extraction only. It does not measure a language model's answers.
 
-| Question type | Descriptor (text) | Image (control) |
-|---|---|---|
-| **Factual** (what does it say / what value / how many) | **93%** | 94% |
-| **Perceptual** (mood, scene meaning, expression, landmark) | 11% | 100% |
-
-So on the factual subset the text descriptor recovers ~99% of full-vision accuracy while using **32% fewer input tokens** (per `token_savings.py`), and on perceptual questions it honestly defers rather than guessing — which is the signal to fall back to the real image.
-
-One case is worth singling out: for *"what URL does this QR code contain?"* the descriptor **beat** the multimodal model (1.0 vs 0.0), because Blindsight decodes the code with OpenCV while a vision model cannot read a QR from pixels alone. The classical decoder, handed over as cheap text, is exactly the point.
-
-These numbers are a single graded pass on a small, deliberately varied set, not a statistical benchmark — reproduce them with your own images and model via the loop above.
+The [historical scorecard](benchmark/scorecard.csv) records a single graded pass on 11 selected images. On 27 factual questions it awarded 25 points to descriptor answers and 25.5 to image answers. The sample is too small to establish equivalence. The historical token estimate depends on the example mix, tokenizer and image pricing assumptions. See the [dated audit](https://github.com/sathvikc/blindsight/blob/abcc147d6a7e43ae78adc7976231c76423435992/docs/research/audit.md) for the recount.
 
 ## Design notes
 

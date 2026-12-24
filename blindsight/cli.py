@@ -7,8 +7,8 @@ import json
 import sys
 
 from . import __version__
-from .extractor import extract
-from .modules import REGISTRY, load_registry
+from .extractor import SelectionError, extract
+from .modules import REGISTRY, codes
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
 
@@ -26,6 +26,8 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("-m", "--modules",
                         help=f"comma-separated subset to run. built-in choices: {','.join(_ALL_MODULES)} "
                              "(add --enable-plugins for third-party modules)")
+    parser.add_argument("--codes-backend", choices=codes.BACKENDS, default="opencv",
+                        help="decoder for codes (zxing requires blindsight[codes])")
     parser.add_argument("--enable-plugins", action="store_true",
                         help="also discover and run third-party modules registered "
                              "under the 'blindsight.modules' entry-point group")
@@ -37,21 +39,13 @@ def _build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
 
-    registry = load_registry(enable_plugins=args.enable_plugins)
-    available = [m.NAME for m in registry]
-
-    modules = None
-    if args.modules:
-        modules = [m.strip() for m in args.modules.split(",") if m.strip()]
-        unknown = [m for m in modules if m not in available]
-        if unknown:
-            print(f"error: unknown module(s): {', '.join(unknown)}", file=sys.stderr)
-            print(f"available: {', '.join(available)}", file=sys.stderr)
-            return 2
-
+    modules = args.modules.split(",") if args.modules is not None else None
     try:
-        descriptor = extract(args.image, modules=modules,
+        descriptor = extract(args.image, modules=modules, codes_backend=args.codes_backend,
                              enable_plugins=args.enable_plugins)
+    except SelectionError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
     except FileNotFoundError:
         print(f"error: image not found: {args.image}", file=sys.stderr)
         return 1

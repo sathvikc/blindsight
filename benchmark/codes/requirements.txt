@@ -1,0 +1,9 @@
+# Measured CPython 3.12 x86-64 environment, separate from runtime dependencies.
+numpy==2.5.5
+opencv-python==4.14.0.94
+pillow==13.0.0
+python-barcode==0.16.1
+qrcode==8.3.1
+pytesseract==0.3.13
+tiktoken==0.14.0
+zxing-cpp==3.2.2

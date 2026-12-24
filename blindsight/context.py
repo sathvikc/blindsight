@@ -31,11 +31,21 @@ class ImageContext:
     gray: np.ndarray          # H x W, uint8
     width: int
     height: int
+    codes_backend: str = "opencv"
 
     @property
     def bgr(self) -> np.ndarray:
         """OpenCV-ordered (BGR) view of the image."""
         return self.rgb[:, :, ::-1]
+
+
+def check_image_size(image: Image.Image) -> None:
+    """Refuse Pillow's decompression-bomb warning range before loading pixels.
+
+    The working-side limit only applies *after* decoding the full original.
+    """
+    if Image.MAX_IMAGE_PIXELS is not None and image.width * image.height > Image.MAX_IMAGE_PIXELS:
+        raise ValueError(f"image exceeds {Image.MAX_IMAGE_PIXELS} pixels")
 
 
 def load_context(path: str, max_side: int = 1600) -> ImageContext:
@@ -47,14 +57,19 @@ def load_context(path: str, max_side: int = 1600) -> ImageContext:
     explicitly instead.
     """
     pil_original = Image.open(path)
-    pil_original.load()
+    try:
+        check_image_size(pil_original)
+        pil_original.load()
+    except Exception:
+        pil_original.close()
+        raise
     orig_w, orig_h = pil_original.size
 
     rgb_pil = pil_original.convert("RGB")
     longest = max(rgb_pil.size)
     if longest > max_side:
         scale = max_side / longest
-        new_size = (round(rgb_pil.width * scale), round(rgb_pil.height * scale))
+        new_size = tuple(max(1, round(side * scale)) for side in rgb_pil.size)
         rgb_pil = rgb_pil.resize(new_size, Image.LANCZOS)
 
     rgb = np.asarray(rgb_pil, dtype=np.uint8)

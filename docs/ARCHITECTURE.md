@@ -57,7 +57,7 @@ The diagram above shows the built-in path (`modules.REGISTRY`); when a caller op
 | File | Role | Notes |
 |---|---|---|
 | `context.py` | `ImageContext` dataclass + `load_context()` + `ModuleUnavailable` | Rec. 601 luma grayscale; EXIF orientation deliberately *not* auto-applied (the exif module reports it instead) |
-| `extractor.py` | `extract(path, modules=None)` orchestrator | Runs REGISTRY subset, catches per-module failures, splices in the derived layout section after regions |
+| `extractor.py` | `extract(path, modules=None)` orchestrator | Validates selections before image I/O, runs modules in registry order, catches module failures and derives layout |
 | `descriptor.py` | `ModuleResult`, `ImageDescriptor` | Each result carries its own `render` callable, keeping presentation next to the logic that produced the data. `descriptor.get(name)` looks up a section |
 | `formatter.py` | `to_text()` / `to_json()` | Text: `=== IMAGE DESCRIPTOR ===` header, `source/size/modules` lines, one `[Section]` per result. JSON mirrors the same structure keyed by module name |
 | `geometry.py` | `region_name(cx, cy, w, h)` → 3×3 grid cell name ("top-center", middle-center → "center"); `size_bucket(area, image_area)` → small (<2%) / medium (<15%) / large | Shared vocabulary so every module names positions identically |
@@ -65,7 +65,7 @@ The diagram above shows the built-in path (`modules.REGISTRY`); when a caller op
 | `relations.py` | Pure functions over region dicts: `bands_stacks_gradients`, `baseline_groups`, `left_edge_groups` | **The anti-hallucination heart.** Every `UPPER_SNAKE` threshold has a comment naming the false positive it rejects (e.g. `_MIN_GROUP = 3`: "two edges coincide by chance constantly; three sharing an edge is structure") |
 | `layout.py` | `build(results)` — derived cross-module section | Links each prominent OCR line to the *smallest* containing non-background region; labels baseline elements (bars) with the OCR word directly below them ("blue=Q1"). Accesses payload keys directly so a renamed key fails loudly (KeyError) instead of silently dropping the section |
 | `plugins.py` | `discover(reserved_names=...)` — third-party module discovery over the `blindsight.modules` `importlib.metadata` entry-point group | Validates each entry point against the module contract, skips (with `PluginLoadWarning`) anything that fails to import, doesn't match the contract, or collides on `NAME`. Never raises — one bad plugin can't take down discovery of the rest |
-| `cli.py` | argparse CLI: `image`, `-o/--output`, `-f/--format text|json`, `-m/--modules`, `--enable-plugins`, `--version` | Exit 2 for unknown module names, 1 for load errors, 0 otherwise |
+| `cli.py` | argparse CLI: `image`, `-o/--output`, `-f/--format text|json`, `-m/--modules`, `--codes-backend`, `--enable-plugins`, `--version` | Exit 2 for unknown module names, 1 for load errors, 0 otherwise |
 
 ### Extraction modules (`blindsight/modules/`) — the contract
 
@@ -90,7 +90,7 @@ Third-party packages can satisfy this same contract from outside the repo and re
 | `structure` | Auto-Canny (thresholds from median intensity) + probabilistic Hough | edge density, line orientations present (h/v/diagonal), layout character (minimal/structured/busy) |
 | `shapes` | Canny → dilate → external contours → Douglas-Peucker + circularity | count, class (triangle/square/rectangle/circle/polygon(n)/blob), size bucket, position. Large (≥15%) polygons/blobs are dropped — they are almost always several touching objects merged by dilation |
 | `faces` | OpenCV Haar cascades, frontal + profile, IoU>0.5 dedup | count + rough positions only; never identity |
-| `codes` | OpenCV `QRCodeDetector` (+ `cv2.barcode` when the build ships it) | decoded values. Defensive against OpenCV's version-varying return arities |
+| `codes` | OpenCV QR and optional linear detector, or explicit ZXing-C++ | Values, format, reader and per-detector status. See [measurements and failure modes](../benchmark/codes/README.md) |
 | `exif` | PIL `getexif()` | capture date, device make+model, orientation, GPS reduced to a **presence flag** (deliberate privacy choice — never coordinates) |
 
 ### Data flow end-to-end (text path)
@@ -115,6 +115,7 @@ from blindsight import extract, ImageDescriptor, ModuleResult
 
 d = extract("photo.jpg")                 # all built-in modules
 d = extract("photo.jpg", modules=["ocr", "colors"])
+d = extract("label.png", modules=["codes"], codes_backend="zxing")  # requires [codes]
 d = extract("photo.jpg", enable_plugins=True)   # + third-party modules, if any installed
 d.to_text()      # -> str, the LLM-ready block
 d.to_json()      # -> dict, same structure

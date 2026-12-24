@@ -246,3 +246,36 @@ def test_zoom_loop_recovers_small_text(tmp_path):
          "modules": ["ocr"]}))
     text = responses[0]["result"]["content"][0]["text"]
     assert "SN-77An41-X" in text or "SN-77" in text
+
+
+@pytest.mark.parametrize("bad", [{"modules": "codes"}, {"modules": []}, {"modules": ["layout"]},
+                                 {"modules": ["codes", 1]}, {"codes_backend": "auto"},
+                                 {"format": "invalid"}])
+def test_selector_errors_precede_source_access(monkeypatch, bad):
+    monkeypatch.setattr(mcp_server, "_fetch_url", lambda _: pytest.fail("unexpected fetch"))
+    result = _roundtrip(_call(1, "describe_image", {"source": "https://example.invalid/", **bad}))[0]
+    assert result["result"]["isError"] is True
+
+
+def test_describe_codes_and_crop_backend(scene_path):
+    args = {"source": scene_path, "modules": ["codes"], "codes_backend": "opencv"}
+    desc, crop = _roundtrip(
+        _call(1, "describe_image", {**args, "format": "json"}),
+        _call(2, "inspect_region", {**args, "x0": 0, "x1": 1, "y0": 0, "y1": 1}))
+    modules = json.loads(desc["result"]["content"][0]["text"])["modules"]
+    assert list(modules) == ["codes"]
+    assert modules["codes"]["data"]["backend"] == "opencv"
+    assert "[Codes]" in crop["result"]["content"][0]["text"]
+
+
+def test_oversized_inline_and_frame_recovery(monkeypatch):
+    monkeypatch.setattr(mcp_server, "_MAX_DOWNLOAD", 2)
+    monkeypatch.setattr(mcp_server, "_MAX_FRAME", 256)
+    results = _roundtrip(
+        _call(1, "describe_image", {"source": "data:image/png;base64,QUJD"}),
+        _call(2, "describe_image", {"source": "x" * 1024}),
+        {"jsonrpc": "2.0", "id": 3, "method": "ping"})
+    assert results[0]["result"]["isError"] is True
+    assert "byte limit" in results[0]["result"]["content"][0]["text"]
+    assert results[1]["error"]["code"] == -32600
+    assert results[2]["result"] == {}
