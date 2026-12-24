@@ -1,0 +1,2427 @@
+[
+  {
+    "file": "confirm-EAN-8-0.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        15.108,
+        1.08
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "74986262"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.716,
+        0.647
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-1.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        5.962,
+        1.999
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.917,
+        1.596
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-2.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.375,
+        0.986
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "72076200"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.417,
+        1.171
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-3.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.9,
+        0.86
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "77197481"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.076,
+        0.815
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-4.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.682,
+        0.619
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "70461640"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.206,
+        0.759
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-5.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.038,
+        1.59
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "70746693"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.377,
+        2.946
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-6.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.841,
+        0.863
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "75797942"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.833,
+        2.777
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-7.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        9.806,
+        7.421
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "79997676"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.947,
+        2.609
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-8.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.264,
+        3.603
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "74437993"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.259,
+        28.312
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-9.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.874,
+        2.021
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "74901500"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.424,
+        2.443
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-10.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.425,
+        2.996
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "77604378"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.701,
+        2.206
+      ]
+    }
+  },
+  {
+    "file": "confirm-EAN-8-11.png",
+    "group": "EAN-8",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        5.367,
+        2.219
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "70262827"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.016,
+        3.343
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-0.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.78,
+        2.016
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0003000006591"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.74,
+        0.676
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-1.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.151,
+        1.136
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0059883000096"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.268,
+        1.487
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-2.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.99,
+        1.001
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0096205000075"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.262,
+        1.011
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-3.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.569,
+        0.484
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0083621000062"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.812,
+        0.586
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-4.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.54,
+        3.91
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0039856000063"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.362,
+        0.759
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-5.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.126,
+        1.232
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0010200001271"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.253,
+        1.319
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-6.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.77,
+        0.669
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0080109000064"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.548,
+        0.889
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-7.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.057,
+        3.142
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0041000004704"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.596,
+        3.211
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-8.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.437,
+        2.703
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0097594000097"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        6.717,
+        4.688
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-9.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.176,
+        1.382
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0011200004606"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.533,
+        1.259
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-10.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.343,
+        0.759
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0020000008950"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.589,
+        1.062
+      ]
+    }
+  },
+  {
+    "file": "confirm-UPC-E-11.png",
+    "group": "UPC-E",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.693,
+        4.328
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "UPC-E",
+            "value": "0092864000067"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 1,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.737,
+        2.869
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-0.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "5760305395618"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        26.993,
+        8.562
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "5760305395618"
+          },
+          {
+            "type": "EAN-8",
+            "value": "70274790"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 2,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        5.653,
+        6.023
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-1.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0700091535046"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 0,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        7.852,
+        5.38
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0700091535046"
+          },
+          {
+            "type": "UPC-E",
+            "value": "0004767000068"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 0,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        9.076,
+        9.968
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-2.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "QR",
+            "value": "717828788644"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        6.337,
+        6.011
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "72497159"
+          },
+          {
+            "type": "QR",
+            "value": "717828788644"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 2,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.476,
+        3.384
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-3.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 1,
+        "codes": [
+          {
+            "type": "Code 128",
+            "value": "767785935124"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 1,
+        "representation_hits": 1,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        15.74,
+        15.066
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "Code 128",
+            "value": "767785935124"
+          },
+          {
+            "type": "UPC-E",
+            "value": "0020000001661"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 1,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        9.082,
+        5.449
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-4.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        6.833,
+        2.828
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "77309044"
+          },
+          {
+            "type": "UPC-E",
+            "value": "0006816000067"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 1,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.863,
+        5.817
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-5.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "Code 128",
+            "value": "749175407770"
+          },
+          {
+            "type": "QR",
+            "value": "778562661488"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 2,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        13.979,
+        8.832
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "Code 128",
+            "value": "749175407770"
+          },
+          {
+            "type": "QR",
+            "value": "778562661488"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 2,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        9.735,
+        10.168
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-6.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0758451224864"
+          },
+          {
+            "type": "EAN-13",
+            "value": "5385956667497"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 1,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        7.832,
+        12.439
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-13",
+            "value": "0758451224864"
+          },
+          {
+            "type": "EAN-13",
+            "value": "5385956667497"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 1,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        14.475,
+        7.665
+      ]
+    }
+  },
+  {
+    "file": "confirm-mixed-7.png",
+    "group": "mixed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.016,
+        5.048
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 2,
+        "codes": [
+          {
+            "type": "EAN-8",
+            "value": "73567103"
+          },
+          {
+            "type": "EAN-8",
+            "value": "73567103"
+          }
+        ],
+        "backend": "zxing",
+        "status": {
+          "zxing": "decoded"
+        }
+      },
+      "score": {
+        "expected": 2,
+        "strict_hits": 2,
+        "representation_hits": 2,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.964,
+        4.34
+      ]
+    }
+  },
+  {
+    "file": "confirm-malformed-EAN-8-0.png",
+    "group": "malformed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.577,
+        1.665
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "unreadable"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.586,
+        4.695
+      ]
+    }
+  },
+  {
+    "file": "confirm-malformed-EAN-8-1.png",
+    "group": "malformed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.078,
+        0.884
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.211,
+        1.129
+      ]
+    }
+  },
+  {
+    "file": "confirm-malformed-UPC-E-0.png",
+    "group": "malformed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.741,
+        1.248
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "unreadable"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.319,
+        3.717
+      ]
+    }
+  },
+  {
+    "file": "confirm-malformed-UPC-E-1.png",
+    "group": "malformed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.94,
+        0.73
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        0.708,
+        0.686
+      ]
+    }
+  },
+  {
+    "file": "confirm-malformed-EAN-13-0.png",
+    "group": "malformed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "unreadable"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.519,
+        2.262
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "unreadable"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.152,
+        2.324
+      ]
+    }
+  },
+  {
+    "file": "confirm-malformed-EAN-13-1.png",
+    "group": "malformed",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        2.224,
+        1.245
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        1.309,
+        4.713
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-0.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        11.812,
+        4.594
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.112,
+        5.419
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-1.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.458,
+        6.392
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.361,
+        6.452
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-2.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        11.095,
+        4.647
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.796,
+        5.424
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-3.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        9.488,
+        12.952
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        10.735,
+        9.623
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-4.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.586,
+        4.246
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        4.698,
+        7.538
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-5.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.904,
+        4.725
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.482,
+        5.046
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-6.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.754,
+        5.106
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        5.238,
+        3.905
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-7.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        8.19,
+        6.845
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        8.014,
+        8.9
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-8.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.439,
+        7.105
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        3.402,
+        3.555
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-9.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        8.87,
+        10.229
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        5.059,
+        4.695
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-10.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        5.739,
+        4.687
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        7.882,
+        3.934
+      ]
+    }
+  },
+  {
+    "file": "confirm-negative-11.png",
+    "group": "negative",
+    "default": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        5.223,
+        4.713
+      ]
+    },
+    "extended": {
+      "raw": {
+        "count": 0,
+        "codes": [],
+        "backend": "zxing",
+        "status": {
+          "zxing": "no_detection"
+        }
+      },
+      "score": {
+        "expected": 0,
+        "strict_hits": 0,
+        "representation_hits": 0,
+        "unexpected": 0
+      },
+      "wall_ms": [
+        8.91,
+        8.102
+      ]
+    }
+  }
+]
