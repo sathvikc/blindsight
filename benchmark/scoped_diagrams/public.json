@@ -1,0 +1,270 @@
+{
+  "Approvals.svg": {
+    "split": "public",
+    "size": [
+      960,
+      888
+    ],
+    "source_sha256": "7f50cd2c4468868e31e5ba5211bf2d235dc5f4fde0ea4d67cc01bf8ec48b7790",
+    "rgb_sha256": "01c4abe111090908314744ae4cd10e99c7a0f2b4071c650076dd40300d1bdb2f",
+    "frames": [
+      [
+        0.017708333333333333,
+        0.019144144144144143,
+        0.9822916666666667,
+        0.9819819819819819
+      ]
+    ],
+    "nodes": [
+      [
+        0.23645833333333333,
+        0.11936936936936937,
+        0.3729166666666667,
+        0.1891891891891892
+      ],
+      [
+        0.44166666666666665,
+        0.11936936936936937,
+        0.578125,
+        0.1891891891891892
+      ],
+      [
+        0.44166666666666665,
+        0.38175675675675674,
+        0.578125,
+        0.45157657657657657
+      ],
+      [
+        0.8229166666666666,
+        0.581081081081081,
+        0.959375,
+        0.6509009009009009
+      ]
+    ],
+    "scope_expected": true,
+    "queries": [
+      {
+        "start": 0,
+        "end": 1,
+        "directed": true,
+        "route": [
+          0,
+          1
+        ]
+      },
+      {
+        "start": 1,
+        "end": 0,
+        "directed": true,
+        "route": null
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "directed": true,
+        "route": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "UmlPd Diagram-1.svg": {
+    "split": "public",
+    "size": [
+      960,
+      416
+    ],
+    "source_sha256": "ca9cce8e3c5b852aaa9fbac575ae9f1bcf2deface70b21dbcdca4d20294dfc7b",
+    "rgb_sha256": "0325a26bc7e761ba8fff51aa4627d4d413aa4088cf67f3fd5f80405ce99e29c4",
+    "frames": [
+      [
+        0.015625,
+        0.036057692307692304,
+        0.984375,
+        0.9639423076923077
+      ]
+    ],
+    "nodes": [
+      [
+        0.075,
+        0.38221153846153844,
+        0.3927083333333333,
+        0.7139423076923077
+      ],
+      [
+        0.6083333333333333,
+        0.38221153846153844,
+        0.9260416666666667,
+        0.7139423076923077
+      ]
+    ],
+    "scope_expected": true,
+    "queries": [
+      {
+        "start": 0,
+        "end": 1,
+        "directed": false,
+        "route": null
+      },
+      {
+        "start": 0,
+        "end": 1,
+        "directed": true,
+        "route": null
+      }
+    ]
+  },
+  "Reactor Pattern - UML 2 Component Diagram.svg": {
+    "split": "public",
+    "size": [
+      960,
+      708
+    ],
+    "source_sha256": "178f7e1a14ddbee9ac8738e5fc3b5e69d39b9fb8e1ffdf736179449cf5ad93e6",
+    "rgb_sha256": "6f7d38a32a7fe018a7e62b63cbefcdd0b1d9b1e5ff9cb8a0e1a67d28b5531e49",
+    "frames": [
+      [
+        0.12083333333333333,
+        0.0014124293785310734,
+        0.8395833333333333,
+        0.4505649717514124
+      ]
+    ],
+    "nodes": [
+      [
+        0.15,
+        0.17372881355932204,
+        0.4083333333333333,
+        0.3502824858757062
+      ],
+      [
+        0.5510416666666667,
+        0.10875706214689265,
+        0.8104166666666667,
+        0.4124293785310734
+      ]
+    ],
+    "scope_expected": true,
+    "queries": [
+      {
+        "start": 1,
+        "end": 0,
+        "directed": false,
+        "route": null
+      }
+    ]
+  },
+  "High level object storage architecture.svg": {
+    "split": "public",
+    "size": [
+      960,
+      556
+    ],
+    "source_sha256": "72a6613d8c3c7b22737a831b855acda2eff946a4628949fd3d63a5a5aa6bbe86",
+    "rgb_sha256": "63200cdfb72f03ff6065ad14d1815073c0fb9c0f977f04222845bfc6137ee77b",
+    "frames": [
+      [
+        0.00625,
+        0.4136690647482014,
+        0.421875,
+        0.9946043165467626
+      ]
+    ],
+    "nodes": [
+      [
+        0.04583333333333333,
+        0.512589928057554,
+        0.3802083333333333,
+        0.6474820143884892
+      ],
+      [
+        0.04583333333333333,
+        0.7805755395683454,
+        0.3802083333333333,
+        0.9154676258992805
+      ]
+    ],
+    "scope_expected": true,
+    "queries": [
+      {
+        "start": 0,
+        "end": 1,
+        "directed": false,
+        "route": null
+      }
+    ]
+  },
+  "ABasicComputer.svg": {
+    "split": "public",
+    "size": [
+      960,
+      657
+    ],
+    "source_sha256": "457c9b0e35a8c38ff0e3d01eb14f3bcaec62e3c02ad6fa8d139a37b400418c15",
+    "rgb_sha256": "99e10c34b1ce202fefaffe9db7b98a0d73546afb0081698e69fca7629d813374",
+    "frames": [
+      [
+        0.325,
+        0.2968036529680365,
+        0.6770833333333334,
+        0.7427701674277016
+      ]
+    ],
+    "nodes": [
+      [
+        0.40520833333333334,
+        0.3866057838660578,
+        0.5947916666666667,
+        0.5266362252663622
+      ],
+      [
+        0.40520833333333334,
+        0.558599695585997,
+        0.5947916666666667,
+        0.6971080669710806
+      ]
+    ],
+    "scope_expected": false,
+    "queries": []
+  },
+  "CPU block diagram.svg": {
+    "split": "public",
+    "size": [
+      960,
+      1329
+    ],
+    "source_sha256": "9778c56ef24269f452fda04e51dc34795bfd7d39a5485e438125320fe57f062b",
+    "rgb_sha256": "2f8739111be99bfefa5b6f1492a705ad71867e1f857f029e1cd90801bcf5802f",
+    "frames": [],
+    "nodes": [],
+    "scope_expected": false,
+    "queries": []
+  },
+  "UML diagrams overview.svg": {
+    "split": "public",
+    "size": [
+      960,
+      535
+    ],
+    "source_sha256": "e897cd3522ec984c00a6be650529ebd799e6e609bbbd753312cc26ebaff50be7",
+    "rgb_sha256": "d510790c21b95f458956d00ea0a5ce65a71ec418b39765e424512a3075d75109",
+    "frames": [],
+    "nodes": [],
+    "scope_expected": false,
+    "queries": []
+  },
+  "UmlVerteilungsdiagramm.svg": {
+    "split": "public",
+    "size": [
+      960,
+      691
+    ],
+    "source_sha256": "9a6ae9d4644afa587d75e7578b56d95b4ae923d6d20c9add4bf04e47818422bb",
+    "rgb_sha256": "f11a8bd3cae36910b320c4a6afcb5696933ffe08151dca2623788e6cb100c090",
+    "frames": [],
+    "nodes": [],
+    "scope_expected": false,
+    "queries": []
+  }
+}

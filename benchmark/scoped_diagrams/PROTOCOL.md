@@ -19,3 +19,12 @@ scope refusal controls, separate from route accuracy. No scope IDs are
 inferred from labels or ground truth at runtime. Measure decoding+extraction
 latency, serialized JSON bytes, and misses. The first synthetic dev case may
 be examined before freezing; confirmation is not a tuning set.
+
+The public set retains every source inspected at this stage. The eight actual
+rasters include rectangular and rounded frames, lane subdivisions, dashed and
+diagonal arrows, ports contacting boundaries, and unframed graphs. A dashed
+dependency is a negative for the *supported contiguous* route contract, not
+a statement that no semantic dependency exists. For unframed examples,
+report candidate scopes with links but do not equate abstention with correct
+semantic class detection. The touching-boundary synthetic control has an
+intact frame; its intersecting branch must not be accepted as a path.

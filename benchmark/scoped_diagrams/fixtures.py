@@ -79,7 +79,7 @@ def build(root: Path):
         cases[name]={"split":"dev" if name=="dev" else "confirm",
                      "size":list(im.size),"rgb_sha256":hashlib.sha256(im.convert("RGB").tobytes()).hexdigest(),
                      "frames":[norm(f) for f in frames], "nodes":[norm(b) for b in nodes],
-                     "scope_expected":kind not in ("frame_gap","touch_boundary"),
+                     "scope_expected":kind != "frame_gap",
                      "queries":[{"start":0,"end":2,"directed":True,"route":forward},
                                 {"start":2,"end":0,"directed":True,"route":reverse},
                                 {"start":0,"end":2,"directed":False,"route":undirected}]}
