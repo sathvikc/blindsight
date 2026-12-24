@@ -79,7 +79,9 @@ and amounts against the image.
 
 ## Ordinary photographs and diagrams
 
-Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the encoded raster. The grid describes a representative color in each third of the image; the dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. The shapes module skips extremely elongated contours classified as blobs. This favors precision over recall: it also skips some genuine thin filled bars. Identical pixels can represent either a drawn stroke or a filled rectangle; Blindsight cannot infer which was intended. Use structure for line evidence and inspect the source when an exact count matters.
+Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the encoded raster. The grid describes a representative color in each third of the image when the working raster has at least three pixels on both axes; on smaller axes it uses halves or a single whole-axis cell. The dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. The shapes module skips extremely elongated contours classified as blobs. This favors precision over recall: it also skips some genuine thin filled bars. Identical pixels can represent either a drawn stroke or a filled rectangle; Blindsight cannot infer which was intended. Use structure for line evidence and inspect the source when an exact count matters.
+
+In JSON, `colors.grid` is a row-major matrix with one to three rows and one to three columns, based on the working raster (which may be downscaled). Each axis is partitioned without overlap or empty cells. On three-cell axes the text labels mean top/middle/bottom or left/center/right thirds; on two-cell axes the outer labels mean halves. A missing axis label means that cell spans that whole axis, and `ALL` is the single cell of a 1×1 grid. Ordinary 3×3 grids keep their existing text and JSON format.
 
 [See the public-domain photo and diagram benchmark](benchmark/natural_photos/README.md) for per-category measurements and examples of the limitations.
 
@@ -165,7 +167,7 @@ A text-only client can use the measured facts without receiving the image. For s
 | `stats`     | resolution, orientation, aspect ratio, brightness, contrast       |
 | `ocr`       | text in reading-order lines and paragraphs, confidence, position, size; extra recovery passes for small/faint, light-on-dark, and tilted text *(optional)* |
 | `tables`    | ruled tables reconstructed cell by cell — rows of pipe-separated values with row/column associations intact |
-| `colors`    | dominant + accent palette (hex + name), 3×3 colour grid, grayscale |
+| `colors`    | dominant + accent palette (hex + name), up to 3×3 colour grid, grayscale |
 | `regions`   | coloured regions with geometry, plus relations: bands, gradients, row stacks, shared baselines/left edges with per-element sizes |
 | `layout`*   | links OCR text to the region it sits in; labels baseline elements with the text below them |
 | `structure` | edge density, dominant line orientations, layout character        |

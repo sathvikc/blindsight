@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.4] — Unreleased
+
+- Keep color analysis available on tiny images and thin downscaled images by using up to three nonempty grid cells per axis. JSON grids can now have one to three rows and columns; the text labels describe whole axes, halves or thirds without inventing cells. Normal 3×3 output is unchanged. [Regression evidence](benchmark/tiny_colors/README.md).
+
 ## [0.7.3] — Unreleased
 
 - Bound OCR skew estimation to at most twice the image height in points for the rectangle fit. The [paired comparison](benchmark/ocr_skew/README.md) shows lower stage cost on dense inputs and mixed whole-request timings. All recognition passes and thresholds are preserved.

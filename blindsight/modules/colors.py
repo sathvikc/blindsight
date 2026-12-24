@@ -1,4 +1,4 @@
-"""Colour analysis: dominant palette, 3x3 colour grid, grayscale detection.
+"""Colour analysis: dominant palette, up to 3x3 colour grid, grayscale detection.
 
 Dominant colours come from Pillow's built-in median-cut quantiser rather than an
 extra dependency. Every colour is reported with both a hex code and a
@@ -120,12 +120,16 @@ def _cell_dominant(cell: np.ndarray) -> tuple[int, int, int]:
 
 def _grid(rgb: np.ndarray) -> list[list[dict[str, str]]]:
     h, w = rgb.shape[:2]
-    ys = np.linspace(0, h, 4, dtype=int)
-    xs = np.linspace(0, w, 4, dtype=int)
+    # Split only as many times as there are working pixels on each axis.
+    # This retains the original thirds on normal images, without empty cells
+    # or duplicated pixels on tiny images (including downscaled thin strips).
+    rows, columns = min(3, h), min(3, w)
+    ys = np.linspace(0, h, rows + 1, dtype=int)
+    xs = np.linspace(0, w, columns + 1, dtype=int)
     grid: list[list[dict[str, str]]] = []
-    for r in range(3):
+    for r in range(rows):
         row: list[dict[str, str]] = []
-        for c in range(3):
+        for c in range(columns):
             cell = rgb[ys[r]:ys[r + 1], xs[c]:xs[c + 1]]
             dom_rgb = _cell_dominant(cell)
             row.append({"hex": to_hex(dom_rgb), "name": nearest_name(dom_rgb)})
@@ -161,14 +165,18 @@ def render(data: dict[str, Any]) -> list[str]:
                  for c in accent]
         lines.append("accent: " + ", ".join(parts))
 
-    labels = ("TL", "TC", "TR", "ML", "MC", "MR", "BL", "BC", "BR")
-    flat = [cell for row in data["grid"] for cell in row]
-    lines.append("grid:")
-    for i in range(0, 9, 3):
-        triple = "  ".join(
-            f"{labels[i + j]}:{flat[i + j]['name']}" for j in range(3)
+    grid = data["grid"]
+    rows, columns = len(grid), len(grid[0])
+    lines.append("grid:" if rows == columns == 3
+                 else f"grid ({rows}x{columns}, rows x columns):")
+    row_labels = {1: ("",), 2: ("T", "B"), 3: ("T", "M", "B")}[rows]
+    col_labels = {1: ("",), 2: ("L", "R"), 3: ("L", "C", "R")}[columns]
+    for row_label, row in zip(row_labels, grid):
+        cells = "  ".join(
+            f"{row_label + col_label or 'ALL'}:{cell['name']}"
+            for col_label, cell in zip(col_labels, row)
         )
-        lines.append(f"  {triple}")
+        lines.append(f"  {cells}")
 
     lines.append(f"grayscale: {str(data['grayscale']).lower()}")
     return lines
