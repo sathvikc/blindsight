@@ -1,0 +1,4856 @@
+{
+  "revision": "da005c5e9b26ab2d7526af4d7b909488e587afba",
+  "backend": "zxing",
+  "fixture_manifest_sha256": "83ee070712cb5eeada9a3835fb8c6dc859c07d1907dba65f25fa1d612c62f6d2",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "opencv": "4.14.0",
+  "groups": {
+    "invalid_retail": {
+      "images": 32,
+      "expected": 0,
+      "matched": 0,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "exact_target_multiset_images": 32,
+      "empty_images": 32,
+      "unstable_images": 0,
+      "status_counts": {
+        "{\"zxing\": \"no_detection\"}": 24,
+        "{\"zxing\": \"unreadable\"}": 8
+      },
+      "median_ms": 1.092,
+      "p95_ms": 2.857
+    },
+    "positive_with_invalid_band": {
+      "images": 40,
+      "expected": 40,
+      "matched": 20,
+      "missing": 20,
+      "excess": 20,
+      "unexpected_retail": 20,
+      "representation_aliases": 20,
+      "exact_target_multiset_images": 20,
+      "empty_images": 0,
+      "unstable_images": 0,
+      "status_counts": {
+        "{\"zxing\": \"decoded\"}": 29,
+        "{\"zxing\": \"partial\"}": 11
+      },
+      "median_ms": 2.249,
+      "p95_ms": 4.324
+    },
+    "single": {
+      "images": 48,
+      "expected": 48,
+      "matched": 23,
+      "missing": 25,
+      "excess": 23,
+      "unexpected_retail": 23,
+      "representation_aliases": 23,
+      "exact_target_multiset_images": 23,
+      "empty_images": 2,
+      "unstable_images": 0,
+      "status_counts": {
+        "{\"zxing\": \"decoded\"}": 46,
+        "{\"zxing\": \"no_detection\"}": 2
+      },
+      "median_ms": 2.458,
+      "p95_ms": 10.493
+    },
+    "thin_single": {
+      "images": 36,
+      "expected": 36,
+      "matched": 15,
+      "missing": 21,
+      "excess": 15,
+      "unexpected_retail": 15,
+      "representation_aliases": 15,
+      "exact_target_multiset_images": 15,
+      "empty_images": 6,
+      "unstable_images": 0,
+      "status_counts": {
+        "{\"zxing\": \"decoded\"}": 30,
+        "{\"zxing\": \"no_detection\"}": 6
+      },
+      "median_ms": 0.836,
+      "p95_ms": 1.479
+    },
+    "two_valid": {
+      "images": 24,
+      "expected": 48,
+      "matched": 24,
+      "missing": 24,
+      "excess": 24,
+      "unexpected_retail": 24,
+      "representation_aliases": 24,
+      "exact_target_multiset_images": 12,
+      "empty_images": 0,
+      "unstable_images": 0,
+      "status_counts": {
+        "{\"zxing\": \"decoded\"}": 24
+      },
+      "median_ms": 2.655,
+      "p95_ms": 6.473
+    }
+  },
+  "results": [
+    {
+      "file": "ean13-single-00.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3176509222087"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.781,
+        0.418,
+        1.101
+      ]
+    },
+    {
+      "file": "ean13-single-01.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3703737332204"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.729,
+        0.639,
+        0.737
+      ]
+    },
+    {
+      "file": "ean13-single-02.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9569237033386"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.883,
+        0.772,
+        2.223
+      ]
+    },
+    {
+      "file": "ean13-single-03.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4797547444362"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.465,
+        1.169,
+        0.476
+      ]
+    },
+    {
+      "file": "ean13-single-04.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        3.365,
+        1.228,
+        0.868
+      ]
+    },
+    {
+      "file": "ean13-single-05.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5506030094675"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.757,
+        0.746,
+        0.665
+      ]
+    },
+    {
+      "file": "ean13-single-06.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "7520634107522"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.441,
+        0.395,
+        0.42
+      ]
+    },
+    {
+      "file": "ean13-single-07.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "8909789639086"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.506,
+        1.599,
+        0.62
+      ]
+    },
+    {
+      "file": "ean13-single-08.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "8912616999949"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.837,
+        0.834,
+        0.763
+      ]
+    },
+    {
+      "file": "ean13-single-09.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3775858038976"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.494,
+        0.424,
+        1.4
+      ]
+    },
+    {
+      "file": "ean13-single-10.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.062,
+        1.118,
+        2.342
+      ]
+    },
+    {
+      "file": "ean13-single-11.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3318248722934"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.933,
+        2.615,
+        1.024
+      ]
+    },
+    {
+      "file": "ean13-single-12.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4741423945016"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.507,
+        0.62,
+        0.477
+      ]
+    },
+    {
+      "file": "ean13-single-13.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5497012440873"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.64,
+        0.628,
+        1.056
+      ]
+    },
+    {
+      "file": "ean13-single-14.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9436069511859"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.88,
+        0.795,
+        0.79
+      ]
+    },
+    {
+      "file": "ean13-single-15.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "2057537705982"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.522,
+        1.65,
+        0.529
+      ]
+    },
+    {
+      "file": "ean13-single-16.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.146,
+        2.108,
+        1.034
+      ]
+    },
+    {
+      "file": "ean13-single-17.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "7437497759310"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.903,
+        0.845,
+        0.781
+      ]
+    },
+    {
+      "file": "ean13-single-18.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3753997217773"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.626,
+        0.538,
+        0.595
+      ]
+    },
+    {
+      "file": "ean13-single-19.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9032616060162"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.802,
+        0.707,
+        0.66
+      ]
+    },
+    {
+      "file": "ean13-single-20.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "2409702417808"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.941,
+        0.96,
+        0.963
+      ]
+    },
+    {
+      "file": "ean13-single-21.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "8694114200832"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.26,
+        1.254,
+        0.691
+      ]
+    },
+    {
+      "file": "ean13-single-22.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.338,
+        2.117,
+        2.52
+      ]
+    },
+    {
+      "file": "ean13-single-23.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9086821739290"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.145,
+        1.482,
+        1.085
+      ]
+    },
+    {
+      "file": "ean13-single-24.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5645355955923"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.771,
+        1.326,
+        0.908
+      ]
+    },
+    {
+      "file": "ean13-single-25.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9634838077685"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.967,
+        0.924,
+        1.776
+      ]
+    },
+    {
+      "file": "ean13-single-26.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5835102582315"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.509,
+        1.459,
+        6.734
+      ]
+    },
+    {
+      "file": "ean13-single-27.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "1012163914130"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.247,
+        2.208,
+        2.934
+      ]
+    },
+    {
+      "file": "ean13-single-28.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9980848641430"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.857,
+        5.424,
+        2.709
+      ]
+    },
+    {
+      "file": "ean13-single-29.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4900191413213"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.694,
+        1.383,
+        1.824
+      ]
+    },
+    {
+      "file": "ean13-single-30.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3871358412077"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.303,
+        2.014,
+        1.141
+      ]
+    },
+    {
+      "file": "ean13-single-31.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4757939373663"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.712,
+        1.576,
+        1.509
+      ]
+    },
+    {
+      "file": "ean13-single-32.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9103370236114"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.861,
+        3.089,
+        4.897
+      ]
+    },
+    {
+      "file": "ean13-single-33.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3971541243263"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.374,
+        1.331,
+        1.107
+      ]
+    },
+    {
+      "file": "ean13-single-34.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5082017594517"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.187,
+        4.149,
+        2.26
+      ]
+    },
+    {
+      "file": "ean13-single-35.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "6283642838321"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.528,
+        2.318,
+        2.629
+      ]
+    },
+    {
+      "file": "ean13-single-36.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9493625194888"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.394,
+        2.918,
+        2.721
+      ]
+    },
+    {
+      "file": "ean13-single-37.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "8454532288351"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.747,
+        6.315,
+        5.583
+      ]
+    },
+    {
+      "file": "ean13-single-38.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "6786097424335"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        10.201,
+        7.987,
+        72.649
+      ]
+    },
+    {
+      "file": "ean13-single-39.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "6236699117475"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        30.935,
+        7.274,
+        10.493
+      ]
+    },
+    {
+      "file": "ean13-single-40.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "8075673972031"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        16.669,
+        16.729,
+        9.525
+      ]
+    },
+    {
+      "file": "ean13-single-41.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "6344665527439"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        14.71,
+        8.632,
+        6.469
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-00.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3275863422130"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.841,
+        1.837,
+        16.848
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-01.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5446928403649"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.716,
+        2.273,
+        2.724
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-02.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "7709909526507"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.904,
+        3.871,
+        3.633
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-03.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9988241061534"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.955,
+        1.6,
+        1.511
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-04.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3220564736079"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.324,
+        4.059,
+        6.703
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-05.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5718238061087"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        5.076,
+        4.088,
+        7.072
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-06.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4973846376157"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.189,
+        2.076,
+        2.1
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-07.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9567270654735"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.769,
+        2.966,
+        2.183
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-08.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3117845783542"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        6.572,
+        9.828,
+        6.445
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-09.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4812298351780"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.427,
+        2.247,
+        2.027
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-10.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3907955931397"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.244,
+        3.238,
+        2.019
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-11.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4372907109534"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        26.668,
+        2.463,
+        3.205
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-12.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9840235073735"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.456,
+        3.022,
+        1.925
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-13.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4580423897846"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.008,
+        2.299,
+        7.838
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-14.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5621019230414"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.402,
+        3.462,
+        2.366
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-15.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4219843231731"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.349,
+        2.063,
+        1.231
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-16.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5346104790030"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.907,
+        1.538,
+        5.778
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-17.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "9502739874927"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.57,
+        2.794,
+        4.228
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-18.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3261727827340"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.719,
+        3.087,
+        1.435
+      ]
+    },
+    {
+      "file": "ean13-damaged-band-19.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 1,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3742264689177"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.792,
+        1.71,
+        1.949
+      ]
+    },
+    {
+      "file": "ean13-two-00.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "3885868858133"
+        ],
+        [
+          "EAN-13",
+          "8159297861688"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.405,
+        2.648,
+        1.514
+      ]
+    },
+    {
+      "file": "ean13-two-01.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "1678767063744"
+        ],
+        [
+          "EAN-13",
+          "2102973749240"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.053,
+        1.731,
+        4.96
+      ]
+    },
+    {
+      "file": "ean13-two-02.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "2549844417349"
+        ],
+        [
+          "EAN-13",
+          "3416733091166"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        8.065,
+        13.13,
+        2.984
+      ]
+    },
+    {
+      "file": "ean13-two-03.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "2612950461220"
+        ],
+        [
+          "EAN-13",
+          "8295014802401"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.052,
+        3.326,
+        1.553
+      ]
+    },
+    {
+      "file": "ean13-two-04.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "8453178712053"
+        ],
+        [
+          "EAN-13",
+          "9622823575315"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.782,
+        4.056,
+        8.698
+      ]
+    },
+    {
+      "file": "ean13-two-05.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "5222055438439"
+        ],
+        [
+          "EAN-13",
+          "5962651607678"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        15.874,
+        3.965,
+        4.065
+      ]
+    },
+    {
+      "file": "ean13-two-06.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "6667433845185"
+        ],
+        [
+          "EAN-13",
+          "9559301500067"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        11.698,
+        2.577,
+        1.594
+      ]
+    },
+    {
+      "file": "ean13-two-07.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "2801603092281"
+        ],
+        [
+          "EAN-13",
+          "9373313369050"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.997,
+        4.289,
+        2.328
+      ]
+    },
+    {
+      "file": "ean13-two-08.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "6010827569370"
+        ],
+        [
+          "EAN-13",
+          "9548196447991"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.707,
+        2.838,
+        3.775
+      ]
+    },
+    {
+      "file": "ean13-two-09.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "7786589977652"
+        ],
+        [
+          "EAN-13",
+          "8311092032018"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.042,
+        2.395,
+        3.689
+      ]
+    },
+    {
+      "file": "ean13-two-10.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "4112787960562"
+        ],
+        [
+          "EAN-13",
+          "9444691115925"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.811,
+        6.083,
+        4.126
+      ]
+    },
+    {
+      "file": "ean13-two-11.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 2,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "8497078262164"
+        ],
+        [
+          "EAN-13",
+          "8897922370951"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        12.146,
+        4.797,
+        4.143
+      ]
+    },
+    {
+      "file": "ean13-negative-00.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.841,
+        0.784,
+        0.561
+      ]
+    },
+    {
+      "file": "ean13-negative-01.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.963,
+        0.767,
+        0.665
+      ]
+    },
+    {
+      "file": "ean13-negative-02.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.701,
+        2.618,
+        1.575
+      ]
+    },
+    {
+      "file": "ean13-negative-03.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.549,
+        3.607,
+        2.759
+      ]
+    },
+    {
+      "file": "ean13-negative-04.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.688,
+        0.837,
+        2.155
+      ]
+    },
+    {
+      "file": "ean13-negative-05.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.06,
+        2.058,
+        2.708
+      ]
+    },
+    {
+      "file": "ean13-negative-06.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.979,
+        2.002,
+        2.708
+      ]
+    },
+    {
+      "file": "ean13-negative-07.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        3.223,
+        5.158,
+        3.437
+      ]
+    },
+    {
+      "file": "ean13-negative-08.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.626,
+        0.558,
+        1.531
+      ]
+    },
+    {
+      "file": "ean13-negative-09.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.382,
+        0.933,
+        1.106
+      ]
+    },
+    {
+      "file": "ean13-negative-10.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.15,
+        3.335,
+        2.857
+      ]
+    },
+    {
+      "file": "ean13-negative-11.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.302,
+        4.1,
+        2.158
+      ]
+    },
+    {
+      "file": "ean13-negative-12.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.558,
+        0.407,
+        0.669
+      ]
+    },
+    {
+      "file": "ean13-negative-13.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.723,
+        0.512,
+        1.489
+      ]
+    },
+    {
+      "file": "ean13-negative-14.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.183,
+        1.057,
+        1.155
+      ]
+    },
+    {
+      "file": "ean13-negative-15.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.82,
+        4.485,
+        2.8
+      ]
+    },
+    {
+      "file": "upca-single-00.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:a6a30c80141878b6d1a618514f6c6bf4c513ae057697dc2b17f36859a8db277b"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.838,
+        0.634,
+        1.725
+      ]
+    },
+    {
+      "file": "upca-single-01.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:a56fa76e5ecc3a70a0855c21f1778ccdabe2ddd6bb0e791a9bdc00fd9f02d727"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.044,
+        0.917,
+        0.817
+      ]
+    },
+    {
+      "file": "upca-single-02.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:ebb4693db3f9dca04c38eab39bd74a64ad32611f892b34a300c238438e28a05d"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.977,
+        0.933,
+        0.869
+      ]
+    },
+    {
+      "file": "upca-single-03.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:e1a29abe9f4c6e76a56c16d9683b8f444a70e4b12f6b7fb26b9f09c9942f8c84"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.479,
+        0.555,
+        0.604
+      ]
+    },
+    {
+      "file": "upca-single-04.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.399,
+        2.053,
+        2.15
+      ]
+    },
+    {
+      "file": "upca-single-05.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:3003ebca513212075ba01d9b6d11f5e11e6ec96c8f87eec6d58f92c16b550090"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.436,
+        0.958,
+        1.013
+      ]
+    },
+    {
+      "file": "upca-single-06.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:cee4cbbaa41213e9511129a8f8cf236fbfe1f3c7f84377cd8c985c4befc993a1"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.544,
+        1.141,
+        0.465
+      ]
+    },
+    {
+      "file": "upca-single-07.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:679c016c57ea07782474f92ae267fee2a2b9eec352d7d6a8dab5b9b610023cba"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.795,
+        0.749,
+        0.944
+      ]
+    },
+    {
+      "file": "upca-single-08.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:e33fc92c7f1c316a9c6fe1cdbe8d5980ade6882f28d04918833ca449f48982dc"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.026,
+        1.015,
+        1.008
+      ]
+    },
+    {
+      "file": "upca-single-09.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:688b60f13574c4746025b3f90b3ebfd73429405264d2aed8cf92d61c46f48bda"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.692,
+        0.592,
+        0.53
+      ]
+    },
+    {
+      "file": "upca-single-10.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.304,
+        1.427,
+        1.552
+      ]
+    },
+    {
+      "file": "upca-single-11.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:d826110dc465b9879deb55bf80e56ac25736ef240742f8952324c8a153a95346"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.092,
+        1.234,
+        2.36
+      ]
+    },
+    {
+      "file": "upca-single-12.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:3a9db4d586a5ed3fe367d4a9b12e17bb290f2c42dbc5f39c04a4c64e50c1ceb8"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.163,
+        0.803,
+        0.512
+      ]
+    },
+    {
+      "file": "upca-single-13.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:4d0f0a37e086b5991025aaec9f26e7bc0b067a61cfaa8278dcbd17186264c14e"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.37,
+        0.96,
+        0.956
+      ]
+    },
+    {
+      "file": "upca-single-14.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:f749b6d47dab621a8b2306fd6a42657835e4dcc3992457aa62a303cdfd043b6e"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.913,
+        1.078,
+        1.019
+      ]
+    },
+    {
+      "file": "upca-single-15.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:fa588f19f06d4861d8719309561683a2bb932cecb4eafa9c13c2a454da4093cc"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.597,
+        3.258,
+        0.822
+      ]
+    },
+    {
+      "file": "upca-single-16.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.17,
+        1.402,
+        1.479
+      ]
+    },
+    {
+      "file": "upca-single-17.png",
+      "group": "thin_single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:3291e1e22289f2d1085ae8237dc6ac451b63f0286aebb58d8fa79c0db7dbef6c"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.198,
+        1.023,
+        1.175
+      ]
+    },
+    {
+      "file": "upca-single-18.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:99666e1335ea5ef6af8013484636b91ece6e124cffccd2684a4c5f2a6407b5b7"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        0.684,
+        0.766,
+        0.643
+      ]
+    },
+    {
+      "file": "upca-single-19.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:bf0047b5248d0951749fa6e6f565b05ac95045eb37458490056883997ca4e3e1"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.793,
+        11.268,
+        1.149
+      ]
+    },
+    {
+      "file": "upca-single-20.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:84326387755cb3f0231b59dc54c0de8c2d2935944b37dd1fcc2efb718ee4895e"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        11.603,
+        11.932,
+        14.536
+      ]
+    },
+    {
+      "file": "upca-single-21.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:90d38e70eb073ac7f707d79b8d3027347bd32bb4093dc48254e01364e4626454"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        9.131,
+        2.079,
+        0.762
+      ]
+    },
+    {
+      "file": "upca-single-22.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.304,
+        1.615,
+        1.336
+      ]
+    },
+    {
+      "file": "upca-single-23.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:ec9c4b1828fa06242fdbf8323d5211459fb2fccbae1e25ec342d6003c911596c"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.224,
+        4.418,
+        1.983
+      ]
+    },
+    {
+      "file": "upca-single-24.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:f0eaadf7ccbcdb0820e328c7b287238441df5ad1f46edcb3fc95cb44806b379d"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.394,
+        3.692,
+        1.199
+      ]
+    },
+    {
+      "file": "upca-single-25.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:7c19ef1984522db972b6ed861fb8658463b646ade29f31d99896bdd94bdaeb46"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.596,
+        2.926,
+        3.788
+      ]
+    },
+    {
+      "file": "upca-single-26.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:8b74f4973d815365aaa80cd4e64c272a3dd0b8af7eb83160b67e814929d3a877"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.411,
+        9.513,
+        2.416
+      ]
+    },
+    {
+      "file": "upca-single-27.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:479423bc87a6704e5168c8d085d15887f4c69f56d29e5d070c6bede09bc4148e"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.462,
+        1.233,
+        1.105
+      ]
+    },
+    {
+      "file": "upca-single-28.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:d015b9b153a131f3c989e68111c9f90136bee8ab6886c07f006f2a4977596b91"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.818,
+        1.79,
+        1.706
+      ]
+    },
+    {
+      "file": "upca-single-29.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:c1b150a4699239ff69ba1af784f643970dd5f95f6f2702d8391d78eca63df217"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.556,
+        2.029,
+        1.674
+      ]
+    },
+    {
+      "file": "upca-single-30.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:4616c57d30c925fb4350805dc70011f7ecc228ab7749a73f001fb8c048bf98a9"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.355,
+        1.222,
+        1.371
+      ]
+    },
+    {
+      "file": "upca-single-31.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:feda842fa495c05876f019872c82b38ccef4973d85f76a75e1e439a66c0277b6"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.946,
+        1.985,
+        2.899
+      ]
+    },
+    {
+      "file": "upca-single-32.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:b7abf0667cc9ed109daca33e1cc42528d083cabdecefe05302f88b6d5903b897"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.768,
+        2.387,
+        2.15
+      ]
+    },
+    {
+      "file": "upca-single-33.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:3ca7c6c2fdbb6fd51479efc99db7e0ba79dff22460656f5af68e951736076d23"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.597,
+        1.975,
+        1.86
+      ]
+    },
+    {
+      "file": "upca-single-34.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:f30539146b75cc2a2a3bd38d20699e7b42fa616f39f986f63e245e26ccda46bd"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.435,
+        2.756,
+        4.01
+      ]
+    },
+    {
+      "file": "upca-single-35.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:c7469730d88e7a9b56ec0d2c1c4ff0032bfb529615cc9ca82b2b2a2c39d0b91a"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.477,
+        7.593,
+        6.775
+      ]
+    },
+    {
+      "file": "upca-single-36.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:16b392f0a5cac559faa74a37d1ca0b44e7bc9ba565493ba5423ccf59756304aa"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.001,
+        1.89,
+        2.576
+      ]
+    },
+    {
+      "file": "upca-single-37.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:b116ff123113c042d1f06d50a8327115fa50092a943b0aff442e5a86e6ca3f5b"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.656,
+        3.646,
+        2.519
+      ]
+    },
+    {
+      "file": "upca-single-38.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:c1a4308572d651e7f84970c53c160a425c65a7d956196de7ca0062db767d3994"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.329,
+        3.849,
+        5.68
+      ]
+    },
+    {
+      "file": "upca-single-39.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:bece9be06e40d0a1276c25bbdf6b055cf53fe8bf60b1ce1fbbc7ad3378deb1c6"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.576,
+        3.054,
+        1.847
+      ]
+    },
+    {
+      "file": "upca-single-40.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:ace24a93e02d575a864290cf4e4647fa96360cebdc53e633a000634381455d6d"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.115,
+        4.155,
+        3.544
+      ]
+    },
+    {
+      "file": "upca-single-41.png",
+      "group": "single",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:6de1ef905f458150dad16a9d04084a5e0aa028252b9d9c61247ab2e8a4130a77"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.964,
+        4.703,
+        5.409
+      ]
+    },
+    {
+      "file": "upca-damaged-band-00.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:3ea9a6e1d01f76ec3fc1175cb1eba8781ca060729161263d3fa24c9f0062faa8"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.099,
+        1.599,
+        2.106
+      ]
+    },
+    {
+      "file": "upca-damaged-band-01.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:69a241d6060a0b0cac8ee8274c3eef59a52093cabc23d7027ec4cb4eebe601c2"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.777,
+        1.56,
+        3.002
+      ]
+    },
+    {
+      "file": "upca-damaged-band-02.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:37acc62c493130224edef84d3b3d85bab37e393dd57aa15ecc8cf98cf48c4456"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.505,
+        2.897,
+        2.854
+      ]
+    },
+    {
+      "file": "upca-damaged-band-03.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:e88805dbbfd451889f1f031867cfc84b83c4870b039a953198518262a0e618fd"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.86,
+        1.365,
+        1.494
+      ]
+    },
+    {
+      "file": "upca-damaged-band-04.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:cafc075a3f7213df7f2d6f3569cd7492aa24b6e4b06772c72f49543fce20c77d"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.811,
+        1.736,
+        1.741
+      ]
+    },
+    {
+      "file": "upca-damaged-band-05.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:f94eb06937da7c68ef287c5daed75c25f22e9d1626f7ccb9bf337535f48731b0"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.832,
+        2.455,
+        2.443
+      ]
+    },
+    {
+      "file": "upca-damaged-band-06.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:2d5cdf5d062ce5175935e603c8181371a190c45438be79743efd7127c16b1acf"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.32,
+        1.879,
+        1.213
+      ]
+    },
+    {
+      "file": "upca-damaged-band-07.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:2b2ddf79d0d21cf2e03e4ed40a3306e7ccec949c6f7fb3d199a2a2d23663c7c9"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.324,
+        2.156,
+        3.072
+      ]
+    },
+    {
+      "file": "upca-damaged-band-08.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "partial"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:c85f71d712516f4f681e9847f5cec5afd7f2dd6e51be1be7de32547ece88ac33"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.043,
+        3.978,
+        3.098
+      ]
+    },
+    {
+      "file": "upca-damaged-band-09.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:cbdbf0de8f9352f91e677643af8d15ed318fad2f49cc08c217b2b4384be12797"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.718,
+        2.839,
+        1.393
+      ]
+    },
+    {
+      "file": "upca-damaged-band-10.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:3cecb1bf55666d02697d7d2b3a81cf178414f317236916f67379252fca014246"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.857,
+        2.753,
+        1.59
+      ]
+    },
+    {
+      "file": "upca-damaged-band-11.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:ea4e55b5d4cadb3da8b4afd29d8a74697fd1e247b35d1829f51b1f7f7fbe0d32"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.158,
+        2.465,
+        2.737
+      ]
+    },
+    {
+      "file": "upca-damaged-band-12.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:f2e3628eff0e7d4c5127a61e0c43992a8a38468be735515636ba2ee1e2d17424"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.282,
+        1.572,
+        1.18
+      ]
+    },
+    {
+      "file": "upca-damaged-band-13.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:c2e760d1f6723ebcc367ca29795ea2aeab963191538a6beaf5fc140db295edc6"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.582,
+        2.008,
+        1.595
+      ]
+    },
+    {
+      "file": "upca-damaged-band-14.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:0baf0f057f03395f4d4e528ba187384edeb1251d23c90551a291baf7c6cbaf8e"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.863,
+        2.334,
+        2.398
+      ]
+    },
+    {
+      "file": "upca-damaged-band-15.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:efc4b9b7430f16d895aacf86fd8b0e6c1a11209a3a91ed4eeb4193298c273bb1"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.076,
+        6.621,
+        2.096
+      ]
+    },
+    {
+      "file": "upca-damaged-band-16.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:949069383caf6bb70704b0d9d340cdd8dd8047e456668b629b2120f89f887eef"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.085,
+        3.663,
+        2.251
+      ]
+    },
+    {
+      "file": "upca-damaged-band-17.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:c9645ac617878eca9744ca79d26c2665c3258f2459cdf9f436b6b8a3e3cb80b2"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        4.419,
+        2.765,
+        3.915
+      ]
+    },
+    {
+      "file": "upca-damaged-band-18.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:79cb6e3eb8dd028aac981c0411a06c379e1cd000c73fea2ef3763231b29e26f7"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.492,
+        2.316,
+        2.434
+      ]
+    },
+    {
+      "file": "upca-damaged-band-19.png",
+      "group": "positive_with_invalid_band",
+      "expected": 1,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 1,
+      "excess": 1,
+      "unexpected_retail": 1,
+      "representation_aliases": 1,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:cfc1478f33c1c59027ff2b6991b1f4ec79945822f00a1ce393cb7f13e20afa5e"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.447,
+        2.964,
+        3.26
+      ]
+    },
+    {
+      "file": "upca-two-00.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:a89530a4456d80953f3ad6d5707e08ca3c46d919530381210bfbdd5f3e9cd4d6"
+        ],
+        [
+          "EAN-13",
+          "sha256:aadab57b594dd9cddb1a9e8f743f14b69a1d703a42a08eeb7c4610f5ae5140d5"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        1.716,
+        1.849,
+        1.526
+      ]
+    },
+    {
+      "file": "upca-two-01.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:45b512e282076d639c577b4ff80eb5bc39ba6f4f297acde71b4aed6be8d4adf2"
+        ],
+        [
+          "EAN-13",
+          "sha256:55069cebe436f3abcdafe954ccde945cbc75c171ca095116a9595bdd3566f188"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.516,
+        2.565,
+        2.591
+      ]
+    },
+    {
+      "file": "upca-two-02.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:4fcd812a9a5e059b00b08fb6fc491c04e814bfe01a10d629a1647ae38ff0d124"
+        ],
+        [
+          "EAN-13",
+          "sha256:e3fcf6dc56e32e8232125f4b505bbd98f6316bc04dbb6b2f98ea036e6f4b76dc"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.443,
+        2.696,
+        3.398
+      ]
+    },
+    {
+      "file": "upca-two-03.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:83bea672751fd67ba1e4141c11b55598cccf70515c278009d96fffe243936b6a"
+        ],
+        [
+          "EAN-13",
+          "sha256:6ddc011a7acb530a1f6d431b725ed78793d65eaa8e0b67d221ec4054cead1732"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.07,
+        2.496,
+        1.529
+      ]
+    },
+    {
+      "file": "upca-two-04.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:43ffa20903c4f6d5b3d72fafabc1f713f6eb830f36bb669c26bf4eec98481819"
+        ],
+        [
+          "EAN-13",
+          "sha256:22727232da18ce620137ad3be70adabb4a59f9fb1d42aae2fdcdb1dc20942eae"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.413,
+        5.153,
+        2.026
+      ]
+    },
+    {
+      "file": "upca-two-05.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:838d08e185b202b983ebc205a6517e265d3f70b9378fbcf3b2476a31676155e9"
+        ],
+        [
+          "EAN-13",
+          "sha256:94ab8963b0b7ab7f039ebc8d641a1f03d2cf40f72aa5af2ca1718b7c10bcdddc"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        5.126,
+        3.795,
+        2.756
+      ]
+    },
+    {
+      "file": "upca-two-06.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:4afc7a49ef063f8170d4c02e52adcaef0886471d00762dd4084207fc86c14b5a"
+        ],
+        [
+          "EAN-13",
+          "sha256:90cca4511b44c0e05a57001ee9b2894023085b7c05ce3da0c4d51dc6e7679e70"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.027,
+        3.704,
+        1.945
+      ]
+    },
+    {
+      "file": "upca-two-07.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:c1b0dfb26873e478432cc5f1a4b0e84084c6ebf3b9db67fb82182c5526d2a2c7"
+        ],
+        [
+          "EAN-13",
+          "sha256:9de2f2972a502c25fb8efb519f2f763056efce6137e5efcb370e1055a3190b9a"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.094,
+        2.103,
+        1.95
+      ]
+    },
+    {
+      "file": "upca-two-08.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:0841bb861b91be3f91b1ba400f09be55081c674b3f911abf67fd5e212fafa4d3"
+        ],
+        [
+          "EAN-13",
+          "sha256:276515de0ab3a426216a5562a4f268ed0e592c620bc22b1fdd133490b0f94813"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        3.208,
+        2.894,
+        5.962
+      ]
+    },
+    {
+      "file": "upca-two-09.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:13028184a9dbf5a0f82e4e2004b1d1267994cde06a562508c7046983730546f1"
+        ],
+        [
+          "EAN-13",
+          "sha256:be6b332bbbfb6d86ce560a585348d882bb23cbc4ed46dce3e2dd65f2f292ece3"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.047,
+        1.98,
+        2.041
+      ]
+    },
+    {
+      "file": "upca-two-10.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:29d5ae85c09f3e46569fbd6b14a6254e202c790eafc912b04e252b1c9510a2a3"
+        ],
+        [
+          "EAN-13",
+          "sha256:f273a20e34cb018926c77b2248f02e4a2ce436e9b8b67c0ce0192d181c6ffaf7"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        2.525,
+        2.661,
+        3.646
+      ]
+    },
+    {
+      "file": "upca-two-11.png",
+      "group": "two_valid",
+      "expected": 2,
+      "matched": 0,
+      "exact_multiset": false,
+      "missing": 2,
+      "excess": 2,
+      "unexpected_retail": 2,
+      "representation_aliases": 2,
+      "empty": false,
+      "status": {
+        "zxing": "decoded"
+      },
+      "returned": [
+        [
+          "EAN-13",
+          "sha256:a65f74a6420b88e13f1d91d6f5d7355830803da2e1e5caabc97c56ad33ae5373"
+        ],
+        [
+          "EAN-13",
+          "sha256:5b3d91a58bb7bc5a6a077446a6126085ebd81494ab84b99b7ca5aa53fa3ab2b3"
+        ]
+      ],
+      "stable": true,
+      "times_ms": [
+        6.333,
+        6.497,
+        6.473
+      ]
+    },
+    {
+      "file": "upca-negative-00.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.725,
+        0.434,
+        0.402
+      ]
+    },
+    {
+      "file": "upca-negative-01.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.556,
+        0.571,
+        0.534
+      ]
+    },
+    {
+      "file": "upca-negative-02.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.267,
+        1.078,
+        1.056
+      ]
+    },
+    {
+      "file": "upca-negative-03.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "unreadable"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.115,
+        2.755,
+        2.312
+      ]
+    },
+    {
+      "file": "upca-negative-04.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.984,
+        0.449,
+        0.522
+      ]
+    },
+    {
+      "file": "upca-negative-05.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.603,
+        1.24,
+        0.598
+      ]
+    },
+    {
+      "file": "upca-negative-06.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.783,
+        1.172,
+        1.076
+      ]
+    },
+    {
+      "file": "upca-negative-07.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.954,
+        1.906,
+        3.223
+      ]
+    },
+    {
+      "file": "upca-negative-08.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.56,
+        2.367,
+        0.468
+      ]
+    },
+    {
+      "file": "upca-negative-09.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.586,
+        1.03,
+        0.546
+      ]
+    },
+    {
+      "file": "upca-negative-10.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.028,
+        1.254,
+        0.971
+      ]
+    },
+    {
+      "file": "upca-negative-11.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        1.761,
+        1.93,
+        2.436
+      ]
+    },
+    {
+      "file": "upca-negative-12.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.494,
+        0.604,
+        0.36
+      ]
+    },
+    {
+      "file": "upca-negative-13.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.604,
+        0.502,
+        0.496
+      ]
+    },
+    {
+      "file": "upca-negative-14.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        0.741,
+        0.819,
+        0.734
+      ]
+    },
+    {
+      "file": "upca-negative-15.png",
+      "group": "invalid_retail",
+      "expected": 0,
+      "matched": 0,
+      "exact_multiset": true,
+      "missing": 0,
+      "excess": 0,
+      "unexpected_retail": 0,
+      "representation_aliases": 0,
+      "empty": true,
+      "status": {
+        "zxing": "no_detection"
+      },
+      "returned": [],
+      "stable": true,
+      "times_ms": [
+        2.007,
+        1.809,
+        1.954
+      ]
+    }
+  ]
+}

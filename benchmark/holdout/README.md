@@ -1,5 +1,7 @@
 # Retail-code confirmation holdout · 2026-12-24
 
+A [paired measurement report](RESULTS.md) now records the frozen run. These inputs are now exposed. Preserve the protocol below as it stood before scoring.
+
 A new confirmation set prepared before measuring or changing the reader. The two known wrong outputs in the [169-photo diagnostic](../photos/README.md) were already observed; that set is not a fresh holdout. This set is **precommitted**, not secret. Its labels and construction are reproducible, and neither Blindsight nor another reader was run on these new inputs while preparing them. Do not run candidate variants against these cases and then describe the last variant's result as untouched confirmation.
 
 ## Real product photos: separate source and representation
@@ -94,4 +96,4 @@ for data in photos synthetic; do
 done
 ```
 
-The generator and score arithmetic were exercised in preparation; the measurement entry point has deliberately not been run on these fixtures. No decoding performance result, new feature, runtime change, or version increment is claimed.
+At preparation time only the generator and score arithmetic had run. The subsequent [paired measurement](RESULTS.md) is separate from that freeze.
