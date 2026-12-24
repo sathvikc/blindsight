@@ -79,7 +79,7 @@ and amounts against the image.
 
 ## Ordinary photographs and diagrams
 
-Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the encoded raster. The grid describes a representative color in each third of the image; the dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. An elongated two-vertex blob now abstains rather than appearing as a closed shape. Use structure for line evidence instead.
+Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the encoded raster. The grid describes a representative color in each third of the image; the dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. The shapes module skips extremely elongated contours classified as blobs. This favors precision over recall: it also skips some genuine thin filled bars. Identical pixels can represent either a drawn stroke or a filled rectangle; Blindsight cannot infer which was intended. Use structure for line evidence and inspect the source when an exact count matters.
 
 [See the public-domain photo and diagram benchmark](benchmark/natural_photos/README.md) for per-category measurements and examples of the limitations.
 
@@ -169,7 +169,7 @@ A text-only client can use the measured facts without receiving the image. For s
 | `regions`   | coloured regions with geometry, plus relations: bands, gradients, row stacks, shared baselines/left edges with per-element sizes |
 | `layout`*   | links OCR text to the region it sits in; labels baseline elements with the text below them |
 | `structure` | edge density, dominant line orientations, layout character        |
-| `shapes`    | object count, shape class, size, position                         |
+| `shapes`    | reported contour count, shape class, size, position                         |
 | `faces`     | face count and rough positions (classical Haar cascades)          |
 | `codes`     | QR / barcode values                                               |
 | `exif`      | capture date, device, GPS presence, orientation                   |

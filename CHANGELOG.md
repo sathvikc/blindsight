@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.7.1] — Unreleased
 
-- Suppress extremely elongated two-vertex blob contours that provide weak shape evidence (thin strokes). Preserve named closed geometric shapes. See the [natural photograph and diagram benchmark](benchmark/natural_photos/README.md) for the narrowly measured gains and limits.
+- Suppress extremely elongated contours classified as blobs. This precision-biased filter can also omit genuine thin filled bars; it does not determine whether a contour represents a closed object. See the [natural photograph and diagram benchmark](benchmark/natural_photos/README.md) for the narrowly measured gains and limits.
 
 ## [0.7.0] — Unreleased
 
