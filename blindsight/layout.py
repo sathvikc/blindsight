@@ -20,6 +20,8 @@ component occupancy from segmentation for large, sparse regions:
 from __future__ import annotations
 
 from typing import Any
+
+from .context import DEFAULT_OCR_WORD_LIMIT
 import math
 
 import numpy as np
@@ -134,7 +136,7 @@ def build(results: list[ModuleResult],
     links = _link_lines(line_boxes, regions, masks)
 
     labeled_groups: list[dict[str, Any]] = []
-    word_boxes = ocr.data["word_boxes"]
+    word_boxes = ocr.data["word_boxes"][:DEFAULT_OCR_WORD_LIMIT]
     for group in reg.data["baseline_groups"]:
         labels = _label_baseline(group, word_boxes)
         if labels is None:

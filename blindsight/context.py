@@ -13,6 +13,10 @@ import numpy as np
 from PIL import Image
 
 
+DEFAULT_OCR_WORD_LIMIT = 80
+MAX_OCR_WORD_LIMIT = 2000
+
+
 class ModuleUnavailable(Exception):
     """Raised by a module when an optional dependency or resource is missing.
 
@@ -34,6 +38,8 @@ class ImageContext:
     codes_backend: str = "opencv"
     # Private component masks for the derived layout pass only (not serialized).
     layout_region_masks: list[np.ndarray | None] | None = None
+
+    ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT
 
     @property
     def bgr(self) -> np.ndarray:

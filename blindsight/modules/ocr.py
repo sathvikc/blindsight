@@ -307,7 +307,8 @@ def run(ctx: ImageContext) -> dict[str, Any]:
 
     if not words:
         return {"text": "", "lines": [], "paragraphs": [], "line_boxes": [],
-                "word_boxes": [], "word_count": 0, "confidence": None,
+                "word_boxes": [], "word_count": 0, "word_boxes_count": 0,
+                "word_boxes_truncated": False, "confidence": None,
                 "position": None, "size": None, "pass": used_pass}
 
     line_records = _order_lines(words)
@@ -333,7 +334,7 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         {"text": w["text"],
          "cx": _rel(w["left"] + w["width"] / 2, img_w),
          "cy": _rel(w["top"] + w["height"] / 2, img_h)}
-        for w in words[:80]
+        for w in words[:ctx.ocr_word_limit]
     ]
 
     # Locate and size the largest text element as a representative anchor.
@@ -350,6 +351,8 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         "line_boxes": line_boxes,
         "word_boxes": word_boxes,
         "word_count": len(words),
+        "word_boxes_count": len(word_boxes),
+        "word_boxes_truncated": len(word_boxes) < len(words),
         "confidence": avg_conf,
         "position": position,
         "size": size,
@@ -372,6 +375,8 @@ def render(data: dict[str, Any]) -> list[str]:
         f"position: {data['position']}",
         f"size: {data['size']}",
     ]
+    if data.get("word_boxes_truncated"):
+        lines.append(f"word centers in JSON: {data['word_boxes_count']} of {data['word_count']}; truncated (line text unaffected)")
     if data.get("numeric_disagreements"):
         lines.append("numeric_disagreements: verify digits against image; OCR passes disagree")
     if data.get("pass") not in (None, "original", "binarized"):

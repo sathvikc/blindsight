@@ -25,9 +25,9 @@ import urllib.request
 from typing import Any
 
 from . import __version__
-from .context import check_image_size
+from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, check_image_size
 from .formatter import validate_budget
-from .extractor import SelectionError, extract_selected, resolve_modules
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit
 from .modules import codes, load_registry
 
 # Protocol revisions this server implements. The tools-only subset is
@@ -56,6 +56,10 @@ _SOURCE_DESC = (
 
 _BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
 _FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}
+
+_OCR_WORD_LIMIT_PROP = {"type": "integer", "minimum": DEFAULT_OCR_WORD_LIMIT,
+                        "maximum": MAX_OCR_WORD_LIMIT, "default": DEFAULT_OCR_WORD_LIMIT,
+                        "description": "Maximum OCR word centers in JSON; line text unaffected."}
 
 # Fractions of image width/height, so callers never need pixel dimensions.
 _REGION_PROPS = {
@@ -99,6 +103,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "description": ("Optional subset of modules to run "
                                     "(default: all of them)."),
                 },
+                "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "format": _FORMAT_PROP,
                 "max_chars": _BUDGET_PROP,
             },
@@ -147,6 +152,7 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 **_REGION_PROPS,
+                "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "format": _FORMAT_PROP,
                 "max_chars": _BUDGET_PROP,
                 "codes_backend": {
@@ -239,11 +245,13 @@ def _source_bytes(source: str) -> tuple[bytes | None, str]:
 
 def _extract_from_source(source: str, modules: list[str] | None = None,
                          codes_backend: str = "opencv",
-                         crop: tuple[float, float, float, float] | None = None):
+                         crop: tuple[float, float, float, float] | None = None, *,
+                         ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
     """
+    validate_ocr_word_limit(ocr_word_limit)
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
     data, label = _source_bytes(source)
 
@@ -291,7 +299,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
             label = (f"{label} [region x={x0:.2f}-{x1:.2f}, "
                      f"y={y0:.2f}-{y1:.2f}]")
 
-        descriptor = extract_selected(path, selected, codes_backend)
+        descriptor = extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit)
         descriptor.source = label
         descriptor.region = region_info
         return descriptor
@@ -329,7 +337,8 @@ def _render_descriptor(descriptor, args):
 def _tool_describe_image(args: dict[str, Any]) -> str:
     _output_options(args)
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
-                                      codes_backend=args.get("codes_backend", "opencv"))
+                                      codes_backend=args.get("codes_backend", "opencv"),
+                                      ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT))
     return _render_descriptor(descriptor, args)
 
 
@@ -392,7 +401,8 @@ def _tool_inspect_region(args: dict[str, Any]) -> str:
         raise SourceError("region is empty: need x0 < x1 and y0 < y1")
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
                                       codes_backend=args.get("codes_backend", "opencv"),
-                                      crop=(x0, y0, x1, y1))
+                                      crop=(x0, y0, x1, y1),
+                                      ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT))
     return _render_descriptor(descriptor, args)
 
 

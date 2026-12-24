@@ -7,6 +7,7 @@ import json
 import sys
 
 from . import __version__
+from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .extractor import SelectionError, extract
 from .modules import REGISTRY, codes
 
@@ -29,6 +30,8 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--max-chars", type=int, help="optional text output character budget (whole sections only)")
     parser.add_argument("--codes-backend", choices=codes.BACKENDS, default="opencv",
                         help="decoder for codes (zxing requires blindsight[codes])")
+    parser.add_argument("--ocr-word-limit", type=int, default=DEFAULT_OCR_WORD_LIMIT,
+                        help=f"maximum OCR word centers in JSON ({DEFAULT_OCR_WORD_LIMIT}–{MAX_OCR_WORD_LIMIT})")
     parser.add_argument("--enable-plugins", action="store_true",
                         help="also discover and run third-party modules registered "
                              "under the 'blindsight.modules' entry-point group")
@@ -46,7 +49,7 @@ def main(argv: list[str] | None = None) -> int:
     modules = args.modules.split(",") if args.modules is not None else None
     try:
         descriptor = extract(args.image, modules=modules, codes_backend=args.codes_backend,
-                             enable_plugins=args.enable_plugins)
+                             enable_plugins=args.enable_plugins, ocr_word_limit=args.ocr_word_limit)
     except SelectionError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
