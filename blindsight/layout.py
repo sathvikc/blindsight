@@ -6,12 +6,13 @@ the label of the blue button, that "Q1" names the first bar. This pass makes
 those associations measured instead of assumed. It is derived from two module
 results rather than from pixels, so it runs in the orchestrator after the
 modules, and only when both OCR and regions produced content. Coordinates on
-both sides are already relative (fractions of the image), so linking is pure
-geometry:
+both sides are already relative (fractions of the image), so linking normally uses geometry, with large, sparse connected-component
+occupancy as additional evidence when the regions module provides it:
 
 - each prominent text line is matched to the smallest region containing its
-  centre ("'Save' inside blue region" / "'Quarterly Revenue' on white
-  background");
+  centre, unless a large, sparse component has insufficient horizontal support
+  near the line. A bounding box around an L-shaped rail can enclose unrelated
+  content; its actual pixels provide a conservative veto.
 - baseline elements (bars) get the OCR word sitting just below each of them
   as a label, turning "blue h=29%" plus a separate "Q1 Q2 Q3" into a measured
   "blue=Q1".
@@ -20,6 +21,9 @@ geometry:
 from __future__ import annotations
 
 from typing import Any
+import math
+
+import numpy as np
 
 from .descriptor import ModuleResult
 
@@ -28,6 +32,8 @@ TITLE = "Layout"
 
 _MAX_LINKS = 8
 _MAX_TEXT = 40
+_SPARSE_COLUMN_SUPPORT = 2 / 3  # reject merged rail/content lines, preserve valid rail labels
+_MASK_ROW_PADDING = 2  # segmentation pixels around glyph holes
 _LABEL_BELOW = 0.15  # a bar's label sits within 15% of image height below it
 
 
@@ -35,14 +41,33 @@ def _trunc(text: str) -> str:
     return text if len(text) <= _MAX_TEXT else text[:_MAX_TEXT - 1] + "…"
 
 
+def _sparse_support(line: dict[str, Any], mask: np.ndarray) -> bool:
+    """Does a sparse component occupy columns near this line?
+
+    Use vertical padding to tolerate text pixels cutting holes in the colour
+    component. This is a one-way evidence check, not segmentation of text or
+    proof of any semantic association.
+    """
+    h, w = mask.shape
+    x0 = max(0, min(w, math.floor(line["x0"] * w)))
+    x1 = max(0, min(w, math.ceil(line["x1"] * w)))
+    y0 = max(0, min(h, math.floor(line["y0"] * h) - _MASK_ROW_PADDING))
+    y1 = max(0, min(h, math.ceil(line["y1"] * h) + _MASK_ROW_PADDING))
+    if x1 <= x0 or y1 <= y0:
+        return False
+    columns = mask[y0:y1, x0:x1].any(axis=0)
+    return float(columns.mean()) >= _SPARSE_COLUMN_SUPPORT
+
+
 def _link_lines(line_boxes: list[dict[str, Any]],
-                regions: list[dict[str, Any]]) -> list[dict[str, Any]]:
+                regions: list[dict[str, Any]],
+                masks: list[np.ndarray | None] | None = None) -> list[dict[str, Any]]:
     links: list[dict[str, Any]] = []
     for line in line_boxes[:_MAX_LINKS]:
         cx = (line["x0"] + line["x1"]) / 2
         cy = (line["y0"] + line["y1"]) / 2
         containing = [
-            r for r in regions
+            (i, r) for i, r in enumerate(regions)
             if not r["background"]
             and r["bbox"][0] <= cx <= r["bbox"][2]
             and r["bbox"][1] <= cy <= r["bbox"][3]
@@ -53,7 +78,12 @@ def _link_lines(line_boxes: list[dict[str, Any]],
             continue
         # The smallest containing region is the most specific home for the
         # text (a button inside a card inside the page background).
-        region = min(containing, key=lambda r: r["area_frac"])
+        index, region = min(containing, key=lambda item: item[1]["area_frac"])
+        # Do not substitute a different region when the geometric winner is
+        # unsupported: the line could span several independent surfaces.
+        if masks is not None and masks[index] is not None:
+            if not _sparse_support(line, masks[index]):
+                continue
         links.append({
             "text": _trunc(line["text"]),
             "region": region["name"],
@@ -80,7 +110,8 @@ def _label_baseline(group: dict[str, Any],
     return labels
 
 
-def build(results: list[ModuleResult]) -> ModuleResult | None:
+def build(results: list[ModuleResult],
+          masks: list[np.ndarray | None] | None = None) -> ModuleResult | None:
     """Derive the layout section, or ``None`` when there is nothing to link.
 
     Contract: an *available* OCR result always carries ``line_boxes`` and
@@ -101,7 +132,7 @@ def build(results: list[ModuleResult]) -> ModuleResult | None:
     if not line_boxes or not regions:
         return None
 
-    links = _link_lines(line_boxes, regions)
+    links = _link_lines(line_boxes, regions, masks)
 
     labeled_groups: list[dict[str, Any]] = []
     word_boxes = ocr.data["word_boxes"]

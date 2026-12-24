@@ -44,6 +44,8 @@ _MAX_SIDE = 256          # segmentation resolution; geometry is reported as frac
 _PALETTE = 10            # colour quantisation bins
 _MIN_AREA_FRAC = 0.008   # ignore regions below 0.8% of the image
 _MAX_REGIONS = 10
+_SPARSE_FILL = 0.5      # L-shaped rails leave most of their enclosing rectangle empty
+_LARGE_ENVELOPE = 0.5   # only frame-like regions; leave small fragmented panels alone
 _SMOOTH_STD = 14.0       # grayscale std below this reads as "smooth"
 
 
@@ -59,13 +61,14 @@ def _segment(pil: Image.Image) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
 
 
 def _components(labels: np.ndarray, rgb: np.ndarray,
-                gray: np.ndarray) -> list[dict[str, Any]]:
+                gray: np.ndarray,
+                layout_masks: list[np.ndarray | None] | None = None) -> list[dict[str, Any]]:
     """Connected components per colour bin, described in relative coordinates."""
     h, w = labels.shape
     image_area = float(h * w)
     kernel = np.ones((3, 3), np.uint8)
 
-    regions: list[dict[str, Any]] = []
+    components: list[tuple[dict[str, Any], np.ndarray | None]] = []
     for index in np.unique(labels):
         mask = (labels == index).astype(np.uint8)
         # Drop anti-aliasing speckle so components reflect real regions.
@@ -79,7 +82,7 @@ def _components(labels: np.ndarray, rgb: np.ndarray,
             mean_rgb = tuple(int(v) for v in rgb[comp_mask].mean(axis=0))
             cx, cy = centroids[comp]
             touches = sum((x == 0, y == 0, x + bw >= w, y + bh >= h))
-            regions.append({
+            region = {
                 "name": nearest_name(mean_rgb),
                 "hex": to_hex(mean_rgb),
                 "area_frac": round(area / image_area, 3),
@@ -89,10 +92,20 @@ def _components(labels: np.ndarray, rgb: np.ndarray,
                 "texture": ("smooth" if float(gray[comp_mask].std()) < _SMOOTH_STD
                             else "textured"),
                 "background": touches == 4 and area / image_area >= 0.3,
-            })
+            }
+            # Keep only large sparse masks for layout. Dense or smaller
+            # fragmented panels can contain glyph holes or border-separated
+            # white surfaces; their current links are not targeted here.
+            evidence = (comp_mask if layout_masks is not None
+                        and area < _SPARSE_FILL * bw * bh
+                        and bw * bh >= _LARGE_ENVELOPE * image_area else None)
+            components.append((region, evidence))
 
-    regions.sort(key=lambda r: r["area_frac"], reverse=True)
-    return regions[:_MAX_REGIONS]
+    components.sort(key=lambda item: item[0]["area_frac"], reverse=True)
+    selected = components[:_MAX_REGIONS]
+    if layout_masks is not None:
+        layout_masks.extend(mask for _, mask in selected)
+    return [region for region, _ in selected]
 
 
 def _aspect(bbox: list[float]) -> str | None:
@@ -113,7 +126,8 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         raise ModuleUnavailable("opencv-python is not installed")
 
     labels, rgb, gray = _segment(ctx.pil)
-    regions = _components(labels, rgb, gray)
+    ctx.layout_region_masks = []
+    regions = _components(labels, rgb, gray, ctx.layout_region_masks)
     bands, stacks, gradients = bands_stacks_gradients(regions)
     return {
         "count": len(regions),

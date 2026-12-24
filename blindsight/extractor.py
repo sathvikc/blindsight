@@ -75,7 +75,7 @@ def extract_selected(path: str, selected: list, codes_backend: str) -> ImageDesc
     # Derived cross-module section: link OCR text to the regions it sits in.
     # Built after the modules so it never affects their independence; absent
     # when either side is unavailable or empty.
-    linked = layout.build(results)
+    linked = layout.build(results, ctx.layout_region_masks)
     if linked is not None:
         anchor = next(
             (i for i, r in enumerate(results) if r.name == "regions"), None)

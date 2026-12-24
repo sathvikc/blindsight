@@ -121,3 +121,42 @@ def test_renamed_payload_key_fails_loudly():
     reg = _regions_result([_WHITE_BG, _BLUE_HEADER])
     with pytest.raises(KeyError):
         layout.build([broken_ocr, reg])
+
+
+def test_sparse_frame_keeps_real_rail_but_rejects_cross_content_line():
+    import numpy as np
+    # Same component: dark header + dark rail, with an empty interior.
+    mask = np.zeros((100, 100), dtype=bool)
+    mask[:10, :] = True
+    mask[:, :18] = True
+    mask[24:27, 4:7] = False  # glyph holes
+    frame = dict(_BLUE_HEADER, area_frac=.25, bbox=[0, 0, 1, 1])
+    result = _regions_result([frame])
+    ocr = _ocr_result([
+        {"text": "Header", "x0": .55, "y0": .02, "x1": .8, "y1": .07},
+        {"text": "Rail", "x0": .04, "y0": .24, "x1": .14, "y1": .29},
+        {"text": "Rail Content", "x0": .04, "y0": .43, "x1": .65, "y1": .48},
+    ])
+    links = layout.build([ocr, result], [mask]).data["links"]
+    assert [link["text"] for link in links] == ["Header", "Rail"]
+
+
+def test_region_masks_are_aligned_and_only_large_sparse_regions_are_checked():
+    from PIL import Image, ImageDraw
+    from blindsight.context import ImageContext
+    from blindsight.modules.regions import run
+    import numpy as np
+    image = Image.new("RGB", (256, 256), "white")
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((0, 0, 255, 23), fill="navy")
+    draw.rectangle((0, 0, 35, 255), fill="navy")
+    draw.rectangle((80, 70, 155, 135), fill="red")
+    rgb = np.asarray(image)
+    ctx = ImageContext("fixture", image, rgb, rgb[:,:,0], 256, 256)
+    result = run(ctx)
+    assert len(ctx.layout_region_masks) == len(result["regions"])
+    selected = [(r,m) for r,m in zip(result["regions"],ctx.layout_region_masks) if m is not None]
+    assert len(selected) == 1
+    region, mask = selected[0]
+    assert region["bbox"] == [0, 0, 1, 1]
+    assert mask[10, 210] and mask[200, 20] and not mask[200, 210]

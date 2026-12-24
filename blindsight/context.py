@@ -32,6 +32,8 @@ class ImageContext:
     width: int
     height: int
     codes_backend: str = "opencv"
+    # Private component masks for the derived layout pass only (not serialized).
+    layout_region_masks: list[np.ndarray | None] | None = None
 
     @property
     def bgr(self) -> np.ndarray:
