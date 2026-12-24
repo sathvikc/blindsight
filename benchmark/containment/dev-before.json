@@ -1,0 +1,263 @@
+{
+  "dev_dark": {
+    "split": "dev",
+    "ambiguity": null,
+    "boxes": [
+      6,
+      0,
+      0
+    ],
+    "edges": [
+      5,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 9,
+      "positive_correct": 9,
+      "false": 0,
+      "abstain": 0,
+      "negative": 21,
+      "negative_correct": 21
+    },
+    "exact": true,
+    "payload": 432,
+    "median_ms": 30.39,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.1390625,
+            0.25,
+            0.3296875,
+            0.3416666666666667
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5625,
+            0.25,
+            0.8328125,
+            0.3333333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "dev_gray": {
+    "split": "dev",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      3
+    ],
+    "edges": [
+      0,
+      0,
+      2
+    ],
+    "answers": {
+      "positive": 3,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 6,
+      "negative": 3,
+      "negative_correct": 0
+    },
+    "exact": false,
+    "payload": 37,
+    "median_ms": 15.473,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "dev_internal_connection": {
+    "split": "dev",
+    "ambiguity": null,
+    "boxes": [
+      3,
+      0,
+      0
+    ],
+    "edges": [
+      2,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 2,
+      "positive_correct": 2,
+      "false": 0,
+      "abstain": 0,
+      "negative": 4,
+      "negative_correct": 4
+    },
+    "exact": true,
+    "payload": 238,
+    "median_ms": 21.621,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.5390625,
+            0.15625,
+            0.890625,
+            0.8541666666666666
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "dev_light_dark": {
+    "split": "dev",
+    "ambiguity": null,
+    "boxes": [
+      3,
+      0,
+      0
+    ],
+    "edges": [
+      2,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 3,
+      "positive_correct": 3,
+      "false": 0,
+      "abstain": 0,
+      "negative": 3,
+      "negative_correct": 3
+    },
+    "exact": true,
+    "payload": 250,
+    "median_ms": 27.192,
+    "data": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.0390625,
+            0.052083333333333336,
+            0.953125,
+            0.9375
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.078125,
+            0.13333333333333333,
+            0.4921875,
+            0.8541666666666666
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.1171875,
+            0.20833333333333334,
+            0.440625,
+            0.3958333333333333
+          ]
+        }
+      ],
+      "links": [],
+      "rejected": {}
+    }
+  },
+  "dev_blank": {
+    "split": "dev",
+    "ambiguity": null,
+    "boxes": [
+      0,
+      0,
+      0
+    ],
+    "edges": [
+      0,
+      0,
+      0
+    ],
+    "answers": {
+      "positive": 0,
+      "positive_correct": 0,
+      "false": 0,
+      "abstain": 0,
+      "negative": 0,
+      "negative_correct": 0
+    },
+    "exact": true,
+    "payload": 37,
+    "median_ms": 14.789,
+    "data": {
+      "nodes": [],
+      "links": [],
+      "rejected": {}
+    }
+  }
+}
