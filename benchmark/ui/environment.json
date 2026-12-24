@@ -1,0 +1,54 @@
+{
+  "architecture": "x86_64 Linux",
+  "playwright": "1.62.1",
+  "observations": {
+    "dev-main": {
+      "python": "3.12.16",
+      "opencv": "4.14.0",
+      "pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "tesseract": "5.5.0",
+      "blindsight": "0.3.0"
+    },
+    "dev-before": {
+      "python": "3.12.16",
+      "opencv": "4.14.0",
+      "pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "tesseract": "5.5.0",
+      "blindsight": "0.6.1"
+    },
+    "dev-candidate": {
+      "python": "3.12.16",
+      "opencv": "4.14.0",
+      "pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "tesseract": "5.5.0",
+      "blindsight": "0.6.1"
+    },
+    "confirm-main": {
+      "python": "3.12.16",
+      "opencv": "4.14.0",
+      "pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "tesseract": "5.5.0",
+      "blindsight": "0.3.0"
+    },
+    "confirm-before": {
+      "python": "3.12.16",
+      "opencv": "4.14.0",
+      "pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "tesseract": "5.5.0",
+      "blindsight": "0.6.1"
+    },
+    "confirm-candidate": {
+      "python": "3.12.16",
+      "opencv": "4.14.0",
+      "pillow": "13.0.0",
+      "numpy": "2.5.5",
+      "tesseract": "5.5.0",
+      "blindsight": "0.6.2"
+    }
+  }
+}

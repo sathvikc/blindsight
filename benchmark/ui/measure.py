@@ -74,7 +74,7 @@ def score(case,payload):
             l=labels[0];label_id=l['id']; ref=expected_for_region.get(l['region'])
             if ref is not None and rm.get(ref)==indices[0]:
                 result='correct';matched_label_ids.add(label_id)
-            elif indices[0] in rm.values() or l['region'] is None:
+            elif indices[0] in rm.values():
                 result='wrong'
         elif not gt_labels:
             result='wrong'

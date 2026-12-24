@@ -1,0 +1,110 @@
+diff --git a/blindsight/__init__.py b/blindsight/__init__.py
+index e774c0f..0887bd6 100644
+--- a/blindsight/__init__.py
++++ b/blindsight/__init__.py
+@@ -12,4 +12,4 @@ from .descriptor import ImageDescriptor, ModuleResult
+ from .extractor import extract
+ 
+ __all__ = ["extract", "ImageDescriptor", "ModuleResult"]
+-__version__ = "0.6.1"
++__version__ = "0.6.2"
+diff --git a/blindsight/layout.py b/blindsight/layout.py
+index f188f7c..24ca66d 100644
+--- a/blindsight/layout.py
++++ b/blindsight/layout.py
+@@ -9,8 +9,8 @@ modules, and only when both OCR and regions produced content. Coordinates on
+ both sides are already relative (fractions of the image), so linking is pure
+ geometry:
+ 
+-- each prominent text line is matched to the smallest region containing its
+-  centre ("'Save' inside blue region" / "'Quarterly Revenue' on white
++- each prominent text line is matched to the smallest sufficiently filled region containing
++  most of its bounding box ("'Save' inside blue region" / "'Quarterly Revenue' on white
+   background");
+ - baseline elements (bars) get the OCR word sitting just below each of them
+   as a label, turning "blue h=29%" plus a separate "Q1 Q2 Q3" into a measured
+@@ -28,6 +28,13 @@ TITLE = "Layout"
+ 
+ _MAX_LINKS = 8
+ _MAX_TEXT = 40
++# A connected L-shaped header/sidebar in a rendered UI can have a bounding
++# box almost as large as the viewport, while its actual pixels occupy less
++# than a quarter. A line in the empty interior is not evidence of membership.
++_MIN_REGION_FILL = 0.5
++# OCR may round normalized coordinates at the edge; allow up to 10% of the
++# line box outside but avoid assigning an entire multi-control line by centre.
++_MIN_LINE_INSIDE = 0.9
+ _LABEL_BELOW = 0.15  # a bar's label sits within 15% of image height below it
+ 
+ 
+@@ -35,6 +42,24 @@ def _trunc(text: str) -> str:
+     return text if len(text) <= _MAX_TEXT else text[:_MAX_TEXT - 1] + "…"
+ 
+ 
++def _area(box: list[float]) -> float:
++    return max(0.0, box[2] - box[0]) * max(0.0, box[3] - box[1])
++
++
++def _supports_link(line: dict[str, Any], region: dict[str, Any]) -> bool:
++    box = region["bbox"]
++    region_area = _area(box)
++    if region_area <= 0 or region["area_frac"] < _MIN_REGION_FILL * region_area:
++        return False
++    text_box = [line["x0"], line["y0"], line["x1"], line["y1"]]
++    text_area = _area(text_box)
++    if text_area <= 0:
++        return False
++    intersection = [max(box[0], text_box[0]), max(box[1], text_box[1]),
++                    min(box[2], text_box[2]), min(box[3], text_box[3])]
++    return _area(intersection) >= _MIN_LINE_INSIDE * text_area
++
++
+ def _link_lines(line_boxes: list[dict[str, Any]],
+                 regions: list[dict[str, Any]]) -> list[dict[str, Any]]:
+     links: list[dict[str, Any]] = []
+@@ -46,6 +71,7 @@ def _link_lines(line_boxes: list[dict[str, Any]],
+             if not r["background"]
+             and r["bbox"][0] <= cx <= r["bbox"][2]
+             and r["bbox"][1] <= cy <= r["bbox"][3]
++            and _supports_link(line, r)
+         ]
+         if not containing:
+             # Text sitting only on the page background ("on white") adds
+diff --git a/pyproject.toml b/pyproject.toml
+index 0ec049f..50d3522 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
+ 
+ [project]
+ name = "blindsight"
+-version = "0.6.1"
++version = "0.6.2"
+ description = "Convert any image into a structured text descriptor using classical image processing, so text-first LLMs can answer factual questions about it without paying for full vision."
+ readme = "README.md"
+ requires-python = ">=3.10"
+diff --git a/tests/test_layout.py b/tests/test_layout.py
+index 482965d..a632118 100644
+--- a/tests/test_layout.py
++++ b/tests/test_layout.py
+@@ -121,3 +121,20 @@ def test_renamed_payload_key_fails_loudly():
+     reg = _regions_result([_WHITE_BG, _BLUE_HEADER])
+     with pytest.raises(KeyError):
+         layout.build([broken_ocr, reg])
++
++
++def test_sparse_connected_region_cannot_claim_its_empty_interior():
++    # Same-colour full-width header and left rail are one L-shaped component.
++    # The bounding rectangle encloses the title, but its fill is only 21%.
++    rail = {**_BLUE_HEADER, "bbox": [0, 0, 1, 0.97], "area_frac": 0.207}
++    ocr = _ocr_result([{"text": "Page title", "x0": .20, "y0": .13,
++                        "x1": .45, "y1": .18}])
++    assert layout.build([ocr, _regions_result([rail])]) is None
++
++
++def test_merged_line_centre_alone_does_not_assign_all_words():
++    button = {**_BLUE_HEADER, "bbox": [.35, .35, .65, .55],
++              "area_frac": .058}
++    ocr = _ocr_result([{"text": "Left Middle Right", "x0": .15, "y0": .40,
++                        "x1": .85, "y1": .46}])
++    assert layout.build([ocr, _regions_result([button])]) is None
