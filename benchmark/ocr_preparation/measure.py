@@ -16,6 +16,7 @@ import pytesseract
 from pytesseract import pytesseract as engine
 from blindsight import extract
 from blindsight.modules import ocr
+import candidate
 
 MODULES = ["stats", "ocr", "tables", "colors", "regions", "structure", "shapes", "codes"]
 
@@ -87,7 +88,7 @@ def isolated(gray, fn):
     return evidence,timing
 
 def main():
-    methods=[("old",baseline(sys.argv[1])),("new",ocr._deskew_pass)]
+    methods=[("old",baseline(sys.argv[1])),("new",candidate._deskew_pass)]
     cases=json.loads(Path(__file__).with_name("cases.json").read_text())
     for case in cases:
         path=Path(sys.argv[2])/(case["id"]+".png")
