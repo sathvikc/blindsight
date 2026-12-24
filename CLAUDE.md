@@ -10,7 +10,7 @@ Definitive guidance for AI coding agents working in this repository. `AGENTS.md`
 
 ## Architecture in one paragraph
 
-`extract(path)` (in `extractor.py`) decodes the image **once** into an `ImageContext` (PIL / RGB ndarray / grayscale, `context.py`), then runs every module in `modules/__init__.py`'s `REGISTRY` in order (plus any opted-in third-party plugin modules — see `plugins.py` and the Plugins section below). Each module returns a serializable dict or raises; failures become `available=False` results and never abort extraction. After the modules, `layout.py` derives a cross-module section linking OCR text to regions (pure geometry over the two results — not a module itself). Everything is collected into an `ImageDescriptor` (`descriptor.py`) which renders via `formatter.py` to a `[Section]` text block or a JSON dict. `cli.py` wraps this in argparse.
+`extract(path)` (in `extractor.py`) decodes the image **once** into an `ImageContext` (PIL / RGB ndarray / grayscale, `context.py`), then runs every module in `modules/__init__.py`'s `REGISTRY` in order (plus any opted-in third-party plugin modules — see `plugins.py` and the Plugins section below). Each module returns a serializable dict or raises; failures become `available=False` results and never abort extraction. After the modules, `layout.py` derives a cross-module section linking OCR text to regions (geometry over the two results plus private sparse-component masks from regions — not a module itself). Everything is collected into an `ImageDescriptor` (`descriptor.py`) which renders via `formatter.py` to a `[Section]` text block or a JSON dict. `cli.py` wraps this in argparse.
 
 ## Layout
 
@@ -70,7 +70,7 @@ Core invariants — do not break these:
 - **Graceful degradation.** A module that hits a missing dependency raises `ModuleUnavailable`; any other exception is caught by the orchestrator (`extractor.py:_run_module`). One module failing never aborts extraction — it is reported `unavailable` with a reason. Keep optional imports (`cv2`, `pytesseract`) guarded at module top with `try/except ImportError`.
 - **Decode once.** Read pixels from `ctx` (`ctx.pil`, `ctx.rgb`, `ctx.gray`, `ctx.bgr`).
   Never re-open the file inside a module.
-- **Relative coordinates.** Geometry is reported as fractions of width/height (0.0–1.0), never raw pixels — `ctx.rgb` may be a downscaled working copy (max side 1600) while `ctx.width/height` stay the true size. OCR coordinates come from `ctx.pil` (original size) and are normalised against `ctx.pil.size`. Relative coordinates are what let `layout.py` link modules purely by geometry.
+- **Relative coordinates.** Geometry is reported as fractions of width/height (0.0–1.0), never raw pixels — `ctx.rgb` may be a downscaled working copy (max side 1600) while `ctx.width/height` stay the true size. OCR coordinates come from `ctx.pil` (original size) and are normalised against `ctx.pil.size`. Relative coordinates are what let `layout.py` link module geometry; no component masks are serialized.
 - **Honesty over coverage.** Modules *measure*; they do not interpret. Prefer emitting nothing to inventing structure. Every threshold in `relations.py` exists to reject a specific observed false positive (each has a comment naming it); the shapes noise filter (`shapes.py`, large-blob rejection) exists for the same reason. Keep that bar.
 - **Named colours.** Surface colours through `colornames` so output carries both hex
   and a human-readable name (the name is what the LLM reasons with).

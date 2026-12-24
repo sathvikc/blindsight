@@ -142,7 +142,7 @@ A text-only client can use the measured facts without receiving the image. For s
 | `codes`     | QR / barcode values                                               |
 | `exif`      | capture date, device, GPS presence, orientation                   |
 
-\* `layout` is derived from the OCR and regions results after extraction; it appears only when both produced content, and cannot be selected directly.
+\* `layout` is derived from OCR and regions after extraction. It can withhold a line association when the pixels of a large, sparse region do not support it. Missing links do not imply that text is absent; see the [UI benchmark](benchmark/ui-occupancy/README.md). It appears only when both produced content, and cannot be selected directly.
 
 This set is extensible: third-party packages can add their own modules to the list — see [Plugins](#plugins).
 

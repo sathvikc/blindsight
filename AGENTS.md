@@ -61,7 +61,7 @@ Core invariants — do not break these:
 - **Decode once.** Read pixels from `ctx` (`ctx.pil`, `ctx.rgb`, `ctx.gray`,
 `ctx.bgr`). Never re-open the file inside a module.
 - **Relative coordinates.** Geometry is reported as fractions of width/height
-(0.0–1.0), never raw pixels — `ctx.rgb` may be a downscaled working copy while `ctx.width/height` stay the true size. This is what lets `layout.py` link modules purely by geometry.
+(0.0–1.0), never raw pixels — `ctx.rgb` may be a downscaled working copy while `ctx.width/height` stay the true size. This is what lets `layout.py` link module geometry; the derived layout also uses private masks for large, sparse components.
 - **Honesty over coverage.** Modules *measure*; they do not interpret. Prefer
 emitting nothing to inventing structure. The regions filters and the shapes noise filter exist specifically to avoid hallucinated facts — keep that bar.
 - **Named colours.** Surface colours through `colornames` so output carries both

@@ -3,11 +3,10 @@
 OCR and regions each report positions, but separately they leave the model to
 *assume* the association — that a title belongs to the chart, that "Save" is
 the label of the blue button, that "Q1" names the first bar. This pass makes
-those associations measured instead of assumed. It is derived from two module
-results rather than from pixels, so it runs in the orchestrator after the
-modules, and only when both OCR and regions produced content. Coordinates on
-both sides are already relative (fractions of the image), so linking normally uses geometry, with large, sparse connected-component
-occupancy as additional evidence when the regions module provides it:
+those associations measured instead of assumed. It runs in the orchestrator after both OCR
+and regions produced content. Coordinates on both sides are relative
+(fractions of the image). Linking uses geometry, with private connected-
+component occupancy from segmentation for large, sparse regions:
 
 - each prominent text line is matched to the smallest region containing its
   centre, unless a large, sparse component has insufficient horizontal support
