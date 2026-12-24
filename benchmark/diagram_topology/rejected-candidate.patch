@@ -1,0 +1,93 @@
+diff --git a/blindsight/modules/diagram.py b/blindsight/modules/diagram.py
+index 25d22ec..23fbc39 100644
+--- a/blindsight/modules/diagram.py
++++ b/blindsight/modules/diagram.py
+@@ -27,7 +27,7 @@ _INK_THRESHOLD = 160  # preserve antialiased thin lines on light backgrounds
+ _MIN_SIDE = 18  # avoid small counters inside letters
+ _MIN_FILL = 0.94  # tolerate slightly rounded corners, reject ellipses
+ _MAX_BORDER = 12  # a broad dark fill is not a thin frame
+-_GAP = 3  # subpixel rendering can separate an arrow tip from a border
++_GAP = 3  # allow up to three blank working pixels next to a box border
+ _MIN_RUN = 9  # need a distinct shaft between contacts or turns
+ _MAX_WIDTH = 10  # wider ribbons and solid bars are out of scope
+ _MIN_FLARE = 5  # reject ordinary thickness variation at stroke endings
+@@ -232,6 +232,34 @@ def _trace(mask, first, last):
+     return None
+ 
+ 
++def _trace_path(mask, first, last):
++    """Retain a straight witness when the first port picked its outer pixel.
++
++    A one-pixel shift in the contact midpoint can make a thin shaft disappear
++    from a single ray. A ray from the opposite port may still traverse the
++    original ink all the way. Apply the same full-component validation; do
++    not search arbitrary offsets or bridge an internal break. Leave elbows
++    to the existing tracer, and preserve the original endpoint order.
++    """
++    result = _trace(mask, first, last)
++    if result is not None:
++        return result
++    if first.outward != tuple(-v for v in last.outward):
++        return None
++    # Restrict the rescue to a short first ray, not a path rejected for an
++    # unexplained spur, incompatible turn, or other failed witness.
++    lo, _ = _profile(mask, first.point, first.outward)
++    if len(lo) >= _MIN_RUN:
++        return None
++    result = _trace(mask, last, first)
++    if result is None:
++        return None
++    route, heads = result
++    if len(route) != 2:
++        return None
++    return route[::-1], [node for node in (first.node, last.node) if node in heads]
++
++
+ def run(ctx: ImageContext) -> dict:
+     if cv2 is None:
+         raise ModuleUnavailable("opencv-python is not installed")
+@@ -260,7 +288,7 @@ def run(ctx: ImageContext) -> dict:
+             x, y, a, b, _ = map(int, stats[label])
+             mask = (labels[y : y + b, x : x + a] == label).astype(np.uint8)
+             local = [Contact(i, (u - x, v - y), d) for i, (u, v), d in ports]
+-            result = _trace(mask, *local)
++            result = _trace_path(mask, *local)
+             if result is None:
+                 rejected["unsupported_path"] += 1
+                 continue
+diff --git a/tests/test_diagram.py b/tests/test_diagram.py
+index 8c89981..2620893 100644
+--- a/tests/test_diagram.py
++++ b/tests/test_diagram.py
+@@ -134,3 +134,31 @@ def test_cli_matches_python(tmp_path, capsys):
+         json.loads(capsys.readouterr().out)
+         == extract(path, modules=["diagram"]).to_json()
+     )
++
++
++@pytest.mark.parametrize("broken", [False, True])
++def test_offset_port_keeps_contiguous_reverse_witness(tmp_path, broken):
++    im = Image.new("L", (500, 180), 255)
++    draw = ImageDraw.Draw(im)
++    for box in [(25, 30, 125, 150), (375, 30, 475, 150)]:
++        draw.rectangle(box, outline=0)
++    draw.line([(125, 90), (375, 90)], fill=0)
++    # One extra pixel on the contact shifts the naive midpoint off the shaft.
++    draw.point((126, 91), fill=0)
++    draw.polygon([(375,90),(358,83),(358,97)], fill=0)
++    if broken:
++        draw.point((240,90), fill=255)
++    path = tmp_path / "offset.png"
++    im.save(path)
++    result = extract(str(path), modules=["diagram"])
++    if broken:
++        assert result.diagram_path(0,1) is None
++        assert result.diagram_path(0,1,directed=False) is None
++    else:
++        assert result.diagram_path(0,1) == [0]
++        assert result.diagram_path(1,0) is None
++        link = result.get("diagram").data["links"][0]
++        assert link["ends"] == [0,1]
++        assert link["heads"] == [1]
++        assert len(link["path"]) == 2
++        assert link["path"][0][1] == link["path"][1][1]
