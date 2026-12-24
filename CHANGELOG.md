@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.12.0] — Unreleased
+
+### Added
+
+- Explicit `compare_images(query, reference)`, CLI `--compare-to` and local-file MCP `compare_images` report localized salient appearance differences after supported comparison alignment. The strict locator and ordinary extraction are unchanged. Comparison can miss faint/small changes; it is not an authenticity or equality check. [Usage and limits](docs/reference/image-changes.md); [frozen evidence](benchmark/aligned_changes/README.md).
+
 ## [0.11.0] — Unreleased
 
 ### Added

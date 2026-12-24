@@ -29,6 +29,7 @@ from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, check_image_siz
 from .formatter import validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit
 from .image_relation import locate_image, render_location
+from .image_changes import compare_images, render_changes
 from .modules import codes, load_registry
 
 # Protocol revisions this server implements. The tools-only subset is
@@ -191,6 +192,26 @@ _TOOLS: list[dict[str, Any]] = [
             "translation, with measured feature and pixel agreement. Reports "
             "normalized coordinates or abstains; not person/object identity, "
             "source attribution or proof of unique origin."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Local query image path."},
+                "reference": {"type": "string", "description": "Local reference image path."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["query", "reference"],
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "compare_images",
+        "description": (
+            "Compare two existing local image files using a conservative "
+            "bounded image alignment. Report salient measured local appearance "
+            "differences, their normalized query bounds and reference corners, "
+            "or abstain. No detected regions is not proof of equality. Not "
+            "fraud, authenticity, provenance, identity or semantic detection."
         ),
         "inputSchema": {
             "type": "object",
@@ -479,7 +500,7 @@ def _tool_capabilities(_args: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def _tool_locate_image(args: dict[str, Any]) -> str:
+def _pair_tool(args: dict[str, Any], operation, render) -> str:
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")
@@ -487,8 +508,16 @@ def _tool_locate_image(args: dict[str, Any]) -> str:
         path = args[name]
         if not isinstance(path, str) or not os.path.isfile(path):
             raise SourceError(f"{name} must be an existing local image file")
-    result = locate_image(args["query"], args["reference"])
-    return json.dumps(result, indent=2) if fmt == "json" else render_location(result)
+    result=operation(args["query"], args["reference"])
+    return json.dumps(result,indent=2) if fmt=="json" else render(result)
+
+
+def _tool_locate_image(args: dict[str, Any]) -> str:
+    return _pair_tool(args,locate_image,render_location)
+
+
+def _tool_compare_images(args: dict[str, Any]) -> str:
+    return _pair_tool(args,compare_images,render_changes)
 
 
 _TOOL_HANDLERS = {
@@ -497,6 +526,7 @@ _TOOL_HANDLERS = {
     "inspect_region": _tool_inspect_region,
     "capabilities": _tool_capabilities,
     "locate_image": _tool_locate_image,
+    "compare_images": _tool_compare_images,
 }
 
 

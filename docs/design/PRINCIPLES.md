@@ -32,3 +32,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** a transformed snippet can be mapped to a known image without a vision-model call. A global hash has no spatial map; matching a handful of local features without pixel checks can vouch for an unrelated layout or logo.
 - **Alternatives:** whole-image perceptual hashes, arbitrary homographies, exhaustive template search and learned retrieval. The first cannot localize a crop. Unrestricted transforms can fit coincidences; exhaustive search is expensive and still not proof of uniqueness; learned retrieval is outside this feature.
 - **Trade-off:** narrow transformation model, bounded search and conservative abstention favor precision over recall. Actual charts were only 9/14 on confirmation. No extra dependency or changes to default extraction. See [frozen evidence](../../benchmark/image_relation/README.md).
+
+## Local appearance comparison (0.12.0)
+
+- **Decision:** separate the strict whole-image locator from a bounded comparison. Use the same geometric fit, but allow only observed, spatially confined disagreements to explain a rejected pixel check if retained evidence and alternative-placement checks pass. Report local smoothed, neighborhood-tolerant RGB residual regions, not pixel-exact masks.
+- **Reason:** a strong small change can correctly cause the strict locator to reject a crop. Allowing a separately named, limited comparison avoids weakening that API or mistaking JPEG and interpolation artifacts for widespread changes.
+- **Alternatives:** require strict agreement first (0/14 opaque development cases reached comparison), naive absolute RGB thresholds (19 benign alarms on 29 aligned confirmation controls), unconstrained alignment, learned fraud classifiers. The latter two do not provide the bounded evidence contract or are out of scope.
+- **Trade-off:** conservative noise suppression intentionally misses all 16 mild tint challenges and some sparse/poorly aligned images. No new dependencies, default module changes, semantic/identity or authenticity claims. See [measured evidence and failures](../../benchmark/aligned_changes/README.md).

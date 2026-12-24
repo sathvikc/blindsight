@@ -11,6 +11,7 @@ Public API:
 from .descriptor import ImageDescriptor, ModuleResult
 from .extractor import extract
 from .image_relation import locate_image
+from .image_changes import compare_images
 
-__all__ = ["extract", "locate_image", "ImageDescriptor", "ModuleResult"]
-__version__ = "0.11.0"
+__all__ = ["extract", "locate_image", "compare_images", "ImageDescriptor", "ModuleResult"]
+__version__ = "0.12.0"

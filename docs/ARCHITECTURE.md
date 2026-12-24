@@ -48,6 +48,8 @@ Three load-bearing decisions:
 2. **Modules are independent and fallible.** The orchestrator wraps every module call; `ModuleUnavailable` (missing optional dep) and any other exception both become an `available=False` result with a note. A broken module degrades one section, never the descriptor.
 3. **All geometry is relative** (fractions 0.0–1.0 of image extent). This is what lets `layout.py` link OCR text to regions with pure arithmetic even though OCR ran on the original-size image and regions ran on a ≤256px thumbnail.
 
+The explicit pairwise operations live outside this extraction pipeline: `image_relation.py` provides strict crop location, and `image_changes.py` provides bounded alignment and local residual differences. Both share working-image loading and geometric fitting, release decoded PIL originals before opening the next image, and do not change the module registry. See [comparison contract](reference/image-changes.md).
+
 The opt-in `diagram`, `containment` and `scoped_diagram` modules run only when explicitly named. [Design, limitations and roadmap](design/DIAGRAMS.md).
 
 The diagram above shows the built-in path (`modules.REGISTRY`); when a caller opts into `enable_plugins=True`, `extract()` iterates `modules.load_registry(enable_plugins=True)` instead, which is `REGISTRY` with validated third-party modules appended after it (§3, `plugins.py`) — the loop body is otherwise identical, including the same per-module `ModuleUnavailable`/`Exception` handling.

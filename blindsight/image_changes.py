@@ -179,6 +179,9 @@ def render_changes(result: dict) -> str:
         lines.append("No supported comparison; absence of differences is not established.")
     else:
         lines.append(f"checked query: {result['checked_query_fraction']:.1%}")
+        pixels=result["location"]["evidence"]["pixels"]
+        lines.append(f"alignment excluded {pixels['excluded_fraction']:.1%} of working area "
+                     f"across {pixels['excluded_regions']} measured local regions; retained pixels checked")
         lines.append(f"salient local regions: {result['region_count']}")
         for i,region in enumerate(result["regions"],1):
             lines.append(f"{i}. query {region['query_bbox']}; reference quad {region['reference_quad']}; "
