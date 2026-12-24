@@ -1,0 +1,343 @@
+{
+  "sources": {
+    "cotton": {
+      "url": "https://www2.census.gov/library/publications/decennial/1910/bulletins/agriculture/111-cotton-production-and-statistics-of-cottonseed-products.pdf",
+      "sha256": "524fae7b7ff10bf4885afb215a5c94916dcac1ea366de0abb5e0837c9aa6e89b"
+    },
+    "census-tables": {
+      "url": "https://www2.census.gov/library/publications/decennial/1910/volume-5/volume-5-p10.pdf",
+      "sha256": "210c5647b7ce3dcf51dddc502fd571860df0a4b0539d68956e4a927e068814b1"
+    }
+  },
+  "annotation": "Visually read source scans at 750px review width before executing OCR. Windows expressed in original pixels; targeted near/middle/far positions, not random words or a WER sample. Distinct physical pages but same editions as development set. Printed punctuation retained where clear.",
+  "fixtures": [
+    {
+      "id": "cotton-6",
+      "source": "cotton",
+      "page": 6,
+      "class": "ruled-statistical-table",
+      "size": [
+        1373,
+        1771
+      ],
+      "png_sha256": "b848c7c2c3b4a01dbd01993f650a3e3331d9e0b99bc739d4d52ff01172357263",
+      "labels": [
+        [
+          "word",
+          "PRODUCTION",
+          129,
+          162,
+          266,
+          186
+        ],
+        [
+          "word",
+          "STATES,",
+          386,
+          164,
+          474,
+          188
+        ],
+        [
+          "word",
+          "COTTON",
+          665,
+          246,
+          748,
+          270
+        ],
+        [
+          "word",
+          "United",
+          134,
+          435,
+          200,
+          459
+        ],
+        [
+          "word",
+          "Alabama",
+          96,
+          514,
+          178,
+          538
+        ],
+        [
+          "word",
+          "Arkansas",
+          105,
+          594,
+          188,
+          618
+        ],
+        [
+          "word",
+          "Louisiana",
+          101,
+          858,
+          192,
+          882
+        ],
+        [
+          "word",
+          "Mississippi",
+          98,
+          937,
+          199,
+          961
+        ],
+        [
+          "word",
+          "Oklahoma",
+          96,
+          1175,
+          197,
+          1199
+        ],
+        [
+          "word",
+          "Tennessee",
+          102,
+          1338,
+          202,
+          1362
+        ],
+        [
+          "word",
+          "Texas",
+          87,
+          1417,
+          169,
+          1440
+        ],
+        [
+          "word",
+          "Virginia",
+          96,
+          1497,
+          178,
+          1521
+        ]
+      ]
+    },
+    {
+      "id": "cotton-8",
+      "source": "cotton",
+      "page": 8,
+      "class": "mixed-two-column-prose-and-table",
+      "size": [
+        1376,
+        1773
+      ],
+      "png_sha256": "f253896d8a6a747a3055619d67e6113a35c1db92d4e095f9dca064d2a1585659",
+      "labels": [
+        [
+          "word",
+          "Notwithstanding",
+          134,
+          173,
+          317,
+          201
+        ],
+        [
+          "word",
+          "spread",
+          316,
+          173,
+          399,
+          197
+        ],
+        [
+          "word",
+          "cotton",
+          196,
+          254,
+          277,
+          278
+        ],
+        [
+          "word",
+          "Estimates",
+          142,
+          463,
+          239,
+          487
+        ],
+        [
+          "word",
+          "Table",
+          316,
+          623,
+          388,
+          647
+        ],
+        [
+          "word",
+          "Linter",
+          134,
+          1093,
+          215,
+          1117
+        ],
+        [
+          "word",
+          "manufacture",
+          172,
+          1225,
+          309,
+          1249
+        ],
+        [
+          "word",
+          "quantity",
+          170,
+          1385,
+          267,
+          1409
+        ],
+        [
+          "word",
+          "Periodic",
+          139,
+          1517,
+          228,
+          1541
+        ],
+        [
+          "word",
+          "published.",
+          686,
+          1477,
+          807,
+          1500
+        ],
+        [
+          "word",
+          "statistics",
+          716,
+          451,
+          817,
+          478
+        ],
+        [
+          "word",
+          "season",
+          981,
+          1633,
+          1067,
+          1656
+        ]
+      ]
+    },
+    {
+      "id": "census-3",
+      "source": "census-tables",
+      "page": 3,
+      "class": "dense-county-statistics",
+      "size": [
+        1364,
+        1764
+      ],
+      "png_sha256": "5229b037d4ccf203fde79531cc44fc4633cbe5bd96c6ab46aab16b0a90985be6",
+      "labels": [
+        [
+          "word",
+          "STATISTICS,",
+          446,
+          87,
+          652,
+          113
+        ],
+        [
+          "word",
+          "COUNTIES.",
+          664,
+          87,
+          809,
+          113
+        ],
+        [
+          "word",
+          "FARM",
+          76,
+          131,
+          153,
+          156
+        ],
+        [
+          "word",
+          "ENGLAND.",
+          598,
+          169,
+          740,
+          195
+        ],
+        [
+          "word",
+          "Tobacco.",
+          485,
+          315,
+          570,
+          340
+        ],
+        [
+          "word",
+          "MAINE.",
+          595,
+          378,
+          686,
+          404
+        ],
+        [
+          "word",
+          "NEW",
+          520,
+          718,
+          589,
+          744
+        ],
+        [
+          "word",
+          "HAMPSHIRE.",
+          582,
+          718,
+          764,
+          744
+        ],
+        [
+          "word",
+          "VERMONT.",
+          555,
+          969,
+          733,
+          995
+        ],
+        [
+          "word",
+          "MASSACHUSETTS.",
+          487,
+          1282,
+          767,
+          1308
+        ],
+        [
+          "word",
+          "737",
+          1120,
+          100,
+          1193,
+          125
+        ],
+        [
+          "word",
+          "48381\u00b0\u201413\u201447",
+          154,
+          1606,
+          399,
+          1631
+        ]
+      ]
+    }
+  ],
+  "gate": "Default prefix must match baseline exactly; expanded must preserve every non-word-center OCR field and keep exact default matches, add at least one exact location in each prose/mixed or tabular class where omitted recognizable words exist; report wrong and missing, do not tune on confirmation."
+}
