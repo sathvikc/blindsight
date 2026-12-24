@@ -26,6 +26,7 @@ from typing import Any
 
 from . import __version__
 from .context import check_image_size
+from .formatter import validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules
 from .modules import codes, load_registry
 
@@ -52,6 +53,9 @@ _SOURCE_DESC = (
     "The image: a local file path, an http(s) URL, a data: URI, or a bare "
     "base64-encoded image."
 )
+
+_BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
+_FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}
 
 # Fractions of image width/height, so callers never need pixel dimensions.
 _REGION_PROPS = {
@@ -95,13 +99,8 @@ _TOOLS: list[dict[str, Any]] = [
                     "description": ("Optional subset of modules to run "
                                     "(default: all of them)."),
                 },
-                "format": {
-                    "type": "string",
-                    "enum": ["text", "json"],
-                    "description": ("'text' (default) is the compact "
-                                    "LLM-friendly block; 'json' carries the "
-                                    "same data with exact coordinates."),
-                },
+                "format": _FORMAT_PROP,
+                "max_chars": _BUDGET_PROP,
             },
             "required": ["source"],
         },
@@ -136,18 +135,20 @@ _TOOLS: list[dict[str, Any]] = [
         "name": "inspect_region",
         "description": (
             "Zoom into one region of the image and re-run extraction on just "
-            "that crop, at full original resolution. Use it when the "
+            "that crop, from full original resolution (the usual working-size cap still applies). Use it when the "
             "overview descriptor flags something worth a closer look: "
             "low-confidence OCR, a small region, an unreadable code. "
             "Coordinates are fractions of the image (0,0 is top-left; the "
             "whole image is 0,0,1,1), matching the positions the other tools "
-            "report."
+            "report for the original. Returned geometry is crop-local; JSON includes the exact pixel box and original dimensions for mapping."
         ),
         "inputSchema": {
             "type": "object",
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 **_REGION_PROPS,
+                "format": _FORMAT_PROP,
+                "max_chars": _BUDGET_PROP,
                 "codes_backend": {
                     "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
                     "description": "Reader for codes. zxing requires blindsight[codes].",
@@ -247,6 +248,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     data, label = _source_bytes(source)
 
     tmp_path: str | None = None
+    region_info = None
     try:
         path = source
         if data is not None:
@@ -270,10 +272,19 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                         f"region {crop} is smaller than 4x4 pixels of this "
                         f"{w}x{h} image — widen it")
                 region = img.convert("RGB").crop(box)
+                # Do not mistake copied source metadata for crop metadata.
+                region.info.clear()
+                region_info = {"original_width": w, "original_height": h,
+                               "box_pixels": list(box), "coordinate_frame": "crop-local-encoded",
+                               "exif_applied": False}
             fd, crop_path = tempfile.mkstemp(prefix="blindsight-crop-",
                                              suffix=".png")
             os.close(fd)
-            region.save(crop_path)
+            try:
+                region.save(crop_path)
+            except Exception:
+                os.unlink(crop_path)
+                raise
             if tmp_path is not None:
                 os.unlink(tmp_path)
             tmp_path, path = crop_path, crop_path
@@ -282,6 +293,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
         descriptor = extract_selected(path, selected, codes_backend)
         descriptor.source = label
+        descriptor.region = region_info
         return descriptor
     finally:
         if tmp_path is not None and os.path.exists(tmp_path):
@@ -292,14 +304,33 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 # Tool implementations (each returns the text the model will read)
 
 
-def _tool_describe_image(args: dict[str, Any]) -> str:
-    if args.get("format", "text") not in ("text", "json"):
+def _output_options(args):
+    fmt = args.get("format", "text")
+    budget = args.get("max_chars")
+    if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")
+    try:
+        validate_budget(budget)
+    except ValueError as exc:
+        raise SourceError(str(exc)) from exc
+    if fmt == "json" and budget is not None:
+        raise SourceError("max_chars is text-only")
+
+
+def _render_descriptor(descriptor, args):
+    if args.get("format", "text") == "json":
+        return json.dumps(descriptor.to_json(), indent=2)
+    try:
+        return descriptor.to_text(max_chars=args.get("max_chars"))
+    except ValueError as exc:
+        raise SourceError(str(exc)) from exc
+
+
+def _tool_describe_image(args: dict[str, Any]) -> str:
+    _output_options(args)
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
                                       codes_backend=args.get("codes_backend", "opencv"))
-    if args.get("format") == "json":
-        return json.dumps(descriptor.to_json(), indent=2)
-    return descriptor.to_text()
+    return _render_descriptor(descriptor, args)
 
 
 def _tool_read_text(args: dict[str, Any]) -> str:
@@ -349,10 +380,11 @@ def _tool_read_text(args: dict[str, Any]) -> str:
 
 
 def _tool_inspect_region(args: dict[str, Any]) -> str:
+    _output_options(args)
     coords = []
     for key in ("x0", "y0", "x1", "y1"):
         value = args[key]
-        if not isinstance(value, (int, float)) or not 0 <= value <= 1:
+        if type(value) not in (int, float) or not 0 <= value <= 1:
             raise SourceError(f"{key} must be a number between 0 and 1")
         coords.append(float(value))
     x0, y0, x1, y1 = coords
@@ -361,7 +393,7 @@ def _tool_inspect_region(args: dict[str, Any]) -> str:
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
                                       codes_backend=args.get("codes_backend", "opencv"),
                                       crop=(x0, y0, x1, y1))
-    return descriptor.to_text()
+    return _render_descriptor(descriptor, args)
 
 
 _BUILTIN_NAMES = frozenset(m.NAME for m in load_registry(enable_plugins=False))

@@ -26,6 +26,7 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("-m", "--modules",
                         help=f"comma-separated subset to run. built-in choices: {','.join(_ALL_MODULES)} "
                              "(add --enable-plugins for third-party modules)")
+    parser.add_argument("--max-chars", type=int, help="optional text output character budget (whole sections only)")
     parser.add_argument("--codes-backend", choices=codes.BACKENDS, default="opencv",
                         help="decoder for codes (zxing requires blindsight[codes])")
     parser.add_argument("--enable-plugins", action="store_true",
@@ -39,6 +40,9 @@ def _build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
 
+    if args.max_chars is not None and (args.max_chars < 1 or args.format != "text"):
+        print("error: --max-chars requires positive text budget", file=sys.stderr)
+        return 2
     modules = args.modules.split(",") if args.modules is not None else None
     try:
         descriptor = extract(args.image, modules=modules, codes_backend=args.codes_backend,
@@ -53,8 +57,12 @@ def main(argv: list[str] | None = None) -> int:
         print(f"error: could not process image: {exc}", file=sys.stderr)
         return 1
 
-    rendered = (json.dumps(descriptor.to_json(), indent=2)
-                if args.format == "json" else descriptor.to_text())
+    try:
+        rendered = (json.dumps(descriptor.to_json(), indent=2)
+                    if args.format == "json" else descriptor.to_text(max_chars=args.max_chars))
+    except ValueError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 2
 
     if args.output:
         with open(args.output, "w", encoding="utf-8") as fh:

@@ -302,10 +302,36 @@ Four tools, designed as a loop rather than a single shot:
 |---|---|
 | `describe_image` | Full descriptor for a path, URL, data URI, or base64 image — the first call for any image |
 | `read_text` | Document-shaped deep read: OCR in reading order with paragraph breaks, plus ruled tables cell by cell |
-| `inspect_region` | Re-runs extraction on one region *at full original resolution* — the model's way to "zoom in" on low-confidence text or small detail |
+| `inspect_region` | Re-runs extraction on one region *from original pixels (subject to the usual analysis-size cap)* — the model's way to "zoom in" on low-confidence text or small detail |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
-The zoom loop is the part that pushes past a single descriptor: the overview honestly flags what it couldn't read (low OCR confidence, small regions), and the model calls `inspect_region` on exactly that area — where the crop gets the original image's full resolution instead of the downscaled working copy. Tool descriptions tell the model to say "this needs a vision model" for perceptual questions instead of guessing, keeping the project's honesty contract intact end to end.
+The zoom loop is the part that pushes past a single descriptor: the overview honestly flags what it couldn't read (low OCR confidence, small regions), and the model calls `inspect_region` on exactly that area — where the crop comes from original encoded pixels before the usual working-size cap. Tool descriptions tell the model to say "this needs a vision model" for perceptual questions instead of guessing, keeping the project's honesty contract intact end to end.
+
+### Output budgets and crop coordinates
+
+Full text remains the default. To bound the text passed to a model, use
+`descriptor.to_text(max_chars=1200)`, `blindsight image.png --max-chars 1200`,
+or the MCP `describe_image` / `inspect_region` argument `max_chars: 1200`.
+The budget counts Python string characters (not tokens or UTF-8 bytes, and
+excludes the CLI's final newline). Extraction still runs all selected modules.
+Whole sections are preferred in the order codes, OCR, tables, then the
+remaining selected modules. No individual result is shortened. Each omitted
+module is named together with its availability; omission is not a negative
+finding. Request a specific module or full output when more evidence is needed.
+If even the header and omission notice cannot fit, the request fails explicitly.
+JSON is always full for the selected modules; a text budget with JSON is rejected.
+
+For MCP `inspect_region`, coordinates are fractions of **encoded** source
+pixels (EXIF orientation is not applied). Crop boundaries are rounded to integer
+source pixels. Text includes original size and actual crop bounds; `format:
+"json"` returns the same information in `region`, alongside the crop-local
+module output. For a normalized crop coordinate `(u, v)`, map back using
+`x=(left + u*(right-left))/original_width` and
+`y=(top + v*(bottom-top))/original_height`. Right and bottom are exclusive.
+Reported normalized geometry is approximate and some modules round their
+positions. For source EXIF, inspect the original rather than the crop. The crop
+is converted to RGB, not reoriented; transparency-aware analysis is not
+provided. [Evaluation and limitations](benchmark/evidence/README.md).
 
 ## Plugins
 

@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.0] — Unreleased
+
+- Optional text character budget in Python, CLI and MCP. Whole sections only, with explicit omitted-module availability; full output remains default.
+- MCP region inspection now returns JSON and records actual rounded source pixel bounds, crop-local coordinate frame, original size and EXIF policy.
+- Crops no longer carry source EXIF metadata into the temporary RGB image.
+- Added an [evidence presentation evaluation](benchmark/evidence/README.md).
+
 ## [0.5.0] — Unreleased
 
 - Ruled tables remove verified horizontal and vertical ruling lines together before block OCR, preserving cell association.

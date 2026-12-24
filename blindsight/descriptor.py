@@ -55,6 +55,8 @@ class ImageDescriptor:
     height: int
     results: list[ModuleResult] = field(default_factory=list)
 
+    region: dict[str, Any] | None = None
+
     def get(self, name: str) -> ModuleResult | None:
         """Return the result for a module by machine name, if present."""
         for result in self.results:
@@ -62,11 +64,11 @@ class ImageDescriptor:
                 return result
         return None
 
-    def to_text(self) -> str:
+    def to_text(self, *, max_chars: int | None = None) -> str:
         """Render the descriptor as a single LLM-friendly text block."""
         from .formatter import to_text
 
-        return to_text(self)
+        return to_text(self, max_chars=max_chars)
 
     def to_json(self) -> dict[str, Any]:
         """Render the descriptor as a serializable dictionary."""

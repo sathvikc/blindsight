@@ -290,3 +290,55 @@ def test_read_text_exposes_numeric_disagreement(scene_path, monkeypatch):
     responses = _roundtrip(_call(1, "read_text", {"source": scene_path}))
     text = responses[0]["result"]["content"][0]["text"]
     assert "99% (uncertain)" in text and "verify digits" in text
+
+
+@pytest.mark.parametrize("orientation", range(1, 9))
+def test_crop_json_coordinates_are_encoded_and_metadata_not_copied(tmp_path, orientation):
+    image = Image.new("RGB", (101, 79), "blue")
+    ImageDraw.Draw(image).rectangle((53, 12, 90, 45), fill="red")
+    exif = Image.Exif()
+    exif[274] = orientation
+    exif[271] = "Synthetic camera"
+    path = tmp_path / "oriented.jpg"
+    image.save(path, exif=exif)
+    args = {"source": str(path), "x0": .53, "y0": .16, "x1": .90, "y1": .58,
+            "format": "json", "modules": ["colors", "exif"]}
+    response = _roundtrip(_call(1, "inspect_region", args))[0]["result"]
+    assert not response["isError"]
+    value = json.loads(response["content"][0]["text"])
+    assert value["region"] == {"original_width": 101, "original_height": 79,
+                               "box_pixels": [54, 13, 91, 46],
+                               "coordinate_frame": "crop-local-encoded", "exif_applied": False}
+    assert (value["width"], value["height"]) == (37, 33)
+    assert value["modules"]["exif"]["data"]["present"] is False
+    assert "red" in json.dumps(value["modules"]["colors"])
+
+
+@pytest.mark.parametrize("opts", [{"max_chars": True}, {"max_chars": 0},
+                                  {"max_chars": 12.5}, {"format": "json", "max_chars": 1000}])
+def test_budget_invalid_before_read(opts):
+    result = _roundtrip(_call(1, "describe_image", {"source": "/no-such-file", **opts}))[0]["result"]
+    assert result["isError"]
+    assert "max_chars" in result["content"][0]["text"]
+
+
+def test_crop_budget_includes_coordinate_frame(scene_path):
+    args = {"source": scene_path, "x0": .60, "y0": .55, "x1": 1., "y1": 1.,
+            "modules": ["colors", "stats"], "max_chars": 700}
+    result = _roundtrip(_call(1, "inspect_region", args))[0]["result"]
+    assert not result["isError"]
+    value = result["content"][0]["text"]
+    assert len(value) <= 700
+    assert "crop-local fractions" in value and "[240, 165, 400, 300]" in value
+
+
+def test_code_negative_and_crop_boolean_rejected(scene_path):
+    args = {"source": scene_path, "modules": ["codes"], "format": "json"}
+    result = _roundtrip(_call(1, "describe_image", args))[0]["result"]
+    module = json.loads(result["content"][0]["text"])["modules"]["codes"]
+    assert module["available"]
+    assert module["data"]["codes"] == []
+    result = _roundtrip(_call(1, "inspect_region",
+        {**args, "x0": False, "y0": 0, "x1": 1, "y1": 1}))[0]["result"]
+    assert result["isError"]
+    assert "number between" in result["content"][0]["text"]

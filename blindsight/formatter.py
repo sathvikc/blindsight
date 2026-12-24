@@ -15,20 +15,66 @@ _HEADER = "=== IMAGE DESCRIPTOR ==="
 _FOOTER = "========================="
 
 
-def to_text(descriptor: ImageDescriptor) -> str:
+def validate_budget(max_chars: int | None) -> None:
+    if max_chars is not None and (type(max_chars) is not int or max_chars < 1):
+        raise ValueError("max_chars must be a positive integer")
+
+
+def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str:
+    """Return whole sections only. A budget affects presentation, not extraction."""
+    validate_budget(max_chars)
     available = sum(1 for r in descriptor.results if r.available)
     lines = [
         _HEADER,
         f"source: {descriptor.source}",
         f"size: {descriptor.width}x{descriptor.height}",
         f"modules: {available}/{len(descriptor.results)} available",
-        "",
     ]
-    for result in descriptor.results:
-        lines.extend(result.to_lines())
-        lines.append("")
-    lines.append(_FOOTER)
-    return "\n".join(lines)
+    if descriptor.region is not None:
+        region = descriptor.region
+        lines += [
+            "coordinates: crop-local fractions of encoded (not EXIF-rotated) pixels",
+            f"original_size: {region['original_width']}x{region['original_height']}",
+            f"crop_pixels: {region['box_pixels']} (left,top,right,bottom; exclusive right/bottom)",
+            "EXIF in crop is not source EXIF; inspect original for metadata.",
+        ]
+    lines.append("")
+    sections = [(r, r.to_lines()) for r in descriptor.results]
+    if max_chars is None:
+        for _, section in sections:
+            lines.extend(section)
+            lines.append("")
+        return "\n".join([*lines, _FOOTER])
+
+    included = set()
+
+    def assemble(chosen):
+        omitted = [f"{r.name} ({'available' if r.available else 'unavailable'})"
+                   for i, (r, _) in enumerate(sections) if i not in chosen]
+        output = [*lines]
+        if omitted:
+            output.extend(["omitted complete sections (budget): " + ", ".join(omitted),
+                           "Omitted evidence is unknown here; request the module or full output.", ""])
+        for i, (_, section) in enumerate(sections):
+            if i in chosen:
+                output.extend([*section, ""])
+        return "\n".join([*output, _FOOTER])
+
+    full = assemble(set(range(len(sections))))
+    if len(full) <= max_chars:
+        return full
+    # Prefer code/document evidence, but never cut a section or silently
+    # imply it was empty. Preserve normal output order.
+    priority = {"codes": 0, "ocr": 1, "tables": 2}
+    order = sorted(range(len(sections)), key=lambda i: priority.get(sections[i][0].name, 3))
+    for i in order:
+        trial = included | {i}
+        if len(assemble(trial)) <= max_chars:
+            included = trial
+    result = assemble(included)
+    if len(result) > max_chars:
+        raise ValueError("max_chars too small for descriptor and omission notice")
+    return result
 
 
 def to_json(descriptor: ImageDescriptor) -> dict[str, Any]:
@@ -36,6 +82,7 @@ def to_json(descriptor: ImageDescriptor) -> dict[str, Any]:
         "source": descriptor.source,
         "width": descriptor.width,
         "height": descriptor.height,
+        **({"region": descriptor.region} if descriptor.region is not None else {}),
         "modules": {
             result.name: {
                 "title": result.title,
