@@ -11,6 +11,22 @@ from dataclasses import dataclass, field
 from typing import Any, Callable
 
 
+def _indexed_records(data: Any, key: str, message: str) -> list[dict]:
+    """Read a JSON record array whose IDs must match its array indices."""
+    records = data.get(key) if isinstance(data, dict) else None
+    if not isinstance(records, list):
+        raise ValueError(message)
+    for index, item in enumerate(records):
+        if (not isinstance(item, dict) or type(item.get("id")) is not int
+                or item["id"] != index):
+            raise ValueError(message)
+    return records
+
+
+def _valid_id(value: Any, count: int) -> bool:
+    return type(value) is int and 0 <= value < count
+
+
 @dataclass
 class ModuleResult:
     """Outcome of a single extraction module.
@@ -70,22 +86,36 @@ class ImageDescriptor:
         By default, follow only visible arrowhead evidence. Set directed=False
         for connectivity irrespective of heads. None means no supported route,
         including when the module was omitted or unavailable. Bad IDs on a
-        measured graph are a caller error. IDs are local to this extraction.
+        measured graph are a caller error. Malformed available graph data also
+        raise ValueError. IDs are local to this extraction.
         """
         from collections import defaultdict, deque
 
         result = self.get("diagram")
         if result is None or not result.available:
             return None
-        count = len(result.data["nodes"])
-        if any(type(i) is not int or not 0 <= i < count for i in (start, end)):
-            raise ValueError("expected diagram node IDs from this descriptor")
+        malformed = "malformed diagram graph data"
+        count = len(_indexed_records(result.data, "nodes", malformed))
+        links = result.data.get("links")
+        if not isinstance(links, list):
+            raise ValueError(malformed)
         neighbors = defaultdict(list)
-        for index, link in enumerate(result.data["links"]):
-            a, b = link["ends"]
+        for index, link in enumerate(links):
+            if not isinstance(link, dict):
+                raise ValueError(malformed)
+            ends, heads = link.get("ends"), link.get("heads")
+            if (not isinstance(ends, list) or len(ends) != 2
+                    or not all(_valid_id(i, count) for i in ends)
+                    or ends[0] == ends[1] or not isinstance(heads, list)
+                    or not all(_valid_id(i, count) and i in ends for i in heads)
+                    or len(set(heads)) != len(heads)):
+                raise ValueError(malformed)
+            a, b = ends
             for u, v in ((a, b), (b, a)):
-                if not directed or v in link["heads"]:
+                if not directed or v in heads:
                     neighbors[u].append((v, index))
+        if not all(_valid_id(i, count) for i in (start, end)):
+            raise ValueError("expected diagram node IDs from this descriptor")
         queue = deque([start])
         previous = {start: None}
         while queue:
@@ -102,36 +132,68 @@ class ImageDescriptor:
                     queue.append(target)
         return None
 
+    def _containment_parents(self) -> list[int | None] | None:
+        """Validate the measured forest and snapshot only fields queries use.
+
+        Parent walks are iterative; each validated node is settled once.
+        Reject even a cycle on a branch not visited by the requested path.
+        """
+        result = self.get("containment")
+        if result is None or not result.available:
+            return None
+        malformed = "malformed containment frame data"
+        frames = _indexed_records(result.data, "frames", malformed)
+        parents = []
+        for frame in frames:
+            if "parent" not in frame:
+                raise ValueError(malformed)
+            parent = frame["parent"]
+            if parent is not None and not _valid_id(parent, len(frames)):
+                raise ValueError(malformed)
+            parents.append(parent)
+        settled = set()
+        for node in range(len(parents)):
+            seen = set()
+            while node is not None and node not in settled:
+                if node in seen:
+                    raise ValueError(malformed)
+                seen.add(node)
+                node = parents[node]
+            settled.update(seen)
+        return parents
+
     def containment_path(self, ancestor: int, child: int) -> list[int] | None:
         """Return frame IDs from ancestor to child, or None without a measured path.
 
         IDs are local to the opt-in containment module. The nearest *observed*
         enclosing frame need not be the true semantic parent. Omitted/unavailable
-        modules return None. Invalid IDs on available data raise ValueError.
+        modules return None. Invalid IDs or malformed available data raise
+        ValueError.
         """
-        result = self.get("containment")
-        if result is None or not result.available:
+        parents = self._containment_parents()
+        if parents is None:
             return None
-        frames = result.data["frames"]
-        if any(type(i) is not int or not 0 <= i < len(frames) for i in (ancestor, child)):
+        if not all(_valid_id(i, len(parents)) for i in (ancestor, child)):
             raise ValueError("expected containment frame IDs from this descriptor")
         path = [child]
         while child != ancestor:
-            child = frames[child]["parent"]
+            child = parents[child]
             if child is None:
                 return None
             path.append(child)
         return path[::-1]
 
     def containment_children(self, parent: int) -> list[int] | None:
-        """Return measured immediate child IDs, or None if omitted/unavailable."""
-        result = self.get("containment")
-        if result is None or not result.available:
+        """Return measured immediate child IDs, or None if omitted/unavailable.
+
+        Invalid IDs or malformed available frame data raise ValueError.
+        """
+        parents = self._containment_parents()
+        if parents is None:
             return None
-        frames = result.data["frames"]
-        if type(parent) is not int or not 0 <= parent < len(frames):
+        if not _valid_id(parent, len(parents)):
             raise ValueError("expected containment frame ID from this descriptor")
-        return [f["id"] for f in frames if f["parent"] == parent]
+        return [i for i, enclosing in enumerate(parents) if enclosing == parent]
 
     def to_text(self, *, max_chars: int | None = None) -> str:
         """Render the descriptor as a single LLM-friendly text block."""
