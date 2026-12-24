@@ -20,8 +20,10 @@ def iou(a,b):
 
 
 def match(box,records):
-    matches=[r["id"] for r in records if iou(box,r["box"])>=0.8]
-    return matches[0] if len(matches)==1 else None
+    matches=sorted(((iou(box,r["box"]),r["id"]) for r in records),reverse=True)
+    if not matches or matches[0][0]<0.8 or (len(matches)>1 and matches[0][0]==matches[1][0]):
+        return None
+    return matches[0][1]
 
 
 def inside(box,crop):
@@ -58,6 +60,7 @@ def score(d,case,mode):
             current=frames[current]["parent"]
     chain_ok=bool(matches) and None not in matches and seen[::-1]==matches
     scope=None
+    eligible_nodes=None
     if chain_ok:
         if mode=="baseline":
             crop=frames[fid]["inner"]
@@ -66,8 +69,11 @@ def score(d,case,mode):
                    and all(crop[0]<x<crop[2] and crop[1]<y<crop[3] for x,y in e["path"])]
             graph={**graph,"links":links}
             scope=graph
+            eligible_nodes=[n for n in graph["nodes"] if n["id"] in nodes_inside]
         else:
             scope=next((s["graph"] for s in scopes if s["frame"]==fid),None)
+            if scope is not None:
+                eligible_nodes=scope["nodes"]
     out={"frame_chain":chain_ok,"scope":scope is not None,"queries":[],
          "scopes_with_links":[s["frame"] for s in scopes if s["graph"]["links"]]}
     if not case["scope_expected"]:
@@ -79,7 +85,7 @@ def score(d,case,mode):
         status="abstain"
         actual=None
         if scope is not None:
-            node_matches=[match(b,scope["nodes"]) for b in case["nodes"]]
+            node_matches=[match(b,eligible_nodes) for b in case["nodes"]]
             a,b=node_matches[q["start"]],node_matches[q["end"]]
             if a is not None and b is not None:
                 if mode=="baseline":

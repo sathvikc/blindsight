@@ -28,3 +28,11 @@ a statement that no semantic dependency exists. For unframed examples,
 report candidate scopes with links but do not equate abstention with correct
 semantic class detection. The touching-boundary synthetic control has an
 intact frame; its intersecting branch must not be accepted as a path.
+
+Scorer correction after first measurement: closely nested rectangles exceeded
+0.8 IoU with *both* true outlines, including an exact match, so the initial
+implementation incorrectly marked all three two-level controls as abstentions.
+Use unique maximum IoU above the unchanged 0.8 floor, with exact ties still
+abstaining; require baseline endpoint matches among nodes strictly inside the
+scope. This correction applies identically to both methods; no detector or
+labels were changed, and the original run remains in the results report.
