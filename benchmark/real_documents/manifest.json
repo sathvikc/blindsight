@@ -1,0 +1,529 @@
+{
+  "sources": {
+    "cotton": {
+      "url": "https://www2.census.gov/library/publications/decennial/1910/bulletins/agriculture/111-cotton-production-and-statistics-of-cottonseed-products.pdf",
+      "sha256": "524fae7b7ff10bf4885afb215a5c94916dcac1ea366de0abb5e0837c9aa6e89b"
+    },
+    "appendix": {
+      "url": "https://www2.census.gov/library/publications/decennial/1910/volume-5/volume-5-p12.pdf",
+      "sha256": "aca4220f934ddcb83b050c1897b0889d9c183eee986f98fb8d48bef696027ba0"
+    },
+    "census-tables": {
+      "url": "https://www2.census.gov/library/publications/decennial/1910/volume-5/volume-5-p10.pdf",
+      "sha256": "210c5647b7ce3dcf51dddc502fd571860df0a4b0539d68956e4a927e068814b1"
+    }
+  },
+  "fixtures": [
+    {
+      "id": "title",
+      "source": "appendix",
+      "page": 1,
+      "class": "title",
+      "labels": [
+        [
+          "line",
+          "APPENDICES",
+          500,
+          750,
+          910,
+          835
+        ],
+        [
+          "line",
+          "PHYSICAL FEATURES AND SOILS",
+          200,
+          875,
+          1200,
+          935
+        ],
+        [
+          "line",
+          "AGRICULTURAL SCHEDULES",
+          200,
+          935,
+          1020,
+          980
+        ]
+      ],
+      "png_sha256": "a20736d4a9589ae7a54cd71301609c532404f6c83bb1f15e93458a8a2e607d39"
+    },
+    {
+      "id": "columns",
+      "source": "cotton",
+      "page": 7,
+      "class": "prose",
+      "labels": [
+        [
+          "line",
+          "The production for all the states, except Georgia and",
+          200,
+          145,
+          760,
+          185
+        ],
+        [
+          "line",
+          "The unstable condition of cotton production in Texas",
+          200,
+          470,
+          760,
+          510
+        ],
+        [
+          "line",
+          "The weather conditions which affected the crop",
+          200,
+          1510,
+          760,
+          1550
+        ],
+        [
+          "line",
+          "of improved varieties of cotton; better seed selection;",
+          770,
+          145,
+          1330,
+          185
+        ],
+        [
+          "line",
+          "As a dry season retards the advance of the boll weevil more than",
+          770,
+          695,
+          1330,
+          725
+        ],
+        [
+          "line",
+          "During 1910 the weevil was found in nearly 30 per cent of the",
+          770,
+          1405,
+          1330,
+          1435
+        ]
+      ],
+      "order_pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "png_sha256": "4d49e9c25b6f4bbcbcf983dbb3ca9cce83889aefe2c4b838eddc4eaa854fb695"
+    },
+    {
+      "id": "cotton-table",
+      "source": "cotton",
+      "page": 5,
+      "class": "statistical-table",
+      "labels": [
+        [
+          "line",
+          "COTTON PRODUCTION IN THE UNITED STATES.",
+          200,
+          230,
+          1180,
+          290
+        ],
+        [
+          "word",
+          "1910",
+          120,
+          736,
+          190,
+          762
+        ],
+        [
+          "word",
+          "11,965,962",
+          335,
+          736,
+          470,
+          762
+        ],
+        [
+          "word",
+          "12,005,688",
+          480,
+          736,
+          610,
+          762
+        ],
+        [
+          "word",
+          "112,887",
+          900,
+          736,
+          1005,
+          762
+        ],
+        [
+          "word",
+          "90,368",
+          1030,
+          736,
+          1120,
+          762
+        ],
+        [
+          "word",
+          "397,628",
+          1140,
+          736,
+          1250,
+          762
+        ],
+        [
+          "word",
+          "1899",
+          120,
+          983,
+          190,
+          1010
+        ],
+        [
+          "word",
+          "9,507,786",
+          335,
+          983,
+          470,
+          1010
+        ],
+        [
+          "word",
+          "114,544",
+          1140,
+          983,
+          1250,
+          1010
+        ]
+      ],
+      "png_sha256": "547e8a731fb67d3410c2e60cdea8b17898ba89f96d4110c9a01d190564af0de9"
+    },
+    {
+      "id": "cotton-table-crop",
+      "source": "cotton",
+      "page": 5,
+      "class": "statistical-table-crop",
+      "crop": [
+        125,
+        716,
+        1250,
+        1033
+      ],
+      "labels": [
+        [
+          "word",
+          "1910",
+          120,
+          736,
+          190,
+          762
+        ],
+        [
+          "word",
+          "11,965,962",
+          335,
+          736,
+          470,
+          762
+        ],
+        [
+          "word",
+          "12,005,688",
+          480,
+          736,
+          610,
+          762
+        ],
+        [
+          "word",
+          "112,887",
+          900,
+          736,
+          1005,
+          762
+        ],
+        [
+          "word",
+          "90,368",
+          1030,
+          736,
+          1120,
+          762
+        ],
+        [
+          "word",
+          "397,628",
+          1140,
+          736,
+          1250,
+          762
+        ],
+        [
+          "word",
+          "1899",
+          120,
+          983,
+          190,
+          1010
+        ],
+        [
+          "word",
+          "9,507,786",
+          335,
+          983,
+          470,
+          1010
+        ],
+        [
+          "word",
+          "114,544",
+          1140,
+          983,
+          1250,
+          1010
+        ]
+      ],
+      "png_sha256": "c9d0df7fa5d3553893be3ff6d9a45f984c4300624d16f183fdfc8c9bd4784a2f"
+    },
+    {
+      "id": "county-table",
+      "source": "census-tables",
+      "page": 2,
+      "class": "statistical-table",
+      "labels": [
+        [
+          "line",
+          "NEW ENGLAND.",
+          600,
+          135,
+          850,
+          180
+        ],
+        [
+          "word",
+          "MAINE.",
+          670,
+          355,
+          785,
+          390
+        ],
+        [
+          "word",
+          "$199,271,998",
+          760,
+          402,
+          865,
+          433
+        ],
+        [
+          "word",
+          "$434,834",
+          1070,
+          402,
+          1155,
+          438
+        ],
+        [
+          "word",
+          "203,760",
+          465,
+          432,
+          555,
+          456
+        ],
+        [
+          "word",
+          "20,053",
+          1080,
+          435,
+          1155,
+          458
+        ],
+        [
+          "word",
+          "$103,704,196",
+          755,
+          752,
+          865,
+          783
+        ],
+        [
+          "word",
+          "$621,306",
+          1070,
+          752,
+          1160,
+          783
+        ]
+      ],
+      "png_sha256": "028ead55eec0060f99a2bf9d4fdfbe65f23a16fd99d8a80ddb72fb3590d49d2a"
+    },
+    {
+      "id": "general-form",
+      "source": "appendix",
+      "page": 28,
+      "class": "blank-form",
+      "labels": [
+        [
+          "line",
+          "CENSUS OF AGRICULTURE, 1909.",
+          465,
+          235,
+          950,
+          286
+        ],
+        [
+          "line",
+          "GENERAL SCHEDULE.",
+          550,
+          285,
+          870,
+          330
+        ],
+        [
+          "line",
+          "INFORMATION CONCERNING FARM OPERATOR:",
+          150,
+          600,
+          550,
+          635
+        ],
+        [
+          "line",
+          "FARM EXPENSES:",
+          735,
+          605,
+          930,
+          635
+        ],
+        [
+          "line",
+          "FARM ACREAGE APRIL 15, 1910:",
+          165,
+          910,
+          430,
+          945
+        ],
+        [
+          "line",
+          "DOMESTIC ANIMALS ON FARM APRIL 15, 1910:",
+          735,
+          910,
+          1070,
+          945
+        ]
+      ],
+      "png_sha256": "fd2a585532589d197729e8f0cd0085812cf75880bcd24f98eb6a25c6c8b32f73"
+    },
+    {
+      "id": "plantation-form",
+      "source": "appendix",
+      "page": 36,
+      "class": "blank-form",
+      "labels": [
+        [
+          "line",
+          "PLANTATION SCHEDULE.",
+          510,
+          70,
+          915,
+          125
+        ],
+        [
+          "line",
+          "PLANTATION SCHEDULE: PART II.",
+          550,
+          120,
+          890,
+          160
+        ],
+        [
+          "word",
+          "ACRES.",
+          565,
+          205,
+          650,
+          250
+        ],
+        [
+          "word",
+          "VALUES.",
+          730,
+          215,
+          825,
+          255
+        ],
+        [
+          "word",
+          "Cotton.",
+          1010,
+          315,
+          1090,
+          355
+        ],
+        [
+          "word",
+          "Corn.",
+          1090,
+          315,
+          1170,
+          355
+        ],
+        [
+          "line",
+          "Farms of tenants.",
+          145,
+          700,
+          315,
+          745
+        ]
+      ],
+      "png_sha256": "b6b55a27a6ea9ceb08757ffd4cceaf8efdf2879357416a046393ae3d31cc0524"
+    },
+    {
+      "id": "paper-margin",
+      "source": "appendix",
+      "page": 36,
+      "class": "negative-blank",
+      "crop": [
+        200,
+        1050,
+        1200,
+        1650
+      ],
+      "labels": [],
+      "png_sha256": "2467b9c978b9a1fdbd1428bb3d3e22bb5938d5e5b80d49d377f3eddaaa0bdab4"
+    },
+    {
+      "id": "blank-grid",
+      "source": "appendix",
+      "page": 36,
+      "class": "negative-blank-grid",
+      "crop": [
+        531,
+        716,
+        1240,
+        888
+      ],
+      "labels": [],
+      "png_sha256": "94230fb73bab07288539f23c2443a053f359f9ccb491ff82ab4fc50f3c6115b6"
+    }
+  ]
+}
