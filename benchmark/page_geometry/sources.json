@@ -1,0 +1,221 @@
+[
+  {
+    "id": "oblique",
+    "file": "oblique.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Photograph_of_a_sheet_of_paper_from_an_oblique_angle_for_the_demonstration_of_image_processing_techniques.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Photograph_of_a_sheet_of_paper_from_an_oblique_angle_for_the_demonstration_of_image_processing_techniques.jpg",
+    "credit": "Alan McCleary",
+    "license": "CC BY-SA 4.0",
+    "kind": "positive",
+    "sha256": "f6819de672650b7b4a3f9e313f016e7108028db7463dabe0ed65adf859f69376",
+    "quad": [
+      [
+        0.21653543307086615,
+        0.11209439528023599
+      ],
+      [
+        0.7874015748031497,
+        0.10619469026548672
+      ],
+      [
+        0.9409448818897638,
+        0.6283185840707964
+      ],
+      [
+        0.051181102362204724,
+        0.6283185840707964
+      ]
+    ],
+    "truth": "manual approximate boundary at scaled 255x340 preview, independent of detector"
+  },
+  {
+    "id": "rotated",
+    "file": "rotated.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Photograph_of_rotated_sheet_of_paper_from_an_oblique_angle_for_the_demonstration_of_image_processing_techniques.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Photograph_of_rotated_sheet_of_paper_from_an_oblique_angle_for_the_demonstration_of_image_processing_techniques.jpg",
+    "credit": "Alan McCleary",
+    "license": "CC BY-SA 4.0",
+    "kind": "positive",
+    "sha256": "9d22244ca6182e0c5ac2bbd11e63d2d11f0ac93bbaa5e81a57cd49ff63d5936c",
+    "quad": [
+      [
+        0.4645669291338583,
+        0.13274336283185842
+      ],
+      [
+        0.968503937007874,
+        0.23008849557522124
+      ],
+      [
+        0.7283464566929134,
+        0.7227138643067846
+      ],
+      [
+        0.05511811023622047,
+        0.49262536873156343
+      ]
+    ],
+    "truth": "manual approximate boundary at scaled 255x340 preview, independent of detector"
+  },
+  {
+    "id": "blank",
+    "file": "blank.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paper_450x450.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Paper_450x450.jpg",
+    "credit": "Rfc1394",
+    "license": "Public domain dedication",
+    "kind": "negative",
+    "sha256": "f586a9dabc2a5b20daa5dbaf0ce1df95b95b908801edfb978e8e9144a7dcc2f9"
+  },
+  {
+    "id": "notes",
+    "file": "notes.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Study_notes_for_university_exams.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Study_notes_for_university_exams.jpg",
+    "credit": "Drummyfish",
+    "license": "CC0 1.0",
+    "kind": "negative",
+    "sha256": "100814c6e36f4f5136568978d28ed896f6c550f222950f40cda91d3ff6af990c"
+  },
+  {
+    "id": "math",
+    "file": "math.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Math_answers_with_a_pen_and_calculator.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Math_answers_with_a_pen_and_calculator.jpg",
+    "credit": "Smorgasbord",
+    "license": "CC BY-SA 3.0",
+    "kind": "negative",
+    "sha256": "1991cd121fa11a54d9409ba9a4b227bdadd1ae5280c3b510de8e19e1760af5fd"
+  },
+  {
+    "id": "smartdoc",
+    "file": "sampleDataset.tar.gz",
+    "page": "https://zenodo.org/records/1230218",
+    "url": "https://zenodo.org/records/1230218/files/sampleDataset.tar.gz?download=1",
+    "credit": "Jean-Christophe Burie et al., ICDAR2015 Competition on Smartphone Document Capture and OCR (SmartDoc), DOI 10.1109/ICDAR.2015.7333943",
+    "license": "CC BY 4.0",
+    "sha256": "90d1a64f476ffe290ebbddf4337e108d471b9c25420551223f447db972844a9a",
+    "kind": "positive",
+    "selection": "Only sampleDataset/input_sample/background00/datasheet001.avi and its independent XML; no letter or magazine opened; all frames one correlated technical datasheet video."
+  },
+  {
+    "id": "produce",
+    "split": "dev",
+    "page": "https://www.ars.usda.gov/oc/images/photos/featuredphoto/mar19/freshproduce/",
+    "url": "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/featuredphoto/mar19/D530-2w.jpg",
+    "credit": "Peggy Greb, USDA Agricultural Research Service",
+    "license": "Public domain",
+    "sha256": "1ff1486435cba731de66dff14a436584b6c806b496e981f9b94a15eab038a836",
+    "family": "public-photo-produce",
+    "file": "produce.jpg",
+    "kind": "negative"
+  },
+  {
+    "id": "radishes",
+    "split": "confirm",
+    "page": "https://www.ars.usda.gov/oc/images/photos/featuredphoto/aug20/produce/",
+    "url": "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/featuredphoto/aug20/D4455-1w.jpg",
+    "credit": "Peggy Greb, USDA Agricultural Research Service",
+    "license": "Public domain",
+    "sha256": "43a6b8685fea289f4dd09943a521906de99e1dd6ca5e9b93ea13b1f03755f65d",
+    "family": "public-photo-produce",
+    "file": "radishes.jpg",
+    "kind": "negative"
+  },
+  {
+    "id": "sunflower",
+    "split": "confirm",
+    "page": "https://www.usgs.gov/media/images/sand-flower",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/1%202020_09_17_NifosiJohannaUSGS_01.jpg?itok=Q7Mb1Lei",
+    "credit": "Johanna Nifosi, USGS",
+    "license": "Public domain",
+    "sha256": "0c20eff35f44f03ae3498d5614d7f1628ef9545413269f701cb99fd8d4b772b0",
+    "family": "public-photo-flower",
+    "file": "sunflower.jpg",
+    "kind": "negative"
+  },
+  {
+    "id": "garden",
+    "split": "confirm",
+    "page": "https://www.usgs.gov/media/images/native-garden",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/IMG-3704.jpg?itok=oPo9IW5p",
+    "credit": "Emily Fort, USGS",
+    "license": "Public domain",
+    "sha256": "d4ccdda58bbb86a1e06caf18e1f7a47056b113f4407999a4bed764f1c90e3ef9",
+    "family": "public-photo-flower",
+    "file": "garden.jpg",
+    "kind": "negative"
+  },
+  {
+    "id": "rocks",
+    "split": "dev",
+    "page": "https://www.usgs.gov/media/images/rocks-and-vegetation",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/Management_ParksProtectedAreas_NationalParks_00078.jpg?itok=zDPbnQJf",
+    "credit": "John J. Mosesso, USGS",
+    "license": "Public domain",
+    "sha256": "e50aaff6bcbbd2518e67c265317436dba8d43892d886e6adf5801b0f94b3e187",
+    "family": "public-photo-landscape",
+    "file": "rocks.jpg",
+    "kind": "negative"
+  },
+  {
+    "id": "balanced",
+    "split": "confirm",
+    "page": "https://www.usgs.gov/media/images/balanced-rock-arches-national-park",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/Management_ParksProtectedAreas_NationalParks_00084.jpg?itok=bx5sZGCa",
+    "credit": "Lisa Zolly, USGS",
+    "license": "Public domain",
+    "sha256": "c2d7931bf94e31c44895f81c4a704c56e3c4a8a76e94dacc5531b6547313eb02",
+    "family": "public-photo-landscape",
+    "file": "balanced.jpg",
+    "kind": "negative"
+  },
+  {
+    "id": "plains",
+    "split": "confirm",
+    "page": "https://www.usgs.gov/media/images/northern-plains-landscape-photo",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/7-14.jpg?itok=zJoH6_tH",
+    "credit": "Land Cover Trends project, USGS",
+    "license": "Public domain",
+    "sha256": "404b69db03d10918a392ba3fd0a27fe40867985032d3661d97271cc9dcbdb685",
+    "family": "public-photo-landscape",
+    "file": "plains.jpg",
+    "kind": "negative"
+  },
+  {
+    "id": "reserves",
+    "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg/960px-State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg.png",
+    "credit": "RealKnockout, data State Bank of Pakistan",
+    "license": "CC0 1.0",
+    "sha256": "d6f99bf25728f97491f283cd334d025bb5526e15ef3a51d7deb29a7ed1b48e83",
+    "file": "reserves.png",
+    "split": "dev",
+    "family": "public-chart",
+    "kind": "negative"
+  },
+  {
+    "id": "trade",
+    "page": "https://commons.wikimedia.org/wiki/File:USTrade1991-2005.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/USTrade1991-2005.png",
+    "credit": "Tom Cool, US Census Bureau data",
+    "license": "Public Domain",
+    "sha256": "7edcb58d407d46cc450663939d5b0788412e0a50639f64ce5d6d14eb94acd424",
+    "file": "trade.png",
+    "split": "confirm",
+    "family": "public-chart",
+    "kind": "negative"
+  },
+  {
+    "id": "watertown",
+    "page": "https://commons.wikimedia.org/wiki/File:Watertown,_NY_Population_Line_chart_1870-2020.svg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Watertown%2C_NY_Population_Line_chart_1870-2020.svg/960px-Watertown%2C_NY_Population_Line_chart_1870-2020.svg.png",
+    "credit": "Lallint",
+    "license": "CC0 1.0",
+    "sha256": "19acd02c6cdbae5e45f79ea05a7b51c55854031a981d7e975755734d245157f1",
+    "file": "watertown.png",
+    "split": "confirm",
+    "family": "public-chart",
+    "kind": "negative"
+  }
+]
