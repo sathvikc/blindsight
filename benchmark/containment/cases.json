@@ -1,0 +1,1150 @@
+{
+  "dev_dark": {
+    "split": "dev",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        89,
+        120,
+        211,
+        164
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ],
+      [
+        360,
+        120,
+        533,
+        160
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      2,
+      0,
+      4
+    ],
+    "rgb": "e3e21aefa6c7a1587155ccc545acc0bdacbcabdd12b8c72c6873bad82731f6e5",
+    "ambiguity": null
+  },
+  "dev_gray": {
+    "split": "dev",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1
+    ],
+    "rgb": "98a70cfd7579c70b292c0c97438d84363280208601379b0f62e50f8efd37a5e5",
+    "ambiguity": null
+  },
+  "dev_internal_connection": {
+    "split": "dev",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      0
+    ],
+    "rgb": "84558dda566a71af4409870c1f2825eabbba2be8770e5eb422baf5127b9258ca",
+    "ambiguity": null
+  },
+  "dev_light_dark": {
+    "split": "dev",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1
+    ],
+    "rgb": "3b51c31521a647627d562f3ee1be6f0d25576055eebf85ccc67f8acbe4daef09",
+    "ambiguity": null
+  },
+  "dev_blank": {
+    "split": "dev",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [],
+    "parents": [],
+    "rgb": "cd1fb537c37464dc6bc2db970eb5416d81a8d9a72df3ecc98e44d3a083380fef",
+    "ambiguity": null
+  },
+  "nested_controls": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        89,
+        120,
+        211,
+        164
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ],
+      [
+        360,
+        120,
+        533,
+        160
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      2,
+      0,
+      4
+    ],
+    "rgb": "1c4e2e48fb5f16bb8cf77d5a8141479a43fde3d1ede92164cda2c30b91dec3b7",
+    "ambiguity": null
+  },
+  "rearranged_controls": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        365,
+        205,
+        487,
+        249
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ],
+      [
+        360,
+        120,
+        533,
+        160
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      4,
+      0,
+      4
+    ],
+    "rgb": "2435d9d128b4bf7a8b86b5c431abdb5eaaa6ee2c94c737a65d24a37ccd970d3c",
+    "ambiguity": null
+  },
+  "removed_border": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        89,
+        120,
+        211,
+        164
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ],
+      [
+        360,
+        120,
+        533,
+        160
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0,
+      3
+    ],
+    "rgb": "d875810508238ca576184b2c107a281cd6b1d428e86729be3a8a23f4beebf72a",
+    "ambiguity": null
+  },
+  "quiet_outline": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ],
+      [
+        360,
+        120,
+        533,
+        160
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0,
+      3
+    ],
+    "rgb": "744b8bd92b1d176e6ee0233a1fae1d23b1fc9cede381734d27e11061a7939220",
+    "ambiguity": null
+  },
+  "muted_panel": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0
+    ],
+    "rgb": "8bdd7102907df09d5a8ea54c903ed2e649b812fb5a2cafbd990ed7d4d31fd20a",
+    "ambiguity": null
+  },
+  "dark_mode": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        89,
+        120,
+        211,
+        164
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ],
+      [
+        360,
+        120,
+        533,
+        160
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      2,
+      0,
+      4
+    ],
+    "rgb": "1d9d1a14bf5682651197b037b33f6c33431d4b1f73782a64ab2bcc51e43f8758",
+    "ambiguity": null
+  },
+  "light_mode_thin_scale": {
+    "split": "confirm",
+    "size": [
+      755,
+      566
+    ],
+    "boxes": [
+      [
+        30,
+        30,
+        720,
+        531
+      ],
+      [
+        59,
+        76,
+        372,
+        484
+      ],
+      [
+        88,
+        118,
+        333,
+        224
+      ],
+      [
+        407,
+        88,
+        673,
+        484
+      ],
+      [
+        425,
+        142,
+        629,
+        189
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0,
+      3
+    ],
+    "rgb": "02e23db857f30daa3fa5ea83111e4a30e33c38d1f9886ad09c08b14aa0c1c6db",
+    "ambiguity": null
+  },
+  "thicker_scale": {
+    "split": "confirm",
+    "size": [
+      525,
+      394
+    ],
+    "boxes": [
+      [
+        20,
+        20,
+        500,
+        369
+      ],
+      [
+        41,
+        52,
+        258,
+        336
+      ],
+      [
+        61,
+        82,
+        231,
+        156
+      ],
+      [
+        283,
+        61,
+        467,
+        336
+      ],
+      [
+        295,
+        98,
+        437,
+        131
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0,
+      3
+    ],
+    "rgb": "dfd2fadf4ecc867d973a5c927cce82a8d379df02db35e000efc3b9173398e749",
+    "ambiguity": null
+  },
+  "siblings_and_descendants": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        15,
+        65,
+        625,
+        410
+      ],
+      [
+        30,
+        90,
+        210,
+        300
+      ],
+      [
+        230,
+        90,
+        410,
+        300
+      ],
+      [
+        430,
+        90,
+        610,
+        300
+      ],
+      [
+        65,
+        140,
+        175,
+        240
+      ],
+      [
+        270,
+        145,
+        365,
+        240
+      ],
+      [
+        470,
+        145,
+        580,
+        240
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      0,
+      0,
+      1,
+      2,
+      3
+    ],
+    "rgb": "01e0da2a423ab94ad486371d2ed333dec81b4d6123641316a4c00c4736484a7a",
+    "ambiguity": null
+  },
+  "offset_nesting": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        30,
+        25,
+        600,
+        440
+      ],
+      [
+        45,
+        70,
+        285,
+        425
+      ],
+      [
+        55,
+        85,
+        270,
+        250
+      ],
+      [
+        65,
+        98,
+        257,
+        155
+      ],
+      [
+        320,
+        260,
+        575,
+        410
+      ],
+      [
+        355,
+        275,
+        535,
+        375
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      2,
+      0,
+      4
+    ],
+    "rgb": "0e384047fa8f96058cf56ba69bea05eabd1adba8e3610ebd4594488d1c622b0f",
+    "ambiguity": null
+  },
+  "attached_diagonals": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ],
+      [
+        360,
+        120,
+        533,
+        160
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0,
+      3
+    ],
+    "rgb": "37d3ef3df1b25413536a54f8f76d0b20b9af8015e13e8dc539cb2dc41154b3fb",
+    "ambiguity": null
+  },
+  "distractors": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0
+    ],
+    "rgb": "1bd354cef01cedbc1b88b910c84965c52357a6aef3966a2eaa60c16fd75e2445",
+    "ambiguity": null
+  },
+  "open_parent": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        89,
+        120,
+        211,
+        164
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      null
+    ],
+    "rgb": "b5bf5a86d2e89d2f040fe41c55400bdea2c66f31a408b7637df4b200a0c200ec",
+    "ambiguity": null
+  },
+  "blank_controls": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ],
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ],
+      [
+        345,
+        75,
+        570,
+        410
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      0
+    ],
+    "rgb": "8b6b46dffdd9345db0c248ac2cd03d5071dc6cc6c677f50615a589411e08f0a8",
+    "ambiguity": null
+  },
+  "white_blank": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [],
+    "parents": [],
+    "rgb": "cd1fb537c37464dc6bc2db970eb5416d81a8d9a72df3ecc98e44d3a083380fef",
+    "ambiguity": null
+  },
+  "black_blank": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [],
+    "parents": [],
+    "rgb": "0b150fd32588b1daca5569992ebe559c0102c837306b1af4c44d35128ec58366",
+    "ambiguity": null
+  },
+  "partial_border_occlusion": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        50,
+        64,
+        315,
+        410
+      ],
+      [
+        75,
+        100,
+        282,
+        190
+      ]
+    ],
+    "parents": [
+      null,
+      0
+    ],
+    "rgb": "f048a931f75c031bbe6eeb3fa377b86b537bd4c28482d104336782e88d16228d",
+    "ambiguity": null
+  },
+  "joined_grid": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ]
+    ],
+    "parents": [
+      null
+    ],
+    "rgb": "4f2caaabc123e389e62744b9febaec0d24e64f16bc68c4097296e55c4dfea980",
+    "ambiguity": null
+  },
+  "negative_space": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [],
+    "parents": [],
+    "rgb": "750f710d7dc08d9b3b30ad8175c1b30a2525a692e09e24a84ef798c4aecfd3f2",
+    "ambiguity": "same raster may be two boxes plus two links or three shared-edge boxes; semantic scoring excluded"
+  },
+  "overlap": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [],
+    "parents": [],
+    "rgb": "b2b13ce1e5bf9304f8186e1173b3b7e7f5f4b915e3ed7da555a04c415d5d1d82",
+    "ambiguity": "crossing outlines have no unique semantic hierarchy; inspect geometric output only"
+  },
+  "touching": {
+    "split": "confirm",
+    "size": [
+      640,
+      480
+    ],
+    "boxes": [
+      [
+        25,
+        25,
+        610,
+        450
+      ]
+    ],
+    "parents": [
+      null
+    ],
+    "rgb": "13e75f87a197f42134c2796773cb0b063a919d9d3311398350db6a95dff93f34",
+    "ambiguity": "child boundary shares edge with outer frame; parent assignment cannot be determined"
+  },
+  "Nestedsets.svg": {
+    "split": "public",
+    "size": [
+      960,
+      285
+    ],
+    "boxes": [
+      [
+        22,
+        0,
+        937,
+        285
+      ],
+      [
+        43,
+        80,
+        585,
+        268
+      ],
+      [
+        69,
+        142,
+        368,
+        253
+      ],
+      [
+        97,
+        203,
+        209,
+        233
+      ],
+      [
+        231,
+        203,
+        343,
+        233
+      ],
+      [
+        389,
+        142,
+        553,
+        252
+      ],
+      [
+        414,
+        203,
+        526,
+        233
+      ],
+      [
+        614,
+        79,
+        906,
+        187
+      ],
+      [
+        636,
+        141,
+        748,
+        170
+      ],
+      [
+        771,
+        141,
+        884,
+        170
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      1,
+      2,
+      2,
+      1,
+      5,
+      0,
+      7,
+      7
+    ],
+    "rgb": "aec19c25a5a4d9e5c052946e23625a561af52d8fa36ee9bd6ebf3b600b98a7d8",
+    "author": "Daf-de",
+    "license": "GFDL 1.2+ / CC BY-SA (see source page)",
+    "source_sha256": "98959115737d101a3feff49f675c3b05cba643181bb6a22785d436d0926fd898",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nestedsets.svg"
+  },
+  "Computer_structure.svg": {
+    "split": "public",
+    "size": [
+      960,
+      401
+    ],
+    "boxes": [
+      [
+        13,
+        0,
+        564,
+        363
+      ],
+      [
+        196,
+        30,
+        375,
+        138
+      ],
+      [
+        78,
+        221,
+        257,
+        328
+      ],
+      [
+        325,
+        221,
+        504,
+        328
+      ],
+      [
+        731,
+        117,
+        960,
+        224
+      ],
+      [
+        731,
+        281,
+        960,
+        388
+      ]
+    ],
+    "parents": [
+      null,
+      0,
+      0,
+      0,
+      null,
+      null
+    ],
+    "rgb": "a5cc8d2886788a710f8d2401f6c2cbd47714f70c1b4aeed8c6b10caee3fa1bcb",
+    "author": "MesserWoland (based on Pierfranco)",
+    "license": "CC BY-SA 2.5",
+    "source_sha256": "59c92c7b9945df6c5a5cab7f70a576fa9e20bda47c4618894cd03b109efbe255",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer_structure.svg"
+  },
+  "Computer_abstraction_layers-sat.svg": {
+    "split": "public",
+    "size": [
+      960,
+      1362
+    ],
+    "boxes": [
+      [
+        26,
+        32,
+        934,
+        1330
+      ]
+    ],
+    "parents": [
+      null
+    ],
+    "rgb": "9b7859eb45418e355e7da0cba900d9623709414a896d3541ac2a75494ff7092a",
+    "author": "See source page",
+    "license": "CC0",
+    "source_sha256": "37ca2ab68286e23bc26f04d33911c81bc4ea74bcd5c107ce0d7e02b6f616f84e",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Computer_abstraction_layers-sat.svg"
+  },
+  "Lattice_of_rectangles.svg": {
+    "split": "public",
+    "size": [
+      960,
+      556
+    ],
+    "boxes": [
+      [
+        0,
+        0,
+        960,
+        556
+      ]
+    ],
+    "parents": [
+      null
+    ],
+    "rgb": "414fcfebf5a58e9199d6b033e592df38ff29889f4ddce01b5e6a37ff94798607",
+    "author": "See source page",
+    "license": "CC0",
+    "source_sha256": "bdea3160389d67b23ffb7c09c003714778ed1eb66f282956a1a422e3ecf60294",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lattice_of_rectangles.svg"
+  }
+}
