@@ -1,7 +1,8 @@
 """Measure one bright, marked quadrilateral with four witnessed boundary steps.
 
-This is a geometric candidate, not a document classifier. It never reconstructs
-an occluded or off-image edge and it does not change the OCR input.
+This is a geometric candidate, not a document classifier. It estimates a quad
+with sampled inward contrast on all four edges; small gaps or corner cuts can
+still pass. Off-image proposals are rejected. It does not change the OCR input.
 """
 from __future__ import annotations
 

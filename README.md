@@ -76,7 +76,7 @@ Compare aligned local images using observed pixel evidence, not an AI vision cal
 
 ```python
 page = extract("page.jpg", modules=["page_outline"]).get("page_outline").data
-print(page.get("quad"))  # four measured corners or no quad
+print(page.get("quad"))  # four estimated corners or no quad
 ```
 
 A narrow geometry witness for brighter marked planes, not document recognition. [Usage and perspective preview](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/page-outline.md) and [actual photographed-page evidence](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/benchmark/page_geometry/README.md).
@@ -85,7 +85,7 @@ A narrow geometry witness for brighter marked planes, not document recognition. 
 
 | Task | Module |
 |---|---|
-| Measure observed corners of a marked sheet (opt-in) | `page_outline` |
+| Estimate the outline of a marked sheet (opt-in) | `page_outline` |
 | Read text or drawn tables | `ocr`, `tables` |
 | Decode QR and supported barcodes | `codes` |
 | Inspect colors, regions and contour shapes | `colors`, `regions`, `structure`, `shapes` |

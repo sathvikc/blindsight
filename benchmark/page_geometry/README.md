@@ -1,6 +1,6 @@
 # Photographed page outline — 0.13.0
 
-Find a complete marked, brighter quadrilateral against a contrasting background. The new opt-in `page_outline` module emits four normalized image points and pixel witnesses, or abstains. It is not a paper classifier, handwriting reader, scanner replacement or an automatic OCR change.
+Estimate one marked, brighter quadrilateral against a contrasting background. The new opt-in `page_outline` module emits four normalized image points and pixel witnesses, or abstains. It is not a paper classifier, handwriting reader, scanner replacement or an automatic OCR change.
 
 ## Frozen evidence
 
@@ -31,6 +31,10 @@ All 37 supported positives were correct with no wrong candidate maps. The 25 neg
 
 The actual rotated sheet emits corners `[[.4606142,.1321321],[.965287,.2272272],[.7222964,.7247247],[.0534045,.4944945]]` on the fixture (manual-boundary IoU .980893). All 48 samples per edge support an inward bright step of at least 12 luma units in that image. [Full payloads](confirm.json), [pixel witness audit](audit.py): 62 emitted quads across both splits, all 248 edge records and 11,904 sampled step positions rechecked directly, and 44 abstentions. Timing medians ~4.1 ms baseline and ~22.1 ms candidate per confirmation input, excluding context loading, one shared-machine run; not a speedup claim or total memory bound.
 
+## Follow-up adversarial observation (outside the frozen protocol)
+
+An independent reviewer tried missing segments and clipped corners on a generated marked surface with a 400-pixel edge. Edge gaps of 10–60 pixels were accepted, while a 100-pixel gap was rejected. A 5-pixel corner cut produced a nearby estimated point; cuts of 12–60 pixels abstained. All four edges require sampled inward contrast, not uninterrupted visibility, and the corner points are geometric estimates. These are observations from the reviewer's controlled example, not guaranteed gap tolerances or a population-level claim. Detector thresholds and the frozen scores above are unchanged.
+
 ## Perspective preview and OCR
 
 The quad is cyclic clockwise in stored-image orientation, not a reading-direction or physical-size inference. The size hint averages the projected opposing side lengths: a caller can rectify a view, but its aspect ratio is not necessarily the actual paper's. The ordinary extraction and OCR pipeline are unchanged.
@@ -58,3 +62,5 @@ The generator and scorer preserve only hashes, geometry and synthetic text. No h
 ## Integration verification
 
 All 423 tests passed (including eight new opt-in/negative/cap/large-image/API/CLI/MCP tests) in the above environment. The integrated confirmation replay reproduced all 70 candidate and scoring payloads exactly, excluding timing; the detector change after freezing was only the optional import guard, with no changed thresholds. An actual built and isolated installed wheel was exercised on 13 frozen positive, ambiguous and negative cases; Python, CLI and actual MCP stdio JSON and text matched source results in all 13. A representative 10-raster same-path comparison across default, diagram, containment and scoped diagram requests returned 40/40 identical paired text/JSON hashes against exact 0.12.0. [Hashes](prior-outputs.json) include source path in the serialized descriptor and are host-path-dependent. Both previous pairwise implementation files and the existing default module algorithms are unchanged; full tests cover both pairwise APIs. No new dependency or model download.
+
+A fresh-checkout follow-up after independent review changed wording only. The implementation AST, except its module docstring, is identical to 0.13.0 at `8a8ac806`. Two fail-fast suite reruns each passed all 423 tests (one pytest-plugin deprecation warning, no skips or failures), with and without `OMP_THREAD_LIMIT=1`. An interrupted independent suite did not produce a completed test report and is not counted as a full pass.

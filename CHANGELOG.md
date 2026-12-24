@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Explicit `page_outline` module measures four observed boundary corners of a brighter marked plane or abstains. Reports inward step witnesses and a perspective preview size hint; no OCR behavior changes. [Usage and limits](docs/reference/page-outline.md); [frozen evidence](benchmark/page_geometry/README.md).
+- Explicit `page_outline` module estimates four boundary corners from sampled edge contrast of a brighter marked plane or abstains. Reports inward step witnesses and a perspective preview size hint; no OCR behavior changes. [Usage and limits](docs/reference/page-outline.md); [frozen evidence](benchmark/page_geometry/README.md).
 
 ## [0.12.0] — Unreleased
 

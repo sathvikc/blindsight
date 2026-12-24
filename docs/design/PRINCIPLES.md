@@ -42,7 +42,7 @@ These are the signals that the descriptor is *insufficient* and the real image s
 
 ## Photographed page outline (0.13.0)
 
-- **Decision:** provide separate opt-in quad evidence requiring four measured bright-inward steps and compact interior marks, with explicit ambiguous/abstain states. Do not alter OCR.
+- **Decision:** provide separate opt-in quad evidence requiring sampled bright-inward steps on all four edges and compact interior marks, with explicit ambiguous/abstain states. Do not alter OCR.
 - **Reason:** a skew angle alone cannot locate an oblique page. Largest-contour detection can confidently select a decorative frame, texture, or ambiguous sheet.
-- **Alternatives:** largest contour with no evidence, guessed missing corners, automatic rectification everywhere, trained page classifier.
-- **Trade-off:** narrow supported geometry; deliberately reject low contrast, blank, and unsupported ambiguity, and never distinguish visually identical paper/screens. The rectified aspect ratio and text orientation are not known. [Frozen evidence](../../benchmark/page_geometry/README.md).
+- **Alternatives:** largest contour with no evidence, guessed edges without contrast support, automatic rectification everywhere, trained page classifier.
+- **Trade-off:** narrow supported geometry; deliberately reject low contrast, blank, and unsupported ambiguity, and never distinguish visually identical paper/screens. Small gaps or corner cuts can still pass; the rectified aspect ratio and text orientation are not known. [Frozen evidence](../../benchmark/page_geometry/README.md).

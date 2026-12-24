@@ -7,7 +7,7 @@
 | How are visible boxes connected? | `diagram` | Follow paths and inspect gaps or crossings. |
 | Which visible rectangles enclose others? | `containment` | Inspect side strips and parent IDs. |
 | Is there a route inside a measured outline? | `scoped_diagram` | Check frame ancestry and local links. Experimental. |
-| Where are the observed corners of a marked sheet? | `page_outline` | Check all four boundary witnesses; opt-in. |
+| What is the estimated outline of a marked sheet? | `page_outline` | Check sampled contrast along all four edges; opt-in. |
 | What does a QR or product label encode? | `codes` | Check format and value; printed text is separate OCR evidence. |
 | What text appears in a drawn grid? | `ocr,tables` | Confirm important digits and cell associations. |
 | Which colored regions and labels are present? | `ocr,regions,colors` | Inspect positions and confirm label/value pairings. |
