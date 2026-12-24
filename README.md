@@ -1,6 +1,6 @@
 # Blindsight
 
-<img src="https://raw.githubusercontent.com/sathvikc/blindsight/8c25e1ced1ba5a6a295b577a8f09494b4779403d/examples/images/blindsight_logo.png" alt="Blindsight logo" width="150">
+<img src="https://raw.githubusercontent.com/sathvikc/blindsight/f35ab1eee66d6810f27f9085769701dd49b0ea04/examples/images/blindsight_logo.png" alt="Blindsight logo" width="150">
 
 Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components.
 
@@ -8,7 +8,7 @@ Turn an image into checkable facts as text or JSON, on your own CPU. Use it from
 
 Can you follow the arrows from the first box to the last? Here is an actual synthetic input, with two visible connections inside a panel:
 
-![Three boxes connected by arrows inside two rectangular frames](https://raw.githubusercontent.com/sathvikc/blindsight/8c25e1ced1ba5a6a295b577a8f09494b4779403d/examples/scoped-diagram/whole.png)
+![Three boxes connected by arrows inside two rectangular frames](https://raw.githubusercontent.com/sathvikc/blindsight/f35ab1eee66d6810f27f9085769701dd49b0ea04/examples/scoped-diagram/whole.png)
 
 ```python
 from blindsight import extract
@@ -18,7 +18,7 @@ print(d.scoped_diagram_path(1, 0, 2))
 # {'frames': [0, 1], 'links': [0, 1]}
 ```
 
-Cut one stroke and the unsupported route becomes `None`. The [runnable example and before/after images](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/examples/scoped-diagram/README.md) show both results. This is experimental geometry, not general diagram understanding.
+Cut one stroke and the unsupported route becomes `None`. The [runnable example and before/after images](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/examples/scoped-diagram/README.md) show both results. This is experimental geometry, not general diagram understanding.
 
 ## Install
 
@@ -36,7 +36,7 @@ blindsight examples/scoped-diagram/whole.png -m scoped_diagram -f json
 <a name="editable-install-working-on-blindsight-itself"></a>
 <a name="ocrs-system-dependency"></a>
 
-Use `pip install ".[ocr]"` plus system Tesseract for OCR, or `pip install ".[codes]"` for optional ZXing. The [installation guide](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/guides/installation.md) covers pipx, editable installs and running from the checkout.
+Use `pip install ".[ocr]"` plus system Tesseract for OCR, or `pip install ".[codes]"` for optional ZXing. The [installation guide](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/guides/installation.md) covers pipx, editable installs and running from the checkout.
 
 ## A little more
 
@@ -47,7 +47,7 @@ d = extract("examples/images/qr_code.png", modules=["codes"])
 print(d.to_text())
 ```
 
-The output includes `QR: https://sathvikc.github.io/lume-js/`. [Other actual image descriptors](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/examples/SHOWCASE.md) illustrate what transfers into text and what gets lost.
+The output includes `QR: https://sathvikc.github.io/lume-js/`. [Other actual image descriptors](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/examples/SHOWCASE.md) illustrate what transfers into text and what gets lost.
 
 ## Locate a crop in another image
 
@@ -58,7 +58,7 @@ result = locate_image("crop.jpg", "original.jpg")
 print(result["status"], result.get("reference_quad"))
 ```
 
-The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/image-location.md). It measures local appearance, not identity or provenance.
+The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/image-location.md). It measures local appearance, not identity or provenance.
 
 ## Find salient visual differences
 
@@ -70,7 +70,7 @@ if result["status"] == "compared":
     print([r["query_bbox"] for r in result["regions"]])
 ```
 
-Compare aligned local images using observed pixel evidence, not an AI vision call. A [controlled public-photo example](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/benchmark/aligned_changes/README.md) localized a known high-contrast patch; mild changes can be missed. See [the comparison contract](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/image-changes.md). No regions is not proof that two images are equal.
+Compare aligned local images using observed pixel evidence, not an AI vision call. A [controlled public-photo example](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/benchmark/aligned_changes/README.md) localized a known high-contrast patch; mild changes can be missed. See [the comparison contract](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/image-changes.md). No regions is not proof that two images are equal.
 
 ## Find a photographed page outline
 
@@ -79,7 +79,7 @@ page = extract("page.jpg", modules=["page_outline"]).get("page_outline").data
 print(page.get("quad"))  # four estimated corners or no quad
 ```
 
-A narrow geometry witness for brighter marked planes, not document recognition. [Usage and perspective preview](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/page-outline.md) and [actual photographed-page evidence](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/benchmark/page_geometry/README.md).
+A narrow geometry witness for brighter marked planes, not document recognition. [Usage and perspective preview](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/page-outline.md) and [actual photographed-page evidence](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/benchmark/page_geometry/README.md).
 
 ## What it extracts
 
@@ -92,44 +92,44 @@ A narrow geometry witness for brighter marked planes, not document recognition. 
 | Measure box connections and enclosures (opt-in) | `diagram`, `containment`, `scoped_diagram` |
 | Check image size, face detections and metadata | `stats`, `faces`, `exif` |
 
-Omit the module selector for defaults; `layout` is derived from OCR and regions. [Full module reference](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/modules.md).
+Omit the module selector for defaults; `layout` is derived from OCR and regions. [Full module reference](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/modules.md).
 
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/guides/mcp.md)
+- [MCP setup](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
 <a name="follow-a-route-inside-a-frame-experimental"></a>
-- [Diagrams and frames](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/geometry.md)
+- [Diagrams and frames](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/geometry.md)
 
 <a name="read-a-code"></a>
 <a name="locate-words-in-dense-documents"></a>
 <a name="ordinary-photographs-and-diagrams"></a>
-- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/reading-images.md)
+- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/reading-images.md)
 
 <a name="plugins"></a>
-- [Plugins](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/plugins.md)
+- [Plugins](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/plugins.md)
 
 <a name="design-notes"></a>
-- [Architecture and design](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/ARCHITECTURE.md)
+- [Architecture and design](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/ARCHITECTURE.md)
 
 ## Benchmark
 
 <a name="what-the-scores-cover"></a>
 
-We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
+We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
 
 ## What it deliberately won't do
 
@@ -142,8 +142,8 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/CHANGELOG.md) for changes.
 
 ## License
 
-[MIT](https://github.com/sathvikc/blindsight/blob/8c25e1ced1ba5a6a295b577a8f09494b4779403d/LICENSE)
+[MIT](https://github.com/sathvikc/blindsight/blob/f35ab1eee66d6810f27f9085769701dd49b0ea04/LICENSE)
