@@ -192,3 +192,71 @@ def test_zxing_thin_strips_are_not_two_labels(monkeypatch):
     data = extract(QR, ["codes"], codes_backend="zxing").get("codes").data
     assert data["count"] == 0
     assert data["status"]["zxing"] == "unreadable"
+
+
+@pytest.mark.parametrize("reverse", [False, True])
+def test_upca_requires_repeated_contradiction_in_both_directions(reverse):
+    # UPC-A 036000291452. Independently encode the seven-bit digit patterns.
+    digits = ("0001101", "0011001", "0010011", "0111101", "0100011",
+              "0110001", "0101111", "0111011", "0110111", "0001011")
+    value = "036000291452"
+    left, right = ("".join(digits[int(d)] for d in part) for part in (value[:6], value[6:]))
+    bits = "101" + left + "01010" + right.translate(str.maketrans("01", "10")) + "101"
+    row = np.repeat([0 if x == "1" else 255 for x in bits], 3).astype(np.uint8)
+    bgr = np.tile(row[None, :, None], (17, 1, 3))
+    corners = np.array([[[0, 16], [0, 0], [len(row)-1, 0], [len(row)-1, 16]]])
+    result = (True, [value], ["UPC_A"], corners)
+    expected = ([{"type": "UPC-A", "value": value}], "decoded")
+
+    def read():
+        return codes._linear_result(result, bgr[:, ::-1] if reverse else bgr)
+
+    assert read() == expected
+    # Swap long and short runs of the 6 (G instead of L). This still has
+    # 30 bars. One damaged line alone must not veto a true reading.
+    bgr[8, 51:72] = np.repeat([255, 255, 255, 255, 0, 255, 0], 3)[:, None]
+    assert read() == expected
+    bgr[:] = bgr[8]
+    assert read() == ([], "unreadable")
+    bgr[4] = 255
+    assert read() == expected  # incomplete scan is inconclusive
+
+
+@pytest.mark.parametrize("vertical", [False, True])
+def test_zxing_conflicts_require_continuous_matching_bars(monkeypatch, vertical):
+    def point(x, y):
+        return SimpleNamespace(x=y, y=x) if vertical else SimpleNamespace(x=x, y=y)
+
+    def band(y, height, value):
+        p = SimpleNamespace(top_left=point(0, y), top_right=point(94, y),
+                            bottom_left=point(0, y+height), bottom_right=point(94, y+height))
+        return SimpleNamespace(position=p, valid=True, format="EAN-13", text=value, bytes=value.encode())
+
+    primary = band(0, 40, EAN["value"])
+    narrow = band(50, 4, "4006381333931")
+    symbols = [narrow, primary]
+    fake = SimpleNamespace(BarcodeFormat=SimpleNamespace(QRCode=1, EAN13=2, Code128=3),
+                           TextMode=SimpleNamespace(Plain=1),
+                           read_barcodes=lambda *a, **kw: symbols)
+    monkeypatch.setitem(sys.modules, "zxingcpp", fake)
+    pixels = np.tile(np.arange(95, dtype=np.uint8) % 2 * 255, (55, 1))
+
+    def read():
+        return codes._zxing(pixels.T if vertical else pixels)
+
+    assert read() == ([EAN], "partial")
+    symbols.reverse()
+    assert read() == ([EAN], "partial")
+    symbols[:] = [narrow]
+    second = {"type": "EAN-13", "value": narrow.text}
+    assert read() == ([second], "decoded")
+    symbols.append(band(0, 40, narrow.text))
+    assert read() == ([second, second], "decoded")
+    symbols[1] = band(33, 7, primary.text)
+    assert read() == ([second, EAN], "decoded")  # comparable support
+    symbols[1] = primary
+    pixels[45] = 255
+    assert read() == ([second, EAN], "decoded")  # gutter
+    pixels[45] = pixels[44]
+    pixels[50:, 20:24] = 255 - pixels[50:, 20:24]
+    assert read() == ([second, EAN], "decoded")  # distinct bars

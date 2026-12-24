@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.1] — Unreleased
+
+- OpenCV can abstain on a UPC-A contradicted by repeated bar-width measurements. ZXing can discard a conflicting weak EAN-13 on the same continuous bars. No reader or dependency is enabled automatically.
+
 ## [0.6.0] — Unreleased
 
 - Optional text character budget in Python, CLI and MCP. Whole sections only, with explicit omitted-module availability; full output remains default.

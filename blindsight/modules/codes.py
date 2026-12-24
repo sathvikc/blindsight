@@ -29,6 +29,19 @@ _TYPES = {"EAN_13": "EAN-13", "EAN_8": "EAN-8", "UPC_A": "UPC-A", "UPC_E": "UPC-
 # detections along the top and bottom edges of a blurred Code 128.
 _MAX_REJECTED_SPAN = 2
 
+# UPC-A digits have four alternating runs totalling seven modules. The
+# colours invert on the right half, but the run lengths stay the same.
+_UPC_RUNS = np.array([
+    [3, 2, 1, 1], [2, 2, 2, 1], [2, 1, 2, 2], [1, 4, 1, 1], [1, 1, 3, 2],
+    [1, 2, 3, 1], [1, 1, 1, 4], [1, 3, 1, 2], [1, 2, 1, 3], [3, 1, 1, 2],
+])
+# Only veto a gross short/long reversal, well beyond rounding a module.
+_UPC_RUN_TOLERANCE = 2
+# Compare only nearby ZXing edges, and only suppress a much less supported
+# reading. A narrow label by itself says nothing about correctness.
+_MAX_BRIDGE = 32
+_SPAN_RATIO = 4
+
 Code = dict[str, str]
 Reading = tuple[list[Code], str]
 
@@ -94,28 +107,54 @@ def _decode_qr(bgr) -> Reading:
     return _reading([], detected)
 
 
-def _supports_retail(bgr, corners, kind: str) -> bool:
-    """Reject a possible Code 128 misread even if the EAN checksum passes.
+def _scan_runs(bgr, left, right) -> np.ndarray:
+    """Measure alternating dark/light widths, excluding the quiet zones."""
+    length = int(np.linalg.norm(right - left))
+    if length < 2 or length > sum(bgr.shape[:2]):
+        return np.array([], dtype=int)
+    x, y = np.linspace(left, right, length + 1).round().astype(int).T
+    pixels = bgr[y.clip(0, bgr.shape[0]-1), x.clip(0, bgr.shape[1]-1)]
+    gray = cv2.cvtColor(pixels[:, None, :], cv2.COLOR_BGR2GRAY)
+    _, binary = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
+    edges = np.flatnonzero(np.diff(binary.ravel() == 0, prepend=False, append=False))
+    return np.diff(edges)
 
-    Each EAN digit group contributes two dark bars. The start, middle
-    and end guards add six more. Check the centre scanline across the
-    reported quadrilateral. Damage or background clutter can lose a real
-    read here, preferable to asserting a contradictory value.
+
+def _supports_retail(bgr, corners, kind: str, value: str) -> bool:
+    """Reject contradictory evidence without guessing a replacement.
+
+    Two bars per digit plus six guards reject a known Code 128 misread.
+    Even 30 bars can hide an EAN misread as UPC-A. Veto that reading only
+    if the same run contradicts it across three complete scans, in each
+    possible orientation. Incomplete side scans cannot establish a veto.
     """
     bars = {"EAN-13": 30, "UPC-A": 30, "EAN-8": 22}
     if kind not in bars:
         return True
     # OpenCV order is bottom-left, top-left, top-right, bottom-right.
-    left, right = np.asarray(corners).reshape(2, 2, 2).mean(axis=1)
-    length = int(np.linalg.norm(right - left))
-    if length < 2 or length > sum(bgr.shape[:2]):
+    sides = np.asarray(corners).reshape(2, 2, 2)
+    centre = _scan_runs(bgr, *sides.mean(axis=1))
+    if len(centre) != 2 * bars[kind] - 1:
         return False
-    x, y = np.linspace(left, right, length + 1).round().astype(int).T
-    pixels = bgr[y.clip(0, bgr.shape[0]-1), x.clip(0, bgr.shape[1]-1)]
-    gray = cv2.cvtColor(pixels[:, None, :], cv2.COLOR_BGR2GRAY)
-    _, binary = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
-    starts = np.diff((binary.ravel() == 0).astype(int), prepend=0) == 1
-    return np.count_nonzero(starts) == bars[kind]
+    if kind != "UPC-A":
+        return True
+    if len(value) != 12 or not value.isascii() or not value.isdigit():
+        return False
+    expected = _UPC_RUNS[[int(d) for d in value]]
+    forward = backward = np.ones_like(expected, dtype=bool)
+    for fraction in (0.5, 0.25, 0.75):
+        runs = centre if fraction == 0.5 else _scan_runs(
+            bgr, *(sides[:, 0] * fraction + sides[:, 1] * (1 - fraction)))
+        if len(runs) != len(centre):
+            return True
+        # Drop the three guard runs on each end and five in the middle.
+        digits = np.concatenate((runs[3:27], runs[32:-3])).reshape(12, 4)
+        widths = 7 * digits / digits.sum(axis=1, keepdims=True)
+        forward = forward & (abs(widths - expected) > _UPC_RUN_TOLERANCE)
+        backward = backward & (abs(widths[::-1, ::-1] - expected) > _UPC_RUN_TOLERANCE)
+        if not (forward.any() and backward.any()):
+            return True
+    return False
 
 
 def _linear_result(result, bgr=None) -> Reading:
@@ -148,7 +187,7 @@ def _linear_result(result, bgr=None) -> Reading:
         if value:
             kind = kinds[i] if kinds else ""
             kind = _TYPES.get(kind, kind or "barcode")
-            if bgr is not None and _detected(points) and not _supports_retail(bgr, points[i], kind):
+            if bgr is not None and _detected(points) and not _supports_retail(bgr, points[i], kind, value):
                 continue
             found.append({"type": kind, "value": value})
     return _reading(found, len(found) < len(values) if found else _detected(points))
@@ -169,6 +208,49 @@ def _decode_barcodes(bgr) -> Reading:
     return _linear_result(decode(bgr), bgr)
 
 
+def _conflicting_bands(gray, symbols) -> set[int]:
+    """Find weaker EAN readings on a continuous strip of the same bars.
+
+    ZXing may report disjoint bands for one curved symbol. Compare adjacent
+    aligned edges only. A blank gutter or a changed bar pattern breaks the
+    match, even for a very short second label. Leave ties and copies alone.
+    """
+    edges = []
+    for i, symbol in enumerate(symbols):
+        if not symbol.valid or str(symbol.format) != "EAN-13":
+            continue
+        p = symbol.position
+        span = np.hypot(p.top_left.x - p.bottom_left.x, p.top_left.y - p.bottom_left.y)
+        if span <= _MAX_REJECTED_SPAN:
+            continue
+        for a, b in ((p.top_left, p.top_right), (p.bottom_left, p.bottom_right)):
+            if a.y == b.y:
+                edges.append(((False, min(a.x, b.x), max(a.x, b.x)), a.y, span, i))
+            elif a.x == b.x:
+                edges.append(((True, min(a.y, b.y), max(a.y, b.y)), a.x, span, i))
+
+    edges.sort()
+    rejected = set()
+    for left, right in zip(edges, edges[1:]):
+        key, y, span, i = left
+        other, end, size, j = right
+        if key != other or end - y > _MAX_BRIDGE or symbols[i].text == symbols[j].text:
+            continue
+        if max(span, size) < _SPAN_RATIO * min(span, size):
+            continue
+        vertical, start, stop = key
+        view = gray.T if vertical else gray
+        if not (0 <= start < stop < view.shape[1] and 0 <= y < end < view.shape[0]):
+            continue
+        block = view[y:end+1, start:stop+1].astype(np.int16)
+        # Bound every pixel change by one scanline standard deviation.
+        # Compare against the stronger edge, including all intervening rows.
+        reference = block[0 if span > size else -1]
+        if np.max(abs(block - reference)) < reference.std():
+            rejected.add(j if span > size else i)
+    return rejected
+
+
 def _zxing(gray) -> Reading:
     # Only scan the tested families. Enabling unrelated readers can cause
     # spurious short linear results on ordinary texture.
@@ -181,8 +263,9 @@ def _zxing(gray) -> Reading:
     symbols = zx.read_barcodes(gray, formats=formats, return_errors=True,
                                text_mode=zx.TextMode.Plain)
     found = []
-    for symbol in symbols:
-        if not symbol.valid:
+    conflicts = _conflicting_bands(gray, symbols)
+    for i, symbol in enumerate(symbols):
+        if not symbol.valid or i in conflicts:
             continue  # even a failed checksum can come with plausible text
         kind = str(symbol.format)
         if kind in ("EAN-13", "Code 128"):
