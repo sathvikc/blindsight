@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.14.1] — Unreleased
+
+### Fixed
+
+- Reject small square proposals without four near corners, continuing grid edges, and circular proposals with variable outer radius. Independent review found that 0.14.0 could mistake repeated glyphs and shared grid edges for marks; the fresh follow-up rejects all 48 negative scenes. Some previously recovered crossing marks now abstain. [Follow-up evidence](benchmark/control_marks/geometry_followup/README.md).
+
 ## [0.14.0] — Unreleased
 
 ### Added

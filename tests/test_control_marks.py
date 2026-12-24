@@ -14,7 +14,7 @@ from blindsight.extractor import resolve_modules
 from blindsight.modules import control_marks, load_registry
 
 
-def scene(tmp_path, kind="square", negative=False, big=False):
+def scene(tmp_path, kind="square", negative=False, big=False, crossing=False):
     img = np.full((460, 650, 3), 245, np.uint8)
     color = (40, 40, 40)
     for i in range(5):
@@ -22,7 +22,8 @@ def scene(tmp_path, kind="square", negative=False, big=False):
         if kind == "square":
             cv2.rectangle(img, (x,y), (x+s-1,y+s-1), color, 2, cv2.LINE_AA)
             if i % 2:
-                cv2.polylines(img,[np.int32([[x+8,y+18],[x+16,y+28],[x+s+12,y-6]])],False,color,4,cv2.LINE_AA)
+                end=[x+s+12,y-6] if crossing else [x+s-9,y+8]
+                cv2.polylines(img,[np.int32([[x+8,y+18],[x+16,y+28],end])],False,color,4 if crossing else 2,cv2.LINE_AA)
         else:
             cv2.circle(img,(x+s//2,y+s//2),s//2,color,2,cv2.LINE_AA)
             if i % 2:
@@ -95,3 +96,28 @@ def test_cli_mcp(tmp_path,capsys):
     assert json.loads(responses[0])==d.to_json()
     assert responses[1]==d.to_text()
     assert "opt-in outlined-mark geometry and interior ink" in responses[2]
+
+@pytest.mark.parametrize("big",[False,True])
+def test_crossing_marks_conservatively_missed(tmp_path,big):
+    # Original test fixture: two protruding strokes now abstain; the three
+    # blank outlines still survive. Never relabel the missed marks as empty.
+    d=extract(scene(tmp_path,big=big,crossing=True),modules=["control_marks"]).get("control_marks").data
+    assert d["status"]=="observed"
+    assert [m["state"] for m in d["controls"]]==["empty"]*3
+    height=1380 if big else 460
+    assert [round(m["box"][1]*height/78) for m in d["controls"]]==[0,2,4]
+
+
+@pytest.mark.parametrize("kind",["O","Q","D","0","grid"])
+def test_peer_glyph_and_shared_grid_regressions(tmp_path,kind):
+    img=np.full((480,620,3),245,np.uint8)
+    c=(20,20,20)
+    for i in range(5):
+        x=65;y=50+65*i;s=24
+        if kind=="grid":
+            for k in range(3):cv2.rectangle(img,(x+k*s,y),(x+(k+1)*s,y+s),c,1)
+        else:cv2.putText(img,kind,(x,y+s),0,.8,c,2,cv2.LINE_AA)
+        cv2.putText(img,"Row item "+str(i),(x+s+22,y+s-3),0,.55,c,1,cv2.LINE_AA)
+    p=tmp_path/"peer.png";assert cv2.imwrite(str(p),img)
+    d=extract(str(p),modules=["control_marks"]).get("control_marks").data
+    assert d["status"]=="none" and d["controls"]==[]

@@ -2,6 +2,8 @@
 
 Measure the location of small repeated outlined squares or circles and local interior ink. This is not a semantic checkbox or radio state reader; no text, user intention, consent, form validity or selection is inferred.
 
+**Historical measurements of 0.14.0.** An independent peer then found glyph and grid false positives; the [0.14.1 follow-up](geometry_followup/README.md) reports stricter geometry, fresh tests and the loss of three previous UI results. Reproduce this historical archive with its exact 0.14.0 implementation.
+
 ## Frozen results
 
 | Confirmation source | Candidate correct supported states | Generic small contour baseline correct | Candidate wrong states | Candidate extra boxes |
