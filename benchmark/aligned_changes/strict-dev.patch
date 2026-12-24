@@ -1,0 +1,290 @@
+diff --git a/blindsight/image_changes.py b/blindsight/image_changes.py
+new file mode 100644
+index 0000000..921a398
+--- /dev/null
++++ b/blindsight/image_changes.py
+@@ -0,0 +1,142 @@
++"""Measure salient appearance differences after conservative image location."""
++from __future__ import annotations
++
++import math
++import os
++from os import PathLike
++
++import numpy as np
++
++from .image_relation import _load_working_image, _locate_loaded, cv2
++
++# Independent of location's acceptance thresholds. Compare blur-filtered
++# RGB with a one-working-pixel positional tolerance in both directions.
++_BLUR_SIGMA = 1.2
++_LOCAL_RADIUS = 1
++_CORE_THRESHOLD = 19.0
++_GROW_THRESHOLD = 11.0
++_MIN_AREA_FRACTION = .0015
++_MIN_PIXELS = 64
++_MIN_CORE_FRACTION = .30
++_MAX_REGIONS = 32
++_MIN_CHECKED_FRACTION = .93
++
++
++def _working_matrix(location, qshape, rshape):
++    """Normalized image-edge affine to working pixel-center coordinates."""
++    h,w=qshape; rh,rw=rshape
++    n=np.asarray(location["query_to_reference"],np.float64)
++    a=np.diag([rw,rh])@n[:,:2]@np.diag([1/w,1/h])
++    return np.column_stack((a,n[:,2]*[rw,rh]-.5+a@[.5,.5]))
++
++
++def _near_difference(a,b):
++    """Best local color agreement, without inventing a displacement field."""
++    h,w=a.shape[:2]
++    radius=_LOCAL_RADIUS
++    padded=cv2.copyMakeBorder(b,radius,radius,radius,radius,cv2.BORDER_REPLICATE)
++    best=np.full((h,w),np.inf,dtype=np.float32)
++    for y in range(2*radius+1):
++        for x in range(2*radius+1):
++            error=np.abs(a-padded[y:y+h,x:x+w]).mean(axis=2)
++            np.minimum(best,error,out=best)
++    return best
++
++
++def _measure(q,r,location):
++    h,w=q.gray.shape;rh,rw=r.gray.shape
++    M=_working_matrix(location,(h,w),(rh,rw))
++    aligned=cv2.warpAffine(r.rgb,M,(w,h),flags=cv2.INTER_LINEAR|cv2.WARP_INVERSE_MAP)
++    valid=cv2.warpAffine(np.ones((rh,rw),np.uint8),M,(w,h),flags=cv2.INTER_NEAREST|cv2.WARP_INVERSE_MAP)
++    # Interpolation/blur/local-neighborhood pixels touching unchecked areas
++    # cannot support a difference claim.
++    margin=math.ceil(3*_BLUR_SIGMA)+_LOCAL_RADIUS+1
++    valid=cv2.erode(valid,np.ones((2*margin+1,2*margin+1),np.uint8),
++                    borderType=cv2.BORDER_CONSTANT,borderValue=0).astype(bool)
++    usable=float(valid.sum()/max(1,(w-2*margin)*(h-2*margin)))
++    if not valid.any() or usable<_MIN_CHECKED_FRACTION:
++        return None,"insufficient_checked_overlap"
++    a=cv2.GaussianBlur(q.rgb,(0,0),_BLUR_SIGMA).astype(np.float32)
++    b=cv2.GaussianBlur(aligned,(0,0),_BLUR_SIGMA).astype(np.float32)
++    error=np.maximum(_near_difference(a,b),_near_difference(b,a))
++    weak=(error>=_GROW_THRESHOLD)&valid
++    strong=(error>=_CORE_THRESHOLD)&valid
++    n,labels,stats,_=cv2.connectedComponentsWithStats(weak.astype(np.uint8),connectivity=8)
++    min_area=max(_MIN_PIXELS,math.ceil(_MIN_AREA_FRACTION*w*h))
++    nrm=np.asarray(location["query_to_reference"])
++    regions=[]
++    # Count core support by label in one pass rather than scanning the raster
++    # for each speckle. Only local surviving boxes require masked statistics.
++    counts=np.bincount(labels[strong],minlength=n)
++    for i in range(1,n):
++        x,y,ww,hh,area=map(int,stats[i])
++        if area<min_area or counts[i]<min_area*_MIN_CORE_FRACTION or counts[i]<area*_MIN_CORE_FRACTION:
++            continue
++        view=np.s_[y:y+hh,x:x+ww]
++        member=labels[view]==i
++        values=error[view][member]
++        bbox=[x/w,y/h,(x+ww)/w,(y+hh)/h]
++        quad=np.array([[bbox[0],bbox[1]],[bbox[2],bbox[1]],[bbox[2],bbox[3]],[bbox[0],bbox[3]]])
++        refquad=quad@nrm[:,:2].T+nrm[:,2]
++        # Evidence is a deterministic actual sampled working pixel, not an
++        # inferred object or a claim every pixel inside the box differs.
++        local=np.where(member,error[view],-1)
++        sy,sx=np.unravel_index(int(local.argmax()),local.shape)
++        atx,aty=x+int(sx),y+int(sy)
++        regions.append({"query_bbox":[round(v,8) for v in bbox],
++                        "reference_quad":np.round(refquad,8).tolist(),
++                        "sampled_pixels":area,"core_pixels":int(counts[i]),
++                        "mean_local_rgb_residual":round(float(values.mean()),5),
++                        "max_local_rgb_residual":round(float(values.max()),5),
++                        "witness":{"query":[round((atx+.5)/w,8),round((aty+.5)/h,8)],
++                                   "query_smoothed_rgb":[int(v) for v in a[aty,atx]],
++                                   "aligned_reference_smoothed_rgb":[int(v) for v in b[aty,atx]]}})
++    regions.sort(key=lambda v:(-v["sampled_pixels"],v["query_bbox"]))
++    return {"regions":regions[:_MAX_REGIONS],"region_count":len(regions),
++            "regions_truncated":len(regions)>_MAX_REGIONS,
++            "checked_query_fraction":round(float(valid.mean()),5),
++            "minimum_region_pixels":min_area,
++            "comparison_working_size":[w,h],
++            "method":"symmetric_local_smoothed_rgb_residual"},None
++
++
++def compare_images(query: str | PathLike[str], reference: str | PathLike[str]) -> dict:
++    """Report local appearance differences only after whole-query positioning.
++
++    Two existing local images, no EXIF transformation. No detected region is
++    not evidence that the pixels are unchanged; small or subtle differences,
++    unchecked borders, and location failures can hide differences.
++    """
++    if cv2 is None or not hasattr(cv2,"SIFT_create"):
++        raise RuntimeError("image comparison requires OpenCV with SIFT")
++    for name,path in (("query",query),("reference",reference)):
++        if not os.path.isfile(path):
++            raise ValueError(f"{name} must be an existing local image file")
++    q=_load_working_image(query);r=_load_working_image(reference)
++    location=_locate_loaded(q,r)
++    result={"status":"abstain","location":location}
++    if location["status"]!="mapped":
++        return {**result,"reason":"location_not_supported"}
++    measured,reason=_measure(q,r,location)
++    if measured is None:
++        return {**result,"reason":reason}
++    return {"status":"compared","location":location,**measured}
++
++
++def render_changes(result: dict) -> str:
++    lines=["=== ALIGNED IMAGE CHANGES ===",f"status: {result['status']}"]
++    if result["status"]!="compared":
++        lines.append("reason: "+result["reason"])
++        if result["location"]["status"]=="abstain":
++            lines.append("location: "+result["location"]["reason"])
++        lines.append("No supported comparison; absence of differences is not established.")
++    else:
++        lines.append(f"checked query: {result['checked_query_fraction']:.1%}")
++        lines.append(f"salient local regions: {result['region_count']}")
++        for i,region in enumerate(result["regions"],1):
++            lines.append(f"{i}. query {region['query_bbox']}; reference quad {region['reference_quad']}; "
++                         f"{region['sampled_pixels']} working pixels, local RGB residual {region['mean_local_rgb_residual']:.2f}")
++        if result["regions_truncated"]:
++            lines.append("Additional regions omitted by output cap.")
++        lines.append("Measured appearance differences, not their cause or proof of unchanged content.")
++    return "\n".join(lines)
+diff --git a/blindsight/image_relation.py b/blindsight/image_relation.py
+index 34bb1ab..a86bdee 100644
+--- a/blindsight/image_relation.py
++++ b/blindsight/image_relation.py
+@@ -193,6 +193,69 @@ def _normalize(matrix, qshape, rshape):
+     return np.column_stack((linear,trans))
+ 
+ 
++def _load_working_image(path):
++    """Pairwise operations need only working arrays and encoded dimensions."""
++    ctx = load_context(str(path), max_side=_MAX_SIDE)
++    ctx.pil.close()  # release the original before opening the other image
++    return ctx
++
++
++def _locate_loaded(q, r):
++    """The same location evidence, reusable without decoding either input again."""
++    if cv2 is None or not hasattr(cv2,"SIFT_create"):
++        raise RuntimeError("image location requires OpenCV with SIFT")
++    result={"status":"abstain","query_size":[q.width,q.height],
++            "reference_size":[r.width,r.height],
++            "query_working_size":[q.gray.shape[1],q.gray.shape[0]],
++            "reference_working_size":[r.gray.shape[1],r.gray.shape[0]],
++            "method":"sift_similarity_pixel_check","coordinate_frame":"encoded-image-normalized",
++            "exif_applied":False}
++    def abstain(reason):
++        return {**result,"reason":reason}
++    if min(*q.gray.shape,*r.gray.shape)<32:
++        return abstain("image_too_small")
++    qpts,qd=_features(q.gray);rpts,rd=_features(r.gray)
++    if qd is None or rd is None or min(len(qpts),len(rpts))<_MIN_FEATURES:
++        return abstain("insufficient_features")
++    matcher=cv2.BFMatcher(cv2.NORM_L2)
++    rows=matcher.knnMatch(qd,rd,k=4)
++    reverse={m.queryIdx:m.trainIdx for m in matcher.match(rd,qd)}
++    pairs=[row[0] for row in rows if len(row)>=2
++           and row[0].distance < _RATIO * row[1].distance
++           and reverse.get(row[0].trainIdx)==row[0].queryIdx]
++    fit,reason=_fit(pairs,qpts,rpts,q.gray.shape)
++    if fit is None:
++        return abstain(reason)
++    pixels,reason=_pixel_agreement(fit["matrix"],q.rgb,r.rgb)
++    if pixels is None:
++        return abstain(reason)
++    if _alternative(rows,fit,qpts,rpts,q.gray.shape,q.rgb,r.rgb):
++        return abstain("competing_placement")
++    norm=_normalize(fit["matrix"],q.gray.shape,r.gray.shape)
++    corners=np.array([[0,0],[1,0],[1,1],[0,1]],float)
++    mapped=corners@norm[:,:2].T+norm[:,2]
++    qxy=(fit["query"]+.5)/[q.gray.shape[1],q.gray.shape[0]]
++    rxy=(fit["reference"]+.5)/[r.gray.shape[1],r.gray.shape[0]]
++    # At most one actual observed correspondence per 4x4 query cell,
++    # with deterministic order rather than disclosing all feature descriptors.
++    witnesses={}
++    for a,b in zip(qxy,rxy):
++        cell=(min(3,int(a[1]*4)),min(3,int(a[0]*4)))
++        if cell not in witnesses:
++            witnesses[cell]={"query":[round(float(x),8) for x in a],
++                             "reference":[round(float(x),8) for x in b]}
++    return {**result,"status":"mapped",
++            "query_to_reference":np.round(norm,10).tolist(),
++            "reference_quad":np.round(mapped,8).tolist(),
++            "evidence":{"inlier_count":fit["count"],"distinct_matches":fit["matches"],
++                        "median_residual_reference_working_px":round(fit["median"],5),
++                        "max_residual_reference_working_px":round(fit["max"],5),
++                        "query_inlier_hull_fraction":round(fit["hull"],5),
++                        "query_occupied_grid_cells":fit["cells"],
++                        "pixels":{key:round(value,5) if isinstance(value,float) else value for key,value in pixels.items()},
++                        "observed_correspondences":[witnesses[k] for k in sorted(witnesses)]}}
++
++
+ def locate_image(query: str | PathLike[str], reference: str | PathLike[str]) -> dict:
+     """Locate a textured whole query within a reference using classical evidence.
+ 
+@@ -202,66 +265,7 @@ def locate_image(query: str | PathLike[str], reference: str | PathLike[str]) ->
+     """
+     if cv2 is None or not hasattr(cv2,"SIFT_create"):
+         raise RuntimeError("image location requires OpenCV with SIFT")
+-    q=load_context(str(query),max_side=_MAX_SIDE)
+-    try:
+-        r=load_context(str(reference),max_side=_MAX_SIDE)
+-    except Exception:
+-        q.pil.close()
+-        raise
+-    try:
+-        result={"status":"abstain","query_size":[q.width,q.height],
+-                "reference_size":[r.width,r.height],
+-                "query_working_size":[q.gray.shape[1],q.gray.shape[0]],
+-                "reference_working_size":[r.gray.shape[1],r.gray.shape[0]],
+-                "method":"sift_similarity_pixel_check","coordinate_frame":"encoded-image-normalized",
+-                "exif_applied":False}
+-        def abstain(reason):
+-            return {**result,"reason":reason}
+-        if min(*q.gray.shape,*r.gray.shape)<32:
+-            return abstain("image_too_small")
+-        qpts,qd=_features(q.gray);rpts,rd=_features(r.gray)
+-        if qd is None or rd is None or min(len(qpts),len(rpts))<_MIN_FEATURES:
+-            return abstain("insufficient_features")
+-        matcher=cv2.BFMatcher(cv2.NORM_L2)
+-        rows=matcher.knnMatch(qd,rd,k=4)
+-        reverse={m.queryIdx:m.trainIdx for m in matcher.match(rd,qd)}
+-        pairs=[row[0] for row in rows if len(row)>=2
+-               and row[0].distance < _RATIO * row[1].distance
+-               and reverse.get(row[0].trainIdx)==row[0].queryIdx]
+-        fit,reason=_fit(pairs,qpts,rpts,q.gray.shape)
+-        if fit is None:
+-            return abstain(reason)
+-        pixels,reason=_pixel_agreement(fit["matrix"],q.rgb,r.rgb)
+-        if pixels is None:
+-            return abstain(reason)
+-        if _alternative(rows,fit,qpts,rpts,q.gray.shape,q.rgb,r.rgb):
+-            return abstain("competing_placement")
+-        norm=_normalize(fit["matrix"],q.gray.shape,r.gray.shape)
+-        corners=np.array([[0,0],[1,0],[1,1],[0,1]],float)
+-        mapped=corners@norm[:,:2].T+norm[:,2]
+-        qxy=(fit["query"]+.5)/[q.gray.shape[1],q.gray.shape[0]]
+-        rxy=(fit["reference"]+.5)/[r.gray.shape[1],r.gray.shape[0]]
+-        # At most one actual observed correspondence per 4x4 query cell,
+-        # with deterministic order rather than disclosing all feature descriptors.
+-        witnesses={}
+-        for a,b in zip(qxy,rxy):
+-            cell=(min(3,int(a[1]*4)),min(3,int(a[0]*4)))
+-            if cell not in witnesses:
+-                witnesses[cell]={"query":[round(float(x),8) for x in a],
+-                                 "reference":[round(float(x),8) for x in b]}
+-        return {**result,"status":"mapped",
+-                "query_to_reference":np.round(norm,10).tolist(),
+-                "reference_quad":np.round(mapped,8).tolist(),
+-                "evidence":{"inlier_count":fit["count"],"distinct_matches":fit["matches"],
+-                            "median_residual_reference_working_px":round(fit["median"],5),
+-                            "max_residual_reference_working_px":round(fit["max"],5),
+-                            "query_inlier_hull_fraction":round(fit["hull"],5),
+-                            "query_occupied_grid_cells":fit["cells"],
+-                            "pixels":{key:round(value,5) if isinstance(value,float) else value for key,value in pixels.items()},
+-                            "observed_correspondences":[witnesses[k] for k in sorted(witnesses)]}}
+-    finally:
+-        q.pil.close()
+-        r.pil.close()
++    return _locate_loaded(_load_working_image(query), _load_working_image(reference))
+ 
+ 
+ def render_location(result: dict) -> str:
