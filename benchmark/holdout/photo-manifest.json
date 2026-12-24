@@ -1,0 +1,869 @@
+[
+  {
+    "file": "photo-00.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "016000125421"
+      ]
+    ],
+    "source_file": "product/016000125421/barcode.jpg",
+    "source_sha256": "3516b45ec73210ec90f21b453eeb92ac4ca1bf28d1cccc97b5ab92541b516c43",
+    "rgb_sha256": "ae6f49d6929edb5b1b740faa30e3a770aae2571d921b9edc6e65c8117bd0115f",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "5ec095d9bd4466f135846a3014533bbba5ee078cb8f6707ffd6c641056f01e1a"
+  },
+  {
+    "file": "photo-01.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "016000149458"
+      ]
+    ],
+    "source_file": "product/016000149458/barcode.jpg",
+    "source_sha256": "e0b44174cee395a6d234942edd5a624847607837400ab288334fa9f7b729ce91",
+    "rgb_sha256": "cc66cd04f54260a38f1693767be328291f9f1ae6352cac3f81087ad74d5cc898",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "d5191e00ae75c4b13d88dce1cb1938ac0780138fdab6cfa23b9ee928c8fdd43a"
+  },
+  {
+    "file": "photo-02.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "016571952679"
+      ]
+    ],
+    "source_file": "product/016571952679/barcode_and_ingredients.jpg",
+    "source_sha256": "85de071f5439fe8120f1f2b3b42d833852c394007163be0e17646c0340bca88d",
+    "rgb_sha256": "f7e6833a375933d7a012f97f7d1d9538ce88c95fbfe61e15822ef6933c919662",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "6babe147d5dae8fd2b315b3b7a8716e48d3b1e9cd0c4d8e58550e630f7f7bf6b"
+  },
+  {
+    "file": "photo-03.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "018627115656"
+      ]
+    ],
+    "source_file": "product/018627115656/barcode.jpg",
+    "source_sha256": "dddb8b7ed86d45485b76a4cd695c9150a989f482ded7092a431e270fcd7ae2f5",
+    "rgb_sha256": "f8dc40e48f15fb35c1d4cb0f5a76e3766a797eec7c821cef00375e8ece709f8e",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "3e4834850e254a7e059d4ad04d0dce2cb803f80819cf0a533045b51bcc5d3c4c"
+  },
+  {
+    "file": "photo-04.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "021130070114"
+      ]
+    ],
+    "source_file": "product/021130070114/nutrition_facts_ingredients_and_barcode.jpg",
+    "source_sha256": "4f17e2a29d71002463c02ad81e71b8915858c4d5a6dead418ed3991f4c398e3d",
+    "rgb_sha256": "079c6a46022b1e1a327a22ab603f3fc50704d9ff20b7a0bcbfb009415e76485e",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "bde5a05502dee36e1fd5086574d4204ff5af69827a0d1f130e318da25fc27118"
+  },
+  {
+    "file": "photo-05.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "021130109494"
+      ]
+    ],
+    "source_file": "product/021130109494/barcode.jpg",
+    "source_sha256": "9dc8c6a34a29a83de04eda8335cc5e785ccf4edb00952d4b60fd9d3a0e5b3367",
+    "rgb_sha256": "70ee16abce3af9bf5528f343b2da0e50667f43eb9c250f7aa0678afb7055efd2",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "9560dc272e9d70d2a65f8b23013721adfa5401555090ef0a679819e563c36106"
+  },
+  {
+    "file": "photo-06.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "021130110421"
+      ]
+    ],
+    "source_file": "product/021130110421/barcode_and_instructions.jpg",
+    "source_sha256": "1d1a008123f917c8f474355ca78650ea5f319e9086b5c01be74a0f2318c0b267",
+    "rgb_sha256": "4b323f42670b693f50f786112933bf3135f31277ec7ae9e6699e19e3e5560538",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "10ca9d83fc8c7f51e4c0c64cd9e5dd7b02a7bcc2ef15424492be7dfed2e71ba1"
+  },
+  {
+    "file": "photo-07.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "021130306985"
+      ]
+    ],
+    "source_file": "product/021130306985/barcode.jpg",
+    "source_sha256": "17dfc53ad72cfca88a1edc3223b100ed4f87d07d4b233da9fee59b5b7b1cc4e6",
+    "rgb_sha256": "34bde4a3d2d509845988c50851cd20ee35030e10bda0d4033c751f2a2841f0c1",
+    "width": 4080,
+    "height": 3072,
+    "extra_symbol_noticed": true,
+    "sha256": "30dbb1d7e6859f5ff8751ab9288d34758bf6d2feca7bfbc6428852eeba4b3218"
+  },
+  {
+    "file": "photo-08.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "021130322312"
+      ]
+    ],
+    "source_file": "product/021130322312/barcode.jpg",
+    "source_sha256": "0fb514e9506544129ab41cf0efc3f67830119cc8eecdaf8a546d0c30b3235866",
+    "rgb_sha256": "e77be5202423d95e4fd9751e0baf1a0e1196776f32120201ba63b569ccda3c9c",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "0b54a4e343c5dfbce01133750aeb32ff7e6ea9662b65c582b29597795e9c18ab"
+  },
+  {
+    "file": "photo-09.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "021130338405"
+      ]
+    ],
+    "source_file": "product/021130338405/barcode.jpg",
+    "source_sha256": "c50516cdc5902f3a09b38180e74d556f4228141c2a0d372e7d8c037d862607d1",
+    "rgb_sha256": "f855d09c9d787c1e7b9bd242ea4e647d14dc95dcb144c9818dc4fe9d0e5c4c27",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "1d996d83805dce5e882883a50615fde830c9635e7314aac3ecc75879cbeb2db3"
+  },
+  {
+    "file": "photo-10.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "021130465101"
+      ]
+    ],
+    "source_file": "product/021130465101/ingredients_nutrition_barcode.jpg",
+    "source_sha256": "42ba0d75805efc9b711d634e5390e14c67c02cdac9bd75bd521b05f4613ef912",
+    "rgb_sha256": "da20de2c76f2c4811b79e4927ad8e994ce161d0eaebe74a4eec63847f7623bc5",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "16041df0a88da081c8040274d8f3bc9a60cc55c1f83fe079c61a4b21ff5f37d1"
+  },
+  {
+    "file": "photo-11.png",
+    "group": "real_upce",
+    "expected": [
+      [
+        "UPC-E",
+        "02289106"
+      ]
+    ],
+    "source_file": "product/02289106/nutrition_facts_and_barcode.jpg",
+    "source_sha256": "cfe1e40eaf29ceb6c7ab0c10b92b5418f8d417bd9efe719376b26d40367a8923",
+    "rgb_sha256": "a5b895e780dc8bdae535653cb07c1fe4482660af37f0fe7f6ec5b588191f190f",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "49f9a7ca20e96ab83168d51d1ac1b2c07b9ca2beff9faa030b2be61d626fa8dc"
+  },
+  {
+    "file": "photo-12.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "028400070980"
+      ]
+    ],
+    "source_file": "product/028400070980/barcode.jpg",
+    "source_sha256": "ef294af0bf346aab19021d44d44174902dfb029d17b39f07b85ee116e808c8a0",
+    "rgb_sha256": "bc3ac5439d49b077ace75f665785351582fd083793326ecdd0b288c014f0acdb",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "ee31fbbe5549f712784274492cf1949131bd33f2994db0bd05aa9d1fc5605a0c"
+  },
+  {
+    "file": "photo-13.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "028400183833"
+      ]
+    ],
+    "source_file": "product/028400183833/barcode.jpg",
+    "source_sha256": "2074404da4d2840fd3cd8d764e9de361c1f8c1c39c61307ee12804ac26aa4b20",
+    "rgb_sha256": "fbf1da31b293629e684f1275ad88dca3248e1c52cdb8fb832752c00f48d376e6",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "6f6f48ec7c19ae3d73197d460f86bbec71991af5a3729cdc58657711ec0d7264"
+  },
+  {
+    "file": "photo-14.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "028400798372"
+      ]
+    ],
+    "source_file": "product/028400798372/barcode.jpg",
+    "source_sha256": "8f4b12ee066f7547cdffb4d6bc25c60250859693acdb709c17e4e0a247c7eb8a",
+    "rgb_sha256": "f40cb91483cb53faa6046a65bbffe07dd4c74663de23c709e5599faea6fc1961",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "09b378bf549761518f2ce82bc8e11515837b11100f65c8caa57840444afdbf70"
+  },
+  {
+    "file": "photo-15.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "030000579961"
+      ]
+    ],
+    "source_file": "product/030000579961/barcode.jpg",
+    "source_sha256": "e0f1492147a0d9b1ea105e8699a04fd10bc754c021c11459983efda839e9dc43",
+    "rgb_sha256": "0227c7ac841927fbc89ce9f97e3f75cff42dea84403615c176f97917fd2a3a8f",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "bab4231922dd47fc0aac774df63f05004835737c7b77dabfe1ecbe28e60749c8"
+  },
+  {
+    "file": "photo-16.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "031146262571"
+      ]
+    ],
+    "source_file": "product/031146262571/barcode.jpg",
+    "source_sha256": "0792718178cb61d946e2f313985b0fe003867ef818b5f0904b4f13719ab64439",
+    "rgb_sha256": "e86ea9f133372a74cf0a3fdf020192bc67fa0c9e793bb4756f9ab3c62d7859e9",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "85d80693bf416e224e3c5f65ea55f53c3a2ae6adc7cc69123d2bafcf9ec54139"
+  },
+  {
+    "file": "photo-17.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "034856822653"
+      ]
+    ],
+    "source_file": "product/034856822653/barcode.jpg",
+    "source_sha256": "e7576d52e194ebb5b66e5bac2da39a2a8a41a66316a347666f0fc39f4a1ecaf9",
+    "rgb_sha256": "288cf5e5d7af74ebb4a65a59005c329f02248a916e31553fd6c03f9529b5f2a0",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "4e91ac144782e538353f3f35e68b3248e992852beff737a8b8dc210445b4c07c"
+  },
+  {
+    "file": "photo-18.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "038000222559"
+      ]
+    ],
+    "source_file": "product/038000222559/barcode.jpg",
+    "source_sha256": "ed98305737a24cca06a8a2aa3037823805d0546e26e693b312dfcc38b071d0b5",
+    "rgb_sha256": "bd846d1cfb6be36fb463c3f549a87b6ea6c1aa6963b316b3fd5587b5534ef862",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "a5584343088ba801a23938e6295d860bc6d55b2b58251eef644689382f3f2d5e"
+  },
+  {
+    "file": "photo-19.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "038000492761"
+      ]
+    ],
+    "source_file": "product/038000492761/barcode.jpg",
+    "source_sha256": "91a3b824d1dc8f9bad2c0b34c091e7161dc5a698019c64bceea40c8553fa2201",
+    "rgb_sha256": "20f7102d380d6c6105ee7954e746ce3908a148510c7d4392dd68746184502f06",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "ce63b4a291568da93e5390a196a6cae2138afc90250b797b8463f22053d7e6a3"
+  },
+  {
+    "file": "photo-20.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "040000579816"
+      ]
+    ],
+    "source_file": "product/040000579816/barcode.jpg",
+    "source_sha256": "ba2ecb1e6b9c9d9f0fcdca043dc84b658f57e24d8db2d3dd5e38fd50dd2cee07",
+    "rgb_sha256": "bf2d525cd4ddcca7608fe4ba6383a5aca58c748545b7ec85fbea08ab44535dcf",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "719fcd0bb7f1183fa171bd33fd10f8dc50539d2f86b72ea7855c8f6a83a68210"
+  },
+  {
+    "file": "photo-21.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "041192102233"
+      ]
+    ],
+    "source_file": "product/041192102233/barcode.jpg",
+    "source_sha256": "95375eda3f3d64b9b735db8c91df3718a4c74627e68a3dc3dfaeebfb29dc04bc",
+    "rgb_sha256": "3b6c4dc39271112c143417f1271a322d93d36a093788593c25283710d0658abb",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "fd321d1cacc6929eee8793acfc9bd13e51bd15ef4120294a434200e66dc9dfc3"
+  },
+  {
+    "file": "photo-22.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "041449001104"
+      ]
+    ],
+    "source_file": "product/041449001104/barcode.jpg",
+    "source_sha256": "5da6eba62c03b9a95bbc0e6c40f5602bf4ab7942a8babe9da05fde112721872b",
+    "rgb_sha256": "c6ab02b58e18e2c79326fbe0486174147d510b3452ffd29ed1f5d8c1040fa307",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "6bdde29346d5abea3ad6c447085e2ba927890845cbcd8b7fdb949ece64fcc0eb"
+  },
+  {
+    "file": "photo-23.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "041501519455"
+      ]
+    ],
+    "source_file": "product/041501519455/barcode.jpg",
+    "source_sha256": "94857428619f2a9795d4e178690af39f9fd27f2092dd3bd9367c50ddcfee2838",
+    "rgb_sha256": "9074ad79c41e837e591729847e080bc9e9138094dba9df94a3337947f1e41d6d",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "7213cd1fa8a39b7a8aadbd5bd737d4224ef1eea380652cfbab825f98e563cc76"
+  },
+  {
+    "file": "photo-24.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "044000058395"
+      ]
+    ],
+    "source_file": "product/044000058395/barcode.jpg",
+    "source_sha256": "748ca43ddaef5822707ce29a1715bb5e99ced6f79b13372691f20aeeee38e06f",
+    "rgb_sha256": "9b5e8750f7fe65c0e4220d5f0ff0c4f802b9a1786556e28db1a5522a7ff8a049",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "dc7effb1499b3ed9933a6687366ad3cddc6ddae7b9cdd447341e021b3e6e1b80"
+  },
+  {
+    "file": "photo-25.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "044000060114"
+      ]
+    ],
+    "source_file": "product/044000060114/ingredients_and_barcode.jpg",
+    "source_sha256": "657366e3bf5d381c9e87a3026b6b882981f2d1a00c6416db33ea3815fa748a88",
+    "rgb_sha256": "a25e8b84eae13aa48fa831279b2f41be387036108a6ad40d4c449e0a8d27f5da",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "d52c5bb74cdf62f730d252877933c9270a69cba586bdbbee02897c1b5a5c73fa"
+  },
+  {
+    "file": "photo-26.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "046000811512"
+      ]
+    ],
+    "source_file": "product/046000811512/barcode.jpg",
+    "source_sha256": "4e7957ca8bffcc72db7531c20a224cbcb428a4d2456af39e35e2056f4c2095db",
+    "rgb_sha256": "0a95ceefd30eafd14562dd18342500446b6f65fff7eb2287c968a0f217942e25",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "17e3f552b7b86693dd8470949a437d4b0de180fc1e8f0defc05d1b62301fb8a2"
+  },
+  {
+    "file": "photo-27.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "048564002030"
+      ]
+    ],
+    "source_file": "product/048564002030/barcode.jpg",
+    "source_sha256": "f7a5a9d39c244354b6b21df4ddf6d23020a051120a6bbaef45c211d4794131f4",
+    "rgb_sha256": "d91b91d38f43692bc18ad4ea56b4f4faf1388d499a35c1f752ff7e01373ce4ed",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "9ccd4e3a37bd930909a8c19096d2bfa924d611d079096c31ff21e70e16700fe7"
+  },
+  {
+    "file": "photo-28.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "049000061017"
+      ]
+    ],
+    "source_file": "product/049000061017/close_up_barcode_and_nutrition_facts.jpg",
+    "source_sha256": "387767211f5111951fa32ac3b7a9bf98383139075e7f5c9a64dbfb929740f767",
+    "rgb_sha256": "ef2653251b145a3b955597a82994aea86554a765691735855953f04fb5f796fc",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "f0ec6cc39cab1aa19bd737825f7a16543b2460c37a6a3568d0c501b057cf7c80"
+  },
+  {
+    "file": "photo-31.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "050000322909"
+      ]
+    ],
+    "source_file": "product/050000322909/barcode_and_ingredients.jpg",
+    "source_sha256": "983ce99f71e060b567262737103c747d0145c9990ca50649a9b2e01a9a3525de",
+    "rgb_sha256": "870753289060030408150765bc966e0b4d3b6a55e7e5f2a2aeb29986108778a4",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "e6ab7b20a2e9a6abcfb584dbd2e7c3f345e57d2e9e055f3a4af7e065fb720702"
+  },
+  {
+    "file": "photo-32.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "070847012474"
+      ]
+    ],
+    "source_file": "product/070847012474/barcode.jpg",
+    "source_sha256": "43ef9d500efeeed8519aebe366cf9ebb16d42df7a64a516cb3263f1d65f5183a",
+    "rgb_sha256": "91dee266a01726c826024bb874f7fa305e3815f48e40edb36659707cbee7e210",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "8967073ca528d045fc8ba78a79e6cc07a92e824bb7005216789aba8574d4a7d4"
+  },
+  {
+    "file": "photo-33.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "072554001543"
+      ]
+    ],
+    "source_file": "product/072554001543/barcode.jpg",
+    "source_sha256": "ff446eb3d50aa392dae499035f3d30e6af49ce0031b2e6ca61a40792187a9955",
+    "rgb_sha256": "9fa93fab1214a2a44daa121a3047fc78b45ce6dcfaaf06b731ae9b08474b6494",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "11eae17ba8bccb3b42d4e57a83d4f60616ea13e6d5dcf1dd98b261d039c04006"
+  },
+  {
+    "file": "photo-34.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "072554276569"
+      ]
+    ],
+    "source_file": "product/072554276569/barcode.jpg",
+    "source_sha256": "8d3f58813f7a4dc4f068979b98ad6de59700d06c3d0a66840904363815ee4882",
+    "rgb_sha256": "b83659789546774c331f650d054e0c2bcd5af81d9d31272cc9fee418361bb273",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "b1e067778e0de21148ab8e3c0105a5c2acef5d6c965833fbf1e1aae579d68f89"
+  },
+  {
+    "file": "photo-35.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "073141152426"
+      ]
+    ],
+    "source_file": "product/073141152426/barcode.jpg",
+    "source_sha256": "4f7dcf1d132892b7104cfaca56e4cafdf491b41ba0a5a86cc36cbb2213b188f3",
+    "rgb_sha256": "f7c08c14c0b49a47144be8cf0f8a3adbf3f891b5e762eb538935ddcc21b700ce",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "c59dfd659be52e0f5a467984ff1411ff61aff76eafc07cac5c1b5429ceffe098"
+  },
+  {
+    "file": "photo-36.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "073202892018"
+      ]
+    ],
+    "source_file": "product/073202892018/barcode_and_nutrition.jpg",
+    "source_sha256": "a38c819b8843cb3584ddd9a5d3296d8820328ee7e386cf8ac516aa985a982a5d",
+    "rgb_sha256": "2c635f6613eca78e0a03fb5d6ab4fa5234fe97aafa52c0406e9cbe604261cc17",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "5292c5dae95f35e924781b6d6cd96b34b7b51016ccb04e89ba5231474066346a"
+  },
+  {
+    "file": "photo-37.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "075278905630"
+      ]
+    ],
+    "source_file": "product/075278905630/barcode.jpg",
+    "source_sha256": "6fb78138d62e3203f9098bcfbe72613fef53fb80df7d9af0a07f7df36648883d",
+    "rgb_sha256": "2c68e2ed8ae9664edea68e38d7ae5fd6bf42239e4c19eb51f5fa014e2afe35e4",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "d7b746869f17496376a4a1d8edcba5f0e1a3e68d96678cb9e2053ae264f11827"
+  },
+  {
+    "file": "photo-38.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "076410906102"
+      ]
+    ],
+    "source_file": "product/076410906102/barcode.jpg",
+    "source_sha256": "8f4e1b4c0d672dd4e1a5fdf6a3ff12148e4f40ad50344265d52917345757d92a",
+    "rgb_sha256": "50411fb02ef7f659241b326c4e5593f28caf231c7329984b8ec83809e1383363",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "add27b55bdbde20790cfd7c070464fcc08531b65b7718a926ab004d995e97f41"
+  },
+  {
+    "file": "photo-39.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "079893116563"
+      ]
+    ],
+    "source_file": "product/079893116563/barcode.jpg",
+    "source_sha256": "154abb924e631090fd0e2b9a9bffde04e3f460a5f65400a7c12b048115372a83",
+    "rgb_sha256": "ad181d13283f31a8846835067a9171f68d8a5db9c75b05fea9a3345994e0594c",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "0bc83c0171cce2ce2808f107bd00ed774ade960a9a91337af810a8a2910ae2c8"
+  },
+  {
+    "file": "photo-40.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "079893124858"
+      ]
+    ],
+    "source_file": "product/079893124858/barcode.jpg",
+    "source_sha256": "223499fc0bd8efd524e597ac738c263adc1aedd13f83efe958fce1169e0432a4",
+    "rgb_sha256": "c87b8ed743554d68a431321d88c180b995742715304cdb60ffcdaed0594955d6",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "01545e28195fe6d2dea786c2117caacaabeebd21bf14d847f680a4ec63f2e966"
+  },
+  {
+    "file": "photo-41.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "079893162492"
+      ]
+    ],
+    "source_file": "product/079893162492/barcode.jpg",
+    "source_sha256": "ff3bf9f80bc84e6bace1eead2b2adfb360a0ff3ce58a564501a1ab996fe098af",
+    "rgb_sha256": "8c17fcba5c072ac38f79c8b2bd59ad52b43f1d5f0fbd85f2a0d720f302fc725e",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "f8cba7a4f5db680f3c08921922ad74b52fc227269d648198cd558ff610af2b4e"
+  },
+  {
+    "file": "photo-42.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "084114901903"
+      ]
+    ],
+    "source_file": "product/084114901903/barcode.jpg",
+    "source_sha256": "5ec2c1d9a963aeea79bbd3b32a949890a397f7faf27f319a2c13b8906b021794",
+    "rgb_sha256": "89a95b661207b72cce7efa8579803fdb075ed058d545889688e203e6f15cc2ed",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "d310dc11eba091b045b5ab4789f0f8ab51ea998f24ffb32219b16a917a15a278"
+  },
+  {
+    "file": "photo-43.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "192699000864"
+      ]
+    ],
+    "source_file": "product/192699000864/barcode.jpg",
+    "source_sha256": "2caf4663825d1585a08ae3b578d065337ca2b87bb4d884984744a81bd10bb335",
+    "rgb_sha256": "e2e62dd8fd780538f612d7614e2f7ef0a9aa23945a2f28896fc656bf7f6da2a4",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "9c62ce46a488565e1d84e33c2aa39416805326acc7270c7f08bb4c6830950ce4"
+  },
+  {
+    "file": "photo-44.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "602652270291"
+      ]
+    ],
+    "source_file": "product/602652270291/barcode.jpg",
+    "source_sha256": "448c317368a51c33d546a85cbf27076d0be94d10688618ceb35c84001aede1a4",
+    "rgb_sha256": "42c3418cf978a29a8642dcf85fd875d9664d5b73726c975e448dea372f74bb77",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "fb6c2536e5d69487494c6889ffda8f00eb573633ff200f1d60118682feb4cf38"
+  },
+  {
+    "file": "photo-45.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "602652276958"
+      ]
+    ],
+    "source_file": "product/602652276958/barcode.jpg",
+    "source_sha256": "96a81fa225239716a1010211710da728cc6a9824c635572d3d0804b7dc1f54c8",
+    "rgb_sha256": "90318f951f216c597f7035c588ff60bd3f8f0134c4135b72052a6ce055df1374",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "ace862f66565f9c6e0b574a8f14ff03bdc1fcc1a428adac7689a339dcbfc67c7"
+  },
+  {
+    "file": "photo-46.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "742365264757"
+      ]
+    ],
+    "source_file": "product/742365264757/barcode_closeup.jpg",
+    "source_sha256": "20a34db907f0533e913388666e30fe7a9dafd2ba773b2e767fde1dbc602e6d5a",
+    "rgb_sha256": "70d182cbcb5a973a5ce9c61a628a6a79dda99494bc7ada5483200fc64ef7ab1d",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "f5d82d9d4386c85d2a3244553a86174118363cc97d7236c43f484b7708659550"
+  },
+  {
+    "file": "photo-47.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "747479000604"
+      ]
+    ],
+    "source_file": "product/747479000604/ingredients_and_barcode.jpg",
+    "source_sha256": "656389ef5ca1f89aba5cd30e0f013e2ef5d03f6cd3927df1570b1532bf09b1eb",
+    "rgb_sha256": "0df59af31166328512e9b47ead648b4a74d650d9168c59a5253b7cae66fd0411",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "a9062839b6b65db93db45f6f1832e080ade92d842b3a12af1147ec69575aae90"
+  },
+  {
+    "file": "photo-49.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "760295004212"
+      ]
+    ],
+    "source_file": "product/760295004212/ingredients_and_barcode.jpg",
+    "source_sha256": "d63ecd439236afdd85de1ac3bd3f052b2fc1eb5a3bcd9260371d7855992693f5",
+    "rgb_sha256": "bedc85e8db3c125f0b539e5d96fb4d0a685efd2e5484f9d5c749b07182293e7f",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "2444e770805167c91853146ad2feeb45fe83b09b89ce4ba9b257384a0c506d41"
+  },
+  {
+    "file": "photo-50.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "810220830543"
+      ]
+    ],
+    "source_file": "product/810220830543/ingredients_and_barcode.jpg",
+    "source_sha256": "7119362ff256d85b34f709386edffff470b6a331e81be4932dd3ee607f1e01db",
+    "rgb_sha256": "9249f300dc827701e0f16e8fcc27a7a6e7bbcfe24036d41862491a7b0fca095e",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "e36b8fbb47a2b77b9544b47d3c4f9f23ba79530caec5122296432ec864b1fe8c"
+  },
+  {
+    "file": "photo-51.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "817946020807"
+      ]
+    ],
+    "source_file": "product/817946020807/barcode.jpg",
+    "source_sha256": "9613f8742c61330f13f424c9f223d3b65407c093fe5c7072d38293e753e9e7e5",
+    "rgb_sha256": "81fab9efff858f2cc6c65488ca3c9ac553f1427ce5a09287f1fabb88a10a7cf8",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "9090af1a542ee747b1911e9e93ebda8edfb53bd2a00ca495b1751cc014c310e1"
+  },
+  {
+    "file": "photo-52.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "850023192059"
+      ]
+    ],
+    "source_file": "product/850023192059/barcode.jpg",
+    "source_sha256": "193d8ec3a541363bd595ffcb4e054180a38d3bd5329e76e6be45f5b40aaa99c0",
+    "rgb_sha256": "fc8bd8c486e5d7ae153f51fe43b8c4fc07bf15061d7b74d6fbb18c8a0b3eda02",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": false,
+    "sha256": "17412493215efd67948ccdbea7d976cd075a87bc6e49556c42999ffb6a23ed3b"
+  },
+  {
+    "file": "photo-53.png",
+    "group": "real_upca",
+    "expected": [
+      [
+        "UPC-A",
+        "884912006813"
+      ]
+    ],
+    "source_file": "product/884912006813/barcode.jpg",
+    "source_sha256": "e8310c9c475e8dce041102277e1f0045199fb7741a538bc1b9157cca2632f2ed",
+    "rgb_sha256": "fe4b2e2e4a3128201325d87359d3a6978f9082ef324d7b22e86fd7a78b3b8798",
+    "width": 3072,
+    "height": 4080,
+    "extra_symbol_noticed": true,
+    "sha256": "4d4169dd46d6f786a387276bc4e78fab02c0456d60322a103032e311f8852942"
+  }
+]

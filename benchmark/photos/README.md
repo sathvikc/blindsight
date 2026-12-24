@@ -66,6 +66,8 @@ OpenCV's linear recovery comes with a higher observed latency. ZXing had both hi
 
 **Next experiment:** preserve this now-observed dataset as diagnostic evidence; before changing rejection thresholds or geometry rules, obtain another pinned product-photo holdout and freeze a fresh synthetic set with independent EAN parity/check-digit labels. Explore the confirmed false-positive cases first, including robust independent scanline evidence and geometry-near duplicate disagreement, rather than tuning solely to these two examples. Do not infer missing values, remove an honest wrong-answer row from a score, or add an implicit automatically selected decoder without comparative evidence. No runtime change is included here.
 
+The [new precommitted confirmation set](../holdout/README.md) adds a distinct CC0 UPC-focused photo source and independently generated EAN/UPC stress fixtures. No decoder results were run during its preparation.
+
 ## Reproduce
 
 Only benchmark tools are required. No vendor SDK or API key. Install the matching system library for the optional independent ZBar check (e.g. Debian `libzbar0`). No third-party photos are bundled. Use an isolated directory and the pinned sparse checkout rather than retrieving unrelated datasets.
