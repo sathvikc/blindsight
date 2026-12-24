@@ -82,6 +82,8 @@ Changelog entries are for a user deciding whether to upgrade. Use Added, Changed
 
 Use Conventional Commits with one logical change and tests/docs together. `main` is curated; use the authorized development branch, never force-push, merge, create a PR, tag, publish or deploy without explicit authorization. The maintainer authorizes meaningful 0.x increments on the evolution branch; docs-only work does not require an increment. Keep `pyproject.toml` and `blindsight/__init__.py` versions synchronized. Keep private planning files, generated output and secrets out of commits.
 
+The README is also the wheel metadata long description. Keep links to repository files absolute and pinned to a commit containing the corresponding documentation and evidence; use raw GitHub URLs for images. When linked docs or evidence change, refresh the pins after committing the target content and verify the packaged long description has no unresolved relative file links or images. This check does not authorize a release.
+
 ## Graphify
 
 If available and `graphify-out/graph.json` is present, use `graphify query`, `graphify path` or `graphify explain` for code questions. Use its wiki index for broad navigation when present; read `GRAPH_REPORT.md` when scoped queries are insufficient. Run `graphify update .` after code changes if installed. For `/graphify`, follow [the project skill](.claude/skills/graphify/SKILL.md) before other graph work. Never fabricate graph updates when the tool is missing.
