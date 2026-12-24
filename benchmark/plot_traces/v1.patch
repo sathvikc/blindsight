@@ -1,0 +1,275 @@
+diff --git a/blindsight/modules/__init__.py b/blindsight/modules/__init__.py
+index b0921d4..8139e9e 100644
+--- a/blindsight/modules/__init__.py
++++ b/blindsight/modules/__init__.py
+@@ -6,17 +6,17 @@ Modules are intentionally independent: one failing never aborts the others.
+ """
+ 
+ from . import (codes, colors, containment, diagram, exif, faces, ocr, regions, shapes, stats,
+-               scoped_diagram, structure, tables)
++               scoped_diagram, structure, tables, plot_trace)
+ 
+ # Output order is deliberate: cheap factual signals first (stats, text),
+ # then visual/structural signals, then metadata. Tables sit right after OCR
+ # because they are the same kind of signal — verbatim text, with its
+ # row/column associations preserved.
+ REGISTRY = [stats, ocr, tables, colors, regions, structure, shapes, faces,
+-            codes, exif, diagram, containment, scoped_diagram]
++            codes, exif, diagram, containment, scoped_diagram, plot_trace]
+ 
+ # Explicit selection only. Keep the cost and contents of default requests stable.
+-OPT_IN = (diagram, containment, scoped_diagram)
++OPT_IN = (diagram, containment, scoped_diagram, plot_trace)
+ 
+ __all__ = ["REGISTRY", "load_registry"]
+ 
+diff --git a/blindsight/modules/plot_trace.py b/blindsight/modules/plot_trace.py
+new file mode 100644
+index 0000000..34c3771
+--- /dev/null
++++ b/blindsight/modules/plot_trace.py
+@@ -0,0 +1,244 @@
++"""Observe thin chromatic strokes inside a measured left/bottom corner.
++
++This is image geometry, not chart classification or digitization. Samples are
++chosen only from observed ink in a single working-raster column. No connecting
++line, numeric scale, original data, axes labels or semantic series inferred.
++"""
++from __future__ import annotations
++
++import numpy as np
++
++from ..context import ImageContext, ModuleUnavailable
++
++try:
++    import cv2
++except ImportError:  # pragma: no cover - environment without OpenCV
++    cv2 = None
++
++NAME = "plot_trace"
++TITLE = "Plot-shaped trace"
++
++# Minimum span keeps text and small boxes out. Two neutral intensity planes
++# accommodate antialiasing and gray rules while rejecting colored strokes.
++_MIN_WIDTH_FRACTION = .40
++_MIN_HEIGHT_FRACTION = .25
++_MIN_WIDTH = 90
++_MIN_HEIGHT = 50
++_AXIS_LEVELS = (160, 208)
++_AXIS_MAX_CHROMA = 45
++_MAX_STRIPS = 96  # bound candidate pairing
++_MIN_CHROMA = 26
++_MIN_SATURATION = 45
++_HUE_RADIUS = 12  # OpenCV uses a 180-bin circular hue scale
++_MAX_HUES = 6
++_MIN_UNIQUE_COLUMNS = .75
++_MAX_AMBIGUOUS_COLUMNS = .16
++_COMPETING_COLUMNS = .35
++_MAX_INK_DENSITY = .10
++_SAMPLES = 19
++
++Box = tuple[int, int, int, int]
++
++
++def _strip_boxes(mask: np.ndarray, horizontal: bool, length: int,
++                 max_thickness: int) -> list[Box] | None:
++    """Directional opening, intersected back with actual neutral ink."""
++    # Odd kernel prevents an anchor shift in the opening.
++    length = length | 1
++    kernel = np.ones((1, length) if horizontal else (length, 1), np.uint8)
++    opened = cv2.morphologyEx(mask, cv2.MORPH_OPEN, kernel) & mask
++    _, _, stats, _ = cv2.connectedComponentsWithStats(opened, connectivity=8)
++    boxes = []
++    for x, y, w, h, area in stats[1:]:
++        span, thickness = (w, h) if horizontal else (h, w)
++        if span >= length and thickness <= max_thickness and area >= .90*w*h:
++            boxes.append(tuple(map(int, (x, y, x+w, y+h))))
++            if len(boxes) > _MAX_STRIPS:
++                return None
++    return boxes
++
++
++def _near(a: Box, b: Box, tolerance: int) -> bool:
++    return max(abs(x-y) for x,y in zip(a,b)) <= tolerance
++
++
++def _measure_corner(ctx: ImageContext) -> tuple[dict | None, str]:
++    h, w = ctx.gray.shape
++    min_width = max(_MIN_WIDTH, round(w*_MIN_WIDTH_FRACTION))
++    min_height = max(_MIN_HEIGHT, round(h*_MIN_HEIGHT_FRACTION))
++    if w < min_width+2 or h < min_height+2:
++        return None, "image_too_small"
++    chroma = np.ptp(ctx.rgb, axis=2)
++    max_thickness = min(12, max(3, round(min(h,w)*.015)))
++    # Tick marks can extend a few pixels beyond the visible axes. This is
++    # endpoint alignment tolerance, never used to fabricate trace samples.
++    tol = min(12, max(3, round(min(h,w)*.008)))
++    candidates = []
++    for level in _AXIS_LEVELS:
++        mask = ((ctx.gray <= level) & (chroma <= _AXIS_MAX_CHROMA)).astype(np.uint8)
++        hs = _strip_boxes(mask, True, min_width, max_thickness)
++        vs = _strip_boxes(mask, False, min_height, max_thickness)
++        if hs is None or vs is None:
++            return None, "axis_budget_exceeded"
++        for bottom in hs:
++            for left in vs:
++                lx = (left[0]+left[2]-1)//2
++                by = (bottom[1]+bottom[3]-1)//2
++                if abs(bottom[0]-lx)>tol or abs(left[3]-1-by)>tol:
++                    continue
++                # Require an actual shared ink corner, not merely projected
++                # proximity. Slight tick overshoots are still admissible.
++                x0,y0=max(bottom[0],left[0]),max(bottom[1],left[1])
++                x1,y1=min(bottom[2],left[2]),min(bottom[3],left[3])
++                if x0>=x1 or y0>=y1 or not np.any(mask[y0:y1,x0:x1]):
++                    continue
++                box=(lx,left[1],bottom[2]-1,by)
++                if box[2]-box[0]<min_width or box[3]-box[1]<min_height:
++                    continue
++                # A cropped image edge or page outline is not an axis witness.
++                if box[0]<2 or box[1]<2 or box[2]>=w-2 or box[3]>=h-2:
++                    continue
++                # Adjacent full-height divider strips are evidence of a possible
++                # narrow gutter between panels. Do not combine those into one
++                # longer stroke, even if their bottom marks happen to touch.
++                interior_x = sorted((v[0]+v[2]-1)//2 for v in vs
++                    if lx+tol < (v[0]+v[2]-1)//2 < box[2]-tol
++                    and abs(v[1]-box[1])<=tol and abs(v[3]-1-by)<=tol)
++                if any(2*tol < q-p < .10*(box[2]-lx)
++                       for p,q in zip(interior_x,interior_x[1:])):
++                    return None,"possible_panel_gutter"
++                if any(_near(box,c["box"],tol) for c in candidates):
++                    continue
++                candidates.append(dict(box=box,bottom=bottom,left=left))
++                if len(candidates)>1:
++                    return None, "multiple_corners"
++    if not candidates:
++        return None, "no_left_bottom_corner"
++    return candidates[0], "measured"
++
++
++def _columns(mask: np.ndarray, max_thickness: int):
++    """Return each column's actual first/last ink and unique-run state."""
++    present = np.any(mask, axis=0)
++    lo = np.argmax(mask, axis=0)
++    hi = mask.shape[0]-1-np.argmax(mask[::-1],axis=0)
++    counts = mask.sum(axis=0)
++    # Equal span and count proves a single uninterrupted vertical run.
++    unique = present & (hi-lo+1==counts) & (counts<=max_thickness)
++    ambiguous = present & ~unique
++    return lo, hi, unique, ambiguous
++
++
++def _trace_candidates(rgb: np.ndarray):
++    hsv = cv2.cvtColor(rgb,cv2.COLOR_RGB2HSV)
++    hue,saturation,value = (hsv[...,i] for i in range(3))
++    chroma=np.ptp(rgb,axis=2)
++    eligible=(chroma>=_MIN_CHROMA)&(saturation>=_MIN_SATURATION)&(value>=45)
++    if not eligible.any():
++        return None, "no_chromatic_ink"
++    height,width=eligible.shape
++    # A line may thicken at steep slopes or markers. Do not reduce a tall
++    # uninterrupted vertical stroke to an invented data point.
++    max_thickness=max(3, round(height*.08))
++    pending=eligible.copy()
++    plausible=[]
++    competitors=[]
++    for _ in range(_MAX_HUES):
++        if int(pending.sum()) < width*_COMPETING_COLUMNS:
++            break
++        hist=np.bincount(hue[pending],minlength=180)
++        # Radius groups neighboring antialiased hue bins; deterministic ties.
++        score=sum(np.roll(hist,offset) for offset in range(-_HUE_RADIUS,_HUE_RADIUS+1))
++        # Select the most frequent actual hue among tied windows.
++        best=np.flatnonzero(score==score.max())
++        center=int(best[np.argmax(hist[best])])
++        distance=np.abs(hue.astype(np.int16)-center)
++        selected=pending & ((distance<=_HUE_RADIUS)|(distance>=180-_HUE_RADIUS))
++        pending &= ~selected
++        lo,hi,unique,ambiguous=_columns(selected,max_thickness)
++        fraction=float(unique.mean())
++        density=float(selected.mean())
++        # A grid or fill has many separated or thick runs. It cannot win just
++        # because it has more colored pixels than a thin data stroke.
++        if fraction>=_COMPETING_COLUMNS and density<=_MAX_INK_DENSITY:
++            competitors.append(center)
++        if (fraction>=_MIN_UNIQUE_COLUMNS and float(ambiguous.mean())<=_MAX_AMBIGUOUS_COLUMNS
++                and density<=_MAX_INK_DENSITY):
++            # Representative measured RGB, not a guessed color name.
++            colors=rgb[selected]
++            med=np.median(colors,axis=0)
++            # Pick an actual observed pixel nearest the median.
++            color=colors[np.argmin(np.sum(np.abs(colors.astype(np.int16)-med),axis=1))]
++            plausible.append((center,lo,hi,unique,ambiguous,color))
++    if pending.any() and np.count_nonzero(pending)>=width*_COMPETING_COLUMNS:
++        # More hue groups than the budget allowed. Do not silently ignore a
++        # potentially competing wide trace.
++        return None,"hue_budget_exceeded"
++    if len(plausible)!=1 or len(competitors)>1:
++        return None,"ambiguous_or_insufficient_trace"
++    return plausible[0],"measured"
++
++
++def run(ctx: ImageContext) -> dict:
++    if cv2 is None:
++        raise ModuleUnavailable("opencv-python is not installed")
++    h,w=ctx.gray.shape
++    data={"scope":"observed chromatic stroke samples inside a measured left/bottom corner; not chart classification or numeric values",
++          "working_size":[w,h],"corner":None,"trace":None,"reason":None}
++    corner,reason=_measure_corner(ctx)
++    if corner is None:
++        data["reason"]=reason
++        return data
++    l,t,r,b=corner["box"]
++    # Exclude side strokes, including variable thickness. The right/top
++    # endpoints are extents of the two witnessed axes, not invented borders.
++    x0=corner["left"][2]
++    y0=t
++    x1=r+1
++    y1=corner["bottom"][1]
++    def box_norm(box):
++        a,c,d,e=box
++        return [a/w,c/h,d/w,e/h]
++    data["corner"]={"box":box_norm((l,t,r+1,b+1)),
++                    "left_strip":box_norm(corner["left"]),"bottom_strip":box_norm(corner["bottom"])}
++    if x1-x0<20 or y1-y0<20:
++        data["reason"]="interior_too_small"
++        return data
++    candidate,reason=_trace_candidates(ctx.rgb[y0:y1,x0:x1])
++    if candidate is None:
++        data["reason"]=reason
++        return data
++    _,lo,hi,unique,ambiguous,color=candidate
++    points=[]
++    width=x1-x0
++    for i in range(1,_SAMPLES+1):
++        col=round((width-1)*i/(_SAMPLES+1))
++        sample={"x":(x0+col+.5)/w,"y":None,"run":None,"state":"missing"}
++        if unique[col]:
++            y=int((lo[col]+hi[col])//2)
++            sample.update(y=(y0+y+.5)/h,run=[(y0+int(lo[col]))/h,(y0+int(hi[col])+1)/h],state="observed")
++        elif ambiguous[col]:
++            sample["state"]="ambiguous"
++        points.append(sample)
++    data["trace"]={"rgb":[int(c) for c in color],
++                   "unique_columns":int(unique.sum()),"ambiguous_columns":int(ambiguous.sum()),
++                   "total_columns":width,"samples":points}
++    return data
++
++
++def render(data: dict) -> list[str]:
++    if data["trace"] is None:
++        return [f"no trace reported ({data['reason']})"]
++    trace=data["trace"]
++    color="#"+''.join(f"{c:02x}" for c in trace["rgb"])
++    box=data["corner"]["box"]
++    bounds=", ".join(f"{100*v:.1f}%" for v in box)
++    lines=[f"measured corner extent: {bounds} [left, top, right, bottom]",
++           f"observed {color} ink: {trace['unique_columns']}/{trace['total_columns']} columns have one thin run"]
++    lines.append("samples (image x%, y%; missing/ambiguous not filled):")
++    for sample in trace["samples"]:
++        x=f"{100*sample['x']:.2f}%"
++        val=f"{100*sample['y']:.2f}%" if sample["state"]=="observed" else sample["state"]
++        lines.append(f"{x}: {val}")
++    lines.append("image positions only, not data values or a verified series")
++    return lines
