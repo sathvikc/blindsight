@@ -1,0 +1,143 @@
+[
+  {
+    "id": "1040",
+    "size": [
+      1105,
+      1430
+    ],
+    "mode": "RGB",
+    "sha256": "88d91415416fdfba798450aef7d89a1eb605e583d7832f1875c5417d25a4259a",
+    "source": {
+      "url": "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf",
+      "pdf_sha256": "3d31c226df0d189ced80e039d01cf0f8820c1019681a0f0ca6264de277b7e982",
+      "page": 1,
+      "dpi": 130,
+      "credit": "United States Internal Revenue Service, blank 2025 federal tax form"
+    },
+    "printed": [
+      "1040",
+      "2025"
+    ]
+  },
+  {
+    "id": "1040sa",
+    "size": [
+      1105,
+      1430
+    ],
+    "mode": "RGB",
+    "sha256": "3ac4dbf1fd95470353a3e3eaa39edeaf53055d9c7c5fdba156cbc28f8a061cc3",
+    "source": {
+      "url": "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf",
+      "pdf_sha256": "c14acf3478f4c33f27ac6e8ecd9f94b6fb25b16745b341728bd27847d2ef56bb",
+      "page": 1,
+      "dpi": 130,
+      "credit": "United States Internal Revenue Service, blank 2025 federal tax form"
+    },
+    "printed": [
+      "SCHEDULE A",
+      "Itemized Deductions"
+    ]
+  },
+  {
+    "id": "1040sa-tilted",
+    "size": [
+      1295,
+      1570
+    ],
+    "mode": "RGB",
+    "sha256": "57059d2e22a9f2968468fe4e993af713244c05c51e88e6635857f9a16049cf1a",
+    "source": {
+      "parent": "1040sa",
+      "rotation": 8
+    },
+    "printed": [
+      "SCHEDULE A",
+      "Itemized Deductions"
+    ]
+  },
+  {
+    "id": "rotated-light",
+    "size": [
+      1848,
+      1395
+    ],
+    "mode": "L",
+    "sha256": "7ddbec482a8a6b58137add5e9d0cec8fa7b5ebc1612c3b42527dfb71ee213b7a",
+    "source": {
+      "synthetic": true,
+      "angle": 12
+    },
+    "printed": [
+      "ARCHIVE INDEX",
+      "BOX ALPHA",
+      "PAGE 654"
+    ]
+  },
+  {
+    "id": "rotated-dark",
+    "size": [
+      1615,
+      1242
+    ],
+    "mode": "L",
+    "sha256": "1c2c67e3185bc4cf5ea2787150c12995c80cf70fecaff06bc7eedcccf91211a2",
+    "source": {
+      "synthetic": true,
+      "angle": -11
+    },
+    "printed": [
+      "SERVICE LOG",
+      "QUEUE READY",
+      "TASK 719"
+    ]
+  },
+  {
+    "id": "upright",
+    "size": [
+      761,
+      477
+    ],
+    "mode": "L",
+    "sha256": "549ad673f641a0e4000c6d5801e209df173961d5bdd97dfb05b9d4b80eb43a91",
+    "source": {
+      "synthetic": true,
+      "angle": 0
+    },
+    "printed": [
+      "LAB RECORD",
+      "REFERENCE 381"
+    ]
+  },
+  {
+    "id": "blank",
+    "size": [
+      853,
+      569
+    ],
+    "mode": "L",
+    "sha256": "7b363c960c96d5c6f9001070df9b5b8f42e6df8d3edf916dfe05d37dfdb9b46b",
+    "source": {
+      "synthetic": true
+    },
+    "printed": []
+  },
+  {
+    "id": "ruled",
+    "size": [
+      900,
+      602
+    ],
+    "mode": "RGB",
+    "sha256": "8c891e3e5cc4018f4d11961794cf8b25ec0f8981a16ef47b68a2dcf40d1d5801",
+    "source": {
+      "synthetic": true
+    },
+    "printed": [
+      "ITEM",
+      "COUNT",
+      "PAPER",
+      "257"
+    ]
+  }
+]
