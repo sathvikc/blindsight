@@ -34,10 +34,13 @@ def prepare(m, root):
         subprocess.run(["pdftoppm", "-f", str(f["page"]), "-l", str(f["page"]),
                         "-r", "160", "-singlefile", "-png",
                         str(root / (f["source"] + ".pdf")), str(temp)], check=True)
-        with Image.open(temp.with_suffix(".png")) as im:
-            if f.get("preexisting_crop"):
-                im = im.crop((125, 716, 1250, 1033))
-            im.save(target)
+        if f["split"] == "confirmation":
+            target.write_bytes(temp.with_suffix(".png").read_bytes())
+        else:
+            with Image.open(temp.with_suffix(".png")) as im:
+                if f.get("preexisting_crop"):
+                    im = im.crop((125, 716, 1250, 1033))
+                im.save(target)
         assert sha(target) == f["sha256"], target
 
 

@@ -1,0 +1,595 @@
+{
+  "tesseract": "5.5.0",
+  "split": "confirmation",
+  "omp_thread_limit": "1",
+  "rows": [
+    {
+      "fixture": "cotton-9",
+      "target": 0,
+      "expected": "353,011",
+      "crop": [
+        480,
+        310,
+        541,
+        325
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "353,011",
+          "wall_ms": 744.7,
+          "cpu_ms": 748.1
+        },
+        "psm7": {
+          "reading": "353, O11",
+          "wall_ms": 205.0,
+          "cpu_ms": 205.2
+        },
+        "psm8": {
+          "reading": "353, 0LL",
+          "wall_ms": 240.5,
+          "cpu_ms": 240.6
+        }
+      }
+    },
+    {
+      "fixture": "cotton-9",
+      "target": 1,
+      "expected": "2,312,074",
+      "crop": [
+        552,
+        310,
+        627,
+        325
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "2.312. 074",
+          "wall_ms": 260.1,
+          "cpu_ms": 260.6
+        },
+        "psm7": {
+          "reading": "2,312, 074",
+          "wall_ms": 213.1,
+          "cpu_ms": 213.0
+        },
+        "psm8": {
+          "reading": "9,312,074",
+          "wall_ms": 327.7,
+          "cpu_ms": 327.7
+        }
+      }
+    },
+    {
+      "fixture": "cotton-9",
+      "target": 2,
+      "expected": "5,423,028",
+      "crop": [
+        634,
+        310,
+        707,
+        325
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "5, 423, 628",
+          "wall_ms": 900.0,
+          "cpu_ms": 879.5
+        },
+        "psm7": {
+          "reading": "5, 423, 628",
+          "wall_ms": 229.1,
+          "cpu_ms": 229.8
+        },
+        "psm8": {
+          "reading": "(5,423,628",
+          "wall_ms": 197.6,
+          "cpu_ms": 199.4
+        }
+      }
+    },
+    {
+      "fixture": "cotton-9",
+      "target": 3,
+      "expected": "7,345,953",
+      "crop": [
+        714,
+        310,
+        784,
+        325
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "7 345 O53",
+          "wall_ms": 320.3,
+          "cpu_ms": 317.7
+        },
+        "psm7": {
+          "reading": "7,845,953",
+          "wall_ms": 187.8,
+          "cpu_ms": 187.9
+        },
+        "psm8": {
+          "reading": "77,845,953.",
+          "wall_ms": 216.5,
+          "cpu_ms": 216.6
+        }
+      }
+    },
+    {
+      "fixture": "cotton-9",
+      "target": 4,
+      "expected": "8,780,433",
+      "crop": [
+        795,
+        310,
+        865,
+        325
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "RFR 433",
+          "wall_ms": 489.2,
+          "cpu_ms": 491.7
+        },
+        "psm7": {
+          "reading": "8.780. 433",
+          "wall_ms": 246.9,
+          "cpu_ms": 244.6
+        },
+        "psm8": {
+          "reading": "8.780.433",
+          "wall_ms": 195.6,
+          "cpu_ms": 195.5
+        }
+      }
+    },
+    {
+      "fixture": "cotton-9",
+      "target": 5,
+      "expected": "10,139,712",
+      "crop": [
+        874,
+        310,
+        944,
+        327
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "10,139, 712",
+          "wall_ms": 182.1,
+          "cpu_ms": 183.8
+        },
+        "psm7": {
+          "reading": "10,139, 712",
+          "wall_ms": 252.4,
+          "cpu_ms": 252.5
+        },
+        "psm8": {
+          "reading": "40,189,712",
+          "wall_ms": 225.5,
+          "cpu_ms": 225.6
+        }
+      }
+    },
+    {
+      "fixture": "cotton-9",
+      "target": 6,
+      "expected": "28",
+      "crop": [
+        504,
+        525,
+        542,
+        540
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "28",
+          "wall_ms": 230.1,
+          "cpu_ms": 231.7
+        },
+        "psm7": {
+          "reading": "26",
+          "wall_ms": 145.8,
+          "cpu_ms": 145.9
+        },
+        "psm8": {
+          "reading": "88",
+          "wall_ms": 154.7,
+          "cpu_ms": 152.8
+        }
+      }
+    },
+    {
+      "fixture": "cotton-9",
+      "target": 7,
+      "expected": "",
+      "crop": [
+        25,
+        320,
+        100,
+        345
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "",
+          "wall_ms": 323.5,
+          "cpu_ms": 323.7
+        },
+        "psm7": {
+          "reading": ".",
+          "wall_ms": 267.2,
+          "cpu_ms": 265.6
+        },
+        "psm8": {
+          "reading": "OO",
+          "wall_ms": 527.8,
+          "cpu_ms": 522.1
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 0,
+      "expected": "682,880",
+      "crop": [
+        470,
+        426,
+        535,
+        444
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "682, 880",
+          "wall_ms": 675.6,
+          "cpu_ms": 679.1
+        },
+        "psm7": {
+          "reading": "682, 880",
+          "wall_ms": 240.8,
+          "cpu_ms": 241.1
+        },
+        "psm8": {
+          "reading": "682, 880,",
+          "wall_ms": 191.7,
+          "cpu_ms": 192.1
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 1,
+      "expected": "443,308",
+      "crop": [
+        568,
+        426,
+        629,
+        444
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "443,308",
+          "wall_ms": 464.2,
+          "cpu_ms": 460.7
+        },
+        "psm7": {
+          "reading": "443, 308",
+          "wall_ms": 179.0,
+          "cpu_ms": 178.5
+        },
+        "psm8": {
+          "reading": "443,308",
+          "wall_ms": 214.3,
+          "cpu_ms": 214.3
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 2,
+      "expected": "178,344",
+      "crop": [
+        658,
+        425,
+        726,
+        444
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "178, 344",
+          "wall_ms": 708.1,
+          "cpu_ms": 707.3
+        },
+        "psm7": {
+          "reading": "178, 344",
+          "wall_ms": 235.1,
+          "cpu_ms": 235.3
+        },
+        "psm8": {
+          "reading": "178, 344",
+          "wall_ms": 330.9,
+          "cpu_ms": 330.1
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 3,
+      "expected": "$32,990,739",
+      "crop": [
+        754,
+        425,
+        842,
+        444
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "$92, 990, 730",
+          "wall_ms": 493.5,
+          "cpu_ms": 480.8
+        },
+        "psm7": {
+          "reading": "$32, 090, 730",
+          "wall_ms": 237.5,
+          "cpu_ms": 237.8
+        },
+        "psm8": {
+          "reading": "--$32,090, 730\u00b0",
+          "wall_ms": 169.9,
+          "cpu_ms": 168.1
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 4,
+      "expected": "$3,937,077",
+      "crop": [
+        866,
+        427,
+        945,
+        445
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "$3,097, 077",
+          "wall_ms": 179.0,
+          "cpu_ms": 179.1
+        },
+        "psm7": {
+          "reading": "$3,037, 077",
+          "wall_ms": 158.5,
+          "cpu_ms": 158.2
+        },
+        "psm8": {
+          "reading": "$3,087, O77",
+          "wall_ms": 151.7,
+          "cpu_ms": 151.9
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 5,
+      "expected": "$376,097",
+      "crop": [
+        979,
+        428,
+        1046,
+        448
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "$376, 097",
+          "wall_ms": 395.0,
+          "cpu_ms": 394.6
+        },
+        "psm7": {
+          "reading": "$376, 097",
+          "wall_ms": 194.9,
+          "cpu_ms": 195.0
+        },
+        "psm8": {
+          "reading": "$376, 097",
+          "wall_ms": 316.4,
+          "cpu_ms": 316.6
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 6,
+      "expected": "$335,629",
+      "crop": [
+        1056,
+        429,
+        1132,
+        448
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "3338, 629",
+          "wall_ms": 382.4,
+          "cpu_ms": 383.2
+        },
+        "psm7": {
+          "reading": "3335, 629",
+          "wall_ms": 208.8,
+          "cpu_ms": 211.6
+        },
+        "psm8": {
+          "reading": "$335, 620",
+          "wall_ms": 286.3,
+          "cpu_ms": 286.3
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 7,
+      "expected": "$211",
+      "crop": [
+        1170,
+        430,
+        1211,
+        449
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "$211",
+          "wall_ms": 381.9,
+          "cpu_ms": 381.5
+        },
+        "psm7": {
+          "reading": "$211 |",
+          "wall_ms": 158.3,
+          "cpu_ms": 158.5
+        },
+        "psm8": {
+          "reading": "- 92lL",
+          "wall_ms": 154.8,
+          "cpu_ms": 155.1
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 8,
+      "expected": "$28,661",
+      "crop": [
+        1235,
+        433,
+        1283,
+        453
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "328, 681.",
+          "wall_ms": 561.5,
+          "cpu_ms": 560.6
+        },
+        "psm7": {
+          "reading": "$28, 661",
+          "wall_ms": 132.7,
+          "cpu_ms": 131.4
+        },
+        "psm8": {
+          "reading": "+ $28, 661",
+          "wall_ms": 214.5,
+          "cpu_ms": 214.6
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 9,
+      "expected": "8",
+      "crop": [
+        1185,
+        458,
+        1208,
+        474
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "",
+          "wall_ms": 423.2,
+          "cpu_ms": 428.3
+        },
+        "psm7": {
+          "reading": "8",
+          "wall_ms": 190.2,
+          "cpu_ms": 191.6
+        },
+        "psm8": {
+          "reading": "3",
+          "wall_ms": 115.7,
+          "cpu_ms": 115.9
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 10,
+      "expected": "20",
+      "crop": [
+        1184,
+        474,
+        1209,
+        488
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "",
+          "wall_ms": 226.1,
+          "cpu_ms": 226.9
+        },
+        "psm7": {
+          "reading": "20",
+          "wall_ms": 123.4,
+          "cpu_ms": 123.5
+        },
+        "psm8": {
+          "reading": "200",
+          "wall_ms": 236.8,
+          "cpu_ms": 235.6
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 11,
+      "expected": "95",
+      "crop": [
+        1184,
+        489,
+        1209,
+        502
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "",
+          "wall_ms": 405.9,
+          "cpu_ms": 408.0
+        },
+        "psm7": {
+          "reading": "05",
+          "wall_ms": 147.7,
+          "cpu_ms": 147.9
+        },
+        "psm8": {
+          "reading": "05",
+          "wall_ms": 282.3,
+          "cpu_ms": 283.4
+        }
+      }
+    },
+    {
+      "fixture": "census-4",
+      "target": 12,
+      "expected": "",
+      "crop": [
+        28,
+        450,
+        105,
+        482
+      ],
+      "readings": {
+        "baseline": {
+          "reading": "",
+          "wall_ms": 291.0,
+          "cpu_ms": 293.5
+        },
+        "psm7": {
+          "reading": "Oo",
+          "wall_ms": 234.7,
+          "cpu_ms": 234.8
+        },
+        "psm8": {
+          "reading": "Oo",
+          "wall_ms": 157.1,
+          "cpu_ms": 156.2
+        }
+      }
+    }
+  ]
+}
