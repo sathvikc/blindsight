@@ -1,0 +1,341 @@
+{
+  "sources": {
+    "cotton": {
+      "url": "https://www2.census.gov/library/publications/decennial/1910/bulletins/agriculture/111-cotton-production-and-statistics-of-cottonseed-products.pdf",
+      "sha256": "524fae7b7ff10bf4885afb215a5c94916dcac1ea366de0abb5e0837c9aa6e89b"
+    },
+    "county": {
+      "url": "https://www2.census.gov/library/publications/decennial/1910/volume-5/volume-5-p10.pdf",
+      "sha256": "210c5647b7ce3dcf51dddc502fd571860df0a4b0539d68956e4a927e068814b1"
+    }
+  },
+  "annotation": "Literal visually transcribed printed numeric glyph targets, precise manually selected crop windows, original page pixels at 160 DPI. Selected before any new OCR; not random sampling. Development pages previously examined. Confirmation pages distinct from all earlier OCR benchmarks, same two public-domain historical editions. Empty target is a visually blank control.",
+  "fixtures": [
+    {
+      "id": "columns",
+      "source": "cotton",
+      "page": 7,
+      "split": "development",
+      "size": [
+        1376,
+        1773
+      ],
+      "sha256": "4d49e9c25b6f4bbcbcf983dbb3ca9cce83889aefe2c4b838eddc4eaa854fb695",
+      "targets": [
+        [
+          "30",
+          1165,
+          1412,
+          1186,
+          1432
+        ],
+        [
+          "80",
+          1097,
+          1456,
+          1118,
+          1475
+        ],
+        [
+          "30",
+          1266,
+          1455,
+          1287,
+          1474
+        ],
+        [
+          "25",
+          931,
+          1479,
+          950,
+          1499
+        ],
+        [
+          "35",
+          1193,
+          1477,
+          1212,
+          1497
+        ],
+        [
+          "268,000",
+          1193,
+          1499,
+          1254,
+          1518
+        ],
+        [
+          "27,000",
+          1155,
+          1542,
+          1208,
+          1563
+        ],
+        [
+          "15",
+          908,
+          1634,
+          927,
+          1653
+        ],
+        [
+          "",
+          58,
+          1361,
+          120,
+          1400
+        ]
+      ]
+    },
+    {
+      "id": "cotton-table-crop",
+      "source": "cotton",
+      "page": 5,
+      "split": "development",
+      "size": [
+        1125,
+        317
+      ],
+      "sha256": "c9d0df7fa5d3553893be3ff6d9a45f984c4300624d16f183fdfc8c9bd4784a2f",
+      "preexisting_crop": true,
+      "targets": [
+        [
+          "11,965,962",
+          211,
+          23,
+          341,
+          45
+        ],
+        [
+          "12,005,688",
+          350,
+          23,
+          488,
+          45
+        ],
+        [
+          "12,022,405",
+          495,
+          23,
+          623,
+          45
+        ],
+        [
+          "112,887",
+          777,
+          23,
+          877,
+          45
+        ],
+        [
+          "90,368",
+          890,
+          23,
+          997,
+          45
+        ],
+        [
+          "397,628",
+          1007,
+          23,
+          1123,
+          45
+        ],
+        [
+          "10,725,602",
+          211,
+          135,
+          341,
+          158
+        ],
+        [
+          "198,549",
+          777,
+          91,
+          877,
+          114
+        ],
+        [
+          "",
+          108,
+          286,
+          181,
+          307
+        ]
+      ]
+    },
+    {
+      "id": "cotton-9",
+      "source": "cotton",
+      "page": 9,
+      "split": "confirmation",
+      "size": [
+        1371,
+        1769
+      ],
+      "sha256": "bc0bcb98a3ed4be2aebd3ce875a2edeb7f5fef8d9a98c5c2f6dc0b0f931e32c9",
+      "targets": [
+        [
+          "353,011",
+          480,
+          310,
+          541,
+          325
+        ],
+        [
+          "2,312,074",
+          552,
+          310,
+          627,
+          325
+        ],
+        [
+          "5,423,028",
+          634,
+          310,
+          707,
+          325
+        ],
+        [
+          "7,345,953",
+          714,
+          310,
+          784,
+          325
+        ],
+        [
+          "8,780,433",
+          795,
+          310,
+          865,
+          325
+        ],
+        [
+          "10,139,712",
+          874,
+          310,
+          944,
+          327
+        ],
+        [
+          "28",
+          504,
+          525,
+          542,
+          540
+        ],
+        [
+          "",
+          25,
+          320,
+          100,
+          345
+        ]
+      ]
+    },
+    {
+      "id": "census-4",
+      "source": "county",
+      "page": 4,
+      "split": "confirmation",
+      "size": [
+        1364,
+        1764
+      ],
+      "sha256": "2af0a57ac9446627504a198e8b9c54fe9527e0938ccab0854cedbf2a60f078f9",
+      "targets": [
+        [
+          "682,880",
+          470,
+          426,
+          535,
+          444
+        ],
+        [
+          "443,308",
+          568,
+          426,
+          629,
+          444
+        ],
+        [
+          "178,344",
+          658,
+          425,
+          726,
+          444
+        ],
+        [
+          "$32,990,739",
+          754,
+          425,
+          842,
+          444
+        ],
+        [
+          "$3,937,077",
+          866,
+          427,
+          945,
+          445
+        ],
+        [
+          "$376,097",
+          979,
+          428,
+          1046,
+          448
+        ],
+        [
+          "$335,629",
+          1056,
+          429,
+          1132,
+          448
+        ],
+        [
+          "$211",
+          1170,
+          430,
+          1211,
+          449
+        ],
+        [
+          "$28,661",
+          1235,
+          433,
+          1283,
+          453
+        ],
+        [
+          "8",
+          1185,
+          458,
+          1208,
+          474
+        ],
+        [
+          "20",
+          1184,
+          474,
+          1209,
+          488
+        ],
+        [
+          "95",
+          1184,
+          489,
+          1209,
+          502
+        ],
+        [
+          "",
+          28,
+          450,
+          105,
+          482
+        ]
+      ]
+    }
+  ]
+}
