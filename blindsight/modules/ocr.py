@@ -179,12 +179,30 @@ def _estimate_skew(gray: np.ndarray) -> float | None:
     Ink is the minority side of an Otsu split (text covers less area than its page). The rectangle's angle is normalised into (-45°, 45°] — covering both OpenCV angle conventions — and returned as the correction to feed to ``cv2.getRotationMatrix2D``. ``None`` means "no measurable, trustworthy tilt": too little ink, too small an angle, or one too large to believe.
     """
     _t, bw = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
-    white_frac = float((bw == 255).mean())
-    ink = (bw == 255) if white_frac < 0.5 else (bw == 0)
-    ys, xs = np.nonzero(ink)
-    if len(xs) < _MIN_INK_PIXELS:
+    white = cv2.countNonZero(bw)
+    ink_count = min(white, bw.size - white)
+    if ink_count < _MIN_INK_PIXELS:
         return None
-    pts = np.column_stack([xs, ys]).astype(np.float32)
+    # On an exact tie, dark ink wins as before. bw is private to this pass.
+    if white * 2 >= bw.size:
+        cv2.bitwise_not(bw, dst=bw)
+
+    # minAreaRect works on the convex hull. Every ink pixel between the
+    # leftmost and rightmost in a row lies on their segment, so only those
+    # endpoints can affect the hull. Preserve row-major order for ties.
+    h, w = bw.shape
+    if ink_count <= 2 * h:
+        # Sparse or extremely tall images may have fewer pixels than endpoints
+        # to allocate. Collect those points directly.
+        pts = cv2.findNonZero(bw).reshape(-1, 2).astype(np.float32)
+    else:
+        left = bw.argmax(axis=1)
+        right = w - 1 - cv2.flip(bw, 1).argmax(axis=1)
+        present = bw[np.arange(h), left] != 0
+        # Exclude empty rows and count singleton rows just once.
+        ys, side = np.nonzero(np.column_stack((present, present & (right != left))))
+        xs = np.where(side, right[ys], left[ys])
+        pts = np.column_stack((xs, ys)).astype(np.float32)
     angle = float(cv2.minAreaRect(pts)[-1])
     if angle > 45:
         angle -= 90

@@ -1,0 +1,11 @@
+Generate and freeze six images before evaluating any alternate estimator.
+Keep all cases including misses. Readable text target is exact space-joined content, including digits.
+An empty target means no visible words. Require identical full text and compact JSON, module availability,
+Tesseract calls, estimated angles and selected OCR passes to 0.7.2 in every comparison. No changes to
+thresholds, original input, retries, detector or engine. Use stats, ocr, tables, colors, regions, structure,
+shapes and codes throughout (OpenCV). Prime each implementation, then 6 paired public extracts per image,
+alternating AB and BA. Record wall, parent and reaped child CPU, angle, OCR calls, bytes and hashes.
+Compare the estimator with 0.7.2 over varied random and adversarial inputs, including 50% ties, 199/200
+points, horizontal, rotated, vertical, crowded, blank, and undersized arrays. Check isolated time and
+peak RSS in separate processes for large sparse and dense masks. Retain only if outputs are unchanged
+and the estimator is reproducibly cheaper, with no claim of a general whole-extractor speedup.

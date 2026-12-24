@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dispatch",
+    "size": [
+      907,
+      542
+    ],
+    "mode": "RGB",
+    "expected": [
+      "DELIVERY PLAN",
+      "MORNING ROUTE",
+      "BAY 249"
+    ],
+    "sha256": "07123df06b9418f504d770558a9ee39e6f8c6eb8276fdc0a601b9ba7cf9866c7"
+  },
+  {
+    "id": "terminal",
+    "size": [
+      913,
+      568
+    ],
+    "mode": "L",
+    "expected": [
+      "BUILD STATUS",
+      "TESTS PASSED",
+      "READY 806"
+    ],
+    "sha256": "316b5dd633eba0884916e5345652f3bab7b22bd729f37eaa7e99c08a0d1f9e26"
+  },
+  {
+    "id": "upright",
+    "size": [
+      847,
+      386
+    ],
+    "mode": "RGB",
+    "expected": [
+      "LIBRARY HOURS",
+      "FRIDAY ONLY",
+      "LEVEL 317"
+    ],
+    "sha256": "d918b0e9207195062ab293bdcc15fffe6f655aae3d84cb41e97c512b455a2c93"
+  },
+  {
+    "id": "blank",
+    "size": [
+      973,
+      713
+    ],
+    "mode": "L",
+    "expected": [],
+    "sha256": "3f6c669a1231cfb0ee351260fb3623abe23c2cf9b7041b5e658c82ee9dfb6099"
+  },
+  {
+    "id": "stripes",
+    "size": [
+      1673,
+      984
+    ],
+    "mode": "L",
+    "expected": [],
+    "sha256": "96d53419176e8cedc6de2d5199ba56d2aabdafb10971114ed98ddb02f6932a6a"
+  },
+  {
+    "id": "texture",
+    "size": [
+      1229,
+      883
+    ],
+    "mode": "RGB",
+    "expected": [],
+    "sha256": "5bb13f663e670ccbd1ed47a919d9f81992d76bedfae9b7425fc6c0cf02be0511"
+  }
+]
