@@ -1,0 +1,1919 @@
+{
+  "protocol": "fixed plot-trace benchmark 2026-12-24",
+  "fixtures": [
+    {
+      "id": "dev-clean",
+      "file": "dev-clean.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        73,
+        54,
+        552,
+        339
+      ],
+      "points": [
+        [
+          78,
+          194
+        ],
+        [
+          137,
+          142
+        ],
+        [
+          195,
+          265
+        ],
+        [
+          254,
+          262
+        ],
+        [
+          312,
+          285
+        ],
+        [
+          371,
+          191
+        ],
+        [
+          430,
+          114
+        ],
+        [
+          488,
+          202
+        ],
+        [
+          547,
+          159
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        607,
+        414
+      ],
+      "sha256": "a4744bd8fff136a96b6105532a99a9d4432a49b887d022e696cf072be94456e2",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-open",
+      "file": "dev-open.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        74,
+        56,
+        559,
+        351
+      ],
+      "points": [
+        [
+          79,
+          115
+        ],
+        [
+          138,
+          159
+        ],
+        [
+          198,
+          156
+        ],
+        [
+          257,
+          142
+        ],
+        [
+          316,
+          260
+        ],
+        [
+          376,
+          204
+        ],
+        [
+          435,
+          127
+        ],
+        [
+          495,
+          280
+        ],
+        [
+          554,
+          265
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        614,
+        428
+      ],
+      "sha256": "bc34d892a9989bff8aff90d19decc6706faf22a7e6236babe179c260a7725e67",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-jpeg",
+      "file": "dev-jpeg.jpg",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        81,
+        57,
+        612,
+        362
+      ],
+      "points": [
+        [
+          86,
+          161
+        ],
+        [
+          151,
+          112
+        ],
+        [
+          216,
+          185
+        ],
+        [
+          281,
+          155
+        ],
+        [
+          346,
+          206
+        ],
+        [
+          412,
+          286
+        ],
+        [
+          477,
+          127
+        ],
+        [
+          542,
+          243
+        ],
+        [
+          607,
+          301
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        673,
+        441
+      ],
+      "sha256": "592bef2c1931ae6a8cbfea47a5b2ab817dc5c122d49dc4d088c9a39e1f7c15b1",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-large",
+      "file": "dev-large.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        238,
+        144,
+        1802,
+        910
+      ],
+      "points": [
+        [
+          243,
+          565
+        ],
+        [
+          437,
+          512
+        ],
+        [
+          632,
+          688
+        ],
+        [
+          826,
+          427
+        ],
+        [
+          1020,
+          749
+        ],
+        [
+          1214,
+          404
+        ],
+        [
+          1408,
+          703
+        ],
+        [
+          1603,
+          718
+        ],
+        [
+          1797,
+          581
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        1980,
+        1110
+      ],
+      "sha256": "2c0a6db752bfc7551638704a27ee75af2e8ef1ddb4a3fd9f811e79110b6008ff",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-tall",
+      "file": "dev-tall.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        49,
+        82,
+        373,
+        517
+      ],
+      "points": [
+        [
+          54,
+          169
+        ],
+        [
+          93,
+          365
+        ],
+        [
+          132,
+          417
+        ],
+        [
+          172,
+          339
+        ],
+        [
+          211,
+          217
+        ],
+        [
+          250,
+          365
+        ],
+        [
+          290,
+          378
+        ],
+        [
+          329,
+          169
+        ],
+        [
+          368,
+          408
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        410,
+        630
+      ],
+      "sha256": "a69222c13503aa3253a598e5b9582ecd097b956942a834d126b37ecd38ba54a2",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-gap",
+      "file": "dev-gap.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        77,
+        54,
+        582,
+        339
+      ],
+      "points": [
+        [
+          82,
+          239
+        ],
+        [
+          144,
+          154
+        ],
+        [
+          206,
+          111
+        ],
+        [
+          268,
+          259
+        ],
+        [
+          330,
+          128
+        ],
+        [
+          391,
+          279
+        ],
+        [
+          453,
+          196
+        ],
+        [
+          515,
+          219
+        ],
+        [
+          577,
+          168
+        ]
+      ],
+      "gaps": [
+        [
+          294,
+          335
+        ]
+      ],
+      "size": [
+        640,
+        414
+      ],
+      "sha256": "d766a90f8401c941da209ebfe75eff31f253c2141245672c1bf1402183fa4fee",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-steep",
+      "file": "dev-steep.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        81,
+        52,
+        612,
+        330
+      ],
+      "points": [
+        [
+          86,
+          108
+        ],
+        [
+          151,
+          288
+        ],
+        [
+          216,
+          94
+        ],
+        [
+          281,
+          277
+        ],
+        [
+          346,
+          91
+        ],
+        [
+          412,
+          280
+        ],
+        [
+          477,
+          94
+        ],
+        [
+          542,
+          263
+        ],
+        [
+          607,
+          108
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        672,
+        403
+      ],
+      "sha256": "c7f938090a151874305da477a917d106e931fe94c12e1f34b2a722aef7715876",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-blank",
+      "file": "dev-blank.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        680,
+        418
+      ],
+      "sha256": "2986dcdef6b19cb445b0ac91f4d272f79d9422bd5417665ffb527162d75f00ce",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-double_same",
+      "file": "dev-double_same.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        625,
+        420
+      ],
+      "sha256": "d8345cf23b6c8e979f905e31a7fab2662d19af33529d8fba8f92504f4a302f73",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-double_color",
+      "file": "dev-double_color.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        636,
+        424
+      ],
+      "sha256": "a957633cd4a543ef78aa31abeceb4f03e9b2983e8b2d19c21e588a7f43642c5a",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-markers",
+      "file": "dev-markers.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        637,
+        443
+      ],
+      "sha256": "b830f5620db97396a07319daabf16a717f7c8f46ba1801ebca331bc47d59ecd8",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-band",
+      "file": "dev-band.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        683,
+        414
+      ],
+      "sha256": "43935bc4327eaac75563207495798a72ea4510d982617322ef80c0d046d245be",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-mono",
+      "file": "dev-mono.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        633,
+        393
+      ],
+      "sha256": "5a3331fafd4399e6f43399d88dec94dfc7c86188f306b5af90a5b5bf22e385e3",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-no_axes",
+      "file": "dev-no_axes.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        670,
+        441
+      ],
+      "sha256": "842b41b0289d9c8891cb752fd67446bfac4dd595b5312920cf295618037a425c",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-table",
+      "file": "dev-table.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        671,
+        385
+      ],
+      "sha256": "323f08b5f5bf3fd153643397b1a7f515a5a7c192cfb6a984fcc76fe5e56ea699",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-diagram",
+      "file": "dev-diagram.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        612,
+        399
+      ],
+      "sha256": "923f03136f515f2f6cb514894836933d9e9fd5f1f3fc9dbcadb868454740f827",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-two_panels",
+      "file": "dev-two_panels.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        687,
+        376
+      ],
+      "sha256": "af8cc42045905ccb82044d666dafa6a0e33edee7b2f1e050001ceb4474b546ce",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "dev-cropped",
+      "file": "dev-cropped.png",
+      "split": "dev",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        688,
+        382
+      ],
+      "sha256": "dc27a92a2953b9a78810fd96d4275586c7f01a683ca31274c2e4ad6cbe7968c3",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-clean",
+      "file": "confirm-clean.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        77,
+        57,
+        587,
+        362
+      ],
+      "points": [
+        [
+          82,
+          246
+        ],
+        [
+          144,
+          243
+        ],
+        [
+          207,
+          261
+        ],
+        [
+          270,
+          228
+        ],
+        [
+          332,
+          179
+        ],
+        [
+          394,
+          298
+        ],
+        [
+          457,
+          283
+        ],
+        [
+          520,
+          240
+        ],
+        [
+          582,
+          304
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        645,
+        441
+      ],
+      "sha256": "370f62f966e843e59fe2f0c5d903c263af1d6fc0964499231ea967b282440173",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-open",
+      "file": "confirm-open.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        79,
+        54,
+        598,
+        341
+      ],
+      "points": [
+        [
+          84,
+          103
+        ],
+        [
+          148,
+          172
+        ],
+        [
+          211,
+          172
+        ],
+        [
+          275,
+          186
+        ],
+        [
+          338,
+          120
+        ],
+        [
+          402,
+          192
+        ],
+        [
+          466,
+          235
+        ],
+        [
+          529,
+          154
+        ],
+        [
+          593,
+          198
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        657,
+        416
+      ],
+      "sha256": "7742d7f527dcb0bd50edc5d468298c1731e750369eefe235b6dbe43540fd1874",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-jpeg",
+      "file": "confirm-jpeg.jpg",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        79,
+        55,
+        597,
+        349
+      ],
+      "points": [
+        [
+          84,
+          137
+        ],
+        [
+          148,
+          146
+        ],
+        [
+          211,
+          249
+        ],
+        [
+          274,
+          243
+        ],
+        [
+          338,
+          149
+        ],
+        [
+          402,
+          152
+        ],
+        [
+          465,
+          237
+        ],
+        [
+          528,
+          273
+        ],
+        [
+          592,
+          123
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        656,
+        426
+      ],
+      "sha256": "2eb66c4e765a59cb2c02398c20d8d54c900437ba507cd9c6dcc2dd3b05bb7b39",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-large",
+      "file": "confirm-large.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        238,
+        144,
+        1802,
+        910
+      ],
+      "points": [
+        [
+          243,
+          581
+        ],
+        [
+          437,
+          512
+        ],
+        [
+          632,
+          627
+        ],
+        [
+          826,
+          734
+        ],
+        [
+          1020,
+          519
+        ],
+        [
+          1214,
+          665
+        ],
+        [
+          1408,
+          588
+        ],
+        [
+          1603,
+          757
+        ],
+        [
+          1797,
+          527
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        1980,
+        1110
+      ],
+      "sha256": "544e0a5abf509b27801e1826806f88c5197b8d21cd71c262969abaf46b602299",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-tall",
+      "file": "confirm-tall.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        49,
+        82,
+        373,
+        517
+      ],
+      "points": [
+        [
+          54,
+          269
+        ],
+        [
+          93,
+          212
+        ],
+        [
+          132,
+          260
+        ],
+        [
+          172,
+          365
+        ],
+        [
+          211,
+          230
+        ],
+        [
+          250,
+          408
+        ],
+        [
+          290,
+          173
+        ],
+        [
+          329,
+          234
+        ],
+        [
+          368,
+          400
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        410,
+        630
+      ],
+      "sha256": "23d3399df2af94a59227934f8866b5aa6c7699ce04b387f992dd97c65cbf1505",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-gap",
+      "file": "confirm-gap.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        75,
+        53,
+        568,
+        334
+      ],
+      "points": [
+        [
+          80,
+          261
+        ],
+        [
+          140,
+          132
+        ],
+        [
+          201,
+          213
+        ],
+        [
+          261,
+          191
+        ],
+        [
+          322,
+          120
+        ],
+        [
+          382,
+          253
+        ],
+        [
+          442,
+          208
+        ],
+        [
+          503,
+          255
+        ],
+        [
+          563,
+          109
+        ]
+      ],
+      "gaps": [
+        [
+          287,
+          326
+        ]
+      ],
+      "size": [
+        624,
+        407
+      ],
+      "sha256": "5ce0c4cc2fc46726717f7f31b2a5f8195aba2a26ce3ce1f8200e71cebc71319e",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-steep",
+      "file": "confirm-steep.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "trace",
+      "box": [
+        75,
+        56,
+        570,
+        355
+      ],
+      "points": [
+        [
+          80,
+          116
+        ],
+        [
+          141,
+          310
+        ],
+        [
+          201,
+          101
+        ],
+        [
+          262,
+          298
+        ],
+        [
+          322,
+          98
+        ],
+        [
+          383,
+          301
+        ],
+        [
+          444,
+          101
+        ],
+        [
+          504,
+          283
+        ],
+        [
+          565,
+          116
+        ]
+      ],
+      "gaps": [],
+      "size": [
+        626,
+        433
+      ],
+      "sha256": "5a38b1d0dc638f19a349b29163dc2e7a4a2015c1f40439f9d073ba7dc21276f1",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-blank",
+      "file": "confirm-blank.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        623,
+        431
+      ],
+      "sha256": "6093c7a90ec4cb0ce27e9d45449fbb3d548c21f6cef0be4bd322e734f244985b",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-double_same",
+      "file": "confirm-double_same.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        641,
+        436
+      ],
+      "sha256": "f6abc004a8185951b1d86f6bdf77e90b452899d0796f9db6bbee6e609f8c3b3e",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-double_color",
+      "file": "confirm-double_color.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        622,
+        420
+      ],
+      "sha256": "7ec0be9dc6f4a77309512d09aca20359c6c3350bb607d014daffd277ff99e61c",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-markers",
+      "file": "confirm-markers.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        635,
+        436
+      ],
+      "sha256": "e9b48645988a5958adec0e58c0a94f18189209e1be5ac6f48d1286073087aeca",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-band",
+      "file": "confirm-band.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        629,
+        385
+      ],
+      "sha256": "a60b9402436df848cd8420f815b1c09011e7c1d8033ae37ed31520c20e783ea9",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-mono",
+      "file": "confirm-mono.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        638,
+        423
+      ],
+      "sha256": "53688388159497fe13b0fdddcf62e2cd9e4fc597aa10940ec5b6f3b222bc1c14",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-no_axes",
+      "file": "confirm-no_axes.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        641,
+        437
+      ],
+      "sha256": "826dd30a73564b4ec0f8efe4d372c42fbb414420e1b8aa486611eecaf900b9e0",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-table",
+      "file": "confirm-table.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        618,
+        419
+      ],
+      "sha256": "0b8529221f805645f136ea32c82e6e3bcf79d6bff0e108e11f3ab5a9c5fe3e9d",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-diagram",
+      "file": "confirm-diagram.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        634,
+        439
+      ],
+      "sha256": "79169365149679fc6dcf2a66fa2d0a227c5562bd9c3d89e6c4db5a19e6319835",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-two_panels",
+      "file": "confirm-two_panels.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        613,
+        432
+      ],
+      "sha256": "ccf02b32d3c5b4131a33aa3c3e0486a2a5424f6c9c7629e14bfdd680bb2d5e86",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "confirm-cropped",
+      "file": "confirm-cropped.png",
+      "split": "confirm",
+      "family": "synthetic",
+      "expected": "abstain",
+      "box": null,
+      "points": [],
+      "gaps": [],
+      "size": [
+        606,
+        423
+      ],
+      "sha256": "8aa73a659cd567cdf4ac111399281596f901bd1e8802839c62bc404822eb8d00",
+      "label_source": "original artist geometry"
+    },
+    {
+      "id": "rain",
+      "file": "rain.jpeg",
+      "split": "dev",
+      "family": "USGS Yellowstone temperature charts (same family)",
+      "expected": "trace",
+      "size": [
+        700,
+        186
+      ],
+      "page": "https://www.usgs.gov/media/images/example-temperature-graph-fluctuations-due-rain",
+      "credit": "USGS Volcano Hazards Program",
+      "license": "Public Domain",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img142.jpeg",
+      "sha256": "30606dd16c89ff5421acb85da3f6c3206bd940cc9aa117fdd2ed3777432f642c",
+      "box": [
+        48,
+        14,
+        678,
+        154
+      ],
+      "samples": [
+        [
+          111,
+          71
+        ],
+        [
+          174,
+          72
+        ],
+        [
+          237,
+          92
+        ],
+        [
+          300,
+          112
+        ],
+        [
+          363,
+          67
+        ],
+        [
+          426,
+          65
+        ],
+        [
+          489,
+          55
+        ],
+        [
+          552,
+          77
+        ],
+        [
+          615,
+          114
+        ]
+      ],
+      "label_source": "manual coarse visual transcription; no source data"
+    },
+    {
+      "id": "daily",
+      "file": "daily.jpeg",
+      "split": "confirm",
+      "family": "USGS Yellowstone temperature charts (same family)",
+      "expected": "trace",
+      "size": [
+        700,
+        175
+      ],
+      "page": "https://www.usgs.gov/media/images/example-temperature-graph-daily-temperature-variations",
+      "credit": "USGS Volcano Hazards Program",
+      "license": "Public Domain",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img141.jpeg",
+      "sha256": "c52c18e3ac396a9a0be48577dc1f4e0bfdfe7c2144952fd6b374ef4b656cb87c",
+      "box": [
+        52,
+        13,
+        647,
+        145
+      ],
+      "samples": [
+        [
+          112,
+          121
+        ],
+        [
+          171,
+          25
+        ],
+        [
+          231,
+          106
+        ],
+        [
+          290,
+          117
+        ],
+        [
+          350,
+          33
+        ],
+        [
+          409,
+          84
+        ],
+        [
+          469,
+          113
+        ],
+        [
+          528,
+          74
+        ],
+        [
+          588,
+          102
+        ]
+      ],
+      "label_source": "manual coarse visual transcription; no source data"
+    },
+    {
+      "id": "geyser",
+      "file": "geyser.jpeg",
+      "split": "confirm",
+      "family": "USGS Yellowstone temperature charts (same family)",
+      "expected": "trace",
+      "size": [
+        700,
+        205
+      ],
+      "page": "https://www.usgs.gov/media/images/example-temperature-graph-erupting-geyser",
+      "credit": "USGS Volcano Hazards Program",
+      "license": "Public Domain",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/vhp_img140.jpeg",
+      "sha256": "3627547b24c07a9f3480da4d3d67b09f2a05307ed2d36735c98e756e4d6db042",
+      "box": [
+        69,
+        20,
+        679,
+        159
+      ],
+      "samples": [
+        [
+          130,
+          133
+        ],
+        [
+          191,
+          128
+        ],
+        [
+          313,
+          143
+        ],
+        [
+          374,
+          137
+        ],
+        [
+          435,
+          134
+        ],
+        [
+          557,
+          132
+        ]
+      ],
+      "label_source": "manual coarse, steep trace; gaps and steep columns may abstain"
+    },
+    {
+      "id": "reserves",
+      "file": "reserves.png",
+      "split": "confirm",
+      "family": "Wikimedia gnuplot, independently available source path",
+      "expected": "trace",
+      "size": [
+        960,
+        463
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg",
+      "credit": "RealKnockout, data State Bank of Pakistan",
+      "license": "CC0 1.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg/960px-State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg.png",
+      "sha256": "d6f99bf25728f97491f283cd334d025bb5526e15ef3a51d7deb29a7ed1b48e83",
+      "box": [
+        70.2,
+        69.5,
+        938.15,
+        397.6
+      ],
+      "source_vector": {
+        "file": "reserves.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg",
+        "sha256": "a091890d838dffe86b8b4299b8f4b906f330b2d93c045aa29949ba698576d32d"
+      },
+      "points": [
+        [
+          70.2,
+          203.24103448275864
+        ],
+        [
+          84.93599999999999,
+          204.07922413793102
+        ],
+        [
+          98.248,
+          196.35191379310345
+        ],
+        [
+          112.97600000000001,
+          164.955724137931
+        ],
+        [
+          127.24,
+          156.87717241379312
+        ],
+        [
+          141.976,
+          139.5865172413793
+        ],
+        [
+          156.232,
+          131.42813793103446
+        ],
+        [
+          170.96800000000002,
+          98.18793103448276
+        ],
+        [
+          185.70399999999998,
+          110.42550000000001
+        ],
+        [
+          199.96800000000002,
+          141.06332758620692
+        ],
+        [
+          214.70399999999998,
+          159.46358620689654
+        ],
+        [
+          228.96,
+          133.807
+        ],
+        [
+          243.696,
+          149.89225862068966
+        ],
+        [
+          258.432,
+          153.19712068965518
+        ],
+        [
+          271.736,
+          227.19729310344826
+        ],
+        [
+          286.472,
+          241.0154482758621
+        ],
+        [
+          300.736,
+          257.4519482758621
+        ],
+        [
+          315.472,
+          251.21741379310345
+        ],
+        [
+          329.728,
+          272.39567241379314
+        ],
+        [
+          344.464,
+          266.28087931034486
+        ],
+        [
+          359.2,
+          280.3784310344828
+        ],
+        [
+          373.464,
+          266.95941379310347
+        ],
+        [
+          388.192,
+          282.43
+        ],
+        [
+          402.456,
+          314.30515517241383
+        ],
+        [
+          417.192,
+          351.2254137931035
+        ],
+        [
+          431.928,
+          339.9856896551724
+        ],
+        [
+          445.2319999999999,
+          334.852775862069
+        ],
+        [
+          459.9680000000001,
+          331.11684482758625
+        ],
+        [
+          474.2319999999999,
+          342.7397413793104
+        ],
+        [
+          488.9680000000001,
+          331.3164137931035
+        ],
+        [
+          503.22399999999993,
+          276.2273965517241
+        ],
+        [
+          517.96,
+          281.4481206896552
+        ],
+        [
+          532.6959999999999,
+          284.0265517241379
+        ],
+        [
+          546.952,
+          286.14996551724136
+        ],
+        [
+          561.688,
+          293.0949655172414
+        ],
+        [
+          575.952,
+          274.8064655172414
+        ],
+        [
+          590.688,
+          275.87615517241375
+        ],
+        [
+          605.424,
+          278.9894310344828
+        ],
+        [
+          619.208,
+          277.68824137931034
+        ],
+        [
+          633.944,
+          261.48324137931036
+        ],
+        [
+          648.2,
+          261.73868965517244
+        ],
+        [
+          662.9359999999999,
+          257.5637068965517
+        ],
+        [
+          677.2,
+          260.07827586206895
+        ],
+        [
+          691.928,
+          256.85324137931036
+        ],
+        [
+          706.664,
+          237.4631206896552
+        ],
+        [
+          720.928,
+          230.51013793103448
+        ],
+        [
+          735.664,
+          218.05703448275864
+        ],
+        [
+          749.92,
+          222.6231724137931
+        ],
+        [
+          764.6560000000001,
+          227.30106896551723
+        ],
+        [
+          779.392,
+          229.8156379310345
+        ],
+        [
+          792.7040000000001,
+          238.92396551724136
+        ],
+        [
+          807.44,
+          244.35224137931039
+        ],
+        [
+          821.6959999999999,
+          225.83224137931032
+        ],
+        [
+          836.4319999999999,
+          181.2405517241379
+        ],
+        [
+          850.6879999999999,
+          183.95468965517242
+        ],
+        [
+          865.424,
+          184.02653448275862
+        ],
+        [
+          880.16,
+          186.1818793103448
+        ],
+        [
+          894.4240000000001,
+          181.28844827586207
+        ],
+        [
+          909.16,
+          180.01120689655173
+        ],
+        [
+          923.4159999999999,
+          158.16239655172413
+        ]
+      ],
+      "label_source": "original SVG series path geometry, excluding legend"
+    },
+    {
+      "id": "watertown",
+      "file": "watertown.png",
+      "split": "confirm",
+      "family": "Wikimedia population chart, colored grid and labels",
+      "expected": "trace",
+      "size": [
+        960,
+        705
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Watertown,_NY_Population_Line_chart_1870-2020.svg",
+      "credit": "Lallint",
+      "license": "CC0 1.0",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Watertown%2C_NY_Population_Line_chart_1870-2020.svg/960px-Watertown%2C_NY_Population_Line_chart_1870-2020.svg.png",
+      "sha256": "19acd02c6cdbae5e45f79ea05a7b51c55854031a981d7e975755734d245157f1",
+      "box": [
+        85,
+        85,
+        932,
+        565
+      ],
+      "samples": [
+        [
+          170,
+          423
+        ],
+        [
+          255,
+          305
+        ],
+        [
+          339,
+          209
+        ],
+        [
+          424,
+          178
+        ],
+        [
+          509,
+          156
+        ],
+        [
+          593,
+          165
+        ],
+        [
+          678,
+          212
+        ],
+        [
+          763,
+          212
+        ],
+        [
+          847,
+          243
+        ]
+      ],
+      "label_source": "manual coarse curve positions; values printed at vertices, curve between is rendered geometry"
+    },
+    {
+      "id": "unemployment",
+      "file": "unemployment.png",
+      "split": "confirm",
+      "family": "FRED borderless shaded chart",
+      "expected": "abstain",
+      "size": [
+        1168,
+        450
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:US_1980s_unemployment.png",
+      "credit": "FRED, Federal Reserve Bank of St. Louis",
+      "license": "Public domain chart",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/US_1980s_unemployment.png",
+      "sha256": "564dcdb2edb3a9a2dcbb69a20355cda1546d96b2bc7820e13b25028ef47c5efc"
+    },
+    {
+      "id": "gdp",
+      "file": "gdp.webp",
+      "split": "confirm",
+      "family": "FRED chart",
+      "expected": "abstain",
+      "size": [
+        5308,
+        2080
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_GDP.webp",
+      "credit": "Wikideas1 / FRED",
+      "license": "CC0 1.0",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/United_States_GDP.webp",
+      "sha256": "406eedd703b095a26696f0b8cdbdccff4da4e3e70f43a0efd8c3f4fd4ea6a456"
+    },
+    {
+      "id": "trade",
+      "file": "trade.png",
+      "split": "confirm",
+      "family": "US trade, grey grid and colored markers",
+      "expected": "trace",
+      "size": [
+        978,
+        596
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:USTrade1991-2005.png",
+      "credit": "Tom Cool, US Census Bureau data",
+      "license": "Public Domain",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/USTrade1991-2005.png",
+      "sha256": "7edcb58d407d46cc450663939d5b0788412e0a50639f64ce5d6d14eb94acd424",
+      "box": [
+        65,
+        33,
+        958,
+        572
+      ],
+      "samples": [
+        [
+          154,
+          60
+        ],
+        [
+          244,
+          94
+        ],
+        [
+          333,
+          99
+        ],
+        [
+          422,
+          103
+        ],
+        [
+          512,
+          143
+        ],
+        [
+          601,
+          249
+        ],
+        [
+          690,
+          278
+        ],
+        [
+          779,
+          340
+        ],
+        [
+          869,
+          450
+        ]
+      ],
+      "label_source": "manual coarse curve positions; markers/labels may interrupt"
+    },
+    {
+      "id": "groundwater",
+      "file": "groundwater.jpg",
+      "split": "confirm",
+      "family": "USGS filled infographic",
+      "expected": "abstain",
+      "size": [
+        6668,
+        6668
+      ],
+      "page": "https://www.usgs.gov/media/images/usgs-provides-data-accurately-visualize-historic-groundwater-levels",
+      "credit": "USGS Water Resources Mission Area",
+      "license": "Public Domain",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/0415_relationships_complicated_06.jpg",
+      "sha256": "5f77c256ebcfc39b819122da8b9dd38d9ef91655f5146331c56833937dfab6f8"
+    },
+    {
+      "id": "truckee",
+      "file": "truckee.png",
+      "split": "confirm",
+      "family": "USGS multi/area chart",
+      "expected": "abstain",
+      "size": [
+        960,
+        640
+      ],
+      "page": "https://www.usgs.gov/media/images/truckee-river-streamflow-compared-pyramid-lake-elevation",
+      "credit": "USGS Nevada Water Science Center",
+      "license": "Public Domain",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/truckee_pyramidgraph.png",
+      "sha256": "a3ace956368e5ed89dd85e0b152932a56c8c3ed1cf89eab5151237c6df3f66b3"
+    },
+    {
+      "id": "p304",
+      "file": "p304.jpg",
+      "split": "confirm",
+      "family": "USGS partial blue trace and second black series",
+      "expected": "abstain",
+      "size": [
+        500,
+        267
+      ],
+      "page": "https://www.usgs.gov/media/images/water-level-and-cgps-data-delta-mendota-canal-cgps-site-p304",
+      "credit": "USGS Land Subsidence in California; data UNAVCO and Luhdorff & Scalmanini Consulting Engineers",
+      "license": "Public Domain (USGS media page)",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/31j6_lsce_with-P304_ms.jpg",
+      "sha256": "c06700f1ad0ce7cc49a84c0e5eb4d7dfe7e6e995a232f31affb639a1791a5c8f"
+    },
+    {
+      "id": "santiam",
+      "file": "santiam.png",
+      "split": "confirm",
+      "family": "USGS monochrome with occluding annotations",
+      "expected": "abstain",
+      "size": [
+        2235,
+        555
+      ],
+      "page": "https://www.usgs.gov/media/images/north-santiam-greens-bridge-14184100",
+      "credit": "USGS Oregon Water Science Center",
+      "license": "Public Domain",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/HyrophoneAudioGraph.png",
+      "sha256": "a1fab38c14c917b0b0e7ed72cb12ab9062c5bb8d82f94c79589d3345a5cc761d"
+    },
+    {
+      "id": "wells",
+      "file": "wells.jpg",
+      "split": "confirm",
+      "family": "USGS two colored series",
+      "expected": "abstain",
+      "size": [
+        1619,
+        753
+      ],
+      "page": "https://www.usgs.gov/media/images/two-well-depths",
+      "credit": "USGS Water Resources Mission Area",
+      "license": "Public Domain",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/2018Jan_combinedgraph.jpg",
+      "sha256": "a483eb20d83b22bf44fab6168fd568a2e0de3053cae34147aba8100bf2469aac"
+    },
+    {
+      "id": "repo-bar_chart.png",
+      "file": "examples/images/bar_chart.png",
+      "repo_file": true,
+      "split": "confirm",
+      "family": "known repository controls",
+      "expected": "abstain",
+      "size": [
+        640,
+        420
+      ],
+      "sha256": "8b27715de5112a20d5b89eb83be5d310cf5e57f69549755dc22f6971a2274ddd"
+    },
+    {
+      "id": "repo-app_ui.png",
+      "file": "examples/images/app_ui.png",
+      "repo_file": true,
+      "split": "confirm",
+      "family": "known repository controls",
+      "expected": "abstain",
+      "size": [
+        390,
+        700
+      ],
+      "sha256": "d380b913880fdad32e2bc0d006016fabe1e833f865dc20076913ed12c52a70e5"
+    },
+    {
+      "id": "repo-price_table.png",
+      "file": "examples/images/price_table.png",
+      "repo_file": true,
+      "split": "confirm",
+      "family": "known repository controls",
+      "expected": "abstain",
+      "size": [
+        560,
+        400
+      ],
+      "sha256": "2d6e67265bab7b58e4c42679dac5c9a36781580adc8ddf21c0644622fcc1d8a1"
+    },
+    {
+      "id": "repo-street_scene.jpg",
+      "file": "examples/images/street_scene.jpg",
+      "repo_file": true,
+      "split": "confirm",
+      "family": "known repository controls",
+      "expected": "abstain",
+      "size": [
+        800,
+        533
+      ],
+      "sha256": "9dec1a20f551aaa80a78c5a7cbfeaf3457c074082ffd6c2b1a6a3d18e38d90cb"
+    },
+    {
+      "id": "repo-landscape.jpg",
+      "file": "examples/images/landscape.jpg",
+      "repo_file": true,
+      "split": "confirm",
+      "family": "known repository controls",
+      "expected": "abstain",
+      "size": [
+        800,
+        533
+      ],
+      "sha256": "3b5e988a302a64299f02ccaf4787ccd4110c037cfe61eae76eed48c4a2377cbc"
+    }
+  ]
+}
