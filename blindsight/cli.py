@@ -26,7 +26,7 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="output format (default: text)")
     parser.add_argument("-m", "--modules",
                         help=f"comma-separated subset to run. built-in choices: {','.join(_ALL_MODULES)} "
-                             "(diagram and containment require explicit selection; add --enable-plugins for third-party modules)")
+                             "(diagram, containment and scoped_diagram require explicit selection; add --enable-plugins for third-party modules)")
     parser.add_argument("--max-chars", type=int, help="optional text output character budget (whole sections only)")
     parser.add_argument("--codes-backend", choices=codes.BACKENDS, default="opencv",
                         help="decoder for codes (zxing requires blindsight[codes])")

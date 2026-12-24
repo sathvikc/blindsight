@@ -27,6 +27,73 @@ def _valid_id(value: Any, count: int) -> bool:
     return type(value) is int and 0 <= value < count
 
 
+def _diagram_path(data: Any, start: int, end: int, *, directed: bool) -> list[int] | None:
+    """Validate the graph and return its shortest observed link path."""
+    from collections import defaultdict, deque
+
+    malformed = "malformed diagram graph data"
+    count = len(_indexed_records(data, "nodes", malformed))
+    links = data.get("links")
+    if not isinstance(links, list):
+        raise ValueError(malformed)
+    neighbors = defaultdict(list)
+    for index, link in enumerate(links):
+        if not isinstance(link, dict):
+            raise ValueError(malformed)
+        ends, heads = link.get("ends"), link.get("heads")
+        if (not isinstance(ends, list) or len(ends) != 2
+                or not all(_valid_id(i, count) for i in ends)
+                or ends[0] == ends[1] or not isinstance(heads, list)
+                or not all(_valid_id(i, count) and i in ends for i in heads)
+                or len(set(heads)) != len(heads)):
+            raise ValueError(malformed)
+        a, b = ends
+        for u, v in ((a, b), (b, a)):
+            if not directed or v in heads:
+                neighbors[u].append((v, index))
+    if not all(_valid_id(i, count) for i in (start, end)):
+        raise ValueError("expected diagram node IDs from this descriptor")
+    queue = deque([start])
+    previous = {start: None}
+    while queue:
+        node = queue.popleft()
+        if node == end:
+            path = []
+            while node != start:
+                node, index = previous[node]
+                path.append(index)
+            return path[::-1]
+        for target, index in neighbors[node]:
+            if target not in previous:
+                previous[target] = node, index
+                queue.append(target)
+    return None
+
+
+def _containment_parents(data: Any) -> list[int | None]:
+    """Validate and snapshot a forest, iteratively rejecting cycles."""
+    malformed = "malformed containment frame data"
+    frames = _indexed_records(data, "frames", malformed)
+    parents = []
+    for frame in frames:
+        if "parent" not in frame:
+            raise ValueError(malformed)
+        parent = frame["parent"]
+        if parent is not None and not _valid_id(parent, len(frames)):
+            raise ValueError(malformed)
+        parents.append(parent)
+    settled = set()
+    for node in range(len(parents)):
+        seen = set()
+        while node is not None and node not in settled:
+            if node in seen:
+                raise ValueError(malformed)
+            seen.add(node)
+            node = parents[node]
+        settled.update(seen)
+    return parents
+
+
 @dataclass
 class ModuleResult:
     """Outcome of a single extraction module.
@@ -89,48 +156,10 @@ class ImageDescriptor:
         measured graph are a caller error. Malformed available graph data also
         raise ValueError. IDs are local to this extraction.
         """
-        from collections import defaultdict, deque
-
         result = self.get("diagram")
         if result is None or not result.available:
             return None
-        malformed = "malformed diagram graph data"
-        count = len(_indexed_records(result.data, "nodes", malformed))
-        links = result.data.get("links")
-        if not isinstance(links, list):
-            raise ValueError(malformed)
-        neighbors = defaultdict(list)
-        for index, link in enumerate(links):
-            if not isinstance(link, dict):
-                raise ValueError(malformed)
-            ends, heads = link.get("ends"), link.get("heads")
-            if (not isinstance(ends, list) or len(ends) != 2
-                    or not all(_valid_id(i, count) for i in ends)
-                    or ends[0] == ends[1] or not isinstance(heads, list)
-                    or not all(_valid_id(i, count) and i in ends for i in heads)
-                    or len(set(heads)) != len(heads)):
-                raise ValueError(malformed)
-            a, b = ends
-            for u, v in ((a, b), (b, a)):
-                if not directed or v in heads:
-                    neighbors[u].append((v, index))
-        if not all(_valid_id(i, count) for i in (start, end)):
-            raise ValueError("expected diagram node IDs from this descriptor")
-        queue = deque([start])
-        previous = {start: None}
-        while queue:
-            node = queue.popleft()
-            if node == end:
-                path = []
-                while node != start:
-                    node, index = previous[node]
-                    path.append(index)
-                return path[::-1]
-            for target, index in neighbors[node]:
-                if target not in previous:
-                    previous[target] = node, index
-                    queue.append(target)
-        return None
+        return _diagram_path(result.data, start, end, directed=directed)
 
     def _containment_parents(self) -> list[int | None] | None:
         """Validate the measured forest and snapshot only fields queries use.
@@ -141,26 +170,7 @@ class ImageDescriptor:
         result = self.get("containment")
         if result is None or not result.available:
             return None
-        malformed = "malformed containment frame data"
-        frames = _indexed_records(result.data, "frames", malformed)
-        parents = []
-        for frame in frames:
-            if "parent" not in frame:
-                raise ValueError(malformed)
-            parent = frame["parent"]
-            if parent is not None and not _valid_id(parent, len(frames)):
-                raise ValueError(malformed)
-            parents.append(parent)
-        settled = set()
-        for node in range(len(parents)):
-            seen = set()
-            while node is not None and node not in settled:
-                if node in seen:
-                    raise ValueError(malformed)
-                seen.add(node)
-                node = parents[node]
-            settled.update(seen)
-        return parents
+        return _containment_parents(result.data)
 
     def containment_path(self, ancestor: int, child: int) -> list[int] | None:
         """Return frame IDs from ancestor to child, or None without a measured path.
@@ -194,6 +204,48 @@ class ImageDescriptor:
         if not _valid_id(parent, len(parents)):
             raise ValueError("expected containment frame ID from this descriptor")
         return [i for i, enclosing in enumerate(parents) if enclosing == parent]
+
+    def scoped_diagram_path(
+        self, frame: int, start: int, end: int, *, directed: bool = True
+    ) -> dict[str, list[int]] | None:
+        """Return frame ancestry and observed link IDs within one frame.
+
+        Frame and node IDs belong to the opt-in scoped_diagram result. Node
+        IDs are local to that frame's graph, not globally interchangeable.
+        No path is inferred across scopes. None means the scope or route was
+        not supported (including omitted/unavailable extraction).
+        """
+        result = self.get("scoped_diagram")
+        if result is None or not result.available:
+            return None
+        data = result.data
+        malformed = "malformed scoped diagram data"
+        if not isinstance(data, dict):
+            raise ValueError(malformed)
+        parents = _containment_parents(data.get("containment"))
+        if not _valid_id(frame, len(parents)):
+            raise ValueError("expected scoped diagram frame ID")
+        scopes = data.get("scopes")
+        if not isinstance(scopes, list):
+            raise ValueError(malformed)
+        by_frame = {}
+        for scope in scopes:
+            if (not isinstance(scope, dict)
+                    or not _valid_id(scope.get("frame"), len(parents))
+                    or scope["frame"] in by_frame
+                    or not isinstance(scope.get("graph"), dict)):
+                raise ValueError(malformed)
+            by_frame[scope["frame"]] = scope["graph"]
+        if frame not in by_frame:
+            return None
+        links = _diagram_path(by_frame[frame], start, end, directed=directed)
+        if links is None:
+            return None
+        chain = []
+        while frame is not None:
+            chain.append(frame)
+            frame = parents[frame]
+        return {"frames": chain[::-1], "links": links}
 
     def to_text(self, *, max_chars: int | None = None) -> str:
         """Render the descriptor as a single LLM-friendly text block."""

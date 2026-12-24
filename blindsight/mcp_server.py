@@ -434,6 +434,8 @@ def _probe_module(module) -> tuple[bool, str]:
         return True, "opt-in box connections"
     if module.NAME == "containment":
         return True, "opt-in rectangular enclosures"
+    if module.NAME == "scoped_diagram":
+        return True, "opt-in diagram routes inside witnessed frames"
     return True, "ready"
 
 

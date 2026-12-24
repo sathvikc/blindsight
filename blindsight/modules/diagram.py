@@ -235,7 +235,11 @@ def _trace(mask, first, last):
 def run(ctx: ImageContext) -> dict:
     if cv2 is None:
         raise ModuleUnavailable("opencv-python is not installed")
-    gray = ctx.gray
+    return _run_gray(ctx.gray)
+
+
+def _run_gray(gray: np.ndarray, *, scoped: bool = False) -> dict:
+    """Trace a raster; when scoped, refuse contacts that reach a crop edge."""
     h, w = gray.shape
     # Choose polarity from the perimeter. Preserve narrow antialiased strokes
     # on a light (or inverted dark) canvas without joining disconnected marks.
@@ -243,6 +247,11 @@ def run(ctx: ImageContext) -> dict:
         gray = 255 - gray
     ink = (gray < _INK_THRESHOLD).astype(np.uint8)
     boxes = _boxes(ink)
+    if scoped:
+        # A clipped outline is not a locally observed node. Leave its ink
+        # in the residual so it cannot hide additional contacts.
+        boxes = [(l, t, r, b) for l, t, r, b in boxes
+                 if 0 < l < r < w and 0 < t < b < h]
     nodes = [
         {"id": i, "box": [l / w, t / h, r / w, b / h]}
         for i, (l, t, r, b) in enumerate(boxes)
@@ -258,6 +267,9 @@ def run(ctx: ImageContext) -> dict:
                 rejected["contact_count"] += 1
                 continue
             x, y, a, b, _ = map(int, stats[label])
+            if scoped and (x == 0 or y == 0 or x + a == w or y + b == h):
+                rejected["crop_boundary"] += 1
+                continue
             mask = (labels[y : y + b, x : x + a] == label).astype(np.uint8)
             local = [Contact(i, (u - x, v - y), d) for i, (u, v), d in ports]
             result = _trace(mask, *local)
