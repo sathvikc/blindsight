@@ -128,7 +128,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="read-a-code"></a>
 <a name="locate-words-in-dense-documents"></a>
 <a name="ordinary-photographs-and-diagrams"></a>
-- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/reference/reading-images.md)
+- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/bb85348f225dd74303dd27aa90823bced65a4d10/docs/reference/reading-images.md)
 
 <a name="plugins"></a>
 - [Plugins](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/reference/plugins.md)
