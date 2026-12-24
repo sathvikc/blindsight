@@ -130,3 +130,27 @@ def test_relative_bbox_is_normalized(tmp_path):
     bbox = data["tables"][0]["bbox"]
     assert 0.0 <= bbox[0] < bbox[2] <= 1.0
     assert 0.0 <= bbox[1] < bbox[3] <= 1.0
+
+@pytest.mark.skipif(not _tesseract_available(), reason="tesseract not installed")
+def test_thick_rules_preserve_numeric_cells(tmp_path):
+    truth=[["Item","Qty","Amount"],["Oak","2","-47.25"],["Milk","3","19.05"]]
+    image=_ruled_table(truth)
+    d=ImageDraw.Draw(image)
+    for y in range(4):
+        yy=40+y*56
+        d.line((40,yy,490,yy),fill=0,width=6)
+    for x in range(4):
+        xx=40+x*150
+        d.line((xx,40,xx,208),fill=0,width=6)
+    assert _run(image,tmp_path)["tables"][0]["cells"] == truth
+
+
+def test_table_ocr_timeout_preserves_grid(tmp_path, monkeypatch):
+    if tables.pytesseract is None:
+        pytest.skip("pytesseract not installed")
+    def timed_out(*args, **kwargs):
+        assert kwargs["timeout"] == 10
+        raise RuntimeError("Tesseract process timeout")
+    monkeypatch.setattr(tables.pytesseract,"image_to_data",timed_out)
+    data=_run(_ruled_table([["Item","Amount"],["Oak","12.50"]]),tmp_path)
+    assert data["count"] == 1 and data["tables"][0]["cells"] is None

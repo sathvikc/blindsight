@@ -126,3 +126,20 @@ def test_paragraph_structure_is_reported(tmp_path):
     assert len(data["paragraphs"]) >= 2
     flat = [line for para in data["paragraphs"] for line in para]
     assert flat == data["lines"]
+
+
+def test_numeric_disagreement_requires_overlap():
+    a=dict(text="47.25",left=10,top=20,width=70,height=20)
+    b=dict(a,text="41.25",left=11)
+    c=dict(b,top=100)
+    assert ocr._numeric_conflicts([a],[b]) == [{"original":"47.25","alternative":"41.25"}]
+    assert ocr._numeric_conflicts([a],[c]) == []
+
+
+def test_ocr_timeout_is_bounded(monkeypatch):
+    def fake(*args,**kwargs):
+        assert kwargs["timeout"] == 10
+        raise RuntimeError("Tesseract process timeout")
+    monkeypatch.setattr(ocr.pytesseract,"image_to_data",fake)
+    with pytest.raises(RuntimeError,match="timeout"):
+        ocr._extract_words(Image.new("L",(20,20),255))

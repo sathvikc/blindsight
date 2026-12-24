@@ -121,7 +121,30 @@ def _cell_texts(ctx: ImageContext, bbox: tuple[int, int, int, int],
     if crop.width < 8 or crop.height < 8:
         return None
     try:
-        data = pytesseract.image_to_data(crop, output_type=Output.DICT)
+        # Compute both directional masks on the *same* untouched crop.
+        # Restrict line removal to the already verified ruling positions;
+        # short minus signs and decimal marks elsewhere remain intact.
+        gray = cv2.cvtColor(np.asarray(crop), cv2.COLOR_RGB2GRAY)
+        binary = cv2.adaptiveThreshold(gray, 255, cv2.ADAPTIVE_THRESH_MEAN_C,
+                                       cv2.THRESH_BINARY_INV, 15, 10)
+        hm = _line_mask(binary, horizontal=True)
+        vm = _line_mask(binary, horizontal=False)
+        mask = np.zeros_like(gray)
+        # Use the connected, long spans centered on grid coordinates, not
+        # every short stroke that survives morphological opening.
+        for y in ys:
+            center = round((y - y0) * crop.height / max(y1-y0, 1))
+            radius = max(2, round(4 * crop.height / max(y1-y0, 1)))
+            lo, hi = max(0, center-radius), min(crop.height, center+radius+1)
+            mask[lo:hi, :] |= hm[lo:hi, :]
+        for x in xs:
+            center = round((x - x0) * crop.width / max(x1-x0, 1))
+            radius = max(2, round(4 * crop.width / max(x1-x0, 1)))
+            lo, hi = max(0, center-radius), min(crop.width, center+radius+1)
+            mask[:, lo:hi] |= vm[:, lo:hi]
+        cleaned = gray.copy()
+        cleaned[mask != 0] = 255
+        data = pytesseract.image_to_data(cleaned, config="--psm 6", output_type=Output.DICT, timeout=10)
     except Exception:
         return None
 
@@ -219,7 +242,7 @@ def render(data: dict[str, Any]) -> list[str]:
             f"({table['position']}, ruled)")
         cells = table["cells"]
         if cells is None:
-            lines.append("  cells: text unavailable (tesseract missing)")
+            lines.append("  cells: text unavailable (OCR missing or failed)")
             continue
         for row in cells[:_MAX_RENDER_ROWS]:
             lines.append("  | " + " | ".join(_clip(c) for c in row) + " |")

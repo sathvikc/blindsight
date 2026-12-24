@@ -279,3 +279,14 @@ def test_oversized_inline_and_frame_recovery(monkeypatch):
     assert "byte limit" in results[0]["result"]["content"][0]["text"]
     assert results[1]["error"]["code"] == -32600
     assert results[2]["result"] == {}
+
+def test_read_text_exposes_numeric_disagreement(scene_path, monkeypatch):
+    def fake_run(ctx):
+        return {"word_count": 1, "confidence": 99, "paragraphs": [["Total 77.52"]],
+                "text": "Total 77.52", "lines": ["Total 77.52"], "position": "center",
+                "size": "normal", "line_boxes": [], "word_boxes": [], "pass": "original",
+                "numeric_disagreements": [{"original": "77.52", "alternate": "7752"}]}
+    monkeypatch.setattr(ocr, "run", fake_run)
+    responses = _roundtrip(_call(1, "read_text", {"source": scene_path}))
+    text = responses[0]["result"]["content"][0]["text"]
+    assert "99% (uncertain)" in text and "verify digits" in text

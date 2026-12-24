@@ -318,11 +318,13 @@ def _tool_read_text(args: dict[str, Any]) -> str:
         lines.append("No text detected.")
     else:
         conf = ocr.data["confidence"]
-        reliability = "reliable" if conf >= 75 else "uncertain"
+        reliability = "reliable" if conf >= 75 and not ocr.data.get("numeric_disagreements") else "uncertain"
         recovered = ocr.data.get("pass")
         suffix = (f", recovered via {recovered} pass"
                   if recovered not in (None, "original", "binarized") else "")
         lines.append(f"confidence: {conf}% ({reliability}{suffix})")
+        if ocr.data.get("numeric_disagreements"):
+            lines.append("numeric_disagreements: verify digits against image; OCR passes disagree")
         lines.append("")
         for para in ocr.data["paragraphs"]:
             lines.extend(para)

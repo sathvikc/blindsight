@@ -8,7 +8,7 @@ Hard images get extra candidate passes, each targeting a specific classical fail
 
 - **binarized** — upscale + Otsu threshold, for small or faint text; - **inverted** — for light text on a dark background (slides, terminals), attempted only when the image is actually dark; - **deskewed** — for tilted scans and photographed documents, attempted only when the ink's minimum-area rectangle shows a measurable, plausible tilt.
 
-A candidate replaces the first pass only if it scores strictly higher on total confidence mass. When the first pass found *nothing*, a candidate is accepted only with strong evidence (several words at solid confidence), so honest negatives — a photo with no text — are never turned into hallucinated text by the extra passes.
+A candidate replaces the first pass only if it scores strictly higher on total confidence mass. When the first pass found *nothing*, a candidate is accepted only with strong evidence (several words at solid confidence), so honest negatives — a photo with no text — are less likely to produce false text in the extra passes.
 """
 
 from __future__ import annotations
@@ -69,7 +69,7 @@ def _size_label(height: float, image_height: int) -> str:
 
 def _extract_words(pil: Image.Image) -> list[dict[str, Any]]:
     """Run Tesseract on one image and return kept word records."""
-    data = pytesseract.image_to_data(pil, output_type=Output.DICT)
+    data = pytesseract.image_to_data(pil, output_type=Output.DICT, timeout=10)
     words: list[dict[str, Any]] = []
     for i, text in enumerate(data["text"]):
         text = text.strip()
@@ -247,6 +247,34 @@ def _beats(current: list[dict[str, Any]],
             and _conf_mass(candidate) / len(candidate) >= _RESCUE_MIN_CONF)
 
 
+def _numeric_conflicts(first: list[dict[str, Any]],
+                       later: list[dict[str, Any]]) -> list[dict[str, str]]:
+    """Flag competing digit readings at substantially overlapping word boxes.
+
+    This is disagreement evidence, not proof either reading is correct.
+    Restrict the comparison to digit-bearing words with overlapping geometry;
+    it cannot discover every segmentation or recognition error.
+    """
+    conflicts: list[dict[str, str]] = []
+    for a in first[:500]:
+        if not any(ch.isdigit() for ch in a["text"]):
+            continue
+        for b in later[:500]:
+            if a["text"] == b["text"] or not any(ch.isdigit() for ch in b["text"]):
+                continue
+            ax, ay, aw, ah = (a[k] for k in ("left", "top", "width", "height"))
+            bx, by, bw, bh = (b[k] for k in ("left", "top", "width", "height"))
+            overlap = max(0, min(ax+aw,bx+bw)-max(ax,bx))*max(0,min(ay+ah,by+bh)-max(ay,by))
+            union = aw*ah+bw*bh-overlap
+            if union > 0 and overlap/union >= 0.5:
+                conflict = {"original": a["text"], "alternative": b["text"]}
+                if conflict not in conflicts:
+                    conflicts.append(conflict)
+                if len(conflicts) >= 20:
+                    return conflicts
+    return conflicts
+
+
 def run(ctx: ImageContext) -> dict[str, Any]:
     if pytesseract is None:
         raise ModuleUnavailable("pytesseract is not installed (pip install pytesseract)")
@@ -257,6 +285,8 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         raise ModuleUnavailable(f"tesseract binary not available: {exc}") from exc
 
     used_pass = "original"
+    conflicts = []
+    original_words = words
     # Candidate passes run when the first pass is shaky *or* empty. Empty is
     # allowed because tilted or inverted text often yields zero words rather
     # than low-confidence words — but then the rescue bar in _beats applies,
@@ -269,6 +299,9 @@ def run(ctx: ImageContext) -> dict[str, Any]:
             except Exception:  # pragma: no cover - candidates are best-effort
                 continue
             alt = _map_words(alt, mapper)
+            for conflict in _numeric_conflicts(original_words, alt):
+                if conflict not in conflicts and len(conflicts) < 20:
+                    conflicts.append(conflict)
             if _beats(words, alt):
                 words, used_pass = alt, name
 
@@ -321,13 +354,14 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         "position": position,
         "size": size,
         "pass": used_pass,
+        **({"numeric_disagreements": conflicts} if conflicts else {}),
     }
 
 
 def render(data: dict[str, Any]) -> list[str]:
     if data["word_count"] == 0:
         return ["text: (none detected)"]
-    reliability = "reliable" if (data["confidence"] or 0) >= 75 else "uncertain"
+    reliability = "reliable" if (data["confidence"] or 0) >= 75 and not data.get("numeric_disagreements") else "uncertain"
     # Lines join with " / ", paragraph breaks with " // " — one string, but the
     # document's structure survives for the model to read.
     paragraphs = data.get("paragraphs") or [data.get("lines") or [data["text"]]]
@@ -338,6 +372,8 @@ def render(data: dict[str, Any]) -> list[str]:
         f"position: {data['position']}",
         f"size: {data['size']}",
     ]
+    if data.get("numeric_disagreements"):
+        lines.append("numeric_disagreements: verify digits against image; OCR passes disagree")
     if data.get("pass") not in (None, "original", "binarized"):
         # Worth a token: the model learns the text was recovered from an
         # inverted or tilted image, which explains residual oddities.
