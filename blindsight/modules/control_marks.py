@@ -79,12 +79,47 @@ def _geometry(box, mask, gray):
     for px,py in [(x,y),(x+w-1,y),(x+w-1,y+h-1),(x,y+h-1)]:
         z=gray[max(0,py-tol):py+tol+1,max(0,px-tol):px+tol+1]
         corner.append(bool(np.min(z)<bg-_MIN_STEP))
-    if square and (sum(corner)>=3 or not circle):
+    if square and sum(corner)==4:
         kind='square';support=counts;quality=min(counts)/12+.15*sum(corner)/4
     elif circle:
         kind='circle';support=sectors;quality=min(sectors)/8+.15*(4-sum(corner))/4
     else:return None
+    # Validate the outer perimeter, not an inscribed box in a thick glyph.
+    # All four near-corner neighbourhoods must support a square; a line
+    # continuing along the edge beyond a corner is evidence of a shared grid.
+    if kind=='square':
+        near=max(1,round(.06*s))
+        def dark_at(yy,xx):return gray[yy,xx]<bg-_MIN_STEP
+        close=[]
+        for px,py in [(x,y),(x+w-1,y),(x+w-1,y+h-1),(x,y+h-1)]:
+            close.append(np.any(dark_at(slice(py-near,py+near+1),slice(px-near,px+near+1))))
+        if not all(close):return None
+        extension=max(3,round(.30*s)); skip=max(2,round(.12*s))
+        for px,py,dx,dy in [(x,y,-1,0),(x,y,0,-1),(x+w-1,y,1,0),(x+w-1,y,0,-1),
+                            (x+w-1,y+h-1,1,0),(x+w-1,y+h-1,0,1),(x,y+h-1,-1,0),(x,y+h-1,0,1)]:
+            ts=np.arange(skip,extension+1)
+            hits_ext=[]
+            for k in range(-near,near+1):
+                xx=px+dx*ts+(k if dy else 0)
+                yy=py+dy*ts+(k if dx else 0)
+                hits_ext.append(dark_at(yy,xx))
+            if np.mean(np.any(hits_ext,axis=0))>=.80:return None
+        # A proposed edge should align with the exterior, not be buried inside
+        # a stroke or an adjacent outlined cell. Inspect strips just outside.
+        d=max(2,round(.14*s)); xxs=np.rint(x+np.linspace(.20,.80,12)*(w-1)).astype(int)
+        yys=np.rint(y+np.linspace(.20,.80,12)*(h-1)).astype(int)
+        outside=[dark_at(y-d,xxs),dark_at(y+h-1+d,xxs),dark_at(yys,x-d),dark_at(yys,x+w-1+d)]
+        if sum(np.mean(a)>.20 for a in outside)>=2:return None
     if kind=='circle':
+        # A rotated square can satisfy coarse ring samples; its outer
+        # radius still varies substantially with angle. Measure the farthest
+        # dark sample on 64 rays, allowing finite-pixel error at small scales.
+        angles=np.arange(64)*2*np.pi/64
+        radii=np.linspace(.60,1.32,37)
+        rx=np.rint(cx+radii[:,None]*((w-1)/2)*np.cos(angles)).astype(int)
+        ry=np.rint(cy+radii[:,None]*((h-1)/2)*np.sin(angles)).astype(int)
+        radial=np.max(np.where(gray[ry,rx]<bg-_MIN_STEP,radii[:,None],0),axis=0)
+        if np.percentile(radial,90)-np.percentile(radial,10)>max(.17,3.4/s):return None
         delta=max(2,round(s*.16))
         xx=np.rint(cx+((w-1)/2+delta)*np.cos(theta)).astype(int)
         yy=np.rint(cy+((h-1)/2+delta)*np.sin(theta)).astype(int)
