@@ -63,3 +63,27 @@ def test_short_runs_never_merge():
     kept, gradients = merge_gradients(list(pair))
     assert gradients == []
     assert len(kept) == 2
+
+
+def _vertical_bars(edges):
+    return [{"name": "blue", "background": False,
+             "bbox": [0.1 + i * .13, edge - .25, .17 + i * .13, edge]}
+            for i, edge in enumerate(edges)]
+
+
+def _horizontal_bars(edges):
+    return [{"name": "blue", "background": False,
+             "bbox": [edge, .1 + i * .13, edge + .25, .17 + i * .13]}
+            for i, edge in enumerate(edges)]
+
+
+def test_baseline_rejects_chained_staggered_edges():
+    from blindsight.relations import baseline_groups
+    assert baseline_groups(_vertical_bars([.72, .74, .76, .78, .80])) == []
+    assert len(baseline_groups(_vertical_bars([.72, .73, .74]))[0]["elements"]) == 3
+
+
+def test_left_edge_rejects_chained_staggered_edges():
+    from blindsight.relations import left_edge_groups
+    assert left_edge_groups(_horizontal_bars([.12, .14, .16, .18, .20])) == []
+    assert len(left_edge_groups(_horizontal_bars([.12, .13, .14]))[0]["elements"]) == 3

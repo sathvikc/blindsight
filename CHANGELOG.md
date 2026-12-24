@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] — Unreleased
+
+- Reject full alignment runs whose edge span exceeds the existing tolerance even when all neighboring edges are close. See the [rendered chart evidence benchmark](benchmark/charts/README.md).
+
 ## [0.6.2] — Unreleased
 
 - Layout checks local connected-component support for large sparse frame-like regions before emitting associations. The new [connected-surface UI benchmark](benchmark/ui-occupancy/README.md) records six removed false links without observed loss of verified valid associations.

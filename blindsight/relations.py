@@ -19,7 +19,8 @@ from typing import Any
 # full-width band (a compositional layer such as sky, header, ground).
 _BAND_MIN_WIDTH = 0.9
 
-# Edges within this fraction of the image extent are considered aligned.
+# The entire group's edge span, not just each neighbor, must fit this
+# fraction of image extent to be called aligned.
 _ALIGN_TOL = 0.03
 
 # Aligned elements must number at least this many: two edges coincide by
@@ -212,6 +213,11 @@ def baseline_groups(regions: list[dict[str, Any]]) -> list[dict[str, Any]]:
     for group in groups:
         if len(group) < _MIN_GROUP:
             continue
+        # Neighbor chaining can span much farther than the tolerance, e.g.
+        # floating bars with successively higher starts. Abstain on that run
+        # rather than invent a shared baseline or arbitrarily split it.
+        if group[-1]["bbox"][3] - group[0]["bbox"][3] > _ALIGN_TOL + 1e-9:
+            continue
         if sum(r["bbox"][3] for r in group) / len(group) < _BASELINE_MIN_Y:
             continue
         widths = [r["bbox"][2] - r["bbox"][0] for r in group]
@@ -255,6 +261,9 @@ def left_edge_groups(regions: list[dict[str, Any]]) -> list[dict[str, Any]]:
     result: list[dict[str, Any]] = []
     for group in groups:
         if len(group) < _MIN_GROUP:
+            continue
+        # Same whole-span veto as the vertical baseline; no staircase.
+        if group[-1]["bbox"][0] - group[0]["bbox"][0] > _ALIGN_TOL + 1e-9:
             continue
         if sum(r["bbox"][0] for r in group) / len(group) > _LEFT_EDGE_MAX_X:
             continue
