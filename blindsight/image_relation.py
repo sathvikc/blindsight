@@ -23,6 +23,7 @@ _MIN_HULL_FRACTION = .10  # reject a cluster in one corner of a query
 _MIN_SPAN = .35
 _MIN_GRID_CELLS = 6
 _MIN_COVERAGE = .97
+_MIN_COMPARISON_CELL_RETENTION = .20  # small cells may contain a localized patch
 _MAX_MEAN_ERROR = 14  # pixel intensity agreement after fixed smoothing
 _MAX_CELL_ERROR = 28  # guard against a matching logo inside unrelated content
 _MAX_EDGE_MEAN = 32
@@ -98,7 +99,7 @@ def _fit(pairs, qpts, rpts, shape):
     }, None
 
 
-def _pixel_agreement(matrix, query, reference):
+def _pixel_agreement(matrix, query, reference, *, exclusion=None):
     """Independent broad appearance check; not a proof that all pixels match."""
     qh,qw = query.shape[:2]
     rh,rw = reference.shape[:2]
@@ -119,6 +120,16 @@ def _pixel_agreement(matrix, query, reference):
     coverage = float(valid.sum()/max(1,(qw-4)*(qh-4)))
     if coverage < _MIN_COVERAGE:
         return None, "insufficient_overlap"
+    if exclusion is not None:
+        # Called only by the distinct change-comparison operation. Require
+        # broad retained evidence, never relax the strict locator's defaults.
+        retained = valid & ~exclusion
+        for yy in np.array_split(np.arange(qh),4):
+            for xx in np.array_split(np.arange(qw),4):
+                grid=np.ix_(yy,xx)
+                if retained[grid].sum() < _MIN_COMPARISON_CELL_RETENTION*valid[grid].sum():
+                    return None, "comparison_grid_coverage"
+        valid=retained
     q = cv2.GaussianBlur(query,(5,5),1.0).astype(np.float32)
     r = cv2.GaussianBlur(aligned,(5,5),1.0).astype(np.float32)
     error = np.abs(q-r).mean(axis=2)
@@ -152,7 +163,7 @@ def _pixel_agreement(matrix, query, reference):
             "edge_pixel_count":int(ink.sum())}, None
 
 
-def _alternative(rows, fitted, qpts, rpts, qshape, query, reference):
+def _alternative(rows, fitted, qpts, rpts, qshape, query, reference, pixel_check=_pixel_agreement):
     """Look for a competing fitted placement among nearby descriptor matches.
 
     This is bounded evidence against repetitive images, not exhaustive search.
@@ -179,7 +190,7 @@ def _alternative(rows, fitted, qpts, rpts, qshape, query, reference):
     delta=np.linalg.norm(corners@(M[:,:2]-alt[:,:2]).T+M[:,2]-alt[:,2],axis=1)
     if delta.max()<max(10,.04*math.hypot(w,h)):
         return False
-    pixels,_=_pixel_agreement(alt,query,reference)
+    pixels,_=pixel_check(alt,query,reference)
     return pixels is not None
 
 
@@ -193,6 +204,69 @@ def _normalize(matrix, qshape, rshape):
     return np.column_stack((linear,trans))
 
 
+def _load_working_image(path):
+    """Pairwise operations need only working arrays and encoded dimensions."""
+    ctx = load_context(str(path), max_side=_MAX_SIDE)
+    ctx.pil.close()  # release the original before opening the other image
+    return ctx
+
+
+def _locate_loaded(q, r, *, pixel_check=_pixel_agreement, method="sift_similarity_pixel_check"):
+    """The same location evidence, reusable without decoding either input again."""
+    if cv2 is None or not hasattr(cv2,"SIFT_create"):
+        raise RuntimeError("image location requires OpenCV with SIFT")
+    result={"status":"abstain","query_size":[q.width,q.height],
+            "reference_size":[r.width,r.height],
+            "query_working_size":[q.gray.shape[1],q.gray.shape[0]],
+            "reference_working_size":[r.gray.shape[1],r.gray.shape[0]],
+            "method":method,"coordinate_frame":"encoded-image-normalized",
+            "exif_applied":False}
+    def abstain(reason):
+        return {**result,"reason":reason}
+    if min(*q.gray.shape,*r.gray.shape)<32:
+        return abstain("image_too_small")
+    qpts,qd=_features(q.gray);rpts,rd=_features(r.gray)
+    if qd is None or rd is None or min(len(qpts),len(rpts))<_MIN_FEATURES:
+        return abstain("insufficient_features")
+    matcher=cv2.BFMatcher(cv2.NORM_L2)
+    rows=matcher.knnMatch(qd,rd,k=4)
+    reverse={m.queryIdx:m.trainIdx for m in matcher.match(rd,qd)}
+    pairs=[row[0] for row in rows if len(row)>=2
+           and row[0].distance < _RATIO * row[1].distance
+           and reverse.get(row[0].trainIdx)==row[0].queryIdx]
+    fit,reason=_fit(pairs,qpts,rpts,q.gray.shape)
+    if fit is None:
+        return abstain(reason)
+    pixels,reason=pixel_check(fit["matrix"],q.rgb,r.rgb)
+    if pixels is None:
+        return abstain(reason)
+    if _alternative(rows,fit,qpts,rpts,q.gray.shape,q.rgb,r.rgb,pixel_check):
+        return abstain("competing_placement")
+    norm=_normalize(fit["matrix"],q.gray.shape,r.gray.shape)
+    corners=np.array([[0,0],[1,0],[1,1],[0,1]],float)
+    mapped=corners@norm[:,:2].T+norm[:,2]
+    qxy=(fit["query"]+.5)/[q.gray.shape[1],q.gray.shape[0]]
+    rxy=(fit["reference"]+.5)/[r.gray.shape[1],r.gray.shape[0]]
+    # At most one actual observed correspondence per 4x4 query cell,
+    # with deterministic order rather than disclosing all feature descriptors.
+    witnesses={}
+    for a,b in zip(qxy,rxy):
+        cell=(min(3,int(a[1]*4)),min(3,int(a[0]*4)))
+        if cell not in witnesses:
+            witnesses[cell]={"query":[round(float(x),8) for x in a],
+                             "reference":[round(float(x),8) for x in b]}
+    return {**result,"status":"mapped",
+            "query_to_reference":np.round(norm,10).tolist(),
+            "reference_quad":np.round(mapped,8).tolist(),
+            "evidence":{"inlier_count":fit["count"],"distinct_matches":fit["matches"],
+                        "median_residual_reference_working_px":round(fit["median"],5),
+                        "max_residual_reference_working_px":round(fit["max"],5),
+                        "query_inlier_hull_fraction":round(fit["hull"],5),
+                        "query_occupied_grid_cells":fit["cells"],
+                        "pixels":{key:round(value,5) if isinstance(value,float) else value for key,value in pixels.items()},
+                        "observed_correspondences":[witnesses[k] for k in sorted(witnesses)]}}
+
+
 def locate_image(query: str | PathLike[str], reference: str | PathLike[str]) -> dict:
     """Locate a textured whole query within a reference using classical evidence.
 
@@ -202,66 +276,7 @@ def locate_image(query: str | PathLike[str], reference: str | PathLike[str]) -> 
     """
     if cv2 is None or not hasattr(cv2,"SIFT_create"):
         raise RuntimeError("image location requires OpenCV with SIFT")
-    q=load_context(str(query),max_side=_MAX_SIDE)
-    try:
-        r=load_context(str(reference),max_side=_MAX_SIDE)
-    except Exception:
-        q.pil.close()
-        raise
-    try:
-        result={"status":"abstain","query_size":[q.width,q.height],
-                "reference_size":[r.width,r.height],
-                "query_working_size":[q.gray.shape[1],q.gray.shape[0]],
-                "reference_working_size":[r.gray.shape[1],r.gray.shape[0]],
-                "method":"sift_similarity_pixel_check","coordinate_frame":"encoded-image-normalized",
-                "exif_applied":False}
-        def abstain(reason):
-            return {**result,"reason":reason}
-        if min(*q.gray.shape,*r.gray.shape)<32:
-            return abstain("image_too_small")
-        qpts,qd=_features(q.gray);rpts,rd=_features(r.gray)
-        if qd is None or rd is None or min(len(qpts),len(rpts))<_MIN_FEATURES:
-            return abstain("insufficient_features")
-        matcher=cv2.BFMatcher(cv2.NORM_L2)
-        rows=matcher.knnMatch(qd,rd,k=4)
-        reverse={m.queryIdx:m.trainIdx for m in matcher.match(rd,qd)}
-        pairs=[row[0] for row in rows if len(row)>=2
-               and row[0].distance < _RATIO * row[1].distance
-               and reverse.get(row[0].trainIdx)==row[0].queryIdx]
-        fit,reason=_fit(pairs,qpts,rpts,q.gray.shape)
-        if fit is None:
-            return abstain(reason)
-        pixels,reason=_pixel_agreement(fit["matrix"],q.rgb,r.rgb)
-        if pixels is None:
-            return abstain(reason)
-        if _alternative(rows,fit,qpts,rpts,q.gray.shape,q.rgb,r.rgb):
-            return abstain("competing_placement")
-        norm=_normalize(fit["matrix"],q.gray.shape,r.gray.shape)
-        corners=np.array([[0,0],[1,0],[1,1],[0,1]],float)
-        mapped=corners@norm[:,:2].T+norm[:,2]
-        qxy=(fit["query"]+.5)/[q.gray.shape[1],q.gray.shape[0]]
-        rxy=(fit["reference"]+.5)/[r.gray.shape[1],r.gray.shape[0]]
-        # At most one actual observed correspondence per 4x4 query cell,
-        # with deterministic order rather than disclosing all feature descriptors.
-        witnesses={}
-        for a,b in zip(qxy,rxy):
-            cell=(min(3,int(a[1]*4)),min(3,int(a[0]*4)))
-            if cell not in witnesses:
-                witnesses[cell]={"query":[round(float(x),8) for x in a],
-                                 "reference":[round(float(x),8) for x in b]}
-        return {**result,"status":"mapped",
-                "query_to_reference":np.round(norm,10).tolist(),
-                "reference_quad":np.round(mapped,8).tolist(),
-                "evidence":{"inlier_count":fit["count"],"distinct_matches":fit["matches"],
-                            "median_residual_reference_working_px":round(fit["median"],5),
-                            "max_residual_reference_working_px":round(fit["max"],5),
-                            "query_inlier_hull_fraction":round(fit["hull"],5),
-                            "query_occupied_grid_cells":fit["cells"],
-                            "pixels":{key:round(value,5) if isinstance(value,float) else value for key,value in pixels.items()},
-                            "observed_correspondences":[witnesses[k] for k in sorted(witnesses)]}}
-    finally:
-        q.pil.close()
-        r.pil.close()
+    return _locate_loaded(_load_working_image(query), _load_working_image(reference))
 
 
 def render_location(result: dict) -> str:

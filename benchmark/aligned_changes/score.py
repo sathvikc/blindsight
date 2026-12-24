@@ -80,11 +80,12 @@ def summarize(rows):
     out={}
     grouped=defaultdict(list)
     for row in rows:
-        for key in (row["kind"],row["kind"]+"/"+group(row),row["kind"]+"/"+row["variant"],"all"):
+        for key in dict.fromkeys((row["kind"],row["kind"]+"/"+group(row),row["kind"]+"/"+row["variant"],"all")):
             grouped[key].append(row)
     for k,rr in grouped.items():
         out[k]={"cases":len(rr),"located":sum(r["correct_location"] for r in rr),
                 "compared":sum(r["candidate"]["status"]=="compared" for r in rr),
+                "strict_located":sum(r.get("strict_correct_location",r["correct_location"]) for r in rr),
                 "wrong_or_unmatched_compared":sum(r["candidate"]["status"]=="compared" and not r["correct_location"] for r in rr),
                 "candidate_complete":sum(r["correct_location"] and r["candidate"]["status"]=="compared" and r["candidate_score"]["complete"] for r in rr),
                 "naive_complete":sum(r["correct_location"] and r["naive_score"]["complete"] for r in rr),
@@ -104,13 +105,14 @@ def run(root,split):
         started=time.perf_counter()
         candidate=compare_images(q,r)
         elapsed=time.perf_counter()-started
-        location=locate_image(q,r)
-        if location!=candidate["location"]:
-            raise RuntimeError("location changed: "+case["id"])
+        location=candidate["location"]
+        strict=locate_image(q,r)
+        strict_correct,strict_error=geometry(strict,case)
         correct,error=geometry(location,case)
         nb=naive(q,r,location)
         pb=[x["query_bbox"] for x in candidate.get("regions",[])]
         rows.append({**case,"correct_location":correct,"max_corner_error":error,
+                     "strict_location":strict,"strict_correct_location":strict_correct,"strict_max_corner_error":strict_error,
                      "candidate":candidate,"candidate_score":region_score(pb,case),
                      "naive_boxes":nb,"naive_score":region_score(nb,case),
                      "elapsed_ms":round(elapsed*1000,3)})
