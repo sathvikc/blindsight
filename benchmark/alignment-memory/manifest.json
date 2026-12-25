@@ -1,0 +1,79 @@
+[
+  {
+    "id": "stress-square",
+    "reference": "stress-square-r.png",
+    "query": "stress-square-q.png",
+    "size": [
+      1200,
+      1200
+    ],
+    "reference_sha256": "df093357fe55421ec0f0ca6b9ef77d3f7ac7925c0b2f76c0ef656467737b20cd",
+    "query_sha256": "990a0020c19fbbe9597fe587c2b71953ae9911579156110affbd281e185f6b3b"
+  },
+  {
+    "id": "stress-wide",
+    "reference": "stress-wide-r.png",
+    "query": "stress-wide-q.png",
+    "size": [
+      1200,
+      600
+    ],
+    "reference_sha256": "66acf14e4d3b79f6a2ac5b41be85fbf882433a9a471ac231ebfcda6c1ad86ee0",
+    "query_sha256": "e41905ea632fcc077ba7bb3772320478dc77fc8019573f0ea5b506b2906256ec"
+  },
+  {
+    "id": "stress-small",
+    "reference": "stress-small-r.png",
+    "query": "stress-small-q.png",
+    "size": [
+      600,
+      600
+    ],
+    "reference_sha256": "d1fdbeed108fcd592b4d8a451d1c5f6adc4bf79241ffcb3b822dcd3b0f230c02",
+    "query_sha256": "3a9a865e3bfa87483b5813d34e8825bfd08f96676db136628f65115d8bb12e5c"
+  },
+  {
+    "id": "stress-flat",
+    "reference": "stress-flat-r.png",
+    "query": "stress-flat-q.png",
+    "size": [
+      1200,
+      1200
+    ],
+    "reference_sha256": "1debca9a6193bf0d7dc668c91333385573fe68fbec281a065192104e3d5f0bf5",
+    "query_sha256": "c74c179f87033d71d7f9a0d0dc429358d50f368ff391b2dc268eac19a9298ac9"
+  },
+  {
+    "id": "grand-bay",
+    "reference": "grand-bay-r.png",
+    "query": "grand-bay-q.png",
+    "size": [
+      1336,
+      891
+    ],
+    "reference_sha256": "6506d2652591a71a701467ea2941de5b7a89146537211c741f60337be898b577",
+    "query_sha256": "9e826bb054b0045c23f3c08aadf580e14e7bf7e53236751881bdb28c22eae8ee"
+  },
+  {
+    "id": "denali",
+    "reference": "denali-r.png",
+    "query": "denali-q.png",
+    "size": [
+      1500,
+      1000
+    ],
+    "reference_sha256": "dc1ce2119c0e23771ad974c688c3f0e186078c6399127a6f7f2ec55babb3a845",
+    "query_sha256": "4002cf7e470f11174140129c89d352e6086399795de8e87da7e80a747cb471c9"
+  },
+  {
+    "id": "hurricane-season",
+    "reference": "hurricane-season-r.png",
+    "query": "hurricane-season-q.png",
+    "size": [
+      1024,
+      576
+    ],
+    "reference_sha256": "08f764fa235c1ff7eb51bd2b7085947315b23f9278fae2ba5f42f5e2dccba1c9",
+    "query_sha256": "0120c3d63dd0ce95347c30343cd1d038174377617a9bea7195a46327fd2d0b0b"
+  }
+]
