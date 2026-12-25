@@ -1,0 +1,1573 @@
+[
+  {
+    "file": "spreadsheet.png",
+    "family": "spreadsheet",
+    "source": "https://commons.wikimedia.org/wiki/File:Spreadsheet.png",
+    "license": "CC BY-SA 3.0; Stepri2003",
+    "source_sha256": "c3b05eaa47c15e762d18bfb6533a78c8e495c6a74ac75e876ee31381bfe67bb4",
+    "source_size": [
+      389,
+      268
+    ],
+    "crop": null,
+    "truth": [
+      {
+        "box": [
+          38,
+          20,
+          144,
+          40
+        ],
+        "text": "Date",
+        "closed": true
+      },
+      {
+        "box": [
+          144,
+          20,
+          218,
+          40
+        ],
+        "text": "Income",
+        "closed": true
+      },
+      {
+        "box": [
+          218,
+          20,
+          310,
+          40
+        ],
+        "text": "Expenses",
+        "closed": true
+      },
+      {
+        "box": [
+          310,
+          20,
+          377,
+          40
+        ],
+        "text": "Profit",
+        "closed": true
+      },
+      {
+        "box": [
+          38,
+          40,
+          144,
+          60
+        ],
+        "text": "2005-12-17",
+        "closed": true
+      },
+      {
+        "box": [
+          144,
+          40,
+          218,
+          60
+        ],
+        "text": "235 \u20ac",
+        "closed": true
+      },
+      {
+        "box": [
+          218,
+          40,
+          310,
+          60
+        ],
+        "text": "128 \u20ac",
+        "closed": true
+      },
+      {
+        "box": [
+          310,
+          40,
+          377,
+          60
+        ],
+        "text": "107 \u20ac",
+        "closed": true
+      },
+      {
+        "box": [
+          38,
+          60,
+          144,
+          80
+        ],
+        "text": "2005-12-18",
+        "closed": true
+      },
+      {
+        "box": [
+          144,
+          60,
+          218,
+          80
+        ],
+        "text": "311 \u20ac",
+        "closed": true
+      },
+      {
+        "box": [
+          310,
+          80,
+          377,
+          100
+        ],
+        "text": "-9 \u20ac",
+        "closed": true
+      },
+      {
+        "box": [
+          144,
+          220,
+          218,
+          240
+        ],
+        "text": "2.173 \u20ac",
+        "closed": true
+      },
+      {
+        "box": [
+          218,
+          220,
+          310,
+          240
+        ],
+        "text": "1.546 \u20ac",
+        "closed": true
+      }
+    ],
+    "negative": false,
+    "kind": "real",
+    "sha256": "c3b05eaa47c15e762d18bfb6533a78c8e495c6a74ac75e876ee31381bfe67bb4",
+    "size": [
+      389,
+      268
+    ]
+  },
+  {
+    "file": "merge.png",
+    "family": "visualeditor",
+    "source": "https://commons.wikimedia.org/wiki/File:VisualEditor_tables_post-merge_cell.png",
+    "license": "CC BY-SA 4.0; WhatamIdoing",
+    "source_sha256": "67381d2b6e02086328ea8f7e63597497ec09915b749cf5a0b17eda87e9e75070",
+    "source_size": [
+      419,
+      304
+    ],
+    "crop": null,
+    "truth": [
+      {
+        "box": [
+          16,
+          16,
+          75,
+          45
+        ],
+        "text": "Author",
+        "closed": true
+      },
+      {
+        "box": [
+          75,
+          16,
+          129,
+          45
+        ],
+        "text": "World",
+        "closed": true
+      },
+      {
+        "box": [
+          129,
+          16,
+          231,
+          45
+        ],
+        "text": "Source",
+        "closed": true
+      },
+      {
+        "box": [
+          231,
+          16,
+          418,
+          45
+        ],
+        "text": "Description",
+        "closed": true
+      },
+      {
+        "box": [
+          75,
+          45,
+          129,
+          119
+        ],
+        "text": "Middle Earth",
+        "closed": true
+      },
+      {
+        "box": [
+          75,
+          119,
+          129,
+          193
+        ],
+        "text": "Arda",
+        "closed": true
+      },
+      {
+        "box": [
+          16,
+          45,
+          75,
+          119
+        ],
+        "text": null,
+        "closed": false
+      },
+      {
+        "box": [
+          16,
+          119,
+          75,
+          193
+        ],
+        "text": null,
+        "closed": false
+      }
+    ],
+    "negative": false,
+    "kind": "real",
+    "sha256": "67381d2b6e02086328ea8f7e63597497ec09915b749cf5a0b17eda87e9e75070",
+    "size": [
+      419,
+      304
+    ]
+  },
+  {
+    "file": "split.png",
+    "family": "visualeditor",
+    "source": "https://commons.wikimedia.org/wiki/File:VisualEditor_tables_split_cells.png",
+    "license": "CC BY-SA 4.0; WhatamIdoing",
+    "source_sha256": "dff50aad52d72eef2bee0466f8fa0fc9357360df6287faef5c16a70c31241bfc",
+    "source_size": [
+      419,
+      304
+    ],
+    "crop": null,
+    "truth": [
+      {
+        "box": [
+          16,
+          16,
+          75,
+          45
+        ],
+        "text": "Author",
+        "closed": true
+      },
+      {
+        "box": [
+          75,
+          16,
+          129,
+          45
+        ],
+        "text": "World",
+        "closed": true
+      },
+      {
+        "box": [
+          129,
+          16,
+          231,
+          45
+        ],
+        "text": "Source",
+        "closed": true
+      },
+      {
+        "box": [
+          231,
+          16,
+          418,
+          45
+        ],
+        "text": "Description",
+        "closed": true
+      },
+      {
+        "box": [
+          75,
+          45,
+          129,
+          119
+        ],
+        "text": "Middle Earth",
+        "closed": true
+      },
+      {
+        "box": [
+          75,
+          119,
+          129,
+          193
+        ],
+        "text": "Arda",
+        "closed": true
+      },
+      {
+        "box": [
+          16,
+          45,
+          75,
+          119
+        ],
+        "text": "J. R. R. Tolkien",
+        "closed": true
+      },
+      {
+        "box": [
+          16,
+          119,
+          75,
+          193
+        ],
+        "text": "",
+        "closed": true
+      }
+    ],
+    "negative": false,
+    "kind": "real",
+    "sha256": "dff50aad52d72eef2bee0466f8fa0fc9357360df6287faef5c16a70c31241bfc",
+    "size": [
+      419,
+      304
+    ]
+  },
+  {
+    "file": "wip.jpg",
+    "family": "wip-accounting",
+    "source": "https://commons.wikimedia.org/wiki/File:WIP_Table_Excel_Data.jpg",
+    "license": "CC BY-SA 4.0",
+    "source_sha256": "5a51e1542f55c29076c255f540895b4479feacd29d790bb2113d63d02133c91b",
+    "source_size": [
+      1234,
+      307
+    ],
+    "crop": null,
+    "truth": [
+      {
+        "box": [
+          333,
+          130,
+          404,
+          145
+        ],
+        "text": "10,585,000",
+        "closed": true
+      },
+      {
+        "box": [
+          404,
+          130,
+          475,
+          145
+        ],
+        "text": "9,965,000",
+        "closed": true
+      },
+      {
+        "box": [
+          475,
+          130,
+          540,
+          145
+        ],
+        "text": "620,000",
+        "closed": true
+      },
+      {
+        "box": [
+          333,
+          145,
+          404,
+          160
+        ],
+        "text": "18,986,000",
+        "closed": true
+      },
+      {
+        "box": [
+          404,
+          145,
+          475,
+          160
+        ],
+        "text": "18,136,000",
+        "closed": true
+      },
+      {
+        "box": [
+          475,
+          145,
+          540,
+          160
+        ],
+        "text": "850,000",
+        "closed": true
+      }
+    ],
+    "negative": false,
+    "kind": "real",
+    "sha256": "5a51e1542f55c29076c255f540895b4479feacd29d790bb2113d63d02133c91b",
+    "size": [
+      1234,
+      307
+    ]
+  },
+  {
+    "file": "f8949-crop.png",
+    "family": "irs",
+    "source": "https://www.irs.gov/pub/irs-pdf/f8949.pdf",
+    "license": "US federal form; public domain",
+    "source_sha256": "77c25664b642c56b68ac921a26efb8799a3a3576257b512a2b3ccad0dd792c88",
+    "source_size": [
+      1445,
+      1870
+    ],
+    "crop": [
+      76,
+      755,
+      1370,
+      1565
+    ],
+    "truth": [
+      {
+        "box": [
+          332,
+          10,
+          451,
+          180
+        ],
+        "text": "(b) Date acquired (Mo., day, yr.)",
+        "closed": true
+      },
+      {
+        "box": [
+          451,
+          10,
+          570,
+          180
+        ],
+        "text": "(c) Date sold or disposed of (Mo., day, yr.)",
+        "closed": true
+      },
+      {
+        "box": [
+          570,
+          10,
+          723,
+          180
+        ],
+        "text": "(d) Proceeds (sales price) (see instructions)",
+        "closed": true
+      },
+      {
+        "box": [
+          723,
+          10,
+          876,
+          180
+        ],
+        "text": "(e) Cost or other basis See the Note below and see Column (e) in the separate instructions.",
+        "closed": true
+      },
+      {
+        "box": [
+          876,
+          10,
+          978,
+          180
+        ],
+        "text": null,
+        "closed": false
+      },
+      {
+        "box": [
+          978,
+          10,
+          1131,
+          180
+        ],
+        "text": null,
+        "closed": false
+      },
+      {
+        "box": [
+          332,
+          180,
+          451,
+          236
+        ],
+        "text": "",
+        "closed": true
+      },
+      {
+        "box": [
+          451,
+          180,
+          570,
+          236
+        ],
+        "text": "",
+        "closed": true
+      },
+      {
+        "box": [
+          876,
+          180,
+          978,
+          236
+        ],
+        "text": "",
+        "closed": true
+      },
+      {
+        "box": [
+          978,
+          236,
+          1131,
+          293
+        ],
+        "text": "",
+        "closed": true
+      }
+    ],
+    "negative": false,
+    "kind": "real",
+    "sha256": "0e950a7b1063676608181ad2b2d0e07d8c0099e96f068146618bea22a7528ed8",
+    "size": [
+      1294,
+      810
+    ]
+  },
+  {
+    "file": "f4562-crop.png",
+    "family": "irs",
+    "source": "https://www.irs.gov/pub/irs-pdf/f4562.pdf",
+    "license": "US federal form; public domain",
+    "source_sha256": "ae2a9054cff6dfc185ec32282df865762dbdeca79020c5f677243f6815bd51b7",
+    "source_size": [
+      1445,
+      1870
+    ],
+    "crop": [
+      76,
+      1100,
+      1370,
+      1508
+    ],
+    "truth": [
+      {
+        "box": [
+          587,
+          5,
+          706,
+          61
+        ],
+        "text": "(d) Recovery period",
+        "closed": true
+      },
+      {
+        "box": [
+          706,
+          5,
+          859,
+          61
+        ],
+        "text": "(e) Convention",
+        "closed": true
+      },
+      {
+        "box": [
+          859,
+          5,
+          1063,
+          61
+        ],
+        "text": "(f) Method",
+        "closed": true
+      },
+      {
+        "box": [
+          587,
+          232,
+          706,
+          260
+        ],
+        "text": "25 yrs.",
+        "closed": true
+      },
+      {
+        "box": [
+          587,
+          260,
+          706,
+          289
+        ],
+        "text": "50 yrs.",
+        "closed": true
+      },
+      {
+        "box": [
+          706,
+          260,
+          859,
+          289
+        ],
+        "text": "MM",
+        "closed": true
+      },
+      {
+        "box": [
+          859,
+          260,
+          1063,
+          289
+        ],
+        "text": "S/L",
+        "closed": true
+      },
+      {
+        "box": [
+          587,
+          289,
+          706,
+          317
+        ],
+        "text": "27.5 yrs.",
+        "closed": true
+      },
+      {
+        "box": [
+          587,
+          317,
+          706,
+          345
+        ],
+        "text": "27.5 yrs.",
+        "closed": true
+      },
+      {
+        "box": [
+          706,
+          317,
+          859,
+          345
+        ],
+        "text": "MM",
+        "closed": true
+      },
+      {
+        "box": [
+          859,
+          317,
+          1063,
+          345
+        ],
+        "text": "S/L",
+        "closed": true
+      },
+      {
+        "box": [
+          587,
+          345,
+          706,
+          373
+        ],
+        "text": "39 yrs.",
+        "closed": true
+      }
+    ],
+    "negative": false,
+    "kind": "real",
+    "sha256": "00e5dda36479fe7bcca9a5290bd5c638a408d2f90f253bb68191a929b90e9ec5",
+    "size": [
+      1294,
+      408
+    ]
+  },
+  {
+    "file": "dl-2575.jpg",
+    "family": "eu-tender",
+    "source": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2",
+    "license": "CDLA-Permissive-1.0; test row 2575; revision 0daf93102e2efce76c3e11a274a5e0d0969391d3",
+    "source_sha256": "20a004977e61b0cd1408ebaf02779756e76a9f8c2cc56059d3e7df43943dab79",
+    "source_size": [
+      1025,
+      1025
+    ],
+    "crop": null,
+    "truth": [
+      {
+        "box": [
+          586,
+          124,
+          656,
+          348
+        ],
+        "text": "Great Lakes",
+        "closed": true
+      },
+      {
+        "box": [
+          656,
+          124,
+          706,
+          348
+        ],
+        "text": "6.00",
+        "closed": true
+      },
+      {
+        "box": [
+          869,
+          124,
+          909,
+          348
+        ],
+        "text": "x",
+        "closed": true
+      },
+      {
+        "box": [
+          909,
+          124,
+          950,
+          348
+        ],
+        "text": "6",
+        "closed": true
+      },
+      {
+        "box": [
+          656,
+          348,
+          706,
+          360
+        ],
+        "text": "85.00",
+        "closed": true
+      },
+      {
+        "box": [
+          750,
+          348,
+          795,
+          360
+        ],
+        "text": "85.00",
+        "closed": true
+      },
+      {
+        "box": [
+          656,
+          394,
+          706,
+          426
+        ],
+        "text": "3.00",
+        "closed": true
+      },
+      {
+        "box": [
+          830,
+          394,
+          869,
+          426
+        ],
+        "text": "3",
+        "closed": true
+      }
+    ],
+    "negative": false,
+    "kind": "real",
+    "sha256": "20a004977e61b0cd1408ebaf02779756e76a9f8c2cc56059d3e7df43943dab79",
+    "size": [
+      1025,
+      1025
+    ]
+  },
+  {
+    "file": "truth.png",
+    "family": "ascii",
+    "source": "https://commons.wikimedia.org/wiki/File:BitwiseOr_truth_table.png",
+    "license": "CC0",
+    "source_sha256": "838939c4facdbc97614ffdac246de4c14361f2453607b6e0b7fb3e10677c69b6",
+    "source_size": [
+      236,
+      202
+    ],
+    "crop": null,
+    "truth": [],
+    "negative": true,
+    "kind": "real",
+    "sha256": "838939c4facdbc97614ffdac246de4c14361f2453607b6e0b7fb3e10677c69b6",
+    "size": [
+      236,
+      202
+    ]
+  },
+  {
+    "file": "cssgrid.png",
+    "family": "cssgrid",
+    "source": "https://commons.wikimedia.org/wiki/File:CSS_Grid_table_layout.png",
+    "license": "CC0",
+    "source_sha256": "9b068a32811beca5ee533b4591801f32e5828689b0ca9e34e16098f9c5b1059c",
+    "source_size": [
+      428,
+      277
+    ],
+    "crop": null,
+    "truth": [],
+    "negative": true,
+    "kind": "real",
+    "sha256": "9b068a32811beca5ee533b4591801f32e5828689b0ca9e34e16098f9c5b1059c",
+    "size": [
+      428,
+      277
+    ]
+  },
+  {
+    "file": "dl-2550.jpg",
+    "family": "eu-tender-text",
+    "source": "https://huggingface.co/datasets/docling-project/DocLayNet-v1.2",
+    "license": "CDLA-Permissive-1.0; test row 2550; same revision",
+    "source_sha256": "64fd4f767a7ff6ac3fc3a977cd461a0bcf7b2b176104f451a89cb02b1af89b88",
+    "source_size": [
+      1025,
+      1025
+    ],
+    "crop": null,
+    "truth": [],
+    "negative": true,
+    "kind": "real",
+    "sha256": "64fd4f767a7ff6ac3fc3a977cd461a0bcf7b2b176104f451a89cb02b1af89b88",
+    "size": [
+      1025,
+      1025
+    ]
+  },
+  {
+    "file": "synthetic-closed.png",
+    "family": "closed",
+    "kind": "synthetic",
+    "size": [
+      800,
+      520
+    ],
+    "sha256": "665318b02a11d8ef4657dec42253095c7e7224b470887d9eaf6a3bc32e71ffb5",
+    "truth": [
+      {
+        "box": [
+          50,
+          50,
+          220,
+          150
+        ],
+        "text": "101",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          50,
+          390,
+          150
+        ],
+        "text": "102",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          50,
+          560,
+          150
+        ],
+        "text": "103",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          50,
+          730,
+          150
+        ],
+        "text": "104",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          150,
+          220,
+          250
+        ],
+        "text": "201",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          150,
+          390,
+          250
+        ],
+        "text": "202",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          150,
+          560,
+          250
+        ],
+        "text": "203",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          150,
+          730,
+          250
+        ],
+        "text": "204",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          250,
+          220,
+          350
+        ],
+        "text": "301",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          250,
+          390,
+          350
+        ],
+        "text": "302",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          250,
+          560,
+          350
+        ],
+        "text": "303",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          250,
+          730,
+          350
+        ],
+        "text": "304",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          350,
+          220,
+          450
+        ],
+        "text": "401",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          350,
+          390,
+          450
+        ],
+        "text": "402",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          350,
+          560,
+          450
+        ],
+        "text": "403",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          350,
+          730,
+          450
+        ],
+        "text": "404",
+        "closed": true
+      }
+    ],
+    "negative": false
+  },
+  {
+    "file": "synthetic-merged.png",
+    "family": "merged",
+    "kind": "synthetic",
+    "size": [
+      800,
+      520
+    ],
+    "sha256": "1fb34877e3e45bf9f9850b1db7459dcbb73df8dcdd3f1283e0f5a3c8551eea04",
+    "truth": [
+      {
+        "box": [
+          50,
+          50,
+          220,
+          150
+        ],
+        "text": null,
+        "closed": false
+      },
+      {
+        "box": [
+          220,
+          50,
+          390,
+          150
+        ],
+        "text": null,
+        "closed": false
+      },
+      {
+        "box": [
+          390,
+          50,
+          560,
+          150
+        ],
+        "text": "103",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          50,
+          730,
+          150
+        ],
+        "text": "104",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          150,
+          220,
+          250
+        ],
+        "text": "201",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          150,
+          390,
+          250
+        ],
+        "text": "202",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          150,
+          560,
+          250
+        ],
+        "text": "203",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          150,
+          730,
+          250
+        ],
+        "text": "204",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          250,
+          220,
+          350
+        ],
+        "text": "301",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          250,
+          390,
+          350
+        ],
+        "text": "302",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          250,
+          560,
+          350
+        ],
+        "text": "303",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          250,
+          730,
+          350
+        ],
+        "text": "304",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          350,
+          220,
+          450
+        ],
+        "text": "401",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          350,
+          390,
+          450
+        ],
+        "text": "402",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          350,
+          560,
+          450
+        ],
+        "text": "403",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          350,
+          730,
+          450
+        ],
+        "text": "404",
+        "closed": true
+      }
+    ],
+    "negative": false
+  },
+  {
+    "file": "synthetic-broken.png",
+    "family": "broken",
+    "kind": "synthetic",
+    "size": [
+      800,
+      520
+    ],
+    "sha256": "2d6b3996983daa3777b9ebe72c6db4b43be27a15461b12c24b9f81573c683bcb",
+    "truth": [
+      {
+        "box": [
+          50,
+          50,
+          220,
+          150
+        ],
+        "text": "101",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          50,
+          390,
+          150
+        ],
+        "text": "102",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          50,
+          560,
+          150
+        ],
+        "text": "103",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          50,
+          730,
+          150
+        ],
+        "text": "104",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          150,
+          220,
+          250
+        ],
+        "text": null,
+        "closed": false
+      },
+      {
+        "box": [
+          220,
+          150,
+          390,
+          250
+        ],
+        "text": null,
+        "closed": false
+      },
+      {
+        "box": [
+          390,
+          150,
+          560,
+          250
+        ],
+        "text": "203",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          150,
+          730,
+          250
+        ],
+        "text": "204",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          250,
+          220,
+          350
+        ],
+        "text": "301",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          250,
+          390,
+          350
+        ],
+        "text": "302",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          250,
+          560,
+          350
+        ],
+        "text": "303",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          250,
+          730,
+          350
+        ],
+        "text": "304",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          350,
+          220,
+          450
+        ],
+        "text": "401",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          350,
+          390,
+          450
+        ],
+        "text": "402",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          350,
+          560,
+          450
+        ],
+        "text": "403",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          350,
+          730,
+          450
+        ],
+        "text": "404",
+        "closed": true
+      }
+    ],
+    "negative": false
+  },
+  {
+    "file": "synthetic-crossing.png",
+    "family": "crossing",
+    "kind": "synthetic",
+    "size": [
+      800,
+      520
+    ],
+    "sha256": "79b40530385f48f1888b56c33e3d68de469dac9cbd298cf54db8857d153f6b77",
+    "truth": [
+      {
+        "box": [
+          50,
+          50,
+          220,
+          150
+        ],
+        "text": "101",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          50,
+          390,
+          150
+        ],
+        "text": "102",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          50,
+          560,
+          150
+        ],
+        "text": "103",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          50,
+          730,
+          150
+        ],
+        "text": "104",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          150,
+          220,
+          250
+        ],
+        "text": null,
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          150,
+          390,
+          250
+        ],
+        "text": null,
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          150,
+          560,
+          250
+        ],
+        "text": "203",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          150,
+          730,
+          250
+        ],
+        "text": "204",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          250,
+          220,
+          350
+        ],
+        "text": "301",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          250,
+          390,
+          350
+        ],
+        "text": "302",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          250,
+          560,
+          350
+        ],
+        "text": "303",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          250,
+          730,
+          350
+        ],
+        "text": "304",
+        "closed": true
+      },
+      {
+        "box": [
+          50,
+          350,
+          220,
+          450
+        ],
+        "text": "401",
+        "closed": true
+      },
+      {
+        "box": [
+          220,
+          350,
+          390,
+          450
+        ],
+        "text": "402",
+        "closed": true
+      },
+      {
+        "box": [
+          390,
+          350,
+          560,
+          450
+        ],
+        "text": "403",
+        "closed": true
+      },
+      {
+        "box": [
+          560,
+          350,
+          730,
+          450
+        ],
+        "text": "404",
+        "closed": true
+      }
+    ],
+    "negative": false
+  },
+  {
+    "file": "synthetic-negative.png",
+    "family": "negative",
+    "kind": "synthetic",
+    "size": [
+      800,
+      520
+    ],
+    "sha256": "0fec461d0c04f123b72eb247d79f549b335bc0199cbe3097504131d7a488d2f3",
+    "truth": [],
+    "negative": true
+  }
+]
