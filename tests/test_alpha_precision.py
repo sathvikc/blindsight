@@ -1,0 +1,305 @@
+"""File-backed PNG sample-key and associated-alpha regression fixtures."""
+import binascii
+import json
+import struct
+import subprocess
+import sys
+import zlib
+
+import numpy as np
+from PIL import Image, UnidentifiedImageError
+import pytest
+
+from blindsight import extract
+from blindsight.context import load_context
+from blindsight.mcp_server import _extract_from_source
+
+
+def _chunk(tag, data):
+    return struct.pack("!I", len(data)) + tag + data + struct.pack("!I", binascii.crc32(tag + data) & 0xffffffff)
+
+
+def _png(path, depth, color, rows, *, trns=None, palette=None, width=32):
+    header = struct.pack("!2I5B", width, len(rows), depth, color, 0, 0, 0)
+    data = b"\x89PNG\r\n\x1a\n" + _chunk(b"IHDR", header)
+    if palette is not None:
+        data += _chunk(b"PLTE", palette)
+    if trns is not None:
+        data += _chunk(b"tRNS", trns)
+    data += _chunk(b"IDAT", zlib.compress(b"".join(b"\0" + row for row in rows)))
+    path.write_bytes(data + _chunk(b"IEND", b""))
+    return path
+
+
+def _packed(samples, depth):
+    """Pack raw grayscale or palette samples into a PNG scanline."""
+    if depth == 16:
+        return struct.pack("!" + "H" * len(samples), *samples)
+    if depth == 8:
+        return bytes(samples)
+    result = bytearray()
+    for pos in range(0, len(samples), 8 // depth):
+        value = 0
+        for sample in samples[pos:pos + 8 // depth]:
+            value = (value << depth) | sample
+        result.append(value)
+    return bytes(result)
+
+
+def _crop(source, box):
+    return _extract_from_source(str(source), modules=["stats", "colors"], crop=box)
+
+
+def _check(source, expected, alpha, tmp_path):
+    """All selected outputs equal an independent white RGB reference."""
+    ctx = load_context(str(source), composite_alpha=True)
+    np.testing.assert_array_equal(np.asarray(ctx.visual_pil.convert("RGB")), expected)
+    reference = tmp_path / "reference.png"
+    Image.fromarray(expected).save(reference)
+    d = extract(str(source), modules=["stats", "colors"])
+    assert d.to_json()["modules"] == extract(str(reference), modules=["stats", "colors"]).to_json()["modules"]
+    counts = (int((alpha == 0).sum()), int(((alpha > 0) & (alpha < 255)).sum()), int((alpha == 255).sum()))
+    if counts[0] or counts[1]:
+        assert d.image_view == dict(alpha_composite="#ffffff", alpha_zero_pixels=counts[0], alpha_partial_pixels=counts[1], alpha_opaque_pixels=counts[2])
+    else:
+        assert d.image_view is None
+    full = _crop(source, (0, 0, 1, 1))
+    assert full.image_view == d.image_view
+    assert full.to_json()["modules"] == d.to_json()["modules"]
+    # A crop of the opaque half of every fixture should equal its independent reference.
+    crop = _crop(source, (.5, 0, 1, 1))
+    ref_crop = tmp_path / "crop-reference.png"
+    Image.fromarray(expected[:, expected.shape[1] // 2:]).save(ref_crop)
+    assert crop.to_json()["modules"] == extract(str(ref_crop), modules=["stats", "colors"]).to_json()["modules"]
+    assert crop.image_view is None
+    left = _crop(source, (0, 0, .5, 1))
+    left_ref = tmp_path / "left-reference.png"
+    Image.fromarray(expected[:, :expected.shape[1] // 2]).save(left_ref)
+    assert left.to_json()["modules"] == extract(str(left_ref), modules=["stats", "colors"]).to_json()["modules"]
+    left_alpha = alpha[:, :alpha.shape[1] // 2]
+    if (left_alpha < 255).any():
+        assert left.image_view["alpha_zero_pixels"] == int((left_alpha == 0).sum())
+        assert left.image_view["alpha_partial_pixels"] == int(((left_alpha > 0) & (left_alpha < 255)).sum())
+    else:
+        assert left.image_view is None
+
+
+@pytest.mark.parametrize("depth", [1, 2, 4, 8])
+@pytest.mark.parametrize("used", [True, False])
+def test_gray_key_precision(depth, used, tmp_path):
+    maximum = (1 << depth) - 1
+    key = 0 if depth == 1 else 2
+    opaque = maximum
+    samples = ([key] * 16 if used else [opaque] * 16) + [opaque] * 16
+    path = _png(tmp_path / "gray.png", depth, 0, [_packed(samples, depth)] * 16, trns=struct.pack("!H", key))
+    raw = np.tile(np.array(samples, dtype="uint8"), (16, 1))
+    alpha = np.where(raw == key, 0, 255).astype("uint8")
+    expanded = raw * (255 // maximum)
+    gray = np.where(alpha == 0, 255, expanded).astype("uint8")
+    expected = np.repeat(gray[:, :, None], 3, axis=2)
+    _check(path, expected, alpha, tmp_path)
+    assert load_context(str(path)).image_view is None  # historical pairwise loader
+
+
+@pytest.mark.parametrize("depth", [1, 2, 4, 8])
+@pytest.mark.parametrize("used", [True, False])
+def test_palette_keys(depth, used, tmp_path):
+    samples = ([0] * 16 if used else [1] * 16) + [1] * 16
+    palette = bytes([10, 20, 30, 50, 100, 150])
+    path = _png(tmp_path / "palette.png", depth, 3, [_packed(samples, depth)] * 16,
+                trns=bytes([0, 255]), palette=palette)
+    raw = np.tile(np.array(samples, dtype="uint8"), (16, 1))
+    alpha = np.where(raw == 0, 0, 255).astype("uint8")
+    expected = np.asarray([[255, 255, 255], [50, 100, 150]], dtype="uint8")[raw]
+    _check(path, expected, alpha, tmp_path)
+
+
+@pytest.mark.parametrize("color", [0, 2])
+@pytest.mark.parametrize("key", [0, 255, 256, 1000, 65535])
+def test_16bit_png_key_rejects_before_visual_extraction_and_crop(color, key, tmp_path):
+    if color == 2:
+        values = [(key, 2000, 3000), (key, 2000, 3001), (65535, 0, 0), (key, 2000, 3000)] * 8
+        rows = [struct.pack("!96H", *(v for triple in values for v in triple))] * 16
+        trns = struct.pack("!3H", key, 2000, 3000)
+    else:
+        rows = [_packed([0, key, 65535, key] * 8, 16)] * 16
+        trns = struct.pack("!H", key)
+    path = _png(tmp_path / "key16.png", 16, color, rows, trns=trns)
+    with pytest.raises(ValueError, match="16-bit PNG transparency keys are unsupported"):
+        extract(str(path), modules=["stats"])
+    for box in [(0, 0, 1, 1), (.25, .25, .75, .75)]:
+        with pytest.raises(ValueError, match="16-bit PNG transparency keys are unsupported"):
+            _crop(path, box)
+    assert load_context(str(path)).image_view is None
+
+
+@pytest.mark.parametrize("color", [0, 2])
+def test_opaque_16bit_png_keeps_legacy_visual_data(color, tmp_path):
+    row = _packed([0, 1000, 65535, 3001] * 8, 16) if color == 0 else struct.pack("!96H", *([1000, 2000, 3000] * 32))
+    path = _png(tmp_path / "opaque16.png", 16, color, [row] * 16)
+    old = load_context(str(path))
+    new = load_context(str(path), composite_alpha=True)
+    assert new.image_view is None
+    np.testing.assert_array_equal(old.rgb, new.rgb)
+    assert _crop(path, (0, 0, 1, 1)).image_view is None
+
+
+def _associated_tiff(path, alpha_associated, alpha, gray):
+    """Valid 8x8 little-endian one-strip grayscale TIFF, with exact alpha tag."""
+    tags = [(256, 3, 1, 8), (257, 3, 1, 8), (258, 3, 2, 8 | (8 << 16)),
+            (259, 3, 1, 1), (262, 3, 1, 1), (273, 4, 1, 0), (277, 3, 1, 2),
+            (278, 4, 1, 8), (279, 4, 1, 128), (284, 3, 1, 1),
+            (338, 3, 1, 1 if alpha_associated else 2)]
+    strip = 8 + 2 + len(tags) * 12 + 4
+    tags[5] = (273, 4, 1, strip)
+    path.write_bytes(b"II" + struct.pack("<HIH", 42, 8, len(tags)) +
+                     b"".join(struct.pack("<HHII", *tag) for tag in tags) + struct.pack("<I", 0) +
+                     bytes([gray, alpha]) * 64)
+    return path
+
+
+@pytest.mark.parametrize("associated", [True, False])
+@pytest.mark.parametrize("alpha", [0, 128, 255])
+def test_file_backed_associated_grayscale_alpha(associated, alpha, tmp_path):
+    stored = min(alpha, 30) if associated else 60
+    path = _associated_tiff(tmp_path / "alpha.tiff", associated, alpha, stored)
+    try:
+        with Image.open(path) as source:
+            assert source.mode == ("La" if associated else "LA")
+    except UnidentifiedImageError:
+        # Older supported Pillow builds (verified 10.4.0) lack this TIFF
+        # decoder mode. They must raise instead of returning opaque pixels.
+        if not associated:
+            raise
+        with pytest.raises(UnidentifiedImageError):
+            extract(str(path), modules=["stats"])
+        with pytest.raises(UnidentifiedImageError):
+            _crop(path, (0, 0, 1, 1))
+        return
+    # Associated alpha must be unpremultiplied using decoded floor division,
+    # then composited with Pillow's 8-bit rounded source-over convention.
+    gray = (stored * 255 // alpha) if associated and alpha else stored
+    expected = (gray * alpha + 255 * (255 - alpha) + 127) // 255
+    ctx = load_context(str(path), composite_alpha=True)
+    assert ctx.visual_pil.convert("RGB").getpixel((0, 0)) == (expected,) * 3
+    crop = _crop(path, (0, 0, 1, 1))
+    full = extract(str(path), modules=["stats", "colors"])
+    assert crop.image_view == full.image_view
+    assert crop.to_json()["modules"] == full.to_json()["modules"]
+    if alpha == 255:
+        assert full.image_view is None
+    else:
+        assert full.image_view["alpha_zero_pixels"] == (64 if alpha == 0 else 0)
+        assert full.image_view["alpha_partial_pixels"] == (64 if alpha == 128 else 0)
+
+
+def test_malformed_or_truncated_keyed_png_never_yields_descriptor(tmp_path):
+    path = _png(tmp_path / "bad.png", 2, 0, [_packed([0, 1, 2, 3] * 8, 2)] * 16, trns=struct.pack("!H", 7))
+    with pytest.raises(ValueError, match="invalid grayscale PNG transparency key"):
+        extract(str(path), modules=["stats"])
+    valid = _png(tmp_path / "short.png", 16, 2, [struct.pack("!96H", *([1000, 2000, 3000] * 32))] * 16, trns=struct.pack("!3H", 1000, 2000, 3000))
+    valid.write_bytes(valid.read_bytes()[:45])
+    with pytest.raises((OSError, SyntaxError, ValueError)):
+        extract(str(valid), modules=["stats"])
+    with pytest.raises((OSError, SyntaxError, ValueError)):
+        _crop(valid, (0, 0, 1, 1))
+
+
+def test_16bit_key_cli_and_mcp_errors_are_explicit(tmp_path):
+    p = _png(tmp_path / "key16.png", 16, 2, [struct.pack("!96H", *([1000, 2000, 3000] * 32))] * 16, trns=struct.pack("!3H", 1000, 2000, 3000))
+    c = subprocess.run([sys.executable, "-m", "blindsight", str(p), "-m", "stats", "-f", "json"], text=True, capture_output=True)
+    assert c.returncode != 0 and not c.stdout
+    assert "16-bit PNG transparency keys are unsupported" in c.stderr
+    for tool, extra in [("describe_image", {}), ("inspect_region", dict(x0=0, y0=0, x1=1, y1=1))]:
+        request = dict(jsonrpc="2.0", id=1, method="tools/call", params=dict(name=tool, arguments=dict(source=str(p), modules=["stats"], format="json", **extra)))
+        c = subprocess.run([sys.executable, "-m", "blindsight.mcp_server"], input=json.dumps(request) + "\n", text=True, capture_output=True, check=True)
+        result = json.loads(c.stdout)["result"]
+        assert result["isError"] is True
+        assert "16-bit PNG transparency keys are unsupported" in result["content"][0]["text"]
+
+
+def test_truecolor_8bit_key_and_nearby_opaque_sample(tmp_path):
+    key = (10, 20, 30)
+    next_color = (10, 20, 31)
+    values = [key] * 16 + [next_color] * 16
+    row = bytes(v for pixel in values for v in pixel)
+    p = _png(tmp_path / "rgb8.png", 8, 2, [row] * 16, trns=struct.pack("!3H", *key))
+    expected = np.tile(np.array([[255, 255, 255]] * 16 + [next_color] * 16, dtype=np.uint8), (16, 1, 1))
+    alpha = np.tile(np.array([0] * 16 + [255] * 16, dtype=np.uint8), (16, 1))
+    _check(p, expected, alpha, tmp_path)
+
+
+@pytest.mark.parametrize("depth", [2, 4, 8])
+def test_partial_palette_alpha_is_exact(depth, tmp_path):
+    samples = [0, 1] * 8 + [2] * 16
+    colors = np.array([[10, 20, 30], [50, 100, 150], [250, 200, 150]], dtype=np.uint32)
+    p = _png(tmp_path / "partial.png", depth, 3, [_packed(samples, depth)] * 16,
+             trns=bytes([0, 128, 255]), palette=bytes(colors.astype("uint8").flatten()))
+    raw = np.tile(np.array(samples, dtype="uint8"), (16, 1))
+    alpha = np.asarray([0, 128, 255], dtype="uint8")[raw]
+    a = alpha.astype(np.uint32)[:, :, None]
+    expected = ((colors[raw] * a + 255 * (255 - a) + 127) // 255).astype("uint8")
+    _check(p, expected, alpha, tmp_path)
+
+
+def test_16bit_unused_key_is_also_rejected(tmp_path):
+    p = _png(tmp_path / "unused.png", 16, 2, [struct.pack("!96H", *([2000, 4000, 6000] * 32))] * 16,
+             trns=struct.pack("!3H", 1000, 2000, 3000))
+    with pytest.raises(ValueError, match="16-bit PNG transparency keys are unsupported"):
+        extract(str(p), modules=["stats"])
+    with pytest.raises(ValueError, match="16-bit PNG transparency keys are unsupported"):
+        _crop(p, (.5, 0, 1, 1))
+
+
+def test_gray2_key_apng_first_frame_not_second(tmp_path):
+    p = tmp_path / "animated.png"
+    header = _chunk(b"IHDR", struct.pack("!2I5B", 32, 16, 2, 0, 0, 0, 0))
+    frame = lambda sequence: _chunk(b"fcTL", struct.pack("!5I2H2B", sequence, 32, 16, 0, 0, 1, 10, 0, 0))
+    first = [2] * 16 + [1] * 16
+    second = [3] * 32
+    compress = lambda samples: zlib.compress((b"\0" + _packed(samples, 2)) * 16)
+    p.write_bytes(b"\x89PNG\r\n\x1a\n" + header + _chunk(b"tRNS", struct.pack("!H", 2)) +
+                  _chunk(b"acTL", struct.pack("!2I", 2, 0)) + frame(0) +
+                  _chunk(b"IDAT", compress(first)) + frame(1) +
+                  _chunk(b"fdAT", struct.pack("!I", 2) + compress(second)) + _chunk(b"IEND", b""))
+    expected = np.repeat(np.tile(np.array([255] * 16 + [85] * 16, dtype=np.uint8), (16, 1))[:, :, None], 3, axis=2)
+    alpha = np.tile(np.array([0] * 16 + [255] * 16, dtype=np.uint8), (16, 1))
+    _check(p, expected, alpha, tmp_path)
+
+
+@pytest.mark.parametrize("depth,color", [(2, 0), (8, 2), (16, 2)])
+def test_malformed_late_png_key_does_not_become_visible(depth, color, tmp_path):
+    path = tmp_path / "late-key.png"
+    row = _packed([2] * 32, depth) if color == 0 else (struct.pack("!96H", *([1000, 2000, 3000] * 32)) if depth == 16 else bytes([1, 2, 3] * 32))
+    trns = struct.pack("!H", 2) if color == 0 else (struct.pack("!3H", 1000, 2000, 3000) if depth == 16 else struct.pack("!3H", 1, 2, 3))
+    path.write_bytes(b"\x89PNG\r\n\x1a\n" + _chunk(b"IHDR", struct.pack("!2I5B", 32, 16, depth, color, 0, 0, 0)) +
+                     _chunk(b"IDAT", zlib.compress((b"\0" + row) * 16)) +
+                     _chunk(b"tRNS", trns) + _chunk(b"IEND", b""))
+    with pytest.raises((ValueError, OSError)):
+        extract(str(path), modules=["stats"])
+    with pytest.raises((ValueError, OSError)):
+        _crop(path, (0, 0, 1, 1))
+
+
+def test_installed_entrypoints_and_inline_crop_gray2(tmp_path):
+    import base64
+    p = _png(tmp_path / "gray2.png", 2, 0, [_packed([2] * 16 + [1] * 16, 2)] * 16,
+             trns=struct.pack("!H", 2))
+    api = extract(str(p), modules=["stats", "colors"]).to_json()
+    cli = subprocess.run([sys.executable, "-m", "blindsight", str(p), "-m", "stats,colors", "-f", "json"],
+                         text=True, capture_output=True, check=True)
+    assert json.loads(cli.stdout) == api
+    def call(name, source, **extra):
+        request = dict(jsonrpc="2.0", id=1, method="tools/call", params=dict(name=name, arguments=dict(source=source, modules=["stats", "colors"], format="json", **extra)))
+        c = subprocess.run([sys.executable, "-m", "blindsight.mcp_server"], input=json.dumps(request) + "\n", text=True, capture_output=True, check=True)
+        result = json.loads(c.stdout)["result"]
+        assert not result["isError"]
+        return json.loads(result["content"][0]["text"])
+    assert call("describe_image", str(p)) == api
+    inline = "data:image/png;base64," + base64.b64encode(p.read_bytes()).decode("ascii")
+    crop = call("inspect_region", inline, x0=0, y0=0, x1=.5, y1=1)
+    assert crop["image_view"] == dict(alpha_composite="#ffffff", alpha_zero_pixels=256, alpha_partial_pixels=0, alpha_opaque_pixels=0)
+    assert crop["region"]["box_pixels"] == [0, 0, 16, 16]
+    ref = tmp_path / "white.png"
+    Image.new("RGB", (16, 16), "white").save(ref)
+    assert crop["modules"] == extract(str(ref), modules=["stats", "colors"]).to_json()["modules"]

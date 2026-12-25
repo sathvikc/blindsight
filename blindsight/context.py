@@ -70,6 +70,66 @@ def has_alpha_data(image: Image.Image) -> bool:
     return any(band in ("A", "a") for band in image.getbands()) or "transparency" in image.info
 
 
+def decoded_png_gray_key(image: Image.Image) -> int | None:
+    """Validate PNG transparency before a decoder loses sample precision.
+
+    Pillow expands 2/4-bit grayscale samples to eight bits but leaves the
+    transparency key at source precision. Its 16-bit keyed conversions can
+    lose information irreversibly. Reject those before any visual extraction.
+    The opened source is seekable; restore the decoder's file position.
+    """
+    if image.format != "PNG" or "transparency" not in image.info:
+        return None
+    fp = getattr(image, "fp", None)
+    if fp is None:
+        raise ValueError("PNG transparency encoding unavailable before decoding")
+    position = fp.tell()
+    try:
+        fp.seek(0)
+        header = fp.read(29)
+    finally:
+        fp.seek(position)
+    if (len(header) != 29 or header[:16] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\x0dIHDR"):
+        raise ValueError("invalid PNG header for transparency decoding")
+    depth, color_type = header[24:26]
+    if color_type in (0, 2) and depth == 16:
+        raise ValueError("16-bit PNG transparency keys are unsupported; composite using a decoder that preserves the original key first")
+    if color_type == 0 and depth in (2, 4):
+        key = image.info["transparency"]
+        maximum = (1 << depth) - 1
+        if type(key) is not int or not 0 <= key <= maximum:
+            raise ValueError("invalid grayscale PNG transparency key")
+        return key * (255 // maximum)
+    return None
+
+
+def load_visual_source(image: Image.Image) -> int | None:
+    """Load a visual source only after validating any encoded PNG key."""
+    check_image_size(image)
+    png = image.format == "PNG"
+    had_key = png and "transparency" in image.info
+    gray_key = decoded_png_gray_key(image)
+    image.load()
+    if png and not had_key and "transparency" in image.info:
+        # PNG tRNS must precede IDAT. Do not silently interpret late keys
+        # after decoding has already discarded source precision.
+        raise ValueError("PNG transparency key encountered after image data")
+    return gray_key
+
+
+def visual_rgba(image: Image.Image, gray_key: int | None = None) -> Image.Image:
+    """Decode alpha without comparing expanded grayscale to a raw PNG key."""
+    if gray_key is not None:
+        rgba = image.convert("RGB").convert("RGBA")
+        rgba.putalpha(image.point(lambda value: 0 if value == gray_key else 255))
+        return rgba
+    if image.mode == "La":
+        # Pillow's direct La -> RGBA and La -> RGB conversions are unsupported.
+        # Unassociate the grayscale samples first, then expand to RGBA.
+        return image.convert("LA").convert("RGBA")
+    return image if image.mode == "RGBA" else image.convert("RGBA")
+
+
 def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False) -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
@@ -80,8 +140,12 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     """
     pil_original = Image.open(path)
     try:
-        check_image_size(pil_original)
-        pil_original.load()
+        if composite_alpha:
+            gray_key = load_visual_source(pil_original)
+        else:
+            check_image_size(pil_original)
+            pil_original.load()
+            gray_key = None
     except Exception:
         pil_original.close()
         raise
@@ -90,7 +154,7 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     visual = None
     view = None
     if composite_alpha and has_alpha_data(pil_original):
-        rgba = pil_original if pil_original.mode == "RGBA" else pil_original.convert("RGBA")
+        rgba = visual_rgba(pil_original, gray_key)
         alpha = rgba.getchannel("A")
         histogram = alpha.histogram()
         zero, partial = histogram[0], sum(histogram[1:255])
@@ -103,6 +167,10 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
                 "alpha_partial_pixels": partial,
                 "alpha_opaque_pixels": histogram[255],
             }
+        elif pil_original.mode in ("La", "RGBa"):
+            # Associated alpha modes need the supported unassociated RGB view
+            # even when every decoded alpha sample is opaque.
+            visual = rgba.convert("RGB")
         del rgba, alpha
     rgb_pil = visual if visual is not None else pil_original.convert("RGB")
     longest = max(rgb_pil.size)

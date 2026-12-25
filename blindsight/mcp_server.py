@@ -25,7 +25,8 @@ import urllib.request
 from typing import Any
 
 from . import __version__
-from .context import has_alpha_data, DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, check_image_size
+from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
+                      has_alpha_data, load_visual_source, visual_rgba)
 from .formatter import validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents
 from .image_relation import locate_image, render_location
@@ -360,8 +361,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
             x0, y0, x1, y1 = crop
             with Image.open(path) as img:
-                check_image_size(img)
-                img.load()
+                gray_key = load_visual_source(img)
                 w, h = img.size
                 box = (round(x0 * w), round(y0 * h),
                        round(x1 * w), round(y1 * h))
@@ -371,7 +371,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                         f"{w}x{h} image — widen it")
                 if has_alpha_data(img):
                     # Convert while the source transparency key is still present.
-                    region = img.crop(box).convert("RGBA")
+                    region = visual_rgba(img.crop(box), gray_key)
                     if region.getchannel("A").getextrema() == (255, 255):
                         region = region.convert("RGB")
                 else:

@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.19.1] — Unreleased
+
+### Fixed
+
+- Preserve 2/4-bit grayscale PNG transparency keys when samples expand to 8 bits, and support associated grayscale TIFF alpha. Reject 16-bit keyed PNG before decoding or cropping, because the original key may be lost during 8-bit conversion. Clear error instead of incorrectly treating hidden pixels as visible.
+
 ## [0.19.0] — Unreleased
 
 ### Fixed

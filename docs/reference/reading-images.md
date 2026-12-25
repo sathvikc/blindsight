@@ -89,7 +89,9 @@ See the [frozen comparison](../../benchmark/ocr-extents/README.md).
 
 ## Transparent images
 
-Extraction describes the decoded first frame on a white canvas when any pixel is not fully opaque. This includes PNG alpha, grayscale alpha and palette/transparency-key images. Another background can look different. Fully transparent pixels contribute white, not their stored hidden RGB values.
+Extraction describes the decoded first frame on a white canvas when any pixel is not fully opaque. This includes PNG alpha, grayscale alpha and palette/transparency-key images. Another background can look different. Fully transparent pixels contribute white, not their stored hidden RGB values. Counts and rendering use decoded 8-bit samples, not the original higher-precision channel values.
+
+1-, 2-, 4- and 8-bit grayscale and palette PNG keys are supported, as are 8-bit RGB transparency keys. Associated grayscale TIFF alpha is unpremultiplied before compositing when the installed Pillow decoder supports it; Pillow 10.4.0 cannot open those files and raises a decoding error. A 16-bit PNG with a transparency key is rejected before extraction or cropping (even if that key is unused): the decoder can lose the precision needed to distinguish matching from nonmatching samples. Composite such an image with a decoder that preserves its original key first, then supply the opaque result. Ordinary 16-bit PNG without a key keeps the existing decoded-image behavior.
 
 JSON includes `image_view` with `alpha_composite` (#ffffff) and counts of zero, partial and fully opaque source pixels. Text includes the same rendering assumption even if you omit Stats. In a region request these counts describe the crop. Fully opaque images do not get this field or notice. EXIF still describes the original source, not the composite. No EXIF rotation or color-profile conversion is added.
 
