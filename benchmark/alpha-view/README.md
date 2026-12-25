@@ -1,5 +1,7 @@
 # Transparent pixels: one visible view
 
+See the [0.19.1 precision follow-up](PRECISION.md) for independently discovered keyed-PNG limitations and the exact regression replay.
+
 BlindSight 0.18.0 sometimes measured RGB values that were invisible under alpha. 0.19.0 uses a white canvas consistently for built-in extraction and says so in the descriptor. A different canvas can look different.
 
 | Input group | Cases | Old output differed from white reference | New output differed |

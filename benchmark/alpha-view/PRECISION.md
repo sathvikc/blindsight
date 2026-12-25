@@ -7,3 +7,5 @@ Additional encoded fixtures showed 2- and 4-bit grayscale PNG keys need scaling 
 Actual installed 0.19.1 was replayed against all 27 frozen source groups and 20 zero-alpha variants: all 74 original/reference/mutant receipts, including complete per-module hashes, OCR and codes, text/JSON and canonical RGB, exactly agree with the original 0.19.0 candidate apart from elapsed time. Neither the original preregistration nor earlier measurement files were altered. Run `python benchmark/alpha-view/precision-replay.py` to compare the compressed receipts. The original 0.19.0 experiment establishes equality to the declared white canvas, not general OCR accuracy, perfect image decoding or a security guarantee.
 
 Installed precision fixture checks: 46 passed with Pillow 13.0.0 and 46 with Pillow 10.4.0 (including explicit associated-TIFF decoding-error tests for 10.4.0). Successful and failing CLI/MCP subprocess calls were tested; no new dependencies.
+
+Final full suite: 543 passed (Pillow 13.0.0); 40 wheel members, with only the context, MCP, version and distribution metadata changed versus 0.19.0.
