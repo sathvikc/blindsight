@@ -69,7 +69,7 @@ result = find_occurrences("icon.png", "window.png")
 print([m["box_pixels"] for m in result["matches"]])
 ```
 
-Find distinct same-scale raster appearances, not objects. [Usage](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/reference/image-occurrences.md) and [frozen results](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/benchmark/local-occurrences/README.md): 46/54 non-anchor real patches versus 43/54 for exact pixel equality; eight patches missed and no false matches on these particular images.
+Find distinct same-scale raster appearances, not objects. [Usage](https://github.com/sathvikc/blindsight/blob/d4e5ae8cad4e4bacdfc5619a32612a3f0bff8693/docs/reference/image-occurrences.md) and [frozen results](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/benchmark/local-occurrences/README.md): 46/54 non-anchor real patches versus 43/54 for exact pixel equality; eight patches missed and no false matches on these particular images.
 
 ## Find salient visual differences
 
@@ -121,17 +121,17 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/d4e5ae8cad4e4bacdfc5619a32612a3f0bff8693/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/d4e5ae8cad4e4bacdfc5619a32612a3f0bff8693/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/guides/mcp.md)
+- [MCP setup](https://github.com/sathvikc/blindsight/blob/d4e5ae8cad4e4bacdfc5619a32612a3f0bff8693/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
