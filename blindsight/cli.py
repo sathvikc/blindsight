@@ -45,6 +45,8 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="decoder for codes (zxing requires blindsight[codes])")
     parser.add_argument("--ocr-word-limit", type=int, default=DEFAULT_OCR_WORD_LIMIT,
                         help=f"maximum OCR word centers in JSON ({DEFAULT_OCR_WORD_LIMIT}–{MAX_OCR_WORD_LIMIT})")
+    parser.add_argument("--frame-index", type=int, default=0,
+                        help="decoder frame index (0 default); later GIF/WebP frames only, 0–31")
     parser.add_argument("--ocr-word-extents", action="store_true",
                         help="include measured OCR word bounds and confidence")
     parser.add_argument("--enable-plugins", action="store_true",
@@ -69,7 +71,7 @@ def main(argv: list[str] | None = None) -> int:
         reference, option, pair_label, operation, render, verb = selected_pair
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins
-                or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents):
+                or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents or args.frame_index != 0):
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
@@ -93,7 +95,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         descriptor = extract(args.image, modules=modules, codes_backend=args.codes_backend,
                              enable_plugins=args.enable_plugins, ocr_word_limit=args.ocr_word_limit,
-                             ocr_word_extents=args.ocr_word_extents)
+                             ocr_word_extents=args.ocr_word_extents, frame_index=args.frame_index)
     except SelectionError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

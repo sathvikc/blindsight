@@ -25,10 +25,11 @@ import urllib.request
 from typing import Any
 
 from . import __version__
+from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
                       has_alpha_data, load_measured_source, visual_rgba)
-from .formatter import orientation_notice, validate_budget
-from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents
+from .formatter import alpha_notice, orientation_notice, validate_budget
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
@@ -58,6 +59,9 @@ _SOURCE_DESC = (
     "The image: a local file path, an http(s) URL, a data: URI, or a bare "
     "base64-encoded image."
 )
+
+_FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "default": 0,
+               "description": "Decoder frame index; later GIF/WebP only. APNG index 0 may be a fallback image."}
 
 _BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
 _FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}
@@ -97,6 +101,7 @@ _TOOLS: list[dict[str, Any]] = [
             "type": "object",
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
+                "frame_index": _FRAME_PROP,
                 "codes_backend": {
                     "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
                     "description": "Reader for codes. zxing requires blindsight[codes].",
@@ -133,6 +138,7 @@ _TOOLS: list[dict[str, Any]] = [
             "type": "object",
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
+                "frame_index": _FRAME_PROP,
                 "include_positions": {
                     "type": "boolean",
                     "description": ("Also list each text line's relative "
@@ -158,6 +164,7 @@ _TOOLS: list[dict[str, Any]] = [
             "type": "object",
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
+                "frame_index": _FRAME_PROP,
                 **_REGION_PROPS,
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "ocr_word_extents": {"type": "boolean", "default": False,
@@ -336,19 +343,21 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          codes_backend: str = "opencv",
                          crop: tuple[float, float, float, float] | None = None, *,
                          ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
-                         ocr_word_extents: bool = False):
+                         ocr_word_extents: bool = False, frame_index: int = 0):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
     """
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
+    validate_frame_index(frame_index)
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
     data, label = _source_bytes(source)
 
     tmp_path: str | None = None
     region_info = None
     source_orientation = None
+    source_frame = None
     try:
         path = source
         if data is not None:
@@ -361,8 +370,9 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
             from PIL import Image
 
             x0, y0, x1, y1 = crop
+            check_frame_request(path, frame_index)
             with Image.open(path) as img:
-                gray_key, source_orientation = load_measured_source(img)
+                gray_key, source_orientation, source_frame = load_measured_source(img, frame_index)
                 w, h = img.size
                 box = (round(x0 * w), round(y0 * h),
                        round(x1 * w), round(y1 * h))
@@ -399,11 +409,13 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                      f"y={y0:.2f}-{y1:.2f}]")
 
         descriptor = extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
-                                      ocr_word_extents=ocr_word_extents)
+                                      ocr_word_extents=ocr_word_extents,
+                                      frame_index=0 if region_info is not None else frame_index)
         descriptor.source = label
         descriptor.region = region_info
         if region_info is not None:
             descriptor.source_orientation = source_orientation
+            descriptor.source_frame = source_frame
         return descriptor
     finally:
         if tmp_path is not None and os.path.exists(tmp_path):
@@ -441,13 +453,14 @@ def _tool_describe_image(args: dict[str, Any]) -> str:
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
                                       codes_backend=args.get("codes_backend", "opencv"),
                                       ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT),
-                                      ocr_word_extents=args.get("ocr_word_extents", False))
+                                      ocr_word_extents=args.get("ocr_word_extents", False),
+                                      frame_index=args.get("frame_index", 0))
     return _render_descriptor(descriptor, args)
 
 
 def _tool_read_text(args: dict[str, Any]) -> str:
     descriptor = _extract_from_source(args["source"],
-                                      modules=["ocr", "tables"])
+                                      modules=["ocr", "tables"], frame_index=args.get("frame_index", 0))
     ocr = descriptor.get("ocr")
     tables = descriptor.get("tables")
 
@@ -455,6 +468,10 @@ def _tool_read_text(args: dict[str, Any]) -> str:
                         f"size: {descriptor.width}x{descriptor.height}", ""]
     if descriptor.source_orientation is not None:
         lines.insert(2, orientation_notice(descriptor.source_orientation))
+    if descriptor.source_frame is not None:
+        lines.insert(2, frame_notice(descriptor.source_frame))
+        if descriptor.image_view is not None:
+            lines.insert(3, alpha_notice(descriptor.image_view))
 
     if ocr is None or not ocr.available:
         note = ocr.note if ocr is not None else "module missing"
@@ -508,7 +525,8 @@ def _tool_inspect_region(args: dict[str, Any]) -> str:
                                       codes_backend=args.get("codes_backend", "opencv"),
                                       crop=(x0, y0, x1, y1),
                                       ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT),
-                                      ocr_word_extents=args.get("ocr_word_extents", False))
+                                      ocr_word_extents=args.get("ocr_word_extents", False),
+                                      frame_index=args.get("frame_index", 0))
     return _render_descriptor(descriptor, args)
 
 

@@ -44,7 +44,7 @@ Historical results were a single graded pass on 11 showcase images and 36 questi
 
 Three load-bearing decisions:
 
-1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (raw PIL image with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the analyzed raster dimensions before resizing. `source_orientation` gives original encoded, metadata-directed display and decoded sizes when an orientation tag is present.
+1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (decoded PIL frame with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the analyzed raster dimensions before resizing. `source_orientation` gives original encoded, metadata-directed display and decoded sizes when an orientation tag is present.
 2. **Modules are independent and fallible.** The orchestrator wraps every module call; `ModuleUnavailable` (missing optional dep) and any other exception both become an `available=False` result with a note. A broken module degrades one section, never the descriptor.
 3. **All geometry is relative** (fractions 0.0–1.0 of image extent). This is what lets `layout.py` link OCR text to regions with pure arithmetic even though OCR ran on the original-size image and regions ran on a ≤256px thumbnail.
 
@@ -207,3 +207,5 @@ Token cost: 32% cheaper than the cheaper of the two image options across the sho
 | `test_example_fixtures.py` | fixture guard | committed showcase descriptors vs current output |
 
 The table lists representative suites, not a complete inventory. Current tests cover CLI, MCP protocol, decoder backends, crop bounds, evidence budgets and diagram/containment queries as well. See [tests/](../tests/) and the corresponding frozen benchmark evidence; do not assume complete coverage.
+
+Animation extraction defaults to decoder index zero. A bounded GIF header prefix check never enumerates frames; later GIF/WebP selection shares the same validated decoder path with crops. Selected later frames pass a static RGB visual raster to built-ins, avoiding implicit codec re-encoding in OCR. Pairwise legacy location/change uses decoder zero only and discloses that scope; occurrence and viewport tools remain still-only.

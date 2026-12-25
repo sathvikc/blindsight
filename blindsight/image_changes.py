@@ -7,6 +7,7 @@ from os import PathLike
 
 import numpy as np
 
+from .animation import frame_notice
 from .image_relation import _load_working_image, _locate_loaded, _pixel_agreement, cv2
 
 # Independent of location's acceptance thresholds. Compare blur-filtered
@@ -172,6 +173,10 @@ def compare_images(query: str | PathLike[str], reference: str | PathLike[str]) -
 
 def render_changes(result: dict) -> str:
     lines=["=== ALIGNED IMAGE CHANGES ===",f"status: {result['status']}"]
+    for name in ("query", "reference"):
+        scope = result["location"].get(name + "_source_frame")
+        if scope is not None:
+            lines.append(name + " " + frame_notice(scope))
     if result["status"]!="compared":
         lines.append("reason: "+result["reason"])
         if result["location"]["status"]=="abstain":

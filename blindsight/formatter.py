@@ -10,6 +10,7 @@ from __future__ import annotations
 from typing import Any
 
 from .descriptor import ImageDescriptor
+from .animation import frame_notice
 
 _HEADER = "=== IMAGE DESCRIPTOR ==="
 _FOOTER = "========================="
@@ -18,6 +19,14 @@ _FOOTER = "========================="
 def validate_budget(max_chars: int | None) -> None:
     if max_chars is not None and (type(max_chars) is not int or max_chars < 1):
         raise ValueError("max_chars must be a positive integer")
+
+
+def alpha_notice(view: dict[str, Any]) -> str:
+    return (
+        f"image view: transparency composited on white ({view['alpha_composite']}); "
+        f"{view['alpha_zero_pixels']} fully transparent and "
+        f"{view['alpha_partial_pixels']} partially transparent pixels. Other backgrounds may differ."
+    )
 
 
 def orientation_notice(view: dict[str, Any]) -> str:
@@ -44,15 +53,12 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
         f"size: {descriptor.width}x{descriptor.height}",
         f"modules: {available}/{len(descriptor.results)} available",
     ]
+    if descriptor.source_frame is not None:
+        lines.append(frame_notice(descriptor.source_frame))
     if descriptor.source_orientation is not None:
         lines.append(orientation_notice(descriptor.source_orientation))
     if descriptor.image_view is not None:
-        view = descriptor.image_view
-        lines.append(
-            f"image view: transparency composited on white ({view['alpha_composite']}); "
-            f"{view['alpha_zero_pixels']} fully transparent and "
-            f"{view['alpha_partial_pixels']} partially transparent pixels. Other backgrounds may differ."
-        )
+        lines.append(alpha_notice(descriptor.image_view))
     if descriptor.region is not None:
         region = descriptor.region
         lines += [
@@ -106,6 +112,7 @@ def to_json(descriptor: ImageDescriptor) -> dict[str, Any]:
         "source": descriptor.source,
         "width": descriptor.width,
         "height": descriptor.height,
+        **({"source_frame": descriptor.source_frame} if descriptor.source_frame is not None else {}),
         **({"source_orientation": descriptor.source_orientation} if descriptor.source_orientation is not None else {}),
         **({"image_view": descriptor.image_view} if descriptor.image_view is not None else {}),
         **({"region": descriptor.region} if descriptor.region is not None else {}),

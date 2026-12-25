@@ -89,7 +89,7 @@ See the [frozen comparison](../../benchmark/ocr-extents/README.md).
 
 ## Transparent images
 
-Extraction describes the decoded first frame on a white canvas when any pixel is not fully opaque. This includes PNG alpha, grayscale alpha and palette/transparency-key images. Another background can look different. Fully transparent pixels contribute white, not their stored hidden RGB values. Counts and rendering use decoded 8-bit samples, not the original higher-precision channel values.
+Extraction describes the selected decoded frame (index zero by default) on a white canvas when any pixel is not fully opaque. This includes PNG alpha, grayscale alpha and palette/transparency-key images. Another background can look different. Fully transparent pixels contribute white, not their stored hidden RGB values. Counts and rendering use decoded 8-bit samples, not the original higher-precision channel values.
 
 1-, 2-, 4- and 8-bit grayscale and palette PNG keys are supported, as are 8-bit RGB transparency keys. Associated grayscale TIFF alpha is unpremultiplied before compositing when the installed Pillow decoder supports it; Pillow 10.4.0 cannot open those files and raises a decoding error. A 16-bit PNG with a transparency key is rejected before extraction or cropping (even if that key is unused): the decoder can lose the precision needed to distinguish matching from nonmatching samples. Composite such an image with a decoder that preserves its original key first, then supply the opaque result. Ordinary 16-bit PNG without a key keeps the existing decoded-image behavior.
 
@@ -104,3 +104,19 @@ JPEG and PNG extraction retain the stored raster. Pillow can orient TIFF during 
 When a source has an EXIF orientation tag, JSON `source_orientation` reports its code, transform, encoded size, metadata-directed display size, actual decoded size, coordinate frame and `exif_applied` flag. Invalid tags do not get a guessed display size. The text notice appears even when Stats and EXIF are omitted. EXIF's display orientation is the aspect of the intended display dimensions, not a guess from the tag number.
 
 Use the analyzed source frame for MCP `inspect_region`: its `original_width/height` and integer crop box refer to that frame. Crop-local coordinates retain their existing axis and normalization rules. A decoder-oriented TIFF has `coordinate_frame: "crop-local-display"`; stored-raster crops have `"crop-local-encoded"`. The source orientation notice describes the original source, not the cropped image. The pairwise encoded-coordinate operations reject nonidentity oriented TIFF; supply explicitly oriented opaque rasters first.
+
+## Animated raster frames
+
+The default descriptor measures **decoder index 0 only**. JSON `source_frame` and the text notice state the measured index, role, and animation status for GIF, APNG and WebP when known or uncertain. No whole-animation conclusion follows from one frame. APNG can supply a fallback/poster at index 0, separate from its actual animation. Later APNG indices are explicitly unsupported: partial-alpha blend/disposal can be decoded incorrectly by the current dependency.
+
+To inspect one later GIF or WebP frame:
+
+```python
+from blindsight import extract
+d = extract("demo.gif", frame_index=2, modules=["ocr", "codes"])
+print(d.to_json())
+```
+
+`frame_index` is a zero-based decoder index (0–31), not a timestamp. Later selection is limited to 16 MiB compressed source files and 32 million cumulative canvas pixels through the selected index. These limits reduce work; they are not a guarantee of total memory, decode time or compressed-header safety. Invalid, oversized or unavailable indices fail instead of returning a different frame. GIF default probing reads at most a 4 MiB prefix, stops at a second image header or trailer, and does not decode later pixels or enumerate the frame count. An incomplete/malformed probe reports unknown animation status. GIF total count stays unknown.
+
+APNG and WebP `decoder_frame_count` is the decoder's reported count, not verification that every frame is decodable; APNG count includes a separate fallback image. `duration_ms` is the decoder's selected-frame delay, not actual playback pacing. `loop_field` is the raw format-specific field; `loop_field_kind` explains which field it is (GIF Netscape, APNG num_plays, WebP loop count). Do not compare them as a shared loop-count definition. A selected frame uses the existing alpha and source-coordinate rules. Legacy locate/compare operations remain frame-zero-only; still-only occurrence and viewport searches abstain on animated or uncertain GIF inputs.

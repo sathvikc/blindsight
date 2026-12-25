@@ -52,3 +52,5 @@ header parsing or make untrusted-file decoding universally safe.
 34/36 browser offsets; two Python sidebar-transition cases abstain.
 
 Nonidentity EXIF-oriented TIFF is rejected before pairwise encoded-coordinate measurement, because the decoder applies its transform. Supply an explicit raster with the intended orientation first; ordinary TIFF and the former JPEG/PNG encoded-coordinate behavior are unchanged.
+
+GIF is checked using a bounded header-prefix probe instead of enumerating all frames. A source that cannot be established as single-frame raises an `animation_status_unknown` abstention; actual multiple-frame headers produce the existing `animated_image` abstention.

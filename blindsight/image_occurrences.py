@@ -10,6 +10,7 @@ import numpy as np
 from PIL import Image
 
 from .context import reject_decoder_oriented_tiff
+from .animation import animation_abstention_reason
 
 try:
     import cv2
@@ -158,8 +159,9 @@ def find_occurrences(query: str | PathLike[str], reference: str | PathLike[str])
                 or max(rw, rh) > _MAX_REFERENCE_SIDE
                 or rw*rh > _MAX_REFERENCE_PIXELS):
             return {**result, **_abstain("input_cap")}
-        if getattr(q, "n_frames", 1) != 1 or getattr(r, "n_frames", 1) != 1:
-            return {**result, **_abstain("animated_image")}
+        reason = animation_abstention_reason(q) or animation_abstention_reason(r)
+        if reason:
+            return {**result, **_abstain(reason)}
         if not _opaque(q) or not _opaque(r):
             return {**result, **_abstain("nonopaque_image")}
         measured = _search_rgb(np.asarray(q.convert("RGB")),

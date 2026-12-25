@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.21.0] — Unreleased
+
+### Added
+
+- Report decoded frame scope, decoder delay and raw format-specific loop field for animated GIF, APNG and WebP. APNG fallback images are labeled separately. Select one bounded later GIF/WebP decoder frame with `frame_index` (Python, CLI, MCP including region crops); APNG later indices are explicitly unsupported. Default frame-zero pixels remain unchanged. GIF metadata probing never enumerates all frames; still-only pairwise searches abstain on unknown GIF animation status, while legacy locator/comparator disclose their frame-zero scope.
+
 ## [0.20.0] — Unreleased
 
 ### Fixed

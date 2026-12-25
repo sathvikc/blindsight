@@ -35,3 +35,5 @@ The comparison is experimental and tuned to conspicuous local differences. Ordin
 In the [frozen controlled study](../../benchmark/aligned_changes/README.md), 28/32 strongly edited pairs were localized end-to-end; 14/14 photos, 10/14 chart/diagram pairs and 4/4 generated interfaces. All nine negative controls abstained and no false region appeared on the 29 mapped benign transformations. Three benign inputs abstained. All 16 mild tints were missed even when alignment passed. These bounds describe this small controlled dataset, not a real-world forensic rate.
 
 Nonidentity EXIF-oriented TIFF is rejected before pairwise encoded-coordinate measurement, because the decoder applies its transform. Supply an explicit raster with the intended orientation first; ordinary TIFF and the former JPEG/PNG encoded-coordinate behavior are unchanged.
+
+For animated GIF, APNG and WebP, this legacy pairwise operation continues to use decoder frame zero only. JSON and text identify the selected source frame (or uncertain GIF animation status); no whole-animation comparison is implied. For later frames, explicitly extract or provide a still raster.

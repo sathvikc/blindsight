@@ -6,6 +6,7 @@ from os import PathLike
 
 import numpy as np
 from .context import load_context
+from .animation import frame_notice
 
 try:
     import cv2
@@ -221,6 +222,10 @@ def _locate_loaded(q, r, *, pixel_check=_pixel_agreement, method="sift_similarit
             "reference_working_size":[r.gray.shape[1],r.gray.shape[0]],
             "method":method,"coordinate_frame":"encoded-image-normalized",
             "exif_applied":False}
+    if q.source_frame is not None:
+        result["query_source_frame"] = q.source_frame
+    if r.source_frame is not None:
+        result["reference_source_frame"] = r.source_frame
     def abstain(reason):
         return {**result,"reason":reason}
     if min(*q.gray.shape,*r.gray.shape)<32:
@@ -285,6 +290,10 @@ def render_location(result: dict) -> str:
            f"query: {result['query_size'][0]}x{result['query_size'][1]}",
            f"reference: {result['reference_size'][0]}x{result['reference_size'][1]}",
            f"status: {result['status']}"]
+    for name in ("query", "reference"):
+        scope = result.get(name + "_source_frame")
+        if scope is not None:
+            lines.append(name + " " + frame_notice(scope))
     if result["status"]!="mapped":
         lines.append("reason: "+result["reason"])
         lines.append("Insufficient evidence; absence of shared content is not established.")

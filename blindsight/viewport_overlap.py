@@ -10,6 +10,7 @@ import numpy as np
 from PIL import Image
 
 from .context import reject_decoder_oriented_tiff
+from .animation import animation_abstention_reason
 from .image_occurrences import _local_file, _opaque
 
 try:
@@ -214,8 +215,9 @@ def measure_viewport_overlap(first: str | PathLike[str],
             return {**result, **_abstain("different_dimensions")}
         if w < 160 or h < 200 or max(w, h) > _MAX_SIDE or w*h > _MAX_PIXELS:
             return {**result, **_abstain("input_cap")}
-        if getattr(a, "n_frames", 1) != 1 or getattr(b, "n_frames", 1) != 1:
-            return {**result, **_abstain("animated_image")}
+        reason = animation_abstention_reason(a) or animation_abstention_reason(b)
+        if reason:
+            return {**result, **_abstain(reason)}
         if not _opaque(a) or not _opaque(b):
             return {**result, **_abstain("nonopaque_image")}
         return {**result, **_search(np.asarray(a.convert("RGB")),

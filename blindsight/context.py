@@ -12,6 +12,8 @@ from dataclasses import dataclass
 import numpy as np
 from PIL import Image
 
+from .animation import check_frame_request, finish_frame, prepare_frame
+
 
 DEFAULT_OCR_WORD_LIMIT = 80
 MAX_OCR_WORD_LIMIT = 2000
@@ -45,6 +47,7 @@ class ImageContext:
     _visual_pil: Image.Image | None = None
     image_view: dict | None = None
     source_orientation: dict | None = None
+    source_frame: dict | None = None
 
     @property
     def visual_pil(self) -> Image.Image:
@@ -165,7 +168,7 @@ def reject_decoder_oriented_tiff(image: Image.Image) -> None:
             raise ValueError("pairwise encoded coordinates do not support nonidentity TIFF orientation; supply an explicitly oriented raster")
 
 
-def load_measured_source(image: Image.Image) -> tuple[int | None, dict | None]:
+def load_measured_source(image: Image.Image, frame_index: int = 0) -> tuple[int | None, dict | None, dict | None]:
     """Preserve the source orientation before TIFF decoding consumes it.
 
     Pillow exposes the display size even before loading an oriented TIFF, so
@@ -173,6 +176,8 @@ def load_measured_source(image: Image.Image) -> tuple[int | None, dict | None]:
     transformation ourselves. For PNG/JPEG, obtain EXIF only after validated
     alpha loading (PNG EXIF access can itself trigger decoding).
     """
+    check_image_size(image)
+    frame_scope = prepare_frame(image, frame_index)
     tiff = image.format == "TIFF"
     if tiff:
         raw_code = _orientation_tag(image)
@@ -181,12 +186,13 @@ def load_measured_source(image: Image.Image) -> tuple[int | None, dict | None]:
         raw_code = None
         encoded_size = image.size
     gray_key = load_visual_source(image)
+    frame_scope = finish_frame(image, frame_scope)
     if not tiff:
         raw_code = _orientation_tag(image)
     if raw_code is None:
         if tiff and all(type(n) is int and n > 0 for n in encoded_size) and image.size != encoded_size:
             raise ValueError("cannot verify TIFF coordinate frame without source orientation")
-        return gray_key, None
+        return gray_key, None, frame_scope
 
     if any(type(n) is not int or n < 1 for n in encoded_size):
         raise ValueError("cannot establish encoded orientation dimensions")
@@ -211,10 +217,10 @@ def load_measured_source(image: Image.Image) -> tuple[int | None, dict | None]:
         "decoded_size": list(decoded_size),
         "coordinate_frame": "display-image-normalized" if applied else "encoded-image-normalized",
         "exif_applied": applied,
-    }
+    }, frame_scope
 
 
-def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False) -> ImageContext:
+def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0) -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
     Large images are downscaled so per-pixel operations stay fast; the reported
@@ -222,14 +228,19 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     No rotation is added here. Extraction retains the existing decoder frame
     (encoded JPEG/PNG; decoder-oriented TIFF) and reports that coordinate frame.
     """
+    check_frame_request(path, frame_index)
+    if frame_index and not composite_alpha:
+        raise ValueError("pairwise loading does not support selected frames")
     pil_original = Image.open(path)
     try:
         if composite_alpha:
-            gray_key, source_orientation = load_measured_source(pil_original)
+            gray_key, source_orientation, source_frame = load_measured_source(pil_original, frame_index)
         else:
             check_image_size(pil_original)
             reject_decoder_oriented_tiff(pil_original)
+            source_frame = prepare_frame(pil_original)
             pil_original.load()
+            source_frame = finish_frame(pil_original, source_frame)
             gray_key = None
             source_orientation = None
     except Exception:
@@ -258,6 +269,12 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
             # even when every decoded alpha sample is opaque.
             visual = rgba.convert("RGB")
         del rgba, alpha
+    if frame_index and visual is None:
+        # A later selected frame must be a static raster for every module.
+        # In particular, pytesseract may otherwise resave the decoder's GIF
+        # or WebP format (lossy or unsupported). Keep raw selected frame in pil
+        # for metadata/plugins, but pass a format-free RGB view to built-ins.
+        visual = pil_original.convert("RGB")
     rgb_pil = visual if visual is not None else pil_original.convert("RGB")
     longest = max(rgb_pil.size)
     if longest > max_side:
@@ -279,4 +296,5 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
         _visual_pil=visual,
         image_view=view,
         source_orientation=source_orientation,
+        source_frame=source_frame,
     )
