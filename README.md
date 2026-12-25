@@ -60,6 +60,17 @@ print(result["status"], result.get("reference_quad"))
 
 The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/reference/image-location.md). It measures local appearance, not identity or provenance.
 
+## Find repeated local patches
+
+```python
+from blindsight import find_occurrences
+
+result = find_occurrences("icon.png", "window.png")
+print([m["box_pixels"] for m in result["matches"]])
+```
+
+Find distinct same-scale raster appearances, not objects. [Usage](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/reference/image-occurrences.md) and [frozen results](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/benchmark/local-occurrences/README.md): 46/54 non-anchor real patches versus 43/54 for exact pixel equality; eight patches missed and no false matches on these particular images.
+
 ## Find salient visual differences
 
 ```python
@@ -110,17 +121,17 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/guides/mcp.md)
+- [MCP setup](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
@@ -142,7 +153,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 
 <a name="what-the-scores-cover"></a>
 
-We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/c68d69877f6809ecd405402c15381b82a1eb2410/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
+We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
 
 ## What it deliberately won't do
 
