@@ -1,0 +1,718 @@
+{
+  "pages": [
+    {
+      "name": "go",
+      "category": "reference",
+      "url": "https://go.dev/doc/effective_go",
+      "license": "Go website CC BY 4.0; https://go.dev/copyright"
+    },
+    {
+      "name": "postgres",
+      "category": "reference",
+      "url": "https://www.postgresql.org/docs/18/queries-table-expressions.html",
+      "license": "PostgreSQL License; https://www.postgresql.org/about/licence/"
+    },
+    {
+      "name": "kubernetes",
+      "category": "guide",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "license": "CC BY 4.0; https://kubernetes.io/docs/contribute/"
+    },
+    {
+      "name": "apache",
+      "category": "reference",
+      "url": "https://httpd.apache.org/docs/2.4/mod/mod_rewrite.html",
+      "license": "Apache License 2.0; https://www.apache.org/licenses/"
+    },
+    {
+      "name": "sphinx",
+      "category": "guide",
+      "url": "https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html",
+      "license": "BSD 2-Clause; https://github.com/sphinx-doc/sphinx/blob/master/LICENSE"
+    },
+    {
+      "name": "github",
+      "category": "guide",
+      "url": "https://docs.github.com/en/get-started/git-basics/about-git",
+      "license": "CC BY 4.0; https://github.com/github/docs/blob/main/LICENSE"
+    }
+  ],
+  "assets": {
+    "https://go.dev/doc/effective_go": {
+      "file": "9a72a7a4580f8852019a632d5bd07cf30a33adbd580752f4f800a685d9fa8ef3.bin",
+      "sha256": "9a72a7a4580f8852019a632d5bd07cf30a33adbd580752f4f800a685d9fa8ef3",
+      "mime": "text/html",
+      "final_url": "https://go.dev/doc/effective_go",
+      "bytes": 142916
+    },
+    "https://go.dev/images/logos/social/bluesky.svg": {
+      "file": "b9ebbf30c51a094a51315f43e91de53dfa92d80cb1cf3b828bbc3bd2f5b4d6d3.bin",
+      "sha256": "b9ebbf30c51a094a51315f43e91de53dfa92d80cb1cf3b828bbc3bd2f5b4d6d3",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/bluesky.svg",
+      "bytes": 781
+    },
+    "https://go.dev/images/logos/social/mastodon.svg": {
+      "file": "dcfc651a1ac25941c73287453e169f99b4525f123c2b1de9c3e711a1b8118f93.bin",
+      "sha256": "dcfc651a1ac25941c73287453e169f99b4525f123c2b1de9c3e711a1b8118f93",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/mastodon.svg",
+      "bytes": 2494
+    },
+    "https://go.dev/images/logos/social/github.svg": {
+      "file": "ab1d282bc262558b42b2b78652d06e95b6ab44d09cc54c605a1e5973011f61a3.bin",
+      "sha256": "ab1d282bc262558b42b2b78652d06e95b6ab44d09cc54c605a1e5973011f61a3",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/github.svg",
+      "bytes": 2434
+    },
+    "https://go.dev/images/go-logo-white.svg": {
+      "file": "a2a1586673c0c44484a58d10733e4e3e208c4d65f22359ea384626b1d6c6ab2e.bin",
+      "sha256": "a2a1586673c0c44484a58d10733e4e3e208c4d65f22359ea384626b1d6c6ab2e",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/go-logo-white.svg",
+      "bytes": 1472
+    },
+    "https://go.dev/images/logos/social/google-groups.svg": {
+      "file": "690d044463cd0ecb6bb41ea91feb2d42206489637b786e8f328ba47c7083eaa4.bin",
+      "sha256": "690d044463cd0ecb6bb41ea91feb2d42206489637b786e8f328ba47c7083eaa4",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/google-groups.svg",
+      "bytes": 1129
+    },
+    "https://go.dev/css/styles.css": {
+      "file": "b02b5bf7d6ebd747e7daf58013a8760735d60b2649b2f7a5387c797012c5bc2f.bin",
+      "sha256": "b02b5bf7d6ebd747e7daf58013a8760735d60b2649b2f7a5387c797012c5bc2f",
+      "mime": "text/css",
+      "final_url": "https://go.dev/css/styles.css",
+      "bytes": 114571
+    },
+    "https://go.dev/images/logos/social/stack-overflow.svg": {
+      "file": "98c251c61a2403aa3b55bb10b38321234e3a2ed64bd5680c4b1b039350c42776.bin",
+      "sha256": "98c251c61a2403aa3b55bb10b38321234e3a2ed64bd5680c4b1b039350c42776",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/stack-overflow.svg",
+      "bytes": 632
+    },
+    "https://go.dev/images/go-logo-blue.svg": {
+      "file": "c89d8c4a31dd4f6487e69bc3bdb6585a52466a393f6e8d863bfc1a0189bc213c.bin",
+      "sha256": "c89d8c4a31dd4f6487e69bc3bdb6585a52466a393f6e8d863bfc1a0189bc213c",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/go-logo-blue.svg",
+      "bytes": 1472
+    },
+    "https://go.dev/images/logos/social/slack.svg": {
+      "file": "a30415d06e225babfc6d4121d0d79ede200efe5f3df5abee0aced3ad89c7ed4d.bin",
+      "sha256": "a30415d06e225babfc6d4121d0d79ede200efe5f3df5abee0aced3ad89c7ed4d",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/slack.svg",
+      "bytes": 1860
+    },
+    "https://go.dev/images/logos/social/twitter.svg": {
+      "file": "d3707e639d0d8c00d0b86d5845e4f27e19afe67c3d4b3302b3da648157c4d2bc.bin",
+      "sha256": "d3707e639d0d8c00d0b86d5845e4f27e19afe67c3d4b3302b3da648157c4d2bc",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/twitter.svg",
+      "bytes": 2027
+    },
+    "https://go.dev/images/logos/social/reddit.svg": {
+      "file": "669b38cb4ca076ea82d9e0136671abb6af982c0adea8f1093cb7240dcdfdd15e.bin",
+      "sha256": "669b38cb4ca076ea82d9e0136671abb6af982c0adea8f1093cb7240dcdfdd15e",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/logos/social/reddit.svg",
+      "bytes": 1870
+    },
+    "https://go.dev/images/gophers/pilot-bust.svg": {
+      "file": "b8a48eda3f949a855ea517ce427d351ea96a6eebd7d990fb8b7b7e1dc551c8f6.bin",
+      "sha256": "b8a48eda3f949a855ea517ce427d351ea96a6eebd7d990fb8b7b7e1dc551c8f6",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/gophers/pilot-bust.svg",
+      "bytes": 13260
+    },
+    "https://go.dev/images/icons/brightness_2_gm_grey_24dp.svg": {
+      "file": "e3d720080215405f0e5066ad3eebf7e95cc685753fa353b4b181b0bad6804a16.bin",
+      "sha256": "e3d720080215405f0e5066ad3eebf7e95cc685753fa353b4b181b0bad6804a16",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/icons/brightness_2_gm_grey_24dp.svg",
+      "bytes": 286
+    },
+    "https://go.dev/images/icons/brightness_6_gm_grey_24dp.svg": {
+      "file": "b77d3c3e686f5f0e2cad41473f30d59ed73fc0170b27aa4202162db21f401636.bin",
+      "sha256": "b77d3c3e686f5f0e2cad41473f30d59ed73fc0170b27aa4202162db21f401636",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/icons/brightness_6_gm_grey_24dp.svg",
+      "bytes": 304
+    },
+    "https://go.dev/images/google-white.png": {
+      "file": "fa5d62b125ef3323edb34f6d4143ee101b888057ffcdcfee1eac32b95a583394.bin",
+      "sha256": "fa5d62b125ef3323edb34f6d4143ee101b888057ffcdcfee1eac32b95a583394",
+      "mime": "image/png",
+      "final_url": "https://go.dev/images/google-white.png",
+      "bytes": 6302
+    },
+    "https://go.dev/images/icons/light_mode_gm_grey_24dp.svg": {
+      "file": "b7ae2fb1220aca8fb8722747d968acc883ddcadffc316628cfd1642086eaa915.bin",
+      "sha256": "b7ae2fb1220aca8fb8722747d968acc883ddcadffc316628cfd1642086eaa915",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/icons/light_mode_gm_grey_24dp.svg",
+      "bytes": 1130
+    },
+    "https://go.dev/images/menu-24px-white.svg": {
+      "file": "1de20f8dd34b30fa890a8c014743e4c11be627c3da85dc917926ce4778ffab98.bin",
+      "sha256": "1de20f8dd34b30fa890a8c014743e4c11be627c3da85dc917926ce4778ffab98",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/menu-24px-white.svg",
+      "bytes": 199
+    },
+    "https://go.dev/images/menu-24px.svg": {
+      "file": "98b209b2d8fe6f54a7e5284c9cae4aa29a77c96fde5fe79b3fe73e10a32f0116.bin",
+      "sha256": "98b209b2d8fe6f54a7e5284c9cae4aa29a77c96fde5fe79b3fe73e10a32f0116",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/menu-24px.svg",
+      "bytes": 184
+    },
+    "https://go.dev/images/learn/star-rating.png": {
+      "file": "ec96f0aeb841d7f2961fe97cb283aadaaf01cdf837a4f446f7e0508e6d10ca5f.bin",
+      "sha256": "ec96f0aeb841d7f2961fe97cb283aadaaf01cdf837a4f446f7e0508e6d10ca5f",
+      "mime": "image/png",
+      "final_url": "https://go.dev/images/learn/star-rating.png",
+      "bytes": 280
+    },
+    "https://go.dev/images/icons/arrow-forward-dark.svg": {
+      "file": "8dc0589400ec365f3a3a204e52c4df9306cdf4180f8e9b51b700bbddf6f767e1.bin",
+      "sha256": "8dc0589400ec365f3a3a204e52c4df9306cdf4180f8e9b51b700bbddf6f767e1",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/icons/arrow-forward-dark.svg",
+      "bytes": 386
+    },
+    "https://go.dev/images/icons/arrow-forward.svg": {
+      "file": "b93279f832e12254a0ebb301d6d73f11da1d1bed226fdbe7c8009291e64bddcc.bin",
+      "sha256": "b93279f832e12254a0ebb301d6d73f11da1d1bed226fdbe7c8009291e64bddcc",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/icons/arrow-forward.svg",
+      "bytes": 386
+    },
+    "https://go.dev/images/play-link.svg": {
+      "file": "3f9d7e6807d7bae2c10bacce3b9edbe8f46e521aaace2d85385266fc26fe3902.bin",
+      "sha256": "3f9d7e6807d7bae2c10bacce3b9edbe8f46e521aaace2d85385266fc26fe3902",
+      "mime": "image/svg+xml",
+      "final_url": "https://go.dev/images/play-link.svg",
+      "bytes": 181
+    },
+    "https://www.postgresql.org/docs/18/queries-table-expressions.html": {
+      "file": "71d3d148b0c78a46119ec7a8333ef2b7504b321102ecc2e043a7dfe2d87d0e0c.bin",
+      "sha256": "71d3d148b0c78a46119ec7a8333ef2b7504b321102ecc2e043a7dfe2d87d0e0c",
+      "mime": "text/html",
+      "final_url": "https://www.postgresql.org/docs/18/queries-table-expressions.html",
+      "bytes": 72663
+    },
+    "https://www.postgresql.org/media/img/about/press/elephant.png": {
+      "file": "ff92fb5d12a7fa6b23c2eb403d2edf4fbc58ced802021e1f02c3583cb70957be.bin",
+      "sha256": "ff92fb5d12a7fa6b23c2eb403d2edf4fbc58ced802021e1f02c3583cb70957be",
+      "mime": "image/png",
+      "final_url": "https://www.postgresql.org/media/img/about/press/elephant.png",
+      "bytes": 50279
+    },
+    "https://www.postgresql.org/media/css/fontawesome.css?c05c9910": {
+      "file": "ed0f122470c4d13d86bbabdc38046d743d0228204a56d786d2e17bd83fd358ce.bin",
+      "sha256": "ed0f122470c4d13d86bbabdc38046d743d0228204a56d786d2e17bd83fd358ce",
+      "mime": "text/css",
+      "final_url": "https://www.postgresql.org/media/css/fontawesome.css?c05c9910",
+      "bytes": 34734
+    },
+    "https://www.postgresql.org/dyncss/base.css?c05c9910": {
+      "file": "cb57af0dc7482acb45d5a6aeebb40d3fe71157a75431e47d9c67438b78e01913.bin",
+      "sha256": "cb57af0dc7482acb45d5a6aeebb40d3fe71157a75431e47d9c67438b78e01913",
+      "mime": "text/css",
+      "final_url": "https://www.postgresql.org/dyncss/base.css?c05c9910",
+      "bytes": 52296
+    },
+    "https://www.postgresql.org/media/css/bootstrap-4.4.1.min.css": {
+      "file": "2ff5b959fa9f6b4b1d04d20a37d706e90039176ab1e2a202994d9580baeebfd6.bin",
+      "sha256": "2ff5b959fa9f6b4b1d04d20a37d706e90039176ab1e2a202994d9580baeebfd6",
+      "mime": "text/css",
+      "final_url": "https://www.postgresql.org/media/css/bootstrap-4.4.1.min.css",
+      "bytes": 159515
+    },
+    "https://www.postgresql.org/media/webfonts/fa-brands-400.svg": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.postgresql.org/media/webfonts/fa-regular-400.eot": {
+      "file": "e73d73f67b277568ab01d56322d1a01d66409a8f947735dd738fe2dcb6bb0c58.bin",
+      "sha256": "e73d73f67b277568ab01d56322d1a01d66409a8f947735dd738fe2dcb6bb0c58",
+      "mime": "application/vnd.ms-fontobject",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-regular-400.eot",
+      "bytes": 31156
+    },
+    "https://www.postgresql.org/media/webfonts/fa-brands-400.ttf": {
+      "file": "345def96ebbc01d79e677848420a94ca0653961c03b30977714fa62395553569.bin",
+      "sha256": "345def96ebbc01d79e677848420a94ca0653961c03b30977714fa62395553569",
+      "mime": "application/octet-stream",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-brands-400.ttf",
+      "bytes": 98384
+    },
+    "https://www.postgresql.org/media/webfonts/fa-brands-400.eot": {
+      "file": "75a8d21d405fc02922bf4e5910c02da8c69e1422c54eace016902f8d13f24cc3.bin",
+      "sha256": "75a8d21d405fc02922bf4e5910c02da8c69e1422c54eace016902f8d13f24cc3",
+      "mime": "application/vnd.ms-fontobject",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-brands-400.eot",
+      "bytes": 98620
+    },
+    "https://www.postgresql.org/media/webfonts/fa-brands-400.woff": {
+      "file": "0d9317d5559d4091516c1e240689589122ad9b101f030ef7aee8c01a9fc5a78c.bin",
+      "sha256": "0d9317d5559d4091516c1e240689589122ad9b101f030ef7aee8c01a9fc5a78c",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-brands-400.woff",
+      "bytes": 63712
+    },
+    "https://www.postgresql.org/media/webfonts/fa-brands-400.woff2": {
+      "file": "155963e3fb06f13011705c65bc52ed31f9989b87309c945948a76b35f8e7da67.bin",
+      "sha256": "155963e3fb06f13011705c65bc52ed31f9989b87309c945948a76b35f8e7da67",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-brands-400.woff2",
+      "bytes": 54420
+    },
+    "https://www.postgresql.org/media/webfonts/fa-regular-400.ttf": {
+      "file": "8721a523848f5d583c554552d6daeaaacefc8eb9239ba0c998a09492667f5c75.bin",
+      "sha256": "8721a523848f5d583c554552d6daeaaacefc8eb9239ba0c998a09492667f5c75",
+      "mime": "application/octet-stream",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-regular-400.ttf",
+      "bytes": 30928
+    },
+    "https://www.postgresql.org/media/webfonts/fa-regular-400.woff": {
+      "file": "4773adbb080c5189d52e31d83658b6d9743bdf7337e53bb8a4706de8dc116ffd.bin",
+      "sha256": "4773adbb080c5189d52e31d83658b6d9743bdf7337e53bb8a4706de8dc116ffd",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-regular-400.woff",
+      "bytes": 14712
+    },
+    "https://www.postgresql.org/media/webfonts/fa-solid-900.woff2": {
+      "file": "62554277d07b20c6bfae7c6267b3198b4846f604a37d4085bf9f54c392210b56.bin",
+      "sha256": "62554277d07b20c6bfae7c6267b3198b4846f604a37d4085bf9f54c392210b56",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-solid-900.woff2",
+      "bytes": 38784
+    },
+    "https://www.postgresql.org/media/webfonts/fa-regular-400.svg": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.postgresql.org/media/webfonts/fa-solid-900.eot": {
+      "file": "f5d00bfd4457c03601f28e200ed5db6e5bf58b332164a1e630fa6aafcfab6bcb.bin",
+      "sha256": "f5d00bfd4457c03601f28e200ed5db6e5bf58b332164a1e630fa6aafcfab6bcb",
+      "mime": "application/vnd.ms-fontobject",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-solid-900.eot",
+      "bytes": 102152
+    },
+    "https://www.postgresql.org/media/webfonts/fa-regular-400.woff2": {
+      "file": "a36d4f83add2176a3c6243bd57a32a387a1906227e286689530ff878de1994eb.bin",
+      "sha256": "a36d4f83add2176a3c6243bd57a32a387a1906227e286689530ff878de1994eb",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-regular-400.woff2",
+      "bytes": 12220
+    },
+    "https://www.postgresql.org/media/css/open-sans-woff2.css": {
+      "file": "1af83f0faf3b344049c126a9dfce8bbc9b858749fc4ddb9b7dd5165679ef3ef1.bin",
+      "sha256": "1af83f0faf3b344049c126a9dfce8bbc9b858749fc4ddb9b7dd5165679ef3ef1",
+      "mime": "text/css",
+      "final_url": "https://www.postgresql.org/media/css/open-sans-woff2.css",
+      "bytes": 6498
+    },
+    "https://www.postgresql.org/media/css/open-sans-woff.css": {
+      "file": "4112f3ed434df263cfe01e567648fccd6fdd614b5884b01120861f1b519b1597.bin",
+      "sha256": "4112f3ed434df263cfe01e567648fccd6fdd614b5884b01120861f1b519b1597",
+      "mime": "text/css",
+      "final_url": "https://www.postgresql.org/media/css/open-sans-woff.css",
+      "bytes": 2160
+    },
+    "https://www.postgresql.org/media/webfonts/fa-solid-900.woff": {
+      "file": "6f43ff9f2fb98cc65e18f73ee16951bacfb055f76e68e06f7d91989fd770fa71.bin",
+      "sha256": "6f43ff9f2fb98cc65e18f73ee16951bacfb055f76e68e06f7d91989fd770fa71",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-solid-900.woff",
+      "bytes": 48704
+    },
+    "https://www.postgresql.org/media/webfonts/fa-solid-900.svg": {
+      "error": "HTTP Error 404: Not Found"
+    },
+    "https://www.postgresql.org/media/webfonts/fa-solid-900.ttf": {
+      "file": "9ae2e3bc1545ee5fd1f72e0f4d0656f8054d1ead2e51c28f8f0730f85f688bed.bin",
+      "sha256": "9ae2e3bc1545ee5fd1f72e0f4d0656f8054d1ead2e51c28f8f0730f85f688bed",
+      "mime": "application/octet-stream",
+      "final_url": "https://www.postgresql.org/media/webfonts/fa-solid-900.ttf",
+      "bytes": 101932
+    },
+    "https://www.postgresql.org/media/img/feature/feature_elephant.png": {
+      "file": "c7f102d7d91c21f73c1c07af281279a1cdb2ac0e5f653a0f28fe8cf6c13d2c3d.bin",
+      "sha256": "c7f102d7d91c21f73c1c07af281279a1cdb2ac0e5f653a0f28fe8cf6c13d2c3d",
+      "mime": "image/png",
+      "final_url": "https://www.postgresql.org/media/img/feature/feature_elephant.png",
+      "bytes": 11464
+    },
+    "https://www.postgresql.org/media/img/misc/bugs.jpg": {
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    "https://www.postgresql.org/media/img/docs/books/combined.webp": {
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    "https://www.postgresql.org/media/img/misc/training.jpg": {
+      "file": "4e6bf55f8ade4a66936d940d624b0bd1777a8f05b47da6e0b0a577e1b2dd1270.bin",
+      "sha256": "4e6bf55f8ade4a66936d940d624b0bd1777a8f05b47da6e0b0a577e1b2dd1270",
+      "mime": "image/jpeg",
+      "final_url": "https://www.postgresql.org/media/img/misc/training.jpg",
+      "bytes": 62856
+    },
+    "https://www.postgresql.org/media/img/misc/banner.jpg": {
+      "file": "0ad8221ab7a6afb414241e633f69e33ce8f0e74df7f232bce2aa6c7fc97f5792.bin",
+      "sha256": "0ad8221ab7a6afb414241e633f69e33ce8f0e74df7f232bce2aa6c7fc97f5792",
+      "mime": "image/jpeg",
+      "final_url": "https://www.postgresql.org/media/img/misc/banner.jpg",
+      "bytes": 113289
+    },
+    "https://www.postgresql.org/media/webfonts/hebrew.woff": {
+      "file": "3879b3df90addc81809aa706606d313e81a576b1678385163c5c02aabdb9b8b3.bin",
+      "sha256": "3879b3df90addc81809aa706606d313e81a576b1678385163c5c02aabdb9b8b3",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/hebrew.woff",
+      "bytes": 5492
+    },
+    "https://www.postgresql.org/media/webfonts/cyrillic.woff": {
+      "file": "1cdffffb488a807a34daa7848480169e7fbf7841d8e3c03edc90674acdfe4adb.bin",
+      "sha256": "1cdffffb488a807a34daa7848480169e7fbf7841d8e3c03edc90674acdfe4adb",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/cyrillic.woff",
+      "bytes": 7952
+    },
+    "https://www.postgresql.org/media/webfonts/open-sans-cyrillic-ext.woff": {
+      "file": "07e01387111ff074d6eb1de0b789bc61c74940e600a1c19e56219a3f33fcde82.bin",
+      "sha256": "07e01387111ff074d6eb1de0b789bc61c74940e600a1c19e56219a3f33fcde82",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/open-sans-cyrillic-ext.woff",
+      "bytes": 15172
+    },
+    "https://www.postgresql.org/media/webfonts/greek-ext.woff": {
+      "file": "929b9d4936b5b69c69b8894f96e8e1ece59be7378bd1322511f28a95700d9d72.bin",
+      "sha256": "929b9d4936b5b69c69b8894f96e8e1ece59be7378bd1322511f28a95700d9d72",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/greek-ext.woff",
+      "bytes": 1496
+    },
+    "https://www.postgresql.org/media/webfonts/vietnamese.woff": {
+      "file": "6d36c399e70209adffdece6ff3e5d6b145ec72521e1b740114c9f36581b58c22.bin",
+      "sha256": "6d36c399e70209adffdece6ff3e5d6b145ec72521e1b740114c9f36581b58c22",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/vietnamese.woff",
+      "bytes": 4900
+    },
+    "https://www.postgresql.org/media/webfonts/greek.woff": {
+      "file": "25c9c25e79c73fbf6120fac0b9e4b364559285894017019ff3f47cd3ace2934c.bin",
+      "sha256": "25c9c25e79c73fbf6120fac0b9e4b364559285894017019ff3f47cd3ace2934c",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/greek.woff",
+      "bytes": 6832
+    },
+    "https://www.postgresql.org/media/webfonts/latin.woff": {
+      "file": "d695a15bd34cd4c56cd5ccb10982b5aab2344515435dcfe7e2f70a885258002a.bin",
+      "sha256": "d695a15bd34cd4c56cd5ccb10982b5aab2344515435dcfe7e2f70a885258002a",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/latin.woff",
+      "bytes": 14932
+    },
+    "https://www.postgresql.org/media/webfonts/latin-ext.woff": {
+      "file": "dbedb3bbefe0a550b0d98cbc2ed03147aa06b4aad549156faca5634054935876.bin",
+      "sha256": "dbedb3bbefe0a550b0d98cbc2ed03147aa06b4aad549156faca5634054935876",
+      "mime": "font/woff",
+      "final_url": "https://www.postgresql.org/media/webfonts/latin-ext.woff",
+      "bytes": 10688
+    },
+    "https://www.postgresql.org/media/webfonts/greek.woff2": {
+      "file": "1504f6ec79e1456a5b9a56f2d08973ae8ff6681a60d0e6359bb032f306eb286a.bin",
+      "sha256": "1504f6ec79e1456a5b9a56f2d08973ae8ff6681a60d0e6359bb032f306eb286a",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/greek.woff2",
+      "bytes": 17176
+    },
+    "https://www.postgresql.org/media/webfonts/cyrillic.woff2": {
+      "file": "5a2c8407b011bf0af8123c2160fc5b91ecf962e4039e82babbaaa630549c80f4.bin",
+      "sha256": "5a2c8407b011bf0af8123c2160fc5b91ecf962e4039e82babbaaa630549c80f4",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/cyrillic.woff2",
+      "bytes": 20876
+    },
+    "https://www.postgresql.org/media/webfonts/greek-ext.woff2": {
+      "file": "617b086b3cc86ded003ea04a39cc6335e849edff3dcd57eb9ff8dc59915f22bf.bin",
+      "sha256": "617b086b3cc86ded003ea04a39cc6335e849edff3dcd57eb9ff8dc59915f22bf",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/greek-ext.woff2",
+      "bytes": 1744
+    },
+    "https://www.postgresql.org/media/webfonts/cyrillic-ext.woff2": {
+      "file": "26ef9b5c3b5e8ec0a6b0f3636f0baf54ec281f83ec5113a3f5ca1016ada39f35.bin",
+      "sha256": "26ef9b5c3b5e8ec0a6b0f3636f0baf54ec281f83ec5113a3f5ca1016ada39f35",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/cyrillic-ext.woff2",
+      "bytes": 43532
+    },
+    "https://www.postgresql.org/media/webfonts/latin-ext.woff2": {
+      "file": "082b92e0d1320d4d8200949cf67a03b0dfa7d8d1ee75f8146d01401aea503a04.bin",
+      "sha256": "082b92e0d1320d4d8200949cf67a03b0dfa7d8d1ee75f8146d01401aea503a04",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/latin-ext.woff2",
+      "bytes": 26656
+    },
+    "https://www.postgresql.org/media/webfonts/latin.woff2": {
+      "file": "a83c3f260b750dfc47e4e5024eda4b4f80be0c0a3e0ae5111a3b0a799df64448.bin",
+      "sha256": "a83c3f260b750dfc47e4e5024eda4b4f80be0c0a3e0ae5111a3b0a799df64448",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/latin.woff2",
+      "bytes": 39556
+    },
+    "https://www.postgresql.org/media/webfonts/vietnamese.woff2": {
+      "file": "f42cd37d91e1411ab2e5b6c86e5e1494700258a164261aae684b8de7ecfd87e4.bin",
+      "sha256": "f42cd37d91e1411ab2e5b6c86e5e1494700258a164261aae684b8de7ecfd87e4",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/vietnamese.woff2",
+      "bytes": 10576
+    },
+    "https://www.postgresql.org/media/webfonts/hebrew.woff2": {
+      "file": "de98e0466ce66a59890791bcefac9fbbf91fc93f3689bea4defec43970f9091d.bin",
+      "sha256": "de98e0466ce66a59890791bcefac9fbbf91fc93f3689bea4defec43970f9091d",
+      "mime": "font/woff2",
+      "final_url": "https://www.postgresql.org/media/webfonts/hebrew.woff2",
+      "bytes": 12932
+    },
+    "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/": {
+      "file": "cabf4bdf7def1723981e3fe137ab28a0b71790cfa145f4fb4ceeed3a908d1e4e.bin",
+      "sha256": "cabf4bdf7def1723981e3fe137ab28a0b71790cfa145f4fb4ceeed3a908d1e4e",
+      "mime": "text/html",
+      "final_url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "bytes": 623300
+    },
+    "https://kubernetes.io/css/toastr-2.1.4.min.css": {
+      "file": "22a2bfe2ec2620a63a9209a56bada2c25084a9d888baa4d7ac98d99f95bacd23.bin",
+      "sha256": "22a2bfe2ec2620a63a9209a56bada2c25084a9d888baa4d7ac98d99f95bacd23",
+      "mime": "text/css",
+      "final_url": "https://kubernetes.io/css/toastr-2.1.4.min.css",
+      "bytes": 6455
+    },
+    "https://kubernetes.io/images/copycode.svg": {
+      "file": "0f67474627a4af3cd40a9c136131db012eebc5a424318aec882f0b3c19fafcdf.bin",
+      "sha256": "0f67474627a4af3cd40a9c136131db012eebc5a424318aec882f0b3c19fafcdf",
+      "mime": "image/svg+xml",
+      "final_url": "https://kubernetes.io/images/copycode.svg",
+      "bytes": 249
+    },
+    "https://kubernetes.io/scss/main.min.87c973b8ec0f8846d06afc9d62bf804aaf9dcf2c55fb56f683f086531011a55b.css": {
+      "file": "87c973b8ec0f8846d06afc9d62bf804aaf9dcf2c55fb56f683f086531011a55b.bin",
+      "sha256": "87c973b8ec0f8846d06afc9d62bf804aaf9dcf2c55fb56f683f086531011a55b",
+      "mime": "text/css",
+      "final_url": "https://kubernetes.io/scss/main.min.87c973b8ec0f8846d06afc9d62bf804aaf9dcf2c55fb56f683f086531011a55b.css",
+      "bytes": 481035
+    },
+    "https://kubernetes.io/images/texture.png": {
+      "file": "6bd908637b4d9b29a951b821f59ab214848d3b0bb1bc3dcccd9aad80d7fe8e14.bin",
+      "sha256": "6bd908637b4d9b29a951b821f59ab214848d3b0bb1bc3dcccd9aad80d7fe8e14",
+      "mime": "image/png",
+      "final_url": "https://kubernetes.io/images/texture.png",
+      "bytes": 35987
+    },
+    "https://kubernetes.io/webfonts/fa-brands-400.woff2": {
+      "file": "c411f11975d26eb04cd2aa3c071181d4b18e489f1fb97060d4176a3531dfb36e.bin",
+      "sha256": "c411f11975d26eb04cd2aa3c071181d4b18e489f1fb97060d4176a3531dfb36e",
+      "mime": "font/woff2",
+      "final_url": "https://kubernetes.io/webfonts/fa-brands-400.woff2",
+      "bytes": 118072
+    },
+    "https://kubernetes.io/webfonts/fa-solid-900.woff2": {
+      "file": "1f0189e087fcefbf654fad74a3a06668b782c01353a61d5c0b7f0bf23e33c020.bin",
+      "sha256": "1f0189e087fcefbf654fad74a3a06668b782c01353a61d5c0b7f0bf23e33c020",
+      "mime": "font/woff2",
+      "final_url": "https://kubernetes.io/webfonts/fa-solid-900.woff2",
+      "bytes": 157192
+    },
+    "https://kubernetes.io/images/community/event-bg.jpg": {
+      "file": "a6ba91025207d394853c0cd3b72eab7e24765843e9f6a87367f44048f86e5429.bin",
+      "sha256": "a6ba91025207d394853c0cd3b72eab7e24765843e9f6a87367f44048f86e5429",
+      "mime": "image/jpeg",
+      "final_url": "https://kubernetes.io/images/community/event-bg.jpg",
+      "bytes": 199686
+    },
+    "https://kubernetes.io/webfonts/fa-solid-900.ttf": {
+      "file": "31f099c13f6e4ba05f1b471bf170cb5493249474222917372de3ca5cf29e6a1a.bin",
+      "sha256": "31f099c13f6e4ba05f1b471bf170cb5493249474222917372de3ca5cf29e6a1a",
+      "mime": "font/ttf",
+      "final_url": "https://kubernetes.io/webfonts/fa-solid-900.ttf",
+      "bytes": 423676
+    },
+    "https://kubernetes.io/webfonts/fa-brands-400.ttf": {
+      "file": "bc844b5b02d3f3adabb514de4e0c0208252d3123413bd03f6287fa446acee859.bin",
+      "sha256": "bc844b5b02d3f3adabb514de4e0c0208252d3123413bd03f6287fa446acee859",
+      "mime": "font/ttf",
+      "final_url": "https://kubernetes.io/webfonts/fa-brands-400.ttf",
+      "bytes": 209376
+    },
+    "https://kubernetes.io/images/community/kubernetes-community-column.png": {
+      "file": "68b2d42de64c281745135a92e47356b5d2c56cb4723bae308f03e496ace4e0cc.bin",
+      "sha256": "68b2d42de64c281745135a92e47356b5d2c56cb4723bae308f03e496ace4e0cc",
+      "mime": "image/png",
+      "final_url": "https://kubernetes.io/images/community/kubernetes-community-column.png",
+      "bytes": 4307
+    },
+    "https://kubernetes.io/images/twitter_icon.png": {
+      "file": "06c585d7fcfd80c55d07bda8c2a0f0b3e533210cda6a801e778b7fd835a2845f.bin",
+      "sha256": "06c585d7fcfd80c55d07bda8c2a0f0b3e533210cda6a801e778b7fd835a2845f",
+      "mime": "image/png",
+      "final_url": "https://kubernetes.io/images/twitter_icon.png",
+      "bytes": 2387
+    },
+    "https://kubernetes.io/images/wheel.svg": {
+      "file": "b03bed6f8d953e4ad2dd6419c57dae9a718ec61c1184753c36cccaf13dd008c4.bin",
+      "sha256": "b03bed6f8d953e4ad2dd6419c57dae9a718ec61c1184753c36cccaf13dd008c4",
+      "mime": "image/svg+xml",
+      "final_url": "https://kubernetes.io/images/wheel.svg",
+      "bytes": 4717
+    },
+    "https://kubernetes.io/images/slack_icon.png": {
+      "file": "12c33c3e96bf2151aadc40262881ede204f50287b93656515cb2c4e7c2e0df2d.bin",
+      "sha256": "12c33c3e96bf2151aadc40262881ede204f50287b93656515cb2c4e7c2e0df2d",
+      "mime": "image/png",
+      "final_url": "https://kubernetes.io/images/slack_icon.png",
+      "bytes": 2154
+    },
+    "https://kubernetes.io/images/github_icon.png": {
+      "file": "e1205564a407ed96c26f285a82bb01a2f54a72d8407341fc8c20eeea69181a44.bin",
+      "sha256": "e1205564a407ed96c26f285a82bb01a2f54a72d8407341fc8c20eeea69181a44",
+      "mime": "image/png",
+      "final_url": "https://kubernetes.io/images/github_icon.png",
+      "bytes": 5987
+    },
+    "https://kubernetes.io/images/community/kubernetes-community-final.jpg": {
+      "file": "e9ffddd9e361279adbf491365b9606cc795d0eb97e0d1f56a2a0e6a3da4b3343.bin",
+      "sha256": "e9ffddd9e361279adbf491365b9606cc795d0eb97e0d1f56a2a0e6a3da4b3343",
+      "mime": "image/jpeg",
+      "final_url": "https://kubernetes.io/images/community/kubernetes-community-final.jpg",
+      "bytes": 634159
+    },
+    "https://kubernetes.io/images/stackoverflow_icon.png": {
+      "file": "067916fd9018c8e0de35e4490efbbd1adc70d1f854fd47cd9a574240de8a8ba6.bin",
+      "sha256": "067916fd9018c8e0de35e4490efbbd1adc70d1f854fd47cd9a574240de8a8ba6",
+      "mime": "image/png",
+      "final_url": "https://kubernetes.io/images/stackoverflow_icon.png",
+      "bytes": 5746
+    },
+    "https://kubernetes.io/images/icon-pencil.svg": {
+      "file": "c83044c2608cc3a1916caa621b186ae7ae921f7d2001b08e4d86f51b5494d1e1.bin",
+      "sha256": "c83044c2608cc3a1916caa621b186ae7ae921f7d2001b08e4d86f51b5494d1e1",
+      "mime": "image/svg+xml",
+      "final_url": "https://kubernetes.io/images/icon-pencil.svg",
+      "bytes": 455
+    },
+    "https://httpd.apache.org/docs/2.4/mod/mod_rewrite.html": {
+      "file": "87f38a1bcc41c6896a70bd28080dd27bf10b295f226fe6dc10963447309647b4.bin",
+      "sha256": "87f38a1bcc41c6896a70bd28080dd27bf10b295f226fe6dc10963447309647b4",
+      "mime": "text/html",
+      "final_url": "https://httpd.apache.org/docs/2.4/mod/mod_rewrite.html",
+      "bytes": 85776
+    },
+    "https://httpd.apache.org/docs/2.4/images/left.gif": {
+      "file": "043043f099af93650f706794a062f410fd9e196cee0054df0deb5056464b9b7b.bin",
+      "sha256": "043043f099af93650f706794a062f410fd9e196cee0054df0deb5056464b9b7b",
+      "mime": "image/gif",
+      "final_url": "https://httpd.apache.org/docs/2.4/images/left.gif",
+      "bytes": 60
+    },
+    "https://httpd.apache.org/docs/2.4/images/httpd_logo.png": {
+      "file": "dec5c528aebe06d90ed1c47cbeeffaac6e9a00991a1811ce967797b90fd29b7b.bin",
+      "sha256": "dec5c528aebe06d90ed1c47cbeeffaac6e9a00991a1811ce967797b90fd29b7b",
+      "mime": "image/png",
+      "final_url": "https://httpd.apache.org/docs/2.4/images/httpd_logo.png",
+      "bytes": 32899
+    },
+    "https://httpd.apache.org/docs/2.4/style/css/prettify.css": {
+      "file": "300f079d23b52508b8715e23e94a4e211ce93f438823e9e26f317245da8a4b54.bin",
+      "sha256": "300f079d23b52508b8715e23e94a4e211ce93f438823e9e26f317245da8a4b54",
+      "mime": "text/css",
+      "final_url": "https://httpd.apache.org/docs/2.4/style/css/prettify.css",
+      "bytes": 3616
+    },
+    "https://httpd.apache.org/docs/2.4/style/css/manual.css": {
+      "file": "16ca2f57f21d1b1f8d077fa786eaf0767ff85a3e77ce815efddb8255d14484c2.bin",
+      "sha256": "16ca2f57f21d1b1f8d077fa786eaf0767ff85a3e77ce815efddb8255d14484c2",
+      "mime": "text/css",
+      "final_url": "https://httpd.apache.org/docs/2.4/style/css/manual.css",
+      "bytes": 32895
+    },
+    "https://httpd.apache.org/docs/2.4/style/css/manual-loose-100pc.css": {
+      "file": "37727df1f65d9b07dbc529dce93a0bea460f828006030e16c3f38c97ae893834.bin",
+      "sha256": "37727df1f65d9b07dbc529dce93a0bea460f828006030e16c3f38c97ae893834",
+      "mime": "text/css",
+      "final_url": "https://httpd.apache.org/docs/2.4/style/css/manual-loose-100pc.css",
+      "bytes": 3065
+    },
+    "https://httpd.apache.org/docs/2.4/style/css/manual-print.css": {
+      "file": "462c09682a9ae7f91cbd7d3f6d6b62104575ca3efdccdf116b65d1b05d18e15e.bin",
+      "sha256": "462c09682a9ae7f91cbd7d3f6d6b62104575ca3efdccdf116b65d1b05d18e15e",
+      "mime": "text/css",
+      "final_url": "https://httpd.apache.org/docs/2.4/style/css/manual-print.css",
+      "bytes": 13200
+    },
+    "https://httpd.apache.org/docs/2.4/images/up.gif": {
+      "file": "62cc80cb750706c9bd799ecf12a01ebae0ca2a55968ea5343a9af64b6fd23304.bin",
+      "sha256": "62cc80cb750706c9bd799ecf12a01ebae0ca2a55968ea5343a9af64b6fd23304",
+      "mime": "image/gif",
+      "final_url": "https://httpd.apache.org/docs/2.4/images/up.gif",
+      "bytes": 57
+    },
+    "https://httpd.apache.org/docs/2.4/images/down.gif": {
+      "file": "3ae4a9dd14b7d63e39e4f76e9f93d6c1ee8c3190bedc7839a3450adca86d395f.bin",
+      "sha256": "3ae4a9dd14b7d63e39e4f76e9f93d6c1ee8c3190bedc7839a3450adca86d395f",
+      "mime": "image/gif",
+      "final_url": "https://httpd.apache.org/docs/2.4/images/down.gif",
+      "bytes": 56
+    },
+    "https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html": {
+      "file": "73ee81975eb259021f209b3fc72f48ff82c15d7699fe12a919c65bd6f44925a5.bin",
+      "sha256": "73ee81975eb259021f209b3fc72f48ff82c15d7699fe12a919c65bd6f44925a5",
+      "mime": "text/html",
+      "final_url": "https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html",
+      "bytes": 57570
+    },
+    "https://www.sphinx-doc.org/en/master/_static/sphinx-logo.svg": {
+      "file": "a977d2dc26a5d07db940ac8ba9dabb92beb1f4d1dc6db69c9d518291e1078eec.bin",
+      "sha256": "a977d2dc26a5d07db940ac8ba9dabb92beb1f4d1dc6db69c9d518291e1078eec",
+      "mime": "image/svg+xml",
+      "final_url": "https://www.sphinx-doc.org/en/master/_static/sphinx-logo.svg",
+      "bytes": 807
+    },
+    "https://www.sphinx-doc.org/en/master/_static/graphviz.css?v=4ae1632d": {
+      "file": "602ed85f509e3b6ae935fee8e0f46ed7173421fd6209bab81e1b250e49bf71bd.bin",
+      "sha256": "602ed85f509e3b6ae935fee8e0f46ed7173421fd6209bab81e1b250e49bf71bd",
+      "mime": "text/css",
+      "final_url": "https://www.sphinx-doc.org/en/master/_static/graphviz.css?v=4ae1632d",
+      "bytes": 147
+    },
+    "https://www.sphinx-doc.org/en/master/_static/basic.css?v=29da98fa": {
+      "file": "656ff1bacd6f260fc7d71b97f9c2f1fcbf692dc84bf469cd952034efcb9eefed.bin",
+      "sha256": "656ff1bacd6f260fc7d71b97f9c2f1fcbf692dc84bf469cd952034efcb9eefed",
+      "mime": "text/css",
+      "final_url": "https://www.sphinx-doc.org/en/master/_static/basic.css?v=29da98fa",
+      "bytes": 14685
+    },
+    "https://www.sphinx-doc.org/en/master/_static/pygments.css?v=b86133f3": {
+      "file": "1391123c90891f96f975870647f0b2c364fbfda7cd9e9b02bbd84f2077608034.bin",
+      "sha256": "1391123c90891f96f975870647f0b2c364fbfda7cd9e9b02bbd84f2077608034",
+      "mime": "text/css",
+      "final_url": "https://www.sphinx-doc.org/en/master/_static/pygments.css?v=b86133f3",
+      "bytes": 4848
+    },
+    "https://www.sphinx-doc.org/en/master/_static/sphinx13.css?v=ba1752c5": {
+      "file": "15631b0fc7c4e02981a587de42c3264160dc6c3456b7356538c505e99cfa256c.bin",
+      "sha256": "15631b0fc7c4e02981a587de42c3264160dc6c3456b7356538c505e99cfa256c",
+      "mime": "text/css",
+      "final_url": "https://www.sphinx-doc.org/en/master/_static/sphinx13.css?v=ba1752c5",
+      "bytes": 20888
+    },
+    "https://docs.github.com/en/get-started/git-basics/about-git": {
+      "error": "HTTP Error 404: Not Found"
+    }
+  }
+}
