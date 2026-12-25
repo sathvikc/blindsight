@@ -1,0 +1,105 @@
+[
+  {
+    "id": "usgs-doc",
+    "category": "document-map",
+    "family": "usgs",
+    "url": "https://pubs.usgs.gov/fs/2025/3013/fs20253013.pdf",
+    "page": "https://pubs.usgs.gov/fs/2025/3013/fs20253013.pdf",
+    "license": "public-domain USGS fact sheet 2025-3013; page1",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "census-infographic",
+    "category": "document-chart",
+    "family": "census",
+    "url": "https://www.census.gov/content/dam/Census/library/visualizations/2026/demo/national-population-change-chart.pdf",
+    "page": "https://www.census.gov/content/dam/Census/library/visualizations/2026/demo/national-population-change-chart.pdf",
+    "license": "US Census Bureau, public domain; page1",
+    "original_file": "originals/census-infographic.pdf",
+    "original_sha256": "aaf4b0634055cd1b8b0dd87c2486ce5b6c3eeb5acefbf0b16343672d414ddb4a",
+    "final": "https://www.census.gov/content/dam/Census/library/visualizations/2026/demo/national-population-change-chart.pdf",
+    "rendition": "authored PDF page rendered on transparent canvas, not native transparent bitmap; Poppler pdftocairo 100dpi page1",
+    "file": "originals/census-infographic.png",
+    "sha256": "3f5e78b03a93ed0a76b448c0af92ae99c5ead77e83b072c7d89a4e75d55e3c4f",
+    "size": [
+      1500,
+      1500
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "frames": 1
+  },
+  {
+    "id": "cdc-doc",
+    "category": "document-chart",
+    "family": "cdc569",
+    "url": "https://www.cdc.gov/nchs/data/databriefs/db569.pdf",
+    "page": "https://www.cdc.gov/nchs/data/databriefs/db569.pdf",
+    "license": "CDC NCHS public aggregate data brief 569, page1",
+    "original_file": "originals/cdc-doc.pdf",
+    "original_sha256": "817d9ae6b4efd2b5ba536afc6734d2159a735a499c11c939d8fd4ae902d55302",
+    "final": "https://www.cdc.gov/nchs/data/databriefs/db569.pdf",
+    "rendition": "authored PDF page rendered on transparent canvas, not native transparent bitmap; Poppler pdftocairo 100dpi page1",
+    "file": "originals/cdc-doc.png",
+    "sha256": "62d58b49f6526d1801488549e4079024610e612581d64feaa6f9d5b8ab200103",
+    "size": [
+      850,
+      1100
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "frames": 1
+  },
+  {
+    "id": "coffee",
+    "category": "photo",
+    "family": "rachel-michetti",
+    "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.2/skimage/data/coffee.png",
+    "page": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.2/skimage/data/coffee.png",
+    "license": "Rachel Michetti CC0 via skimage.data reference",
+    "original_file": "originals/coffee.png",
+    "original_sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+    "final": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.2/skimage/data/coffee.png",
+    "file": "originals/coffee.png",
+    "sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+    "size": [
+      600,
+      400
+    ],
+    "mode": "RGB",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "frames": 1
+  },
+  {
+    "id": "text",
+    "category": "document",
+    "family": "kilbad",
+    "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.2/skimage/data/text.png",
+    "page": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.2/skimage/data/text.png",
+    "license": "public-domain text sample, scikit-image data source",
+    "original_file": "originals/text.png",
+    "original_sha256": "bd84aa3a6e3c9887850d45d606c96b2e59433fbef50338570b63c319e668e6d1",
+    "final": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.2/skimage/data/text.png",
+    "file": "originals/text.png",
+    "sha256": "bd84aa3a6e3c9887850d45d606c96b2e59433fbef50338570b63c319e668e6d1",
+    "size": [
+      448,
+      172
+    ],
+    "mode": "L",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "frames": 1
+  }
+]

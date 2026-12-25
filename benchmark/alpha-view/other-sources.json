@@ -1,0 +1,137 @@
+[
+  {
+    "id": "fermi",
+    "category": "map",
+    "family": "fermi",
+    "page": "https://science.nasa.gov/svs/fermis-15-year-view-of-the-gamma-ray-sky/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014976/intens_ait_180m_gt1000_psf3_gal_0p1_transparent.png",
+    "license": "NASA/DOE/Fermi LAT Collaboration; NASA public media use guidance",
+    "file": "originals/fermi.png",
+    "sha256": "3142698d437b5686548dd0ac156a795465da2035e9f4dede62c73476d087205e",
+    "size": [
+      3600,
+      1800
+    ],
+    "mode": "P",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "frames": 1,
+    "final": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014976/intens_ait_180m_gt1000_psf3_gal_0p1_transparent.png"
+  },
+  {
+    "id": "hwo",
+    "category": "diagram",
+    "family": "hwo",
+    "page": "https://science.nasa.gov/svs/habitable-worlds-observatory-beauty-pass-animations-and-stills/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014594/S8_alpha_00000.png",
+    "license": "NASA SVS, Jonathan North, Walt Feimer; NASA media use guidance",
+    "file": "originals/hwo.png",
+    "sha256": "d5e7554015a93d69c3d0a6464440c93eed87d2713f751d499b8d6c7e5e04ff75",
+    "size": [
+      3840,
+      2160
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "frames": 1,
+    "final": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014594/S8_alpha_00000.png"
+  },
+  {
+    "id": "leaflet-marker",
+    "category": "ui-art",
+    "family": "leaflet",
+    "page": "https://github.com/Leaflet/Leaflet/tree/v1.9.4",
+    "url": "https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png",
+    "license": "Leaflet BSD-2-Clause",
+    "file": "originals/leaflet-marker.png",
+    "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437",
+    "size": [
+      25,
+      41
+    ],
+    "mode": "RGBA",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "frames": 1,
+    "final": "https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png"
+  },
+  {
+    "id": "leaflet-shadow",
+    "category": "ui-art",
+    "family": "leaflet",
+    "page": "https://github.com/Leaflet/Leaflet/tree/v1.9.4",
+    "url": "https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png",
+    "license": "Leaflet BSD-2-Clause",
+    "file": "originals/leaflet-shadow.png",
+    "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da",
+    "size": [
+      41,
+      41
+    ],
+    "mode": "LA",
+    "alpha_extrema": [
+      0,
+      103
+    ],
+    "frames": 1,
+    "final": "https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png"
+  },
+  {
+    "id": "noto",
+    "category": "ui-art",
+    "family": "noto",
+    "page": "https://github.com/googlefonts/noto-emoji",
+    "url": "https://raw.githubusercontent.com/googlefonts/noto-emoji/main/png/128/emoji_u1f4d6.png",
+    "license": "Google Noto Emoji image resource Apache 2.0",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "openmoji",
+    "category": "ui-art",
+    "family": "openmoji",
+    "page": "https://openmoji.org/",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F4C8.png",
+    "license": "OpenMoji CC BY-SA 4.0; authored icon, not quantitative chart",
+    "file": "originals/openmoji.png",
+    "sha256": "9e240fd001f0753b738c1e30bb2594a7cd95f05526321524359e172c2bc6b96c",
+    "size": [
+      618,
+      618
+    ],
+    "mode": "P",
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "frames": 1,
+    "final": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F4C8.png"
+  },
+  {
+    "id": "cdc",
+    "category": "document-chart",
+    "family": "cdc",
+    "page": "https://www.cdc.gov/nchs/products/databriefs/db545.htm",
+    "url": "https://www.cdc.gov/nchs/images/databriefs/501-550/db545-fig3.png?_=46712",
+    "license": "US government CDC/NCHS public domain; fresh specific chart versus prior charts",
+    "file": "originals/cdc.png",
+    "sha256": "f6e6ca424a49d346d423e1e8ceace68bc127711cf171df4487ee231f4fc45417",
+    "size": [
+      960,
+      665
+    ],
+    "mode": "RGB",
+    "alpha_extrema": [
+      255,
+      255
+    ],
+    "frames": 1,
+    "final": "https://www.cdc.gov/nchs/images/databriefs/501-550/db545-fig3.png?_=46712"
+  }
+]

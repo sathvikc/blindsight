@@ -1,0 +1,569 @@
+[
+  {
+    "id": "mars",
+    "kind": "native",
+    "source": "originals/mars.png",
+    "source_sha256": "a346d20a525216e1b9cb846497a9fe06631e3977bd72cabddd4acdbe709ff95d",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      500,
+      500
+    ],
+    "alpha": [
+      90375,
+      2632,
+      156993
+    ],
+    "reference": "prepared/mars-white.png",
+    "reference_sha256": "06d71e892eb9a9b6d51f613f258a332cb9884e71849c78544e61ad9d484803e3",
+    "mutant": "prepared/mars-mutant.png",
+    "mutant_sha256": "cc14cdb0478f59c95ed4e50aecf548252430f38692c21f397ce6bbd814031be7"
+  },
+  {
+    "id": "blank",
+    "kind": "native",
+    "source": "originals/blank.png",
+    "source_sha256": "d31b9661c181aadadd60100940486229681395e5039905ef7473f7e9ed921e08",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      500,
+      378
+    ],
+    "alpha": [
+      189000,
+      0,
+      0
+    ],
+    "reference": "prepared/blank-white.png",
+    "reference_sha256": "b19430387141e398093d32fb763ff14d9f0f221d70d1015414a1b4c60ebc7145",
+    "mutant": "prepared/blank-mutant.png",
+    "mutant_sha256": "1ee1e887613ce2c2f935e75b17131bb913921ba8f1dd9dde2961d4de8552d51c"
+  },
+  {
+    "id": "fermi",
+    "kind": "native",
+    "source": "originals/fermi.png",
+    "source_sha256": "3142698d437b5686548dd0ac156a795465da2035e9f4dede62c73476d087205e",
+    "mode": "P",
+    "frames": 1,
+    "size": [
+      3600,
+      1800
+    ],
+    "alpha": [
+      2354724,
+      0,
+      4125276
+    ],
+    "reference": "prepared/fermi-white.png",
+    "reference_sha256": "5d0e2df9d7608ff19636b8bbc3cf2e038bc131b3e7a5bd467d26535d6658898b",
+    "mutant": "prepared/fermi-mutant.png",
+    "mutant_sha256": "0629542dd78897d47e38803483d620d4645d4377161a842d8b3e501cc2e40af9"
+  },
+  {
+    "id": "leaflet-marker",
+    "kind": "native",
+    "source": "originals/leaflet-marker.png",
+    "source_sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      25,
+      41
+    ],
+    "alpha": [
+      339,
+      163,
+      523
+    ],
+    "reference": "prepared/leaflet-marker-white.png",
+    "reference_sha256": "36159189ec82630fcb9f27bc8151b45c8976f1896ef7a94515c07f2e35c258c9",
+    "mutant": "prepared/leaflet-marker-mutant.png",
+    "mutant_sha256": "14b01d59717b2b94c743a3f3cfe94dc35a4b23e6ee7db96e104196ccab9fbb81"
+  },
+  {
+    "id": "leaflet-shadow",
+    "kind": "native",
+    "source": "originals/leaflet-shadow.png",
+    "source_sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da",
+    "mode": "LA",
+    "frames": 1,
+    "size": [
+      41,
+      41
+    ],
+    "alpha": [
+      733,
+      948,
+      0
+    ],
+    "reference": "prepared/leaflet-shadow-white.png",
+    "reference_sha256": "f72f137cefb5d669a59e80340ee698b1b03ffb1e697e8b8a03f7c59edc532404",
+    "mutant": "prepared/leaflet-shadow-mutant.png",
+    "mutant_sha256": "6c96e6b8726ea4cebbe344b6001233ed4fdcc96696f47bd1a8dd7548df6b2cd1"
+  },
+  {
+    "id": "openmoji",
+    "kind": "native",
+    "source": "originals/openmoji.png",
+    "source_sha256": "9e240fd001f0753b738c1e30bb2594a7cd95f05526321524359e172c2bc6b96c",
+    "mode": "P",
+    "frames": 1,
+    "size": [
+      618,
+      618
+    ],
+    "alpha": [
+      197525,
+      1711,
+      182688
+    ],
+    "reference": "prepared/openmoji-white.png",
+    "reference_sha256": "86ad86e4980fdeb38e07a276da145a488643b9dcc1a0438c06f6ff0875bd19fd",
+    "mutant": "prepared/openmoji-mutant.png",
+    "mutant_sha256": "9d8bb53b4b0b286ee236b7208b7672defd9dc877477a58e7f48922d1407c89bc"
+  },
+  {
+    "id": "cdc",
+    "kind": "native",
+    "source": "originals/cdc.png",
+    "source_sha256": "f6e6ca424a49d346d423e1e8ceace68bc127711cf171df4487ee231f4fc45417",
+    "mode": "RGB",
+    "frames": 1,
+    "size": [
+      960,
+      665
+    ],
+    "alpha": [
+      0,
+      0,
+      638400
+    ],
+    "reference": "prepared/cdc-white.png",
+    "reference_sha256": "7e846fafb79fe52fc9bad73602ec8495aad423aee89eb2677a3f37ba406026c7",
+    "mutant": null,
+    "mutant_sha256": null
+  },
+  {
+    "id": "cdc-doc",
+    "kind": "authored-render",
+    "source": "originals/cdc-doc.png",
+    "source_sha256": "62d58b49f6526d1801488549e4079024610e612581d64feaa6f9d5b8ab200103",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      850,
+      1100
+    ],
+    "alpha": [
+      564711,
+      43236,
+      327053
+    ],
+    "reference": "prepared/cdc-doc-white.png",
+    "reference_sha256": "eb1054b1a801f2ed155546e0005ac7f0880d3619d1774e996fefe33f1fb3a847",
+    "mutant": "prepared/cdc-doc-mutant.png",
+    "mutant_sha256": "26dc96a221ca8a92a27ccc822d4c442474633542183af02aedd367cb931b4aa9"
+  },
+  {
+    "id": "census-infographic",
+    "kind": "authored-render",
+    "source": "originals/census-infographic.png",
+    "source_sha256": "3f5e78b03a93ed0a76b448c0af92ae99c5ead77e83b072c7d89a4e75d55e3c4f",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      1500,
+      1500
+    ],
+    "alpha": [
+      0,
+      0,
+      2250000
+    ],
+    "reference": "prepared/census-infographic-white.png",
+    "reference_sha256": "58e5c045266aa907cfd599b078d7457b333c405365f55d6c1a0658ce74a5423f",
+    "mutant": null,
+    "mutant_sha256": null
+  },
+  {
+    "id": "coffee",
+    "kind": "native",
+    "source": "originals/coffee.png",
+    "source_sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+    "mode": "RGB",
+    "frames": 1,
+    "size": [
+      600,
+      400
+    ],
+    "alpha": [
+      0,
+      0,
+      240000
+    ],
+    "reference": "prepared/coffee-white.png",
+    "reference_sha256": "1b334876bab6bccddc821520b67fad5bceaaf3c454885b75cdc126b7ebfe9576",
+    "mutant": null,
+    "mutant_sha256": null
+  },
+  {
+    "id": "text",
+    "kind": "native",
+    "source": "originals/text.png",
+    "source_sha256": "bd84aa3a6e3c9887850d45d606c96b2e59433fbef50338570b63c319e668e6d1",
+    "mode": "L",
+    "frames": 1,
+    "size": [
+      448,
+      172
+    ],
+    "alpha": [
+      0,
+      0,
+      77056
+    ],
+    "reference": "prepared/text-white.png",
+    "reference_sha256": "2210cbd716d839ad4843123497d1742f14f163d2e27be91f576f5701a6caa05f",
+    "mutant": null,
+    "mutant_sha256": null
+  },
+  {
+    "id": "calculator0",
+    "kind": "native",
+    "source": "originals/calculator0.png",
+    "source_sha256": "3509c00a1dd8ec6a03ea62d9e4b6bcd904994942a9973dad6b8101b51cd43748",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      410,
+      666
+    ],
+    "alpha": [
+      13912,
+      37640,
+      221508
+    ],
+    "reference": "prepared/calculator0-white.png",
+    "reference_sha256": "50653de4755f037038615cca88ff91242be5b4893650aea5ede6ff28e5b44807",
+    "mutant": "prepared/calculator0-mutant.png",
+    "mutant_sha256": "4926ff976a086692f8d7b816f2ccecd8ca31088260272f5ca6e477366fc8d968"
+  },
+  {
+    "id": "calculator1",
+    "kind": "native",
+    "source": "originals/calculator1.png",
+    "source_sha256": "b2824c64597a289a74388149254251771c0c7f1a86651634dedb0c315725ed3c",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      750,
+      666
+    ],
+    "alpha": [
+      17992,
+      50560,
+      430948
+    ],
+    "reference": "prepared/calculator1-white.png",
+    "reference_sha256": "2b8e3d45e3c283f6be5ddc1736953d4264005123717bc8766382fb0e8d0be0c6",
+    "mutant": "prepared/calculator1-mutant.png",
+    "mutant_sha256": "c16852fbee323b46996435fa77fec7a286e22a91440e4c7ccaac046a9559ea6e"
+  },
+  {
+    "id": "texteditor0",
+    "kind": "native",
+    "source": "originals/texteditor0.png",
+    "source_sha256": "77c4bbf8c4f7fa36198d833c2a318cc9c4626fbf19cf1d49a68b0a27c3af5801",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      1074,
+      824
+    ],
+    "alpha": [
+      81108,
+      135716,
+      668152
+    ],
+    "reference": "prepared/texteditor0-white.png",
+    "reference_sha256": "11483b1979dbd32a618bddf1669f95744b17bc54911d8750a9eb50a02ff97dda",
+    "mutant": "prepared/texteditor0-mutant.png",
+    "mutant_sha256": "f8a9e9b92052494d8e075c2fa864de8777ff6551fe4f6b8ba08f037af4c60b3b"
+  },
+  {
+    "id": "texteditor1",
+    "kind": "native",
+    "source": "originals/texteditor1.png",
+    "source_sha256": "1993c781e6aa1f1bc18868b4abffec6220b3fa38b988d20c9c3c4b2d7aeae157",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      1074,
+      824
+    ],
+    "alpha": [
+      81108,
+      135716,
+      668152
+    ],
+    "reference": "prepared/texteditor1-white.png",
+    "reference_sha256": "f8243dc33ac45a21b2fe4c1c4148c1c16fd8238ca02152113acf036b1517fdc7",
+    "mutant": "prepared/texteditor1-mutant.png",
+    "mutant_sha256": "dc9f96d7324e74124553cb52b4ca3ed145c2bbff76a1681f1049cf64828a54bd"
+  },
+  {
+    "id": "fontviewer0",
+    "kind": "native",
+    "source": "originals/fontviewer0.png",
+    "source_sha256": "9af1d0ebd1bbf3cb688fe17fc138025a2632687f5d789373b5f22fb2672f0a16",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      1050,
+      750
+    ],
+    "alpha": [
+      19404,
+      68328,
+      699768
+    ],
+    "reference": "prepared/fontviewer0-white.png",
+    "reference_sha256": "72933935bd94917c02063a48c10dd0593ab129da26eac779b32eb4e2ca093cc1",
+    "mutant": "prepared/fontviewer0-mutant.png",
+    "mutant_sha256": "380ef731bc5a90857c76fda9be40fa70eecccbc90817f03fb793f0229eb5d350"
+  },
+  {
+    "id": "fontviewer1",
+    "kind": "native",
+    "source": "originals/fontviewer1.png",
+    "source_sha256": "688fcb2086164ae686bdbaedb396a535157f8ac24f931dd27036d91c33292539",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      1050,
+      750
+    ],
+    "alpha": [
+      19404,
+      68348,
+      699748
+    ],
+    "reference": "prepared/fontviewer1-white.png",
+    "reference_sha256": "889cd76dc5021a03a54b593924ba91fe4ecd50dd6776159e5a6ed28d9e157f23",
+    "mutant": "prepared/fontviewer1-mutant.png",
+    "mutant_sha256": "0f239570f403650dba48d765cfcead456d08fa375af2433e0f48319277f444b4"
+  },
+  {
+    "id": "control-hidden",
+    "kind": "controlled",
+    "source": "prepared/control-hidden.png",
+    "source_sha256": "123770b10a1fd6991ec40a5d3bb3584cd1da73769f37f4a6ec4e8e26f92244a8",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      640,
+      400
+    ],
+    "alpha": [
+      204800,
+      0,
+      51200
+    ],
+    "reference": "prepared/control-hidden-white.png",
+    "reference_sha256": "c8e63fd00c6caeafa2e03adfb5e5c11ee450df0e77cd9c998119e826f8fccd3e",
+    "mutant": "prepared/control-hidden-mutant.png",
+    "mutant_sha256": "2fb2f388074d4f9fc98b6dfa0d7e57d75792fe1d143671eb2e5f54de9e5d3578"
+  },
+  {
+    "id": "control-visible",
+    "kind": "controlled",
+    "source": "prepared/control-visible.png",
+    "source_sha256": "c7f3642cfbdbdae1875c68b6d26d1a22fe0fcc4975fc105d29af02e8276cc9a6",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      640,
+      400
+    ],
+    "alpha": [
+      0,
+      0,
+      256000
+    ],
+    "reference": "prepared/control-visible-white.png",
+    "reference_sha256": "c9fc80492d9695604cabcd831aace05cfe12433d821f0f58bbef5877c9f40e92",
+    "mutant": null,
+    "mutant_sha256": null
+  },
+  {
+    "id": "control-partial",
+    "kind": "controlled",
+    "source": "prepared/control-partial.png",
+    "source_sha256": "6d580c84bfe3568da7f136df07361c53fc5d49d0dd758c500929079fc77c0e98",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      155,
+      127
+    ],
+    "alpha": [
+      2813,
+      14060,
+      2812
+    ],
+    "reference": "prepared/control-partial-white.png",
+    "reference_sha256": "0871171f0a626182b55cb2532c98a6777ea4c5bf53e39debe1ca6c90f3c1b0fb",
+    "mutant": "prepared/control-partial-mutant.png",
+    "mutant_sha256": "1606ec6fcdc50dc3d26be03a7695c938d032dfa9bf10cf435292dd1ad9e73edd"
+  },
+  {
+    "id": "control-opaque",
+    "kind": "controlled",
+    "source": "prepared/control-opaque.png",
+    "source_sha256": "a9ee2a496c5facb8b934c940d7780dbb357b20291ffbdf3b633ce2bde096939a",
+    "mode": "RGBA",
+    "frames": 1,
+    "size": [
+      155,
+      127
+    ],
+    "alpha": [
+      0,
+      0,
+      19685
+    ],
+    "reference": "prepared/control-opaque-white.png",
+    "reference_sha256": "99303cc2b7c286304aeb7a7bb32665edacacbb6924c15fc8f3d246763fcc1cc0",
+    "mutant": null,
+    "mutant_sha256": null
+  },
+  {
+    "id": "control-la",
+    "kind": "controlled",
+    "source": "prepared/control-la.png",
+    "source_sha256": "20043ce62cc9a88c6a5f9de3d723f37479f520cc50fe528c91250daca24dc9d2",
+    "mode": "LA",
+    "frames": 1,
+    "size": [
+      155,
+      127
+    ],
+    "alpha": [
+      81,
+      19524,
+      80
+    ],
+    "reference": "prepared/control-la-white.png",
+    "reference_sha256": "f66f7fad0dacf7f94fa9ffd4cd5f3099535e579bb9a7b8ed098f1614f4e13571",
+    "mutant": "prepared/control-la-mutant.png",
+    "mutant_sha256": "c4800ede90a9615a6d22c5ed8ba9251df5a4e37784b152faf58738df39d837de"
+  },
+  {
+    "id": "control-palette",
+    "kind": "controlled",
+    "source": "prepared/control-palette.png",
+    "source_sha256": "ac1e525fe47f2f7ad9a1dc96b1a73b019729ff542f466bff2d246252f359a4d8",
+    "mode": "P",
+    "frames": 1,
+    "size": [
+      80,
+      80
+    ],
+    "alpha": [
+      2134,
+      2133,
+      2133
+    ],
+    "reference": "prepared/control-palette-white.png",
+    "reference_sha256": "46c275dd38b7a0ca1da10c31791cfbe17bd387418a7e8caab20623bd43b1b9f0",
+    "mutant": "prepared/control-palette-mutant.png",
+    "mutant_sha256": "27d26015f1485b2a4d06238c87a58c1c71ecb74ca2891159636c0a2e97edc097"
+  },
+  {
+    "id": "control-unused-palette",
+    "kind": "controlled",
+    "source": "prepared/control-unused-palette.png",
+    "source_sha256": "121767786b26d43a78b11175b7192f8a7118edbac3385c62a09a1e8ee89e3f1a",
+    "mode": "P",
+    "frames": 1,
+    "size": [
+      80,
+      80
+    ],
+    "alpha": [
+      0,
+      0,
+      6400
+    ],
+    "reference": "prepared/control-unused-palette-white.png",
+    "reference_sha256": "4b877ec08b339c35f32b7b96b58d79d5f52f2e106be12019f80e90b267a9cff0",
+    "mutant": null,
+    "mutant_sha256": null
+  },
+  {
+    "id": "control-rgb-key",
+    "kind": "controlled",
+    "source": "prepared/control-rgb-key.png",
+    "source_sha256": "7c515a3020baaefcd567f8f8a6c0a2d0ceb027058873463e5f289984ccd2a54f",
+    "mode": "RGB",
+    "frames": 1,
+    "size": [
+      64,
+      64
+    ],
+    "alpha": [
+      1024,
+      0,
+      3072
+    ],
+    "reference": "prepared/control-rgb-key-white.png",
+    "reference_sha256": "b8d4f75ebc66d5468727f9dd55b047049273f31e0e8ee197693122d87d232f8b",
+    "mutant": "prepared/control-rgb-key-mutant.png",
+    "mutant_sha256": "aee8455da44130923b4eb88d4ce6ef0708e72747a63de9188143aecc1affaa99"
+  },
+  {
+    "id": "control-l-key",
+    "kind": "controlled",
+    "source": "prepared/control-l-key.png",
+    "source_sha256": "ad22bb233cf0a763b13bb21aec5dcd142979fa3f90f76dbfe0eb45f54ca4aa71",
+    "mode": "L",
+    "frames": 1,
+    "size": [
+      64,
+      64
+    ],
+    "alpha": [
+      1024,
+      0,
+      3072
+    ],
+    "reference": "prepared/control-l-key-white.png",
+    "reference_sha256": "87c05b8971aee4896fa8f44c6029ccac4133ac647dc7d4eb7a897a9373117917",
+    "mutant": "prepared/control-l-key-mutant.png",
+    "mutant_sha256": "ba0b48c4881b6c0406661c6411eb58948d6c67164a31a8ad0023b3a3ccd2bfd4"
+  },
+  {
+    "id": "control-apng",
+    "kind": "controlled",
+    "source": "prepared/control-apng.png",
+    "source_sha256": "dfe9c5765e94a2a3fc726a1cec64ef9e4b37ddbba3e4c1a93e4c56ca1a097e87",
+    "mode": "RGBA",
+    "frames": 2,
+    "size": [
+      64,
+      64
+    ],
+    "alpha": [
+      4096,
+      0,
+      0
+    ],
+    "reference": "prepared/control-apng-white.png",
+    "reference_sha256": "772b05e2e72c0b9bee0afbb1f243d53849cf8b481d50646c5d92f1d63dc65689",
+    "mutant": "prepared/control-apng-mutant.png",
+    "mutant_sha256": "80872686761baf129ba5586a7fb70de2dd0a96be8cbf921286bacf8267def22e"
+  }
+]
