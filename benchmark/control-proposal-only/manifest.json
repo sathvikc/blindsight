@@ -1,0 +1,4699 @@
+{
+  "sources": {
+    "irs-w8bene.pdf": {
+      "url": "https://www.irs.gov/pub/irs-pdf/fw8bene.pdf",
+      "description": "IRS W-8BEN-E, blank status sections pp1\u20132",
+      "family": "IRS",
+      "sha256": "d67fc5abae5af11df5d6168a60f7a7e7f27044efa63f660cb76c0e47a241ef6e",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    },
+    "irs-w9.pdf": {
+      "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "description": "IRS W-9 blank classification section",
+      "family": "IRS",
+      "sha256": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    },
+    "epa.pdf": {
+      "url": "https://www.epa.gov/sites/default/files/2018-05/documents/app-1-checklists-lqg.pdf",
+      "description": "EPA inspection checklist p2 and text negative",
+      "family": "EPA",
+      "sha256": "e19c2c47d0d242db15e7eb2754ed48b72a632114a4c9c81907a358a429afb80e",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    },
+    "nchs-scan.pdf": {
+      "url": "https://www.cdc.gov/nchs/data/series/sr_02/sr02_090.pdf",
+      "description": "CDC/NCHS 1982 report, blank scanned technical checklist p8",
+      "family": "CDC",
+      "sha256": "0902f4af6ee92fde7d8b7f49d735fc377af69daa3091e3d63c3f97185bdd44d5",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    },
+    "nhsn.pdf": {
+      "url": "https://www.cdc.gov/nhsn/forms/57.151_REHABFacSurv_BLANK.pdf",
+      "description": "CDC/NHSN blank rehabilitation facility survey pp11,17",
+      "family": "CDC",
+      "sha256": "a53337feafdbd2690cf1762ebeff76356100eb07b538ebc74de7586d0bc68b9d",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    },
+    "fhwa.pdf": {
+      "url": "https://highways.fhwa.dot.gov/media/114481",
+      "description": "FHWA example Texas Federal Lands Access Program, blank work checklist p3",
+      "family": "FHWA",
+      "sha256": "7cf75cb8d9ea09efe9790f2bc0c6d4c7b1c37dd34ce508cf240a17b6ff14faa7",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    },
+    "cms-qip.pdf": {
+      "url": "https://www.cms.gov/medicare/health-plans/medicare-advantage-quality-improvement-program/downloads/cy16qipau2template2.pdf",
+      "description": "CMS 2016 blank QIP template",
+      "family": "CMS",
+      "sha256": "19c414d40138504d6283f008806b8d57a99cd918fd3697811e212d52160a9288",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    },
+    "nih-tech.pdf": {
+      "url": "https://www.techtransfer.nih.gov/sites/default/files/documents/pdfs/AbstractTemplate.pdf",
+      "description": "NIH marketing abstract template, development stage only",
+      "family": "NIH",
+      "sha256": "b48391d354e0796bc32837f23f589bba69a8db5bbeae94b6f28e9ecafea65e37",
+      "rights": "Public US federal publication; no source rasters redistributed"
+    }
+  },
+  "cases": [
+    {
+      "id": "irs-w8-status",
+      "source": "irs-w8bene.pdf",
+      "category": "public",
+      "size": [
+        1622,
+        1024
+      ],
+      "sha256": "b71827994e5f60f595b3dded1b34ccbc474f960953372a13c6aed3001f5b6d42",
+      "truth": [
+        {
+          "box": [
+            762.0,
+            11.994,
+            786.0,
+            35.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2453
+        },
+        {
+          "box": [
+            1150.8,
+            11.994,
+            1174.8,
+            35.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2455
+        },
+        {
+          "box": [
+            92.4,
+            48.0,
+            116.4,
+            72.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2456
+        },
+        {
+          "box": [
+            416.4,
+            48.0,
+            440.4,
+            72.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2457
+        },
+        {
+          "box": [
+            762.0,
+            48.0,
+            786.0,
+            72.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2458
+        },
+        {
+          "box": [
+            1150.8,
+            48.0,
+            1174.8,
+            72.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2459
+        },
+        {
+          "box": [
+            92.4,
+            83.997,
+            116.4,
+            107.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2460
+        },
+        {
+          "box": [
+            416.4,
+            83.997,
+            440.4,
+            107.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2461
+        },
+        {
+          "box": [
+            762.0,
+            83.997,
+            786.0,
+            107.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2462
+        },
+        {
+          "box": [
+            1150.8,
+            83.997,
+            1174.8,
+            107.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2463
+        },
+        {
+          "box": [
+            92.4,
+            119.994,
+            116.4,
+            143.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2464
+        },
+        {
+          "box": [
+            416.4,
+            119.994,
+            440.4,
+            143.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2465
+        },
+        {
+          "box": [
+            762.0,
+            119.994,
+            786.0,
+            143.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2466
+        },
+        {
+          "box": [
+            1425.6,
+            156.0,
+            1449.6,
+            180.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2467
+        },
+        {
+          "box": [
+            1533.6,
+            156.0,
+            1557.6,
+            180.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2468
+        },
+        {
+          "box": [
+            92.397,
+            227.994,
+            116.397,
+            251.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2469
+        },
+        {
+          "box": [
+            92.4,
+            335.994,
+            116.4,
+            359.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2470
+        },
+        {
+          "box": [
+            92.4,
+            372.0,
+            116.4,
+            396.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2471
+        },
+        {
+          "box": [
+            92.4,
+            407.997,
+            116.4,
+            431.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2472
+        },
+        {
+          "box": [
+            92.397,
+            443.994,
+            116.397,
+            467.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2473
+        },
+        {
+          "box": [
+            92.397,
+            551.994,
+            116.397,
+            575.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2474
+        },
+        {
+          "box": [
+            92.397,
+            588.0,
+            116.397,
+            612.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2475
+        },
+        {
+          "box": [
+            92.397,
+            659.994,
+            116.397,
+            683.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2476
+        },
+        {
+          "box": [
+            92.397,
+            731.997,
+            116.397,
+            755.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2477
+        },
+        {
+          "box": [
+            92.397,
+            804.0,
+            116.397,
+            828.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2478
+        },
+        {
+          "box": [
+            92.397,
+            875.994,
+            116.397,
+            899.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2479
+        },
+        {
+          "box": [
+            92.4,
+            947.997,
+            116.4,
+            971.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2480
+        },
+        {
+          "box": [
+            92.4,
+            983.994,
+            116.4,
+            1007.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2481
+        },
+        {
+          "box": [
+            869.997,
+            227.994,
+            893.997,
+            251.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2482
+        },
+        {
+          "box": [
+            869.997,
+            264.0,
+            893.997,
+            288.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2483
+        },
+        {
+          "box": [
+            870.0,
+            335.994,
+            894.0,
+            359.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2484
+        },
+        {
+          "box": [
+            870.0,
+            372.0,
+            894.0,
+            396.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2485
+        },
+        {
+          "box": [
+            869.997,
+            407.997,
+            893.997,
+            431.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2486
+        },
+        {
+          "box": [
+            870.0,
+            443.994,
+            894.0,
+            467.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2487
+        },
+        {
+          "box": [
+            870.0,
+            480.0,
+            894.0,
+            504.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2488
+        },
+        {
+          "box": [
+            870.0,
+            515.997,
+            894.0,
+            539.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2489
+        },
+        {
+          "box": [
+            869.997,
+            551.994,
+            893.997,
+            575.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2490
+        },
+        {
+          "box": [
+            870.0,
+            623.997,
+            894.0,
+            647.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2491
+        },
+        {
+          "box": [
+            870.0,
+            659.994,
+            894.0,
+            683.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2492
+        },
+        {
+          "box": [
+            869.997,
+            696.0,
+            893.997,
+            720.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2493
+        },
+        {
+          "box": [
+            870.0,
+            767.994,
+            894.0,
+            791.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2494
+        },
+        {
+          "box": [
+            870.0,
+            804.0,
+            894.0,
+            828.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2495
+        },
+        {
+          "box": [
+            870.0,
+            839.997,
+            894.0,
+            863.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2496
+        },
+        {
+          "box": [
+            870.0,
+            875.994,
+            894.0,
+            899.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2497
+        },
+        {
+          "box": [
+            870.0,
+            912.0,
+            894.0,
+            936.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2498
+        },
+        {
+          "box": [
+            870.0,
+            947.997,
+            894.0,
+            971.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2499
+        },
+        {
+          "box": [
+            870.0,
+            983.994,
+            894.0,
+            1007.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 2500
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 1,
+        "crop_preview": [
+          54,
+          393,
+          865,
+          905
+        ],
+        "render_scale": 3,
+        "widget_truth_only": true
+      }
+    },
+    {
+      "id": "irs-w8-types",
+      "source": "irs-w8bene.pdf",
+      "category": "public",
+      "size": [
+        1622,
+        1820
+      ],
+      "sha256": "4b264c3d6cbe826e5fcee1fbbaaba21191b8086a1cb926a866211b5a3f097bdd",
+      "truth": [
+        {
+          "box": [
+            1572.711,
+            27.497,
+            1596.711,
+            51.497
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 306
+        },
+        {
+          "box": [
+            92.4,
+            331.994,
+            116.4,
+            355.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 304
+        },
+        {
+          "box": [
+            92.4,
+            368.0,
+            116.4,
+            392.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 303
+        },
+        {
+          "box": [
+            632.4,
+            331.994,
+            656.4,
+            355.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 302
+        },
+        {
+          "box": [
+            632.4,
+            368.0,
+            656.4,
+            392.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 301
+        },
+        {
+          "box": [
+            1194.0,
+            331.994,
+            1218.0,
+            355.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 300
+        },
+        {
+          "box": [
+            92.397,
+            800.0,
+            116.397,
+            824.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 295
+        },
+        {
+          "box": [
+            92.397,
+            871.994,
+            116.397,
+            895.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 293
+        },
+        {
+          "box": [
+            92.4,
+            979.994,
+            116.4,
+            1003.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 292
+        },
+        {
+          "box": [
+            92.4,
+            1016.0,
+            116.4,
+            1040.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 291
+        },
+        {
+          "box": [
+            92.4,
+            1051.994,
+            116.4,
+            1075.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 290
+        },
+        {
+          "box": [
+            92.4,
+            1087.991,
+            116.4,
+            1111.991
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 289
+        },
+        {
+          "box": [
+            92.4,
+            1123.997,
+            116.4,
+            1147.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 288
+        },
+        {
+          "box": [
+            632.4,
+            979.994,
+            656.4,
+            1003.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 287
+        },
+        {
+          "box": [
+            632.4,
+            1016.0,
+            656.4,
+            1040.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 286
+        },
+        {
+          "box": [
+            632.4,
+            1051.997,
+            656.4,
+            1075.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 285
+        },
+        {
+          "box": [
+            632.4,
+            1087.994,
+            656.4,
+            1111.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 284
+        },
+        {
+          "box": [
+            632.4,
+            1124.0,
+            656.4,
+            1148.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 283
+        },
+        {
+          "box": [
+            632.4,
+            1159.997,
+            656.4,
+            1183.997
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 282
+        },
+        {
+          "box": [
+            92.397,
+            1195.994,
+            116.397,
+            1219.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 280
+        },
+        {
+          "box": [
+            92.4,
+            1627.994,
+            116.4,
+            1651.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 272
+        },
+        {
+          "box": [
+            92.4,
+            1772.0,
+            116.4,
+            1796.0
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 271
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 2,
+        "crop_preview": [
+          54,
+          125,
+          865,
+          1035
+        ],
+        "render_scale": 3,
+        "widget_truth_only": true
+      }
+    },
+    {
+      "id": "irs-w9-class",
+      "source": "irs-w9.pdf",
+      "category": "public",
+      "size": [
+        1190,
+        358
+      ],
+      "sha256": "b3871075cba19ffe528854b5b8b60ed0959c9ad2032ed6766293c2f339273616",
+      "truth": [
+        {
+          "box": [
+            49.0,
+            74.747,
+            73.0,
+            98.747
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 949
+        },
+        {
+          "box": [
+            370.0,
+            74.747,
+            394.0,
+            98.747
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 950
+        },
+        {
+          "box": [
+            586.0,
+            74.747,
+            610.0,
+            98.747
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 951
+        },
+        {
+          "box": [
+            802.0,
+            74.747,
+            826.0,
+            98.747
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 952
+        },
+        {
+          "box": [
+            996.4,
+            74.747,
+            1020.4,
+            98.747
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 953
+        },
+        {
+          "box": [
+            48.997,
+            114.494,
+            72.997,
+            138.494
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 954
+        },
+        {
+          "box": [
+            48.997,
+            223.994,
+            72.997,
+            247.994
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 956
+        },
+        {
+          "box": [
+            1151.8,
+            322.991,
+            1175.8,
+            346.991
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 958
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 1,
+        "crop_preview": [
+          85,
+          233,
+          680,
+          412
+        ],
+        "render_scale": 3,
+        "widget_truth_only": true
+      }
+    },
+    {
+      "id": "epa-checklist",
+      "source": "epa.pdf",
+      "category": "public",
+      "size": [
+        1622,
+        1752
+      ],
+      "sha256": "9ba43e4abbfe75bfa71ceaabcd5847af4a0965dda4516bea8c1dca7b829af3c2",
+      "truth": [
+        {
+          "box": [
+            672,
+            14,
+            696,
+            38
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            780,
+            14,
+            804,
+            38
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            870,
+            442,
+            894,
+            466
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            996,
+            442,
+            1020,
+            466
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            510,
+            48,
+            534
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            546,
+            48,
+            570
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            582,
+            48,
+            606
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            616,
+            48,
+            640
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            362,
+            510,
+            386,
+            534
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            362,
+            546,
+            386,
+            570
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            362,
+            582,
+            386,
+            606
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            362,
+            616,
+            386,
+            640
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            764,
+            510,
+            788,
+            534
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            764,
+            546,
+            788,
+            570
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            764,
+            582,
+            788,
+            606
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            1240,
+            510,
+            1264,
+            534
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            1240,
+            546,
+            1264,
+            570
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            1240,
+            582,
+            1264,
+            606
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            56,
+            754,
+            80,
+            778
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            456,
+            754,
+            480,
+            778
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            1104,
+            754,
+            1128,
+            778
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            1212,
+            1226,
+            1236,
+            1250
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            1320,
+            1226,
+            1344,
+            1250
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            1334,
+            48,
+            1358
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            1376,
+            48,
+            1400
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            1420,
+            48,
+            1444
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            1462,
+            48,
+            1486
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            1506,
+            48,
+            1530
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            1550,
+            48,
+            1574
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            24,
+            1592,
+            48,
+            1616
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            402,
+            1658,
+            426,
+            1682
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            402,
+            1700,
+            426,
+            1724
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            896,
+            1658,
+            920,
+            1682
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 2,
+        "crop_preview": [
+          55,
+          110,
+          866,
+          986
+        ],
+        "render_scale": 3,
+        "widget_truth_only": false
+      }
+    },
+    {
+      "id": "epa-grid-negative",
+      "source": "epa.pdf",
+      "category": "public",
+      "size": [
+        1616,
+        344
+      ],
+      "sha256": "37884db323665e2353f946d2fc705f1c9a66c9c3262f4d5fb3ff870fc38e6c34",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "page": 2,
+        "crop_preview": [
+          58,
+          540,
+          866,
+          712
+        ],
+        "render_scale": 3,
+        "widget_truth_only": false
+      }
+    },
+    {
+      "id": "nchs-scan-therapy",
+      "source": "nchs-scan.pdf",
+      "category": "public",
+      "size": [
+        1164,
+        406
+      ],
+      "sha256": "db411300c2ffe3b8a77f554d5e43364cb840f6b7fd9c5a8ee35bfa4f5df3ecee",
+      "truth": [
+        {
+          "box": [
+            54,
+            82,
+            74,
+            102
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            108,
+            74,
+            128
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            134,
+            74,
+            154
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            160,
+            74,
+            180
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            186,
+            74,
+            206
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            212,
+            74,
+            232
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            238,
+            74,
+            258
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            262,
+            74,
+            282
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            288,
+            74,
+            308
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            314,
+            74,
+            334
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            340,
+            74,
+            360
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            54,
+            366,
+            74,
+            386
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            82,
+            480,
+            102
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            108,
+            480,
+            128
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            134,
+            480,
+            154
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            160,
+            480,
+            180
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            186,
+            480,
+            206
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            212,
+            480,
+            232
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            238,
+            480,
+            258
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            262,
+            480,
+            282
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            288,
+            480,
+            308
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            314,
+            480,
+            334
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            340,
+            480,
+            360
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            460,
+            366,
+            480,
+            386
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            82,
+            848,
+            102
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            108,
+            848,
+            128
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            134,
+            848,
+            154
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            160,
+            848,
+            180
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            186,
+            848,
+            206
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            212,
+            848,
+            232
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            264,
+            848,
+            284
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            290,
+            848,
+            310
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            828,
+            316,
+            848,
+            336
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 8,
+        "crop_preview": [
+          242,
+          632,
+          824,
+          835
+        ],
+        "render_scale": 3,
+        "widget_truth_only": false
+      }
+    },
+    {
+      "id": "nchs-scan-text-negative",
+      "source": "nchs-scan.pdf",
+      "category": "public",
+      "size": [
+        1552,
+        388
+      ],
+      "sha256": "58702f57c758956ba09178c7f83c71d7384b16b1fdc4f64179c82ccd603c9f84",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "page": 8,
+        "crop_preview": [
+          50,
+          906,
+          826,
+          1100
+        ],
+        "render_scale": 3,
+        "widget_truth_only": false
+      }
+    },
+    {
+      "id": "nhsn-prevention",
+      "source": "nhsn.pdf",
+      "category": "public",
+      "size": [
+        1542,
+        1680
+      ],
+      "sha256": "cd62723358d4ef4cef4aac67591ab99a3caaba070e02eeab4228cb0e69cbe0dc",
+      "truth": [
+        {
+          "box": [
+            164,
+            172,
+            182,
+            190
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            554,
+            172,
+            572,
+            190
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            932,
+            172,
+            950,
+            190
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            26,
+            334,
+            44,
+            352
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            26,
+            668,
+            44,
+            686
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            26,
+            1152,
+            44,
+            1170
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            370,
+            152,
+            388
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            408,
+            152,
+            426
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            482,
+            152,
+            500
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            520,
+            152,
+            538
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            556,
+            152,
+            574
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            594,
+            152,
+            612
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            706,
+            152,
+            724
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            742,
+            152,
+            760
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            818,
+            152,
+            836
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            928,
+            152,
+            946
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1004,
+            152,
+            1022
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1078,
+            152,
+            1096
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1190,
+            152,
+            1208
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1300,
+            152,
+            1318
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1374,
+            152,
+            1392
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1450,
+            152,
+            1468
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1562,
+            152,
+            1580
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            134,
+            1636,
+            152,
+            1654
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 17,
+        "crop_preview": [
+          95,
+          150,
+          866,
+          990
+        ],
+        "render_scale": 3,
+        "widget_truth_only": false
+      }
+    },
+    {
+      "id": "fhwa-work",
+      "source": "fhwa.pdf",
+      "category": "public",
+      "size": [
+        1742,
+        764
+      ],
+      "sha256": "ab14b09313a0f7722426c0edb22d8a19bc4130488aae37efc8d4c41b23d474cb",
+      "truth": [
+        {
+          "box": [
+            10.92,
+            186.133,
+            42.6,
+            217.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 615
+        },
+        {
+          "box": [
+            10.92,
+            267.133,
+            42.6,
+            298.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 613
+        },
+        {
+          "box": [
+            10.92,
+            348.133,
+            42.6,
+            379.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 623
+        },
+        {
+          "box": [
+            10.92,
+            429.133,
+            42.6,
+            460.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 619
+        },
+        {
+          "box": [
+            10.92,
+            510.133,
+            42.6,
+            541.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 622
+        },
+        {
+          "box": [
+            10.92,
+            591.133,
+            42.6,
+            622.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 620
+        },
+        {
+          "box": [
+            10.92,
+            672.133,
+            42.6,
+            703.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 617
+        },
+        {
+          "box": [
+            388.92,
+            160.573,
+            420.6,
+            192.253
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 621
+        },
+        {
+          "box": [
+            388.92,
+            240.133,
+            420.6,
+            271.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 618
+        },
+        {
+          "box": [
+            388.92,
+            321.133,
+            420.6,
+            352.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 624
+        },
+        {
+          "box": [
+            388.92,
+            402.133,
+            420.6,
+            433.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 625
+        },
+        {
+          "box": [
+            388.92,
+            483.133,
+            420.6,
+            514.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 626
+        },
+        {
+          "box": [
+            874.92,
+            132.133,
+            906.6,
+            163.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 591
+        },
+        {
+          "box": [
+            874.92,
+            213.133,
+            906.6,
+            244.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 593
+        },
+        {
+          "box": [
+            874.92,
+            294.133,
+            906.6,
+            325.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 594
+        },
+        {
+          "box": [
+            874.92,
+            375.133,
+            906.6,
+            406.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 596
+        },
+        {
+          "box": [
+            1333.92,
+            159.133,
+            1365.6,
+            190.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 595
+        },
+        {
+          "box": [
+            1333.92,
+            240.133,
+            1365.6,
+            271.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 597
+        },
+        {
+          "box": [
+            1333.92,
+            402.133,
+            1365.6,
+            433.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 592
+        },
+        {
+          "box": [
+            1333.92,
+            483.133,
+            1365.6,
+            514.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 600
+        },
+        {
+          "box": [
+            1333.92,
+            569.893,
+            1365.6,
+            601.573
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 598
+        },
+        {
+          "box": [
+            1333.92,
+            645.133,
+            1365.6,
+            676.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 601
+        },
+        {
+          "box": [
+            388.92,
+            645.133,
+            420.6,
+            676.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 602
+        },
+        {
+          "box": [
+            388.92,
+            726.133,
+            420.6,
+            757.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 599
+        },
+        {
+          "box": [
+            874.92,
+            483.133,
+            906.6,
+            514.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 603
+        },
+        {
+          "box": [
+            874.92,
+            564.133,
+            906.6,
+            595.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 632
+        },
+        {
+          "box": [
+            874.92,
+            645.133,
+            906.6,
+            676.813
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 631
+        },
+        {
+          "box": [
+            874.92,
+            727.573,
+            906.6,
+            759.253
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 630
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 3,
+        "crop_preview": [
+          12,
+          700,
+          883,
+          1082
+        ],
+        "render_scale": 3,
+        "widget_truth_only": true
+      }
+    },
+    {
+      "id": "cms-qip-barriers",
+      "source": "cms-qip.pdf",
+      "category": "public",
+      "size": [
+        1230,
+        468
+      ],
+      "sha256": "cd031a319514322be4df60c7b1084d70ba0bcdc278e5394bda3c86cc04cbd561",
+      "truth": [
+        {
+          "box": [
+            140,
+            118,
+            164,
+            142
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            140,
+            164,
+            164,
+            188
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            140,
+            212,
+            164,
+            236
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            140,
+            260,
+            164,
+            284
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            140,
+            306,
+            164,
+            330
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            140,
+            350,
+            164,
+            374
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            140,
+            398,
+            164,
+            422
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            572,
+            118,
+            596,
+            142
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            572,
+            164,
+            596,
+            188
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            572,
+            212,
+            596,
+            236
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            572,
+            260,
+            596,
+            284
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            572,
+            306,
+            596,
+            330
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 1,
+        "crop_preview": [
+          105,
+          470,
+          720,
+          704
+        ],
+        "render_scale": 3,
+        "widget_truth_only": false
+      }
+    },
+    {
+      "id": "nih-development",
+      "source": "nih-tech.pdf",
+      "category": "public",
+      "size": [
+        678,
+        432
+      ],
+      "sha256": "1e044708dcc835e2776756cd9124755fce410976d0da5cd550d00ac0529f02ad",
+      "truth": [
+        {
+          "box": [
+            45.766,
+            369.595,
+            75.766,
+            399.595
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 526
+        },
+        {
+          "box": [
+            46.285,
+            140.626,
+            76.285,
+            170.626
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 528
+        },
+        {
+          "box": [
+            45.223,
+            197.254,
+            75.223,
+            227.254
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 529
+        },
+        {
+          "box": [
+            45.229,
+            254.713,
+            75.229,
+            284.713
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 530
+        },
+        {
+          "box": [
+            46.285,
+            83.776,
+            76.285,
+            113.776
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 531
+        },
+        {
+          "box": [
+            45.772,
+            311.572,
+            75.772,
+            341.572
+          ],
+          "kind": "square",
+          "state": "empty",
+          "widget_xref": 532
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 1,
+        "crop_preview": [
+          469,
+          889,
+          808,
+          1105
+        ],
+        "render_scale": 3,
+        "widget_truth_only": true
+      }
+    },
+    {
+      "id": "panel-dense-square",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1500,
+        1120
+      ],
+      "sha256": "d776e98204d3dcd87bba01ddfdae2480fe407a3972bb4f343834b2d58e473b66",
+      "truth": [
+        {
+          "box": [
+            31,
+            75.5,
+            49,
+            93.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            75.5,
+            540,
+            93.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            75.5,
+            1031,
+            93.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            108.5,
+            49,
+            126.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            108.5,
+            540,
+            126.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            108.5,
+            1031,
+            126.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            141.5,
+            49,
+            159.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            141.5,
+            540,
+            159.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            141.5,
+            1031,
+            159.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            174.5,
+            49,
+            192.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            174.5,
+            540,
+            192.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            174.5,
+            1031,
+            192.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            207.5,
+            49,
+            225.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            207.5,
+            540,
+            225.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            207.5,
+            1031,
+            225.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            240.5,
+            49,
+            258.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            240.5,
+            540,
+            258.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            240.5,
+            1031,
+            258.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            273.5,
+            49,
+            291.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            273.5,
+            540,
+            291.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            273.5,
+            1031,
+            291.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            306.5,
+            49,
+            324.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            306.5,
+            540,
+            324.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            306.5,
+            1031,
+            324.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            339.5,
+            49,
+            357.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            339.5,
+            540,
+            357.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            339.5,
+            1031,
+            357.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            372.5,
+            49,
+            390.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            372.5,
+            540,
+            390.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            372.5,
+            1031,
+            390.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            405.5,
+            49,
+            423.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            405.5,
+            540,
+            423.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            405.5,
+            1031,
+            423.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            438.5,
+            49,
+            456.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            438.5,
+            540,
+            456.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            438.5,
+            1031,
+            456.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            471.5,
+            49,
+            489.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            471.5,
+            540,
+            489.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            471.5,
+            1031,
+            489.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            504.5,
+            49,
+            522.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            504.5,
+            540,
+            522.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            504.5,
+            1031,
+            522.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            537.5,
+            49,
+            555.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            537.5,
+            540,
+            555.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            537.5,
+            1031,
+            555.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            570.5,
+            49,
+            588.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            570.5,
+            540,
+            588.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            570.5,
+            1031,
+            588.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            603.5,
+            49,
+            621.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            603.5,
+            540,
+            621.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            603.5,
+            1031,
+            621.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            636.5,
+            49,
+            654.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            636.5,
+            540,
+            654.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            636.5,
+            1031,
+            654.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            669.5,
+            49,
+            687.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            669.5,
+            540,
+            687.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            669.5,
+            1031,
+            687.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            702.5,
+            49,
+            720.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            702.5,
+            540,
+            720.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            702.5,
+            1031,
+            720.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            735.5,
+            49,
+            753.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            735.5,
+            540,
+            753.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            735.5,
+            1031,
+            753.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            768.5,
+            49,
+            786.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            768.5,
+            540,
+            786.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            768.5,
+            1031,
+            786.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            801.5,
+            49,
+            819.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            801.5,
+            540,
+            819.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            801.5,
+            1031,
+            819.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            834.5,
+            49,
+            852.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            834.5,
+            540,
+            852.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            834.5,
+            1031,
+            852.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            867.5,
+            49,
+            885.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            867.5,
+            540,
+            885.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            867.5,
+            1031,
+            885.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            900.5,
+            49,
+            918.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            900.5,
+            540,
+            918.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            900.5,
+            1031,
+            918.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            933.5,
+            49,
+            951.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            933.5,
+            540,
+            951.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            933.5,
+            1031,
+            951.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            966.5,
+            49,
+            984.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            522,
+            966.5,
+            540,
+            984.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1013,
+            966.5,
+            1031,
+            984.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "dense",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-dense-circle",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1500,
+        1120
+      ],
+      "sha256": "c42627ce129645aff19579047df39fcd5c029f791ce1ff0c0cd403e7e0bb925a",
+      "truth": [
+        {
+          "box": [
+            31,
+            77.5,
+            52,
+            98.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            77.5,
+            579.21875,
+            98.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            77.5,
+            1086.625,
+            98.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            117.5,
+            52,
+            138.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            117.5,
+            579.21875,
+            138.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            117.5,
+            1086.625,
+            138.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            157.5,
+            52,
+            178.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            157.5,
+            579.21875,
+            178.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            157.5,
+            1086.625,
+            178.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            197.5,
+            52,
+            218.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            197.5,
+            579.21875,
+            218.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            197.5,
+            1086.625,
+            218.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            237.5,
+            52,
+            258.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            237.5,
+            579.21875,
+            258.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            237.5,
+            1086.625,
+            258.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            277.5,
+            52,
+            298.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            277.5,
+            579.21875,
+            298.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            277.5,
+            1086.625,
+            298.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            317.5,
+            52,
+            338.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            317.5,
+            579.21875,
+            338.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            317.5,
+            1086.625,
+            338.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            357.5,
+            52,
+            378.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            357.5,
+            579.21875,
+            378.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            357.5,
+            1086.625,
+            378.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            397.5,
+            52,
+            418.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            397.5,
+            579.21875,
+            418.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            397.5,
+            1086.625,
+            418.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            437.5,
+            52,
+            458.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            437.5,
+            579.21875,
+            458.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            437.5,
+            1086.625,
+            458.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            477.5,
+            52,
+            498.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            477.5,
+            579.21875,
+            498.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            477.5,
+            1086.625,
+            498.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            517.5,
+            52,
+            538.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            517.5,
+            579.21875,
+            538.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            517.5,
+            1086.625,
+            538.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            557.5,
+            52,
+            578.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            557.5,
+            579.21875,
+            578.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            557.5,
+            1086.625,
+            578.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            597.5,
+            52,
+            618.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            597.5,
+            579.21875,
+            618.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            597.5,
+            1086.625,
+            618.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            637.5,
+            52,
+            658.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            637.5,
+            579.21875,
+            658.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            637.5,
+            1086.625,
+            658.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            677.5,
+            52,
+            698.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            677.5,
+            579.21875,
+            698.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            677.5,
+            1086.625,
+            698.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            717.5,
+            52,
+            738.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            717.5,
+            579.21875,
+            738.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            717.5,
+            1086.625,
+            738.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            757.5,
+            52,
+            778.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            757.5,
+            579.21875,
+            778.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            757.5,
+            1086.625,
+            778.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            797.5,
+            52,
+            818.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            797.5,
+            579.21875,
+            818.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            797.5,
+            1086.625,
+            818.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            837.5,
+            52,
+            858.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            558.21875,
+            837.5,
+            579.21875,
+            858.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            1065.625,
+            837.5,
+            1086.625,
+            858.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "dense",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-small-circle",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "36e68225c589bda2f9fa410fe1766a1c727a238e7e07a3ef3b5e333cd56d41af",
+      "truth": [
+        {
+          "box": [
+            31,
+            78,
+            41,
+            88
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            108,
+            41,
+            118
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            138,
+            41,
+            148
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            168,
+            41,
+            178
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            198,
+            41,
+            208
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            228,
+            41,
+            238
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            258,
+            41,
+            268
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            288,
+            41,
+            298
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            318,
+            41,
+            328
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "circle",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-native",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "8325f19473646451cc5580dc356f646360296c2446b403ac3e36ad388f7a1a99",
+      "truth": [
+        {
+          "box": [
+            31,
+            79.5,
+            46,
+            94.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            79.5,
+            557.5,
+            94.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            117.5,
+            46,
+            132.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            117.5,
+            557.5,
+            132.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            155.5,
+            46,
+            170.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            542.5,
+            155.5,
+            557.5,
+            170.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            193.5,
+            46,
+            208.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            193.5,
+            557.5,
+            208.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            231.5,
+            46,
+            246.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            231.5,
+            557.5,
+            246.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            269.5,
+            46,
+            284.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            542.5,
+            269.5,
+            557.5,
+            284.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "square",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-mixed",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "0c35bbe24fdda89f593b2245edd27dce1e690e3d099d8ceff5d31d0192ea702b",
+      "truth": [
+        {
+          "box": [
+            31,
+            81.5,
+            47,
+            97.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            81.5,
+            558.5,
+            97.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            124.5,
+            47,
+            140.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            124.5,
+            558.5,
+            140.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            167.5,
+            47,
+            183.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            542.5,
+            167.5,
+            558.5,
+            183.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            210.5,
+            47,
+            226.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            210.5,
+            558.5,
+            226.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            253.5,
+            47,
+            269.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            253.5,
+            558.5,
+            269.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            296.5,
+            47,
+            312.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            542.5,
+            296.5,
+            558.5,
+            312.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            339.5,
+            47,
+            355.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            339.5,
+            558.5,
+            355.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            382.5,
+            47,
+            398.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            542.5,
+            382.5,
+            558.5,
+            398.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            425.5,
+            47,
+            441.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            542.5,
+            425.5,
+            558.5,
+            441.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "mixed",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-dark",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "f3f795bb1489ac86ab09092bb45ca2ccd670a052f295462a1454f9b3cc39d727",
+      "truth": [
+        {
+          "box": [
+            31,
+            82,
+            51,
+            102
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            130,
+            51,
+            150
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            178,
+            51,
+            198
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            226,
+            51,
+            246
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            274,
+            51,
+            294
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            322,
+            51,
+            342
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            370,
+            51,
+            390
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            31,
+            418,
+            51,
+            438
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            31,
+            466,
+            51,
+            486
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "square",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-negative-glyphs",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "7a0415d6fd5d57b5911a16c494096edb80f209d1901796c9d890a4ef5561cae4",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-negative-grid",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "9da80b76c4054d32926533ba14a709cf6b21cd3be646370b627ae5894fa938dc",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-negative-bullets",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "447228c910f3592b46e9f9d616839a4081bee45386598ec59a90d68f58ca4524",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-negative-chart",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "3e5b34ef29b8d5352b4d6e5a22a51f56c0da08b7d1135014f4cc4b254317d9ed",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-negative-icons",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "ff6dbf8343ee4462dcd63fd0090656eac5f9b062f676c356a7ba679d37b57369",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-negative-partial",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "19062eab0ef9c6556bef641cbdb4a163ffb2bfd4e671e4c5af5def4edacc2d23",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "panel-negative-text",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1050,
+        675
+      ],
+      "sha256": "7f11cff97a54ede4a1f46e319f4191491a92a074cbd5231a2e1cc198bdaa1214",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    }
+  ]
+}
