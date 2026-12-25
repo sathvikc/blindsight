@@ -31,6 +31,7 @@ from .extractor import SelectionError, extract_selected, resolve_modules, valida
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
+from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .modules import codes, load_registry
 
 # Protocol revisions this server implements. The tools-only subset is
@@ -245,6 +246,27 @@ _TOOLS: list[dict[str, Any]] = [
                 "format": _FORMAT_PROP,
             },
             "required": ["query", "reference"],
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "measure_viewport_overlap",
+        "description": (
+            "Measure a signed integer vertical translation between equal-size "
+            "local viewport images using moving RGB tile witnesses, or abstain. "
+            "Positive means matching content is higher in the second image. "
+            "Identity of decoded rasters establishes no displacement. "
+            "Not proof of actual scroll, page identity, or complete equality; "
+            "no screenshot stitching."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "first": {"type": "string", "description": "Local first viewport image path."},
+                "second": {"type": "string", "description": "Local second viewport image path."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["first", "second"],
         },
         "annotations": {"readOnlyHint": True},
     },
@@ -533,15 +555,15 @@ def _tool_capabilities(_args: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def _pair_tool(args: dict[str, Any], operation, render) -> str:
+def _pair_tool(args: dict[str, Any], operation, render, names=("query", "reference")) -> str:
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")
-    for name in ("query", "reference"):
+    for name in names:
         path = args[name]
         if not isinstance(path, str) or not os.path.isfile(path):
             raise SourceError(f"{name} must be an existing local image file")
-    result=operation(args["query"], args["reference"])
+    result=operation(args[names[0]], args[names[1]])
     return json.dumps(result,indent=2) if fmt=="json" else render(result)
 
 
@@ -557,6 +579,10 @@ def _tool_find_occurrences(args: dict[str, Any]) -> str:
     return _pair_tool(args, find_occurrences, render_occurrences)
 
 
+def _tool_measure_viewport_overlap(args: dict[str, Any]) -> str:
+    return _pair_tool(args, measure_viewport_overlap, render_viewport_overlap, ("first", "second"))
+
+
 _TOOL_HANDLERS = {
     "describe_image": _tool_describe_image,
     "read_text": _tool_read_text,
@@ -565,6 +591,7 @@ _TOOL_HANDLERS = {
     "locate_image": _tool_locate_image,
     "compare_images": _tool_compare_images,
     "find_occurrences": _tool_find_occurrences,
+    "measure_viewport_overlap": _tool_measure_viewport_overlap,
 }
 
 

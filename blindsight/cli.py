@@ -12,6 +12,7 @@ from .extractor import SelectionError, extract
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
+from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .modules import REGISTRY, codes
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
@@ -30,6 +31,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: report localized appearance differences against a reference")
     pair.add_argument("--find-occurrences-in", metavar="REFERENCE",
                       help="opt-in: find witnessed same-scale local patches in a reference")
+    pair.add_argument("--overlap-with", metavar="SECOND",
+                      help="opt-in: measure a vertical overlap between two viewport images")
     parser.add_argument("-o", "--output",
                         help="write the descriptor to this file instead of stdout")
     parser.add_argument("-f", "--format", choices=("text", "json"), default="text",
@@ -59,6 +62,7 @@ def main(argv: list[str] | None = None) -> int:
         (args.locate_in, "--locate-in", "location", locate_image, render_location, "locate"),
         (args.compare_to, "--compare-to", "comparison", compare_images, render_changes, "compare"),
         (args.find_occurrences_in, "--find-occurrences-in", "occurrences", find_occurrences, render_occurrences, "find occurrences of"),
+        (args.overlap_with, "--overlap-with", "viewport overlap", measure_viewport_overlap, render_viewport_overlap, "measure overlap of"),
     )
     selected_pair = next((p for p in pair_options if p[0] is not None), None)
     if selected_pair is not None:

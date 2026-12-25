@@ -63,3 +63,7 @@ For source EXIF, inspect the original rather than the crop. The crop is converte
 ## Find repeated local patches
 
 Use `blindsight icon.png --find-occurrences-in window.png -f json` or `find_occurrences("icon.png", "window.png")`. It checks same-scale raster appearance rather than semantic object identity. See [the result contract](../reference/image-occurrences.md).
+
+## Measure overlap between viewport images
+
+Use `blindsight first.png --overlap-with second.png -f json` or `measure_viewport_overlap("first.png", "second.png")`. It returns witnessed vertical raster displacement or abstains; no screenshot stitching. See [the result contract](../reference/viewport-overlap.md).
