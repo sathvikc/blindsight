@@ -30,6 +30,7 @@ from .formatter import validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
+from .image_occurrences import find_occurrences, render_occurrences
 from .modules import codes, load_registry
 
 # Protocol revisions this server implements. The tools-only subset is
@@ -216,6 +217,25 @@ _TOOLS: list[dict[str, Any]] = [
             "differences, their normalized query bounds and reference corners, "
             "or abstain. No detected regions is not proof of equality. Not "
             "fraud, authenticity, provenance, identity or semantic detection."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "Local query image path."},
+                "reference": {"type": "string", "description": "Local reference image path."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["query", "reference"],
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "find_occurrences",
+        "description": (
+            "Find distinct same-scale local raster patches in a reference, using "
+            "full RGB pixel evidence. Existing local opaque still images only. "
+            "May miss changed or occluded patches; overlap and caps abstain. "
+            "Not semantic object counting or proof of absence."
         ),
         "inputSchema": {
             "type": "object",
@@ -533,6 +553,10 @@ def _tool_compare_images(args: dict[str, Any]) -> str:
     return _pair_tool(args,compare_images,render_changes)
 
 
+def _tool_find_occurrences(args: dict[str, Any]) -> str:
+    return _pair_tool(args, find_occurrences, render_occurrences)
+
+
 _TOOL_HANDLERS = {
     "describe_image": _tool_describe_image,
     "read_text": _tool_read_text,
@@ -540,6 +564,7 @@ _TOOL_HANDLERS = {
     "capabilities": _tool_capabilities,
     "locate_image": _tool_locate_image,
     "compare_images": _tool_compare_images,
+    "find_occurrences": _tool_find_occurrences,
 }
 
 

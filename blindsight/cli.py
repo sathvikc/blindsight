@@ -11,6 +11,7 @@ from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .extractor import SelectionError, extract
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
+from .image_occurrences import find_occurrences, render_occurrences
 from .modules import REGISTRY, codes
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
@@ -27,6 +28,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: locate a whole input query in a reference image")
     pair.add_argument("--compare-to", metavar="REFERENCE",
                       help="opt-in: report localized appearance differences against a reference")
+    pair.add_argument("--find-occurrences-in", metavar="REFERENCE",
+                      help="opt-in: find witnessed same-scale local patches in a reference")
     parser.add_argument("-o", "--output",
                         help="write the descriptor to this file instead of stdout")
     parser.add_argument("-f", "--format", choices=("text", "json"), default="text",
@@ -52,23 +55,24 @@ def _build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
 
-    if args.locate_in is not None or args.compare_to is not None:
-        is_compare=args.compare_to is not None
-        option="--compare-to" if is_compare else "--locate-in"
-        pair_label="comparison" if is_compare else "location"
+    pair_options = (
+        (args.locate_in, "--locate-in", "location", locate_image, render_location, "locate"),
+        (args.compare_to, "--compare-to", "comparison", compare_images, render_changes, "compare"),
+        (args.find_occurrences_in, "--find-occurrences-in", "occurrences", find_occurrences, render_occurrences, "find occurrences of"),
+    )
+    selected_pair = next((p for p in pair_options if p[0] is not None), None)
+    if selected_pair is not None:
+        reference, option, pair_label, operation, render, verb = selected_pair
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents):
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
-            operation=compare_images if is_compare else locate_image
-            reference=args.compare_to if is_compare else args.locate_in
-            render=render_changes if is_compare else render_location
             result=operation(args.image,reference)
             rendered=json.dumps(result,indent=2) if args.format=="json" else render(result)
         except Exception as exc:
-            print(f"error: could not {'compare' if is_compare else 'locate'} image: {exc}", file=sys.stderr)
+            print(f"error: could not {verb} image: {exc}", file=sys.stderr)
             return 1
         if args.output:
             with open(args.output, "w", encoding="utf-8") as fh:

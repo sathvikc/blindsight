@@ -42,3 +42,5 @@ The [historical scorecard](../../benchmark/scorecard.csv) records a single grade
 | Presentation | [Output budgets and crops](../../benchmark/evidence/README.md), [performance](../../benchmark/performance/README.md) |
 
 Each report states its input set, baseline and failures. Synthetic success does not establish public-image accuracy, and shared-machine timings are not general speed claims.
+
+The [same-scale patch search evaluation](../../benchmark/local-occurrences/README.md) recovered 46/54 real non-anchor patches versus 43/54 for exact equality, with no false matches on this corpus. This is not a general object-counting benchmark.

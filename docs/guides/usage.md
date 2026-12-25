@@ -59,3 +59,7 @@ For MCP `inspect_region`, coordinates are fractions of **encoded** source pixels
 For a normalized crop coordinate `(u, v)`, map back using `x=(left + u*(right-left))/original_width` and `y=(top + v*(bottom-top))/original_height`. Right and bottom are exclusive. Reported normalized geometry is approximate and some modules round their positions.
 
 For source EXIF, inspect the original rather than the crop. The crop is converted to RGB, not reoriented; transparency-aware analysis is not provided. [Evaluation and limitations](../../benchmark/evidence/README.md).
+
+## Find repeated local patches
+
+Use `blindsight icon.png --find-occurrences-in window.png -f json` or `find_occurrences("icon.png", "window.png")`. It checks same-scale raster appearance rather than semantic object identity. See [the result contract](../reference/image-occurrences.md).

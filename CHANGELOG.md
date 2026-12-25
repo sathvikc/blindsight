@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.17.0] — Unreleased
+
+### Added
+
+- Explicit `find_occurrences(query, reference)`, CLI `--find-occurrences-in` and local-file MCP `find_occurrences` list witnessed same-scale raster patches, with measured full-color pixel checks. Ambiguity and caps abstain rather than returning a partial list. The strict single-image locator and extraction defaults are unchanged. [Usage](docs/reference/image-occurrences.md); [frozen results and misses](benchmark/local-occurrences/README.md).
+
 ## [0.16.1] — Unreleased
 
 ### Fixed

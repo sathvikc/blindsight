@@ -13,6 +13,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Trace arrows inside nested frames](../examples/scoped-diagram/README.md): observe how a cut changes a measured path.
 - [Follow box connections, measure containment and query a local graph](reference/geometry.md): runnable Python, CLI and MCP examples.
 - [Locate a transformed crop inside a reference](reference/image-location.md): explicit two-image comparison with measured geometry.
+- [Find repeated local raster patches](reference/image-occurrences.md): same-scale full-color appearance evidence.
 - [Compare visible local changes](reference/image-changes.md): independent residual comparison of two local images.
 - [Measure a photographed page outline](reference/page-outline.md): four estimated boundary corners and a perspective preview.
 - [Measure outlined interior marks](reference/control-marks.md): repeated squares and circles with local ink evidence.
