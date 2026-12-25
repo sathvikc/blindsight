@@ -1,0 +1,242 @@
+[
+  {
+    "id": "produce",
+    "group": "photo",
+    "url": "https://www.ars.usda.gov/ARSUserFiles/oc/images/photos/featuredphoto/mar19/D530-2w.jpg",
+    "license": "Public domain",
+    "credit": "Peggy Greb, USDA Agricultural Research Service",
+    "page": "https://www.ars.usda.gov/oc/images/photos/featuredphoto/mar19/freshproduce/",
+    "sha256": "1ff1486435cba731de66dff14a436584b6c806b496e981f9b94a15eab038a836",
+    "split": "dev"
+  },
+  {
+    "id": "balanced",
+    "group": "photo",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/Management_ParksProtectedAreas_NationalParks_00084.jpg?itok=bx5sZGCa",
+    "license": "Public domain",
+    "credit": "Lisa Zolly, USGS",
+    "page": "https://www.usgs.gov/media/images/balanced-rock-arches-national-park",
+    "sha256": "c2d7931bf94e31c44895f81c4a704c56e3c4a8a76e94dacc5531b6547313eb02",
+    "split": "holdout"
+  },
+  {
+    "id": "reserves",
+    "group": "graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg/960px-State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg.png",
+    "license": "CC0 1.0",
+    "credit": "RealKnockout, data State Bank of Pakistan",
+    "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_Pakistan_Held_Foreign_Reserves_2021-2025.svg",
+    "sha256": "d6f99bf25728f97491f283cd334d025bb5526e15ef3a51d7deb29a7ed1b48e83",
+    "split": "dev"
+  },
+  {
+    "id": "trade",
+    "group": "graphic",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/USTrade1991-2005.png",
+    "license": "Public Domain",
+    "credit": "Tom Cool, US Census Bureau data",
+    "page": "https://commons.wikimedia.org/wiki/File:USTrade1991-2005.png",
+    "sha256": "7edcb58d407d46cc450663939d5b0788412e0a50639f64ce5d6d14eb94acd424",
+    "split": "dev"
+  },
+  {
+    "id": "uspop",
+    "group": "graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/U.S._Historical_Population.svg/960px-U.S._Historical_Population.svg.png",
+    "license": "CC0 1.0",
+    "credit": "Douglas Perkins; US Census data",
+    "page": "https://commons.wikimedia.org/wiki/File:U.S._Historical_Population.svg",
+    "sha256": "bbede17e6a6217ea91e355cfd682461d66abe06cf81886e00c06382f28aa3fc0",
+    "split": "holdout"
+  },
+  {
+    "id": "sales",
+    "group": "graphic",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Switch%2C_Wii_U%2C_and_PS4_first-year_sales_in_Japan.png",
+    "license": "CC0 1.0",
+    "credit": "Philip Terry Graham; Media Create data",
+    "page": "https://commons.wikimedia.org/wiki/File:Switch,_Wii_U,_and_PS4_first-year_sales_in_Japan.png",
+    "sha256": "c4709737e75ad7c4c52c986d1f5b1a012b9f03f90b002931b4826ed0a021b1b5",
+    "split": "holdout"
+  },
+  {
+    "id": "diagram-shannon",
+    "group": "graphic",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Shannon_communication_system.svg",
+    "license": "Public domain",
+    "credit": "Wanderingstan and Stannered",
+    "page": "https://commons.wikimedia.org/wiki/File:Shannon_communication_system.svg",
+    "sha256": "5d981830de8417339ec8476ab7fcaa12c08d94044571188b85ca193369f94189",
+    "split": "holdout"
+  },
+  {
+    "id": "diagram-clean",
+    "group": "graphic",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Clean_Architecture_%2B_DDD%2C_full_application.svg",
+    "license": "CC0",
+    "credit": "Wikimedia Deutschland",
+    "page": "https://commons.wikimedia.org/wiki/File:Clean_Architecture_%2B_DDD%2C_full_application.svg",
+    "sha256": "05a612762c082eb4d538c14baa3766a046f62e6a5722ec1b3226ea7708f487d9",
+    "split": "holdout"
+  },
+  {
+    "id": "weather",
+    "group": "photo",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/185.JPG?itok=phETnTVV",
+    "license": "Public domain",
+    "credit": "USGS public-domain photograph",
+    "page": "https://www.usgs.gov/media/images/remote-weather-station",
+    "sha256": "87b1783e174d85ccbafa2d1e5d46676d3773cac8432d2a621453f96bdcae203c",
+    "split": "holdout"
+  },
+  {
+    "id": "yosemite-bear",
+    "group": "photo",
+    "url": "https://npgallery.nps.gov/GetAsset/533ad7b8-94ce-4b25-af9a-294411f0a11c/proxymdres.jpg",
+    "license": "Public domain",
+    "credit": "NPS public-domain photograph",
+    "page": "https://npgallery.nps.gov/AssetDetail/533ad7b8-94ce-4b25-af9a-294411f0a11c",
+    "sha256": "c5043c39f7fdfa44919151ab12f2aa8c183611b92d5895c22bd45a45a812da25",
+    "split": "holdout"
+  },
+  {
+    "id": "chestnuts",
+    "group": "photo",
+    "url": "https://npgallery.nps.gov/GetAsset/35D7B28E-1DD8-B71B-0B18B3A90AA64E05/proxymdres.jpg",
+    "license": "Public domain",
+    "credit": "NPS public-domain photograph",
+    "page": "https://npgallery.nps.gov/AssetDetail/35D7B28E-1DD8-B71B-0B18B3A90AA64E05",
+    "sha256": "b1b4b53054b868347bf2480145251910e51b814edada5e4c2bc4f018a5dd8979",
+    "split": "holdout"
+  },
+  {
+    "id": "environment-diagram",
+    "group": "graphic",
+    "url": "https://wwwn.cdc.gov/phil///PHIL_Images/22748/22748_lores.jpg",
+    "license": "Public domain",
+    "credit": "CDC Public Health Image Library, public domain; CDC Creative Services for environment diagram",
+    "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=22748",
+    "sha256": "0334d0050fe19c6e2a6b2597ed4d7ef80dd8d6b1068a762bddef845cb86921c4",
+    "split": "holdout"
+  },
+  {
+    "id": "florida-aug",
+    "group": "challenge",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005058/black_marble_aug2160_print.jpg",
+    "license": "Public domain",
+    "credit": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC; public-domain NASA work",
+    "page": "https://svs.gsfc.nasa.gov/5058",
+    "sha256": "69a26b28c89cd797d1248b9aa417869c7a40dccfc688ac831c322b708b1cfb45",
+    "split": "holdout"
+  },
+  {
+    "id": "florida-sep",
+    "group": "challenge",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005058/black_marble_sep2160_print.jpg",
+    "license": "Public domain",
+    "credit": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC; public-domain NASA work",
+    "page": "https://svs.gsfc.nasa.gov/5058",
+    "sha256": "d0b21e8bcb0201d9d075e96023188214ae0ab28baf36df4fdbdc8da000b29565",
+    "split": "holdout"
+  },
+  {
+    "id": "cotton",
+    "group": "document",
+    "url": "https://www2.census.gov/library/publications/decennial/1910/bulletins/agriculture/111-cotton-production-and-statistics-of-cottonseed-products.pdf",
+    "license": "Public domain",
+    "credit": "US Census Bureau",
+    "page": "https://www2.census.gov/library/publications/decennial/1910/bulletins/agriculture/111-cotton-production-and-statistics-of-cottonseed-products.pdf",
+    "sha256": "524fae7b7ff10bf4885afb215a5c94916dcac1ea366de0abb5e0837c9aa6e89b",
+    "split": "dev"
+  },
+  {
+    "id": "appendix",
+    "group": "document",
+    "url": "https://www2.census.gov/library/publications/decennial/1910/volume-5/volume-5-p12.pdf",
+    "license": "Public domain",
+    "credit": "US Census Bureau",
+    "page": "https://www2.census.gov/library/publications/decennial/1910/volume-5/volume-5-p12.pdf",
+    "sha256": "aca4220f934ddcb83b050c1897b0889d9c183eee986f98fb8d48bef696027ba0",
+    "split": "dev"
+  },
+  {
+    "id": "fw4--2024",
+    "group": "document",
+    "url": "https://www.irs.gov/pub/irs-prior/fw4--2024.pdf",
+    "license": "Public domain",
+    "credit": "Internal Revenue Service",
+    "page": "https://www.irs.gov/pub/irs-prior/fw4--2024.pdf",
+    "sha256": "e60e3af7512073bffbd7ef3c4f3a2fc9593d2aed2e420718d4ccf17659e2c3ed",
+    "split": "holdout"
+  },
+  {
+    "id": "fw4--2025",
+    "group": "challenge",
+    "url": "https://www.irs.gov/pub/irs-prior/fw4--2025.pdf",
+    "license": "Public domain",
+    "credit": "Internal Revenue Service",
+    "page": "https://www.irs.gov/pub/irs-prior/fw4--2025.pdf",
+    "sha256": "94fa236f26c1a6dbbdeb40b8bd8870793e7a5be0f74ead3c2799d2b0961be68a",
+    "split": "holdout"
+  },
+  {
+    "id": "f1040--2023",
+    "group": "document",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040--2023.pdf",
+    "license": "Public domain",
+    "credit": "Internal Revenue Service",
+    "page": "https://www.irs.gov/pub/irs-prior/f1040--2023.pdf",
+    "sha256": "a410ce39e1f9b75ab3ddd8c314b9e7dce022ed6e3aebde5418a58b88f1e0213c",
+    "split": "holdout"
+  },
+  {
+    "id": "fw9--2024",
+    "group": "document",
+    "url": "https://www.irs.gov/pub/irs-prior/fw9--2024.pdf",
+    "license": "Public domain",
+    "credit": "Internal Revenue Service",
+    "page": "https://www.irs.gov/pub/irs-prior/fw9--2024.pdf",
+    "sha256": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+    "split": "holdout"
+  },
+  {
+    "id": "dashboard",
+    "group": "screen",
+    "url": "https://getbootstrap.com/docs/5.3/assets/img/examples/dashboard.png",
+    "license": "CC BY 3.0",
+    "credit": "Bootstrap authors",
+    "page": "https://getbootstrap.com/docs/5.3/examples/",
+    "sha256": "0a66eaaec05936ffd9608eb0d6477a64c33d1458737a6adb05101e5b4dc6f06e",
+    "split": "holdout"
+  },
+  {
+    "id": "checkout",
+    "group": "screen",
+    "url": "https://getbootstrap.com/docs/5.3/assets/img/examples/checkout.png",
+    "license": "CC BY 3.0",
+    "credit": "Bootstrap authors",
+    "page": "https://getbootstrap.com/docs/5.3/examples/",
+    "sha256": "d222d7a214f08183137dbb1280039deb6afb5650d825c2de0d1356955d7ba7be",
+    "split": "holdout"
+  },
+  {
+    "id": "pricing",
+    "group": "screen",
+    "url": "https://getbootstrap.com/docs/5.3/assets/img/examples/pricing.png",
+    "license": "CC BY 3.0",
+    "credit": "Bootstrap authors",
+    "page": "https://getbootstrap.com/docs/5.3/examples/",
+    "sha256": "75b5f98bcb0e5d179c50e9cc805f4db594203f1e2026d89cd07357f1e90648e5",
+    "split": "holdout"
+  },
+  {
+    "id": "uswds",
+    "group": "screen",
+    "credit": "U.S. Web Design System, captured by Blindsight",
+    "license": "CC0",
+    "url": "examples/viewport-overlap/first.png",
+    "page": "https://designsystem.digital.gov/components/table/",
+    "sha256": "b27a397469f945af0a61366ed7f5369828a94f3cf9189f96d701a7b74e951da3",
+    "split": "dev"
+  }
+]
