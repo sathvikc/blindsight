@@ -1,0 +1,2423 @@
+{
+  "sources": [
+    {
+      "id": "swift",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/swift-river-waterfall",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/IMG_0876.JPG?itok=nFbDr-6G",
+      "source_sha256": "fc5ed30af90a395ea8adcc1fabd1cd618e00ab723e784e8735609f1c0775a8a9",
+      "split": "dev",
+      "size": [
+        1336,
+        1002
+      ],
+      "reference": "swift-reference.png",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045"
+    },
+    {
+      "id": "pictured",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/waterfall-pictured-rocks-national-lakeshore",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/2023_06_16_TilleyAlden_USGS_01.JPG?itok=IzpHXP9s",
+      "source_sha256": "0c4269aaec652ca143e3f1da2cb8699aadfe378469cd6cc88330d907184ffb35",
+      "split": "holdout",
+      "size": [
+        1336,
+        1002
+      ],
+      "reference": "pictured-reference.png",
+      "reference_sha256": "40a39eb53a45ba20b5c25148dce16e580f281388cb93b4195e448bc1209afa6b"
+    },
+    {
+      "id": "fall",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/river-fall",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/Biomes_WaterWetlands_InlandWaters_00080.jpg?itok=9m7ZnDIg",
+      "source_sha256": "e90dae6badee879f6d7abe1e783c071a90ec4f70536606f0226b946a83196275",
+      "split": "holdout",
+      "size": [
+        1336,
+        907
+      ],
+      "reference": "fall-reference.png",
+      "reference_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679"
+    },
+    {
+      "id": "gunnison",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/waterfall-gunnison-river",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/Biomes_WaterWetlands_InlandWaters_00046.jpg?itok=udx0Njw2",
+      "source_sha256": "4fd663af3e0313712d1b0a67c699758740ba84a8dd043cdac8146a98f9fa8a2d",
+      "split": "holdout",
+      "size": [
+        1200,
+        1600
+      ],
+      "reference": "gunnison-reference.png",
+      "reference_sha256": "2ae44690cfd5bd51aa100a24f117d9242b481db683d366ee83c49db49f69c40e"
+    },
+    {
+      "id": "barn",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/9cea60c2-1dd8-b71b-0b4d-ecf2e791ecff",
+      "url": "https://npgallery.nps.gov/GetAsset/9cea60c2-1dd8-b71b-0b4d-ecf2e791ecff/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "400a5446ea402bb913f8ab623074e5bd7df4a4ded7cc2789fc01c6bd3e6b4692",
+      "split": "dev",
+      "size": [
+        999,
+        562
+      ],
+      "reference": "barn-reference.png",
+      "reference_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087"
+    },
+    {
+      "id": "rebar",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/2ea58d4e-b494-4f51-98ef-3f8468e0977d",
+      "url": "https://npgallery.nps.gov/GetAsset/2ea58d4e-b494-4f51-98ef-3f8468e0977d/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "960c12f842cab3119360c1c2ca1189039c5f0390ab7071ecaa2c09400d07476e",
+      "split": "holdout",
+      "size": [
+        1000,
+        750
+      ],
+      "reference": "rebar-reference.png",
+      "reference_sha256": "e1228fc7f3c0157350dbf2745c33eedf5c3329aee27be0c3b52c5dbca6041a60"
+    },
+    {
+      "id": "redwoods",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/fbcf44ce0a6945cc998762dbf7724677",
+      "url": "https://npgallery.nps.gov/GetAsset/fbcf44ce0a6945cc998762dbf7724677/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "92d56c573f9418679ee0bd1d211ac5da1c1a0ba2dd6b026ce3e4a84736c51204",
+      "split": "holdout",
+      "size": [
+        1000,
+        662
+      ],
+      "reference": "redwoods-reference.png",
+      "reference_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9"
+    },
+    {
+      "id": "cabin",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/9c9d97aa-a3c7-6cfd-7b83-fc86d6939f6c",
+      "url": "https://npgallery.nps.gov/GetAsset/9c9d97aa-a3c7-6cfd-7b83-fc86d6939f6c/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "3fbdcbef092cb40482728bf77ff8a51f98e73612c51bc08c8385fa41b0966a2b",
+      "split": "holdout",
+      "size": [
+        1000,
+        668
+      ],
+      "reference": "cabin-reference.png",
+      "reference_sha256": "daf6a099cd387534b3f9308cb4b96f02fd8257fb8ed069f85d0b03a2be51af64"
+    },
+    {
+      "id": "temperature-graph",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5191/",
+      "credit": "NASA GSFC SVS public-domain scientific visualization",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005100/a005191/GISTEMP_Curves_English_degC_2160p60-01750_print.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "fcc52d5d66f64712bb04235aa114458db7c7310b5ac716adec8a68c01db9d344",
+      "split": "dev",
+      "size": [
+        1024,
+        576
+      ],
+      "reference": "temperature-graph-reference.png",
+      "reference_sha256": "29373679a791e689bc837a08203afd77859fff1f3b1247fe59ae4b3aa5d497d1"
+    },
+    {
+      "id": "moon",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5187/",
+      "credit": "NASA GSFC SVS public-domain scientific visualization",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005000/a005048/comp-0001_print.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "878bf6615733c2b93bb5ef0525cf8bea93ba2df0a31b5ca3696081d26c627d33",
+      "split": "holdout",
+      "size": [
+        1024,
+        576
+      ],
+      "reference": "moon-reference.png",
+      "reference_sha256": "0aede4c1a349d3789d979638e150024e60584e21ac203e1adceacbf553ad6d8a"
+    },
+    {
+      "id": "earth-temp",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/2624/",
+      "credit": "NASA GSFC SVS public-domain scientific visualization",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a002600/a002624/GlobalSurfTemp_0594_web_searchweb.jpg?w=320&h=180&fit=clip",
+      "source_sha256": "8b2f41da7f9c3dc60e0a5ef48f706723bfa7bc1272f8125d19bc8fe41195e3ed",
+      "split": "holdout",
+      "size": [
+        320,
+        180
+      ],
+      "reference": "earth-temp-reference.png",
+      "reference_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8"
+    },
+    {
+      "id": "hurricane-cloud",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5131/",
+      "credit": "NASA GSFC SVS public-domain scientific visualization",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005100/a005131/Hurricane_Ian_comp_v03_4k-1728_print.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "d760036170c82ece67096ce4e95948af8591fa23184a4cc4cf5ea227c71988ea",
+      "split": "holdout",
+      "size": [
+        1024,
+        576
+      ],
+      "reference": "hurricane-cloud-reference.png",
+      "reference_sha256": "c819b5e5ff0c1fdd418269f0a0d67f5320c9269c24fb9b9704b76bbd886068c0"
+    }
+  ],
+  "cases": [
+    {
+      "id": "swift-crop",
+      "query": "swift-crop.png",
+      "reference": "swift-reference.png",
+      "query_size": [
+        908,
+        681
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "7850c8febc05d6af9ae7b91329c278cc1625f69df7cc1350d10c799d193a563b",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          184.60000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          169.89
+        ]
+      ],
+      "family": "USGS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "swift-rotation",
+      "query": "swift-rotation.png",
+      "reference": "swift-reference.png",
+      "query_size": [
+        592,
+        444
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "b00e375aad52896f82b74e6d9d3fbea16a19b9a70a9fb8b4fe9570c1f54cb42a",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          382.35531327167433
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          96.09450706290829
+        ]
+      ],
+      "family": "USGS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "swift-jpeg",
+      "query": "swift-jpeg.jpg",
+      "reference": "swift-reference.png",
+      "query_size": [
+        649,
+        487
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "1a812bc023f1e405661618923d48439854205375b14d14ee9c71588933c7dd4d",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          86.99000000000001
+        ],
+        [
+          0.0,
+          1.75,
+          79.52499999999998
+        ]
+      ],
+      "family": "USGS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "swift-quarter",
+      "query": "swift-quarter.png",
+      "reference": "swift-reference.png",
+      "query_size": [
+        453,
+        604
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "19e02a20c38982a48ed1944a209050e9f5cf41e46875730614998f3965a7d7f6",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          969.8764999999999
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          254.79600000000005
+        ]
+      ],
+      "family": "USGS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "swift-small",
+      "query": "swift-small.png",
+      "reference": "swift-reference.png",
+      "query_size": [
+        303,
+        227
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "4c3c8ca79b4f56b5a7f0d36e792006f748e63728ab0b39366ae44af5c032f952",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          442.90556318962285
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          340.6961544533364
+        ]
+      ],
+      "family": "USGS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "pictured-crop",
+      "query": "pictured-crop.png",
+      "reference": "pictured-reference.png",
+      "query_size": [
+        908,
+        681
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "e9916c8f327b2d0be56a4605c8e99e2b76821bc034a93b7df95714dd5d6ff3a5",
+      "reference_sha256": "40a39eb53a45ba20b5c25148dce16e580f281388cb93b4195e448bc1209afa6b",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          218.20000000000005
+        ],
+        [
+          0.0,
+          1.0,
+          151.11
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "pictured-rotation",
+      "query": "pictured-rotation.png",
+      "reference": "pictured-reference.png",
+      "query_size": [
+        592,
+        444
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "8a975afa4df06a77fd8bae4cb63b967bf68e5048a03383b40b48b04a4cc393ac",
+      "reference_sha256": "40a39eb53a45ba20b5c25148dce16e580f281388cb93b4195e448bc1209afa6b",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          211.07687921965692
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          346.40579041755666
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "pictured-jpeg",
+      "query": "pictured-jpeg.jpg",
+      "reference": "pictured-reference.png",
+      "query_size": [
+        649,
+        487
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "7d390cbc8d9719f4967a47b123939070cca17d2e8e63790146b172fb5a020b1c",
+      "reference_sha256": "40a39eb53a45ba20b5c25148dce16e580f281388cb93b4195e448bc1209afa6b",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          102.43000000000006
+        ],
+        [
+          0.0,
+          1.75,
+          70.97500000000002
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "pictured-quarter",
+      "query": "pictured-quarter.png",
+      "reference": "pictured-reference.png",
+      "query_size": [
+        453,
+        604
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "1d7c465092bac01bf78b1b7f7a72b3bb524c0e5dc2e3db745be9be651d4141a3",
+      "reference_sha256": "40a39eb53a45ba20b5c25148dce16e580f281388cb93b4195e448bc1209afa6b",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          1020.5605
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          226.404
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "pictured-small",
+      "query": "pictured-small.png",
+      "reference": "pictured-reference.png",
+      "query_size": [
+        303,
+        227
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "9a9442e7134d1a7fa431d6279fd359060b0fe1c8a6776c8144c4a9fe0ad2c683",
+      "reference_sha256": "40a39eb53a45ba20b5c25148dce16e580f281388cb93b4195e448bc1209afa6b",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          462.97237483647996
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          368.47210551849446
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "fall-crop",
+      "query": "fall-crop.png",
+      "reference": "fall-reference.png",
+      "query_size": [
+        908,
+        617
+      ],
+      "reference_size": [
+        1336,
+        907
+      ],
+      "query_sha256": "5a8806f1bab0ad820b098ab8231a236aaabcedc1ccad1da305c3e855fc7e31dd",
+      "reference_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          184.60000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          153.46000000000004
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "fall-rotation",
+      "query": "fall-rotation.png",
+      "reference": "fall-reference.png",
+      "query_size": [
+        592,
+        402
+      ],
+      "reference_size": [
+        1336,
+        907
+      ],
+      "query_sha256": "34c12955d294c135a032e69453fca9a6d9019f87919028ab93e4d397c4c2123c",
+      "reference_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          371.1163926588044
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          72.96827244782264
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "fall-jpeg",
+      "query": "fall-jpeg.jpg",
+      "reference": "fall-reference.png",
+      "query_size": [
+        649,
+        441
+      ],
+      "reference_size": [
+        1336,
+        907
+      ],
+      "query_sha256": "1889485bf7c4cee4aa9f7245da55d2db3a7138509b734afbec3335ddcd7974d2",
+      "reference_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          86.99000000000001
+        ],
+        [
+          0.0,
+          1.75,
+          71.84000000000003
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "fall-quarter",
+      "query": "fall-quarter.png",
+      "reference": "fall-reference.png",
+      "query_size": [
+        410,
+        604
+      ],
+      "reference_size": [
+        1336,
+        907
+      ],
+      "query_sha256": "49e993757f90705b7933bd3d3258a6c0bceb614a6816c5d213bde8f9df290838",
+      "reference_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          969.8764999999999
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          230.65450000000004
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "fall-small",
+      "query": "fall-small.png",
+      "reference": "fall-reference.png",
+      "query_size": [
+        303,
+        205
+      ],
+      "reference_size": [
+        1336,
+        907
+      ],
+      "query_sha256": "fdba2afb9da18f81e5bec449749e1c55b0897986c2e0b597224592d5c39cefd0",
+      "reference_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          439.84284984303486
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          304.9967438408561
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "gunnison-crop",
+      "query": "gunnison-crop.png",
+      "reference": "gunnison-reference.png",
+      "query_size": [
+        816,
+        1088
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "fdb409dc51a385c92f52dacdb211e3efab501f12808757356371ea3e094ff24d",
+      "reference_sha256": "2ae44690cfd5bd51aa100a24f117d9242b481db683d366ee83c49db49f69c40e",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          195.76
+        ],
+        [
+          0.0,
+          1.0,
+          240.88
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "gunnison-rotation",
+      "query": "gunnison-rotation.png",
+      "reference": "gunnison-reference.png",
+      "query_size": [
+        531,
+        708
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "be8642501b727f2a74cc54471564c093970723d0f1bf7fcda6f5593242caeb72",
+      "reference_sha256": "2ae44690cfd5bd51aa100a24f117d9242b481db683d366ee83c49db49f69c40e",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          122.82744762738275
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          459.98810250246504
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "gunnison-jpeg",
+      "query": "gunnison-jpeg.jpg",
+      "reference": "gunnison-reference.png",
+      "query_size": [
+        583,
+        777
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "e37b6c739ac102ba29860a6b6b348c026c09edd26c7186b418ff097af74ba6c2",
+      "reference_sha256": "2ae44690cfd5bd51aa100a24f117d9242b481db683d366ee83c49db49f69c40e",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          91.97500000000002
+        ],
+        [
+          0.0,
+          1.75,
+          113.50999999999999
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "gunnison-quarter",
+      "query": "gunnison-quarter.png",
+      "reference": "gunnison-reference.png",
+      "query_size": [
+        723,
+        543
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "8b78dc5ef1b8ed51811d6fabc0c08d833e787dcbe84598860a36b3126ede9130",
+      "reference_sha256": "2ae44690cfd5bd51aa100a24f117d9242b481db683d366ee83c49db49f69c40e",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          916.827
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          361.5290000000001
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "gunnison-small",
+      "query": "gunnison-small.png",
+      "reference": "gunnison-reference.png",
+      "query_size": [
+        272,
+        362
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "e73acf99279d777b9a4f8b8944bb1c0a3820107225976e1f14ab25cfec3edc76",
+      "reference_sha256": "2ae44690cfd5bd51aa100a24f117d9242b481db683d366ee83c49db49f69c40e",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          399.81376971237006
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          566.0261298751377
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "barn-crop",
+      "query": "barn-crop.png",
+      "reference": "barn-reference.png",
+      "query_size": [
+        679,
+        382
+      ],
+      "reference_size": [
+        999,
+        562
+      ],
+      "query_sha256": "c1034b0bcf07cf00a9dd962b55eff5b975c58a91986e10b80750dc1bba26b4b3",
+      "reference_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          138.15999999999997
+        ],
+        [
+          0.0,
+          1.0,
+          95.16000000000003
+        ]
+      ],
+      "family": "NPS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "barn-rotation",
+      "query": "barn-rotation.png",
+      "reference": "barn-reference.png",
+      "query_size": [
+        442,
+        249
+      ],
+      "reference_size": [
+        999,
+        562
+      ],
+      "query_sha256": "bc1ee5ed97b617d38dae6aedc197e9d3a9a0572b9b5a4b84322368c6bc3db66b",
+      "reference_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          264.1474885630877
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          26.612790741120023
+        ]
+      ],
+      "family": "NPS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "barn-jpeg",
+      "query": "barn-jpeg.jpg",
+      "reference": "barn-reference.png",
+      "query_size": [
+        485,
+        273
+      ],
+      "reference_size": [
+        999,
+        562
+      ],
+      "query_sha256": "e70c0031ad3d795b660526d65b6f0f2ee2559e2d28da4e35884ab5f6b5c88d93",
+      "reference_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          65.49000000000001
+        ],
+        [
+          0.0,
+          1.75,
+          44.81
+        ]
+      ],
+      "family": "NPS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "barn-quarter",
+      "query": "barn-quarter.png",
+      "reference": "barn-reference.png",
+      "query_size": [
+        254,
+        452
+      ],
+      "reference_size": [
+        999,
+        562
+      ],
+      "query_sha256": "86d01211ce6f8fbc67d0d550b7a23cb80d3d3a8b03e90e637f7ca5567eafa1fb",
+      "reference_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          725.3305
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          142.88649999999998
+        ]
+      ],
+      "family": "NPS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "barn-small",
+      "query": "barn-small.png",
+      "reference": "barn-reference.png",
+      "query_size": [
+        226,
+        127
+      ],
+      "reference_size": [
+        999,
+        562
+      ],
+      "query_sha256": "53b622cfbfce51d01e71c4190bf7c3b60a95eb139a2a68b5b202c7141e3a1a83",
+      "reference_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          325.6762842232089
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          184.05699390811145
+        ]
+      ],
+      "family": "NPS",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "rebar-crop",
+      "query": "rebar-crop.png",
+      "reference": "rebar-reference.png",
+      "query_size": [
+        680,
+        510
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "6d0db27e27e6b5ded637cb17f4e6f1ad519453813ef14d623a01bd1911734f5d",
+      "reference_sha256": "e1228fc7f3c0157350dbf2745c33eedf5c3329aee27be0c3b52c5dbca6041a60",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          163.12
+        ],
+        [
+          0.0,
+          1.0,
+          113.04000000000002
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "rebar-rotation",
+      "query": "rebar-rotation.png",
+      "reference": "rebar-reference.png",
+      "query_size": [
+        443,
+        332
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "41c99ea5d16bdd568db186e2b962cdf93c7c67c9a03081a7416a2598b9ca7194",
+      "reference_sha256": "e1228fc7f3c0157350dbf2745c33eedf5c3329aee27be0c3b52c5dbca6041a60",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          158.20167572018107
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          259.4869850848636
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "rebar-jpeg",
+      "query": "rebar-jpeg.jpg",
+      "reference": "rebar-reference.png",
+      "query_size": [
+        486,
+        364
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "56f6cf436185b4474f8c1a4c80ce7017bdabb0b26c89635b86b0808b1bbfe77b",
+      "reference_sha256": "e1228fc7f3c0157350dbf2745c33eedf5c3329aee27be0c3b52c5dbca6041a60",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          76.54750000000001
+        ],
+        [
+          0.0,
+          1.75,
+          53.702499999999986
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "rebar-quarter",
+      "query": "rebar-quarter.png",
+      "reference": "rebar-reference.png",
+      "query_size": [
+        339,
+        452
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "6f0319eb34256c395d2b84ec0d9c9fd383d08323afa6f68c91aecad0baec81b3",
+      "reference_sha256": "e1228fc7f3c0157350dbf2745c33eedf5c3329aee27be0c3b52c5dbca6041a60",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          763.5485
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          169.58100000000005
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "rebar-small",
+      "query": "rebar-small.png",
+      "reference": "rebar-reference.png",
+      "query_size": [
+        227,
+        170
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "d5d143dcc394d455ad918d03adf5249449b3dd31ee2016aa891c36444f8dcbfe",
+      "reference_sha256": "e1228fc7f3c0157350dbf2745c33eedf5c3329aee27be0c3b52c5dbca6041a60",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          346.4352228111193
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          275.8356132211802
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "redwoods-crop",
+      "query": "redwoods-crop.png",
+      "reference": "redwoods-reference.png",
+      "query_size": [
+        680,
+        450
+      ],
+      "reference_size": [
+        1000,
+        662
+      ],
+      "query_sha256": "f891008c369008f1676667c33907971732f02f56653cc5fbaa7c1189cd765711",
+      "reference_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          138.15999999999997
+        ],
+        [
+          0.0,
+          1.0,
+          112.12
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "redwoods-rotation",
+      "query": "redwoods-rotation.png",
+      "reference": "redwoods-reference.png",
+      "query_size": [
+        443,
+        293
+      ],
+      "reference_size": [
+        1000,
+        662
+      ],
+      "query_sha256": "2e6cdc290077a9770990b9f30bf5613d1f13835453199cc49f0cabc19a5103cf",
+      "reference_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          275.82571001756264
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          50.843840708602386
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "redwoods-jpeg",
+      "query": "redwoods-jpeg.jpg",
+      "reference": "redwoods-reference.png",
+      "query_size": [
+        486,
+        322
+      ],
+      "reference_size": [
+        1000,
+        662
+      ],
+      "query_sha256": "625531df4af2277bbd9f2d9f5310356b293028ea6a32125f03238ef1e7a91536",
+      "reference_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          65.16750000000002
+        ],
+        [
+          0.0,
+          1.75,
+          52.36250000000001
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "redwoods-quarter",
+      "query": "redwoods-quarter.png",
+      "reference": "redwoods-reference.png",
+      "query_size": [
+        299,
+        452
+      ],
+      "reference_size": [
+        1000,
+        662
+      ],
+      "query_sha256": "7dd025bec190dd892f568dfbced5699133eaf8a68cc0bc5984037496dc4b2026",
+      "reference_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          725.7605
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          168.45899999999997
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "redwoods-small",
+      "query": "redwoods-small.png",
+      "reference": "redwoods-reference.png",
+      "query_size": [
+        227,
+        150
+      ],
+      "reference_size": [
+        1000,
+        662
+      ],
+      "query_sha256": "0121e368fbf54e24576a3a21dc58101726122bd2107405117bb244a4db0b07ae",
+      "reference_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          328.76792421105404
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          221.61102381687732
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "cabin-crop",
+      "query": "cabin-crop.png",
+      "reference": "cabin-reference.png",
+      "query_size": [
+        680,
+        454
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "05fef1bbd4a057571f1a3f0e0e6dad46b69fe6d6a71876cfb571e9ab28cc7c4e",
+      "reference_sha256": "daf6a099cd387534b3f9308cb4b96f02fd8257fb8ed069f85d0b03a2be51af64",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          163.12
+        ],
+        [
+          0.0,
+          1.0,
+          100.82
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "cabin-rotation",
+      "query": "cabin-rotation.png",
+      "reference": "cabin-reference.png",
+      "query_size": [
+        443,
+        296
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "0a62f786afe6935d77a158ff9620c6be60330115b5c79aead90cf1c4b198899e",
+      "reference_sha256": "daf6a099cd387534b3f9308cb4b96f02fd8257fb8ed069f85d0b03a2be51af64",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          166.03211074392277
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          241.9045934167376
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "cabin-jpeg",
+      "query": "cabin-jpeg.jpg",
+      "reference": "cabin-reference.png",
+      "query_size": [
+        486,
+        324
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "134e7cb056b56704ff2237464fc3425af19ce5ffa614fdf6ed4607481e97b5ef",
+      "reference_sha256": "daf6a099cd387534b3f9308cb4b96f02fd8257fb8ed069f85d0b03a2be51af64",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          76.54750000000001
+        ],
+        [
+          0.0,
+          1.75,
+          48.0625
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "cabin-quarter",
+      "query": "cabin-quarter.png",
+      "reference": "cabin-reference.png",
+      "query_size": [
+        302,
+        452
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "46ccc75abb4740db5c8872cf8ca165a0f991e908c763d1b57194987a2f564c83",
+      "reference_sha256": "daf6a099cd387534b3f9308cb4b96f02fd8257fb8ed069f85d0b03a2be51af64",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          763.5485
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          151.03950000000003
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "cabin-small",
+      "query": "cabin-small.png",
+      "reference": "cabin-reference.png",
+      "query_size": [
+        227,
+        151
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "dbdc8ed3228fb4ba53e6b1aaa4fa557a71327d01c69d9239ebbc072538ebab5c",
+      "reference_sha256": "daf6a099cd387534b3f9308cb4b96f02fd8257fb8ed069f85d0b03a2be51af64",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          348.37551076790623
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          248.58528602951895
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "temperature-graph-crop",
+      "query": "temperature-graph-crop.png",
+      "reference": "temperature-graph-reference.png",
+      "query_size": [
+        696,
+        392
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "96f5a68fd364e03a08bee0499c0b37c8b66c2dbdfb717c81b1d4dba94b82dd91",
+      "reference_sha256": "29373679a791e689bc837a08203afd77859fff1f3b1247fe59ae4b3aa5d497d1",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          141.60000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          97.27999999999997
+        ]
+      ],
+      "family": "NASA",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "temperature-graph-rotation",
+      "query": "temperature-graph-rotation.png",
+      "reference": "temperature-graph-reference.png",
+      "query_size": [
+        453,
+        255
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "c5cb4983b88333accf1362f4212acc071b52e2101877d1b8bd5ef828cb15b37e",
+      "reference_sha256": "29373679a791e689bc837a08203afd77859fff1f3b1247fe59ae4b3aa5d497d1",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          270.71830425393586
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          27.406717859355695
+        ]
+      ],
+      "family": "NASA",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "temperature-graph-jpeg",
+      "query": "temperature-graph-jpeg.jpg",
+      "reference": "temperature-graph-reference.png",
+      "query_size": [
+        497,
+        280
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "28979dc6b8ff3bbd5afa2943b9c6d7f3dff2242cff5a63b9e748997cdeb07bdd",
+      "reference_sha256": "29373679a791e689bc837a08203afd77859fff1f3b1247fe59ae4b3aa5d497d1",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          67.20999999999998
+        ],
+        [
+          0.0,
+          1.75,
+          45.73750000000001
+        ]
+      ],
+      "family": "NASA",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "temperature-graph-quarter",
+      "query": "temperature-graph-quarter.png",
+      "reference": "temperature-graph-reference.png",
+      "query_size": [
+        260,
+        463
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "9e4b7bb5509508fdcfd4f5390d4144a7b2db6a9a49489b5cb1b7104813acdba9",
+      "reference_sha256": "29373679a791e689bc837a08203afd77859fff1f3b1247fe59ae4b3aa5d497d1",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          743.2909999999999
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          146.6495
+        ]
+      ],
+      "family": "NASA",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "temperature-graph-small",
+      "query": "temperature-graph-small.png",
+      "reference": "temperature-graph-reference.png",
+      "query_size": [
+        232,
+        130
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "bbc61395f991f5e336bc97c4a0052f90950dc44c019b2572e542a67ae6b46c81",
+      "reference_sha256": "29373679a791e689bc837a08203afd77859fff1f3b1247fe59ae4b3aa5d497d1",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          333.6022013416715
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          188.702517329578
+        ]
+      ],
+      "family": "NASA",
+      "split": "dev",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "moon-crop",
+      "query": "moon-crop.png",
+      "reference": "moon-reference.png",
+      "query_size": [
+        696,
+        392
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "6cf7300296c6a7bd70defba707e31b7371f6c800627fa33c2962ddfcb109dc38",
+      "reference_sha256": "0aede4c1a349d3789d979638e150024e60584e21ac203e1adceacbf553ad6d8a",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          167.20000000000005
+        ],
+        [
+          0.0,
+          1.0,
+          86.72000000000003
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "moon-rotation",
+      "query": "moon-rotation.png",
+      "reference": "moon-reference.png",
+      "query_size": [
+        453,
+        255
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "1c803ee3784e6e61ec5a19083822a507c954ed74bb088034cf7135a38e94fef8",
+      "reference_sha256": "0aede4c1a349d3789d979638e150024e60584e21ac203e1adceacbf553ad6d8a",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          180.87309658404962
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          224.79340037999006
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "moon-jpeg",
+      "query": "moon-jpeg.jpg",
+      "reference": "moon-reference.png",
+      "query_size": [
+        497,
+        280
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "51ddaa7808617452094fa30b311341532748701fc5d9be376091b1a0739e8ebf",
+      "reference_sha256": "0aede4c1a349d3789d979638e150024e60584e21ac203e1adceacbf553ad6d8a",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          78.97000000000003
+        ],
+        [
+          0.0,
+          1.75,
+          41.01249999999999
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "moon-quarter",
+      "query": "moon-quarter.png",
+      "reference": "moon-reference.png",
+      "query_size": [
+        260,
+        463
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "430b60ae8fa7c2287a50b391f132c7ea25a332584400f8cce57643324fa39692",
+      "reference_sha256": "0aede4c1a349d3789d979638e150024e60584e21ac203e1adceacbf553ad6d8a",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          781.987
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          130.5005
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "moon-small",
+      "query": "moon-small.png",
+      "reference": "moon-reference.png",
+      "query_size": [
+        232,
+        130
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "1b4917dcf1eecda3d19c472fe9c469d93ed0a558424896c9b1f0adeca1611096",
+      "reference_sha256": "0aede4c1a349d3789d979638e150024e60584e21ac203e1adceacbf553ad6d8a",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          359.5362248185472
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          218.35397115467816
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "earth-temp-crop",
+      "query": "earth-temp-crop.png",
+      "reference": "earth-temp-reference.png",
+      "query_size": [
+        218,
+        122
+      ],
+      "reference_size": [
+        320,
+        180
+      ],
+      "query_sha256": "f5fb162f8e5ce130e2479a2cb493947a86df7ddf23ae3bc51abde6325f4edc6f",
+      "reference_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          44.420000000000016
+        ],
+        [
+          0.0,
+          1.0,
+          30.5
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "earth-temp-rotation",
+      "query": "earth-temp-rotation.png",
+      "reference": "earth-temp-reference.png",
+      "query_size": [
+        142,
+        80
+      ],
+      "reference_size": [
+        320,
+        180
+      ],
+      "query_sha256": "f86bf30d155c215854f889d9107ea76e70a1f210bd7488827d1eefb7ddc40f60",
+      "reference_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          84.71996903744439
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          8.340497381684855
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "earth-temp-jpeg",
+      "query": "earth-temp-jpeg.jpg",
+      "reference": "earth-temp-reference.png",
+      "query_size": [
+        155,
+        87
+      ],
+      "reference_size": [
+        320,
+        180
+      ],
+      "query_sha256": "ffb90c008e2cb7b624f4c5704631233086e25ba2bd3d99ea5950b160736b4b35",
+      "reference_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          21.845
+        ],
+        [
+          0.0,
+          1.75,
+          14.864999999999995
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "earth-temp-quarter",
+      "query": "earth-temp-quarter.png",
+      "reference": "earth-temp-reference.png",
+      "query_size": [
+        81,
+        145
+      ],
+      "reference_size": [
+        320,
+        180
+      ],
+      "query_sha256": "0fafdb3d0ee272f37a20c3d3a1b1046981a8eb6233d1ef6db941c7dc6dab6e3d",
+      "reference_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          232.122
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          45.870000000000005
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "earth-temp-small",
+      "query": "earth-temp-small.png",
+      "reference": "earth-temp-reference.png",
+      "query_size": [
+        72,
+        64
+      ],
+      "reference_size": [
+        320,
+        180
+      ],
+      "query_sha256": "eb495df2f7f7028c0e72efa73fefe91c44482c54cfad0a0d4c1502ae4dfbefcc",
+      "reference_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          108.14007758504262
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          43.48545708628878
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "hurricane-cloud-crop",
+      "query": "hurricane-cloud-crop.png",
+      "reference": "hurricane-cloud-reference.png",
+      "query_size": [
+        696,
+        392
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "44ceef20425c87ca0b1ca4a18fa290c2713db2290afd268b68b79264ecf83144",
+      "reference_sha256": "c819b5e5ff0c1fdd418269f0a0d67f5320c9269c24fb9b9704b76bbd886068c0",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          167.20000000000005
+        ],
+        [
+          0.0,
+          1.0,
+          86.72000000000003
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "hurricane-cloud-rotation",
+      "query": "hurricane-cloud-rotation.png",
+      "reference": "hurricane-cloud-reference.png",
+      "query_size": [
+        453,
+        255
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "665371bcbefb6c4807ee1659ef9e8699613118da218eafb9aa831fd2567680ea",
+      "reference_sha256": "c819b5e5ff0c1fdd418269f0a0d67f5320c9269c24fb9b9704b76bbd886068c0",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          180.87309658404962
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          224.79340037999006
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "hurricane-cloud-jpeg",
+      "query": "hurricane-cloud-jpeg.jpg",
+      "reference": "hurricane-cloud-reference.png",
+      "query_size": [
+        497,
+        280
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "687e5acd3193d056b17d993fbb7af09cba65705c35eb5ff618529bf2a0406b30",
+      "reference_sha256": "c819b5e5ff0c1fdd418269f0a0d67f5320c9269c24fb9b9704b76bbd886068c0",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          78.97000000000003
+        ],
+        [
+          0.0,
+          1.75,
+          41.01249999999999
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "hurricane-cloud-quarter",
+      "query": "hurricane-cloud-quarter.png",
+      "reference": "hurricane-cloud-reference.png",
+      "query_size": [
+        260,
+        463
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "98b5f36996c6e91e95bb37f318add9fb81c3803edb5767ab5f495774deafad20",
+      "reference_sha256": "c819b5e5ff0c1fdd418269f0a0d67f5320c9269c24fb9b9704b76bbd886068c0",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          781.987
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          130.5005
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "hurricane-cloud-small",
+      "query": "hurricane-cloud-small.png",
+      "reference": "hurricane-cloud-reference.png",
+      "query_size": [
+        232,
+        130
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "16389a4167d6c9c01a8ad3a86d7d3e270890bf344077f657655e081317b7fa58",
+      "reference_sha256": "c819b5e5ff0c1fdd418269f0a0d67f5320c9269c24fb9b9704b76bbd886068c0",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          359.5362248185472
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          218.35397115467816
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "NASA-dev-unrelated-0",
+      "query": "NASA-dev-unrelated-0.png",
+      "reference": "swift-reference.png",
+      "query_size": [
+        1024,
+        576
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "29373679a791e689bc837a08203afd77859fff1f3b1247fe59ae4b3aa5d497d1",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "truth": null,
+      "family": "NASA",
+      "split": "dev",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NASA-holdout-unrelated-0",
+      "query": "NASA-holdout-unrelated-0.png",
+      "reference": "earth-temp-reference.png",
+      "query_size": [
+        1024,
+        576
+      ],
+      "reference_size": [
+        320,
+        180
+      ],
+      "query_sha256": "0aede4c1a349d3789d979638e150024e60584e21ac203e1adceacbf553ad6d8a",
+      "reference_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8",
+      "truth": null,
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NASA-holdout-unrelated-1",
+      "query": "NASA-holdout-unrelated-1.png",
+      "reference": "hurricane-cloud-reference.png",
+      "query_size": [
+        320,
+        180
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "7ae0239475c3d0253473b12df987d5c5fbbc3babeb7686e0720bf9def42ee4d8",
+      "reference_sha256": "c819b5e5ff0c1fdd418269f0a0d67f5320c9269c24fb9b9704b76bbd886068c0",
+      "truth": null,
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NPS-dev-unrelated-0",
+      "query": "NPS-dev-unrelated-0.png",
+      "reference": "swift-reference.png",
+      "query_size": [
+        999,
+        562
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087",
+      "reference_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "truth": null,
+      "family": "NPS",
+      "split": "dev",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NPS-holdout-unrelated-0",
+      "query": "NPS-holdout-unrelated-0.png",
+      "reference": "redwoods-reference.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        662
+      ],
+      "query_sha256": "e1228fc7f3c0157350dbf2745c33eedf5c3329aee27be0c3b52c5dbca6041a60",
+      "reference_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9",
+      "truth": null,
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NPS-holdout-unrelated-1",
+      "query": "NPS-holdout-unrelated-1.png",
+      "reference": "cabin-reference.png",
+      "query_size": [
+        1000,
+        662
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "478e11ef18de655043518b22eaa1cca9f27931af9f2b3107b11540a00927e7f9",
+      "reference_sha256": "daf6a099cd387534b3f9308cb4b96f02fd8257fb8ed069f85d0b03a2be51af64",
+      "truth": null,
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "USGS-dev-unrelated-0",
+      "query": "USGS-dev-unrelated-0.png",
+      "reference": "barn-reference.png",
+      "query_size": [
+        1336,
+        1002
+      ],
+      "reference_size": [
+        999,
+        562
+      ],
+      "query_sha256": "107cf218f393794c6a5a6dfcb79e46024165fdb25174b4b1aa8f530f96db7045",
+      "reference_sha256": "932403e2e5fe243fb45aaf794e3c69e52c1d7410c220bedfe1ce5961cbbb8087",
+      "truth": null,
+      "family": "USGS",
+      "split": "dev",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "USGS-holdout-unrelated-0",
+      "query": "USGS-holdout-unrelated-0.png",
+      "reference": "fall-reference.png",
+      "query_size": [
+        1336,
+        1002
+      ],
+      "reference_size": [
+        1336,
+        907
+      ],
+      "query_sha256": "40a39eb53a45ba20b5c25148dce16e580f281388cb93b4195e448bc1209afa6b",
+      "reference_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679",
+      "truth": null,
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "USGS-holdout-unrelated-1",
+      "query": "USGS-holdout-unrelated-1.png",
+      "reference": "gunnison-reference.png",
+      "query_size": [
+        1336,
+        907
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "51693d532eb118729739483fd474c3f7ae2f078522bfa15a1ac9453b84e8a679",
+      "reference_sha256": "2ae44690cfd5bd51aa100a24f117d9242b481db683d366ee83c49db49f69c40e",
+      "truth": null,
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "duplicate-771",
+      "query": "duplicate-771.png",
+      "reference": "duplicate-ref-771.png",
+      "query_size": [
+        280,
+        220
+      ],
+      "reference_size": [
+        940,
+        720
+      ],
+      "query_sha256": "fd781c1b887e4c7cff6bdca9b73cde0a45cb4f8cba4850ebcd96e59d6d51d4f2",
+      "reference_sha256": "19f1024912a84007c16b311be263e5d944aee2fdbd77a0b758829c26887dca72",
+      "truth": null,
+      "family": "controlled",
+      "split": "dev",
+      "kind": "negative",
+      "variant": "duplicate"
+    },
+    {
+      "id": "partial-771",
+      "query": "partial-771.png",
+      "reference": "partial-ref-771.png",
+      "query_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "query_sha256": "80b7458ab791d63282c26e4ced4457caf954fea96469af5d0eb21d46887a653c",
+      "reference_sha256": "879fc14b573b8f9e981ff79ea1cc974bb886610f34d8f2834fdd614580bd086d",
+      "truth": null,
+      "family": "controlled",
+      "split": "dev",
+      "kind": "negative",
+      "variant": "partial-shared"
+    },
+    {
+      "id": "flat-771",
+      "query": "flat-771.png",
+      "reference": "flat-ref-771.png",
+      "query_size": [
+        440,
+        320
+      ],
+      "reference_size": [
+        440,
+        320
+      ],
+      "query_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "reference_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "truth": null,
+      "family": "controlled",
+      "split": "dev",
+      "kind": "negative",
+      "variant": "flat"
+    },
+    {
+      "id": "duplicate-921",
+      "query": "duplicate-921.png",
+      "reference": "duplicate-ref-921.png",
+      "query_size": [
+        280,
+        220
+      ],
+      "reference_size": [
+        940,
+        720
+      ],
+      "query_sha256": "f4fcf5f33e27ec769b844424c720bd2918fdf2cc0a092f082326934b91c781e2",
+      "reference_sha256": "5e4213f1f6827efb766adc79a336c891662e98d94915a3f3d20d70dbe80e5a3c",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "duplicate"
+    },
+    {
+      "id": "partial-921",
+      "query": "partial-921.png",
+      "reference": "partial-ref-921.png",
+      "query_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "query_sha256": "5ec5f1f071186b163f0a47246ad35f83054871daaa5b157a2058481762d9b9f8",
+      "reference_sha256": "0ffd56602cc22b2303bd13b96a313a878b07322d0e7fe4a5ac5757a83214c306",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "partial-shared"
+    },
+    {
+      "id": "flat-921",
+      "query": "flat-921.png",
+      "reference": "flat-ref-921.png",
+      "query_size": [
+        440,
+        320
+      ],
+      "reference_size": [
+        440,
+        320
+      ],
+      "query_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "reference_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "flat"
+    },
+    {
+      "id": "duplicate-2102",
+      "query": "duplicate-2102.png",
+      "reference": "duplicate-ref-2102.png",
+      "query_size": [
+        280,
+        220
+      ],
+      "reference_size": [
+        940,
+        720
+      ],
+      "query_sha256": "a9e23ae81865e784f322cf5d3c47a5c5344b614d48bef563ead80a5234be61fb",
+      "reference_sha256": "e1adb9e89b8035759000b72d04b9440968f0c7e0235b3bb7ee4523dc27c96c95",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "duplicate"
+    },
+    {
+      "id": "partial-2102",
+      "query": "partial-2102.png",
+      "reference": "partial-ref-2102.png",
+      "query_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "query_sha256": "4d8caaa01a21b11e5dd76e1df42ca29d4637e66c5cb185f89f70b6dc9df9aa0b",
+      "reference_sha256": "2c2b664cbf5910c299af3591726b05398743e9506c4b846f54c947b2d6302310",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "partial-shared"
+    },
+    {
+      "id": "flat-2102",
+      "query": "flat-2102.png",
+      "reference": "flat-ref-2102.png",
+      "query_size": [
+        440,
+        320
+      ],
+      "reference_size": [
+        440,
+        320
+      ],
+      "query_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "reference_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "flat"
+    }
+  ],
+  "versions": {
+    "opencv": "4.14.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0"
+  }
+}
