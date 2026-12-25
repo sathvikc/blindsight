@@ -1,0 +1,1356 @@
+[
+  {
+    "name": "nautilus-blue",
+    "family": "nautilus",
+    "category": "ui",
+    "query": "nautilus-blue-query.png",
+    "reference": "nautilus-blue-ref.png",
+    "query_source": {
+      "file": "nautilus.png",
+      "source": "Nautilus-screenshot.png",
+      "license": "GPL screenshot; Rugby471",
+      "sha256": "8f148cf99f1b7adaf4fd20c73d15ccba0b3d0a98789fb0e502f350c5d0060123",
+      "box": [
+        374,
+        164,
+        419,
+        212
+      ]
+    },
+    "ref_source": {
+      "file": "nautilus.png",
+      "source": "Nautilus-screenshot.png",
+      "license": "GPL screenshot; Rugby471",
+      "sha256": "8f148cf99f1b7adaf4fd20c73d15ccba0b3d0a98789fb0e502f350c5d0060123",
+      "box": null
+    },
+    "query_sha": "8af48c6043564515742bc5fc8421a3cc0c55de51570325c815fce532f9513b90",
+    "ref_sha": "577019143c77daccad555f92d103e8bcf3784fbd57d73d4b0ee333c27cdb3863",
+    "query_size": [
+      45,
+      48
+    ],
+    "reference_size": [
+      801,
+      611
+    ],
+    "truth": [
+      [
+        374,
+        164,
+        419,
+        212
+      ],
+      [
+        684,
+        164,
+        729,
+        212
+      ],
+      [
+        529,
+        253,
+        574,
+        301
+      ],
+      [
+        684,
+        253,
+        729,
+        301
+      ],
+      [
+        219,
+        330,
+        264,
+        378
+      ],
+      [
+        374,
+        330,
+        419,
+        378
+      ],
+      [
+        529,
+        330,
+        574,
+        378
+      ],
+      [
+        684,
+        330,
+        729,
+        378
+      ],
+      [
+        219,
+        407,
+        264,
+        455
+      ],
+      [
+        529,
+        407,
+        574,
+        455
+      ],
+      [
+        374,
+        484,
+        419,
+        532
+      ],
+      [
+        529,
+        484,
+        574,
+        532
+      ],
+      [
+        684,
+        484,
+        729,
+        532
+      ]
+    ],
+    "anchor": [
+      374,
+      164,
+      419,
+      212
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "dolphin-document",
+    "family": "dolphin",
+    "category": "ui",
+    "query": "dolphin-document-query.png",
+    "reference": "dolphin-document-ref.png",
+    "query_source": {
+      "file": "dolphin.png",
+      "source": "Dolphin File Manager v24.08.1.png",
+      "license": "GPL screenshot; KDE contributors, Paowee",
+      "sha256": "dc02a659d4bb769c7c2a39cddb2798c455ef24f6f51434bff7f4b3a46cd1d456",
+      "box": [
+        519,
+        147,
+        641,
+        255
+      ]
+    },
+    "ref_source": {
+      "file": "dolphin.png",
+      "source": "Dolphin File Manager v24.08.1.png",
+      "license": "GPL screenshot; KDE contributors, Paowee",
+      "sha256": "dc02a659d4bb769c7c2a39cddb2798c455ef24f6f51434bff7f4b3a46cd1d456",
+      "box": null
+    },
+    "query_sha": "a27373a4a29db46097a73197d07a5ddcfda403b3f26832df18419c156258c5b9",
+    "ref_sha": "08ab1209024db5d15e7b3b4f96338775fb1ddd3c115e2675f81706e067ac14a2",
+    "query_size": [
+      122,
+      108
+    ],
+    "reference_size": [
+      1067,
+      751
+    ],
+    "truth": [
+      [
+        519,
+        147,
+        641,
+        255
+      ]
+    ],
+    "anchor": [
+      519,
+      147,
+      641,
+      255
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "dolphin-tab",
+    "family": "dolphin",
+    "category": "ui",
+    "query": "dolphin-tab-query.png",
+    "reference": "dolphin-tab-ref.png",
+    "query_source": {
+      "file": "dolphin.png",
+      "source": "Dolphin File Manager v24.08.1.png",
+      "license": "GPL screenshot; KDE contributors, Paowee",
+      "sha256": "dc02a659d4bb769c7c2a39cddb2798c455ef24f6f51434bff7f4b3a46cd1d456",
+      "box": [
+        519,
+        147,
+        641,
+        184
+      ]
+    },
+    "ref_source": {
+      "file": "dolphin.png",
+      "source": "Dolphin File Manager v24.08.1.png",
+      "license": "GPL screenshot; KDE contributors, Paowee",
+      "sha256": "dc02a659d4bb769c7c2a39cddb2798c455ef24f6f51434bff7f4b3a46cd1d456",
+      "box": null
+    },
+    "query_sha": "a5f4624ee821425a57564f2d08b215ea1a7f224d9fdc4f7a25f87c38ece8d8c9",
+    "ref_sha": "08ab1209024db5d15e7b3b4f96338775fb1ddd3c115e2675f81706e067ac14a2",
+    "query_size": [
+      122,
+      37
+    ],
+    "reference_size": [
+      1067,
+      751
+    ],
+    "truth": [
+      [
+        519,
+        147,
+        641,
+        184
+      ],
+      [
+        685,
+        147,
+        807,
+        184
+      ],
+      [
+        851,
+        147,
+        973,
+        184
+      ],
+      [
+        353,
+        307,
+        475,
+        344
+      ],
+      [
+        519,
+        307,
+        641,
+        344
+      ],
+      [
+        685,
+        307,
+        807,
+        344
+      ],
+      [
+        851,
+        307,
+        973,
+        344
+      ]
+    ],
+    "anchor": [
+      519,
+      147,
+      641,
+      184
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "synaptic-filled",
+    "family": "synaptic",
+    "category": "ui",
+    "query": "synaptic-filled-query.png",
+    "reference": "synaptic-filled-ref.png",
+    "query_source": {
+      "file": "synaptic.png",
+      "source": "Synaptic screenshot.png",
+      "license": "GPL screenshot; Synaptic",
+      "sha256": "cc3da09ef822dd849d1e99545b12daed356caec2465f94c39a5bb3a8ec33869d",
+      "box": [
+        210,
+        149,
+        224,
+        163
+      ]
+    },
+    "ref_source": {
+      "file": "synaptic.png",
+      "source": "Synaptic screenshot.png",
+      "license": "GPL screenshot; Synaptic",
+      "sha256": "cc3da09ef822dd849d1e99545b12daed356caec2465f94c39a5bb3a8ec33869d",
+      "box": null
+    },
+    "query_sha": "2bf66b4dfc220085fcfc6a58d17b0e971e62ef6e9f2ba7e6e94fdbbfcd87adf3",
+    "ref_sha": "1010edb77f238fd088615fdeb421598269284298bbabb7a46bd3f5f2fb85f0b1",
+    "query_size": [
+      14,
+      14
+    ],
+    "reference_size": [
+      929,
+      506
+    ],
+    "truth": [
+      [
+        210,
+        149,
+        224,
+        163
+      ],
+      [
+        210,
+        170,
+        224,
+        184
+      ],
+      [
+        210,
+        191,
+        224,
+        205
+      ],
+      [
+        210,
+        212,
+        224,
+        226
+      ],
+      [
+        210,
+        233,
+        224,
+        247
+      ],
+      [
+        210,
+        254,
+        224,
+        268
+      ],
+      [
+        210,
+        275,
+        224,
+        289
+      ]
+    ],
+    "anchor": [
+      210,
+      149,
+      224,
+      163
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "synaptic-empty",
+    "family": "synaptic",
+    "category": "ui",
+    "query": "synaptic-empty-query.png",
+    "reference": "synaptic-empty-ref.png",
+    "query_source": {
+      "file": "synaptic.png",
+      "source": "Synaptic screenshot.png",
+      "license": "GPL screenshot; Synaptic",
+      "sha256": "cc3da09ef822dd849d1e99545b12daed356caec2465f94c39a5bb3a8ec33869d",
+      "box": [
+        210,
+        296,
+        224,
+        310
+      ]
+    },
+    "ref_source": {
+      "file": "synaptic.png",
+      "source": "Synaptic screenshot.png",
+      "license": "GPL screenshot; Synaptic",
+      "sha256": "cc3da09ef822dd849d1e99545b12daed356caec2465f94c39a5bb3a8ec33869d",
+      "box": null
+    },
+    "query_sha": "2f8d24618d32bd8de4acf9af1f8be2e105d6c55ac28197a99ee8f97d8ce65eb3",
+    "ref_sha": "1010edb77f238fd088615fdeb421598269284298bbabb7a46bd3f5f2fb85f0b1",
+    "query_size": [
+      14,
+      14
+    ],
+    "reference_size": [
+      929,
+      506
+    ],
+    "truth": [
+      [
+        210,
+        296,
+        224,
+        310
+      ],
+      [
+        210,
+        317,
+        224,
+        331
+      ]
+    ],
+    "anchor": [
+      210,
+      296,
+      224,
+      310
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "chess-black-pawn-green",
+    "family": "chess",
+    "category": "game",
+    "query": "chess-black-pawn-green-query.png",
+    "reference": "chess-black-pawn-green-ref.png",
+    "query_source": {
+      "file": "chess.png",
+      "source": "XBoard GNUChess.png",
+      "license": "GPL screenshot; XBoard/GNU Chess teams, Aceballos",
+      "sha256": "0cf4231d34c7e08e88211eabeec569ef7429db0fe68a2a57547aeecdb7d4907f",
+      "box": [
+        19,
+        220,
+        78,
+        296
+      ]
+    },
+    "ref_source": {
+      "file": "chess.png",
+      "source": "XBoard GNUChess.png",
+      "license": "GPL screenshot; XBoard/GNU Chess teams, Aceballos",
+      "sha256": "0cf4231d34c7e08e88211eabeec569ef7429db0fe68a2a57547aeecdb7d4907f",
+      "box": null
+    },
+    "query_sha": "ef2b398442e9a5766d1f80b0b340fea55a802878f858fcba3573e8af4817f42d",
+    "ref_sha": "6d21d1fe6f45c33f72578544367b41bdb75bf61e14a6c92c1c29ea548edd5236",
+    "query_size": [
+      59,
+      76
+    ],
+    "reference_size": [
+      713,
+      833
+    ],
+    "truth": [
+      [
+        19,
+        220,
+        78,
+        296
+      ],
+      [
+        547,
+        220,
+        606,
+        296
+      ],
+      [
+        195,
+        396,
+        254,
+        472
+      ]
+    ],
+    "anchor": [
+      19,
+      220,
+      78,
+      296
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "chess-white-pawn-green",
+    "family": "chess",
+    "category": "game",
+    "query": "chess-white-pawn-green-query.png",
+    "reference": "chess-white-pawn-green-ref.png",
+    "query_source": {
+      "file": "chess.png",
+      "source": "XBoard GNUChess.png",
+      "license": "GPL screenshot; XBoard/GNU Chess teams, Aceballos",
+      "sha256": "0cf4231d34c7e08e88211eabeec569ef7429db0fe68a2a57547aeecdb7d4907f",
+      "box": [
+        283,
+        484,
+        342,
+        560
+      ]
+    },
+    "ref_source": {
+      "file": "chess.png",
+      "source": "XBoard GNUChess.png",
+      "license": "GPL screenshot; XBoard/GNU Chess teams, Aceballos",
+      "sha256": "0cf4231d34c7e08e88211eabeec569ef7429db0fe68a2a57547aeecdb7d4907f",
+      "box": null
+    },
+    "query_sha": "3f82bf045234fd3bc121fb71067537fd8f4b88e1bfa170c048b0f05e845e6902",
+    "ref_sha": "6d21d1fe6f45c33f72578544367b41bdb75bf61e14a6c92c1c29ea548edd5236",
+    "query_size": [
+      59,
+      76
+    ],
+    "reference_size": [
+      713,
+      833
+    ],
+    "truth": [
+      [
+        283,
+        484,
+        342,
+        560
+      ],
+      [
+        459,
+        484,
+        518,
+        560
+      ],
+      [
+        195,
+        572,
+        254,
+        648
+      ],
+      [
+        107,
+        660,
+        166,
+        736
+      ],
+      [
+        635,
+        660,
+        694,
+        736
+      ],
+      [
+        371,
+        396,
+        430,
+        472
+      ]
+    ],
+    "anchor": [
+      283,
+      484,
+      342,
+      560
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "chess-different-background",
+    "family": "chess",
+    "category": "game",
+    "query": "chess-different-background-query.png",
+    "reference": "chess-different-background-ref.png",
+    "query_source": {
+      "file": "chess.png",
+      "source": "XBoard GNUChess.png",
+      "license": "GPL screenshot; XBoard/GNU Chess teams, Aceballos",
+      "sha256": "0cf4231d34c7e08e88211eabeec569ef7429db0fe68a2a57547aeecdb7d4907f",
+      "box": [
+        19,
+        220,
+        78,
+        296
+      ]
+    },
+    "ref_source": {
+      "file": "chess.png",
+      "source": "XBoard GNUChess.png",
+      "license": "GPL screenshot; XBoard/GNU Chess teams, Aceballos",
+      "sha256": "0cf4231d34c7e08e88211eabeec569ef7429db0fe68a2a57547aeecdb7d4907f",
+      "box": [
+        93,
+        213,
+        180,
+        300
+      ]
+    },
+    "query_sha": "ef2b398442e9a5766d1f80b0b340fea55a802878f858fcba3573e8af4817f42d",
+    "ref_sha": "aec85cb1c013d3155405df3b00a43008c461c48598158b19d2d3d76985adb65a",
+    "query_size": [
+      59,
+      76
+    ],
+    "reference_size": [
+      87,
+      87
+    ],
+    "truth": [],
+    "anchor": null,
+    "expect": "no_match"
+  },
+  {
+    "name": "network-keyboard",
+    "family": "network",
+    "category": "diagram",
+    "query": "network-keyboard-query.png",
+    "reference": "network-keyboard-ref.png",
+    "query_source": {
+      "file": "network.png",
+      "source": "BasicDesignNetwork.png",
+      "license": "GPL; GNOME High Contrast icon set, EngFajardo",
+      "sha256": "94a67d4936fbbe0699258167ad1cb9567a0bed3224f47ef043907654bba31dc9",
+      "box": [
+        21,
+        318,
+        67,
+        341
+      ]
+    },
+    "ref_source": {
+      "file": "network.png",
+      "source": "BasicDesignNetwork.png",
+      "license": "GPL; GNOME High Contrast icon set, EngFajardo",
+      "sha256": "94a67d4936fbbe0699258167ad1cb9567a0bed3224f47ef043907654bba31dc9",
+      "box": null
+    },
+    "query_sha": "c553d5a9c4c2b4a6c27b7b1870794d8c9146788c0603ef1231c7e1692806c6e9",
+    "ref_sha": "1cf7441239b648d6e041487699bbe1046708ac3e9091491a4869f54899357e5b",
+    "query_size": [
+      46,
+      23
+    ],
+    "reference_size": [
+      594,
+      383
+    ],
+    "truth": [
+      [
+        21,
+        318,
+        67,
+        341
+      ],
+      [
+        125,
+        318,
+        171,
+        341
+      ],
+      [
+        223,
+        318,
+        269,
+        341
+      ],
+      [
+        320,
+        318,
+        366,
+        341
+      ],
+      [
+        410,
+        318,
+        456,
+        341
+      ],
+      [
+        514,
+        318,
+        560,
+        341
+      ]
+    ],
+    "anchor": [
+      21,
+      318,
+      67,
+      341
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "network-document-monitor",
+    "family": "network",
+    "category": "diagram",
+    "query": "network-document-monitor-query.png",
+    "reference": "network-document-monitor-ref.png",
+    "query_source": {
+      "file": "network.png",
+      "source": "BasicDesignNetwork.png",
+      "license": "GPL; GNOME High Contrast icon set, EngFajardo",
+      "sha256": "94a67d4936fbbe0699258167ad1cb9567a0bed3224f47ef043907654bba31dc9",
+      "box": [
+        7,
+        275,
+        53,
+        319
+      ]
+    },
+    "ref_source": {
+      "file": "network.png",
+      "source": "BasicDesignNetwork.png",
+      "license": "GPL; GNOME High Contrast icon set, EngFajardo",
+      "sha256": "94a67d4936fbbe0699258167ad1cb9567a0bed3224f47ef043907654bba31dc9",
+      "box": null
+    },
+    "query_sha": "73c328a4c7609c465c88ad5a0b24921dddef751141d6f87f2311cb5bded31e7d",
+    "ref_sha": "1cf7441239b648d6e041487699bbe1046708ac3e9091491a4869f54899357e5b",
+    "query_size": [
+      46,
+      44
+    ],
+    "reference_size": [
+      594,
+      383
+    ],
+    "truth": [
+      [
+        7,
+        275,
+        53,
+        319
+      ],
+      [
+        396,
+        275,
+        442,
+        319
+      ]
+    ],
+    "anchor": [
+      7,
+      275,
+      53,
+      319
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "network-gear-monitor",
+    "family": "network",
+    "category": "diagram",
+    "query": "network-gear-monitor-query.png",
+    "reference": "network-gear-monitor-ref.png",
+    "query_source": {
+      "file": "network.png",
+      "source": "BasicDesignNetwork.png",
+      "license": "GPL; GNOME High Contrast icon set, EngFajardo",
+      "sha256": "94a67d4936fbbe0699258167ad1cb9567a0bed3224f47ef043907654bba31dc9",
+      "box": [
+        111,
+        275,
+        157,
+        319
+      ]
+    },
+    "ref_source": {
+      "file": "network.png",
+      "source": "BasicDesignNetwork.png",
+      "license": "GPL; GNOME High Contrast icon set, EngFajardo",
+      "sha256": "94a67d4936fbbe0699258167ad1cb9567a0bed3224f47ef043907654bba31dc9",
+      "box": null
+    },
+    "query_sha": "32ec93713a9a066bfc0c79e3d9aa0832350f81486fc8de8127a6823217dec336",
+    "ref_sha": "1cf7441239b648d6e041487699bbe1046708ac3e9091491a4869f54899357e5b",
+    "query_size": [
+      46,
+      44
+    ],
+    "reference_size": [
+      594,
+      383
+    ],
+    "truth": [
+      [
+        111,
+        275,
+        157,
+        319
+      ],
+      [
+        500,
+        275,
+        546,
+        319
+      ]
+    ],
+    "anchor": [
+      111,
+      275,
+      157,
+      319
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "tree-tower",
+    "family": "tree",
+    "category": "diagram",
+    "query": "tree-tower-query.png",
+    "reference": "tree-tower-ref.png",
+    "query_source": {
+      "file": "tree.png",
+      "source": "Topolog\u00eda-red-\u00e1rbol.png",
+      "license": "CC BY-SA 3.0; Rafax",
+      "sha256": "beb344bedb03d0fb1ace4171496c4d7229e13bdb180af2dd7f56d918a482bcb4",
+      "box": [
+        8,
+        116,
+        74,
+        253
+      ]
+    },
+    "ref_source": {
+      "file": "tree.png",
+      "source": "Topolog\u00eda-red-\u00e1rbol.png",
+      "license": "CC BY-SA 3.0; Rafax",
+      "sha256": "beb344bedb03d0fb1ace4171496c4d7229e13bdb180af2dd7f56d918a482bcb4",
+      "box": null
+    },
+    "query_sha": "f0fdc1893c4890cf742668e0571aee48872f2ae95949e09f1d09ea892f431dd2",
+    "ref_sha": "f8a502a292ee0c09de883a485bfda85972ab887855b8802384a74a00b384abc1",
+    "query_size": [
+      66,
+      137
+    ],
+    "reference_size": [
+      629,
+      713
+    ],
+    "truth": [
+      [
+        8,
+        116,
+        74,
+        253
+      ]
+    ],
+    "anchor": [
+      8,
+      116,
+      74,
+      253
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "net-phone",
+    "family": "net",
+    "category": "diagram",
+    "query": "net-phone-query.png",
+    "reference": "net-phone-ref.png",
+    "query_source": {
+      "file": "net.jpg",
+      "source": "NetDiagram.jpg",
+      "license": "CC BY-SA 3.0; D2techinfo",
+      "sha256": "6a1128a8eebd25c3bdcc68aa5b078dbc8c34e7429e4dbec5cecbcc2b74ae6f65",
+      "box": [
+        539,
+        345,
+        569,
+        371
+      ]
+    },
+    "ref_source": {
+      "file": "net.jpg",
+      "source": "NetDiagram.jpg",
+      "license": "CC BY-SA 3.0; D2techinfo",
+      "sha256": "6a1128a8eebd25c3bdcc68aa5b078dbc8c34e7429e4dbec5cecbcc2b74ae6f65",
+      "box": null
+    },
+    "query_sha": "0567afb9137f140dd4a4cdfdfb2c1d3c8778bcf868497f6db2bcfcd6dd3887f2",
+    "ref_sha": "eb9ac2f05189668810385a8dd8fea4fee7eb70ceec1cd95f643893cb8a0e28b2",
+    "query_size": [
+      30,
+      26
+    ],
+    "reference_size": [
+      590,
+      443
+    ],
+    "truth": [
+      [
+        539,
+        345,
+        569,
+        371
+      ],
+      [
+        436,
+        399,
+        466,
+        425
+      ]
+    ],
+    "anchor": [
+      539,
+      345,
+      569,
+      371
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "census1990-square",
+    "family": "census",
+    "category": "document",
+    "query": "census1990-square-query.png",
+    "reference": "census1990-square-ref.png",
+    "query_source": {
+      "file": "census.png",
+      "source": "1990 Questionnaire Sample.png",
+      "license": "US federal government public domain",
+      "sha256": "8ce9c0d000d69532ad50fc7955ff052ebebc95e26fcd202126f0b956e62d3a24",
+      "box": [
+        305,
+        212,
+        320,
+        228
+      ]
+    },
+    "ref_source": {
+      "file": "census.png",
+      "source": "1990 Questionnaire Sample.png",
+      "license": "US federal government public domain",
+      "sha256": "8ce9c0d000d69532ad50fc7955ff052ebebc95e26fcd202126f0b956e62d3a24",
+      "box": null
+    },
+    "query_sha": "e1dee2be84e09d710f26e3cc068d83f29750f81a142126e9786a8cec6fb4225b",
+    "ref_sha": "1b91b72d1bc1af265ab25c0416344c92dd5da233516a71989a05dfcc0420c4df",
+    "query_size": [
+      15,
+      16
+    ],
+    "reference_size": [
+      612,
+      792
+    ],
+    "truth": [
+      [
+        305,
+        212,
+        320,
+        228
+      ],
+      [
+        462,
+        212,
+        477,
+        228
+      ],
+      [
+        300,
+        340,
+        315,
+        356
+      ],
+      [
+        457,
+        340,
+        472,
+        356
+      ],
+      [
+        323,
+        486,
+        338,
+        502
+      ],
+      [
+        475,
+        486,
+        490,
+        502
+      ],
+      [
+        327,
+        609,
+        342,
+        625
+      ]
+    ],
+    "anchor": [
+      305,
+      212,
+      320,
+      228
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "census2020-checkbox",
+    "family": "census2020",
+    "category": "document",
+    "query": "census2020-checkbox-query.png",
+    "reference": "census2020-checkbox-ref.png",
+    "query_source": {
+      "file": "census2020.png",
+      "source": "https://www2.census.gov/programs-surveys/decennial/2020/technical-documentation/questionnaires-and-instructions/questionnaires/2020-informational-questionnaire-english_DI-Q1.pdf",
+      "license": "US federal government public domain; page 1 rendered at 144 DPI",
+      "sha256": "d898fe56e0b3ac54095d6a41cff4be62187f186b6042653838c69c6785ca45dd",
+      "box": [
+        861,
+        1368,
+        887,
+        1394
+      ]
+    },
+    "ref_source": {
+      "file": "census2020.png",
+      "source": "https://www2.census.gov/programs-surveys/decennial/2020/technical-documentation/questionnaires-and-instructions/questionnaires/2020-informational-questionnaire-english_DI-Q1.pdf",
+      "license": "US federal government public domain; page 1 rendered at 144 DPI",
+      "sha256": "d898fe56e0b3ac54095d6a41cff4be62187f186b6042653838c69c6785ca45dd",
+      "box": null
+    },
+    "query_sha": "9691647170db08428aeb061d3da243d34006cc1002e4bb6303d2f6db4944e7a7",
+    "ref_sha": "8cf6ef0f0c8ba5b3140b8452cdfc2c8069e9524d5e7fe6ed17bbea6974bdc975",
+    "query_size": [
+      26,
+      26
+    ],
+    "reference_size": [
+      1584,
+      2448
+    ],
+    "truth": [
+      [
+        861,
+        1368,
+        887,
+        1394
+      ],
+      [
+        861,
+        1411,
+        887,
+        1437
+      ],
+      [
+        861,
+        1448,
+        887,
+        1474
+      ],
+      [
+        861,
+        1484,
+        887,
+        1510
+      ],
+      [
+        861,
+        1519,
+        887,
+        1545
+      ],
+      [
+        861,
+        1590,
+        887,
+        1616
+      ],
+      [
+        861,
+        1641,
+        887,
+        1667
+      ],
+      [
+        861,
+        1685,
+        887,
+        1711
+      ],
+      [
+        861,
+        1722,
+        887,
+        1748
+      ]
+    ],
+    "anchor": [
+      861,
+      1368,
+      887,
+      1394
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "different-ui",
+    "family": "cross-ui",
+    "category": "ui",
+    "query": "different-ui-query.png",
+    "reference": "different-ui-ref.png",
+    "query_source": {
+      "file": "nautilus.png",
+      "source": "Nautilus-screenshot.png",
+      "license": "GPL screenshot; Rugby471",
+      "sha256": "8f148cf99f1b7adaf4fd20c73d15ccba0b3d0a98789fb0e502f350c5d0060123",
+      "box": [
+        374,
+        164,
+        419,
+        212
+      ]
+    },
+    "ref_source": {
+      "file": "dolphin.png",
+      "source": "Dolphin File Manager v24.08.1.png",
+      "license": "GPL screenshot; KDE contributors, Paowee",
+      "sha256": "dc02a659d4bb769c7c2a39cddb2798c455ef24f6f51434bff7f4b3a46cd1d456",
+      "box": null
+    },
+    "query_sha": "8af48c6043564515742bc5fc8421a3cc0c55de51570325c815fce532f9513b90",
+    "ref_sha": "08ab1209024db5d15e7b3b4f96338775fb1ddd3c115e2675f81706e067ac14a2",
+    "query_size": [
+      45,
+      48
+    ],
+    "reference_size": [
+      1067,
+      751
+    ],
+    "truth": [],
+    "anchor": null,
+    "expect": "no_match"
+  },
+  {
+    "name": "diagram-no-match",
+    "family": "cross-diagram",
+    "category": "diagram",
+    "query": "diagram-no-match-query.png",
+    "reference": "diagram-no-match-ref.png",
+    "query_source": {
+      "file": "network.png",
+      "source": "BasicDesignNetwork.png",
+      "license": "GPL; GNOME High Contrast icon set, EngFajardo",
+      "sha256": "94a67d4936fbbe0699258167ad1cb9567a0bed3224f47ef043907654bba31dc9",
+      "box": [
+        21,
+        318,
+        67,
+        341
+      ]
+    },
+    "ref_source": {
+      "file": "tree.png",
+      "source": "Topolog\u00eda-red-\u00e1rbol.png",
+      "license": "CC BY-SA 3.0; Rafax",
+      "sha256": "beb344bedb03d0fb1ace4171496c4d7229e13bdb180af2dd7f56d918a482bcb4",
+      "box": null
+    },
+    "query_sha": "c553d5a9c4c2b4a6c27b7b1870794d8c9146788c0603ef1231c7e1692806c6e9",
+    "ref_sha": "f8a502a292ee0c09de883a485bfda85972ab887855b8802384a74a00b384abc1",
+    "query_size": [
+      46,
+      23
+    ],
+    "reference_size": [
+      629,
+      713
+    ],
+    "truth": [],
+    "anchor": null,
+    "expect": "no_match"
+  },
+  {
+    "name": "varied-distractors",
+    "family": "varied-distractors",
+    "category": "synthetic",
+    "query": "varied-distractors-query.png",
+    "reference": "varied-distractors-ref.png",
+    "query_source": null,
+    "ref_source": null,
+    "query_sha": "0c947ec5a7d9e3aa0f8d52faf807800622dff3ac26314b34295531b573c63bc5",
+    "ref_sha": "fbce0e60703b706848175ed76b2c29a85662b86c42e08fc6c75bb92b14329848",
+    "query_size": [
+      42,
+      34
+    ],
+    "reference_size": [
+      350,
+      210
+    ],
+    "truth": [
+      [
+        12,
+        17,
+        54,
+        51
+      ],
+      [
+        110,
+        14,
+        152,
+        48
+      ],
+      [
+        205,
+        20,
+        247,
+        54
+      ],
+      [
+        56,
+        116,
+        98,
+        150
+      ],
+      [
+        250,
+        135,
+        292,
+        169
+      ]
+    ],
+    "anchor": null,
+    "expect": "matches"
+  },
+  {
+    "name": "jpeg-96",
+    "family": "jpeg-96",
+    "category": "synthetic",
+    "query": "jpeg-96-query.png",
+    "reference": "jpeg-96-ref.png",
+    "query_source": null,
+    "ref_source": null,
+    "query_sha": "0c947ec5a7d9e3aa0f8d52faf807800622dff3ac26314b34295531b573c63bc5",
+    "ref_sha": "15f2ec4da85de6bcfec4a076d124e41e979b372c5934341fd058d4a954578819",
+    "query_size": [
+      42,
+      34
+    ],
+    "reference_size": [
+      350,
+      210
+    ],
+    "truth": [
+      [
+        12,
+        17,
+        54,
+        51
+      ],
+      [
+        110,
+        14,
+        152,
+        48
+      ],
+      [
+        205,
+        20,
+        247,
+        54
+      ],
+      [
+        56,
+        116,
+        98,
+        150
+      ],
+      [
+        250,
+        135,
+        292,
+        169
+      ]
+    ],
+    "anchor": null,
+    "expect": "matches"
+  },
+  {
+    "name": "transform-no-match",
+    "family": "transform-no-match",
+    "category": "synthetic",
+    "query": "transform-no-match-query.png",
+    "reference": "transform-no-match-ref.png",
+    "query_source": null,
+    "ref_source": null,
+    "query_sha": "0c947ec5a7d9e3aa0f8d52faf807800622dff3ac26314b34295531b573c63bc5",
+    "ref_sha": "c1770f760c78819683694b8d38ff231bec327406a3a74d24b87a5478bdb931eb",
+    "query_size": [
+      42,
+      34
+    ],
+    "reference_size": [
+      200,
+      120
+    ],
+    "truth": [],
+    "anchor": null,
+    "expect": "no_match"
+  },
+  {
+    "name": "flat-no-information",
+    "family": "flat-no-information",
+    "category": "synthetic",
+    "query": "flat-no-information-query.png",
+    "reference": "flat-no-information-ref.png",
+    "query_source": null,
+    "ref_source": null,
+    "query_sha": "9e2a929ec7ac29f460222868882621cd248997e72304a853f78088b821b98c55",
+    "ref_sha": "22d5c5d85911a64d20f27d86bba025ce84a01abe79b04dbded0cd64c0f1e3b3a",
+    "query_size": [
+      20,
+      20
+    ],
+    "reference_size": [
+      150,
+      100
+    ],
+    "truth": [],
+    "anchor": null,
+    "expect": "abstain"
+  },
+  {
+    "name": "overlap-repeat",
+    "family": "overlap-repeat",
+    "category": "synthetic",
+    "query": "overlap-repeat-query.png",
+    "reference": "overlap-repeat-ref.png",
+    "query_source": null,
+    "ref_source": null,
+    "query_sha": "9e838d654239c9f9324d451e46a7ad37ab5953f4e6de001f206fe22b31cd1343",
+    "ref_sha": "f82f35f4cff647be3ec91970c1c177e35864c6bc9ec9cfd0492e8d500719fbfd",
+    "query_size": [
+      24,
+      20
+    ],
+    "reference_size": [
+      72,
+      20
+    ],
+    "truth": [],
+    "anchor": null,
+    "expect": "abstain"
+  },
+  {
+    "name": "too-many",
+    "family": "too-many",
+    "category": "synthetic",
+    "query": "too-many-query.png",
+    "reference": "too-many-ref.png",
+    "query_source": null,
+    "ref_source": null,
+    "query_sha": "0c947ec5a7d9e3aa0f8d52faf807800622dff3ac26314b34295531b573c63bc5",
+    "ref_sha": "8f472d457d5ca9c2b4e7cc62f400c6b24ab1ea3f48f2da432285c788d7032a9c",
+    "query_size": [
+      42,
+      34
+    ],
+    "reference_size": [
+      1000,
+      700
+    ],
+    "truth": [],
+    "anchor": null,
+    "expect": "abstain"
+  }
+]
