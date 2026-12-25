@@ -1,0 +1,3 @@
+# Development-only selection
+
+Both 800- and 900-side SIFT recovered 14/15 positives and abstained on all six dev negatives, identical correctness to strict 1200 and simple 600; one positive missed by all. Three fresh 1200-square stress repeats yielded median peak RSS 502,708 KiB (1200), 269,536 (800), 310,924 (900). Both satisfy preregistered memory gate; choose **800** by the frozen lower-memory tiebreak. The 600 baseline remains a comparator. The 800-side option is the only candidate allowed on the untouched holdout. No reduction of feature cap, no detector/threshold/thread change, no adjustment after holdout.
