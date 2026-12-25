@@ -13,6 +13,7 @@ from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
+from .color_regions import measure_color_regions, render_color_regions
 from .modules import REGISTRY, codes
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
@@ -33,6 +34,12 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: find witnessed same-scale local patches in a reference")
     pair.add_argument("--overlap-with", metavar="SECOND",
                       help="opt-in: measure a vertical overlap between two viewport images")
+    pair.add_argument("--measure-color", metavar="#RRGGBB",
+                      help="opt-in: report native RGB pixel occupancy and connected regions")
+    parser.add_argument("--color-tolerance", type=int, default=None,
+                        help="inclusive per-channel difference (0–255; color query only)")
+    parser.add_argument("--color-min-pixels", type=int, default=None,
+                        help="minimum component list size (color query only)")
     parser.add_argument("-o", "--output",
                         help="write the descriptor to this file instead of stdout")
     parser.add_argument("-f", "--format", choices=("text", "json"), default="text",
@@ -63,6 +70,33 @@ def _build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
+
+    if args.measure_color is None and (args.color_tolerance is not None or args.color_min_pixels is not None):
+        print("error: color options require --measure-color", file=sys.stderr)
+        return 2
+    if args.measure_color is not None:
+        if (args.modules is not None or args.max_chars is not None
+                or args.codes_backend != "opencv" or args.enable_plugins
+                or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
+                or args.frame_index != 0 or args.coordinate_frame != "native"
+                or args.ocr_order != "spatial"):
+            print("error: --measure-color does not accept extraction options", file=sys.stderr)
+            return 2
+        try:
+            result = measure_color_regions(args.image, args.measure_color,
+                tolerance=0 if args.color_tolerance is None else args.color_tolerance,
+                min_pixels=1 if args.color_min_pixels is None else args.color_min_pixels)
+            rendered = json.dumps(result, indent=2) if args.format == "json" else render_color_regions(result)
+        except Exception as exc:
+            print(f"error: could not measure color pixels: {exc}", file=sys.stderr)
+            return 1
+        if args.output:
+            with open(args.output, "w", encoding="utf-8") as fh:
+                fh.write(rendered + "\n")
+            print(f"wrote {args.format} color evidence to {args.output}", file=sys.stderr)
+        else:
+            print(rendered)
+        return 0
 
     pair_options = (
         (args.locate_in, "--locate-in", "location", locate_image, render_location, "locate"),

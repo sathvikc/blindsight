@@ -34,6 +34,7 @@ from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
+from .color_regions import measure_color_regions, render_color_regions
 from .modules import codes, load_registry
 from .modules.ocr import ORDER_NOTICE
 
@@ -289,6 +290,29 @@ _TOOLS: list[dict[str, Any]] = [
                 "format": _FORMAT_PROP,
             },
             "required": ["first", "second"],
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "measure_color_regions",
+        "description": (
+            "Count decoded native RGB8 pixels matching a supplied color and "
+            "list their 8-connected regions. Local still PNG/JPEG/GIF/WebP. "
+            "White canvas for alpha; inclusive maximum channel tolerance. "
+            "Component cap withholds all boxes but keeps exact counts. "
+            "Not semantic object counts, geographic areas or chart values."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": "Existing local image path."},
+                "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
+                "tolerance": {"type": "integer", "minimum": 0, "maximum": 255, "default": 0},
+                "min_pixels": {"type": "integer", "minimum": 1, "maximum": 4000000, "default": 1},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["source", "color"],
+            "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
     },
@@ -664,6 +688,20 @@ def _tool_measure_viewport_overlap(args: dict[str, Any]) -> str:
     return _pair_tool(args, measure_viewport_overlap, render_viewport_overlap, ("first", "second"))
 
 
+def _tool_measure_color_regions(args: dict[str, Any]) -> str:
+    if set(args) - {"source", "color", "tolerance", "min_pixels", "format"}:
+        raise SourceError("measure_color_regions accepts only source, color, tolerance, min_pixels and format")
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    source = args["source"]
+    if not isinstance(source, str) or not os.path.isfile(source):
+        raise SourceError("source must be an existing local image file")
+    result = measure_color_regions(source, args["color"], tolerance=args.get("tolerance", 0),
+                                   min_pixels=args.get("min_pixels", 1))
+    return json.dumps(result, indent=2) if fmt=="json" else render_color_regions(result)
+
+
 _TOOL_HANDLERS = {
     "describe_image": _tool_describe_image,
     "read_text": _tool_read_text,
@@ -673,6 +711,7 @@ _TOOL_HANDLERS = {
     "compare_images": _tool_compare_images,
     "find_occurrences": _tool_find_occurrences,
     "measure_viewport_overlap": _tool_measure_viewport_overlap,
+    "measure_color_regions": _tool_measure_color_regions,
 }
 
 

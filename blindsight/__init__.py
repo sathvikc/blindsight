@@ -14,6 +14,7 @@ from .image_relation import locate_image
 from .image_changes import compare_images
 from .image_occurrences import find_occurrences
 from .viewport_overlap import measure_viewport_overlap
+from .color_regions import measure_color_regions
 
-__all__ = ["extract", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap", "ImageDescriptor", "ModuleResult"]
+__all__ = ["extract", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "ImageDescriptor", "ModuleResult"]
 __version__ = "0.23.2"
