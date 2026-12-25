@@ -18,7 +18,9 @@ TITLE = "EXIF"
 
 def run(ctx: ImageContext) -> dict[str, Any]:
     exif = ctx.pil.getexif()
-    if not exif and ctx.source_orientation is None:
+    view = ctx.source_orientation
+    absent_display_tag = view is not None and view.get("requested_frame") == "display" and view["code"] is None
+    if not exif and (view is None or absent_display_tag):
         return {"present": False}
 
     tags = {TAGS.get(k, k): v for k, v in exif.items()}
@@ -31,7 +33,6 @@ def run(ctx: ImageContext) -> dict[str, Any]:
     date = str(date).split(" ")[0].replace(":", "-") if date else None
 
     orientation = None
-    view = ctx.source_orientation
     if view is not None and view["valid"]:
         w, h = view["display_size"]
         orientation = "landscape" if w > h else "portrait" if h > w else "square"

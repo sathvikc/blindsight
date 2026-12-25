@@ -27,9 +27,9 @@ from typing import Any
 from . import __version__
 from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
-                      has_alpha_data, load_measured_source, visual_rgba)
+                      has_alpha_data, load_measured_source, visual_rgba, orient_visual)
 from .formatter import alpha_notice, orientation_notice, validate_budget
-from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
@@ -62,6 +62,9 @@ _SOURCE_DESC = (
 
 _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "default": 0,
                "description": "Decoder frame index; later GIF/WebP only. APNG index 0 may be a fallback image."}
+
+_COORDINATE_PROP = {"type": "string", "enum": ["native", "display"], "default": "native",
+                    "description": "Use decoder pixels (native), or apply EXIF for still JPEG/PNG/single-page TIFF. Use the same choice for overview and crop."}
 
 _BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
 _FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}
@@ -102,6 +105,7 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
+                "coordinate_frame": _COORDINATE_PROP,
                 "codes_backend": {
                     "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
                     "description": "Reader for codes. zxing requires blindsight[codes].",
@@ -139,6 +143,7 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
+                "coordinate_frame": _COORDINATE_PROP,
                 "include_positions": {
                     "type": "boolean",
                     "description": ("Also list each text line's relative "
@@ -165,6 +170,7 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
+                "coordinate_frame": _COORDINATE_PROP,
                 **_REGION_PROPS,
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "ocr_word_extents": {"type": "boolean", "default": False,
@@ -343,7 +349,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          codes_backend: str = "opencv",
                          crop: tuple[float, float, float, float] | None = None, *,
                          ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
-                         ocr_word_extents: bool = False, frame_index: int = 0):
+                         ocr_word_extents: bool = False, frame_index: int = 0,
+                         coordinate_frame: str = "native"):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
@@ -351,6 +358,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
     validate_frame_index(frame_index)
+    validate_coordinate_frame(coordinate_frame, frame_index)
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
     data, label = _source_bytes(source)
 
@@ -372,15 +380,29 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
             x0, y0, x1, y1 = crop
             check_frame_request(path, frame_index)
             with Image.open(path) as img:
-                gray_key, source_orientation, source_frame = load_measured_source(img, frame_index)
-                w, h = img.size
+                gray_key, source_orientation, source_frame = load_measured_source(img, frame_index, coordinate_frame=coordinate_frame)
+                display = coordinate_frame == "display"
+                if display:
+                    # Keep alpha/key samples until after transformation and crop.
+                    raster = visual_rgba(img, gray_key) if has_alpha_data(img) else img.convert("RGB")
+                    raster = orient_visual(raster, source_orientation)
+                    w, h = raster.size
+                    if [w, h] != source_orientation["analyzed_size"]:
+                        raise ValueError("display transform dimensions do not match source orientation")
+                else:
+                    w, h = img.size
                 box = (round(x0 * w), round(y0 * h),
                        round(x1 * w), round(y1 * h))
                 if box[2] - box[0] < 4 or box[3] - box[1] < 4:
                     raise SourceError(
                         f"region {crop} is smaller than 4x4 pixels of this "
                         f"{w}x{h} image — widen it")
-                if has_alpha_data(img):
+                if display:
+                    region = raster.crop(box)
+                    del raster
+                    if region.mode == "RGBA" and region.getchannel("A").getextrema() == (255, 255):
+                        region = region.convert("RGB")
+                elif has_alpha_data(img):
                     # Convert while the source transparency key is still present.
                     region = visual_rgba(img.crop(box), gray_key)
                     if region.getchannel("A").getextrema() == (255, 255):
@@ -392,8 +414,10 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                 applied = source_orientation is not None and source_orientation["exif_applied"]
                 region_info = {"original_width": w, "original_height": h,
                                "box_pixels": list(box),
-                               "coordinate_frame": "crop-local-display" if applied else "crop-local-encoded",
+                               "coordinate_frame": "crop-local-display" if applied or display else "crop-local-encoded",
                                "exif_applied": applied}
+                if display:
+                    region_info["requested_frame"] = "display"
             fd, crop_path = tempfile.mkstemp(prefix="blindsight-crop-",
                                              suffix=".png")
             os.close(fd)
@@ -410,7 +434,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
         descriptor = extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
                                       ocr_word_extents=ocr_word_extents,
-                                      frame_index=0 if region_info is not None else frame_index)
+                                      frame_index=0 if region_info is not None else frame_index,
+                                      coordinate_frame="native" if region_info is not None else coordinate_frame)
         descriptor.source = label
         descriptor.region = region_info
         if region_info is not None:
@@ -454,13 +479,15 @@ def _tool_describe_image(args: dict[str, Any]) -> str:
                                       codes_backend=args.get("codes_backend", "opencv"),
                                       ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT),
                                       ocr_word_extents=args.get("ocr_word_extents", False),
-                                      frame_index=args.get("frame_index", 0))
+                                      frame_index=args.get("frame_index", 0),
+                                      coordinate_frame=args.get("coordinate_frame", "native"))
     return _render_descriptor(descriptor, args)
 
 
 def _tool_read_text(args: dict[str, Any]) -> str:
     descriptor = _extract_from_source(args["source"],
-                                      modules=["ocr", "tables"], frame_index=args.get("frame_index", 0))
+                                      modules=["ocr", "tables"], frame_index=args.get("frame_index", 0),
+                                      coordinate_frame=args.get("coordinate_frame", "native"))
     ocr = descriptor.get("ocr")
     tables = descriptor.get("tables")
 
@@ -472,6 +499,8 @@ def _tool_read_text(args: dict[str, Any]) -> str:
         lines.insert(2, frame_notice(descriptor.source_frame))
         if descriptor.image_view is not None:
             lines.insert(3, alpha_notice(descriptor.image_view))
+    elif args.get("coordinate_frame") == "display" and descriptor.image_view is not None:
+        lines.insert(3, alpha_notice(descriptor.image_view))
 
     if ocr is None or not ocr.available:
         note = ocr.note if ocr is not None else "module missing"
@@ -526,7 +555,8 @@ def _tool_inspect_region(args: dict[str, Any]) -> str:
                                       crop=(x0, y0, x1, y1),
                                       ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT),
                                       ocr_word_extents=args.get("ocr_word_extents", False),
-                                      frame_index=args.get("frame_index", 0))
+                                      frame_index=args.get("frame_index", 0),
+                                      coordinate_frame=args.get("coordinate_frame", "native"))
     return _render_descriptor(descriptor, args)
 
 
@@ -587,6 +617,8 @@ def _tool_capabilities(_args: dict[str, Any]) -> str:
 
 
 def _pair_tool(args: dict[str, Any], operation, render, names=("query", "reference")) -> str:
+    if args.get("coordinate_frame", "native") != "native":
+        raise SourceError("pairwise operations do not accept display coordinates")
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")

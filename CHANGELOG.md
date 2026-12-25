@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.22.0] — Unreleased
+
+### Added
+
+- Opt in to EXIF display coordinates with `coordinate_frame="display"` (Python, CLI and MCP). Still JPEG, PNG and single-page TIFF only; valid transforms apply exactly once to visual pixels and region coordinates, source metadata is preserved, invalid or unsupported sources fail explicitly. Native extraction and pairwise coordinate contracts are unchanged. [Example and limitations](examples/display-coordinates/README.md).
+
 ## [0.21.0] — Unreleased
 
 ### Added

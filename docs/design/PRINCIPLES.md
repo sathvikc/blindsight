@@ -60,3 +60,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** the line-based experiment attached too few full paths. A center alone cannot show that a measured word crosses an edge. The new, largely source-disjoint freeze passed the predefined gate, but only two public paths were recovered.
 - **Alternatives:** nearest-node or whole-line assignment, inferred label reconstruction, or another OCR pass. All either discard measured boundary evidence, infer unobserved text, or change the cost and recognition contract.
 - **Trade-off:** no query for duplicate definite groups, truncated/unlocated OCR, split endpoint groups or unsupported paths. Scope-local queries never cross frames. Defaults, dependency set and recognition are unchanged. See [results](../../benchmark/word_diagram_labels/README.md).
+
+
+## Explicit EXIF display coordinates (0.22.0)
+
+- **Decision:** preserve native coordinates by default. Offer `coordinate_frame="display"` for supported still single-image users. Keep the source decoder image for metadata and plugin compatibility; transform only the shared visual view and source-relative crop.
+- **Reason:** the browser/photo-viewer position of an asymmetrically encoded JPEG or PNG differs from native coordinates. Users should be able to ask for that coordinate frame rather than manually rotate or map each returned box.
+- **Alternatives:** always rotate (breaks existing coordinates), transform only returned bounding boxes (different OCR and image segmentation inputs), or require callers to write a new image (loses source metadata and costs an extra tool step).
+- **Trade-off:** explicit frame choice and an extra full-raster copy; no new dependency. Reject invalid orientation, later/animated frames and unsupported formats. TIFF decoder transforms are not duplicated. Pairwise operations retain their existing contract. See [the frozen evidence](../../benchmark/display-coordinates/README.md).

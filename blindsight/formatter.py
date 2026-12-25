@@ -31,6 +31,15 @@ def alpha_notice(view: dict[str, Any]) -> str:
 
 def orientation_notice(view: dict[str, Any]) -> str:
     """One source-frame notice, including when EXIF/Stats are omitted."""
+    if view.get("requested_frame") == "display":
+        ew, eh = view["encoded_size"]
+        w, h = view["analyzed_size"]
+        reason = ("decoder reported no EXIF orientation" if view["code"] is None
+                  else f"EXIF {view['code']} ({view['transform']})")
+        applied = {"tiff-decoder": "applied by TIFF decoder",
+                   "blindsight": "applied by Blindsight",
+                   "none": "identity; no transform"}[view["applied_by"]]
+        return f"source orientation: {reason}; encoded {ew}x{eh}; analyzed {w}x{h}, display pixels ({applied})"
     ew, eh = view["encoded_size"]
     dw, dh = view["decoded_size"]
     if view["valid"]:
@@ -62,7 +71,9 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
     if descriptor.region is not None:
         region = descriptor.region
         lines += [
-            ("coordinates: crop-local fractions of display pixels (orientation applied by TIFF decoder)"
+            ("coordinates: crop-local fractions of display pixels"
+             if region.get("requested_frame") == "display" else
+             "coordinates: crop-local fractions of display pixels (orientation applied by TIFF decoder)"
              if region["exif_applied"] else "coordinates: crop-local fractions of encoded (not EXIF-rotated) pixels"),
             f"original_size: {region['original_width']}x{region['original_height']}",
             f"crop_pixels: {region['box_pixels']} (left,top,right,bottom; exclusive right/bottom)",

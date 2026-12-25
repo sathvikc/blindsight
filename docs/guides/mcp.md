@@ -44,7 +44,7 @@ claude mcp add blindsight -- /absolute/path/to/blindsight/.venv/bin/python -m bl
 
 Either way, to also load [third-party plugin modules](../reference/plugins.md) in the server, set `BLINDSIGHT_ENABLE_PLUGINS=1` in the client's `env` block for this server.
 
-Six tools: start with an overview and request details as needed; use explicit location or change comparison for two images.
+Eight tools: start with an overview and request details as needed; use explicit location or change comparison for two images.
 
 | Tool | What it does |
 |---|---|
@@ -57,4 +57,4 @@ Six tools: start with an overview and request details as needed; use explicit lo
 | `measure_viewport_overlap` | Measure witnessed vertical displacement between two same-size local screenshot rasters; no stitching ([contract](../reference/viewport-overlap.md)) |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
-Use `inspect_region` when the overview cannot resolve small details. Missing or uncertain output is not proof a feature is absent. The server accepts explicit file paths, URLs and inline images, so use it only with trusted clients and appropriate file/network permissions. Decoded URLs are never automatically opened. See [output budgets and coordinate conventions](usage.md#output-budgets-and-crop-coordinates).
+Use `inspect_region` when the overview cannot resolve small details. For photo-viewer coordinates, set `coordinate_frame: "display"` on both the initial request and crop (still JPEG/PNG/single-page TIFF only). Missing or uncertain output is not proof a feature is absent. The server accepts explicit file paths, URLs and inline images, so use it only with trusted clients and appropriate file/network permissions. Decoded URLs are never automatically opened. See [output budgets and coordinate conventions](usage.md#output-budgets-and-crop-coordinates).

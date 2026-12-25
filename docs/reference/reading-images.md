@@ -53,7 +53,7 @@ Centers are normalized fractions, not bounding rectangles, and follow the OCR en
 
 ## Ordinary photographs and diagrams
 
-Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the encoded raster. The grid describes a representative color in each third of the image when the working raster has at least three pixels on both axes; on smaller axes it uses halves or a single whole-axis cell. The dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. The shapes module skips extremely elongated contours classified as blobs. This favors precision over recall: it also skips some genuine thin filled bars. Identical pixels can represent either a drawn stroke or a filled rectangle; Blindsight cannot infer which was intended. Use structure for line evidence and inspect the source when an exact count matters.
+Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the analyzed visual raster. The grid describes a representative color in each third of the image when the working raster has at least three pixels on both axes; on smaller axes it uses halves or a single whole-axis cell. The dominant palette is deliberately small and may omit real colors. Shape results describe selected contours, not objects, and can miss or merge symbols. The shapes module skips extremely elongated contours classified as blobs. This favors precision over recall: it also skips some genuine thin filled bars. Identical pixels can represent either a drawn stroke or a filled rectangle; Blindsight cannot infer which was intended. Use structure for line evidence and inspect the source when an exact count matters.
 
 In JSON, `colors.grid` is a row-major matrix with one to three rows and one to three columns, based on the working raster (which may be downscaled). Each axis is partitioned without overlap or empty cells. On three-cell axes the text labels mean top/middle/bottom or left/center/right thirds; on two-cell axes the outer labels mean halves. A missing axis label means that cell spans that whole axis, and `ALL` is the single cell of a 1×1 grid. Ordinary 3×3 grids keep their existing text and JSON format.
 
@@ -78,7 +78,7 @@ for word in ocr["word_extents"]:
 
 CLI: `blindsight document.png -m ocr -f json --ocr-word-extents`. MCP: set `ocr_word_extents: true` and `format: "json"` in `describe_image` or `inspect_region`.
 
-- `quad`: four normalized points, starting at the native OCR rectangle's top left and following its corners clockwise. They are mapped back to the decoded image (or the crop for MCP).
+- `quad`: four normalized points, starting at the native OCR rectangle's top left and following its corners clockwise. They are mapped back to the analyzed image (or the crop for MCP).
 - `bbox`: the quadrilateral's axis-aligned envelope, `[x0, y0, x1, y1]`. If it spans a region boundary, do not assign the word solely based on its center.
 - `confidence`: the native engine's score, not a probability of correct recognition.
 - `within_image`: false when a mapped box falls outside the input or the box is unavailable. Coordinates are not clipped.
@@ -93,17 +93,33 @@ Extraction describes the selected decoded frame (index zero by default) on a whi
 
 1-, 2-, 4- and 8-bit grayscale and palette PNG keys are supported, as are 8-bit RGB transparency keys. Associated grayscale TIFF alpha is unpremultiplied before compositing when the installed Pillow decoder supports it; Pillow 10.4.0 cannot open those files and raises a decoding error. A 16-bit PNG with a transparency key is rejected before extraction or cropping (even if that key is unused): the decoder can lose the precision needed to distinguish matching from nonmatching samples. Composite such an image with a decoder that preserves its original key first, then supply the opaque result. Ordinary 16-bit PNG without a key keeps the existing decoded-image behavior.
 
-JSON includes `image_view` with `alpha_composite` (#ffffff) and counts of zero, partial and fully opaque source pixels. Text includes the same rendering assumption even if you omit Stats. In a region request these counts describe the crop. Fully opaque images do not get this field or notice. EXIF still describes the original source, not the composite. No library-added EXIF rotation or color-profile conversion is added; see source orientation below.
+JSON includes `image_view` with `alpha_composite` (#ffffff) and counts of zero, partial and fully opaque source pixels. Text includes the same rendering assumption even if you omit Stats. In a region request these counts describe the crop. Fully opaque images do not get this field or notice. EXIF still describes the original source, not the composite. The default keeps native decoder coordinates; opt in to display orientation below. No color-profile conversion is added.
 
 All built-in visual modules use the same rendering, including OCR, code detection and table cells. This is a rendering correction, not a promise of perfect recognition or a privacy/security tool. Optional plugins can access the raw source. The older explicit two-image locator/comparator keep their original loading behavior; occurrence and viewport overlap operations keep their existing input rules. Composite images yourself before a pairwise operation if that is the intended comparison.
 
 ## Source orientation and coordinates
 
-JPEG and PNG extraction retain the stored raster. Pillow can orient TIFF during decoding. BlindSight does not add a rotation to either path, so the image size and all measured positions refer to the raster actually analyzed, not necessarily what a photo viewer displays.
+By default, JPEG and PNG extraction retain the stored raster. Pillow can orient TIFF during decoding. Positions refer to the actual analyzed raster, which may differ from what a photo viewer displays.
 
-When a source has an EXIF orientation tag, JSON `source_orientation` reports its code, transform, encoded size, metadata-directed display size, actual decoded size, coordinate frame and `exif_applied` flag. Invalid tags do not get a guessed display size. The text notice appears even when Stats and EXIF are omitted. EXIF's display orientation is the aspect of the intended display dimensions, not a guess from the tag number.
+If you want coordinates that follow the EXIF display orientation, choose it explicitly:
 
-Use the analyzed source frame for MCP `inspect_region`: its `original_width/height` and integer crop box refer to that frame. Crop-local coordinates retain their existing axis and normalization rules. A decoder-oriented TIFF has `coordinate_frame: "crop-local-display"`; stored-raster crops have `"crop-local-encoded"`. The source orientation notice describes the original source, not the cropped image. The pairwise encoded-coordinate operations reject nonidentity oriented TIFF; supply explicitly oriented opaque rasters first.
+```python
+from blindsight import extract
+
+d = extract("phone.jpg", coordinate_frame="display", modules=["ocr", "colors"])
+print(d.width, d.height)
+print(d.source_orientation)
+```
+
+CLI: `blindsight phone.jpg --coordinate-frame display -f json`. MCP: set `"coordinate_frame":"display"` on `describe_image`, `read_text` and `inspect_region`. Keep the same choice when following a position into a crop. `native` is the unchanged default.
+
+- Display mode supports still JPEG, PNG and single-page TIFF. All eight valid EXIF transforms apply exactly once (including mirrors). Decoder-oriented TIFF is not rotated again. Absent decoder-reported orientation is identity; a reported invalid tag or an EXIF read failure refuses display extraction. Other formats, APNG, animated images and later frame selection are unsupported in this mode.
+- JSON `source_orientation` reports the source code, transform, encoded size, metadata-directed display size, actual decoded size, coordinate frame and `exif_applied`. Display mode also reports `requested_frame: "display"`, `analyzed_size` and `applied_by` (`blindsight`, `tiff-decoder` or `none`). With no decoder-reported tag, `code` and `valid` are null; the declared display view is identity. The notice appears even when Stats and EXIF are omitted. The EXIF module still reports the original metadata, not a rewritten file.
+- The full visual raster is transformed before resizing and before crop coordinates are interpreted; no interpolation is used for these orthogonal transforms. Transparency still uses the declared white matte. The extra full-resolution raster may increase peak memory; existing decoded pixel limits still apply. No claim is made about a viewer's extra crop, rotation or color-management preferences.
+- `inspect_region` returns `original_width/height` and the integer crop box in the selected source frame; its own module positions are crop-local. Display crops use `crop-local-display` even for identity. Native TIFF decoder-oriented crops keep their original display label; native stored-raster crops use `crop-local-encoded`. The crop does not carry original EXIF tags; inspect the original for those.
+- The pairwise APIs keep their original coordinate contract and reject nonidentity oriented TIFF. They do not accept display selection. Supply physically pre-oriented opaque rasters if those are the intended pairwise inputs.
+
+[Run the document and QR example](../../examples/display-coordinates/README.md), or see [the exact pixel and crop evaluation](../../benchmark/display-coordinates/README.md). This option changes visual coordinates, not the recognition algorithms. OCR and code reads can still be wrong.
 
 ## Animated raster frames
 

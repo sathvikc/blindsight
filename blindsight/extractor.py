@@ -11,7 +11,7 @@ from collections.abc import Iterable, Mapping
 
 from . import layout
 from .animation import MAX_FRAME_INDEX
-from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context
+from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context, validate_coordinate_frame as _validate_coordinate_frame
 from .descriptor import ImageDescriptor, ModuleResult
 from .modules import OPT_IN, codes, load_registry
 
@@ -19,7 +19,8 @@ from .modules import OPT_IN, codes, load_registry
 def extract(path: str, modules: Iterable[str] | None = None,
             enable_plugins: bool = False, *, codes_backend: str = "opencv",
             ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
-            ocr_word_extents: bool = False, frame_index: int = 0) -> ImageDescriptor:
+            ocr_word_extents: bool = False, frame_index: int = 0,
+            coordinate_frame: str = "native") -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -36,6 +37,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
             Does not limit recognized text or line boxes.
         ocr_word_extents: Include measured word quadrilaterals and native confidence.
         frame_index: Zero-based decoder index (default 0); bounded later-frame GIF/WebP selection.
+        coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page TIFF).
 
     Returns:
         An :class:`ImageDescriptor` with one result per requested module.
@@ -43,10 +45,11 @@ def extract(path: str, modules: Iterable[str] | None = None,
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
     validate_frame_index(frame_index)
+    validate_coordinate_frame(coordinate_frame, frame_index)
     registry = load_registry(enable_plugins=enable_plugins)
     selected = resolve_modules(registry, modules, codes_backend)
     return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
-                            ocr_word_extents=ocr_word_extents, frame_index=frame_index)
+                            ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame)
 
 
 class SelectionError(ValueError):
@@ -66,6 +69,13 @@ def validate_ocr_word_extents(value: bool) -> None:
 def validate_frame_index(value: int) -> None:
     if type(value) is not int or not 0 <= value <= MAX_FRAME_INDEX:
         raise SelectionError(f"frame_index must be an integer from 0 to {MAX_FRAME_INDEX}")
+
+
+def validate_coordinate_frame(value: str, frame_index: int = 0) -> None:
+    try:
+        _validate_coordinate_frame(value, frame_index)
+    except ValueError as exc:
+        raise SelectionError(str(exc)) from exc
 
 
 def resolve_modules(registry: list, modules: Iterable[str] | None,
@@ -94,12 +104,14 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
 
 def extract_selected(path: str, selected: list, codes_backend: str, *,
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
-                     ocr_word_extents: bool = False, frame_index: int = 0) -> ImageDescriptor:
+                     ocr_word_extents: bool = False, frame_index: int = 0,
+                     coordinate_frame: str = "native") -> ImageDescriptor:
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
     validate_frame_index(frame_index)
-    ctx = load_context(path, composite_alpha=True, frame_index=frame_index)
+    validate_coordinate_frame(coordinate_frame, frame_index)
+    ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame)
     ctx.codes_backend = codes_backend
     ctx.ocr_word_limit = ocr_word_limit
     ctx.ocr_word_extents = ocr_word_extents

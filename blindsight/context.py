@@ -8,6 +8,7 @@ or OpenCV's BGR) without re-decoding the file.
 from __future__ import annotations
 
 from dataclasses import dataclass
+import warnings
 
 import numpy as np
 from PIL import Image
@@ -145,12 +146,30 @@ _EXIF_TRANSFORMS = {
 }
 
 
-def _orientation_tag(image: Image.Image):
+def _orientation_tag(image: Image.Image, *, strict: bool = False):
     try:
+        if strict:
+            with warnings.catch_warnings(record=True) as recorded:
+                warnings.simplefilter("always")
+                # Some decoders cache EXIF while opening/loading pixels, so
+                # a malformed APP1/eXIf warning may already have happened.
+                # Reparse available raw metadata, not the image pixels, before
+                # accepting the decoder's orientation or absent-tag report.
+                raw_exif = image.info.get("exif") if image.format in ("JPEG", "PNG") else None
+                if raw_exif is not None:
+                    parsed = Image.Exif()
+                    parsed.load(raw_exif)
+                    parsed.get(274)
+                value = image.getexif().get(274)
+            if recorded:
+                raise ValueError("cannot verify source EXIF orientation")
+            return value
         return image.getexif().get(274)
     except Exception:
         # Malformed optional metadata must not break unrelated visual modules.
         # The TIFF decoder's own handling of corrupt headers can still raise.
+        if strict:
+            raise ValueError("cannot read source EXIF orientation")
         if image.format == "TIFF":
             return image.tag_v2.get(274)
         return None
@@ -168,7 +187,44 @@ def reject_decoder_oriented_tiff(image: Image.Image) -> None:
             raise ValueError("pairwise encoded coordinates do not support nonidentity TIFF orientation; supply an explicitly oriented raster")
 
 
-def load_measured_source(image: Image.Image, frame_index: int = 0) -> tuple[int | None, dict | None, dict | None]:
+def validate_coordinate_frame(value: str, frame_index: int = 0) -> None:
+    if type(value) is not str or value not in ("native", "display"):
+        raise ValueError("coordinate_frame must be native or display")
+    if value == "display" and frame_index != 0:
+        raise ValueError("display coordinates do not support later frame selection")
+
+
+def display_orientation(image: Image.Image, view: dict | None) -> dict:
+    """Select the display contract only after examining the original tag."""
+    if view is None:
+        # A decoder that reports no orientation implies identity, not an EXIF tag.
+        size = list(image.size)
+        return {"code": None, "valid": None, "transform": "identity",
+                "encoded_size": size, "display_size": size, "decoded_size": size,
+                "coordinate_frame": "display-image-normalized", "exif_applied": False,
+                "requested_frame": "display", "applied_by": "none", "analyzed_size": size}
+    if not view["valid"]:
+        raise ValueError("invalid EXIF orientation; display coordinates unavailable")
+    applied_by = ("tiff-decoder" if view["exif_applied"] else
+                  "blindsight" if view["code"] != 1 else "none")
+    return {**view, "coordinate_frame": "display-image-normalized",
+            "exif_applied": applied_by != "none", "requested_frame": "display",
+            "applied_by": applied_by, "analyzed_size": view["display_size"]}
+
+
+def orient_visual(image: Image.Image, view: dict | None) -> Image.Image:
+    """Apply the EXIF transform precisely once to a separately decoded visual view."""
+    if view is None or view.get("applied_by") != "blindsight":
+        return image
+    op = {2: Image.Transpose.FLIP_LEFT_RIGHT, 3: Image.Transpose.ROTATE_180,
+          4: Image.Transpose.FLIP_TOP_BOTTOM, 5: Image.Transpose.TRANSPOSE,
+          6: Image.Transpose.ROTATE_270, 7: Image.Transpose.TRANSVERSE,
+          8: Image.Transpose.ROTATE_90}
+    return image.transpose(op[view["code"]])
+
+
+def load_measured_source(image: Image.Image, frame_index: int = 0, *,
+                         coordinate_frame: str = "native") -> tuple[int | None, dict | None, dict | None]:
     """Preserve the source orientation before TIFF decoding consumes it.
 
     Pillow exposes the display size even before loading an oriented TIFF, so
@@ -176,11 +232,19 @@ def load_measured_source(image: Image.Image, frame_index: int = 0) -> tuple[int 
     transformation ourselves. For PNG/JPEG, obtain EXIF only after validated
     alpha loading (PNG EXIF access can itself trigger decoding).
     """
+    validate_coordinate_frame(coordinate_frame, frame_index)
+    display = coordinate_frame == "display"
     check_image_size(image)
+    if display and (image.format not in ("JPEG", "PNG", "TIFF")
+                    or getattr(image, "is_animated", False)):
+        raise ValueError("display coordinates support still JPEG, PNG and single-page TIFF only")
     frame_scope = prepare_frame(image, frame_index)
+    if display and frame_scope is not None:
+        raise ValueError("display coordinates do not support animation")
+
     tiff = image.format == "TIFF"
     if tiff:
-        raw_code = _orientation_tag(image)
+        raw_code = _orientation_tag(image, strict=display)
         encoded_size = (image.tag_v2.get(256), image.tag_v2.get(257))
     else:
         raw_code = None
@@ -188,11 +252,13 @@ def load_measured_source(image: Image.Image, frame_index: int = 0) -> tuple[int 
     gray_key = load_visual_source(image)
     frame_scope = finish_frame(image, frame_scope)
     if not tiff:
-        raw_code = _orientation_tag(image)
+        raw_code = _orientation_tag(image, strict=display)
     if raw_code is None:
+        if tiff and display and not all(type(n) is int and n > 0 for n in encoded_size):
+            raise ValueError("cannot establish encoded orientation dimensions")
         if tiff and all(type(n) is int and n > 0 for n in encoded_size) and image.size != encoded_size:
             raise ValueError("cannot verify TIFF coordinate frame without source orientation")
-        return gray_key, None, frame_scope
+        return gray_key, display_orientation(image, None) if display else None, frame_scope
 
     if any(type(n) is not int or n < 1 for n in encoded_size):
         raise ValueError("cannot establish encoded orientation dimensions")
@@ -208,7 +274,7 @@ def load_measured_source(image: Image.Image, frame_index: int = 0) -> tuple[int 
             raise ValueError("cannot verify decoder-applied TIFF orientation coordinate frame")
     elif decoded_size != encoded_size:
         raise ValueError("cannot verify encoded orientation coordinate frame")
-    return gray_key, {
+    view = {
         "code": code,
         "valid": valid,
         "transform": _EXIF_TRANSFORMS[code] if valid else None,
@@ -217,24 +283,28 @@ def load_measured_source(image: Image.Image, frame_index: int = 0) -> tuple[int 
         "decoded_size": list(decoded_size),
         "coordinate_frame": "display-image-normalized" if applied else "encoded-image-normalized",
         "exif_applied": applied,
-    }, frame_scope
+    }
+    return gray_key, display_orientation(image, view) if display else view, frame_scope
 
 
-def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0) -> ImageContext:
+def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native") -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
     Large images are downscaled so per-pixel operations stay fast; the reported
     width/height remain the original dimensions so callers see the true size.
-    No rotation is added here. Extraction retains the existing decoder frame
-    (encoded JPEG/PNG; decoder-oriented TIFF) and reports that coordinate frame.
+    Extraction retains the existing decoder frame by default. Explicit display
+    extraction applies the source EXIF orientation to visual pixels only.
     """
+    validate_coordinate_frame(coordinate_frame, frame_index)
+    if coordinate_frame == "display" and not composite_alpha:
+        raise ValueError("pairwise loading does not support display coordinates")
     check_frame_request(path, frame_index)
     if frame_index and not composite_alpha:
         raise ValueError("pairwise loading does not support selected frames")
     pil_original = Image.open(path)
     try:
         if composite_alpha:
-            gray_key, source_orientation, source_frame = load_measured_source(pil_original, frame_index)
+            gray_key, source_orientation, source_frame = load_measured_source(pil_original, frame_index, coordinate_frame=coordinate_frame)
         else:
             check_image_size(pil_original)
             reject_decoder_oriented_tiff(pil_original)
@@ -269,12 +339,20 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
             # even when every decoded alpha sample is opaque.
             visual = rgba.convert("RGB")
         del rgba, alpha
-    if frame_index and visual is None:
-        # A later selected frame must be a static raster for every module.
+    if (frame_index or coordinate_frame == "display") and visual is None:
+        # Explicit display or later-frame extraction uses a static RGB raster.
         # In particular, pytesseract may otherwise resave the decoder's GIF
-        # or WebP format (lossy or unsupported). Keep raw selected frame in pil
+        # or WebP format (lossy or unsupported), or re-encode JPEG pixels. Keep raw frame in pil
         # for metadata/plugins, but pass a format-free RGB view to built-ins.
         visual = pil_original.convert("RGB")
+    if coordinate_frame == "display":
+        visual = orient_visual(visual, source_orientation)
+        # Do not attach the source's orientation to already-oriented pixels
+        # when a plugin or OCR encoder saves the static visual raster.
+        visual.info.clear()
+        orig_w, orig_h = visual.size
+        if [orig_w, orig_h] != source_orientation["analyzed_size"]:
+            raise ValueError("display transform dimensions do not match source orientation")
     rgb_pil = visual if visual is not None else pil_original.convert("RGB")
     longest = max(rgb_pil.size)
     if longest > max_side:

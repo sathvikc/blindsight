@@ -327,3 +327,63 @@ def test_exhaustive_gray_png_key_mask_and_crop(depth, key, tmp_path):
     right = _extract_from_source(str(path), modules=["stats"], crop=(.5, 0, 1, 1))
     assert right.image_view == dict(alpha_composite="#ffffff", alpha_zero_pixels=int(mask[:, half:].sum()),
                                     alpha_partial_pixels=0, alpha_opaque_pixels=int((~mask[:, half:]).sum()))
+
+
+def _with_orientation(path, code):
+    # eXIf is the raw TIFF data following the six-byte EXIF wrapper.
+    exif = Image.Exif()
+    exif[274] = code
+    data = path.read_bytes()
+    path.write_bytes(data[:33] + _chunk(b"eXIf", exif.tobytes()[6:]) + data[33:])
+    return path
+
+
+@pytest.mark.parametrize("depth,key", [(depth, key) for depth in (1, 2, 4, 8) for key in range(1 << depth)])
+def test_display_preserves_all_gray_keys(depth, key, tmp_path):
+    maximum = (1 << depth) - 1
+    half = max(8, maximum + 1)
+    opaque = 0 if key else maximum
+    samples = [opaque] * half + list(range(maximum + 1)) * (half // (maximum + 1))
+    p = _png(tmp_path / "key-display.png", depth, 0, [_packed(samples, depth)] * 8,
+             trns=struct.pack("!H", key), width=half*2)
+    _with_orientation(p, 6)
+    raw = np.tile(np.array(samples, dtype=np.uint8), (8, 1))
+    mask = raw == key
+    gray = np.where(mask, 255, raw * (255 // maximum)).astype(np.uint8)
+    expected = np.repeat(np.rot90(gray, -1)[:, :, None], 3, axis=2)
+    ctx = load_context(str(p), composite_alpha=True, coordinate_frame="display")
+    np.testing.assert_array_equal(np.asarray(ctx.visual_pil), expected)
+    assert ctx.image_view["alpha_zero_pixels"] == int(mask.sum())
+    # Display top half corresponds to the all-opaque encoded left half.
+    top = _extract_from_source(str(p), modules=["stats", "colors"], crop=(0, 0, 1, .5), coordinate_frame="display")
+    assert top.image_view is None
+    bottom = _extract_from_source(str(p), modules=["stats", "colors"], crop=(0, .5, 1, 1), coordinate_frame="display")
+    assert bottom.image_view["alpha_zero_pixels"] == int(mask.sum())
+    reference=tmp_path/"ref-display.png"
+    Image.fromarray(expected[half:]).save(reference)
+    assert bottom.to_json()["modules"] == extract(str(reference), modules=["stats", "colors"]).to_json()["modules"]
+
+
+@pytest.mark.parametrize("depth",[1,2,4,8])
+def test_display_preserves_palette_key(depth,tmp_path):
+    samples=[0]*16+[1]*16
+    p=_png(tmp_path/"palette-display.png",depth,3,[_packed(samples,depth)]*12,
+           palette=bytes([10,20,30,50,100,150]),trns=bytes([0,128]))
+    _with_orientation(p,7)
+    raw=np.tile(np.array(samples,dtype=np.uint8),(12,1))
+    expected=np.array([[255,255,255],[152,177,202]],dtype=np.uint8)[raw].transpose(1,0,2)[::-1,::-1]
+    ctx=load_context(str(p),composite_alpha=True,coordinate_frame="display")
+    np.testing.assert_array_equal(np.asarray(ctx.visual_pil),expected)
+    assert ctx.image_view["alpha_partial_pixels"]==192
+    crop=_extract_from_source(str(p),modules=["stats","colors"],crop=(0,0,1,.5),coordinate_frame="display")
+    assert crop.image_view["alpha_partial_pixels"]==192
+
+
+def test_display_refuses_high_precision_key_before_transform(tmp_path):
+    p=_png(tmp_path/"high-key.png",16,0,[_packed([0,1000,65535,1000]*8,16)]*16,
+           trns=struct.pack("!H",1000))
+    _with_orientation(p,6)
+    with pytest.raises(ValueError,match="16-bit PNG transparency keys are unsupported"):
+        extract(str(p),modules=["stats"],coordinate_frame="display")
+    with pytest.raises(ValueError,match="16-bit PNG transparency keys are unsupported"):
+        _extract_from_source(str(p),modules=["stats"],crop=(0,0,1,1),coordinate_frame="display")

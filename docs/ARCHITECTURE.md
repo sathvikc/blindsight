@@ -44,7 +44,7 @@ Historical results were a single graded pass on 11 showcase images and 36 questi
 
 Three load-bearing decisions:
 
-1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (decoded PIL frame with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the analyzed raster dimensions before resizing. `source_orientation` gives original encoded, metadata-directed display and decoded sizes when an orientation tag is present.
+1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (decoded PIL frame with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the analyzed raster dimensions before resizing. `source_orientation` gives original encoded, metadata-directed display and decoded sizes when an orientation tag is present. Explicit display extraction uses a separate transformed visual raster and reports its analyzed dimensions; raw metadata stays on the decoded image.
 2. **Modules are independent and fallible.** The orchestrator wraps every module call; `ModuleUnavailable` (missing optional dep) and any other exception both become an `available=False` result with a note. A broken module degrades one section, never the descriptor.
 3. **All geometry is relative** (fractions 0.0–1.0 of image extent). This is what lets `layout.py` link OCR text to regions with pure arithmetic even though OCR ran on the original-size image and regions ran on a ≤256px thumbnail.
 
@@ -60,7 +60,7 @@ The diagram above shows the built-in path (`modules.REGISTRY`); when a caller op
 
 | File | Role | Notes |
 |---|---|---|
-| `context.py` | `ImageContext` dataclass + `load_context()` + `ModuleUnavailable` | Rec. 601 luma grayscale; no library-added EXIF rotation; TIFF decoding may rotate; source orientation and coordinate frame reported |
+| `context.py` | `ImageContext` dataclass + `load_context()` + `ModuleUnavailable` | Rec. 601 luma grayscale; native default; opt-in display EXIF transform; TIFF decoding may rotate; source orientation and coordinate frame reported |
 | `extractor.py` | `extract(path, modules=None)` orchestrator | Validates selections before image I/O, runs modules in registry order, catches module failures and derives layout |
 | `descriptor.py` | `ModuleResult`, `ImageDescriptor` | Each result carries its own `render` callable, keeping presentation next to the logic that produced the data. `descriptor.get(name)` looks up a section |
 | `formatter.py` | `to_text()` / `to_json()` | Text: `=== IMAGE DESCRIPTOR ===` header, `source/size/modules` lines, one `[Section]` per result. JSON mirrors the same structure keyed by module name |

@@ -46,3 +46,5 @@ Each report states its input set, baseline and failures. Synthetic success does 
 The [same-scale patch search evaluation](../../benchmark/local-occurrences/README.md) recovered 46/54 real non-anchor patches versus 43/54 for exact equality, with no false matches on this corpus. This is not a general object-counting benchmark.
 
 The [vertical viewport overlap evaluation](../../benchmark/viewport-overlap/README.md) recovered 34/36 exact actual sandboxed browser scroll offsets across six source families, with zero wrong displacements; it abstains rather than claiming overlap where evidence is insufficient.
+
+The [display-coordinate evaluation](../../benchmark/display-coordinates/README.md) matched independent full and crop pixel references on six fresh oriented camera JPEGs and 29 controlled inputs. Native output matched only 11/35 display references because it deliberately keeps the original decoder frame. Five unsupported/invalid controls refused; all 35 native descriptors remained unchanged. This tests coordinates, not general OCR accuracy.
