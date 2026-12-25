@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "baseline": "99676fa00fe59031b672db87ddb93e965f89df64",
+  "candidate": "exact proposal-only candidate.patch; no shape changes",
+  "cases": 24,
+  "real_truth": 213,
+  "real_before": 55,
+  "real_after": 118,
+  "groups": {
+    "IRS": {
+      "truth": 77,
+      "before": 3,
+      "after": 48
+    },
+    "EPA": {
+      "truth": 33,
+      "before": 0,
+      "after": 0
+    },
+    "CDC": {
+      "truth": 57,
+      "before": 32,
+      "after": 50
+    },
+    "FHWA": {
+      "truth": 28,
+      "before": 14,
+      "after": 14
+    },
+    "CMS": {
+      "truth": 12,
+      "before": 0,
+      "after": 0
+    },
+    "NIH": {
+      "truth": 6,
+      "before": 6,
+      "after": 6
+    },
+    "browser": {
+      "truth": 192,
+      "before": 114,
+      "after": 174
+    }
+  },
+  "leave_highest_gain_family_mean_pp": 6.315789473684211,
+  "controlled_truth": 192,
+  "controlled_before": 114,
+  "controlled_after": 174,
+  "old_wheel_sha256": "9215f39fa6d0306d5c49e13d4a7110da3053a975ed4a164cc76b194a5c158a55",
+  "final_wheel_sha256": "bbf5fcec5e0fce2c641dcd8b0cc8fd74ad287a3dc100c131b26f2e04ef8c59f6",
+  "normalized_wheel_members": 41,
+  "changed_members": [
+    "blindsight/__init__.py",
+    "blindsight/modules/control_marks.py",
+    "dist-info/METADATA",
+    "dist-info/RECORD"
+  ],
+  "full_tests": "1293 passed, 14 warnings",
+  "fresh_installed_final_replay_exact": 24,
+  "prior_manifest_replays_exact": 249,
+  "prior_cases_payload_exact": 207,
+  "prior_label_exact_before": 55,
+  "prior_label_exact_after": 105,
+  "prior_geometry_exact_before": 100,
+  "prior_geometry_exact_after": 188,
+  "installed_python_cli_mcp_both_formats": 5,
+  "default_and_noncontrol_parity": 5,
+  "performance": {
+    "old": {
+      "max_seconds": 0.5453924910000296,
+      "sum_seconds": 4.767190211000525,
+      "peak_rss_kib": 242924
+    },
+    "candidate": {
+      "max_seconds": 0.9455984269999362,
+      "sum_seconds": 5.955097808000232,
+      "peak_rss_kib": 243488
+    }
+  },
+  "entrypoint_hash_scope": "Hashes include source path; compare within run using same path; actual API/CLI/MCP cross-check is path-independent when same source passed to all"
+}

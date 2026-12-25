@@ -1,0 +1,113 @@
+{
+  "old": [
+    {
+      "id": "irs-w8-status",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "2cda91aca7d77c70864f3086816ffc3a04088afdf668a3efa1f64025e1fe5e66",
+      "default_sha256": "754de6d0617bfd416d30489a16200bd7c3662a9d539ee58789e694b86637431b",
+      "non_control_sha256": "8679d3a135619c542039db81bf0299993cbbb9eebb8a57042bd4ddd5b648302a"
+    },
+    {
+      "id": "nhsn-prevention",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "6299143fef0da7853f0b093982a29cd214cf7b063f36acf7bcdfbe737cf2de00",
+      "default_sha256": "cb7c0bdb4f79f3043db3191a8a90a1de337faafe0e84531582f426df6e6b158b",
+      "non_control_sha256": "d0a9a19f764b0d7cce124eec3e74fbbb506fc187727b2ebf0f9efbdbb05163b0"
+    },
+    {
+      "id": "nchs-scan-therapy",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "0046487ead30ec5231fb5ee1d9b544f92869e5f0d97aeb8ac16e253ff1f4bfb2",
+      "default_sha256": "0eeb3e22c10367c4b54961cf00268da03d13abd020dd3a895debf8f1e7dff23e",
+      "non_control_sha256": "54c2dea6e1dd0a67073ad4afb6e786e94e460910e030abc62543a88681bbd06e"
+    },
+    {
+      "id": "panel-dense-circle",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "73436546166be7d742caf0e68244d7e2d5080148598a67f2ec68d3827fd2e8d4",
+      "default_sha256": "34638390c786e4ce261c106e4be03070d0ee882e4ef113d834cde9c79dc904d7",
+      "non_control_sha256": "5c9f02c699f42d485b4d26463601d29d59e32534fa3627500f6f9873c5740934"
+    },
+    {
+      "id": "panel-negative-glyphs",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "6eff14060776c5ccb54a2f85bf52dbe74f67018f4bba35450b5d8697742e2634",
+      "default_sha256": "9a1493a58c057a5d674da93d72f66d795f5c65d1026645a57cec054fb89ccfae",
+      "non_control_sha256": "40c2b94d21d5ba52f3973df90e912ccd4450ed42c71b6b3a54f672cd8944fe25"
+    }
+  ],
+  "new": [
+    {
+      "id": "irs-w8-status",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "b461696644d4d91fb6824452e513b4eefe75c804fae0ba2e0b5ddae5528a1865",
+      "default_sha256": "754de6d0617bfd416d30489a16200bd7c3662a9d539ee58789e694b86637431b",
+      "non_control_sha256": "8679d3a135619c542039db81bf0299993cbbb9eebb8a57042bd4ddd5b648302a"
+    },
+    {
+      "id": "nhsn-prevention",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "a94ac99abf1161e94df6566f78e40d1e48f1e8a689e975314f13da00271986a8",
+      "default_sha256": "cb7c0bdb4f79f3043db3191a8a90a1de337faafe0e84531582f426df6e6b158b",
+      "non_control_sha256": "d0a9a19f764b0d7cce124eec3e74fbbb506fc187727b2ebf0f9efbdbb05163b0"
+    },
+    {
+      "id": "nchs-scan-therapy",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "0046487ead30ec5231fb5ee1d9b544f92869e5f0d97aeb8ac16e253ff1f4bfb2",
+      "default_sha256": "0eeb3e22c10367c4b54961cf00268da03d13abd020dd3a895debf8f1e7dff23e",
+      "non_control_sha256": "54c2dea6e1dd0a67073ad4afb6e786e94e460910e030abc62543a88681bbd06e"
+    },
+    {
+      "id": "panel-dense-circle",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "4d76b62b1c113d8c7e04a1691250275af29afa0ec45a1f53ffeec1474795a27b",
+      "default_sha256": "34638390c786e4ce261c106e4be03070d0ee882e4ef113d834cde9c79dc904d7",
+      "non_control_sha256": "5c9f02c699f42d485b4d26463601d29d59e32534fa3627500f6f9873c5740934"
+    },
+    {
+      "id": "panel-negative-glyphs",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "6eff14060776c5ccb54a2f85bf52dbe74f67018f4bba35450b5d8697742e2634",
+      "default_sha256": "9a1493a58c057a5d674da93d72f66d795f5c65d1026645a57cec054fb89ccfae",
+      "non_control_sha256": "40c2b94d21d5ba52f3973df90e912ccd4450ed42c71b6b3a54f672cd8944fe25"
+    }
+  ],
+  "final": [
+    {
+      "id": "irs-w8-status",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "b461696644d4d91fb6824452e513b4eefe75c804fae0ba2e0b5ddae5528a1865",
+      "default_sha256": "754de6d0617bfd416d30489a16200bd7c3662a9d539ee58789e694b86637431b",
+      "non_control_sha256": "8679d3a135619c542039db81bf0299993cbbb9eebb8a57042bd4ddd5b648302a"
+    },
+    {
+      "id": "nhsn-prevention",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "a94ac99abf1161e94df6566f78e40d1e48f1e8a689e975314f13da00271986a8",
+      "default_sha256": "cb7c0bdb4f79f3043db3191a8a90a1de337faafe0e84531582f426df6e6b158b",
+      "non_control_sha256": "d0a9a19f764b0d7cce124eec3e74fbbb506fc187727b2ebf0f9efbdbb05163b0"
+    },
+    {
+      "id": "nchs-scan-therapy",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "0046487ead30ec5231fb5ee1d9b544f92869e5f0d97aeb8ac16e253ff1f4bfb2",
+      "default_sha256": "0eeb3e22c10367c4b54961cf00268da03d13abd020dd3a895debf8f1e7dff23e",
+      "non_control_sha256": "54c2dea6e1dd0a67073ad4afb6e786e94e460910e030abc62543a88681bbd06e"
+    },
+    {
+      "id": "panel-dense-circle",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "4d76b62b1c113d8c7e04a1691250275af29afa0ec45a1f53ffeec1474795a27b",
+      "default_sha256": "34638390c786e4ce261c106e4be03070d0ee882e4ef113d834cde9c79dc904d7",
+      "non_control_sha256": "5c9f02c699f42d485b4d26463601d29d59e32534fa3627500f6f9873c5740934"
+    },
+    {
+      "id": "panel-negative-glyphs",
+      "python_cli_mcp_exact": true,
+      "marks_sha256": "6eff14060776c5ccb54a2f85bf52dbe74f67018f4bba35450b5d8697742e2634",
+      "default_sha256": "9a1493a58c057a5d674da93d72f66d795f5c65d1026645a57cec054fb89ccfae",
+      "non_control_sha256": "40c2b94d21d5ba52f3973df90e912ccd4450ed42c71b6b3a54f672cd8944fe25"
+    }
+  ]
+}

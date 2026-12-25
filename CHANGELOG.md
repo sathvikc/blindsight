@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.23.1] — Unreleased
+
+### Fixed
+
+- Reduce premature proposal-limit refusals in opt-in `control_marks`: index locally possible strip pairs and reject impossible perimeter witnesses before expensive geometry. Outline-kind and state tests are unchanged. Independent blank-form evaluation recovered 63 additional correctly measured outlines across two agency families; remaining false matches and misses are documented. [Results](benchmark/control-proposal-only/README.md).
+
 ## [0.23.0] — Unreleased
 
 ### Added

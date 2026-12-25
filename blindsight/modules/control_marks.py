@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import math
 from collections import defaultdict
+from bisect import bisect_left, bisect_right
 
 import numpy as np
 
@@ -179,27 +180,80 @@ def _geometry(box, mask, gray):
             'interior_pixels':total,'interior_ink_pixels':count,'interior_background_luma':round(inner_bg,2),'surround_background_luma':round(bg,2)}
 
 
-def _proposals(mask):
+def _preflight(boxes, gray):
+    """Necessary upper-bound witness check, never accepts a shape.
+
+    The true local background is <=255. Every later dark sample is thus
+    also dark under <231. Use exactly the later sample coordinates and
+    tolerances; reject only when neither shape can satisfy its witness.
+    Small batches bound array allocations independently of proposal count.
+    """
+    if not boxes:
+        return []
+    ih, iw = gray.shape
+    result = []
+    for k in range(0, len(boxes), 256):
+        a = np.asarray(boxes[k:k+256], dtype=np.int32)
+        x,y,w,h = a.T
+        side = np.minimum(w,h)
+        pad = np.maximum(3,np.rint(.41*side).astype(int))
+        okay = (x-pad>=0)&(y-pad>=0)&(x+w+pad<=iw)&(y+h+pad<=ih)
+        if not np.any(okay):
+            continue
+        a = a[okay]
+        x,y,w,h = a.T
+        tol = np.maximum(1,np.minimum(2,np.rint(.055*np.minimum(w,h)).astype(int)))
+        offsets = np.arange(-2,3)[None,:,None]
+        live = np.abs(offsets)<=tol[:,None,None]
+        def sample(xx,yy):
+            return (gray[yy,xx]<255-_MIN_STEP)&live
+        def side_hits(xx,yy,vertical):
+            xx = np.rint(xx).astype(int)[:,None,:]
+            yy = np.rint(yy).astype(int)[:,None,:]
+            z = sample(xx if vertical else xx+offsets,yy+offsets if vertical else yy)
+            return np.count_nonzero(np.any(z,axis=1),axis=1)>=9
+        xx = x[:,None]+np.linspace(.10,.90,12)*(w[:,None]-1)
+        yy = y[:,None]+np.linspace(.10,.90,12)*(h[:,None]-1)
+        square = (side_hits(xx,np.broadcast_to(y[:,None],xx.shape),True)
+                  &side_hits(xx,np.broadcast_to((y+h-1)[:,None],xx.shape),True)
+                  &side_hits(np.broadcast_to(x[:,None],yy.shape),yy,False)
+                  &side_hits(np.broadcast_to((x+w-1)[:,None],yy.shape),yy,False))
+        th = np.arange(32)*2*np.pi/32
+        cx=x+(w-1)/2;cy=y+(h-1)/2
+        radius=(w[:,None,None]-1)/2+offsets
+        rx=np.rint(cx[:,None,None]+radius*np.cos(th)).astype(int)
+        ry=np.rint(cy[:,None,None]+radius*np.sin(th)).astype(int)
+        ring=np.any(sample(rx,ry),axis=1)
+        circle=(ring.sum(axis=1)>=28)&(ring.reshape((-1,4,8)).sum(axis=2).min(axis=1)>=6)&(w/h>=.87)&(w/h<=1.15)
+        # Match the exact small corner tolerance for the square branch.
+        if np.any(square):
+            near=np.arange(-2,3)
+            valid=(np.abs(near[None,:,None])<=tol[:,None,None])&(np.abs(near[None,None,:])<=tol[:,None,None])
+            for px,py in ((x,y),(x+w-1,y),(x+w-1,y+h-1),(x,y+h-1)):
+                z=(gray[py[:,None,None]+near[None,:,None],px[:,None,None]+near[None,None,:]]<255-_MIN_STEP)&valid
+                square &= np.any(z,axis=(1,2))
+        result.extend(tuple(map(int,b)) for b in a[square|circle])
+    return result
+
+
+def _proposals(mask, gray):
     contours,hierarchy=cv2.findContours(mask,cv2.RETR_TREE,cv2.CHAIN_APPROX_SIMPLE)
     if len(contours)>_MAX_CONTOURS:return None
     raw=set();expanded=set()
+    # Each contour can contribute at most one raw box and four expansions.
+    # Preflight this bounded universe in fixed batches. The old expensive
+    # proposal cap still applies to witness-compatible boxes.
     for idx,c in enumerate(contours):
         x,y,w,h=cv2.boundingRect(c)
         if _MIN_SIDE<=w<=_MAX_SIDE and _MIN_SIDE<=h<=_MAX_SIDE and .78<=w/h<=1.28:
             raw.add((x,y,w,h))
-            # A joined crossing stroke may leave a closed inner contour
-            # while the outer contour includes the protruding stroke. Bounded
-            # outward proposals are measured against the same four edges;
-            # a proposal does not guarantee a detected outline.
             if hierarchy[0,idx,3]>=0:
                 for inset in (1,2,3,4):
                     ew=w+2*inset;eh=h+2*inset
                     if ew<=_MAX_SIDE and eh<=_MAX_SIDE:
                         expanded.add((x-inset,y-inset,ew,eh))
-            if len(raw)+len(expanded)>_MAX_RAW_PROPOSALS:return None
-    # Horizontal outline strips recover a probable square even when a
-    # crossing mark joins its external contour. Pair only similar strips,
-    # then validate all four sides; never infer a side from the pair alone.
+    expanded=set(_preflight(sorted(expanded-raw),gray));raw=set(_preflight(sorted(raw),gray))
+    if len(raw)+len(expanded)>_MAX_RAW_PROPOSALS:return None
     found=set()
     for length in (7,13,23):
         hm=cv2.morphologyEx(mask,cv2.MORPH_OPEN,np.ones((1,length),np.uint8))
@@ -208,23 +262,39 @@ def _proposals(mask):
         for x,y,w,h,_ in stats[1:]:
             if _MIN_SIDE-1<=w<=_MAX_SIDE and 1<=h<=max(4,.22*w):
                 found.add((int(x),int(y),int(w),int(h)))
-    if len(found)>_MAX_STRIPS:return None
+    # At most 3*MAX_CONTOURS strips exist by construction. Keep the
+    # original candidate-check budget, but only scan the y-range able
+    # to meet the unchanged dy predicate in each existing x-bin.
     bins=defaultdict(list)
-    for l in sorted(found):bins[l[0]//8].append(l)
-    checks=0
+    for l in found:bins[l[0]//8].append(l)
+    for key,ls in bins.items():
+        ls.sort(key=lambda l:(l[1],l[0],l[2],l[3]))
+        bins[key]=([l[1] for l in ls],ls)
+    checks=0;paired=[];endpoints=set()
     for x,y,w,h in sorted(found):
         reach=max(2,round(w*.2))
         for key in range((x-reach)//8,(x+reach)//8+1):
-            for u,v,p,q in bins[key]:
+            if key not in bins:continue
+            ys,ls=bins[key]
+            lo=bisect_left(ys,y+.75*w);hi=bisect_right(ys,y+1.3*w)
+            for index in range(lo,hi):
+                u,v,p,q=ls[index]
                 checks+=1
                 if checks>_MAX_STRIP_CHECKS:return None
                 dy=v-y
                 if not (.75*w<=dy<=1.3*w and abs(u-x)<=reach and .75*w<=p<=1.28*w):continue
                 bx=min(x,u);bw=max(x+w,u+p)-bx;bh=v+q-y
                 if _MIN_SIDE<=bw<=_MAX_SIDE and _MIN_SIDE<=bh<=_MAX_SIDE and .78<=bw/bh<=1.28:
-                    raw.add((bx,y,bw,bh))
-                    if len(raw)>_MAX_RAW_PROPOSALS:return None
-    return [(b,False) for b in sorted(raw)]+[(b,True) for b in sorted(expanded-raw)]
+                    paired.append(((bx,y,bw,bh),(x,y,w,h),(u,v,p,q)))
+    viable=set(_preflight(sorted(set(p[0] for p in paired)),gray))
+    for box,a,b in paired:
+        if box in viable:
+            endpoints.update((a,b))
+            if len(endpoints)>_MAX_STRIPS:return None
+    raw.update(viable)
+    expanded-=raw
+    if len(raw)+len(expanded)>_MAX_RAW_PROPOSALS:return None
+    return [(b,False) for b in sorted(raw)]+[(b,True) for b in sorted(expanded)]
 
 
 def run(ctx: ImageContext) -> dict:
@@ -233,7 +303,7 @@ def run(ctx: ImageContext) -> dict:
     if min(h,w)<_MIN_SIDE*2:return {'status':'none','controls':[]}
     block=min(41,min(h,w)//2*2+1)
     mask=cv2.adaptiveThreshold(g,255,cv2.ADAPTIVE_THRESH_GAUSSIAN_C,cv2.THRESH_BINARY_INV,block,13)
-    raw=_proposals(mask)
+    raw=_proposals(mask,g)
     if raw is None or len(raw)>_MAX_RAW_PROPOSALS:return {'status':'ambiguous','reason':'proposal_limit','controls':[]}
     good=[]
     for box,expanded in raw:

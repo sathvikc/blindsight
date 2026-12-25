@@ -121,3 +121,49 @@ def test_peer_glyph_and_shared_grid_regressions(tmp_path,kind):
     p=tmp_path/"peer.png";assert cv2.imwrite(str(p),img)
     d=extract(str(p),modules=["control_marks"]).get("control_marks").data
     assert d["status"]=="none" and d["controls"]==[]
+
+
+def test_perimeter_preflight_preserves_supported_geometry():
+    """A necessary witness must never reject a later valid candidate."""
+    boxes=[]
+    g=np.full((520,700),245,np.uint8)
+    for i,s in enumerate((8,10,12,16,22,32,48,64)):
+        for j in range(2):
+            x=18+i*84;y=30+j*160
+            color=30 if j==0 else 110
+            if j==0:
+                cv2.rectangle(g,(x,y),(x+s-1,y+s-1),color,1,cv2.LINE_AA)
+            else:
+                cv2.circle(g,(x+s//2,y+s//2),s//2-1,color,1,cv2.LINE_AA)
+            for dx in (-1,0,1):
+                for dy in (-1,0,1):
+                    for dw in (-1,0,1):
+                        w=s+dw;h=s+dw
+                        if 8<=w<=64:
+                            boxes.append((x+dx,y+dy,w,h))
+    # Clearly impossible candidates are rejected; include image-edge bounds.
+    boxes.extend([(24,420,24,24),(0,0,8,8),(692,512,8,8)])
+    mask=cv2.adaptiveThreshold(g,255,cv2.ADAPTIVE_THRESH_GAUSSIAN_C,cv2.THRESH_BINARY_INV,41,13)
+    geometric={b for b in boxes if control_marks._geometry(b,mask,g) is not None}
+    viable=set(control_marks._preflight(boxes,g))
+    assert len(geometric)>20 and geometric<=viable
+    assert (24,420,24,24) not in viable and (0,0,8,8) not in viable
+    assert (692,512,8,8) not in viable
+
+
+def test_dense_form_preserves_all_mark_witnesses(tmp_path):
+    """A repeatable crowded page, independent of the public held-out forms."""
+    g=np.full((1300,1500,3),255,np.uint8)
+    for col in range(3):
+        for i in range(22):
+            x=30+col*485;y=30+i*54
+            cv2.circle(g,(x+11,y+11),10,(20,20,20),2,cv2.LINE_AA)
+            if i%3==1:
+                cv2.circle(g,(x+11,y+11),4,(20,20,20),-1,cv2.LINE_AA)
+            cv2.putText(g,'Inspect instrument and record '+str(i),(x+38,y+15),cv2.FONT_HERSHEY_SIMPLEX,.50,(20,20,20),1,cv2.LINE_AA)
+    p=tmp_path/'dense-form.png';assert cv2.imwrite(str(p),g)
+    marks=extract(str(p),modules=['control_marks']).get('control_marks').data
+    assert marks['status']=='observed'
+    assert len(marks['controls'])==66
+    assert all(m['kind']=='circle' for m in marks['controls'])
+    assert sum(m['state']=='marked' for m in marks['controls'])==21
