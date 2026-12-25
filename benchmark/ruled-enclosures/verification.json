@@ -1,0 +1,69 @@
+{
+  "runtime_version": "0.24.0",
+  "baseline": "e102c921c450e74aaf7973f1ba2e80328046dbf6",
+  "all_normalized_wheel_members_identical": 42,
+  "baseline_wheel_sha256": "d02539a6032ea76fe1f66c5ea045d55727915ead085b74ce2aec839b4293c51d",
+  "archive_wheel_sha256": "45d936890df601d88583eb724b1899b4cacde162e0578504e986d001ee082e16",
+  "full_tests": "1340 passed, 14 warnings",
+  "independent_replay_exact": 24,
+  "installed_public_entrypoints": [
+    {
+      "case": "payroll-right.png",
+      "modules": [
+        "tables",
+        "ocr",
+        "regions"
+      ],
+      "json_sha256": "7c75887ee88530151bc8d2bf08e079b015539e5aa49b4089eef202662fce4e55",
+      "text_sha256": "f5fe9d75cdc60a2c32df3fa7aa0a32a5c5d1c4a9a8d83165f1bcce6dfaaea55d",
+      "python_cli_mcp_exact": true
+    },
+    {
+      "case": "cms-heading.png",
+      "modules": [
+        "tables",
+        "ocr",
+        "regions"
+      ],
+      "json_sha256": "cf72f738967d3b5604b72da7685dd97befdf4fd2ac08a5f74fffd2bf524f4f6d",
+      "text_sha256": "3bebc1e18b08c8a3f99c99bf26bd83fcf1e75b550a971e02711aba7567d3b011",
+      "python_cli_mcp_exact": true
+    },
+    {
+      "case": "epa-transfer.png",
+      "modules": [
+        "tables",
+        "ocr",
+        "regions"
+      ],
+      "json_sha256": "6929b25201dc3a3d03cd7fa756c6f6a164ea7d4d61b15561c434c0b70a0d6615",
+      "text_sha256": "1c36b9a53945a865e0e15edd70229938844dbf00544da6e7c6f3183f0b967d75",
+      "python_cli_mcp_exact": true
+    },
+    {
+      "case": "nlm-years.png",
+      "modules": [
+        "tables",
+        "ocr",
+        "regions"
+      ],
+      "json_sha256": "873d1113d3e707e779c66452d30a4d00d99a61133bb569b1029d339ead2df725",
+      "text_sha256": "73157ad61f24f6958eaa6f6150582f3c6478e090b0bcf56120b6b2e53a789e81",
+      "python_cli_mcp_exact": true
+    },
+    {
+      "case": "receipt.png",
+      "modules": null,
+      "json_sha256": "384a59843c2574657007f8c07f2103faa07183ba8eb3cb2ce73381a1306e697b",
+      "text_sha256": "bb36843675b1ed55de5d0228c127474ee172e4c56a9ac988925e8b3482f83dbb",
+      "python_cli_mcp_exact": true
+    },
+    {
+      "case": "price_table.png",
+      "modules": null,
+      "json_sha256": "26b41bce8c77390a09e00fd3042f124fdcc129fb1067934601575f3d634174de",
+      "text_sha256": "e6d1a1d072b8de6504378012760e77045e1e398310e71ac92cb0d609b75abebd",
+      "python_cli_mcp_exact": true
+    }
+  ]
+}

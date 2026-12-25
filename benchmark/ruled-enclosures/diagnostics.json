@@ -1,0 +1,261 @@
+{
+  "audit": {
+    "cases": 24,
+    "side_records": 1796,
+    "shared_records": 763,
+    "source_sample_positions": 225998,
+    "missing_raw_witnesses": 0
+  },
+  "stages": [
+    {
+      "id": "payroll-right",
+      "complement": 40,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 40,
+      "after_groups": 40
+    },
+    {
+      "id": "osha-open-controls",
+      "complement": 8,
+      "residual_rejected": 2,
+      "witness_rejected": 0,
+      "before_groups": 6,
+      "after_groups": 0
+    },
+    {
+      "id": "cms-heading",
+      "complement": 18,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 18,
+      "after_groups": 18
+    },
+    {
+      "id": "nlm-years",
+      "complement": 119,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 119,
+      "after_groups": 119
+    },
+    {
+      "id": "blm-merged",
+      "complement": 13,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 13,
+      "after_groups": 13
+    },
+    {
+      "id": "epa-lab-header",
+      "complement": 42,
+      "residual_rejected": 1,
+      "witness_rejected": 0,
+      "before_groups": 41,
+      "after_groups": 41
+    },
+    {
+      "id": "epa-transfer",
+      "complement": 24,
+      "residual_rejected": 10,
+      "witness_rejected": 0,
+      "before_groups": 14,
+      "after_groups": 0
+    },
+    {
+      "id": "epa-ordinary",
+      "complement": 77,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 77,
+      "after_groups": 77
+    },
+    {
+      "id": "usda-summary",
+      "complement": 78,
+      "residual_rejected": 2,
+      "witness_rejected": 0,
+      "before_groups": 76,
+      "after_groups": 76
+    },
+    {
+      "id": "gsa-partial",
+      "complement": 8,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 8,
+      "after_groups": 8
+    },
+    {
+      "id": "census-scan",
+      "complement": 0,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 0,
+      "after_groups": 0
+    },
+    {
+      "id": "cms-text-negative",
+      "complement": 0,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 0,
+      "after_groups": 0
+    },
+    {
+      "id": "regular",
+      "complement": 9,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 9,
+      "after_groups": 9
+    },
+    {
+      "id": "merged-colored",
+      "complement": 10,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 10,
+      "after_groups": 10
+    },
+    {
+      "id": "thick-irregular",
+      "complement": 9,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 9,
+      "after_groups": 9
+    },
+    {
+      "id": "faint",
+      "complement": 10,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 10,
+      "after_groups": 10
+    },
+    {
+      "id": "broken-divider",
+      "complement": 8,
+      "residual_rejected": 1,
+      "witness_rejected": 0,
+      "before_groups": 7,
+      "after_groups": 7
+    },
+    {
+      "id": "open-outer",
+      "complement": 8,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 8,
+      "after_groups": 8
+    },
+    {
+      "id": "one-row",
+      "complement": 3,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 3,
+      "after_groups": 0
+    },
+    {
+      "id": "separate-close",
+      "complement": 4,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 4,
+      "after_groups": 0
+    },
+    {
+      "id": "single",
+      "complement": 1,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 1,
+      "after_groups": 0
+    },
+    {
+      "id": "ruled-open",
+      "complement": 0,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 0,
+      "after_groups": 0
+    },
+    {
+      "id": "chart-axis",
+      "complement": 0,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 0,
+      "after_groups": 0
+    },
+    {
+      "id": "decorative-grid",
+      "complement": 4,
+      "residual_rejected": 0,
+      "witness_rejected": 0,
+      "before_groups": 4,
+      "after_groups": 4
+    }
+  ],
+  "nlm_line_drift": [
+    {
+      "observed": 328,
+      "annotated": 331,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 6
+    },
+    {
+      "observed": 346,
+      "annotated": 348,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 2
+    },
+    {
+      "observed": 369,
+      "annotated": 371,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 6
+    },
+    {
+      "observed": 386,
+      "annotated": 389,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 6
+    },
+    {
+      "observed": 421,
+      "annotated": 424,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 2
+    },
+    {
+      "observed": 444,
+      "annotated": 447,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 6
+    },
+    {
+      "observed": 462,
+      "annotated": 466,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 6
+    },
+    {
+      "observed": 479,
+      "annotated": 482,
+      "length": 557,
+      "observed_dark_lt128": 557,
+      "annotated_dark_lt128": 6
+    }
+  ]
+}
