@@ -55,6 +55,7 @@ Eight tools: start with an overview and request details as needed; use explicit 
 | `compare_images` | Report supported salient local differences after bounded alignment; never a proof of equality ([contract](../reference/image-changes.md)) |
 | `find_occurrences` | Find distinct same-scale raster patches using full RGB pixel checks; not an object count ([contract](../reference/image-occurrences.md)) |
 | `measure_viewport_overlap` | Measure witnessed vertical displacement between two same-size local screenshot rasters; no stitching ([contract](../reference/viewport-overlap.md)) |
+| `measure_color_regions` | Count pixels and list connected regions of an explicit RGB color in a local still raster ([contract](../reference/color-regions.md)) |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
 Use `inspect_region` when the overview cannot resolve small details. Set `ocr_order: "engine"` on describe, read or crop to preserve the actual Tesseract sequence instead of spatial block sorting; it is not verified human order. For photo-viewer coordinates, set `coordinate_frame: "display"` on both the initial request and crop (still JPEG/PNG/single-page classic TIFF only). Missing or uncertain output is not proof a feature is absent. The server accepts explicit file paths, URLs and inline images, so use it only with trusted clients and appropriate file/network permissions. Decoded URLs are never automatically opened. See [output budgets and coordinate conventions](usage.md#output-budgets-and-crop-coordinates).

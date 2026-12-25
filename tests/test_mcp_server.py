@@ -88,7 +88,7 @@ def test_tools_list_exposes_all_five_tools():
     tools = responses[0]["result"]["tools"]
     names = {t["name"] for t in tools}
     assert names == {"describe_image", "read_text", "inspect_region",
-                     "capabilities", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap"}
+                     "capabilities", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap", "measure_color_regions"}
     for tool in tools:
         assert tool["description"]
         assert tool["inputSchema"]["type"] == "object"

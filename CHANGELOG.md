@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.24.0] — Unreleased
+
+### Added
+
+- Measure pixels and connected regions of a caller-specified RGB color at native resolution, opt-in via Python, CLI and MCP. Exact counts, explicit tolerance and minimum component size; no partial spatial list when the result cap is reached. White canvas for transparency; no chart values, labels or semantic object counts. [Contract and example](docs/reference/color-regions.md).
+
 ## [0.23.2] — Unreleased
 
 ### Fixed

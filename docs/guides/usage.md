@@ -73,3 +73,7 @@ Use `blindsight first.png --overlap-with second.png -f json` or `measure_viewpor
 ### Inspect one animation frame
 
 Use `blindsight demo.webp --frame-index 3 -f json`, or `extract("demo.gif", frame_index=2)`. The same `frame_index` argument works in MCP describe_image, read_text and inspect_region. A crop is always taken from the selected decoder frame; keep the index unchanged when following up on a reported feature. Later indices are supported only for GIF/WebP, with bounded source size, frame index and cumulative canvas area. APNG default/fallback index 0 is disclosed; later APNG indices are refused. See [animated raster frames](../reference/reading-images.md#animated-raster-frames) for exact semantics and limits.
+
+## Find pixels of a specified color
+
+Use `blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f json` or `measure_color_regions("chart.png", "#002b5c", min_pixels=16)`. Exact decoded RGB pixel counts and 8-connected component bounds, not chart values or object counts. [Contract and limits](../reference/color-regions.md).

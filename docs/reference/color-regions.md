@@ -1,0 +1,33 @@
+# Find pixels of a color
+
+You know the color of a chart bar, map legend or UI marker. Where does that color actually appear? This opt-in query measures the original decoded raster, rather than the downscaled ten-color regions summary.
+
+```python
+from blindsight import measure_color_regions
+
+result = measure_color_regions("chart.png", "#002b5c", min_pixels=16)
+print(result["matched_pixels"], result["eligible_components"])
+for region in result["regions"]:
+    print(region["box_pixels"], region["pixels"])
+```
+
+```sh
+blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f json
+```
+
+MCP: call `measure_color_regions` with `{"source":"chart.png","color":"#002b5c","min_pixels":16,"format":"json"}`. Existing local files only; color query does not invoke OCR or change `extract()`.
+
+## An actual chart
+
+[CDC Data Brief 562 Figure 2](https://www.cdc.gov/nchs/images/databriefs/561-570/db562-fig2.png) is a 975 × 675 PNG with three dark navy bars and a navy legend swatch. The exact query above returned **37,620 matching pixels across four components**. The four half-open boxes were `[276,86,300,98]`, `[116,217,167,481]`, `[404,220,456,481]` and `[693,283,745,481]`. The small first component is the legend! This is why a color component count is not a count of bars or objects. It cannot infer the data values.
+
+## What the result means
+
+- `color`: supplied six-digit RGB hex. `tolerance` (default 0, integer 0–255) matches pixels whose **each** decoded RGB channel differs by no more than that number. This is not perceptual color distance.
+- `matched_pixels`, `matched_fraction`: exact matching pixel count and its share of the whole decoded image. `components` counts all eight-neighbor connected sets, including diagonal contacts. `eligible_components` counts those with at least `min_pixels` (default 1). Changing the minimum only filters the region list, never raw counts.
+- `regions`: each has half-open `box_pixels` [left, top, right, bottom], normalized `bbox` and exact matching `pixels` count. A box can contain nonmatching pixels, other components or holes. The list is sorted by top, left, bottom, right and pixel count.
+- `status`: `measured` when pixels match (even if the list is filtered to empty), `no_match` when none match, `component_cap` when over 128 eligible components (exact counts still provided, **no boxes and `regions_complete:false`**), or `abstain` when the input cannot be measured (counts null, no regions). No semantic absence is inferred.
+
+Still PNG, JPEG, GIF and WebP only. Colors are decoded 8-bit RGB, without ICC/profile conversion, resampling or EXIF display transformation; axes refer to native decoded pixels. Alpha is composited onto a declared white canvas using the visual measurement policy. Narrow transparency precision errors (e.g. 16-bit keyed PNG) raise as in normal extraction. No animation or unknown GIF animation status. Limits: 32 MiB source bytes, 4,096 pixels per side and 4,000,000 decoded pixels. Some malformed, oversized-header or unsupported decoder inputs can raise instead of returning abstention. These limits bound the measured raster and list, not every decoder/header parsing or memory cost.
+
+Same-colored chart series can touch, labels or decorations can share a color, and one shape may fragment across compression, antialiasing, borders or text. Map pixel area is not geographic area. The query does not detect semantic entities or reconstruct numeric plots. [Frozen real and controlled results](../../benchmark/color-region-query/README.md).
