@@ -105,7 +105,7 @@ The states describe visible interior ink, not whether a user selected something.
 
 Omit the module selector for defaults; `layout` is derived from OCR and regions. [Full module reference](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/reference/modules.md).
 
-[Query observed words along box connections](https://github.com/sathvikc/blindsight/blob/d9c2d56b69d1c8543a3a78cff32c19e4d1554189/docs/reference/geometry.md#find-a-route-between-observed-words-python) in Python. It recovered only 2/11 expected public paths in a [fresh evaluation](https://github.com/sathvikc/blindsight/blob/d9c2d56b69d1c8543a3a78cff32c19e4d1554189/benchmark/word_diagram_labels/README.md).
+[Query observed words along box connections](https://github.com/sathvikc/blindsight/blob/c68d69877f6809ecd405402c15381b82a1eb2410/docs/reference/geometry.md#find-a-route-between-observed-words-python) in Python. It recovered only 2/11 expected public paths in a [newly annotated evaluation](https://github.com/sathvikc/blindsight/blob/c68d69877f6809ecd405402c15381b82a1eb2410/benchmark/word_diagram_labels/README.md).
 
 ## Documentation
 
@@ -125,7 +125,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
 <a name="follow-a-route-inside-a-frame-experimental"></a>
-- [Diagrams and frames](https://github.com/sathvikc/blindsight/blob/d9c2d56b69d1c8543a3a78cff32c19e4d1554189/docs/reference/geometry.md)
+- [Diagrams and frames](https://github.com/sathvikc/blindsight/blob/c68d69877f6809ecd405402c15381b82a1eb2410/docs/reference/geometry.md)
 
 <a name="read-a-code"></a>
 <a name="locate-words-in-dense-documents"></a>
@@ -142,7 +142,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 
 <a name="what-the-scores-cover"></a>
 
-We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/d9c2d56b69d1c8543a3a78cff32c19e4d1554189/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
+We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/c68d69877f6809ecd405402c15381b82a1eb2410/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
 
 ## What it deliberately won't do
 
