@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/sathvikc/blindsight/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/examples/images/blindsight_logo.png" alt="Blindsight logo" width="150">
 
-Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/docs/reference/reading-images.md#transparent-images).
+Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/reading-images.md#transparent-images).
 
-Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF or WebP frame](https://github.com/sathvikc/blindsight/blob/497657a6156d44045c27500b1a23a7be2056e5e4/examples/animation-frames/README.md) with `--frame-index`; APNG index zero is disclosed, later APNG frames are unsupported.
+Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF or WebP frame](https://github.com/sathvikc/blindsight/blob/497657a6156d44045c27500b1a23a7be2056e5e4/examples/animation-frames/README.md) with `--frame-index`; APNG index zero is disclosed, later APNG frames are unsupported.
 
 ## Example
 
@@ -50,6 +50,8 @@ print(d.to_text())
 ```
 
 The output includes `QR: https://sathvikc.github.io/lume-js/`. [Other actual image descriptors](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/examples/SHOWCASE.md) illustrate what transfers into text and what gets lost.
+
+If adjacent columns interleave, use `--ocr-order engine` to preserve Tesseract sequence (not verified human order). [See the example](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/examples/ocr-engine-order/README.md).
 
 ## Locate a crop in another image
 
@@ -134,17 +136,17 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/docs/guides/mcp.md)
+- [MCP setup](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
@@ -154,19 +156,19 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="read-a-code"></a>
 <a name="locate-words-in-dense-documents"></a>
 <a name="ordinary-photographs-and-diagrams"></a>
-- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/docs/reference/reading-images.md)
+- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/reading-images.md)
 
 <a name="plugins"></a>
 - [Plugins](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/docs/reference/plugins.md)
 
 <a name="design-notes"></a>
-- [Architecture and design](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/docs/ARCHITECTURE.md)
+- [Architecture and design](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/ARCHITECTURE.md)
 
 ## Benchmark
 
 <a name="what-the-scores-cover"></a>
 
-We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
+We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
 
 ## What it deliberately won't do
 
@@ -179,7 +181,7 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/c5c16022284d4a48f5017234e4b0a7942a51a6ae/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/CHANGELOG.md) for changes.
 
 ## License
 
