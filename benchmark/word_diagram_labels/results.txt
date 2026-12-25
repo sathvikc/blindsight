@@ -1,0 +1,88 @@
+geometry controls 7
+FlowChart {'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 0, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups []
+GettingStarted_workflow {'nodes_annotated': 7, 'nodes_detected': 0, 'nodes_mapped': 0, 'recognized_words': 50, 'ungraded_words': 33, 'graded_exact_words': 14, 'word_negative_ok': 1, 'center_negative_ok': 1, 'line_negative_ok': 1, 'word_miss': 13, 'center_miss': 13, 'line_miss': 13, 'spatial_text_mismatch': 3, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'expected_paths': 6, 'scoped_graphs': 0} groups []
+Consensus_Flowchart {'nodes_annotated': 2, 'nodes_detected': 2, 'nodes_mapped': 2, 'recognized_words': 28, 'ungraded_words': 19, 'graded_exact_words': 9, 'word_negative_ok': 3, 'center_negative_ok': 3, 'line_negative_ok': 3, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_miss': 6, 'complete_exact_nodes': 2, 'runtime_group_parity': 1, 'expected_paths': 1, 'observed_paths': 1, 'fully_exact_paths': 1, 'runtime_exact_path_queries': 1, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [3, 4, 5], 'words': ['Make', 'an', 'edit']}, {'node': 1, 'indices': [7, 8, 9], 'words': ['Seek', 'a', 'compromise']}]
+Flowgorithm_Input_Process_Output {'nodes_annotated': 3, 'nodes_detected': 9, 'nodes_mapped': 3, 'recognized_words': 41, 'graded_exact_words': 16, 'word_negative_ok': 9, 'center_negative_ok': 9, 'line_negative_ok': 9, 'ungraded_words': 24, 'eligible_exact_words': 7, 'eligible_exact_correct': 7, 'word_correct': 7, 'center_correct': 7, 'line_correct': 5, 'line_miss': 2, 'ungraded_associated': 3, 'spatial_text_mismatch': 1, 'complete_exact_nodes': 2, 'runtime_group_parity': 1, 'expected_paths': 1, 'scoped_graphs': 0} groups [{'node': 3, 'indices': [10, 11], 'words': ['Real', 'fahrenheit']}, {'node': 7, 'indices': [14, 15], 'words': ['Real', 'celsius']}, {'node': 8, 'indices': [22, 23, 24, 25, 26, 27, 28], 'words': ['celsius', '=', '(fahrenheit', '-', '32)', '*', '5/9']}]
+CPT_Hardware-InputOutput {'nodes_annotated': 1, 'nodes_detected': 0, 'nodes_mapped': 0, 'recognized_words': 1, 'graded_exact_words': 1, 'word_negative_ok': 1, 'center_negative_ok': 1, 'line_negative_ok': 1, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups []
+Compiled_Code_Flow_Diagram {'nodes_annotated': 2, 'nodes_detected': 0, 'nodes_mapped': 0, 'recognized_words': 0, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups []
+General_Feedback_Loop {'nodes_annotated': 1, 'nodes_detected': 0, 'nodes_mapped': 0, 'recognized_words': 1, 'graded_exact_words': 1, 'word_negative_ok': 1, 'center_negative_ok': 1, 'line_negative_ok': 1, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups []
+Cups_simple {'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 11, 'graded_exact_words': 6, 'eligible_exact_words': 2, 'eligible_exact_correct': 2, 'word_correct': 2, 'center_correct': 2, 'line_correct': 2, 'word_negative_ok': 4, 'center_negative_ok': 4, 'line_negative_ok': 4, 'ungraded_words': 5, 'complete_exact_nodes': 2, 'runtime_group_parity': 1, 'expected_paths': 3, 'observed_paths': 1, 'fully_exact_paths': 1, 'runtime_exact_path_queries': 1, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0], 'words': ['Scheduler/Spooler']}, {'node': 1, 'indices': [3], 'words': ['Filters']}]
+Wireless_power_system {'nodes_annotated': 2, 'nodes_detected': 2, 'nodes_mapped': 2, 'recognized_words': 9, 'graded_exact_words': 9, 'word_negative_ok': 9, 'center_negative_ok': 9, 'line_negative_ok': 9, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups []
+Tuned_radio_frequency_(TRF)_receiver_block_diagram_2 {'nodes_annotated': 4, 'nodes_detected': 5, 'nodes_mapped': 4, 'recognized_words': 7, 'graded_exact_words': 7, 'word_negative_ok': 7, 'center_negative_ok': 7, 'line_negative_ok': 7, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups []
+synthetic_00 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 6, 'graded_exact_words': 6, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_miss': 6, 'complete_exact_nodes': 3, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'fully_exact_paths': 2, 'runtime_exact_path_queries': 2, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0, 1], 'words': ['Open', 'queue']}, {'node': 1, 'indices': [2, 3], 'words': ['Read', 'items']}, {'node': 2, 'indices': [4, 5], 'words': ['Write', 'report']}]
+synthetic_01 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 6, 'graded_exact_words': 6, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_correct': 6, 'complete_exact_nodes': 3, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'fully_exact_paths': 2, 'runtime_exact_path_queries': 2, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0, 1], 'words': ['Load', 'input']}, {'node': 1, 'indices': [2, 3], 'words': ['Filter', 'records']}, {'node': 2, 'indices': [4, 5], 'words': ['Save', 'output']}]
+synthetic_02 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'oracle_negative': 1, 'oracle_word_negative_ok': 1, 'oracle_center_negative_ok': 1, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 6, 'graded_exact_words': 6, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_miss': 6, 'complete_exact_nodes': 3, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'fully_exact_paths': 2, 'runtime_exact_path_queries': 2, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0, 1], 'words': ['Load', 'input']}, {'node': 1, 'indices': [2, 3], 'words': ['Filter', 'records']}, {'node': 2, 'indices': [4, 5], 'words': ['Save', 'output']}]
+synthetic_03 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'oracle_negative': 2, 'oracle_word_negative_ok': 2, 'oracle_center_negative_ok': 2, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 8, 'graded_exact_words': 8, 'word_negative_ok': 2, 'center_negative_ok': 2, 'line_negative_ok': 2, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_miss': 2, 'line_correct': 4, 'complete_exact_nodes': 3, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'fully_exact_paths': 2, 'runtime_exact_path_queries': 2, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [2, 3], 'words': ['Open', 'queue']}, {'node': 1, 'indices': [4, 5], 'words': ['Read', 'items']}, {'node': 2, 'indices': [6, 7], 'words': ['Write', 'report']}]
+synthetic_04 {'oracle_positive': 9, 'oracle_word_correct': 9, 'oracle_center_correct': 9, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 9, 'graded_exact_words': 9, 'eligible_exact_words': 9, 'eligible_exact_correct': 9, 'word_correct': 9, 'center_correct': 9, 'line_miss': 6, 'line_correct': 3, 'complete_exact_nodes': 2, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0, 1], 'words': ['Load', 'input']}, {'node': 1, 'indices': [2, 3], 'words': ['Filter', 'records']}, {'node': 2, 'indices': [4, 5], 'words': ['Save', 'output']}, {'node': 1, 'indices': [6, 7, 8], 'words': ['A', 'second', 'line']}]
+synthetic_05 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'oracle_negative': 1, 'oracle_word_negative_ok': 1, 'oracle_center_negative_ok': 1, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 7, 'graded_exact_words': 7, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_correct': 6, 'word_negative_ok': 1, 'center_negative_ok': 1, 'line_negative_ok': 1, 'complete_exact_nodes': 3, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'fully_exact_paths': 2, 'runtime_exact_path_queries': 2, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0, 1], 'words': ['Load', 'input']}, {'node': 1, 'indices': [3, 4], 'words': ['Filter', 'records']}, {'node': 2, 'indices': [5, 6], 'words': ['Save', 'output']}]
+synthetic_06 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 6, 'graded_exact_words': 6, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_miss': 6, 'complete_exact_nodes': 3, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'fully_exact_paths': 2, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0, 1], 'words': ['Same', 'label']}, {'node': 1, 'indices': [2, 3], 'words': ['Same', 'label']}, {'node': 2, 'indices': [4, 5], 'words': ['Write', 'report']}]
+synthetic_07 {'nodes_annotated': 0, 'nodes_detected': 0, 'nodes_mapped': 0, 'recognized_words': 4, 'ungraded_words': 4, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups []
+synthetic_08 {'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 0, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 2, 'scoped_graphs': 0} groups []
+synthetic_09 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'oracle_negative': 1, 'oracle_word_negative_ok': 1, 'oracle_center_negative_ok': 1, 'nodes_annotated': 3, 'nodes_detected': 2, 'nodes_mapped': 2, 'recognized_words': 7, 'graded_exact_words': 7, 'word_miss': 2, 'center_miss': 2, 'line_miss': 2, 'word_negative_ok': 1, 'center_negative_ok': 1, 'line_negative_ok': 1, 'eligible_exact_words': 4, 'eligible_exact_correct': 4, 'word_correct': 4, 'center_correct': 4, 'line_correct': 4, 'complete_exact_nodes': 2, 'runtime_group_parity': 1, 'expected_paths': 2, 'observed_paths': 1, 'fully_exact_paths': 1, 'runtime_exact_path_queries': 1, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [3, 4], 'words': ['Read', 'items']}, {'node': 1, 'indices': [5, 6], 'words': ['Write', 'report']}]
+synthetic_10 {'oracle_positive': 6, 'oracle_word_correct': 6, 'oracle_center_correct': 6, 'nodes_annotated': 3, 'nodes_detected': 3, 'nodes_mapped': 3, 'recognized_words': 6, 'graded_exact_words': 6, 'eligible_exact_words': 6, 'eligible_exact_correct': 6, 'word_correct': 6, 'center_correct': 6, 'line_miss': 6, 'complete_exact_nodes': 3, 'runtime_group_parity': 1, 'scoped_graphs': 0} groups [{'node': 0, 'indices': [0, 1], 'words': ['Load', 'input']}, {'node': 1, 'indices': [2, 3], 'words': ['Filter', 'records']}, {'node': 2, 'indices': [4, 5], 'words': ['Save', 'output']}]
+synthetic_11 {'oracle_negative': 6, 'oracle_word_negative_ok': 6, 'oracle_center_negative_ok': 6, 'nodes_annotated': 4, 'nodes_detected': 4, 'nodes_mapped': 4, 'recognized_words': 6, 'graded_exact_words': 6, 'word_negative_ok': 6, 'center_negative_ok': 6, 'line_negative_ok': 6, 'complete_exact_nodes': 0, 'runtime_group_parity': 1, 'scoped_graphs': 1, 'runtime_scoped_query': 1} groups []
+totals {
+  "public": {
+    "center_correct": 15,
+    "center_miss": 13,
+    "center_negative_ok": 35,
+    "complete_exact_nodes": 6,
+    "eligible_exact_correct": 15,
+    "eligible_exact_words": 15,
+    "expected_paths": 11,
+    "fully_exact_paths": 2,
+    "graded_exact_words": 63,
+    "line_correct": 7,
+    "line_miss": 21,
+    "line_negative_ok": 35,
+    "nodes_annotated": 28,
+    "nodes_detected": 24,
+    "nodes_mapped": 17,
+    "observed_paths": 2,
+    "recognized_words": 148,
+    "runtime_exact_path_queries": 2,
+    "runtime_group_parity": 10,
+    "scoped_graphs": 0,
+    "spatial_text_mismatch": 4,
+    "ungraded_associated": 3,
+    "ungraded_words": 81,
+    "word_correct": 15,
+    "word_miss": 13,
+    "word_negative_ok": 35
+  },
+  "synthetic": {
+    "center_correct": 55,
+    "center_miss": 2,
+    "center_negative_ok": 10,
+    "complete_exact_nodes": 25,
+    "eligible_exact_correct": 55,
+    "eligible_exact_words": 55,
+    "expected_paths": 18,
+    "fully_exact_paths": 13,
+    "graded_exact_words": 67,
+    "line_correct": 23,
+    "line_miss": 34,
+    "line_negative_ok": 10,
+    "nodes_annotated": 34,
+    "nodes_detected": 33,
+    "nodes_mapped": 33,
+    "observed_paths": 17,
+    "oracle_center_correct": 57,
+    "oracle_center_negative_ok": 11,
+    "oracle_negative": 11,
+    "oracle_positive": 57,
+    "oracle_word_correct": 57,
+    "oracle_word_negative_ok": 11,
+    "recognized_words": 71,
+    "runtime_exact_path_queries": 11,
+    "runtime_group_parity": 12,
+    "runtime_scoped_query": 1,
+    "scoped_graphs": 1,
+    "ungraded_words": 4,
+    "word_correct": 55,
+    "word_miss": 2,
+    "word_negative_ok": 10
+  }
+}
+public fully exact path sources ['Consensus_Flowchart', 'Cups_simple']
+gate {'synthetic_oracle_recall': True, 'synthetic_oracle_zero_wrong': True, 'synthetic_paths': True, 'synthetic_actual_zero_wrong': True, 'public_paths': True, 'public_eligible': True, 'public_zero_wrong': True} PASS

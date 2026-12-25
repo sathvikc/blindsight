@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.16.0] — Unreleased
+
+### Added
+
+- Python descriptors can associate selected OCR word extents with measured diagram boxes and query witnessed paths between unique observed word sequences. Optional scoped queries remain frame-local. No new extraction or OCR calls. [Usage](docs/reference/geometry.md#find-a-route-between-observed-words-python); [evidence and misses](benchmark/word_diagram_labels/README.md).
+
 ## [0.15.0] — Unreleased
 
 ### Added

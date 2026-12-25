@@ -91,3 +91,43 @@ The example cuts one stroke and repeats extraction. The first-to-last route disa
 MCP: `{"source":"demo-scopes/whole.png","modules":["scoped_diagram"],"format":"json"}` with `describe_image`. No OCR or model is used by this module. The original `diagram`, `containment` and default extraction stay unchanged.
 
 On [frozen confirmation cases](../../benchmark/scoped_diagrams/README.md), 14/15 complete synthetic route questions were recovered, up from 0/15 for the whole-image baseline; all 21 measured negative answers were preserved. On eight public sources, the 2 positive route questions remained unanswered; 3 of 5 negative questions were measured and 2 abstained, unchanged from the baseline. This is a bounded geometry capability, not general image or diagram understanding.
+
+## Find a route between observed words (Python)
+
+If a box contains recognized words, you can query those words instead of
+looking up its numeric node ID. Extract OCR and diagram geometry together.
+
+```python
+from blindsight import extract
+
+d = extract("flowchart.png", modules=["ocr", "diagram"], ocr_word_extents=True)
+print(d.diagram_word_evidence())
+print(d.diagram_word_path(["Read", "file"], ["Write"]))
+```
+
+The evidence records list each OCR word's original index, text, status and
+candidate box IDs. A definite word's full measured extent fits inside exactly
+one observed rectangular box, with a small boundary margin. Other words are
+`ambiguous`, `outside`, `outside_image` or `no_extent`. Contiguous definite
+words in the original OCR order form groups; separate groups are not joined.
+
+The query follows the existing directed diagram links between two exact,
+unique definite word groups. Duplicate groups, unavailable or truncated OCR,
+unlocated extents, separate groups on an endpoint or missing paths return
+`None`. It returns `frames`, `links` and route `nodes` with their observed
+groups and any ambiguous word indices. A node can have no recognized words.
+Those groups are not guaranteed complete or true node labels. For a local
+graph, select `scoped_diagram` instead and supply `frame=...`; IDs stay local
+to that frame. No cross-frame links.
+
+Both methods use the existing extraction only. The word/box comparison is
+capped at 250,000 pairs; evidence then marks `budget_exceeded` and path queries
+return `None`. CLI and MCP can return the underlying OCR and graph JSON
+(`--ocr-word-extents` or `ocr_word_extents: true`); these query methods are
+Python-only. No new OCR, model, dependencies or default output changes.
+
+In [fresh confirmation tests](../../benchmark/word_diagram_labels/README.md),
+only 2/11 expected public paths had exact words throughout. The synthetic
+complete evidence recovered 13/18; 11/18 were unique endpoint queries.
+Public word centers tied full extents on graded detections, but full extents
+can reject boundary crossings a center alone cannot establish.

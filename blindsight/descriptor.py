@@ -271,6 +271,77 @@ class ImageDescriptor:
             return None
         return {"frames": _frame_ancestry(parents, frame), "links": links}
 
+    def _diagram_word_graph(self, frame: int | None):
+        """Return one measured graph and its frame ancestry, never join scopes."""
+        if frame is None:
+            result = self.get("diagram")
+            return (result.data, []) if result is not None and result.available else None
+        result = self.get("scoped_diagram")
+        if result is None or not result.available:
+            return None
+        parents, by_frame = _scoped_graphs(result.data)
+        if not _valid_id(frame, len(parents)):
+            raise ValueError("expected scoped diagram frame ID")
+        if frame not in by_frame:
+            return None
+        return by_frame[frame], _frame_ancestry(parents, frame)
+
+    def diagram_word_evidence(self, *, frame: int | None = None) -> dict | None:
+        """Associate existing measured word extents with uniquely containing boxes.
+
+        Select diagram (or scoped_diagram) and OCR with ocr_word_extents=True.
+        Words, groups and IDs are observed evidence, not inferred node labels.
+        None means required evidence was omitted or unavailable.
+        """
+        from .diagram_words import evidence
+
+        selected = self._diagram_word_graph(frame)
+        ocr = self.get("ocr")
+        if selected is None or ocr is None or not ocr.available:
+            return None
+        graph, frames = selected
+        return evidence(graph, ocr.data, frames)
+
+    def diagram_word_path(self, start: list[str] | tuple[str, ...],
+                          end: list[str] | tuple[str, ...], *,
+                          frame: int | None = None, directed: bool = True) -> dict | None:
+        """Follow existing links between uniquely observed word sequences.
+
+        Exact consecutive OCR tokens must match one definite group at each
+        endpoint. Missing, duplicate, truncated or unsupported evidence returns None.
+        Returns measured link IDs and the observed groups for each route node;
+        intermediate nodes may have no recognized tokens. Ambiguous word indices
+        are reported separately; this does not assert complete labels or causality.
+        """
+        from .diagram_words import evidence, tokens, unique_node
+
+        a, b = tokens(start), tokens(end)
+        if type(directed) is not bool:
+            raise ValueError("directed must be a boolean")
+        selected = self._diagram_word_graph(frame)
+        ocr = self.get("ocr")
+        if selected is None or ocr is None or not ocr.available:
+            return None
+        graph, frames = selected
+        info = evidence(graph, ocr.data, frames)
+        if info is None:
+            return None
+        u, v = unique_node(info, a), unique_node(info, b)
+        if u is None or v is None:
+            return None
+        links = _diagram_path(graph, u, v, directed=directed)
+        if links is None:
+            return None
+        ids = [u]
+        for i in links:
+            x, y = graph["links"][i]["ends"]
+            ids.append(y if x == ids[-1] else x)
+        return {"frames": frames, "links": links,
+                "nodes": [{"node": i, "groups": [g for g in info["groups"] if g["node"] == i],
+                           "ambiguous_words": [r["word"] for r in info["words"]
+                                               if r["status"] == "ambiguous" and i in r["candidates"]]}
+                          for i in ids]}
+
     def to_text(self, *, max_chars: int | None = None) -> str:
         """Render the descriptor as a single LLM-friendly text block."""
         from .formatter import to_text
