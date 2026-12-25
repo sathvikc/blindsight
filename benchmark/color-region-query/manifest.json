@@ -1,0 +1,4530 @@
+{
+  "sources": {
+    "cdc-562-2.png": {
+      "url": "https://www.cdc.gov/nchs/images/databriefs/561-570/db562-fig2.png",
+      "family": "CDC",
+      "credit": "https://www.cdc.gov/nchs/products/databriefs/db562.htm",
+      "sha256": "e7cf35cffaec5e6fb3c240499341a3bf86a2d5409c944282f32bf2094de1e7cc",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "cdc-556-1.png": {
+      "url": "https://www.cdc.gov/nchs/images/databriefs/551-560/db556-fig1.png",
+      "family": "CDC",
+      "credit": "https://www.cdc.gov/nchs/products/databriefs/db556.htm",
+      "sha256": "b801ad156b31ea540b73bfe8fa80587dc5bdb47727f06d39a1b35bd40e50e228",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "cdc-549-1.png": {
+      "url": "https://www.cdc.gov/nchs/images/databriefs/501-550/db549-fig1.png",
+      "family": "CDC",
+      "credit": "https://www.cdc.gov/nchs/products/databriefs/db549.htm",
+      "sha256": "4501c8c9798dd7682fe6373b1f886a4af2f7ee7384f886bf02795d58f0f5d1ba",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "census.png": {
+      "url": "https://www2.census.gov/programs-surveys/demo/tables/p60/287/figure6.png",
+      "family": "Census",
+      "credit": "Census P60-287, figure 6",
+      "sha256": "8cd7d0bee8ca2bc8763a946de3e9f4d1b4a7795059e3bb0e60ede388b92e2cbd",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "census-map.pdf": {
+      "url": "https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf",
+      "family": "Census",
+      "credit": "Census Regions and Divisions of the United States",
+      "sha256": "64a2772bb1fccf8d43de19354767c468bb654653e0f5b29d05af7574838acf96",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "census-ui.pdf": {
+      "url": "https://www.census.gov/econ/indicators/econindex/Census_IDEA_User_Guide.pdf",
+      "family": "Census",
+      "credit": "Census IDEA User Guide page 2, example screenshots",
+      "sha256": "cd4e1bbd1e20a00777ca7be7f64168005eff8d0af2fb9edccbadb9778e05afc4",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "noaa.pdf": {
+      "url": "https://www.weather.gov/media/erh/ta/ta2010-02.pdf",
+      "family": "NOAA",
+      "credit": "NOAA technical attachment 2010-02 p17, figure 7",
+      "sha256": "88c9f92d5b081d623e97af68d27157b81c2e88913bf716557408979fde0b60b1",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "nasa.pdf": {
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/04/10.06_SMDTownhallTZSlides.pdf",
+      "family": "NASA",
+      "credit": "NASA Science Mission Directorate town hall slides p6, color-coded science fleet",
+      "sha256": "84cada0a154524d701cfca30dd312572f406546f059ebd729667641d6d0ae4b2",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "nasa-photo.png": {
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/mars/downloadable_items/4/7/47246_1-PIA25286-InSights_Dusty_Solar_Panel.png",
+      "family": "NASA",
+      "credit": "NASA/JPL-Caltech PIA25286 InSight solar panel",
+      "sha256": "1e22bcd85df7a9970c89e488fc9b58c01a2e8c588f2bb6c6f4979226595bc5b9",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    },
+    "doe.png": {
+      "url": "https://www.energy.gov/sites/default/files/styles/full_article_width/public/2022-10/EM%20Org%20Chart_10-04-2022.png?itok=MTnK0fGK",
+      "family": "DOE",
+      "credit": "DOE EM public organization chart 2022-10-04",
+      "sha256": "f83123f2ed8fc0c33cb2dc270e6d3636ae1392273b66e8aa55f36f34569feade",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed"
+    }
+  },
+  "cases": [
+    {
+      "id": "bar-navy",
+      "image": "bar.png",
+      "source": "cdc-562-2.png",
+      "category": "real",
+      "size": [
+        975,
+        675
+      ],
+      "sha256": "af734469b33e88e763c7c89a2aae9bb5a0b32fc80c15e8e0aea71f6c6a5b0a92",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#002b5c",
+      "sample": [
+        287,
+        91
+      ],
+      "tolerance": 0,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 37620,
+        "components": 4,
+        "eligible_components": 4,
+        "regions": [
+          {
+            "box_pixels": [
+              276,
+              86,
+              300,
+              98
+            ],
+            "pixels": 288
+          },
+          {
+            "box_pixels": [
+              116,
+              217,
+              167,
+              481
+            ],
+            "pixels": 13464
+          },
+          {
+            "box_pixels": [
+              404,
+              220,
+              456,
+              481
+            ],
+            "pixels": 13572
+          },
+          {
+            "box_pixels": [
+              693,
+              283,
+              745,
+              481
+            ],
+            "pixels": 10296
+          }
+        ],
+        "mask_sha256": "37767ab03ba15437972d3b783b6d9ea7d62171df88b21cc0e4bd112e912aaf2e"
+      }
+    },
+    {
+      "id": "bar-green",
+      "image": "bar.png",
+      "source": "cdc-562-2.png",
+      "category": "real",
+      "size": [
+        975,
+        675
+      ],
+      "sha256": "af734469b33e88e763c7c89a2aae9bb5a0b32fc80c15e8e0aea71f6c6a5b0a92",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#6d9d31",
+      "sample": [
+        602,
+        91
+      ],
+      "tolerance": 0,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 42610,
+        "components": 4,
+        "eligible_components": 4,
+        "regions": [
+          {
+            "box_pixels": [
+              590,
+              86,
+              615,
+              98
+            ],
+            "pixels": 300
+          },
+          {
+            "box_pixels": [
+              520,
+              181,
+              571,
+              481
+            ],
+            "pixels": 15300
+          },
+          {
+            "box_pixels": [
+              231,
+              195,
+              283,
+              481
+            ],
+            "pixels": 14872
+          },
+          {
+            "box_pixels": [
+              809,
+              243,
+              860,
+              481
+            ],
+            "pixels": 12138
+          }
+        ],
+        "mask_sha256": "428c3f812b1b337f33c92f21516cab5978f196ef388ff07d1008b73ecda99a15"
+      }
+    },
+    {
+      "id": "bar-absent",
+      "image": "bar.png",
+      "source": "cdc-562-2.png",
+      "category": "real",
+      "size": [
+        975,
+        675
+      ],
+      "sha256": "af734469b33e88e763c7c89a2aae9bb5a0b32fc80c15e8e0aea71f6c6a5b0a92",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#ff00ff",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 0,
+        "components": 0,
+        "eligible_components": 0,
+        "regions": [],
+        "mask_sha256": "1c70078ab6193cef8b906d205935cf5e35960589a74069b9e4e3d11eead56a5d"
+      }
+    },
+    {
+      "id": "map-navy",
+      "image": "map.png",
+      "source": "cdc-556-1.png",
+      "category": "real",
+      "size": [
+        960,
+        726
+      ],
+      "sha256": "1fcd836238adbae7feb9ea726f622021e104e283db4f97ba7c0b13a1c067581f",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#002b5c",
+      "sample": [
+        483,
+        605
+      ],
+      "tolerance": 0,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 71547,
+        "components": 75,
+        "eligible_components": 21,
+        "regions": [
+          {
+            "box_pixels": [
+              86,
+              87,
+              188,
+              161
+            ],
+            "pixels": 4760
+          },
+          {
+            "box_pixels": [
+              200,
+              108,
+              361,
+              207
+            ],
+            "pixels": 11589
+          },
+          {
+            "box_pixels": [
+              57,
+              137,
+              182,
+              240
+            ],
+            "pixels": 7399
+          },
+          {
+            "box_pixels": [
+              281,
+              163,
+              285,
+              171
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              791,
+              166,
+              816,
+              213
+            ],
+            "pixels": 627
+          },
+          {
+            "box_pixels": [
+              108,
+              180,
+              115,
+              189
+            ],
+            "pixels": 51
+          },
+          {
+            "box_pixels": [
+              46,
+              217,
+              174,
+              432
+            ],
+            "pixels": 12263
+          },
+          {
+            "box_pixels": [
+              828,
+              223,
+              834,
+              235
+            ],
+            "pixels": 37
+          },
+          {
+            "box_pixels": [
+              104,
+              233,
+              203,
+              385
+            ],
+            "pixels": 8605
+          },
+          {
+            "box_pixels": [
+              187,
+              251,
+              274,
+              361
+            ],
+            "pixels": 6475
+          },
+          {
+            "box_pixels": [
+              541,
+              257,
+              603,
+              367
+            ],
+            "pixels": 4183
+          },
+          {
+            "box_pixels": [
+              781,
+              280,
+              795,
+              306
+            ],
+            "pixels": 81
+          },
+          {
+            "box_pixels": [
+              266,
+              282,
+              379,
+              371
+            ],
+            "pixels": 8078
+          },
+          {
+            "box_pixels": [
+              223,
+              316,
+              227,
+              324
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              326,
+              316,
+              333,
+              325
+            ],
+            "pixels": 51
+          },
+          {
+            "box_pixels": [
+              811,
+              359,
+              823,
+              374
+            ],
+            "pixels": 79
+          },
+          {
+            "box_pixels": [
+              171,
+              500,
+              270,
+              614
+            ],
+            "pixels": 6427
+          },
+          {
+            "box_pixels": [
+              241,
+              558,
+              245,
+              567
+            ],
+            "pixels": 26
+          },
+          {
+            "box_pixels": [
+              472,
+              599,
+              495,
+              609
+            ],
+            "pixels": 230
+          },
+          {
+            "box_pixels": [
+              399,
+              626,
+              414,
+              644
+            ],
+            "pixels": 143
+          },
+          {
+            "box_pixels": [
+              301,
+              630,
+              310,
+              640
+            ],
+            "pixels": 21
+          }
+        ],
+        "mask_sha256": "eed9503d90c47557ad12f5b3e502526ec9bc60ac853852e1fe35f32a33af4542"
+      }
+    },
+    {
+      "id": "map-grayblue",
+      "image": "map.png",
+      "source": "cdc-556-1.png",
+      "category": "real",
+      "size": [
+        960,
+        726
+      ],
+      "sha256": "1fcd836238adbae7feb9ea726f622021e104e283db4f97ba7c0b13a1c067581f",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#8095ad",
+      "sample": [
+        483,
+        628
+      ],
+      "tolerance": 1,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 116264,
+        "components": 250,
+        "eligible_components": 42,
+        "regions": [
+          {
+            "box_pixels": [
+              162,
+              105,
+              254,
+              256
+            ],
+            "pixels": 6247
+          },
+          {
+            "box_pixels": [
+              821,
+              107,
+              876,
+              197
+            ],
+            "pixels": 2025
+          },
+          {
+            "box_pixels": [
+              454,
+              125,
+              553,
+              241
+            ],
+            "pixels": 6322
+          },
+          {
+            "box_pixels": [
+              359,
+              129,
+              462,
+              192
+            ],
+            "pixels": 5361
+          },
+          {
+            "box_pixels": [
+              411,
+              152,
+              418,
+              160
+            ],
+            "pixels": 48
+          },
+          {
+            "box_pixels": [
+              551,
+              164,
+              637,
+              200
+            ],
+            "pixels": 1087
+          },
+          {
+            "box_pixels": [
+              712,
+              172,
+              805,
+              249
+            ],
+            "pixels": 3290
+          },
+          {
+            "box_pixels": [
+              609,
+              186,
+              668,
+              268
+            ],
+            "pixels": 2880
+          },
+          {
+            "box_pixels": [
+              246,
+              198,
+              355,
+              288
+            ],
+            "pixels": 7605
+          },
+          {
+            "box_pixels": [
+              803,
+              204,
+              848,
+              228
+            ],
+            "pixels": 507
+          },
+          {
+            "box_pixels": [
+              207,
+              205,
+              213,
+              214
+            ],
+            "pixels": 48
+          },
+          {
+            "box_pixels": [
+              702,
+              237,
+              792,
+              296
+            ],
+            "pixels": 3172
+          },
+          {
+            "box_pixels": [
+              785,
+              248,
+              803,
+              291
+            ],
+            "pixels": 496
+          },
+          {
+            "box_pixels": [
+              803,
+              248,
+              820,
+              258
+            ],
+            "pixels": 47
+          },
+          {
+            "box_pixels": [
+              639,
+              253,
+              704,
+              327
+            ],
+            "pixels": 2813
+          },
+          {
+            "box_pixels": [
+              661,
+              282,
+              668,
+              291
+            ],
+            "pixels": 50
+          },
+          {
+            "box_pixels": [
+              748,
+              284,
+              779,
+              308
+            ],
+            "pixels": 282
+          },
+          {
+            "box_pixels": [
+              776,
+              289,
+              795,
+              315
+            ],
+            "pixels": 131
+          },
+          {
+            "box_pixels": [
+              577,
+              292,
+              584,
+              304
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              725,
+              293,
+              734,
+              302
+            ],
+            "pixels": 38
+          },
+          {
+            "box_pixels": [
+              676,
+              298,
+              791,
+              365
+            ],
+            "pixels": 2502
+          },
+          {
+            "box_pixels": [
+              476,
+              299,
+              581,
+              390
+            ],
+            "pixels": 5080
+          },
+          {
+            "box_pixels": [
+              770,
+              318,
+              779,
+              324
+            ],
+            "pixels": 23
+          },
+          {
+            "box_pixels": [
+              527,
+              332,
+              535,
+              341
+            ],
+            "pixels": 53
+          },
+          {
+            "box_pixels": [
+              664,
+              348,
+              797,
+              407
+            ],
+            "pixels": 3308
+          },
+          {
+            "box_pixels": [
+              159,
+              351,
+              264,
+              475
+            ],
+            "pixels": 8862
+          },
+          {
+            "box_pixels": [
+              252,
+              363,
+              360,
+              476
+            ],
+            "pixels": 9532
+          },
+          {
+            "box_pixels": [
+              361,
+              372,
+              497,
+              440
+            ],
+            "pixels": 5093
+          },
+          {
+            "box_pixels": [
+              496,
+              381,
+              572,
+              453
+            ],
+            "pixels": 3787
+          },
+          {
+            "box_pixels": [
+              294,
+              382,
+              515,
+              597
+            ],
+            "pixels": 21123
+          },
+          {
+            "box_pixels": [
+              681,
+              391,
+              758,
+              450
+            ],
+            "pixels": 1981
+          },
+          {
+            "box_pixels": [
+              442,
+              393,
+              450,
+              402
+            ],
+            "pixels": 53
+          },
+          {
+            "box_pixels": [
+              643,
+              399,
+              728,
+              487
+            ],
+            "pixels": 4240
+          },
+          {
+            "box_pixels": [
+              531,
+              401,
+              537,
+              404
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              538,
+              418,
+              542,
+              426
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              723,
+              418,
+              727,
+              426
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              694,
+              450,
+              698,
+              458
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              507,
+              453,
+              594,
+              528
+            ],
+            "pixels": 3130
+          },
+          {
+            "box_pixels": [
+              619,
+              480,
+              762,
+              586
+            ],
+            "pixels": 3871
+          },
+          {
+            "box_pixels": [
+              428,
+              488,
+              432,
+              497
+            ],
+            "pixels": 26
+          },
+          {
+            "box_pixels": [
+              729,
+              537,
+              733,
+              545
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              472,
+              623,
+              495,
+              634
+            ],
+            "pixels": 253
+          }
+        ],
+        "mask_sha256": "15e4c9a6bbcf1c6830e083479ce7bd98654781fb589982c7fbb249dc6b767571"
+      }
+    },
+    {
+      "id": "line-green",
+      "image": "line.png",
+      "source": "cdc-549-1.png",
+      "category": "real",
+      "size": [
+        960,
+        665
+      ],
+      "sha256": "aa878e3cb969c2115b4c74b36442075e711b7082f11a5256a7d39f0837e7ba41",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#6d9d31",
+      "sample": [
+        677,
+        330
+      ],
+      "tolerance": 6,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 4245,
+        "components": 1,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              117,
+              327,
+              881,
+              406
+            ],
+            "pixels": 4245
+          }
+        ],
+        "mask_sha256": "53d828f29f57dbf5a53308c82a55696ba126f492770c8808c6c6fd2a5d6d142c"
+      }
+    },
+    {
+      "id": "poverty-recession",
+      "image": "poverty.png",
+      "source": "census.png",
+      "category": "real",
+      "size": [
+        1502,
+        929
+      ],
+      "sha256": "b7795d06fcb3b5b5ab8600c06bbba78aaa5f4c308c7a268f27e0a8ea91c7f35b",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#dce6e7",
+      "sample": [
+        1184,
+        179
+      ],
+      "tolerance": 2,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 21619,
+        "components": 26,
+        "eligible_components": 22,
+        "regions": [
+          {
+            "box_pixels": [
+              1172,
+              169,
+              1192,
+              189
+            ],
+            "pixels": 400
+          },
+          {
+            "box_pixels": [
+              191,
+              218,
+              192,
+              610
+            ],
+            "pixels": 392
+          },
+          {
+            "box_pixels": [
+              193,
+              218,
+              230,
+              261
+            ],
+            "pixels": 1519
+          },
+          {
+            "box_pixels": [
+              963,
+              218,
+              982,
+              261
+            ],
+            "pixels": 817
+          },
+          {
+            "box_pixels": [
+              193,
+              262,
+              230,
+              304
+            ],
+            "pixels": 1427
+          },
+          {
+            "box_pixels": [
+              963,
+              262,
+              982,
+              304
+            ],
+            "pixels": 798
+          },
+          {
+            "box_pixels": [
+              193,
+              305,
+              230,
+              348
+            ],
+            "pixels": 1430
+          },
+          {
+            "box_pixels": [
+              963,
+              305,
+              982,
+              348
+            ],
+            "pixels": 817
+          },
+          {
+            "box_pixels": [
+              221,
+              308,
+              227,
+              316
+            ],
+            "pixels": 27
+          },
+          {
+            "box_pixels": [
+              193,
+              349,
+              230,
+              392
+            ],
+            "pixels": 1591
+          },
+          {
+            "box_pixels": [
+              963,
+              349,
+              982,
+              366
+            ],
+            "pixels": 279
+          },
+          {
+            "box_pixels": [
+              963,
+              368,
+              982,
+              392
+            ],
+            "pixels": 325
+          },
+          {
+            "box_pixels": [
+              193,
+              393,
+              230,
+              435
+            ],
+            "pixels": 1554
+          },
+          {
+            "box_pixels": [
+              963,
+              393,
+              982,
+              435
+            ],
+            "pixels": 708
+          },
+          {
+            "box_pixels": [
+              193,
+              436,
+              230,
+              479
+            ],
+            "pixels": 1591
+          },
+          {
+            "box_pixels": [
+              963,
+              436,
+              982,
+              479
+            ],
+            "pixels": 817
+          },
+          {
+            "box_pixels": [
+              193,
+              480,
+              230,
+              522
+            ],
+            "pixels": 1554
+          },
+          {
+            "box_pixels": [
+              963,
+              480,
+              982,
+              522
+            ],
+            "pixels": 798
+          },
+          {
+            "box_pixels": [
+              193,
+              523,
+              230,
+              566
+            ],
+            "pixels": 1591
+          },
+          {
+            "box_pixels": [
+              963,
+              523,
+              982,
+              566
+            ],
+            "pixels": 817
+          },
+          {
+            "box_pixels": [
+              193,
+              567,
+              230,
+              609
+            ],
+            "pixels": 1544
+          },
+          {
+            "box_pixels": [
+              963,
+              567,
+              982,
+              609
+            ],
+            "pixels": 798
+          }
+        ],
+        "mask_sha256": "e01c11511f11afc6acb96f5f01fa3702977066e4ded2b1b748bad26fb5424bf1"
+      }
+    },
+    {
+      "id": "poverty-orange",
+      "image": "poverty.png",
+      "source": "census.png",
+      "category": "real",
+      "size": [
+        1502,
+        929
+      ],
+      "sha256": "b7795d06fcb3b5b5ab8600c06bbba78aaa5f4c308c7a268f27e0a8ea91c7f35b",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#dc663d",
+      "sample": [
+        917,
+        379
+      ],
+      "tolerance": 12,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 3242,
+        "components": 3,
+        "eligible_components": 3,
+        "regions": [
+          {
+            "box_pixels": [
+              785,
+              339,
+              948,
+              384
+            ],
+            "pixels": 1124
+          },
+          {
+            "box_pixels": [
+              950,
+              354,
+              1116,
+              375
+            ],
+            "pixels": 1098
+          },
+          {
+            "box_pixels": [
+              1121,
+              356,
+              1275,
+              382
+            ],
+            "pixels": 1020
+          }
+        ],
+        "mask_sha256": "d0a9af81033bccf5166412a6f1c10536cb55c92095c01cadb3143a473e10dd39"
+      }
+    },
+    {
+      "id": "regions-west",
+      "image": "regions.png",
+      "source": "census-map.pdf",
+      "category": "real",
+      "size": [
+        1200,
+        928
+      ],
+      "sha256": "18d2e0f4cbea581bbaf9f5be8ebee762fb56f4c1c5ba002bebece265c4d0c018",
+      "recipe": {
+        "page": 1,
+        "max_side": 1200,
+        "crop": null
+      },
+      "color": "#a9cfd8",
+      "sample": [
+        922,
+        631
+      ],
+      "tolerance": 2,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 113753,
+        "components": 48,
+        "eligible_components": 25,
+        "regions": [
+          {
+            "box_pixels": [
+              171,
+              49,
+              268,
+              156
+            ],
+            "pixels": 5134
+          },
+          {
+            "box_pixels": [
+              270,
+              126,
+              291,
+              141
+            ],
+            "pixels": 67
+          },
+          {
+            "box_pixels": [
+              276,
+              137,
+              283,
+              146
+            ],
+            "pixels": 21
+          },
+          {
+            "box_pixels": [
+              207,
+              144,
+              214,
+              151
+            ],
+            "pixels": 25
+          },
+          {
+            "box_pixels": [
+              293,
+              144,
+              303,
+              154
+            ],
+            "pixels": 51
+          },
+          {
+            "box_pixels": [
+              289,
+              148,
+              296,
+              156
+            ],
+            "pixels": 25
+          },
+          {
+            "box_pixels": [
+              180,
+              224,
+              292,
+              306
+            ],
+            "pixels": 6259
+          },
+          {
+            "box_pixels": [
+              263,
+              245,
+              362,
+              408
+            ],
+            "pixels": 7565
+          },
+          {
+            "box_pixels": [
+              304,
+              248,
+              476,
+              357
+            ],
+            "pixels": 13745
+          },
+          {
+            "box_pixels": [
+              149,
+              277,
+              284,
+              389
+            ],
+            "pixels": 7941
+          },
+          {
+            "box_pixels": [
+              209,
+              333,
+              213,
+              339
+            ],
+            "pixels": 18
+          },
+          {
+            "box_pixels": [
+              352,
+              346,
+              469,
+              444
+            ],
+            "pixels": 9039
+          },
+          {
+            "box_pixels": [
+              313,
+              356,
+              317,
+              362
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              137,
+              364,
+              272,
+              597
+            ],
+            "pixels": 14637
+          },
+          {
+            "box_pixels": [
+              200,
+              382,
+              306,
+              546
+            ],
+            "pixels": 10215
+          },
+          {
+            "box_pixels": [
+              288,
+              403,
+              382,
+              522
+            ],
+            "pixels": 7371
+          },
+          {
+            "box_pixels": [
+              373,
+              437,
+              494,
+              533
+            ],
+            "pixels": 8770
+          },
+          {
+            "box_pixels": [
+              437,
+              486,
+              442,
+              492
+            ],
+            "pixels": 21
+          },
+          {
+            "box_pixels": [
+              256,
+              510,
+              370,
+              644
+            ],
+            "pixels": 10684
+          },
+          {
+            "box_pixels": [
+              356,
+              524,
+              472,
+              646
+            ],
+            "pixels": 11143
+          },
+          {
+            "box_pixels": [
+              909,
+              621,
+              933,
+              642
+            ],
+            "pixels": 504
+          },
+          {
+            "box_pixels": [
+              95,
+              730,
+              103,
+              736
+            ],
+            "pixels": 31
+          },
+          {
+            "box_pixels": [
+              127,
+              740,
+              136,
+              747
+            ],
+            "pixels": 30
+          },
+          {
+            "box_pixels": [
+              159,
+              753,
+              171,
+              760
+            ],
+            "pixels": 35
+          },
+          {
+            "box_pixels": [
+              174,
+              768,
+              197,
+              794
+            ],
+            "pixels": 314
+          }
+        ],
+        "mask_sha256": "a07545a62fa89b6fff0887e46a458e97e2c29daa4320a8cb792677c6c229f7a0"
+      }
+    },
+    {
+      "id": "regions-midwest",
+      "image": "regions.png",
+      "source": "census-map.pdf",
+      "category": "real",
+      "size": [
+        1200,
+        928
+      ],
+      "sha256": "18d2e0f4cbea581bbaf9f5be8ebee762fb56f4c1c5ba002bebece265c4d0c018",
+      "recipe": {
+        "page": 1,
+        "max_side": 1200,
+        "crop": null
+      },
+      "color": "#deb1b1",
+      "sample": [
+        949,
+        631
+      ],
+      "tolerance": 2,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 63506,
+        "components": 71,
+        "eligible_components": 23,
+        "regions": [
+          {
+            "box_pixels": [
+              579,
+              270,
+              685,
+              395
+            ],
+            "pixels": 6467
+          },
+          {
+            "box_pixels": [
+              477,
+              273,
+              586,
+              342
+            ],
+            "pixels": 6430
+          },
+          {
+            "box_pixels": [
+              682,
+              306,
+              777,
+              354
+            ],
+            "pixels": 1371
+          },
+          {
+            "box_pixels": [
+              531,
+              307,
+              535,
+              313
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              645,
+              320,
+              732,
+              414
+            ],
+            "pixels": 5011
+          },
+          {
+            "box_pixels": [
+              744,
+              338,
+              809,
+              426
+            ],
+            "pixels": 3706
+          },
+          {
+            "box_pixels": [
+              471,
+              339,
+              587,
+              413
+            ],
+            "pixels": 5368
+          },
+          {
+            "box_pixels": [
+              591,
+              366,
+              595,
+              376
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              599,
+              367,
+              605,
+              382
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              610,
+              376,
+              614,
+              384
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              587,
+              395,
+              688,
+              459
+            ],
+            "pixels": 5114
+          },
+          {
+            "box_pixels": [
+              468,
+              403,
+              604,
+              471
+            ],
+            "pixels": 6972
+          },
+          {
+            "box_pixels": [
+              777,
+              412,
+              845,
+              488
+            ],
+            "pixels": 3051
+          },
+          {
+            "box_pixels": [
+              671,
+              414,
+              737,
+              531
+            ],
+            "pixels": 4666
+          },
+          {
+            "box_pixels": [
+              733,
+              425,
+              775,
+              438
+            ],
+            "pixels": 257
+          },
+          {
+            "box_pixels": [
+              806,
+              451,
+              811,
+              456
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              774,
+              456,
+              779,
+              465
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              782,
+              456,
+              788,
+              465
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              601,
+              459,
+              711,
+              554
+            ],
+            "pixels": 6031
+          },
+          {
+            "box_pixels": [
+              732,
+              469,
+              781,
+              510
+            ],
+            "pixels": 898
+          },
+          {
+            "box_pixels": [
+              495,
+              470,
+              618,
+              535
+            ],
+            "pixels": 7344
+          },
+          {
+            "box_pixels": [
+              658,
+              507,
+              663,
+              513
+            ],
+            "pixels": 21
+          },
+          {
+            "box_pixels": [
+              939,
+              621,
+              961,
+              642
+            ],
+            "pixels": 462
+          }
+        ],
+        "mask_sha256": "d26dc31c13a5e1653bc8aa27da42d7fd866def08ceae1c4a27ff67a9383609a2"
+      }
+    },
+    {
+      "id": "ui-red-arrow",
+      "image": "ui.png",
+      "source": "census-ui.pdf",
+      "category": "real",
+      "size": [
+        928,
+        1200
+      ],
+      "sha256": "6fee647d04a6d8e8fb4be2f67070237aa34eb3d04643482a2c2015f291d1995c",
+      "recipe": {
+        "page": 2,
+        "max_side": 1200,
+        "crop": null
+      },
+      "color": "#fc4242",
+      "sample": [
+        525,
+        399
+      ],
+      "tolerance": 20,
+      "min_pixels": 8,
+      "truth": {
+        "matched_pixels": 196,
+        "components": 2,
+        "eligible_components": 2,
+        "regions": [
+          {
+            "box_pixels": [
+              524,
+              379,
+              534,
+              406
+            ],
+            "pixels": 95
+          },
+          {
+            "box_pixels": [
+              473,
+              388,
+              495,
+              409
+            ],
+            "pixels": 101
+          }
+        ],
+        "mask_sha256": "d2543d7d645103922fcc86755c58d420e01402f1a3317e0bede578da9dae0920"
+      }
+    },
+    {
+      "id": "hail-pink",
+      "image": "hail.png",
+      "source": "noaa.pdf",
+      "category": "real",
+      "size": [
+        928,
+        1200
+      ],
+      "sha256": "54e909a756bae99480e59b7c9be641e2f212d83f44c76e41d89403561fe119dc",
+      "recipe": {
+        "page": 17,
+        "max_side": 1200,
+        "crop": null
+      },
+      "color": "#deb2bb",
+      "sample": [
+        128,
+        619
+      ],
+      "tolerance": 12,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 21097,
+        "components": 42,
+        "eligible_components": 32,
+        "regions": [
+          {
+            "box_pixels": [
+              465,
+              197,
+              488,
+              239
+            ],
+            "pixels": 405
+          },
+          {
+            "box_pixels": [
+              503,
+              212,
+              535,
+              249
+            ],
+            "pixels": 533
+          },
+          {
+            "box_pixels": [
+              636,
+              223,
+              685,
+              256
+            ],
+            "pixels": 716
+          },
+          {
+            "box_pixels": [
+              472,
+              233,
+              563,
+              305
+            ],
+            "pixels": 2750
+          },
+          {
+            "box_pixels": [
+              686,
+              238,
+              742,
+              260
+            ],
+            "pixels": 633
+          },
+          {
+            "box_pixels": [
+              474,
+              240,
+              483,
+              260
+            ],
+            "pixels": 108
+          },
+          {
+            "box_pixels": [
+              580,
+              243,
+              627,
+              267
+            ],
+            "pixels": 660
+          },
+          {
+            "box_pixels": [
+              550,
+              251,
+              579,
+              270
+            ],
+            "pixels": 238
+          },
+          {
+            "box_pixels": [
+              620,
+              257,
+              669,
+              312
+            ],
+            "pixels": 599
+          },
+          {
+            "box_pixels": [
+              431,
+              266,
+              494,
+              310
+            ],
+            "pixels": 1070
+          },
+          {
+            "box_pixels": [
+              629,
+              281,
+              646,
+              306
+            ],
+            "pixels": 194
+          },
+          {
+            "box_pixels": [
+              522,
+              305,
+              582,
+              370
+            ],
+            "pixels": 1775
+          },
+          {
+            "box_pixels": [
+              372,
+              306,
+              436,
+              326
+            ],
+            "pixels": 519
+          },
+          {
+            "box_pixels": [
+              422,
+              311,
+              454,
+              332
+            ],
+            "pixels": 409
+          },
+          {
+            "box_pixels": [
+              633,
+              314,
+              692,
+              376
+            ],
+            "pixels": 1413
+          },
+          {
+            "box_pixels": [
+              674,
+              314,
+              697,
+              351
+            ],
+            "pixels": 387
+          },
+          {
+            "box_pixels": [
+              363,
+              316,
+              424,
+              372
+            ],
+            "pixels": 676
+          },
+          {
+            "box_pixels": [
+              418,
+              333,
+              443,
+              366
+            ],
+            "pixels": 687
+          },
+          {
+            "box_pixels": [
+              361,
+              347,
+              371,
+              376
+            ],
+            "pixels": 164
+          },
+          {
+            "box_pixels": [
+              583,
+              358,
+              635,
+              373
+            ],
+            "pixels": 531
+          },
+          {
+            "box_pixels": [
+              363,
+              366,
+              436,
+              455
+            ],
+            "pixels": 3196
+          },
+          {
+            "box_pixels": [
+              431,
+              367,
+              449,
+              428
+            ],
+            "pixels": 760
+          },
+          {
+            "box_pixels": [
+              523,
+              370,
+              572,
+              399
+            ],
+            "pixels": 993
+          },
+          {
+            "box_pixels": [
+              569,
+              372,
+              589,
+              381
+            ],
+            "pixels": 63
+          },
+          {
+            "box_pixels": [
+              372,
+              398,
+              385,
+              431
+            ],
+            "pixels": 166
+          },
+          {
+            "box_pixels": [
+              379,
+              430,
+              391,
+              453
+            ],
+            "pixels": 168
+          },
+          {
+            "box_pixels": [
+              209,
+              433,
+              246,
+              445
+            ],
+            "pixels": 209
+          },
+          {
+            "box_pixels": [
+              247,
+              434,
+              286,
+              476
+            ],
+            "pixels": 400
+          },
+          {
+            "box_pixels": [
+              193,
+              441,
+              213,
+              454
+            ],
+            "pixels": 124
+          },
+          {
+            "box_pixels": [
+              256,
+              471,
+              281,
+              486
+            ],
+            "pixels": 152
+          },
+          {
+            "box_pixels": [
+              237,
+              488,
+              256,
+              497
+            ],
+            "pixels": 88
+          },
+          {
+            "box_pixels": [
+              116,
+              613,
+              141,
+              625
+            ],
+            "pixels": 294
+          }
+        ],
+        "mask_sha256": "2513a491951ef1ed8ee0bca6a1d56e7484888241a2446f1faa3c3a468a370ad5"
+      }
+    },
+    {
+      "id": "hail-yellow",
+      "image": "hail.png",
+      "source": "noaa.pdf",
+      "category": "real",
+      "size": [
+        928,
+        1200
+      ],
+      "sha256": "54e909a756bae99480e59b7c9be641e2f212d83f44c76e41d89403561fe119dc",
+      "recipe": {
+        "page": 17,
+        "max_side": 1200,
+        "crop": null
+      },
+      "color": "#f0d892",
+      "sample": [
+        128,
+        563
+      ],
+      "tolerance": 8,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 23940,
+        "components": 42,
+        "eligible_components": 27,
+        "regions": [
+          {
+            "box_pixels": [
+              418,
+              208,
+              451,
+              255
+            ],
+            "pixels": 503
+          },
+          {
+            "box_pixels": [
+              339,
+              224,
+              360,
+              240
+            ],
+            "pixels": 89
+          },
+          {
+            "box_pixels": [
+              412,
+              243,
+              443,
+              276
+            ],
+            "pixels": 419
+          },
+          {
+            "box_pixels": [
+              335,
+              252,
+              383,
+              281
+            ],
+            "pixels": 733
+          },
+          {
+            "box_pixels": [
+              333,
+              265,
+              417,
+              324
+            ],
+            "pixels": 1342
+          },
+          {
+            "box_pixels": [
+              723,
+              280,
+              767,
+              314
+            ],
+            "pixels": 956
+          },
+          {
+            "box_pixels": [
+              302,
+              300,
+              339,
+              348
+            ],
+            "pixels": 702
+          },
+          {
+            "box_pixels": [
+              731,
+              316,
+              748,
+              342
+            ],
+            "pixels": 160
+          },
+          {
+            "box_pixels": [
+              486,
+              336,
+              493,
+              346
+            ],
+            "pixels": 38
+          },
+          {
+            "box_pixels": [
+              267,
+              337,
+              312,
+              391
+            ],
+            "pixels": 1414
+          },
+          {
+            "box_pixels": [
+              294,
+              348,
+              328,
+              393
+            ],
+            "pixels": 471
+          },
+          {
+            "box_pixels": [
+              671,
+              367,
+              742,
+              428
+            ],
+            "pixels": 1457
+          },
+          {
+            "box_pixels": [
+              264,
+              392,
+              314,
+              433
+            ],
+            "pixels": 990
+          },
+          {
+            "box_pixels": [
+              574,
+              396,
+              656,
+              429
+            ],
+            "pixels": 1780
+          },
+          {
+            "box_pixels": [
+              191,
+              403,
+              270,
+              426
+            ],
+            "pixels": 829
+          },
+          {
+            "box_pixels": [
+              558,
+              430,
+              656,
+              475
+            ],
+            "pixels": 3383
+          },
+          {
+            "box_pixels": [
+              496,
+              441,
+              564,
+              488
+            ],
+            "pixels": 1717
+          },
+          {
+            "box_pixels": [
+              467,
+              449,
+              497,
+              467
+            ],
+            "pixels": 273
+          },
+          {
+            "box_pixels": [
+              422,
+              455,
+              526,
+              511
+            ],
+            "pixels": 2995
+          },
+          {
+            "box_pixels": [
+              354,
+              491,
+              425,
+              561
+            ],
+            "pixels": 2364
+          },
+          {
+            "box_pixels": [
+              364,
+              494,
+              398,
+              516
+            ],
+            "pixels": 142
+          },
+          {
+            "box_pixels": [
+              416,
+              500,
+              434,
+              522
+            ],
+            "pixels": 200
+          },
+          {
+            "box_pixels": [
+              239,
+              501,
+              283,
+              521
+            ],
+            "pixels": 415
+          },
+          {
+            "box_pixels": [
+              284,
+              509,
+              295,
+              526
+            ],
+            "pixels": 71
+          },
+          {
+            "box_pixels": [
+              286,
+              529,
+              299,
+              546
+            ],
+            "pixels": 125
+          },
+          {
+            "box_pixels": [
+              353,
+              547,
+              367,
+              569
+            ],
+            "pixels": 133
+          },
+          {
+            "box_pixels": [
+              116,
+              558,
+              141,
+              569
+            ],
+            "pixels": 205
+          }
+        ],
+        "mask_sha256": "8c37a1094af6e2458da3caaf51f82366ee503894802975a50d22b01958eb1ec9"
+      }
+    },
+    {
+      "id": "fleet-turquoise",
+      "image": "fleet.png",
+      "source": "nasa.pdf",
+      "category": "real",
+      "size": [
+        1200,
+        675
+      ],
+      "sha256": "c54d83815ddfc7b9b1f4a77ba307c382faef821cba265190e6675332d2dca417",
+      "recipe": {
+        "page": 6,
+        "max_side": 1200,
+        "crop": null
+      },
+      "color": "#06bfd4",
+      "sample": [
+        1149,
+        477
+      ],
+      "tolerance": 12,
+      "min_pixels": 8,
+      "truth": {
+        "matched_pixels": 1224,
+        "components": 169,
+        "eligible_components": 65,
+        "regions": [
+          {
+            "box_pixels": [
+              170,
+              31,
+              173,
+              39
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              176,
+              31,
+              181,
+              39
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              186,
+              31,
+              191,
+              39
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              198,
+              31,
+              201,
+              39
+            ],
+            "pixels": 13
+          },
+          {
+            "box_pixels": [
+              47,
+              61,
+              49,
+              69
+            ],
+            "pixels": 9
+          },
+          {
+            "box_pixels": [
+              54,
+              61,
+              56,
+              69
+            ],
+            "pixels": 9
+          },
+          {
+            "box_pixels": [
+              61,
+              61,
+              65,
+              69
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              67,
+              61,
+              72,
+              69
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              73,
+              61,
+              79,
+              69
+            ],
+            "pixels": 23
+          },
+          {
+            "box_pixels": [
+              209,
+              61,
+              214,
+              69
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              215,
+              61,
+              220,
+              69
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              221,
+              61,
+              225,
+              69
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              228,
+              61,
+              233,
+              69
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              242,
+              61,
+              244,
+              69
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              245,
+              61,
+              247,
+              69
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              250,
+              61,
+              254,
+              69
+            ],
+            "pixels": 18
+          },
+          {
+            "box_pixels": [
+              257,
+              61,
+              262,
+              69
+            ],
+            "pixels": 13
+          },
+          {
+            "box_pixels": [
+              263,
+              61,
+              268,
+              69
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              236,
+              64,
+              241,
+              69
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              281,
+              90,
+              286,
+              96
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              275,
+              91,
+              279,
+              98
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              288,
+              91,
+              291,
+              99
+            ],
+            "pixels": 11
+          },
+          {
+            "box_pixels": [
+              295,
+              91,
+              299,
+              99
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              301,
+              91,
+              306,
+              99
+            ],
+            "pixels": 20
+          },
+          {
+            "box_pixels": [
+              308,
+              91,
+              314,
+              99
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              230,
+              121,
+              232,
+              128
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              236,
+              121,
+              241,
+              128
+            ],
+            "pixels": 18
+          },
+          {
+            "box_pixels": [
+              243,
+              121,
+              245,
+              126
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              246,
+              121,
+              248,
+              128
+            ],
+            "pixels": 9
+          },
+          {
+            "box_pixels": [
+              250,
+              121,
+              252,
+              128
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              257,
+              121,
+              262,
+              129
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              265,
+              121,
+              270,
+              128
+            ],
+            "pixels": 20
+          },
+          {
+            "box_pixels": [
+              272,
+              121,
+              277,
+              128
+            ],
+            "pixels": 18
+          },
+          {
+            "box_pixels": [
+              302,
+              121,
+              304,
+              128
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              309,
+              121,
+              314,
+              129
+            ],
+            "pixels": 23
+          },
+          {
+            "box_pixels": [
+              316,
+              121,
+              320,
+              128
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              322,
+              121,
+              324,
+              128
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              324,
+              121,
+              327,
+              129
+            ],
+            "pixels": 9
+          },
+          {
+            "box_pixels": [
+              187,
+              150,
+              192,
+              158
+            ],
+            "pixels": 25
+          },
+          {
+            "box_pixels": [
+              197,
+              150,
+              200,
+              158
+            ],
+            "pixels": 12
+          },
+          {
+            "box_pixels": [
+              202,
+              150,
+              209,
+              158
+            ],
+            "pixels": 24
+          },
+          {
+            "box_pixels": [
+              214,
+              150,
+              216,
+              158
+            ],
+            "pixels": 10
+          },
+          {
+            "box_pixels": [
+              218,
+              150,
+              220,
+              158
+            ],
+            "pixels": 11
+          },
+          {
+            "box_pixels": [
+              48,
+              151,
+              50,
+              158
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              54,
+              151,
+              56,
+              158
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              221,
+              151,
+              224,
+              158
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              161,
+              180,
+              166,
+              188
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              168,
+              180,
+              170,
+              188
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              172,
+              180,
+              176,
+              188
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              178,
+              180,
+              182,
+              188
+            ],
+            "pixels": 11
+          },
+          {
+            "box_pixels": [
+              226,
+              180,
+              231,
+              188
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              233,
+              180,
+              238,
+              188
+            ],
+            "pixels": 15
+          },
+          {
+            "box_pixels": [
+              240,
+              180,
+              242,
+              188
+            ],
+            "pixels": 10
+          },
+          {
+            "box_pixels": [
+              243,
+              180,
+              245,
+              188
+            ],
+            "pixels": 9
+          },
+          {
+            "box_pixels": [
+              254,
+              180,
+              259,
+              188
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              261,
+              180,
+              265,
+              188
+            ],
+            "pixels": 14
+          },
+          {
+            "box_pixels": [
+              267,
+              180,
+              272,
+              188
+            ],
+            "pixels": 20
+          },
+          {
+            "box_pixels": [
+              1145,
+              470,
+              1156,
+              481
+            ],
+            "pixels": 88
+          },
+          {
+            "box_pixels": [
+              77,
+              540,
+              80,
+              548
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              83,
+              540,
+              84,
+              548
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              86,
+              540,
+              91,
+              548
+            ],
+            "pixels": 13
+          },
+          {
+            "box_pixels": [
+              93,
+              540,
+              98,
+              548
+            ],
+            "pixels": 18
+          },
+          {
+            "box_pixels": [
+              99,
+              540,
+              104,
+              548
+            ],
+            "pixels": 13
+          },
+          {
+            "box_pixels": [
+              107,
+              540,
+              108,
+              548
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              117,
+              542,
+              121,
+              548
+            ],
+            "pixels": 8
+          }
+        ],
+        "mask_sha256": "3c2f84270c3bb2fca2523d483235c512cf27faba63ae3385f3971173e0a21652"
+      }
+    },
+    {
+      "id": "fleet-purple",
+      "image": "fleet.png",
+      "source": "nasa.pdf",
+      "category": "real",
+      "size": [
+        1200,
+        675
+      ],
+      "sha256": "c54d83815ddfc7b9b1f4a77ba307c382faef821cba265190e6675332d2dca417",
+      "recipe": {
+        "page": 6,
+        "max_side": 1200,
+        "crop": null
+      },
+      "color": "#a381df",
+      "sample": [
+        1149,
+        458
+      ],
+      "tolerance": 12,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 1268,
+        "components": 687,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              1145,
+              453,
+              1155,
+              464
+            ],
+            "pixels": 82
+          }
+        ],
+        "mask_sha256": "ee45f9a44ba4aa5d7938d9a024cb36632b6f75d615e44eb66a60a9f7ec334554"
+      }
+    },
+    {
+      "id": "org-green",
+      "image": "org.png",
+      "source": "doe.png",
+      "category": "real",
+      "size": [
+        1350,
+        1697
+      ],
+      "sha256": "78b0024efbada4e782f1fb94887702b3edba350874763c6c581a133e96bc1c46",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#00983c",
+      "sample": [
+        603,
+        206
+      ],
+      "tolerance": 1,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 135023,
+        "components": 226,
+        "eligible_components": 33,
+        "regions": [
+          {
+            "box_pixels": [
+              584,
+              183,
+              785,
+              252
+            ],
+            "pixels": 11449
+          },
+          {
+            "box_pixels": [
+              808,
+              260,
+              1007,
+              390
+            ],
+            "pixels": 21870
+          },
+          {
+            "box_pixels": [
+              935,
+              280,
+              942,
+              285
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              843,
+              340,
+              848,
+              347
+            ],
+            "pixels": 26
+          },
+          {
+            "box_pixels": [
+              897,
+              340,
+              904,
+              347
+            ],
+            "pixels": 41
+          },
+          {
+            "box_pixels": [
+              976,
+              343,
+              980,
+              350
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              584,
+              357,
+              797,
+              462
+            ],
+            "pixels": 17934
+          },
+          {
+            "box_pixels": [
+              703,
+              363,
+              706,
+              371
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              667,
+              431,
+              672,
+              436
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              696,
+              431,
+              700,
+              436
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              730,
+              431,
+              736,
+              436
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              741,
+              431,
+              745,
+              436
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              306,
+              490,
+              506,
+              657
+            ],
+            "pixels": 27621
+          },
+          {
+            "box_pixels": [
+              584,
+              490,
+              785,
+              657
+            ],
+            "pixels": 26243
+          },
+          {
+            "box_pixels": [
+              862,
+              490,
+              1062,
+              657
+            ],
+            "pixels": 28061
+          },
+          {
+            "box_pixels": [
+              357,
+              502,
+              362,
+              509
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              593,
+              502,
+              598,
+              509
+            ],
+            "pixels": 30
+          },
+          {
+            "box_pixels": [
+              891,
+              502,
+              896,
+              509
+            ],
+            "pixels": 30
+          },
+          {
+            "box_pixels": [
+              362,
+              505,
+              367,
+              512
+            ],
+            "pixels": 18
+          },
+          {
+            "box_pixels": [
+              599,
+              505,
+              604,
+              512
+            ],
+            "pixels": 21
+          },
+          {
+            "box_pixels": [
+              733,
+              505,
+              739,
+              512
+            ],
+            "pixels": 29
+          },
+          {
+            "box_pixels": [
+              762,
+              505,
+              765,
+              512
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              368,
+              524,
+              372,
+              532
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              927,
+              567,
+              932,
+              575
+            ],
+            "pixels": 36
+          },
+          {
+            "box_pixels": [
+              958,
+              567,
+              965,
+              575
+            ],
+            "pixels": 43
+          },
+          {
+            "box_pixels": [
+              442,
+              589,
+              447,
+              595
+            ],
+            "pixels": 20
+          },
+          {
+            "box_pixels": [
+              377,
+              590,
+              382,
+              595
+            ],
+            "pixels": 21
+          },
+          {
+            "box_pixels": [
+              744,
+              590,
+              749,
+              595
+            ],
+            "pixels": 21
+          },
+          {
+            "box_pixels": [
+              998,
+              590,
+              1003,
+              595
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              316,
+              608,
+              322,
+              616
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              628,
+              608,
+              634,
+              616
+            ],
+            "pixels": 32
+          },
+          {
+            "box_pixels": [
+              907,
+              609,
+              912,
+              616
+            ],
+            "pixels": 27
+          },
+          {
+            "box_pixels": [
+              693,
+              610,
+              700,
+              616
+            ],
+            "pixels": 16
+          }
+        ],
+        "mask_sha256": "d9c25743d28d88c075bd5d2cefcfd91d0f998e8ad7dd750fa5ff4553bf11a606"
+      }
+    },
+    {
+      "id": "org-gray",
+      "image": "org.png",
+      "source": "doe.png",
+      "category": "real",
+      "size": [
+        1350,
+        1697
+      ],
+      "sha256": "78b0024efbada4e782f1fb94887702b3edba350874763c6c581a133e96bc1c46",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#6a737b",
+      "sample": [
+        89,
+        757
+      ],
+      "tolerance": 2,
+      "min_pixels": 16,
+      "truth": {
+        "matched_pixels": 234021,
+        "components": 278,
+        "eligible_components": 31,
+        "regions": [
+          {
+            "box_pixels": [
+              84,
+              683,
+              283,
+              827
+            ],
+            "pixels": 24170
+          },
+          {
+            "box_pixels": [
+              306,
+              683,
+              506,
+              807
+            ],
+            "pixels": 22287
+          },
+          {
+            "box_pixels": [
+              584,
+              683,
+              785,
+              829
+            ],
+            "pixels": 24667
+          },
+          {
+            "box_pixels": [
+              862,
+              683,
+              1062,
+              807
+            ],
+            "pixels": 21388
+          },
+          {
+            "box_pixels": [
+              1078,
+              683,
+              1278,
+              807
+            ],
+            "pixels": 22636
+          },
+          {
+            "box_pixels": [
+              929,
+              702,
+              934,
+              707
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              1191,
+              712,
+              1197,
+              716
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              117,
+              721,
+              122,
+              729
+            ],
+            "pixels": 30
+          },
+          {
+            "box_pixels": [
+              377,
+              728,
+              381,
+              733
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              620,
+              739,
+              623,
+              746
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              1180,
+              749,
+              1186,
+              758
+            ],
+            "pixels": 38
+          },
+          {
+            "box_pixels": [
+              907,
+              762,
+              912,
+              769
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              1153,
+              771,
+              1158,
+              778
+            ],
+            "pixels": 28
+          },
+          {
+            "box_pixels": [
+              128,
+              784,
+              134,
+              791
+            ],
+            "pixels": 29
+          },
+          {
+            "box_pixels": [
+              686,
+              804,
+              691,
+              811
+            ],
+            "pixels": 27
+          },
+          {
+            "box_pixels": [
+              170,
+              808,
+              175,
+              812
+            ],
+            "pixels": 20
+          },
+          {
+            "box_pixels": [
+              584,
+              989,
+              785,
+              1133
+            ],
+            "pixels": 24618
+          },
+          {
+            "box_pixels": [
+              862,
+              1088,
+              1062,
+              1232
+            ],
+            "pixels": 24206
+          },
+          {
+            "box_pixels": [
+              629,
+              1093,
+              634,
+              1100
+            ],
+            "pixels": 30
+          },
+          {
+            "box_pixels": [
+              85,
+              1108,
+              285,
+              1231
+            ],
+            "pixels": 21819
+          },
+          {
+            "box_pixels": [
+              671,
+              1116,
+              676,
+              1121
+            ],
+            "pixels": 19
+          },
+          {
+            "box_pixels": [
+              134,
+              1147,
+              138,
+              1154
+            ],
+            "pixels": 21
+          },
+          {
+            "box_pixels": [
+              1000,
+              1172,
+              1004,
+              1177
+            ],
+            "pixels": 16
+          },
+          {
+            "box_pixels": [
+              940,
+              1190,
+              946,
+              1197
+            ],
+            "pixels": 29
+          },
+          {
+            "box_pixels": [
+              158,
+              1212,
+              163,
+              1219
+            ],
+            "pixels": 27
+          },
+          {
+            "box_pixels": [
+              982,
+              1213,
+              987,
+              1217
+            ],
+            "pixels": 17
+          },
+          {
+            "box_pixels": [
+              84,
+              1260,
+              283,
+              1384
+            ],
+            "pixels": 22419
+          },
+          {
+            "box_pixels": [
+              159,
+              1351,
+              164,
+              1358
+            ],
+            "pixels": 30
+          },
+          {
+            "box_pixels": [
+              584,
+              1378,
+              784,
+              1523
+            ],
+            "pixels": 23975
+          },
+          {
+            "box_pixels": [
+              660,
+              1497,
+              666,
+              1505
+            ],
+            "pixels": 30
+          },
+          {
+            "box_pixels": [
+              689,
+              1500,
+              694,
+              1505
+            ],
+            "pixels": 18
+          }
+        ],
+        "mask_sha256": "0035caa808a377c4afe8d02f6f93a17f148893b9c4879e70109e0e8b4b6f99c7"
+      }
+    },
+    {
+      "id": "photo-dust",
+      "image": "photo.png",
+      "source": "nasa-photo.png",
+      "category": "real-photo-challenge",
+      "size": [
+        1024,
+        1024
+      ],
+      "sha256": "49a9fe30651bb288bd1876eaee956b2b1fa50fe773a002b1be9decb217ac9128",
+      "recipe": {
+        "decode": "PNG, no resize"
+      },
+      "color": "#cf8355",
+      "sample": [
+        874,
+        273
+      ],
+      "tolerance": 8,
+      "min_pixels": 32,
+      "truth": {
+        "matched_pixels": 47378,
+        "components": 17662,
+        "eligible_components": 49,
+        "regions": [
+          {
+            "box_pixels": [
+              107,
+              107,
+              119,
+              117
+            ],
+            "pixels": 41
+          },
+          {
+            "box_pixels": [
+              49,
+              144,
+              60,
+              156
+            ],
+            "pixels": 33
+          },
+          {
+            "box_pixels": [
+              950,
+              201,
+              960,
+              216
+            ],
+            "pixels": 34
+          },
+          {
+            "box_pixels": [
+              710,
+              204,
+              720,
+              217
+            ],
+            "pixels": 39
+          },
+          {
+            "box_pixels": [
+              740,
+              220,
+              750,
+              234
+            ],
+            "pixels": 44
+          },
+          {
+            "box_pixels": [
+              700,
+              221,
+              714,
+              231
+            ],
+            "pixels": 38
+          },
+          {
+            "box_pixels": [
+              929,
+              223,
+              941,
+              237
+            ],
+            "pixels": 42
+          },
+          {
+            "box_pixels": [
+              715,
+              225,
+              724,
+              235
+            ],
+            "pixels": 33
+          },
+          {
+            "box_pixels": [
+              898,
+              238,
+              916,
+              254
+            ],
+            "pixels": 61
+          },
+          {
+            "box_pixels": [
+              657,
+              240,
+              670,
+              248
+            ],
+            "pixels": 34
+          },
+          {
+            "box_pixels": [
+              912,
+              240,
+              923,
+              249
+            ],
+            "pixels": 33
+          },
+          {
+            "box_pixels": [
+              777,
+              241,
+              784,
+              257
+            ],
+            "pixels": 38
+          },
+          {
+            "box_pixels": [
+              729,
+              243,
+              749,
+              260
+            ],
+            "pixels": 63
+          },
+          {
+            "box_pixels": [
+              1005,
+              244,
+              1019,
+              260
+            ],
+            "pixels": 43
+          },
+          {
+            "box_pixels": [
+              766,
+              245,
+              777,
+              257
+            ],
+            "pixels": 35
+          },
+          {
+            "box_pixels": [
+              866,
+              255,
+              879,
+              267
+            ],
+            "pixels": 38
+          },
+          {
+            "box_pixels": [
+              920,
+              256,
+              934,
+              266
+            ],
+            "pixels": 35
+          },
+          {
+            "box_pixels": [
+              1004,
+              256,
+              1017,
+              268
+            ],
+            "pixels": 35
+          },
+          {
+            "box_pixels": [
+              768,
+              257,
+              775,
+              269
+            ],
+            "pixels": 36
+          },
+          {
+            "box_pixels": [
+              787,
+              257,
+              799,
+              274
+            ],
+            "pixels": 37
+          },
+          {
+            "box_pixels": [
+              959,
+              264,
+              969,
+              281
+            ],
+            "pixels": 44
+          },
+          {
+            "box_pixels": [
+              825,
+              266,
+              834,
+              280
+            ],
+            "pixels": 39
+          },
+          {
+            "box_pixels": [
+              858,
+              271,
+              873,
+              288
+            ],
+            "pixels": 57
+          },
+          {
+            "box_pixels": [
+              926,
+              274,
+              939,
+              286
+            ],
+            "pixels": 40
+          },
+          {
+            "box_pixels": [
+              735,
+              276,
+              745,
+              288
+            ],
+            "pixels": 32
+          },
+          {
+            "box_pixels": [
+              749,
+              277,
+              766,
+              287
+            ],
+            "pixels": 42
+          },
+          {
+            "box_pixels": [
+              801,
+              284,
+              817,
+              292
+            ],
+            "pixels": 48
+          },
+          {
+            "box_pixels": [
+              830,
+              290,
+              845,
+              301
+            ],
+            "pixels": 32
+          },
+          {
+            "box_pixels": [
+              673,
+              293,
+              689,
+              303
+            ],
+            "pixels": 33
+          },
+          {
+            "box_pixels": [
+              757,
+              293,
+              768,
+              302
+            ],
+            "pixels": 38
+          },
+          {
+            "box_pixels": [
+              924,
+              295,
+              942,
+              306
+            ],
+            "pixels": 57
+          },
+          {
+            "box_pixels": [
+              909,
+              296,
+              920,
+              314
+            ],
+            "pixels": 52
+          },
+          {
+            "box_pixels": [
+              966,
+              297,
+              990,
+              316
+            ],
+            "pixels": 82
+          },
+          {
+            "box_pixels": [
+              798,
+              298,
+              810,
+              313
+            ],
+            "pixels": 48
+          },
+          {
+            "box_pixels": [
+              778,
+              302,
+              790,
+              316
+            ],
+            "pixels": 41
+          },
+          {
+            "box_pixels": [
+              857,
+              307,
+              869,
+              318
+            ],
+            "pixels": 35
+          },
+          {
+            "box_pixels": [
+              947,
+              310,
+              956,
+              326
+            ],
+            "pixels": 35
+          },
+          {
+            "box_pixels": [
+              988,
+              311,
+              1000,
+              328
+            ],
+            "pixels": 63
+          },
+          {
+            "box_pixels": [
+              910,
+              333,
+              920,
+              346
+            ],
+            "pixels": 40
+          },
+          {
+            "box_pixels": [
+              223,
+              336,
+              240,
+              344
+            ],
+            "pixels": 32
+          },
+          {
+            "box_pixels": [
+              984,
+              339,
+              995,
+              355
+            ],
+            "pixels": 37
+          },
+          {
+            "box_pixels": [
+              837,
+              340,
+              850,
+              351
+            ],
+            "pixels": 35
+          },
+          {
+            "box_pixels": [
+              548,
+              359,
+              563,
+              374
+            ],
+            "pixels": 48
+          },
+          {
+            "box_pixels": [
+              902,
+              365,
+              915,
+              381
+            ],
+            "pixels": 33
+          },
+          {
+            "box_pixels": [
+              847,
+              382,
+              866,
+              398
+            ],
+            "pixels": 48
+          },
+          {
+            "box_pixels": [
+              445,
+              384,
+              453,
+              396
+            ],
+            "pixels": 32
+          },
+          {
+            "box_pixels": [
+              225,
+              392,
+              239,
+              401
+            ],
+            "pixels": 44
+          },
+          {
+            "box_pixels": [
+              999,
+              443,
+              1012,
+              453
+            ],
+            "pixels": 34
+          },
+          {
+            "box_pixels": [
+              972,
+              480,
+              986,
+              493
+            ],
+            "pixels": 41
+          }
+        ],
+        "mask_sha256": "52eddf31f32e0e7b0cd5c29435e97f39a35061a8d8e1f869f614d3b11a759295"
+      }
+    },
+    {
+      "id": "diagonal-hole-exact",
+      "image": "diagonal-hole.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        30,
+        22
+      ],
+      "sha256": "8c63e37b9d0c0665c92b761c3c5a1b74d8056a2c397be386fd39dc38582de0a6",
+      "recipe": {},
+      "color": "#0c2238",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 11,
+        "components": 2,
+        "eligible_components": 2,
+        "regions": [
+          {
+            "box_pixels": [
+              1,
+              1,
+              4,
+              4
+            ],
+            "pixels": 3
+          },
+          {
+            "box_pixels": [
+              10,
+              4,
+              13,
+              7
+            ],
+            "pixels": 8
+          }
+        ],
+        "mask_sha256": "d89269bb48a0a8d070e07863e06c77cfe90d9c06928aae88ae9a39dc4bf92d58"
+      }
+    },
+    {
+      "id": "diagonal-hole-tolerance",
+      "image": "diagonal-hole.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        30,
+        22
+      ],
+      "sha256": "8c63e37b9d0c0665c92b761c3c5a1b74d8056a2c397be386fd39dc38582de0a6",
+      "recipe": {},
+      "color": "#0c2238",
+      "sample": null,
+      "tolerance": 5,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 12,
+        "components": 3,
+        "eligible_components": 3,
+        "regions": [
+          {
+            "box_pixels": [
+              1,
+              1,
+              4,
+              4
+            ],
+            "pixels": 3
+          },
+          {
+            "box_pixels": [
+              10,
+              4,
+              13,
+              7
+            ],
+            "pixels": 8
+          },
+          {
+            "box_pixels": [
+              20,
+              10,
+              21,
+              11
+            ],
+            "pixels": 1
+          }
+        ],
+        "mask_sha256": "5ac46d86a7b06e438bf5586a2d5e5470970fd2b660ad88b0ddc81e6ac2fc5bf0"
+      }
+    },
+    {
+      "id": "diagonal-hole-filtered",
+      "image": "diagonal-hole.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        30,
+        22
+      ],
+      "sha256": "8c63e37b9d0c0665c92b761c3c5a1b74d8056a2c397be386fd39dc38582de0a6",
+      "recipe": {},
+      "color": "#0c2238",
+      "sample": null,
+      "tolerance": 5,
+      "min_pixels": 4,
+      "truth": {
+        "matched_pixels": 12,
+        "components": 3,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              10,
+              4,
+              13,
+              7
+            ],
+            "pixels": 8
+          }
+        ],
+        "mask_sha256": "5ac46d86a7b06e438bf5586a2d5e5470970fd2b660ad88b0ddc81e6ac2fc5bf0"
+      }
+    },
+    {
+      "id": "diagonal-hole-absent",
+      "image": "diagonal-hole.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        30,
+        22
+      ],
+      "sha256": "8c63e37b9d0c0665c92b761c3c5a1b74d8056a2c397be386fd39dc38582de0a6",
+      "recipe": {},
+      "color": "#ff00ff",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 0,
+        "components": 0,
+        "eligible_components": 0,
+        "regions": [],
+        "mask_sha256": "213e3a2ae54f25b06fa2c6712c23310e8cea297ecc0d77c984cf1372e8c115f3"
+      }
+    },
+    {
+      "id": "alpha-red",
+      "image": "alpha.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        8,
+        2
+      ],
+      "sha256": "cf5b9a1c2af2da9618dd58a3a0211774a1bc40fbbe3fa37b7f2187798f30a14a",
+      "recipe": {},
+      "color": "#ff0000",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 1,
+        "components": 1,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "pixels": 1
+          }
+        ],
+        "mask_sha256": "4cbbd8ca5215b8d161aec181a74b694f4e24b001d5b081dc0030ed797a8973e0"
+      }
+    },
+    {
+      "id": "alpha-white",
+      "image": "alpha.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        8,
+        2
+      ],
+      "sha256": "cf5b9a1c2af2da9618dd58a3a0211774a1bc40fbbe3fa37b7f2187798f30a14a",
+      "recipe": {},
+      "color": "#ffffff",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 11,
+        "components": 1,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              8,
+              2
+            ],
+            "pixels": 11
+          }
+        ],
+        "mask_sha256": "66955826fde9f07178f0b5766256800253ecf4dd45e24f5aa4b94ff9855bb033"
+      }
+    },
+    {
+      "id": "alpha-half",
+      "image": "alpha.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        8,
+        2
+      ],
+      "sha256": "cf5b9a1c2af2da9618dd58a3a0211774a1bc40fbbe3fa37b7f2187798f30a14a",
+      "recipe": {},
+      "color": "#ff7f7f",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 1,
+        "components": 1,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              2,
+              0,
+              3,
+              1
+            ],
+            "pixels": 1
+          }
+        ],
+        "mask_sha256": "0324c7a75b0959e363ffb56aacfaea27ed0bbb6ebd7962fd34e29e05f426f9e2"
+      }
+    },
+    {
+      "id": "alpha-hidden",
+      "image": "alpha.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        8,
+        2
+      ],
+      "sha256": "cf5b9a1c2af2da9618dd58a3a0211774a1bc40fbbe3fa37b7f2187798f30a14a",
+      "recipe": {},
+      "color": "#010203",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 0,
+        "components": 0,
+        "eligible_components": 0,
+        "regions": [],
+        "mask_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+      }
+    },
+    {
+      "id": "palette-white",
+      "image": "palette.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        9,
+        3
+      ],
+      "sha256": "94f2f7485be41dffd3b4e26e7bdd44755c555cc3f44dc6e594813adba0c0acaa",
+      "recipe": {},
+      "color": "#ffffff",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 18,
+        "components": 3,
+        "eligible_components": 3,
+        "regions": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              2,
+              3
+            ],
+            "pixels": 6
+          },
+          {
+            "box_pixels": [
+              3,
+              0,
+              5,
+              3
+            ],
+            "pixels": 6
+          },
+          {
+            "box_pixels": [
+              6,
+              0,
+              8,
+              3
+            ],
+            "pixels": 6
+          }
+        ],
+        "mask_sha256": "203198c508fa9652e2709d2334b48e083b7a4e14be895d56429c5f96b0e4531a"
+      }
+    },
+    {
+      "id": "palette-hidden",
+      "image": "palette.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        9,
+        3
+      ],
+      "sha256": "94f2f7485be41dffd3b4e26e7bdd44755c555cc3f44dc6e594813adba0c0acaa",
+      "recipe": {},
+      "color": "#00ff00",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 0,
+        "components": 0,
+        "eligible_components": 0,
+        "regions": [],
+        "mask_sha256": "ea49aa9f6f6cf2d53d454e628ba5a339cc000230c4651655d0237711d747f50b"
+      }
+    },
+    {
+      "id": "many-cap",
+      "image": "many.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        40,
+        40
+      ],
+      "sha256": "4e92f5956d5688784716d3aab415d73e3a2326eabbd93befb10ab8b8d60c7693",
+      "recipe": {},
+      "color": "#000000",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 400,
+        "components": 400,
+        "eligible_components": 400,
+        "regions": [],
+        "mask_sha256": "c79d0a4d01866ed4e8f0568a4d63eac0457f7afa9165f58e3136baf932c0676f"
+      }
+    },
+    {
+      "id": "many-filtered",
+      "image": "many.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        40,
+        40
+      ],
+      "sha256": "4e92f5956d5688784716d3aab415d73e3a2326eabbd93befb10ab8b8d60c7693",
+      "recipe": {},
+      "color": "#000000",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 2,
+      "truth": {
+        "matched_pixels": 400,
+        "components": 400,
+        "eligible_components": 0,
+        "regions": [],
+        "mask_sha256": "c79d0a4d01866ed4e8f0568a4d63eac0457f7afa9165f58e3136baf932c0676f"
+      }
+    },
+    {
+      "id": "thin-all",
+      "image": "thin.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        1,
+        4
+      ],
+      "sha256": "e04f8a682c5809e602a47e9c01c16333bb66662ae9feea8a72d3d515a6b89e61",
+      "recipe": {},
+      "color": "#131415",
+      "sample": null,
+      "tolerance": 0,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 4,
+        "components": 1,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              1,
+              4
+            ],
+            "pixels": 4
+          }
+        ],
+        "mask_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+      }
+    },
+    {
+      "id": "thin-max-tolerance",
+      "image": "thin.png",
+      "source": "controlled",
+      "category": "controlled",
+      "size": [
+        1,
+        4
+      ],
+      "sha256": "e04f8a682c5809e602a47e9c01c16333bb66662ae9feea8a72d3d515a6b89e61",
+      "recipe": {},
+      "color": "#000000",
+      "sample": null,
+      "tolerance": 255,
+      "min_pixels": 1,
+      "truth": {
+        "matched_pixels": 4,
+        "components": 1,
+        "eligible_components": 1,
+        "regions": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              1,
+              4
+            ],
+            "pixels": 4
+          }
+        ],
+        "mask_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+      }
+    }
+  ]
+}
