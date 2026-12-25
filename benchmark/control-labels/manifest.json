@@ -1,0 +1,2727 @@
+{
+  "sources": {
+    "cdc.pdf": {
+      "url": "https://stacks.cdc.gov/view/cdc/160960/cdc_160960_DS1.pdf",
+      "description": "CDC/NIOSH federal blank questionnaire, page 183, technical mine survey",
+      "sha256": "48946400f331f0925f1388397a41790513eb19a59a4672b279635f080ca6321e",
+      "rights": "US federal government publication; no source raster redistribution"
+    },
+    "ignet.pdf": {
+      "url": "https://www.ignet.gov/sites/default/files/files/12_Developing_and_Using_Questionnaires.pdf",
+      "description": "GAO federal questionnaire handbook, page 120, blank example",
+      "sha256": "ce0eb98a848a4628ea6d3b4742ffe88912b422e02ef4ff61f59594b5ac268e3f",
+      "rights": "US federal government publication; no source raster redistribution"
+    },
+    "nih.pdf": {
+      "url": "https://epi.grants.cancer.gov/asa24/resources/asa24-2020-researcher-instructions.pdf",
+      "description": "NIH/NCI public researcher instructions, page 12, example software screenshot",
+      "sha256": "9e212386a404d832cd9555b763bfe636266eeb4a0e00f6a4084e2d38361529e3",
+      "rights": "US federal government publication; no source raster redistribution"
+    },
+    "ad3003.pdf": {
+      "url": "https://www.nfc.usda.gov/Publications/forms/ad3003.pdf",
+      "description": "USDA/NFC federal blank software change request, page 1, section 13 only",
+      "sha256": "e74bb3d961bb692b9bc355e01db44d57376b595e9befe64cd19ae7600bfde463",
+      "rights": "US federal government publication; no source raster redistribution"
+    },
+    "fda.pdf": {
+      "url": "https://www.fda.gov/media/128420/download",
+      "description": "FDA federal eSubmitter checklist page 1: ordinary text/bullets, no marked outlines",
+      "sha256": "6a969e74df06ca9b9250e96a3a87af0d33f2e58eab5f1f7aff670c3f3a47667a",
+      "rights": "US federal government publication; no source raster redistribution"
+    }
+  },
+  "cases": [
+    {
+      "id": "cdc-right",
+      "source": "cdc.pdf",
+      "category": "public",
+      "size": [
+        606,
+        1324
+      ],
+      "sha256": "313c68cb2e1da59d0218653ba369ef007589d82f611e254fbcc0b8a1de21107a",
+      "negative": false,
+      "recipe": {
+        "page": 183,
+        "crop_preview_px": [
+          477,
+          292,
+          780,
+          954
+        ],
+        "render_scale": 3.0
+      },
+      "truth": [
+        {
+          "box": [
+            120,
+            176,
+            148,
+            204
+          ],
+          "label_box": [
+            150,
+            170,
+            568,
+            212
+          ],
+          "text": "Belt-worn self-contained-self-",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            120,
+            244,
+            148,
+            272
+          ],
+          "label_box": [
+            150,
+            238,
+            568,
+            280
+          ],
+          "text": "Cached self-contained-self-",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            120,
+            312,
+            148,
+            340
+          ],
+          "label_box": [
+            150,
+            306,
+            568,
+            348
+          ],
+          "text": "Filter self-rescuers (FSRs) (e.g.,",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            120,
+            380,
+            148,
+            408
+          ],
+          "label_box": [
+            150,
+            374,
+            568,
+            416
+          ],
+          "text": "Stationary emergency refuge",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            120,
+            448,
+            148,
+            476
+          ],
+          "label_box": [
+            150,
+            442,
+            568,
+            484
+          ],
+          "text": "Mobile emergency refuge",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            120,
+            516,
+            148,
+            544
+          ],
+          "label_box": [
+            150,
+            510,
+            568,
+            552
+          ],
+          "text": "Sealing materials",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            554,
+            148,
+            582
+          ],
+          "label_box": [
+            150,
+            548,
+            568,
+            590
+          ],
+          "text": "Cached water/food supplies",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            592,
+            148,
+            620
+          ],
+          "label_box": [
+            150,
+            586,
+            568,
+            628
+          ],
+          "text": "First aid kits",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            630,
+            148,
+            658
+          ],
+          "label_box": [
+            150,
+            624,
+            568,
+            666
+          ],
+          "text": "Defibrillator",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            670,
+            148,
+            698
+          ],
+          "label_box": [
+            150,
+            664,
+            568,
+            706
+          ],
+          "text": "None of the above",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            708,
+            148,
+            736
+          ],
+          "label_box": [
+            150,
+            702,
+            568,
+            744
+          ],
+          "text": "Other (Please specify):",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            956,
+            148,
+            984
+          ],
+          "label_box": [
+            150,
+            950,
+            562,
+            992
+          ],
+          "text": "Lifelines",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            994,
+            148,
+            1022
+          ],
+          "label_box": [
+            150,
+            988,
+            562,
+            1030
+          ],
+          "text": "Directional lifelines",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            1030,
+            148,
+            1058
+          ],
+          "label_box": [
+            150,
+            1024,
+            562,
+            1066
+          ],
+          "text": "Signage",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            1066,
+            148,
+            1094
+          ],
+          "label_box": [
+            150,
+            1060,
+            562,
+            1102
+          ],
+          "text": "Colored reflectors",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            1104,
+            148,
+            1132
+          ],
+          "label_box": [
+            150,
+            1098,
+            562,
+            1140
+          ],
+          "text": "Lighting",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            1140,
+            148,
+            1168
+          ],
+          "label_box": [
+            150,
+            1134,
+            562,
+            1176
+          ],
+          "text": "Strobe lights",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            1178,
+            148,
+            1206
+          ],
+          "label_box": [
+            150,
+            1172,
+            562,
+            1214
+          ],
+          "text": "None of the above",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            120,
+            1216,
+            148,
+            1244
+          ],
+          "label_box": [
+            150,
+            1210,
+            562,
+            1252
+          ],
+          "text": "Other (Please specify):",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "gao-list",
+      "source": "ignet.pdf",
+      "category": "public",
+      "size": [
+        1048,
+        514
+      ],
+      "sha256": "144e959071c95c7699c3aaa3971346b9948b118806addec6ab0f8dec612f0cd9",
+      "negative": false,
+      "recipe": {
+        "page": 120,
+        "crop_preview_px": [
+          206,
+          278,
+          730,
+          535
+        ],
+        "render_scale": 3.0
+      },
+      "truth": [
+        {
+          "box": [
+            116,
+            88,
+            148,
+            120
+          ],
+          "label_box": [
+            150,
+            82,
+            1028,
+            128
+          ],
+          "text": "Unable to work",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            116,
+            160,
+            148,
+            192
+          ],
+          "label_box": [
+            150,
+            154,
+            1028,
+            200
+          ],
+          "text": "Laid off work",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            116,
+            232,
+            148,
+            264
+          ],
+          "label_box": [
+            150,
+            226,
+            1028,
+            272
+          ],
+          "text": "No steady employment",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            116,
+            304,
+            148,
+            336
+          ],
+          "label_box": [
+            150,
+            298,
+            1028,
+            344
+          ],
+          "text": "Loss of second family income",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            116,
+            378,
+            148,
+            410
+          ],
+          "label_box": [
+            150,
+            372,
+            1028,
+            418
+          ],
+          "text": "Unusual medical expenses",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            116,
+            450,
+            148,
+            482
+          ],
+          "label_box": [
+            150,
+            444,
+            1028,
+            490
+          ],
+          "text": "Divorce",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "gao-grid",
+      "source": "ignet.pdf",
+      "category": "public",
+      "size": [
+        1048,
+        502
+      ],
+      "sha256": "f615c016418e050740cf92489e0fe69984c7b3eeb3441bc2e62ca73df07b873d",
+      "negative": true,
+      "recipe": {
+        "page": 120,
+        "crop_preview_px": [
+          207,
+          538,
+          731,
+          789
+        ],
+        "render_scale": 3.0
+      },
+      "truth": [
+        {
+          "box": [
+            628,
+            76,
+            662,
+            112
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            628,
+            148,
+            662,
+            184
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            628,
+            220,
+            662,
+            256
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            628,
+            292,
+            662,
+            328
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            628,
+            366,
+            662,
+            402
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            628,
+            438,
+            662,
+            474
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            928,
+            72,
+            962,
+            108
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            928,
+            144,
+            962,
+            180
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            928,
+            216,
+            962,
+            252
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            928,
+            288,
+            962,
+            324
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            928,
+            362,
+            962,
+            398
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            928,
+            434,
+            962,
+            470
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "usda-three-columns",
+      "source": "ad3003.pdf",
+      "category": "public",
+      "size": [
+        1668,
+        638
+      ],
+      "sha256": "b481451d9f0b79645a95ec40af4e1cbbdde565ac38c28e9eab5c8fa3e78fc570",
+      "negative": false,
+      "recipe": {
+        "page": 1,
+        "crop_preview_px": [
+          38,
+          469,
+          872,
+          788
+        ],
+        "render_scale": 3.0
+      },
+      "truth": [
+        {
+          "box": [
+            22,
+            50,
+            52,
+            80
+          ],
+          "label_box": [
+            54,
+            44,
+            538,
+            88
+          ],
+          "text": "401K, CATCH-UP, ROTH PLAN CODES –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            22,
+            100,
+            52,
+            130
+          ],
+          "label_box": [
+            54,
+            94,
+            538,
+            138
+          ],
+          "text": "ACCOUNTING – COMPLETE SECTION B",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            140,
+            52,
+            170
+          ],
+          "label_box": [
+            54,
+            134,
+            538,
+            178
+          ],
+          "text": "EMPLOYEE PERSONAL PAGE (EPP)",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            180,
+            52,
+            210
+          ],
+          "label_box": [
+            54,
+            174,
+            538,
+            218
+          ],
+          "text": "EMPOWHR – COMPLETE SECTION C",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            220,
+            52,
+            250
+          ],
+          "label_box": [
+            54,
+            214,
+            538,
+            258
+          ],
+          "text": "EPIC",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            262,
+            52,
+            292
+          ],
+          "label_box": [
+            54,
+            256,
+            538,
+            300
+          ],
+          "text": "FUNDS CONTROL SYSTEM (FUND)",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            302,
+            52,
+            332
+          ],
+          "label_box": [
+            54,
+            296,
+            538,
+            340
+          ],
+          "text": "GOVTA – COMPLETE SECTION D",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            342,
+            52,
+            372
+          ],
+          "label_box": [
+            54,
+            336,
+            538,
+            380
+          ],
+          "text": "NEW ALLOWANCE / BONUS / AWARD –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            22,
+            396,
+            52,
+            426
+          ],
+          "label_box": [
+            54,
+            390,
+            538,
+            434
+          ],
+          "text": "NEW FLEXIBLE SPENDING ACCOUNT (FSA) –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            22,
+            450,
+            52,
+            480
+          ],
+          "label_box": [
+            54,
+            444,
+            538,
+            488
+          ],
+          "text": "NEW PAY PLAN / BAND – COMPLETE SECTION G",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            490,
+            52,
+            520
+          ],
+          "label_box": [
+            54,
+            484,
+            538,
+            528
+          ],
+          "text": "PAYCHECK8",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            22,
+            530,
+            52,
+            560
+          ],
+          "label_box": [
+            54,
+            524,
+            538,
+            568
+          ],
+          "text": "POSITION MANAGEMENT SYSTEM (PMSO) –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            22,
+            578,
+            52,
+            608
+          ],
+          "label_box": [
+            54,
+            572,
+            538,
+            616
+          ],
+          "text": "SPPS PAYMENTS – ATTACH SCREENSHOTS OF",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            544,
+            50,
+            574,
+            80
+          ],
+          "label_box": [
+            576,
+            44,
+            1076,
+            88
+          ],
+          "text": "CENTRALIZED ENROLLMENT CLEARINGHOUSE",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            544,
+            100,
+            574,
+            130
+          ],
+          "label_box": [
+            576,
+            94,
+            1076,
+            138
+          ],
+          "text": "DIRECT PREMIUM REMITTANCE SYSTEM (DPRS) –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            544,
+            154,
+            574,
+            184
+          ],
+          "label_box": [
+            576,
+            148,
+            1076,
+            192
+          ],
+          "text": "DIRECT PREMIUM REMITTANCE SYSTEM (DPRW) –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            544,
+            204,
+            574,
+            234
+          ],
+          "label_box": [
+            576,
+            198,
+            1076,
+            242
+          ],
+          "text": "TRIBAL INSURANCE PROCESSING SYSTEM (TIPS) –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            544,
+            302,
+            574,
+            332
+          ],
+          "label_box": [
+            576,
+            296,
+            1076,
+            340
+          ],
+          "text": "PIV / MFA – COMPLETE SECTION L",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            544,
+            342,
+            574,
+            372
+          ],
+          "label_box": [
+            576,
+            336,
+            1076,
+            380
+          ],
+          "text": "SECUREALL (SALL)",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            544,
+            384,
+            574,
+            414
+          ],
+          "label_box": [
+            576,
+            378,
+            1076,
+            422
+          ],
+          "text": "SECURE FILE TRANSFER PROTOCOL (SFTP) –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            544,
+            434,
+            574,
+            464
+          ],
+          "label_box": [
+            576,
+            428,
+            1076,
+            472
+          ],
+          "text": "WEB SECURITY ENTRY AND TRACKING",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            1086,
+            48,
+            1116,
+            78
+          ],
+          "label_box": [
+            1118,
+            42,
+            1664,
+            86
+          ],
+          "text": "INSIGHT – PLEASE NOTE THAT NFC DOES NOT",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            1086,
+            100,
+            1116,
+            130
+          ],
+          "label_box": [
+            1118,
+            94,
+            1664,
+            138
+          ],
+          "text": "REPORTING CENTER – COMPLETE SECTION N",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1086,
+            152,
+            1116,
+            182
+          ],
+          "label_box": [
+            1118,
+            146,
+            1664,
+            190
+          ],
+          "text": "TABLE MANAGEMENT SYSTEM (TMGT) –",
+          "state": "empty",
+          "kind": "square",
+          "complete": false
+        },
+        {
+          "box": [
+            1086,
+            200,
+            1116,
+            230
+          ],
+          "label_box": [
+            1118,
+            194,
+            1664,
+            238
+          ],
+          "text": "ROM",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1086,
+            246,
+            1116,
+            276
+          ],
+          "label_box": [
+            1118,
+            240,
+            1664,
+            284
+          ],
+          "text": "EOPF – CHECK APPROPRIATE FORM(S)",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1086,
+            490,
+            1116,
+            520
+          ],
+          "label_box": [
+            1118,
+            484,
+            1664,
+            528
+          ],
+          "text": "OTHER REQUEST – PLEASE INDICATE BELOW",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1132,
+            286,
+            1162,
+            316
+          ],
+          "label_box": [
+            1164,
+            280,
+            1664,
+            324
+          ],
+          "text": "SF50",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1132,
+            328,
+            1162,
+            358
+          ],
+          "label_box": [
+            1164,
+            322,
+            1664,
+            366
+          ],
+          "text": "SF2809",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1132,
+            368,
+            1162,
+            398
+          ],
+          "label_box": [
+            1164,
+            362,
+            1664,
+            406
+          ],
+          "text": "SF2810",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1132,
+            408,
+            1162,
+            438
+          ],
+          "label_box": [
+            1164,
+            402,
+            1664,
+            446
+          ],
+          "text": "TSP1",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            1132,
+            450,
+            1162,
+            480
+          ],
+          "label_box": [
+            1164,
+            444,
+            1664,
+            488
+          ],
+          "text": "TSP1C",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            586,
+            582,
+            616,
+            612
+          ],
+          "label_box": [
+            618,
+            576,
+            694,
+            620
+          ],
+          "text": "YES",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            694,
+            582,
+            724,
+            612
+          ],
+          "label_box": [
+            726,
+            576,
+            776,
+            620
+          ],
+          "text": "NO",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "nih-ui",
+      "source": "nih.pdf",
+      "category": "public",
+      "size": [
+        329,
+        322
+      ],
+      "sha256": "806986745bd09b29aa4874ea19f2de7c7cdb03ef3283cb6bcd2361b6dc5fe74e",
+      "negative": false,
+      "recipe": {
+        "page": 12,
+        "xref": 45,
+        "crop_native_px": [
+          244,
+          468,
+          573,
+          790
+        ]
+      },
+      "truth": [
+        {
+          "box": [
+            15,
+            17,
+            25,
+            27
+          ],
+          "label_box": [
+            26,
+            14,
+            196,
+            31
+          ],
+          "text": "Private practitioner",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            30,
+            25,
+            40
+          ],
+          "label_box": [
+            26,
+            27,
+            196,
+            44
+          ],
+          "text": "Government agency",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            44,
+            25,
+            54
+          ],
+          "label_box": [
+            26,
+            41,
+            196,
+            58
+          ],
+          "text": "University/college researcher",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            58,
+            25,
+            68
+          ],
+          "label_box": [
+            26,
+            55,
+            196,
+            72
+          ],
+          "text": "University/college student",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            71,
+            25,
+            81
+          ],
+          "label_box": [
+            26,
+            68,
+            196,
+            85
+          ],
+          "text": "Managed care organization",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            85,
+            25,
+            95
+          ],
+          "label_box": [
+            26,
+            82,
+            196,
+            99
+          ],
+          "text": "Contractor",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            99,
+            25,
+            109
+          ],
+          "label_box": [
+            26,
+            96,
+            196,
+            113
+          ],
+          "text": "Other",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            140,
+            25,
+            150
+          ],
+          "label_box": [
+            26,
+            137,
+            166,
+            154
+          ],
+          "text": "Research",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            153,
+            25,
+            163
+          ],
+          "label_box": [
+            26,
+            150,
+            166,
+            167
+          ],
+          "text": "Teaching",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            166,
+            25,
+            176
+          ],
+          "label_box": [
+            26,
+            163,
+            166,
+            180
+          ],
+          "text": "Clinical practice",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            179,
+            25,
+            189
+          ],
+          "label_box": [
+            26,
+            176,
+            166,
+            193
+          ],
+          "text": "Demonstration or testing",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            192,
+            25,
+            202
+          ],
+          "label_box": [
+            26,
+            189,
+            166,
+            206
+          ],
+          "text": "Other",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            233,
+            25,
+            243
+          ],
+          "label_box": [
+            26,
+            230,
+            182,
+            247
+          ],
+          "text": "Location",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            247,
+            25,
+            257
+          ],
+          "label_box": [
+            26,
+            244,
+            182,
+            261
+          ],
+          "text": "Ate With",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            261,
+            25,
+            271
+          ],
+          "label_box": [
+            26,
+            258,
+            182,
+            275
+          ],
+          "text": "Source",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            275,
+            25,
+            285
+          ],
+          "label_box": [
+            26,
+            272,
+            182,
+            289
+          ],
+          "text": "TV/Computer Use",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            289,
+            25,
+            299
+          ],
+          "label_box": [
+            26,
+            286,
+            182,
+            303
+          ],
+          "text": "Supplements",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            15,
+            303,
+            25,
+            313
+          ],
+          "label_box": [
+            26,
+            300,
+            182,
+            317
+          ],
+          "text": "Respondent Nutrition Report",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "fda-bullets",
+      "source": "fda.pdf",
+      "category": "public",
+      "size": [
+        713,
+        745
+      ],
+      "sha256": "ec175a527d9f0bb5ea91bd7ce313cdae1d5dd9f29a2b4c88b5950a3dd94b49f1",
+      "negative": true,
+      "recipe": {
+        "page": 1,
+        "crop_preview_px": [
+          102,
+          222,
+          815,
+          967
+        ],
+        "render_scale": 1.5
+      },
+      "truth": []
+    },
+    {
+      "id": "browser-native",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "2dc96a8297cc5195a6572cdd86a34efb51dda806edb952973977dc228ad33720",
+      "negative": false,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            36,
+            115,
+            62,
+            141
+          ],
+          "label_box": [
+            78,
+            114,
+            279.0625,
+            142
+          ],
+          "text": "Send summaries",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            181,
+            62,
+            207
+          ],
+          "label_box": [
+            78,
+            180,
+            256.6875,
+            208
+          ],
+          "text": "Show new files",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            247,
+            62,
+            273
+          ],
+          "label_box": [
+            78,
+            246,
+            231.75,
+            274
+          ],
+          "text": "Retain drafts",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            313,
+            62,
+            339
+          ],
+          "label_box": [
+            78,
+            312,
+            263.453125,
+            340
+          ],
+          "text": "Arrange folders",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            379,
+            62,
+            405
+          ],
+          "label_box": [
+            78,
+            378,
+            285.1875,
+            406
+          ],
+          "text": "Use local storage",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            445,
+            62,
+            471
+          ],
+          "label_box": [
+            78,
+            444,
+            273.59375,
+            472
+          ],
+          "text": "Include archives",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-outline",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "affbd29ed60ac25617090d016697b2c7c8d0946c1e26ddc3a34cffb9d1449e2e",
+      "negative": false,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            36,
+            115,
+            62,
+            141
+          ],
+          "label_box": [
+            78,
+            114,
+            244.15625,
+            142
+          ],
+          "text": "Export details",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            181,
+            62,
+            207
+          ],
+          "label_box": [
+            78,
+            180,
+            232.9375,
+            208
+          ],
+          "text": "Show history",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            247,
+            62,
+            273
+          ],
+          "label_box": [
+            78,
+            246,
+            265.390625,
+            274
+          ],
+          "text": "Save templates",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            313,
+            62,
+            339
+          ],
+          "label_box": [
+            78,
+            312,
+            239.109375,
+            340
+          ],
+          "text": "Group results",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            379,
+            62,
+            405
+          ],
+          "label_box": [
+            78,
+            378,
+            247.15625,
+            406
+          ],
+          "text": "Keep originals",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            445,
+            62,
+            471
+          ],
+          "label_box": [
+            78,
+            444,
+            239.578125,
+            472
+          ],
+          "text": "Include notes",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-radio",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "dd12b08554a1aad9485212234fb9b7890368b85aa466452f7bbb0dede22d0613",
+      "negative": false,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            36,
+            115,
+            62,
+            141
+          ],
+          "label_box": [
+            78,
+            114,
+            259.609375,
+            142
+          ],
+          "text": "Daily summary",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            181,
+            62,
+            207
+          ],
+          "label_box": [
+            78,
+            180,
+            285.515625,
+            208
+          ],
+          "text": "Weekly summary",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            247,
+            62,
+            273
+          ],
+          "label_box": [
+            78,
+            246,
+            294.984375,
+            274
+          ],
+          "text": "Monthly summary",
+          "state": "marked",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            313,
+            62,
+            339
+          ],
+          "label_box": [
+            78,
+            312,
+            312.46875,
+            340
+          ],
+          "text": "Quarterly summary",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            379,
+            62,
+            405
+          ],
+          "label_box": [
+            78,
+            378,
+            282.3125,
+            406
+          ],
+          "text": "Annual summary",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-columns",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "32cb9551a039a54745b16ebd81b31d5554cc77d35e9a5cb13d95650b3bf31f99",
+      "negative": false,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            36,
+            115,
+            62,
+            141
+          ],
+          "label_box": [
+            78,
+            114,
+            226.8125,
+            142
+          ],
+          "text": "Read access",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            471,
+            115,
+            497,
+            141
+          ],
+          "label_box": [
+            513,
+            114,
+            648.28125,
+            142
+          ],
+          "text": "Print pages",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            181,
+            62,
+            207
+          ],
+          "label_box": [
+            78,
+            180,
+            235.6875,
+            208
+          ],
+          "text": "Copy records",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            471,
+            181,
+            497,
+            207
+          ],
+          "label_box": [
+            513,
+            180,
+            614.03125,
+            208
+          ],
+          "text": "Edit title",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            247,
+            62,
+            273
+          ],
+          "label_box": [
+            78,
+            246,
+            216.734375,
+            274
+          ],
+          "text": "Clear filters",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            471,
+            247,
+            497,
+            273
+          ],
+          "label_box": [
+            513,
+            246,
+            654.421875,
+            274
+          ],
+          "text": "Save layout",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            313,
+            62,
+            339
+          ],
+          "label_box": [
+            78,
+            312,
+            224,
+            340
+          ],
+          "text": "Sort records",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            471,
+            313,
+            497,
+            339
+          ],
+          "label_box": [
+            513,
+            312,
+            653.109375,
+            340
+          ],
+          "text": "Show count",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-dense",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "6db15f7ad2b948efbfd4c9965ae7e0d353e613f767a9896da5f624119ea20494",
+      "negative": false,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            36,
+            101,
+            49,
+            114
+          ],
+          "label_box": [
+            65,
+            99.5,
+            156.875,
+            115.5
+          ],
+          "text": "Small entries",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            126,
+            49,
+            139
+          ],
+          "label_box": [
+            65,
+            124.5,
+            164.84375,
+            140.5
+          ],
+          "text": "Compact rows",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            151,
+            49,
+            164
+          ],
+          "label_box": [
+            65,
+            149.5,
+            147.046875,
+            165.5
+          ],
+          "text": "Wrap labels",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            176,
+            49,
+            189
+          ],
+          "label_box": [
+            65,
+            174.5,
+            154.03125,
+            190.5
+          ],
+          "text": "Show counts",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            201,
+            49,
+            214
+          ],
+          "label_box": [
+            65,
+            199.5,
+            142.890625,
+            215.5
+          ],
+          "text": "Keep notes",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            226,
+            49,
+            239
+          ],
+          "label_box": [
+            65,
+            224.5,
+            125.859375,
+            240.5
+          ],
+          "text": "Use tabs",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-dark",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "83098856fa22d61843bfc25daa77a3d69f9df50e23118ae46dfa0e1108719953",
+      "negative": false,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            36,
+            115,
+            62,
+            141
+          ],
+          "label_box": [
+            78,
+            114,
+            284.984375,
+            142
+          ],
+          "text": "Dark appearance",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            181,
+            62,
+            207
+          ],
+          "label_box": [
+            78,
+            180,
+            287.921875,
+            208
+          ],
+          "text": "Light appearance",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            247,
+            62,
+            273
+          ],
+          "label_box": [
+            78,
+            246,
+            317.53125,
+            274
+          ],
+          "text": "System appearance",
+          "state": "marked",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            313,
+            62,
+            339
+          ],
+          "label_box": [
+            78,
+            312,
+            239.78125,
+            340
+          ],
+          "text": "High contrast",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            379,
+            62,
+            405
+          ],
+          "label_box": [
+            78,
+            378,
+            273.671875,
+            406
+          ],
+          "text": "Reduced motion",
+          "state": "empty",
+          "kind": "circle",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-left",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "eb89b3ff3694944e593fe43080fef7caf8ad7503ee858e1fde195be923a00e6b",
+      "negative": true,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            200.78125,
+            115,
+            226.78125,
+            141
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            259.75,
+            181,
+            285.75,
+            207
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            225.390625,
+            247,
+            251.390625,
+            273
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            241.515625,
+            313,
+            267.515625,
+            339
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            215.546875,
+            379,
+            241.546875,
+            405
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-decoration",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "47e0356769d2036f4414fd2dd39a147497b6ac7ce69b4f669a5a593e7e8977d7",
+      "negative": true,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            36,
+            115,
+            62,
+            141
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            181,
+            62,
+            207
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            247,
+            62,
+            273
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            313,
+            62,
+            339
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            36,
+            379,
+            62,
+            405
+          ],
+          "label_box": null,
+          "text": "",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    },
+    {
+      "id": "browser-table",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        900,
+        600
+      ],
+      "sha256": "79b2f06a3a48300c16287a567f4741474b6bca1ccf1dadbb4d429d55c2fe98f5",
+      "negative": false,
+      "recipe": {
+        "dom_truth_only": true
+      },
+      "truth": [
+        {
+          "box": [
+            296,
+            115,
+            322,
+            141
+          ],
+          "label_box": [
+            352,
+            114,
+            532,
+            142
+          ],
+          "text": "Group one",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            296,
+            182,
+            322,
+            208
+          ],
+          "label_box": [
+            352,
+            181,
+            532,
+            209
+          ],
+          "text": "Group two",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            296,
+            249,
+            322,
+            275
+          ],
+          "label_box": [
+            352,
+            248,
+            532,
+            276
+          ],
+          "text": "Group three",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            296,
+            316,
+            322,
+            342
+          ],
+          "label_box": [
+            352,
+            315,
+            532,
+            343
+          ],
+          "text": "Group four",
+          "state": "marked",
+          "kind": "square",
+          "complete": true
+        },
+        {
+          "box": [
+            296,
+            383,
+            322,
+            409
+          ],
+          "label_box": [
+            352,
+            382,
+            532,
+            410
+          ],
+          "text": "Group five",
+          "state": "empty",
+          "kind": "square",
+          "complete": true
+        }
+      ]
+    }
+  ]
+}
