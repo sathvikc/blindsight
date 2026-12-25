@@ -1,0 +1,1188 @@
+{
+  "pages": [
+    {
+      "name": "python",
+      "category": "docs",
+      "url": "https://docs.python.org/3.14/library/stdtypes.html",
+      "license": "PSF License 2.0; Python docs"
+    },
+    {
+      "name": "python-other",
+      "category": "docs",
+      "url": "https://docs.python.org/3.14/library/functions.html",
+      "license": "PSF License 2.0; Python docs"
+    },
+    {
+      "name": "rust",
+      "category": "docs",
+      "url": "https://doc.rust-lang.org/1.92.0/reference/expressions/operator-expr.html",
+      "license": "MIT/Apache 2.0 Rust Reference"
+    },
+    {
+      "name": "sqlite",
+      "category": "docs",
+      "url": "https://www.sqlite.org/lang_select.html",
+      "license": "SQLite authored documentation; public-domain release"
+    },
+    {
+      "name": "django",
+      "category": "docs",
+      "url": "https://docs.djangoproject.com/en/5.2/topics/db/queries/",
+      "license": "BSD-3-Clause Django documentation"
+    },
+    {
+      "name": "bootstrap-dash",
+      "category": "ui",
+      "url": "https://getbootstrap.com/docs/5.3/examples/dashboard/",
+      "license": "Bootstrap examples MIT; documentation CC BY 3.0"
+    },
+    {
+      "name": "bootstrap-other",
+      "category": "ui",
+      "url": "https://getbootstrap.com/docs/5.3/examples/checkout/",
+      "license": "Bootstrap examples MIT; documentation CC BY 3.0"
+    },
+    {
+      "name": "uswds",
+      "category": "ui",
+      "url": "https://designsystem.digital.gov/components/table/",
+      "license": "U.S. government USWDS code CC0/public domain; component documentation"
+    }
+  ],
+  "assets": {
+    "https://docs.python.org/3.14/library/stdtypes.html": {
+      "file": "07719b002619944b8f8b06e67c648609b196e9f062b8fd07efd723ca197a21da.bin",
+      "sha256": "07719b002619944b8f8b06e67c648609b196e9f062b8fd07efd723ca197a21da",
+      "mime": "text/html",
+      "final_url": "https://docs.python.org/3.14/builtins/stdtypes.html",
+      "bytes": 778459
+    },
+    "https://docs.python.org/3.14/_static/py.svg": {
+      "file": "5865be8bcc0af888594903ea0112f6c8d923c5726c4081e8c856110cc7339cef.bin",
+      "sha256": "5865be8bcc0af888594903ea0112f6c8d923c5726c4081e8c856110cc7339cef",
+      "mime": "image/svg+xml",
+      "final_url": "https://docs.python.org/3.14/_static/py.svg",
+      "bytes": 2041
+    },
+    "https://docs.python.org/3.14/_static/pydoctheme.css?v=48df1187": {
+      "file": "74fa3ad1b5ade44766b5a790da14427620dde3d351b426db2a724ac42f18cdc4.bin",
+      "sha256": "74fa3ad1b5ade44766b5a790da14427620dde3d351b426db2a724ac42f18cdc4",
+      "mime": "text/css",
+      "final_url": "https://docs.python.org/3.14/_static/pydoctheme.css?v=48df1187",
+      "bytes": 19805
+    },
+    "https://docs.python.org/3.14/_static/pygments.css?v=b86133f3": {
+      "file": "1391123c90891f96f975870647f0b2c364fbfda7cd9e9b02bbd84f2077608034.bin",
+      "sha256": "1391123c90891f96f975870647f0b2c364fbfda7cd9e9b02bbd84f2077608034",
+      "mime": "text/css",
+      "final_url": "https://docs.python.org/3.14/_static/pygments.css?v=b86133f3",
+      "bytes": 4848
+    },
+    "https://docs.python.org/3.14/_static/pygments_dark.css?v=0fc419ee": {
+      "file": "a3f4575ccc3820812c6fe0a38122a3f8ec38fe5a936c21074672843948638616.bin",
+      "sha256": "a3f4575ccc3820812c6fe0a38122a3f8ec38fe5a936c21074672843948638616",
+      "mime": "text/css",
+      "final_url": "https://docs.python.org/3.14/_static/pygments_dark.css?v=0fc419ee",
+      "bytes": 5055
+    },
+    "https://docs.python.org/3.14/_static/classic.css?v=234b1a7c": {
+      "file": "94a00e0d0665461f189271938d429f1d92f5d5e3d8d54293346280b8144fefb5.bin",
+      "sha256": "94a00e0d0665461f189271938d429f1d92f5d5e3d8d54293346280b8144fefb5",
+      "mime": "text/css",
+      "final_url": "https://docs.python.org/3.14/_static/classic.css?v=234b1a7c",
+      "bytes": 5290
+    },
+    "https://docs.python.org/3.14/_static/pydoctheme_dark.css": {
+      "file": "93845fdda186e878dc784565b9dafe5643a34e0ccac6883786d01b6ac7ca57d0.bin",
+      "sha256": "93845fdda186e878dc784565b9dafe5643a34e0ccac6883786d01b6ac7ca57d0",
+      "mime": "text/css",
+      "final_url": "https://docs.python.org/3.14/_static/pydoctheme_dark.css",
+      "bytes": 3669
+    },
+    "https://docs.python.org/3.14/_static/basic.css": {
+      "file": "656ff1bacd6f260fc7d71b97f9c2f1fcbf692dc84bf469cd952034efcb9eefed.bin",
+      "sha256": "656ff1bacd6f260fc7d71b97f9c2f1fcbf692dc84bf469cd952034efcb9eefed",
+      "mime": "text/css",
+      "final_url": "https://docs.python.org/3.14/_static/basic.css",
+      "bytes": 14685
+    },
+    "https://docs.python.org/3.14/_static/fonts/Vazirmatn-NL-VF.woff2": {
+      "file": "cdef5578ea583313cbea060a14aa107955a99717a861971b860cb564dfe1bbf5.bin",
+      "sha256": "cdef5578ea583313cbea060a14aa107955a99717a861971b860cb564dfe1bbf5",
+      "mime": "font/woff2",
+      "final_url": "https://docs.python.org/3.14/_static/fonts/Vazirmatn-NL-VF.woff2",
+      "bytes": 47972
+    },
+    "https://docs.python.org/3.14/library/functions.html": {
+      "file": "89ea5ccb521b857907423c4811a9ddc9a5e7a181439e725e3444e770a8d6ca93.bin",
+      "sha256": "89ea5ccb521b857907423c4811a9ddc9a5e7a181439e725e3444e770a8d6ca93",
+      "mime": "text/html",
+      "final_url": "https://docs.python.org/3.14/builtins/functions.html",
+      "bytes": 318927
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/expressions/operator-expr.html": {
+      "file": "b3ae2cf33e0a5d7255c2622f822d69d8fe0c96f10d59667744d6f2a9dae801ac.bin",
+      "sha256": "b3ae2cf33e0a5d7255c2622f822d69d8fe0c96f10d59667744d6f2a9dae801ac",
+      "mime": "text/html",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/expressions/operator-expr.html",
+      "bytes": 146716
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/fonts-9644e21d.css": {
+      "file": "94b5131beb9b75a55f9649fcf12de167350feae0fab2bab26c2703cd75c0c781.bin",
+      "sha256": "94b5131beb9b75a55f9649fcf12de167350feae0fab2bab26c2703cd75c0c781",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/fonts-9644e21d.css",
+      "bytes": 3818
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/css/general-4c35105a.css": {
+      "file": "4c35105ae741c32499c216488fca90c3cf5ae35efa513f90f559296f195b30dc.bin",
+      "sha256": "4c35105ae741c32499c216488fca90c3cf5ae35efa513f90f559296f195b30dc",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/css/general-4c35105a.css",
+      "bytes": 6571
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/css/print-ad67d350.css": {
+      "file": "ad67d3508c83110e60cc3b50e179e06300f3dde7ba53fac0e5a93386a0447481.bin",
+      "sha256": "ad67d3508c83110e60cc3b50e179e06300f3dde7ba53fac0e5a93386a0447481",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/css/print-ad67d350.css",
+      "bytes": 661
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/css/font-awesome-799aeb25.css": {
+      "file": "799aeb25cc0373fdee0e1b1db7ad6c2f6a0e058dfadaa3379689f583213190bd.bin",
+      "sha256": "799aeb25cc0373fdee0e1b1db7ad6c2f6a0e058dfadaa3379689f583213190bd",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/css/font-awesome-799aeb25.css",
+      "bytes": 31000
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/css/chrome-c0e702bf.css": {
+      "file": "c0e702bf607966d3b4814a6d03857cab486f6c78bbe0c067dab377694c683d48.bin",
+      "sha256": "c0e702bf607966d3b4814a6d03857cab486f6c78bbe0c067dab377694c683d48",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/css/chrome-c0e702bf.css",
+      "bytes": 16518
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/css/variables-3865ffda.css": {
+      "file": "3865ffda3eda65190054753aef5a152a93b61f7dbb2499756dc4880415703df8.bin",
+      "sha256": "3865ffda3eda65190054753aef5a152a93b61f7dbb2499756dc4880415703df8",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/css/variables-3865ffda.css",
+      "bytes": 8836
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/ayu-highlight-56612340.css": {
+      "file": "56612340a6f36525686c259f1bf2a8a3796181e97fcdd1eda5de3f24ac472dce.bin",
+      "sha256": "56612340a6f36525686c259f1bf2a8a3796181e97fcdd1eda5de3f24ac472dce",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/ayu-highlight-56612340.css",
+      "bytes": 929
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/highlight-493f70e1.css": {
+      "file": "493f70e1527d895653b5ac7157abba8e2c656e43698da93b6c1997e2855a5059.bin",
+      "sha256": "493f70e1527d895653b5ac7157abba8e2c656e43698da93b6c1997e2855a5059",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/highlight-493f70e1.css",
+      "bytes": 1209
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/tomorrow-night-4c0ae647.css": {
+      "file": "4c0ae647a06ef1699806fb9b4b6d0ef72de026708c6e8581362641c9298cb5f7.bin",
+      "sha256": "4c0ae647a06ef1699806fb9b4b6d0ef72de026708c6e8581362641c9298cb5f7",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/tomorrow-night-4c0ae647.css",
+      "bytes": 1694
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/theme/reference-2fc27eaa.css": {
+      "file": "2fc27eaa18b52d46704889fa7b2eabd5e3734afcf3b32de3c52ad3b478004b02.bin",
+      "sha256": "2fc27eaa18b52d46704889fa7b2eabd5e3734afcf3b32de3c52ad3b478004b02",
+      "mime": "text/css",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/theme/reference-2fc27eaa.css",
+      "bytes": 19399
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.woff?v=4.7.0": {
+      "file": "ba0c59deb5450f5cb41b3f93609ee2d0d995415877ddfa223e8a8a7533474f07.bin",
+      "sha256": "ba0c59deb5450f5cb41b3f93609ee2d0d995415877ddfa223e8a8a7533474f07",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.woff?v=4.7.0",
+      "bytes": 98024
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.woff2?v=4.7.0": {
+      "file": "2adefcbc041e7d18fcf2d417879dc5a09997aa64d675b7a3c4b6ce33da13f3fe.bin",
+      "sha256": "2adefcbc041e7d18fcf2d417879dc5a09997aa64d675b7a3c4b6ce33da13f3fe",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.woff2?v=4.7.0",
+      "bytes": 77160
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.eot?v=4.7.0": {
+      "file": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979.bin",
+      "sha256": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.eot?v=4.7.0",
+      "bytes": 165742
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.eot": {
+      "file": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979.bin",
+      "sha256": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.eot",
+      "bytes": 165742
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.ttf?v=4.7.0": {
+      "file": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8.bin",
+      "sha256": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.ttf?v=4.7.0",
+      "bytes": 165548
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.svg?v=4.7.0": {
+      "file": "ad6157926c1622ba4e1d03d478f1541368524bfc46f51e42fe0d945f7ef323e4.bin",
+      "sha256": "ad6157926c1622ba4e1d03d478f1541368524bfc46f51e42fe0d945f7ef323e4",
+      "mime": "image/svg+xml",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/FontAwesome/fonts/fontawesome-webfont.svg?v=4.7.0",
+      "bytes": 444379
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-regular-2e3b1d34.woff2": {
+      "file": "2e3b1d34ac67763ab50652da19305d4b3694c6b6e6bf35f4b98411ce4af646d2.bin",
+      "sha256": "2e3b1d34ac67763ab50652da19305d4b3694c6b6e6bf35f4b98411ce4af646d2",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-regular-2e3b1d34.woff2",
+      "bytes": 43236
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-600-486c6759.woff2": {
+      "file": "486c67592731a0b36a89dba1fd0b97aeb73f236bbf60dbf28d7c6b5723c07989.bin",
+      "sha256": "486c67592731a0b36a89dba1fd0b97aeb73f236bbf60dbf28d7c6b5723c07989",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-600-486c6759.woff2",
+      "bytes": 44936
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-italic-6c9463f7.woff2": {
+      "file": "6c9463f7096c0b9d610e095ed248ac1e8a8da7e92d17e9be544f3baced7b62b2.bin",
+      "sha256": "6c9463f7096c0b9d610e095ed248ac1e8a8da7e92d17e9be544f3baced7b62b2",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-italic-6c9463f7.woff2",
+      "bytes": 41076
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-300-7736aa35.woff2": {
+      "file": "7736aa3596c468515c3209f2f9d68cfae96d94c05689bcc11a5dce426a6ee2e8.bin",
+      "sha256": "7736aa3596c468515c3209f2f9d68cfae96d94c05689bcc11a5dce426a6ee2e8",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-300-7736aa35.woff2",
+      "bytes": 44352
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-300italic-2c7b95c0.woff2": {
+      "file": "2c7b95c08df0d228caec6d4bfed06da0f7ab6b76ea5cc3f75b5c6ae416bc571b.bin",
+      "sha256": "2c7b95c08df0d228caec6d4bfed06da0f7ab6b76ea5cc3f75b5c6ae416bc571b",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-300italic-2c7b95c0.woff2",
+      "bytes": 40656
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-600italic-1a3e8659.woff2": {
+      "file": "1a3e865977024f444834a75a1b33b89b93134c93007ae3d6e14f24e6c88d8dfb.bin",
+      "sha256": "1a3e865977024f444834a75a1b33b89b93134c93007ae3d6e14f24e6c88d8dfb",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-600italic-1a3e8659.woff2",
+      "bytes": 42120
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-700-c22fe8c7.woff2": {
+      "file": "c22fe8c70c36f1d862903b772eaed864d3a8fa849473c9caff224fdb852428e4.bin",
+      "sha256": "c22fe8c70c36f1d862903b772eaed864d3a8fa849473c9caff224fdb852428e4",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-700-c22fe8c7.woff2",
+      "bytes": 44988
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-700italic-238ae959.woff2": {
+      "file": "238ae9593944112bee8dd65f8ebc5f3d3862160a8a245fbe1ee3150bc9a2fd81.bin",
+      "sha256": "238ae9593944112bee8dd65f8ebc5f3d3862160a8a245fbe1ee3150bc9a2fd81",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-700italic-238ae959.woff2",
+      "bytes": 40800
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-800-3d2c812a.woff2": {
+      "file": "3d2c812adf74deb36fead3ff8469800d3c0b23eb2c858ae49310291f89490146.bin",
+      "sha256": "3d2c812adf74deb36fead3ff8469800d3c0b23eb2c858ae49310291f89490146",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-800-3d2c812a.woff2",
+      "bytes": 44536
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/source-code-pro-v11-all-charsets-500-2bdd9410.woff2": {
+      "file": "2bdd9410b0141db3cbbf4cfc3818cc6fad279e8e63940940e06cd6af76ccbfcf.bin",
+      "sha256": "2bdd9410b0141db3cbbf4cfc3818cc6fad279e8e63940940e06cd6af76ccbfcf",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/source-code-pro-v11-all-charsets-500-2bdd9410.woff2",
+      "bytes": 59140
+    },
+    "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-800italic-ba1521ec.woff2": {
+      "file": "ba1521ec219db9bc5bfec0e3e7a897369d98b30d4e853ee4aa525322784428b8.bin",
+      "sha256": "ba1521ec219db9bc5bfec0e3e7a897369d98b30d4e853ee4aa525322784428b8",
+      "mime": "binary/octet-stream",
+      "final_url": "https://doc.rust-lang.org/1.92.0/reference/fonts/open-sans-v17-all-charsets-800italic-ba1521ec.woff2",
+      "bytes": 40812
+    },
+    "https://www.sqlite.org/lang_select.html": {
+      "file": "770f2482bdc2a3771505daab9e1afd73e3edec3856abe31ebe4b1850f31993c0.bin",
+      "sha256": "770f2482bdc2a3771505daab9e1afd73e3edec3856abe31ebe4b1850f31993c0",
+      "mime": "text/html",
+      "final_url": "https://www.sqlite.org/lang_select.html",
+      "bytes": 2035674
+    },
+    "https://www.sqlite.org/sqlite.css": {
+      "file": "df6c3feeaa715f05028e5c9ee958d6ac7df3b7c9a11551f2852fac8f4a1d9896.bin",
+      "sha256": "df6c3feeaa715f05028e5c9ee958d6ac7df3b7c9a11551f2852fac8f4a1d9896",
+      "mime": "text/css",
+      "final_url": "https://www.sqlite.org/sqlite.css",
+      "bytes": 7650
+    },
+    "https://www.sqlite.org/images/sqlite370_banner.svg": {
+      "file": "462c4ce8229b585dd6880cd308b121d9de63eb619db05e469598594e80d7b151.bin",
+      "sha256": "462c4ce8229b585dd6880cd308b121d9de63eb619db05e469598594e80d7b151",
+      "mime": "image/svg+xml",
+      "final_url": "https://www.sqlite.org/images/sqlite370_banner.svg",
+      "bytes": 12707
+    },
+    "https://docs.djangoproject.com/en/5.2/topics/db/queries/": {
+      "file": "ee51ad12f92ee8c5d7d1c37e6acb89fc957ea4d3673b59190cd6e2669b4f4a3d.bin",
+      "sha256": "ee51ad12f92ee8c5d7d1c37e6acb89fc957ea4d3673b59190cd6e2669b4f4a3d",
+      "mime": "text/html",
+      "final_url": "https://docs.djangoproject.com/en/5.2/topics/db/queries/",
+      "bytes": 276656
+    },
+    "https://static.djangoproject.com/img/fundraising-heart.cd6bb84ffd33.svg": {
+      "file": "ab2d15845224574c2d6e010bb2c13d762eff617d3d29e0b5ce6dbe2ed43ac53c.bin",
+      "sha256": "ab2d15845224574c2d6e010bb2c13d762eff617d3d29e0b5ce6dbe2ed43ac53c",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/fundraising-heart.cd6bb84ffd33.svg",
+      "bytes": 2204
+    },
+    "https://static.djangoproject.com/css/output.d1385b5aa2ba.css": {
+      "file": "83e9cf935a8d60f5a41ce44510f92a32da0dbfce7c7f2eb17d6f245a7647f87b.bin",
+      "sha256": "83e9cf935a8d60f5a41ce44510f92a32da0dbfce7c7f2eb17d6f245a7647f87b",
+      "mime": "text/css",
+      "final_url": "https://static.djangoproject.com/css/output.d1385b5aa2ba.css",
+      "bytes": 136342
+    },
+    "https://static.djangoproject.com/css/lib/console-tabs.b3f692a3ea4d.css": {
+      "file": "3579538e27e32521c0abcb713c35d3bac5f7c33c5b437f674e6f4cb6d118ff4a.bin",
+      "sha256": "3579538e27e32521c0abcb713c35d3bac5f7c33c5b437f674e6f4cb6d118ff4a",
+      "mime": "text/css",
+      "final_url": "https://static.djangoproject.com/css/lib/console-tabs.b3f692a3ea4d.css",
+      "bytes": 4022
+    },
+    "https://static.djangoproject.com/font/Roboto-Italic.20823d16b898.woff2": {
+      "file": "63e03891cdc7f1ccbc33af77ac384a1563750eab409bfcd6aeb8560cdd1601a2.bin",
+      "sha256": "63e03891cdc7f1ccbc33af77ac384a1563750eab409bfcd6aeb8560cdd1601a2",
+      "mime": "font/woff2",
+      "final_url": "https://static.djangoproject.com/font/Roboto-Italic.20823d16b898.woff2",
+      "bytes": 73376
+    },
+    "https://static.djangoproject.com/font/Roboto-Bold.b7e6688d781f.woff2": {
+      "file": "fdcefe0268e85ce0f2370ff08054a60c3043af24d9d372f33014c8f4a6e05efe.bin",
+      "sha256": "fdcefe0268e85ce0f2370ff08054a60c3043af24d9d372f33014c8f4a6e05efe",
+      "mime": "font/woff2",
+      "final_url": "https://static.djangoproject.com/font/Roboto-Bold.b7e6688d781f.woff2",
+      "bytes": 69236
+    },
+    "https://static.djangoproject.com/font/Roboto-BoldItalic.3d207853bf95.woff2": {
+      "file": "71c87350bde59fcb17aaad971e72be43332d5d16c6aeccb59c93a64d5f4218f3.bin",
+      "sha256": "71c87350bde59fcb17aaad971e72be43332d5d16c6aeccb59c93a64d5f4218f3",
+      "mime": "font/woff2",
+      "final_url": "https://static.djangoproject.com/font/Roboto-BoldItalic.3d207853bf95.woff2",
+      "bytes": 75180
+    },
+    "https://static.djangoproject.com/font/Roboto-Light.4b97d1da126a.woff2": {
+      "file": "2772d27df0741ab3683a2f581c84edae744918d64249098eb2387db81c24bdbe.bin",
+      "sha256": "2772d27df0741ab3683a2f581c84edae744918d64249098eb2387db81c24bdbe",
+      "mime": "font/woff2",
+      "final_url": "https://static.djangoproject.com/font/Roboto-Light.4b97d1da126a.woff2",
+      "bytes": 67608
+    },
+    "https://static.djangoproject.com/font/Roboto-Regular.62d315e68f04.woff2": {
+      "file": "3d936588f5f0d5fe30109aea3a516c3f8de6c5d167d9741bbe97d5760b254d37.bin",
+      "sha256": "3d936588f5f0d5fe30109aea3a516c3f8de6c5d167d9741bbe97d5760b254d37",
+      "mime": "font/woff2",
+      "final_url": "https://static.djangoproject.com/font/Roboto-Regular.62d315e68f04.woff2",
+      "bytes": 67352
+    },
+    "https://static.djangoproject.com/img/logo-dj.2e72417b75a4.svg": {
+      "file": "a7c4019678a3ebba6bb7f74cc59105a983ca1aefe6c186cb1c3df721371a6e3f.bin",
+      "sha256": "a7c4019678a3ebba6bb7f74cc59105a983ca1aefe6c186cb1c3df721371a6e3f",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/logo-dj.2e72417b75a4.svg",
+      "bytes": 1429
+    },
+    "https://static.djangoproject.com/img/logo-threespot.6f9857ef0bb4.svg": {
+      "file": "f3ffa9dcea61beb88eaf9603705e37201a64b06f665bd395b70a5133f3f49695.bin",
+      "sha256": "f3ffa9dcea61beb88eaf9603705e37201a64b06f665bd395b70a5133f3f49695",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/logo-threespot.6f9857ef0bb4.svg",
+      "bytes": 5590
+    },
+    "https://static.djangoproject.com/font/fontawesome-webfont.d95d6f5d5ab7.woff?v=4.2.0": {
+      "file": "199411f659f41aaccb959bacb1b0de30e54f244352a48c6f9894e65ae0f8a9a1.bin",
+      "sha256": "199411f659f41aaccb959bacb1b0de30e54f244352a48c6f9894e65ae0f8a9a1",
+      "mime": "font/woff",
+      "final_url": "https://static.djangoproject.com/font/fontawesome-webfont.d95d6f5d5ab7.woff?v=4.2.0",
+      "bytes": 65452
+    },
+    "https://static.djangoproject.com/img/logo-django.42234b631760.svg": {
+      "file": "f3f4056d5822a1cc0ef016d56d71fceeff105067f6001ad5009d09da82e2023d.bin",
+      "sha256": "f3f4056d5822a1cc0ef016d56d71fceeff105067f6001ad5009d09da82e2023d",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/logo-django.42234b631760.svg",
+      "bytes": 5290
+    },
+    "https://static.djangoproject.com/font/FiraMono-Regular.fe92bd266274.woff2": {
+      "file": "87c26294dfa3be4318160a1cbc76f07172f683ea889e837bdeff632021e17389.bin",
+      "sha256": "87c26294dfa3be4318160a1cbc76f07172f683ea889e837bdeff632021e17389",
+      "mime": "font/woff2",
+      "final_url": "https://static.djangoproject.com/font/FiraMono-Regular.fe92bd266274.woff2",
+      "bytes": 64868
+    },
+    "https://static.djangoproject.com/font/FiraMono-Bold.3bfe927e68ca.woff2": {
+      "file": "05c8e2c5d0775ebcae5b6aadb520005d8dcb8ca62671fbdf9805bca37f2094fe.bin",
+      "sha256": "05c8e2c5d0775ebcae5b6aadb520005d8dcb8ca62671fbdf9805bca37f2094fe",
+      "mime": "font/woff2",
+      "final_url": "https://static.djangoproject.com/font/FiraMono-Bold.3bfe927e68ca.woff2",
+      "bytes": 70360
+    },
+    "https://static.djangoproject.com/img/logo-andrevv.6c6c6eb2ace8.svg": {
+      "file": "d5f2adbea09d4bed41b03e6bcafdac04646f063aeff25a35982a2ac1e0f777cc.bin",
+      "sha256": "d5f2adbea09d4bed41b03e6bcafdac04646f063aeff25a35982a2ac1e0f777cc",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/logo-andrevv.6c6c6eb2ace8.svg",
+      "bytes": 877
+    },
+    "https://static.djangoproject.com/img/logo-disqus.2b62256896c6.svg": {
+      "file": "bb2ef6605d268ff0a0305d739849ba38e6f6a5b6b3e43a77215b39413e3c824a.bin",
+      "sha256": "bb2ef6605d268ff0a0305d739849ba38e6f6a5b6b3e43a77215b39413e3c824a",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/logo-disqus.2b62256896c6.svg",
+      "bytes": 2609
+    },
+    "https://static.djangoproject.com/img/bg-features.a10a0100c8c0.svg": {
+      "file": "a38cc173f1834e0a6286be48c681eb2da6dcaeb9f4a6eb72ba96aa9dec4dcbfa.bin",
+      "sha256": "a38cc173f1834e0a6286be48c681eb2da6dcaeb9f4a6eb72ba96aa9dec4dcbfa",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/bg-features.a10a0100c8c0.svg",
+      "bytes": 4874
+    },
+    "https://static.djangoproject.com/img/logo-mozilla.bd13fdb112e4.svg": {
+      "file": "96da55abeed154e2a626cceb6051a6d7ec65c4a5dd12ec1a4256a5856c7fd396.bin",
+      "sha256": "96da55abeed154e2a626cceb6051a6d7ec65c4a5dd12ec1a4256a5856c7fd396",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/logo-mozilla.bd13fdb112e4.svg",
+      "bytes": 3484
+    },
+    "https://static.djangoproject.com/img/logo-knight.800c5cfcd461.svg": {
+      "file": "cbae360815eae39012998a9e266a7931e710ee554dac153c81c3806f5ac50018.bin",
+      "sha256": "cbae360815eae39012998a9e266a7931e710ee554dac153c81c3806f5ac50018",
+      "mime": "image/svg+xml",
+      "final_url": "https://static.djangoproject.com/img/logo-knight.800c5cfcd461.svg",
+      "bytes": 8237
+    },
+    "https://getbootstrap.com/docs/5.3/examples/dashboard/": {
+      "file": "d0f3d7e204a3a539d5308a241d258c07d57b0ed289256682719683dd51de8e6c.bin",
+      "sha256": "d0f3d7e204a3a539d5308a241d258c07d57b0ed289256682719683dd51de8e6c",
+      "mime": "text/html",
+      "final_url": "https://getbootstrap.com/docs/5.3/examples/dashboard/",
+      "bytes": 21872
+    },
+    "https://getbootstrap.com/docs/5.3/examples/dashboard/dashboard.css": {
+      "file": "36c0b73e2cfabeaac6816001cdeb3f1b1c6af4351e3d5092b8d8240027a99b1d.bin",
+      "sha256": "36c0b73e2cfabeaac6816001cdeb3f1b1c6af4351e3d5092b8d8240027a99b1d",
+      "mime": "text/css",
+      "final_url": "https://getbootstrap.com/docs/5.3/examples/dashboard/dashboard.css",
+      "bytes": 639
+    },
+    "https://getbootstrap.com/docs/5.3/dist/css/bootstrap.min.css": {
+      "file": "9caac977a0af0c2229abd397eee3345899c4020da2a1a0b711c1cc543fe3719d.bin",
+      "sha256": "9caac977a0af0c2229abd397eee3345899c4020da2a1a0b711c1cc543fe3719d",
+      "mime": "text/css",
+      "final_url": "https://getbootstrap.com/docs/5.3/dist/css/bootstrap.min.css",
+      "bytes": 232360
+    },
+    "https://getbootstrap.com/docs/5.3/examples/checkout/": {
+      "file": "fccbbe9dc5b987e693da2253fb71ed2fb7f29f5c52faff5b329eb90549c77b5b.bin",
+      "sha256": "fccbbe9dc5b987e693da2253fb71ed2fb7f29f5c52faff5b329eb90549c77b5b",
+      "mime": "text/html",
+      "final_url": "https://getbootstrap.com/docs/5.3/examples/checkout/",
+      "bytes": 13488
+    },
+    "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg": {
+      "file": "df11d37a123e36a768f2a6064973c4c6ab17d1e3c6501c8bf434ca5c0134c9a2.bin",
+      "sha256": "df11d37a123e36a768f2a6064973c4c6ab17d1e3c6501c8bf434ca5c0134c9a2",
+      "mime": "image/svg+xml",
+      "final_url": "https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg",
+      "bytes": 2047
+    },
+    "https://getbootstrap.com/docs/5.3/examples/checkout/checkout.css": {
+      "file": "fa1096271eefbcff5107c049d19d93c01d629beb1e6170bb1b1ae5d90bd993e3.bin",
+      "sha256": "fa1096271eefbcff5107c049d19d93c01d629beb1e6170bb1b1ae5d90bd993e3",
+      "mime": "text/css",
+      "final_url": "https://getbootstrap.com/docs/5.3/examples/checkout/checkout.css",
+      "bytes": 35
+    },
+    "https://designsystem.digital.gov/components/table/": {
+      "file": "4a07ed4e5c8fa36036cdddc94519b8304fd5139ae7c30a7e54a8840cd1dfb710.bin",
+      "sha256": "4a07ed4e5c8fa36036cdddc94519b8304fd5139ae7c30a7e54a8840cd1dfb710",
+      "mime": "text/html",
+      "final_url": "https://designsystem.digital.gov/components/table/",
+      "bytes": 272698
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons-bg/search--white.svg": {
+      "file": "d6620912fbb665e50155b0552dadf3adfbba54f8bc9e38c1bf3ab60a05de7b5f.bin",
+      "sha256": "d6620912fbb665e50155b0552dadf3adfbba54f8bc9e38c1bf3ab60a05de7b5f",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons-bg/search--white.svg",
+      "bytes": 352
+    },
+    "https://designsystem.digital.gov/assets/img/icon-dot-gov.svg": {
+      "file": "d0228750c35aa8389308c85c3cd6a2175b5fdb950c4f048d731e05d3075cda15.bin",
+      "sha256": "d0228750c35aa8389308c85c3cd6a2175b5fdb950c4f048d731e05d3075cda15",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/icon-dot-gov.svg",
+      "bytes": 633
+    },
+    "https://designsystem.digital.gov/assets/img/us_flag_small.png": {
+      "file": "5dcdf93abaf205e8a6cc8dea43c4f493fbc75cd7facb2e3e302a85ef6cf9274d.bin",
+      "sha256": "5dcdf93abaf205e8a6cc8dea43c4f493fbc75cd7facb2e3e302a85ef6cf9274d",
+      "mime": "image/png",
+      "final_url": "https://designsystem.digital.gov/assets/img/us_flag_small.png",
+      "bytes": 244
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/close.svg": {
+      "file": "1abf0e0aa201160b9c6d6decca211d6b6ae67d73165fc7c57581db42ef274cf9.bin",
+      "sha256": "1abf0e0aa201160b9c6d6decca211d6b6ae67d73165fc7c57581db42ef274cf9",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/close.svg",
+      "bytes": 202
+    },
+    "https://designsystem.digital.gov/assets/img/icon-https.svg": {
+      "file": "912daff95ce9cabae7d0195d39aa98d49c4bec3b975d404ac266534c069cee20.bin",
+      "sha256": "912daff95ce9cabae7d0195d39aa98d49c4bec3b975d404ac266534c069cee20",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/icon-https.svg",
+      "bytes": 720
+    },
+    "https://designsystem.digital.gov/assets/css/styles.css": {
+      "file": "4172a2386ddb32acc32093eafa9b4bf2dc9b826e4de9cfbb5a3c762d2b92b7ab.bin",
+      "sha256": "4172a2386ddb32acc32093eafa9b4bf2dc9b826e4de9cfbb5a3c762d2b92b7ab",
+      "mime": "text/css",
+      "final_url": "https://designsystem.digital.gov/assets/css/styles.css",
+      "bytes": 1130246
+    },
+    "https://designsystem.digital.gov/img/gsa-logo.svg": {
+      "file": "db186311e98bf6cfdd36ff2ed43c08fa6db131c0ab76d9108706e2d8dfae3c43.bin",
+      "sha256": "db186311e98bf6cfdd36ff2ed43c08fa6db131c0ab76d9108706e2d8dfae3c43",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/img/gsa-logo.svg",
+      "bytes": 1813
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Medium.woff2": {
+      "file": "eb2423d9ac27b2c8974304b1bcdfc5031a84f3d5f22b31cb888127967c6bd906.bin",
+      "sha256": "eb2423d9ac27b2c8974304b1bcdfc5031a84f3d5f22b31cb888127967c6bd906",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Medium.woff2",
+      "bytes": 32688
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-SemiBold.woff2": {
+      "file": "44077e6ceb62b989c9ef0d4659d5b6a261c31fdec49e317e8833a9fb9550e02c.bin",
+      "sha256": "44077e6ceb62b989c9ef0d4659d5b6a261c31fdec49e317e8833a9fb9550e02c",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-SemiBold.woff2",
+      "bytes": 32588
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Light.woff2": {
+      "file": "cbe1f708107d44b5a5c9bc9486fcda5f7c091a261dc725a24697687f878bf150.bin",
+      "sha256": "cbe1f708107d44b5a5c9bc9486fcda5f7c091a261dc725a24697687f878bf150",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Light.woff2",
+      "bytes": 32608
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraLight.woff2": {
+      "file": "eadd211347537f23e2de2602c0bc4c73550377215e10570397fc01b1439ccfe9.bin",
+      "sha256": "eadd211347537f23e2de2602c0bc4c73550377215e10570397fc01b1439ccfe9",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraLight.woff2",
+      "bytes": 32480
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Regular.woff2": {
+      "file": "bea988eeadc7c0ddf9644c2dce7efb35f1767eac0187c0967f8a2567473cbbfe.bin",
+      "sha256": "bea988eeadc7c0ddf9644c2dce7efb35f1767eac0187c0967f8a2567473cbbfe",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Regular.woff2",
+      "bytes": 32548
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Thin.woff2": {
+      "file": "2d34be5a380f823082e5773e15f3019b196c42fabe72dab8995d07059243a399.bin",
+      "sha256": "2d34be5a380f823082e5773e15f3019b196c42fabe72dab8995d07059243a399",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Thin.woff2",
+      "bytes": 31120
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraBold.woff2": {
+      "file": "7562cd5b08a16c642748b247bb4b5801ad8507e0db6be2da91490acaf812f9d0.bin",
+      "sha256": "7562cd5b08a16c642748b247bb4b5801ad8507e0db6be2da91490acaf812f9d0",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraBold.woff2",
+      "bytes": 32700
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Black.woff2": {
+      "file": "51d786e896169e40ae7305633382f2fd2fe77a493c5a2dec7089c129f84fcb1b.bin",
+      "sha256": "51d786e896169e40ae7305633382f2fd2fe77a493c5a2dec7089c129f84fcb1b",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Black.woff2",
+      "bytes": 31584
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Bold.woff2": {
+      "file": "970fbaaebe5403cae84370f17f4303f91b317c0e7d44607fb2c7fed7571c013f.bin",
+      "sha256": "970fbaaebe5403cae84370f17f4303f91b317c0e7d44607fb2c7fed7571c013f",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Bold.woff2",
+      "bytes": 32404
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-LightItalic.woff2": {
+      "file": "cbb417e666b8a56de5251971831d6bb1f64e46b1e028456809941be869f6881c.bin",
+      "sha256": "cbb417e666b8a56de5251971831d6bb1f64e46b1e028456809941be869f6881c",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-LightItalic.woff2",
+      "bytes": 32916
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraLightItalic.woff2": {
+      "file": "fb66c8b97b19afa4ad6ae7aa1117b296daa293d5e0d3dbb84f86083011cbcb10.bin",
+      "sha256": "fb66c8b97b19afa4ad6ae7aa1117b296daa293d5e0d3dbb84f86083011cbcb10",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraLightItalic.woff2",
+      "bytes": 33044
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ThinItalic.woff2": {
+      "file": "fcf7fcbcd1d4cde67e6756de9724ef8a642b84ea3f716c0ab8f18a49605f3ad9.bin",
+      "sha256": "fcf7fcbcd1d4cde67e6756de9724ef8a642b84ea3f716c0ab8f18a49605f3ad9",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ThinItalic.woff2",
+      "bytes": 31608
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-BlackItalic.woff2": {
+      "file": "28638889cf1129da98bbd5631786b3c0bb5611347f8e1bf388418bc5f05d3253.bin",
+      "sha256": "28638889cf1129da98bbd5631786b3c0bb5611347f8e1bf388418bc5f05d3253",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-BlackItalic.woff2",
+      "bytes": 32192
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Italic.woff2": {
+      "file": "e71bfa91c378d7ae6ac44c07700112050b42c8f26266453b1d9d097cf40b0bb0.bin",
+      "sha256": "e71bfa91c378d7ae6ac44c07700112050b42c8f26266453b1d9d097cf40b0bb0",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Italic.woff2",
+      "bytes": 33036
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraBoldItalic.woff2": {
+      "file": "f8946b4ca447eacbec8ddc169614b9bdd712457354bcc60642d60308f62f0abc.bin",
+      "sha256": "f8946b4ca447eacbec8ddc169614b9bdd712457354bcc60642d60308f62f0abc",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraBoldItalic.woff2",
+      "bytes": 33160
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-SemiBoldItalic.woff2": {
+      "file": "89bf32390f3cef4ffc6e582c279dbecaf9d810c9018141700efe894e899beb82.bin",
+      "sha256": "89bf32390f3cef4ffc6e582c279dbecaf9d810c9018141700efe894e899beb82",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-SemiBoldItalic.woff2",
+      "bytes": 33060
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-MediumItalic.woff2": {
+      "file": "6765016f0643c76fe0063fca33343cd3db5aec8a215cc2ed345522a0fea256e6.bin",
+      "sha256": "6765016f0643c76fe0063fca33343cd3db5aec8a215cc2ed345522a0fea256e6",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-MediumItalic.woff2",
+      "bytes": 33088
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-BoldItalic.woff2": {
+      "file": "088626f1ff1469d40df6b624cfa0628c78972d9f72ad2b53845441f3afa12b5a.bin",
+      "sha256": "088626f1ff1469d40df6b624cfa0628c78972d9f72ad2b53845441f3afa12b5a",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-BoldItalic.woff2",
+      "bytes": 33212
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-regular.woff2": {
+      "file": "e432bb825ca3e0267d628fadb6a8ca63b0cca3fc7345f15c7f080f7a8b82165e.bin",
+      "sha256": "e432bb825ca3e0267d628fadb6a8ca63b0cca3fc7345f15c7f080f7a8b82165e",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-regular.woff2",
+      "bytes": 16028
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-100.woff2": {
+      "file": "4254c4c637fd6af47742fa1f747512db2d80f61a74a3429ea7e21a13398dec90.bin",
+      "sha256": "4254c4c637fd6af47742fa1f747512db2d80f61a74a3429ea7e21a13398dec90",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-100.woff2",
+      "bytes": 16656
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-100italic.woff2": {
+      "file": "416d4c2e2d936c68d70465c435d7c5c23c50277f264ca5552ab3c5d039b2d740.bin",
+      "sha256": "416d4c2e2d936c68d70465c435d7c5c23c50277f264ca5552ab3c5d039b2d740",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-100italic.woff2",
+      "bytes": 17008
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-700.woff2": {
+      "file": "8a46001feb21ce68c18ff9a19f13a5b5f3ed743f764d7a9876dc47b4f4798149.bin",
+      "sha256": "8a46001feb21ce68c18ff9a19f13a5b5f3ed743f764d7a9876dc47b4f4798149",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-700.woff2",
+      "bytes": 15956
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-500.woff2": {
+      "file": "19b6102474f0dca68d4edbcec1602edd99ff26d407276865b058eccad522f392.bin",
+      "sha256": "19b6102474f0dca68d4edbcec1602edd99ff26d407276865b058eccad522f392",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-500.woff2",
+      "bytes": 16016
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-300.woff2": {
+      "file": "b77be948382a7dd16518c74f31313cee430c53c8b6ffbfb7ad076ad90bf57c6a.bin",
+      "sha256": "b77be948382a7dd16518c74f31313cee430c53c8b6ffbfb7ad076ad90bf57c6a",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-300.woff2",
+      "bytes": 16380
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-300italic.woff2": {
+      "file": "71dce22bf267202812b0721e77889c253182f9239d8f6857649e4e5916a4413d.bin",
+      "sha256": "71dce22bf267202812b0721e77889c253182f9239d8f6857649e4e5916a4413d",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-300italic.woff2",
+      "bytes": 17340
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-light-webfont.woff2": {
+      "file": "45a3eaa23260c83e04f31e20ae6fc3573375097b9af2080c0356d9554ecf5e4a.bin",
+      "sha256": "45a3eaa23260c83e04f31e20ae6fc3573375097b9af2080c0356d9554ecf5e4a",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-light-webfont.woff2",
+      "bytes": 20412
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-500italic.woff2": {
+      "file": "3ed273181befc4a73040e42f2d803cda23802686a085f51d2be5e9791e3dac13.bin",
+      "sha256": "3ed273181befc4a73040e42f2d803cda23802686a085f51d2be5e9791e3dac13",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-500italic.woff2",
+      "bytes": 17480
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-italic.woff2": {
+      "file": "6328a2e976a33a7d2c939cb9823550f175dd52bd6b531cb2a8b66f1e606ec5ac.bin",
+      "sha256": "6328a2e976a33a7d2c939cb9823550f175dd52bd6b531cb2a8b66f1e606ec5ac",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-italic.woff2",
+      "bytes": 17312
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-700italic.woff2": {
+      "file": "3fc14b71e8fdbb0726a2c5cb66f4f7a228b65007c0dea1e2701dce1cfc95cef3.bin",
+      "sha256": "3fc14b71e8fdbb0726a2c5cb66f4f7a228b65007c0dea1e2701dce1cfc95cef3",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-700italic.woff2",
+      "bytes": 17336
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-extralight-webfont.woff2": {
+      "file": "096005738f1d48c3d5d806bbc5c206303368c78d33048308500f93923fd7b8f7.bin",
+      "sha256": "096005738f1d48c3d5d806bbc5c206303368c78d33048308500f93923fd7b8f7",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-extralight-webfont.woff2",
+      "bytes": 19772
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-black-webfont.woff2": {
+      "file": "f5962d8e35984f2fa187508f1469396ea5c473131e62a9df4a4032b46a78415d.bin",
+      "sha256": "f5962d8e35984f2fa187508f1469396ea5c473131e62a9df4a4032b46a78415d",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-black-webfont.woff2",
+      "bytes": 19560
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-bold-webfont.woff2": {
+      "file": "83f67df68dac5c435d964be278d39f70ad8605265b6b99918a46451b77552e92.bin",
+      "sha256": "83f67df68dac5c435d964be278d39f70ad8605265b6b99918a46451b77552e92",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-bold-webfont.woff2",
+      "bytes": 20368
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-semibold-webfont.woff2": {
+      "file": "d6ed6562ea657562b33b75cdfccef314d836a0bede8d34e9e75cdbfa80dede5d.bin",
+      "sha256": "d6ed6562ea657562b33b75cdfccef314d836a0bede8d34e9e75cdbfa80dede5d",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-semibold-webfont.woff2",
+      "bytes": 20500
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-regular-webfont.woff2": {
+      "file": "8792619becd8b285e78f14bfcf1ad66e2adbae0f5ec8ad131246621f806ac535.bin",
+      "sha256": "8792619becd8b285e78f14bfcf1ad66e2adbae0f5ec8ad131246621f806ac535",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-regular-webfont.woff2",
+      "bytes": 20540
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-extralightitalic-webfont.woff2": {
+      "file": "63e96a71f59539896ac5d424e04554a063f314b6b94e039de02671795ae4e7bf.bin",
+      "sha256": "63e96a71f59539896ac5d424e04554a063f314b6b94e039de02671795ae4e7bf",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-extralightitalic-webfont.woff2",
+      "bytes": 15728
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-lightitalic-webfont.woff2": {
+      "file": "0efc29b21bbaf33705773493e62152dbebbb28c90f3462fa1b6a9627e2379948.bin",
+      "sha256": "0efc29b21bbaf33705773493e62152dbebbb28c90f3462fa1b6a9627e2379948",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-lightitalic-webfont.woff2",
+      "bytes": 16316
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Light.woff2": {
+      "file": "85e700ae1f982bdbea741c30df4d18d0eab430efa43013252694937704421bc4.bin",
+      "sha256": "85e700ae1f982bdbea741c30df4d18d0eab430efa43013252694937704421bc4",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Light.woff2",
+      "bytes": 21260
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-bolditalic-webfont.woff2": {
+      "file": "a33113771d3c777aac563e996042ba93dd85265f39eb2dfe79dc9b925f29fec2.bin",
+      "sha256": "a33113771d3c777aac563e996042ba93dd85265f39eb2dfe79dc9b925f29fec2",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-bolditalic-webfont.woff2",
+      "bytes": 16416
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Regular.woff2": {
+      "file": "928176d961dffa8369643f8f09728083e21d46492f65383a28b4822d342d13ff.bin",
+      "sha256": "928176d961dffa8369643f8f09728083e21d46492f65383a28b4822d342d13ff",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Regular.woff2",
+      "bytes": 21692
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-semibolditalic-webfont.woff2": {
+      "file": "2464db5067fb18271bc742c67bc9af3384bc0c50f532877efc52825317730343.bin",
+      "sha256": "2464db5067fb18271bc742c67bc9af3384bc0c50f532877efc52825317730343",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-semibolditalic-webfont.woff2",
+      "bytes": 16404
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-blackitalic-webfont.woff2": {
+      "file": "2574acb0db3d15e4aa6551061e854fe6163a278d6bc1511e58a2a05f3bbd37b6.bin",
+      "sha256": "2574acb0db3d15e4aa6551061e854fe6163a278d6bc1511e58a2a05f3bbd37b6",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-blackitalic-webfont.woff2",
+      "bytes": 15636
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-italic-webfont.woff2": {
+      "file": "8a6e1d4b336524d25462b8f966760a40624f8416d5fdc6c226db2edbf67443e8.bin",
+      "sha256": "8a6e1d4b336524d25462b8f966760a40624f8416d5fdc6c226db2edbf67443e8",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-italic-webfont.woff2",
+      "bytes": 16372
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Italic.woff2": {
+      "file": "a0e8dae2dc7ab025ac207636ae3aa95c6d2b80ce21b61b6b7896381f0dcbe7e0.bin",
+      "sha256": "a0e8dae2dc7ab025ac207636ae3aa95c6d2b80ce21b61b6b7896381f0dcbe7e0",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Italic.woff2",
+      "bytes": 19252
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Bold.woff2": {
+      "file": "398a409837c168a3682ce84a232d851bcb0b0163adfbead86f465e81f397169c.bin",
+      "sha256": "398a409837c168a3682ce84a232d851bcb0b0163adfbead86f465e81f397169c",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Bold.woff2",
+      "bytes": 21308
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Black.woff2": {
+      "file": "12cc00b43099d96b79625ae0f0ec9054e3c008e6613d3d83ae9bbb432c47718e.bin",
+      "sha256": "12cc00b43099d96b79625ae0f0ec9054e3c008e6613d3d83ae9bbb432c47718e",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-Black.woff2",
+      "bytes": 21036
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-BlackItalic.woff2": {
+      "file": "da2bbf036591326793a9a2068ee680548096f0453492faad9eb109cce8769fe6.bin",
+      "sha256": "da2bbf036591326793a9a2068ee680548096f0453492faad9eb109cce8769fe6",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-BlackItalic.woff2",
+      "bytes": 19384
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-LightItalic.woff2": {
+      "file": "d755b8363b9a1fc90262a947b3a9a5528a5a79fc7bf6d59710ba30ad88b80943.bin",
+      "sha256": "d755b8363b9a1fc90262a947b3a9a5528a5a79fc7bf6d59710ba30ad88b80943",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-LightItalic.woff2",
+      "bytes": 18976
+    },
+    "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-BoldItalic.woff2": {
+      "file": "47048032d06310b2299e57b6e2b3d943ceb4ce0220f5a2793d003d0d252e3127.bin",
+      "sha256": "47048032d06310b2299e57b6e2b3d943ceb4ce0220f5a2793d003d0d252e3127",
+      "mime": "font/woff2",
+      "final_url": "https://designsystem.digital.gov/assets/fonts/merriweather/Latin-Merriweather-BoldItalic.woff2",
+      "bytes": 19568
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/remove.svg": {
+      "file": "d7b1b4b4e65bc4d62714b3bc9d5183978389e64995ebca75ea6d4773ff6e17ce.bin",
+      "sha256": "d7b1b4b4e65bc4d62714b3bc9d5183978389e64995ebca75ea6d4773ff6e17ce",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/remove.svg",
+      "bytes": 118
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons-bg/launch--white.svg": {
+      "file": "c9b3df9d00ad75fcf882c7b501256f15764b161a97e74b105af06edfc3162e00.bin",
+      "sha256": "c9b3df9d00ad75fcf882c7b501256f15764b161a97e74b105af06edfc3162e00",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons-bg/launch--white.svg",
+      "bytes": 276
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/add.svg": {
+      "file": "4dc5547840d699651cf7d3059a91d575cddaf80451ab85a7c41ed1d7c7998b24.bin",
+      "sha256": "4dc5547840d699651cf7d3059a91d575cddaf80451ab85a7c41ed1d7c7998b24",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/add.svg",
+      "bytes": 136
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/check_circle.svg": {
+      "file": "2222ca5b7c5d200f98016bde2f582effa9e90d9d35bb9492db1ee1ce4895c24e.bin",
+      "sha256": "2222ca5b7c5d200f98016bde2f582effa9e90d9d35bb9492db1ee1ce4895c24e",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/check_circle.svg",
+      "bytes": 217
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/warning.svg": {
+      "file": "e800748c34aac0e0560a3bc3f98672243a35262ea64818e48832ce7094539eaf.bin",
+      "sha256": "e800748c34aac0e0560a3bc3f98672243a35262ea64818e48832ce7094539eaf",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/warning.svg",
+      "bytes": 151
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/launch.svg": {
+      "file": "eb2ab39390e600818a54d3fbc2184213b651fcc5605f3366d1fd1191c4397121.bin",
+      "sha256": "eb2ab39390e600818a54d3fbc2184213b651fcc5605f3366d1fd1191c4397121",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/launch.svg",
+      "bytes": 227
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/arrow_back.svg": {
+      "file": "ad23ffb6d1c3708a262427c1e2241806d32d41246c248c79197ced6a5f091388.bin",
+      "sha256": "ad23ffb6d1c3708a262427c1e2241806d32d41246c248c79197ced6a5f091388",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/arrow_back.svg",
+      "bytes": 161
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/expand_less.svg": {
+      "file": "e364a85f8ca14b33108ef5ac454886465ce7cb9801ab0812fb47a3b672588ece.bin",
+      "sha256": "e364a85f8ca14b33108ef5ac454886465ce7cb9801ab0812fb47a3b672588ece",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/expand_less.svg",
+      "bytes": 146
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons-bg/error--white.svg": {
+      "file": "d55dac063019305db888ef38f3c794c3cab445b7cfc4b0ff764867ca57c573ea.bin",
+      "sha256": "d55dac063019305db888ef38f3c794c3cab445b7cfc4b0ff764867ca57c573ea",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons-bg/error--white.svg",
+      "bytes": 246
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/expand_more.svg": {
+      "file": "bc1d8378c2d4dabf3610d8a07fddfe50991d9662c991188b6ed0f7e13aaeea0b.bin",
+      "sha256": "bc1d8378c2d4dabf3610d8a07fddfe50991d9662c991188b6ed0f7e13aaeea0b",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/expand_more.svg",
+      "bytes": 145
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/error.svg": {
+      "file": "4ab47484995ab72bd8b7175bd36273d3e8787cf3e1e28a4f695fee07e8d0884d.bin",
+      "sha256": "4ab47484995ab72bd8b7175bd36273d3e8787cf3e1e28a4f695fee07e8d0884d",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/error.svg",
+      "bytes": 197
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/info.svg": {
+      "file": "2e1a5c0fc47b41204eccc4b45a4cb73e147d8e6f1c4dbbdebbe675b09a4eb82d.bin",
+      "sha256": "2e1a5c0fc47b41204eccc4b45a4cb73e147d8e6f1c4dbbdebbe675b09a4eb82d",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/info.svg",
+      "bytes": 197
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/search.svg": {
+      "file": "7101b573628511efa02d6f6fa09d93e49d7b73a6eef29a32bcaa246e60a36522.bin",
+      "sha256": "7101b573628511efa02d6f6fa09d93e49d7b73a6eef29a32bcaa246e60a36522",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/search.svg",
+      "bytes": 303
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/navigate_next.svg": {
+      "file": "5093c8bc08d524c3c9c1a665a60a71df053c06e0d788b1f4e6d110fc71762d25.bin",
+      "sha256": "5093c8bc08d524c3c9c1a665a60a71df053c06e0d788b1f4e6d110fc71762d25",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/navigate_next.svg",
+      "bytes": 147
+    },
+    "https://designsystem.digital.gov/assets/img/checkbox-indeterminate.svg": {
+      "file": "6a2294206088c10d57af1df284fd817b3f7d857e92d12ac0a332ef6cbe467c94.bin",
+      "sha256": "6a2294206088c10d57af1df284fd817b3f7d857e92d12ac0a332ef6cbe467c94",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/checkbox-indeterminate.svg",
+      "bytes": 313
+    },
+    "https://designsystem.digital.gov/assets/img/checkbox-indeterminate-alt.svg": {
+      "file": "0f11f40bf62ec876919c79a2aa2812c29f498606cf417d2c4a0e39631b442417.bin",
+      "sha256": "0f11f40bf62ec876919c79a2aa2812c29f498606cf417d2c4a0e39631b442417",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/checkbox-indeterminate-alt.svg",
+      "bytes": 301
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons-bg/check--blue-60v.svg": {
+      "file": "2fa4117ac5e2894f02a7e8b2570acadb860015ede94c64c23e6a75d69c438601.bin",
+      "sha256": "2fa4117ac5e2894f02a7e8b2570acadb860015ede94c64c23e6a75d69c438601",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons-bg/check--blue-60v.svg",
+      "bytes": 202
+    },
+    "https://designsystem.digital.gov/assets/img/hero.jpg": {
+      "file": "d5779c5cbbc6dc1a78ab9f2a7103e059cdae925ba67663d35d1636ab471b554c.bin",
+      "sha256": "d5779c5cbbc6dc1a78ab9f2a7103e059cdae925ba67663d35d1636ab471b554c",
+      "mime": "image/jpeg",
+      "final_url": "https://designsystem.digital.gov/assets/img/hero.jpg",
+      "bytes": 146561
+    },
+    "https://designsystem.digital.gov/assets/img/correct8.svg": {
+      "file": "7d30903ade751948b954da72ee28abd38c987885226e99fd7fdc5ceb6fecddc6.bin",
+      "sha256": "7d30903ade751948b954da72ee28abd38c987885226e99fd7fdc5ceb6fecddc6",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/correct8.svg",
+      "bytes": 600
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/unfold_more.svg": {
+      "file": "b6bd1f0c83c70919cfe891f254de1ac5a5536a1d612085fc5d807dc4ef4d7ded.bin",
+      "sha256": "b6bd1f0c83c70919cfe891f254de1ac5a5536a1d612085fc5d807dc4ef4d7ded",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/unfold_more.svg",
+      "bytes": 220
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/navigate_far_before.svg": {
+      "file": "c46ef64d3d1735ff0a27d70e0509b36e18e1b488e60ab0dad84bf64dd0e75a4c.bin",
+      "sha256": "c46ef64d3d1735ff0a27d70e0509b36e18e1b488e60ab0dad84bf64dd0e75a4c",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/navigate_far_before.svg",
+      "bytes": 183
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/navigate_before.svg": {
+      "file": "d33e6c886cb60248f74a667832b5a645122552cdb3319a3d7179b32f506459ed.bin",
+      "sha256": "d33e6c886cb60248f74a667832b5a645122552cdb3319a3d7179b32f506459ed",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/navigate_before.svg",
+      "bytes": 146
+    },
+    "https://designsystem.digital.gov/assets/img/correct8-alt.svg": {
+      "file": "68c4a313d6c0367772df78a6e5748e22d1df6dbb17b26b448b32044154d010c2.bin",
+      "sha256": "68c4a313d6c0367772df78a6e5748e22d1df6dbb17b26b448b32044154d010c2",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/correct8-alt.svg",
+      "bytes": 607
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/calendar_today.svg": {
+      "file": "cc23d005fa838c54159a614d90aaeebe7405c5da0dacedb74b1cc4f6683d8adf.bin",
+      "sha256": "cc23d005fa838c54159a614d90aaeebe7405c5da0dacedb74b1cc4f6683d8adf",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/calendar_today.svg",
+      "bytes": 211
+    },
+    "https://designsystem.digital.gov/assets/img/file.svg": {
+      "file": "2b1fcfa08d273652b3164c021229a5c603f510bb0bd3d2fe5ebc3ee185ce8816.bin",
+      "sha256": "2b1fcfa08d273652b3164c021229a5c603f510bb0bd3d2fe5ebc3ee185ce8816",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/file.svg",
+      "bytes": 283
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/navigate_far_next.svg": {
+      "file": "f2b07a08ae3ecd4e1d72c0f76cbbff82d2d60502d30aa67ebaa0f54f6236ab70.bin",
+      "sha256": "f2b07a08ae3ecd4e1d72c0f76cbbff82d2d60502d30aa67ebaa0f54f6236ab70",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/usa-icons/navigate_far_next.svg",
+      "bytes": 190
+    },
+    "https://designsystem.digital.gov/assets/img/file-excel.svg": {
+      "file": "89c8dce19578195b889d8e23c8a913ffa2edca2339ab46eeed7d7a143fa799e8.bin",
+      "sha256": "89c8dce19578195b889d8e23c8a913ffa2edca2339ab46eeed7d7a143fa799e8",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/file-excel.svg",
+      "bytes": 658
+    },
+    "https://designsystem.digital.gov/assets/img/file-word.svg": {
+      "file": "52d8af54285a9937becedae94949c1317ef9dccc8ac57764412e51ddce2f127e.bin",
+      "sha256": "52d8af54285a9937becedae94949c1317ef9dccc8ac57764412e51ddce2f127e",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/file-word.svg",
+      "bytes": 760
+    },
+    "https://designsystem.digital.gov/assets/img/loader.svg": {
+      "file": "3977eecf237347967e49e40d718167b7980323303b788a581d4faa83b42ec078.bin",
+      "sha256": "3977eecf237347967e49e40d718167b7980323303b788a581d4faa83b42ec078",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/loader.svg",
+      "bytes": 1670
+    },
+    "https://designsystem.digital.gov/assets/img/file-pdf.svg": {
+      "file": "186ca8c631b5a8acd4178d1793574045c58e554c00dda81917d4fa08e45a5171.bin",
+      "sha256": "186ca8c631b5a8acd4178d1793574045c58e554c00dda81917d4fa08e45a5171",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/file-pdf.svg",
+      "bytes": 904
+    },
+    "https://designsystem.digital.gov/img/angle-arrow-left-inverse.svg": {
+      "file": "375e3f33e02e2cfa7c4a9dc07f0d2566f09e677e89ef668eff61e03e0ce78d54.bin",
+      "sha256": "375e3f33e02e2cfa7c4a9dc07f0d2566f09e677e89ef668eff61e03e0ce78d54",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/img/angle-arrow-left-inverse.svg",
+      "bytes": 1083
+    },
+    "https://designsystem.digital.gov/assets/img/icons/remove-white.svg": {
+      "file": "94e0a2487b58be7c39f0e1d27a58c641184df3c4771d9f287afedde0752b9cbf.bin",
+      "sha256": "94e0a2487b58be7c39f0e1d27a58c641184df3c4771d9f287afedde0752b9cbf",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/icons/remove-white.svg",
+      "bytes": 170
+    },
+    "https://designsystem.digital.gov/assets/img/uswds-logo/4c-lg-on-white.svg": {
+      "file": "ba0f1ddb06b889ce5a587b24daeba363803e6520dcea691fdeb79275115736ea.bin",
+      "sha256": "ba0f1ddb06b889ce5a587b24daeba363803e6520dcea691fdeb79275115736ea",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/uswds-logo/4c-lg-on-white.svg",
+      "bytes": 581
+    },
+    "https://designsystem.digital.gov/assets/img/uswds-logo/4c-lg-on-black.svg": {
+      "file": "2784a910a7a67fa1fd82b39b5dc0b5a74711e70d12d0832fb24388cd0272ef76.bin",
+      "sha256": "2784a910a7a67fa1fd82b39b5dc0b5a74711e70d12d0832fb24388cd0272ef76",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/uswds-logo/4c-lg-on-black.svg",
+      "bytes": 581
+    },
+    "https://designsystem.digital.gov/assets/img/file-video.svg": {
+      "file": "98ea6ce4dc23d87efffe252d893e40934c1d4170f72f0f1466a1271d334410d1.bin",
+      "sha256": "98ea6ce4dc23d87efffe252d893e40934c1d4170f72f0f1466a1271d334410d1",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/file-video.svg",
+      "bytes": 574
+    },
+    "https://designsystem.digital.gov/img/home/hero.png": {
+      "file": "65dea2859b152d2dcd28b429a1185d296f8f4973676ac0cba106dd08eae247c5.bin",
+      "sha256": "65dea2859b152d2dcd28b429a1185d296f8f4973676ac0cba106dd08eae247c5",
+      "mime": "image/png",
+      "final_url": "https://designsystem.digital.gov/img/home/hero.png",
+      "bytes": 61747
+    },
+    "https://designsystem.digital.gov/assets/img/webp/introducing-uswds-2-0/feature-image.webp": {
+      "file": "eac4338c432356604e6678cfb65c4f1318f8274a86eec3a05cdfa15f65829569.bin",
+      "sha256": "eac4338c432356604e6678cfb65c4f1318f8274a86eec3a05cdfa15f65829569",
+      "mime": "binary/octet-stream",
+      "final_url": "https://designsystem.digital.gov/assets/img/webp/introducing-uswds-2-0/feature-image.webp",
+      "bytes": 38162
+    },
+    "https://designsystem.digital.gov/assets/img/icons/add-white.svg": {
+      "file": "e210c16ccfdf35c98557dd9890a845d569d9cab6afd70c5a6d3a92e93d67fa2f.bin",
+      "sha256": "e210c16ccfdf35c98557dd9890a845d569d9cab6afd70c5a6d3a92e93d67fa2f",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/icons/add-white.svg",
+      "bytes": 188
+    },
+    "https://designsystem.digital.gov/assets/img/introducing-uswds-2-0/feature-image-homepage.svg": {
+      "file": "9eb71cb5f3dd68d45632069a2679317d2a356b6dab11a42048e899b501afa6e5.bin",
+      "sha256": "9eb71cb5f3dd68d45632069a2679317d2a356b6dab11a42048e899b501afa6e5",
+      "mime": "image/svg+xml",
+      "final_url": "https://designsystem.digital.gov/assets/img/introducing-uswds-2-0/feature-image-homepage.svg",
+      "bytes": 207774
+    }
+  }
+}
