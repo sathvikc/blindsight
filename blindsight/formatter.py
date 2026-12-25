@@ -20,6 +20,20 @@ def validate_budget(max_chars: int | None) -> None:
         raise ValueError("max_chars must be a positive integer")
 
 
+def orientation_notice(view: dict[str, Any]) -> str:
+    """One source-frame notice, including when EXIF/Stats are omitted."""
+    ew, eh = view["encoded_size"]
+    dw, dh = view["decoded_size"]
+    if view["valid"]:
+        sw, sh = view["display_size"]
+        display = f"EXIF {view['code']} ({view['transform']}); display {sw}x{sh}"
+    else:
+        display = "invalid EXIF orientation; display orientation unknown"
+    frame = ("display pixels (orientation applied by TIFF decoder)"
+             if view["exif_applied"] else "encoded pixels (no EXIF rotation)")
+    return f"source orientation: {display}; encoded {ew}x{eh}; analyzed {dw}x{dh}, {frame}"
+
+
 def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str:
     """Return whole sections only. A budget affects presentation, not extraction."""
     validate_budget(max_chars)
@@ -30,6 +44,8 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
         f"size: {descriptor.width}x{descriptor.height}",
         f"modules: {available}/{len(descriptor.results)} available",
     ]
+    if descriptor.source_orientation is not None:
+        lines.append(orientation_notice(descriptor.source_orientation))
     if descriptor.image_view is not None:
         view = descriptor.image_view
         lines.append(
@@ -40,7 +56,8 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
     if descriptor.region is not None:
         region = descriptor.region
         lines += [
-            "coordinates: crop-local fractions of encoded (not EXIF-rotated) pixels",
+            ("coordinates: crop-local fractions of display pixels (orientation applied by TIFF decoder)"
+             if region["exif_applied"] else "coordinates: crop-local fractions of encoded (not EXIF-rotated) pixels"),
             f"original_size: {region['original_width']}x{region['original_height']}",
             f"crop_pixels: {region['box_pixels']} (left,top,right,bottom; exclusive right/bottom)",
             "EXIF in crop is not source EXIF; inspect original for metadata.",
@@ -89,6 +106,7 @@ def to_json(descriptor: ImageDescriptor) -> dict[str, Any]:
         "source": descriptor.source,
         "width": descriptor.width,
         "height": descriptor.height,
+        **({"source_orientation": descriptor.source_orientation} if descriptor.source_orientation is not None else {}),
         **({"image_view": descriptor.image_view} if descriptor.image_view is not None else {}),
         **({"region": descriptor.region} if descriptor.region is not None else {}),
         "modules": {

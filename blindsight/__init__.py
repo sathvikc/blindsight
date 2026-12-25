@@ -16,4 +16,4 @@ from .image_occurrences import find_occurrences
 from .viewport_overlap import measure_viewport_overlap
 
 __all__ = ["extract", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap", "ImageDescriptor", "ModuleResult"]
-__version__ = "0.19.2"
+__version__ = "0.20.0"

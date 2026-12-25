@@ -54,7 +54,7 @@ Each omitted module is named together with its availability; omission is not a n
 
 JSON is always full for the selected modules; a text budget with JSON is rejected.
 
-For MCP `inspect_region`, coordinates are fractions of **encoded** source pixels (EXIF orientation is not applied). Crop boundaries are rounded to integer source pixels. Text includes original size and actual crop bounds; `format: "json"` returns the same information in `region`, alongside the crop-local module output.
+For MCP `inspect_region`, coordinates are fractions of the **analyzed source raster** (encoded JPEG/PNG or decoder-oriented TIFF). See [source orientation](../reference/reading-images.md#source-orientation-and-coordinates) before using coordinates from a photo viewer. Crop boundaries are rounded to integer source pixels. Text includes original size and actual crop bounds; `format: "json"` returns the same information in `region`, alongside the crop-local module output.
 
 For a normalized crop coordinate `(u, v)`, map back using `x=(left + u*(right-left))/original_width` and `y=(top + v*(bottom-top))/original_height`. Right and bottom are exclusive. Reported normalized geometry is approximate and some modules round their positions.
 

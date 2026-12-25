@@ -50,3 +50,5 @@ header parsing or make untrusted-file decoding universally safe.
 +240 pixels on a public table page with a fixed navigation bar.
 [Real benchmark](../../benchmark/viewport-overlap/README.md) supports
 34/36 browser offsets; two Python sidebar-transition cases abstain.
+
+Nonidentity EXIF-oriented TIFF is rejected before pairwise encoded-coordinate measurement, because the decoder applies its transform. Supply an explicit raster with the intended orientation first; ordinary TIFF and the former JPEG/PNG encoded-coordinate behavior are unchanged.

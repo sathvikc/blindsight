@@ -44,7 +44,7 @@ Historical results were a single graded pass on 11 showcase images and 36 questi
 
 Three load-bearing decisions:
 
-1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (raw PIL image with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the true dimensions.
+1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (raw PIL image with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the analyzed raster dimensions before resizing. `source_orientation` gives original encoded, metadata-directed display and decoded sizes when an orientation tag is present.
 2. **Modules are independent and fallible.** The orchestrator wraps every module call; `ModuleUnavailable` (missing optional dep) and any other exception both become an `available=False` result with a note. A broken module degrades one section, never the descriptor.
 3. **All geometry is relative** (fractions 0.0–1.0 of image extent). This is what lets `layout.py` link OCR text to regions with pure arithmetic even though OCR ran on the original-size image and regions ran on a ≤256px thumbnail.
 
@@ -60,7 +60,7 @@ The diagram above shows the built-in path (`modules.REGISTRY`); when a caller op
 
 | File | Role | Notes |
 |---|---|---|
-| `context.py` | `ImageContext` dataclass + `load_context()` + `ModuleUnavailable` | Rec. 601 luma grayscale; EXIF orientation deliberately *not* auto-applied (the exif module reports it instead) |
+| `context.py` | `ImageContext` dataclass + `load_context()` + `ModuleUnavailable` | Rec. 601 luma grayscale; no library-added EXIF rotation; TIFF decoding may rotate; source orientation and coordinate frame reported |
 | `extractor.py` | `extract(path, modules=None)` orchestrator | Validates selections before image I/O, runs modules in registry order, catches module failures and derives layout |
 | `descriptor.py` | `ModuleResult`, `ImageDescriptor` | Each result carries its own `render` callable, keeping presentation next to the logic that produced the data. `descriptor.get(name)` looks up a section |
 | `formatter.py` | `to_text()` / `to_json()` | Text: `=== IMAGE DESCRIPTOR ===` header, `source/size/modules` lines, one `[Section]` per result. JSON mirrors the same structure keyed by module name |
@@ -100,7 +100,7 @@ Third-party packages can satisfy this same contract from outside the repo and re
 | `shapes` | Canny → dilate → external contours → Douglas-Peucker + circularity | reported contour count, class (triangle/square/rectangle/circle/polygon(n)/blob), size bucket, position. Large (≥15%) irregular polygons/blobs and blob contours with a minimum-area rectangle aspect ratio ≥12:1 are dropped. This favors precision over recall, can omit thin filled rectangles, and does not count physical objects |
 | `faces` | OpenCV Haar cascades, frontal + profile, IoU>0.5 dedup | count + rough positions only; never identity |
 | `codes` | OpenCV QR and optional linear detector, or explicit ZXing-C++ | Values, format, reader and per-detector status. See [measurements and failure modes](../benchmark/codes/README.md) |
-| `exif` | PIL `getexif()` | capture date, device make+model, orientation, GPS reduced to a **presence flag** (deliberate privacy choice — never coordinates) |
+| `exif` | PIL `getexif()` | capture date, device make+model, display aspect from actual dimensions, GPS reduced to a **presence flag** (deliberate privacy choice — never coordinates) |
 
 ### Data flow end-to-end (text path)
 

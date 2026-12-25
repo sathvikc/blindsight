@@ -9,6 +9,8 @@ from typing import Any
 import numpy as np
 from PIL import Image
 
+from .context import reject_decoder_oriented_tiff
+
 try:
     import cv2
 except ImportError:  # pragma: no cover
@@ -141,6 +143,8 @@ def find_occurrences(query: str | PathLike[str], reference: str | PathLike[str])
         raise RuntimeError("local occurrence search requires OpenCV")
     qp, rp = _local_file(query), _local_file(reference)
     with Image.open(qp) as q, Image.open(rp) as r:
+        reject_decoder_oriented_tiff(q)
+        reject_decoder_oriented_tiff(r)
         qw, qh = q.size
         rw, rh = r.size
         result = {

@@ -20,7 +20,7 @@ MCP: `describe_image` with `modules:["page_outline"]`. For `inspect_region`, coo
 ## What the fields mean
 
 - `status`: `located`, `not_found` or `ambiguous`. Only located results contain a quad. Multiple plausible surfaces abstain; an absence does not prove there is no sheet.
-- `quad`: four estimated clockwise normalized pixel-center points, starting at the smallest x+y sum. Multiply x by original width minus one and y by height minus one. This is stored-image orientation, not an inferred text or reading orientation.
+- `quad`: four estimated clockwise normalized pixel-center points, starting at the smallest x+y sum. Multiply x by original width minus one and y by height minus one. This is the analyzed raster orientation (stored JPEG/PNG or decoder-oriented TIFF), not an inferred text or reading orientation.
 - `edge_support`: for each of the four cyclic edges, count of 48 local samples with a bright inward step of at least 12 luma units and median signed step. Each edge must have at least 35 of 48 supporting samples (at least 72%) and a median signed step of at least 18 luma units. The samples are spaced along the edge, not proof about every point. Small missing segments or corner cuts can still pass.
 - `interior_evidence`: median luma, local dark-mark fraction and compact mark count. These measure appearance, not letters, language or paper material.
 - `working_size` and `rectified_size_hint`: bounded detector raster and suggested rectification dimensions from the projected opposing sides. The hint is not the actual physical aspect ratio or a full-request memory limit.

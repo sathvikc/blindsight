@@ -54,3 +54,5 @@ In the [frozen evaluation](../../benchmark/local-occurrences/README.md),
 46/54 non-anchor real patches were found, with zero false matches on
 those particular images; exact pixel equality alone recovered 43/54.
 Eight missed patches remain, especially on an old scanned questionnaire.
+
+Nonidentity EXIF-oriented TIFF is rejected before pairwise encoded-coordinate measurement, because the decoder applies its transform. Supply an explicit raster with the intended orientation first; ordinary TIFF and the former JPEG/PNG encoded-coordinate behavior are unchanged.

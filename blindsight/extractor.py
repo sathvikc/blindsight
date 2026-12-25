@@ -114,6 +114,7 @@ def extract_selected(path: str, selected: list, codes_backend: str, *,
         height=ctx.height,
         results=results,
         image_view=ctx.image_view,
+        source_orientation=ctx.source_orientation,
     )
 
 

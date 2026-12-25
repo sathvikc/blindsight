@@ -44,6 +44,7 @@ class ImageContext:
 
     _visual_pil: Image.Image | None = None
     image_view: dict | None = None
+    source_orientation: dict | None = None
 
     @property
     def visual_pil(self) -> Image.Image:
@@ -135,22 +136,102 @@ def visual_rgba(image: Image.Image, gray_key: int | None = None) -> Image.Image:
     return image if image.mode == "RGBA" else image.convert("RGBA")
 
 
+_EXIF_TRANSFORMS = {
+    1: "identity", 2: "mirror-horizontal", 3: "rotate-180", 4: "mirror-vertical",
+    5: "transpose", 6: "rotate-90-clockwise", 7: "transverse", 8: "rotate-90-counterclockwise",
+}
+
+
+def _orientation_tag(image: Image.Image):
+    try:
+        return image.getexif().get(274)
+    except Exception:
+        # Malformed optional metadata must not break unrelated visual modules.
+        # The TIFF decoder's own handling of corrupt headers can still raise.
+        if image.format == "TIFF":
+            return image.tag_v2.get(274)
+        return None
+
+
+def _valid_orientation(value) -> bool:
+    return type(value) is int and value in _EXIF_TRANSFORMS
+
+
+def reject_decoder_oriented_tiff(image: Image.Image) -> None:
+    """Pairwise operations promise encoded coordinates; do not mislabel TIFF."""
+    if image.format == "TIFF":
+        code = _orientation_tag(image)
+        if _valid_orientation(code) and code != 1:
+            raise ValueError("pairwise encoded coordinates do not support nonidentity TIFF orientation; supply an explicitly oriented raster")
+
+
+def load_measured_source(image: Image.Image) -> tuple[int | None, dict | None]:
+    """Preserve the source orientation before TIFF decoding consumes it.
+
+    Pillow exposes the display size even before loading an oriented TIFF, so
+    read the encoded width/height from its image IFD instead. Do not apply any
+    transformation ourselves. For PNG/JPEG, obtain EXIF only after validated
+    alpha loading (PNG EXIF access can itself trigger decoding).
+    """
+    tiff = image.format == "TIFF"
+    if tiff:
+        raw_code = _orientation_tag(image)
+        encoded_size = (image.tag_v2.get(256), image.tag_v2.get(257))
+    else:
+        raw_code = None
+        encoded_size = image.size
+    gray_key = load_visual_source(image)
+    if not tiff:
+        raw_code = _orientation_tag(image)
+    if raw_code is None:
+        if tiff and all(type(n) is int and n > 0 for n in encoded_size) and image.size != encoded_size:
+            raise ValueError("cannot verify TIFF coordinate frame without source orientation")
+        return gray_key, None
+
+    if any(type(n) is not int or n < 1 for n in encoded_size):
+        raise ValueError("cannot establish encoded orientation dimensions")
+    decoded_size = image.size
+    valid = _valid_orientation(raw_code)
+    code = raw_code if type(raw_code) is int else None
+    display_size = (encoded_size[::-1] if code in (5, 6, 7, 8) else encoded_size) if valid else None
+    applied = tiff and valid and code != 1
+    if applied:
+        # Supported Pillow decoders apply orientation and consume the tag.
+        # If that observation changes, do not claim the transformed frame.
+        if _orientation_tag(image) is not None or decoded_size != display_size:
+            raise ValueError("cannot verify decoder-applied TIFF orientation coordinate frame")
+    elif decoded_size != encoded_size:
+        raise ValueError("cannot verify encoded orientation coordinate frame")
+    return gray_key, {
+        "code": code,
+        "valid": valid,
+        "transform": _EXIF_TRANSFORMS[code] if valid else None,
+        "encoded_size": list(encoded_size),
+        "display_size": list(display_size) if display_size is not None else None,
+        "decoded_size": list(decoded_size),
+        "coordinate_frame": "display-image-normalized" if applied else "encoded-image-normalized",
+        "exif_applied": applied,
+    }
+
+
 def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False) -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
     Large images are downscaled so per-pixel operations stay fast; the reported
     width/height remain the original dimensions so callers see the true size.
-    EXIF orientation is *not* auto-applied here — the EXIF module reports it
-    explicitly instead.
+    No rotation is added here. Extraction retains the existing decoder frame
+    (encoded JPEG/PNG; decoder-oriented TIFF) and reports that coordinate frame.
     """
     pil_original = Image.open(path)
     try:
         if composite_alpha:
-            gray_key = load_visual_source(pil_original)
+            gray_key, source_orientation = load_measured_source(pil_original)
         else:
             check_image_size(pil_original)
+            reject_decoder_oriented_tiff(pil_original)
             pil_original.load()
             gray_key = None
+            source_orientation = None
     except Exception:
         pil_original.close()
         raise
@@ -197,4 +278,5 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
         height=orig_h,
         _visual_pil=visual,
         image_view=view,
+        source_orientation=source_orientation,
     )

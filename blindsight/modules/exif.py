@@ -8,19 +8,17 @@ from __future__ import annotations
 
 from typing import Any
 
-from PIL.ExifTags import GPSTAGS, TAGS
+from PIL.ExifTags import TAGS
 
 from ..context import ImageContext
 
 NAME = "exif"
 TITLE = "EXIF"
 
-_ORIENTATION_LANDSCAPE = {1, 2, 3, 4}
-
 
 def run(ctx: ImageContext) -> dict[str, Any]:
     exif = ctx.pil.getexif()
-    if not exif:
+    if not exif and ctx.source_orientation is None:
         return {"present": False}
 
     tags = {TAGS.get(k, k): v for k, v in exif.items()}
@@ -32,11 +30,11 @@ def run(ctx: ImageContext) -> dict[str, Any]:
     date = tags.get("DateTime") or tags.get("DateTimeOriginal")
     date = str(date).split(" ")[0].replace(":", "-") if date else None
 
-    orientation_code = tags.get("Orientation")
     orientation = None
-    if orientation_code:
-        orientation = ("landscape" if orientation_code in _ORIENTATION_LANDSCAPE
-                       else "portrait")
+    view = ctx.source_orientation
+    if view is not None and view["valid"]:
+        w, h = view["display_size"]
+        orientation = "landscape" if w > h else "portrait" if h > w else "square"
 
     gps = exif.get_ifd(0x8825) if hasattr(exif, "get_ifd") else None
     has_gps = bool(gps)
@@ -57,5 +55,6 @@ def render(data: dict[str, Any]) -> list[str]:
     lines = []
     for key in ("date", "device", "gps", "orientation"):
         if data.get(key):
-            lines.append(f"{key}: {data[key]}")
+            label = "display orientation" if key == "orientation" else key
+            lines.append(f"{label}: {data[key]}")
     return lines or ["none"]

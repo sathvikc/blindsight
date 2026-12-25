@@ -183,6 +183,7 @@ class ImageDescriptor:
 
     region: dict[str, Any] | None = None
     image_view: dict[str, Any] | None = None
+    source_orientation: dict[str, Any] | None = None
 
     def get(self, name: str) -> ModuleResult | None:
         """Return the result for a module by machine name, if present."""

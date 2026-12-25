@@ -26,8 +26,8 @@ from typing import Any
 
 from . import __version__
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
-                      has_alpha_data, load_visual_source, visual_rgba)
-from .formatter import validate_budget
+                      has_alpha_data, load_measured_source, visual_rgba)
+from .formatter import orientation_notice, validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
@@ -150,7 +150,7 @@ _TOOLS: list[dict[str, Any]] = [
             "that crop, from full original resolution (the usual working-size cap still applies). Use it when the "
             "overview descriptor flags something worth a closer look: "
             "low-confidence OCR, a small region, an unreadable code. "
-            "Coordinates are fractions of the image (0,0 is top-left; the "
+            "Coordinates are fractions of the analyzed source raster (0,0 is top-left; the "
             "whole image is 0,0,1,1), matching the positions the other tools "
             "report for the original. Returned geometry is crop-local; JSON includes the exact pixel box and original dimensions for mapping."
         ),
@@ -348,6 +348,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
     tmp_path: str | None = None
     region_info = None
+    source_orientation = None
     try:
         path = source
         if data is not None:
@@ -361,7 +362,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
             x0, y0, x1, y1 = crop
             with Image.open(path) as img:
-                gray_key = load_visual_source(img)
+                gray_key, source_orientation = load_measured_source(img)
                 w, h = img.size
                 box = (round(x0 * w), round(y0 * h),
                        round(x1 * w), round(y1 * h))
@@ -378,9 +379,11 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                     region = img.convert("RGB").crop(box)
                 # Do not mistake copied source metadata for crop metadata.
                 region.info.clear()
+                applied = source_orientation is not None and source_orientation["exif_applied"]
                 region_info = {"original_width": w, "original_height": h,
-                               "box_pixels": list(box), "coordinate_frame": "crop-local-encoded",
-                               "exif_applied": False}
+                               "box_pixels": list(box),
+                               "coordinate_frame": "crop-local-display" if applied else "crop-local-encoded",
+                               "exif_applied": applied}
             fd, crop_path = tempfile.mkstemp(prefix="blindsight-crop-",
                                              suffix=".png")
             os.close(fd)
@@ -399,6 +402,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                                       ocr_word_extents=ocr_word_extents)
         descriptor.source = label
         descriptor.region = region_info
+        if region_info is not None:
+            descriptor.source_orientation = source_orientation
         return descriptor
     finally:
         if tmp_path is not None and os.path.exists(tmp_path):
@@ -448,6 +453,8 @@ def _tool_read_text(args: dict[str, Any]) -> str:
 
     lines: list[str] = [f"source: {descriptor.source}",
                         f"size: {descriptor.width}x{descriptor.height}", ""]
+    if descriptor.source_orientation is not None:
+        lines.insert(2, orientation_notice(descriptor.source_orientation))
 
     if ocr is None or not ocr.available:
         note = ocr.note if ocr is not None else "module missing"

@@ -1,0 +1,1388 @@
+{
+  "rows": [
+    {
+      "id": "landscape-1",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.27437,
+      "candidate_seconds": 4.51863
+    },
+    {
+      "id": "landscape-2",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 2,
+        "valid": true,
+        "transform": "mirror-horizontal",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.21877,
+      "candidate_seconds": 4.48413
+    },
+    {
+      "id": "landscape-3",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 3,
+        "valid": true,
+        "transform": "rotate-180",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.27454,
+      "candidate_seconds": 4.33876
+    },
+    {
+      "id": "landscape-4",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 4,
+        "valid": true,
+        "transform": "mirror-vertical",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.39387,
+      "candidate_seconds": 4.48712
+    },
+    {
+      "id": "landscape-5",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 5,
+        "valid": true,
+        "transform": "transpose",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.19986,
+      "candidate_seconds": 4.39854
+    },
+    {
+      "id": "landscape-6",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 6,
+        "valid": true,
+        "transform": "rotate-90-clockwise",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 5.09741,
+      "candidate_seconds": 5.17334
+    },
+    {
+      "id": "landscape-7",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 7,
+        "valid": true,
+        "transform": "transverse",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.49999,
+      "candidate_seconds": 4.35864
+    },
+    {
+      "id": "landscape-8",
+      "kind": "published-oriented-photo",
+      "family": "Landscape",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 8,
+        "valid": true,
+        "transform": "rotate-90-counterclockwise",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1800,
+          1200
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.26703,
+      "candidate_seconds": 4.20493
+    },
+    {
+      "id": "portrait-1",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 2.75159,
+      "candidate_seconds": 2.70985
+    },
+    {
+      "id": "portrait-2",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 2,
+        "valid": true,
+        "transform": "mirror-horizontal",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 2.79644,
+      "candidate_seconds": 2.80819
+    },
+    {
+      "id": "portrait-3",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 3,
+        "valid": true,
+        "transform": "rotate-180",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 2.72704,
+      "candidate_seconds": 2.74192
+    },
+    {
+      "id": "portrait-4",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 4,
+        "valid": true,
+        "transform": "mirror-vertical",
+        "encoded_size": [
+          1200,
+          1800
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1200,
+          1800
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 2.75878,
+      "candidate_seconds": 2.79692
+    },
+    {
+      "id": "portrait-5",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 5,
+        "valid": true,
+        "transform": "transpose",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 3.05758,
+      "candidate_seconds": 2.89595
+    },
+    {
+      "id": "portrait-6",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 6,
+        "valid": true,
+        "transform": "rotate-90-clockwise",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 2.96561,
+      "candidate_seconds": 2.97135
+    },
+    {
+      "id": "portrait-7",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 7,
+        "valid": true,
+        "transform": "transverse",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 3.14949,
+      "candidate_seconds": 3.10488
+    },
+    {
+      "id": "portrait-8",
+      "kind": "published-oriented-photo",
+      "family": "Portrait",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 8,
+        "valid": true,
+        "transform": "rotate-90-counterclockwise",
+        "encoded_size": [
+          1800,
+          1200
+        ],
+        "display_size": [
+          1200,
+          1800
+        ],
+        "decoded_size": [
+          1800,
+          1200
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 2.98792,
+      "candidate_seconds": 3.04978
+    },
+    {
+      "id": "camera-frog",
+      "kind": "camera-sample",
+      "family": "Ianar\u00e9 S\u00e9vi",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          100,
+          75
+        ],
+        "display_size": [
+          100,
+          75
+        ],
+        "decoded_size": [
+          100,
+          75
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.21577,
+      "candidate_seconds": 0.25179
+    },
+    {
+      "id": "camera-bus",
+      "kind": "camera-sample",
+      "family": "Mutimaro",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          100,
+          75
+        ],
+        "display_size": [
+          100,
+          75
+        ],
+        "decoded_size": [
+          100,
+          75
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.28351,
+      "candidate_seconds": 0.29328
+    },
+    {
+      "id": "phone-leaf",
+      "kind": "camera-sample",
+      "family": "Jolla sample",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          3264,
+          2448
+        ],
+        "display_size": [
+          3264,
+          2448
+        ],
+        "decoded_size": [
+          3264,
+          2448
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 4.8664,
+      "candidate_seconds": 4.81949
+    },
+    {
+      "id": "phone-coast",
+      "kind": "camera-sample",
+      "family": "Nokia sample",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          4608,
+          1976
+        ],
+        "display_size": [
+          4608,
+          1976
+        ],
+        "decoded_size": [
+          4608,
+          1976
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 10.06785,
+      "candidate_seconds": 10.1428
+    },
+    {
+      "id": "phone-stairs",
+      "kind": "camera-sample",
+      "family": "Nokia sample",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 6,
+        "valid": true,
+        "transform": "rotate-90-clockwise",
+        "encoded_size": [
+          4608,
+          3456
+        ],
+        "display_size": [
+          3456,
+          4608
+        ],
+        "decoded_size": [
+          4608,
+          3456
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 8.78206,
+      "candidate_seconds": 8.50121
+    },
+    {
+      "id": "jpeg-1",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.65132,
+      "candidate_seconds": 0.56629
+    },
+    {
+      "id": "png-1",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.59626,
+      "candidate_seconds": 0.52972
+    },
+    {
+      "id": "tiff-1",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 1,
+        "valid": true,
+        "transform": "identity",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.54189,
+      "candidate_seconds": 0.53628
+    },
+    {
+      "id": "jpeg-2",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 2,
+        "valid": true,
+        "transform": "mirror-horizontal",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.56419,
+      "candidate_seconds": 0.58769
+    },
+    {
+      "id": "png-2",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 2,
+        "valid": true,
+        "transform": "mirror-horizontal",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.55342,
+      "candidate_seconds": 0.57709
+    },
+    {
+      "id": "tiff-2",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": true,
+      "new_frame": {
+        "code": 2,
+        "valid": true,
+        "transform": "mirror-horizontal",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "display-image-normalized",
+        "exif_applied": true
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.6229,
+      "candidate_seconds": 0.51082
+    },
+    {
+      "id": "jpeg-3",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 3,
+        "valid": true,
+        "transform": "rotate-180",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.58895,
+      "candidate_seconds": 0.52666
+    },
+    {
+      "id": "png-3",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 3,
+        "valid": true,
+        "transform": "rotate-180",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.58133,
+      "candidate_seconds": 0.54322
+    },
+    {
+      "id": "tiff-3",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": true,
+      "new_frame": {
+        "code": 3,
+        "valid": true,
+        "transform": "rotate-180",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "display-image-normalized",
+        "exif_applied": true
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.57207,
+      "candidate_seconds": 0.56731
+    },
+    {
+      "id": "jpeg-4",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 4,
+        "valid": true,
+        "transform": "mirror-vertical",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.5657,
+      "candidate_seconds": 0.55881
+    },
+    {
+      "id": "png-4",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 4,
+        "valid": true,
+        "transform": "mirror-vertical",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.55494,
+      "candidate_seconds": 0.53998
+    },
+    {
+      "id": "tiff-4",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": true,
+      "new_frame": {
+        "code": 4,
+        "valid": true,
+        "transform": "mirror-vertical",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          640,
+          400
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "display-image-normalized",
+        "exif_applied": true
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.55034,
+      "candidate_seconds": 0.57779
+    },
+    {
+      "id": "jpeg-5",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 5,
+        "valid": true,
+        "transform": "transpose",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.53526,
+      "candidate_seconds": 0.55253
+    },
+    {
+      "id": "png-5",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 5,
+        "valid": true,
+        "transform": "transpose",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.56407,
+      "candidate_seconds": 0.52537
+    },
+    {
+      "id": "tiff-5",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": true,
+      "new_frame": {
+        "code": 5,
+        "valid": true,
+        "transform": "transpose",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          400,
+          640
+        ],
+        "coordinate_frame": "display-image-normalized",
+        "exif_applied": true
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.73728,
+      "candidate_seconds": 0.72456
+    },
+    {
+      "id": "jpeg-6",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 6,
+        "valid": true,
+        "transform": "rotate-90-clockwise",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.70021,
+      "candidate_seconds": 0.67651
+    },
+    {
+      "id": "png-6",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 6,
+        "valid": true,
+        "transform": "rotate-90-clockwise",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.58734,
+      "candidate_seconds": 0.52356
+    },
+    {
+      "id": "tiff-6",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": true,
+      "new_frame": {
+        "code": 6,
+        "valid": true,
+        "transform": "rotate-90-clockwise",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          400,
+          640
+        ],
+        "coordinate_frame": "display-image-normalized",
+        "exif_applied": true
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.5649,
+      "candidate_seconds": 0.54012
+    },
+    {
+      "id": "jpeg-7",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 7,
+        "valid": true,
+        "transform": "transverse",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.52983,
+      "candidate_seconds": 0.54002
+    },
+    {
+      "id": "png-7",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 7,
+        "valid": true,
+        "transform": "transverse",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.76486,
+      "candidate_seconds": 0.68839
+    },
+    {
+      "id": "tiff-7",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": true,
+      "new_frame": {
+        "code": 7,
+        "valid": true,
+        "transform": "transverse",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          400,
+          640
+        ],
+        "coordinate_frame": "display-image-normalized",
+        "exif_applied": true
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.57905,
+      "candidate_seconds": 0.53778
+    },
+    {
+      "id": "jpeg-8",
+      "kind": "controlled",
+      "family": "JPEG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 8,
+        "valid": true,
+        "transform": "rotate-90-counterclockwise",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.59855,
+      "candidate_seconds": 0.52633
+    },
+    {
+      "id": "png-8",
+      "kind": "controlled",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 8,
+        "valid": true,
+        "transform": "rotate-90-counterclockwise",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.63806,
+      "candidate_seconds": 0.57127
+    },
+    {
+      "id": "tiff-8",
+      "kind": "controlled",
+      "family": "TIFF",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": true,
+      "new_frame": {
+        "code": 8,
+        "valid": true,
+        "transform": "rotate-90-counterclockwise",
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": [
+          400,
+          640
+        ],
+        "decoded_size": [
+          400,
+          640
+        ],
+        "coordinate_frame": "display-image-normalized",
+        "exif_applied": true
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.54511,
+      "candidate_seconds": 0.59583
+    },
+    {
+      "id": "control-None",
+      "kind": "negative",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": null,
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.53419,
+      "candidate_seconds": 0.58087
+    },
+    {
+      "id": "control-0",
+      "kind": "negative",
+      "family": "PNG",
+      "old_aspect_wrong": false,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 0,
+        "valid": false,
+        "transform": null,
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": null,
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.55933,
+      "candidate_seconds": 0.60536
+    },
+    {
+      "id": "control-9",
+      "kind": "negative",
+      "family": "PNG",
+      "old_aspect_wrong": true,
+      "old_crop_frame_wrong": false,
+      "new_frame": {
+        "code": 9,
+        "valid": false,
+        "transform": null,
+        "encoded_size": [
+          640,
+          400
+        ],
+        "display_size": null,
+        "decoded_size": [
+          640,
+          400
+        ],
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false
+      },
+      "visual_modules_equal": true,
+      "baseline_seconds": 0.53251,
+      "candidate_seconds": 0.54954
+    }
+  ],
+  "old_published_photo_aspect_failures": [
+    "landscape-5",
+    "landscape-6",
+    "landscape-7",
+    "landscape-8",
+    "portrait-1",
+    "portrait-2",
+    "portrait-3",
+    "portrait-4"
+  ],
+  "native_aspect_failures": 0,
+  "old_decoder_tiff_frame_failures": 7,
+  "candidate_metadata_failures": 0,
+  "all_pixel_crop_module_checks": 48,
+  "observed_median_baseline_seconds": 0.6304799999999999,
+  "observed_median_candidate_seconds": 0.5917600000000001
+}

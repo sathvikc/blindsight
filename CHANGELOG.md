@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.20.0] — Unreleased
+
+### Fixed
+
+- Report source EXIF orientation, encoded/display/decoded sizes and the actual coordinate frame independently of selected modules. Preserve encoded JPEG/PNG and existing decoder-oriented TIFF pixels; TIFF crop metadata now correctly marks display coordinates. EXIF aspect labels use display dimensions, not the orientation number. Pairwise operations refuse nonidentity TIFF orientation instead of mislabeling decoder-rotated coordinates.
+
 ## [0.19.2] — Unreleased
 
 ### Fixed
