@@ -1,0 +1,3135 @@
+{
+  "sources": {
+    "aphis.pdf": {
+      "url": "https://direct.aphis.usda.gov/sites/default/files/2026-nahms-equine-questionnaire.pdf",
+      "description": "USDA APHIS/NASS, 2026 equine health and management blank questionnaire p1 technical functions only",
+      "sha256": "476b37dfca44d3a2322f13164cb27d818f6ec4cebf9c2e0448bdb6065e2d6a2b",
+      "rights": "Public US federal agency publication, evaluate without redistributing source rasters"
+    },
+    "safety.pdf": {
+      "url": "https://www.cdc.gov/niosh/docs/2004-101/pdfs/safetypr.pdf",
+      "description": "NIOSH historical scanned senior management safety survey blank page 77; actual embedded bitonal scan",
+      "sha256": "f26c9cbbad984dd61042b28b614511220029a47e849dd84285baddcfd9d17c1e",
+      "rights": "Public US federal agency publication, evaluate without redistributing source rasters"
+    },
+    "gao-scan.pdf": {
+      "url": "https://www.gao.gov/assets/fpcd-81-20.pdf",
+      "description": "GAO 1981 Financial Disclosure Process report blank published questionnaire page 82, nonpersonal right-side procedure options only; actual scan",
+      "sha256": "760b8375fab895d70f1412fb95ce6d68e8c81e63dacfccf69fe3f0417c6d9191",
+      "rights": "Public US federal agency publication, evaluate without redistributing source rasters"
+    },
+    "cms.pdf": {
+      "url": "https://www.cms.gov/marketplace/technical-assistance-resources/cdo-organizational-maintenance-web-form-user-guide.pdf",
+      "description": "CMS CDO organizational maintenance web form user guide p21 figure 23, original public example screenshot, no names/actual user record",
+      "sha256": "bac30c7c5380ceb0eebbfa582c8f0db7c8674454933933cca9790ced7c284961",
+      "rights": "Public US federal agency publication, evaluate without redistributing source rasters"
+    },
+    "va.pdf": {
+      "url": "https://www.va.gov/Vdl/documents/VistA_GUI_Hybrids/Occupational_Health_Rec_Sys/ciss_ohrs_1_4_17_ug.pdf",
+      "description": "VA CISS/OHRS user guide page 103 figure 38, original report configuration screenshot blank fields",
+      "sha256": "e1380d6cdb317e929d24a12047f850cef90c894e1ebb0ab38e9de7b42157eff5",
+      "rights": "Public US federal agency publication, evaluate without redistributing source rasters"
+    },
+    "govinfo.pdf": {
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HE20_400-PURL-LPS80204/pdf/GOVPUB-HE20_400-PURL-LPS80204.pdf",
+      "description": "HHS/SAMHSA public example survey instructions pages 47–48, printed control illustrations, not personal record",
+      "sha256": "f43a067c9a523c81aa14f4ea560530c17815fecd29bfcf10213da4e7f1863b08",
+      "rights": "Public US federal agency publication, evaluate without redistributing source rasters"
+    }
+  },
+  "cases": [
+    {
+      "id": "aphis-print",
+      "source": "aphis.pdf",
+      "category": "public",
+      "size": [
+        1668,
+        698
+      ],
+      "sha256": "4805395c257a0272f1e56d5eaed86f5ae898dd2bd3ac571a18a1f613e1609152",
+      "truth": [
+        {
+          "box": [
+            88,
+            84,
+            126,
+            122
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            88,
+            140,
+            126,
+            178
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            88,
+            194,
+            126,
+            232
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            88,
+            284,
+            126,
+            322
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            956,
+            84,
+            994,
+            122
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            956,
+            140,
+            994,
+            178
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            956,
+            194,
+            994,
+            232
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            956,
+            284,
+            994,
+            322
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            108,
+            424,
+            146,
+            462
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            108,
+            478,
+            146,
+            516
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            108,
+            534,
+            146,
+            572
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            108,
+            622,
+            146,
+            660
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            976,
+            424,
+            1014,
+            462
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            976,
+            478,
+            1014,
+            516
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            976,
+            534,
+            1014,
+            572
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            976,
+            624,
+            1014,
+            662
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 1,
+        "crop_preview": [
+          39,
+          755,
+          873,
+          1104
+        ],
+        "render_scale": 3.0
+      }
+    },
+    {
+      "id": "aphis-text-negative",
+      "source": "aphis.pdf",
+      "category": "public",
+      "size": [
+        1668,
+        314
+      ],
+      "sha256": "a5fa219e5464b17060796f0e7ba895bf7b5c3a5bb7fc663f2c80d589fb0e5f60",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "page": 1,
+        "crop_preview": [
+          42,
+          425,
+          876,
+          582
+        ],
+        "render_scale": 3.0
+      }
+    },
+    {
+      "id": "niosh-scan",
+      "source": "safety.pdf",
+      "category": "public",
+      "size": [
+        1152,
+        1248
+      ],
+      "sha256": "522f600065834b6a079d4b10d331d338198f8e9609e67fb90052e98a422bccc4",
+      "truth": [
+        {
+          "box": [
+            38,
+            34,
+            70,
+            66
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            106,
+            70,
+            138
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            178,
+            70,
+            210
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            250,
+            70,
+            282
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            322,
+            70,
+            354
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            394,
+            70,
+            426
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            502,
+            70,
+            534
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            574,
+            70,
+            606
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            646,
+            70,
+            678
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            718,
+            70,
+            750
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            828,
+            70,
+            860
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            902,
+            70,
+            934
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            974,
+            70,
+            1006
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            1044,
+            70,
+            1076
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            1116,
+            70,
+            1148
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            1188,
+            70,
+            1220
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 77,
+        "crop_preview": [
+          277,
+          233,
+          853,
+          857
+        ],
+        "render_scale": 3.0
+      }
+    },
+    {
+      "id": "gao-procedure-scan",
+      "source": "gao-scan.pdf",
+      "category": "public",
+      "size": [
+        594,
+        610
+      ],
+      "sha256": "9c681e2894e72314916b343a9273fa48287106e2e336e9262324d05a86bc7a95",
+      "truth": [
+        {
+          "box": [
+            36,
+            122,
+            68,
+            154
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            36,
+            284,
+            68,
+            316
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            36,
+            364,
+            68,
+            396
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            36,
+            446,
+            68,
+            478
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            36,
+            526,
+            68,
+            558
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 82,
+        "crop_preview": [
+          495,
+          191,
+          792,
+          496
+        ],
+        "render_scale": 3.0
+      }
+    },
+    {
+      "id": "cms-ui",
+      "source": "cms.pdf",
+      "category": "public",
+      "size": [
+        864,
+        1498
+      ],
+      "sha256": "b86f04951272f597b5860a006a568c0e6551228bad0871055ff4946b2f9c50b8",
+      "truth": [
+        {
+          "box": [
+            46,
+            92,
+            68,
+            114
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            46,
+            274,
+            68,
+            296
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            304,
+            68,
+            326
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            336,
+            68,
+            358
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            366,
+            68,
+            388
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            398,
+            68,
+            420
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            108,
+            122,
+            130,
+            144
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            108,
+            152,
+            130,
+            174
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            108,
+            184,
+            130,
+            206
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            108,
+            216,
+            130,
+            238
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            108,
+            246,
+            130,
+            268
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            594,
+            68,
+            616
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            624,
+            68,
+            646
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            654,
+            68,
+            676
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            686,
+            68,
+            708
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            716,
+            68,
+            738
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            912,
+            68,
+            934
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            46,
+            942,
+            68,
+            964
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            1176,
+            68,
+            1198
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            46,
+            1206,
+            68,
+            1228
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            1304,
+            68,
+            1326
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            46,
+            1334,
+            68,
+            1356
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            46,
+            1432,
+            68,
+            1454
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            46,
+            1462,
+            68,
+            1484
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "xref": 62,
+        "crop_annotation_preview": [
+          8,
+          76,
+          440,
+          825
+        ],
+        "preview_to_native_scale": 2
+      }
+    },
+    {
+      "id": "va-ui",
+      "source": "va.pdf",
+      "category": "public",
+      "size": [
+        567,
+        277
+      ],
+      "sha256": "deaea9dac28e2d07bed116761580414d20b1a2609eed149162b208308b09cc24",
+      "truth": [
+        {
+          "box": [
+            34,
+            23,
+            48,
+            37
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            34,
+            51,
+            48,
+            65
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            34,
+            79,
+            48,
+            93
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            34,
+            107,
+            48,
+            121
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            34,
+            135,
+            48,
+            149
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            34,
+            163,
+            48,
+            177
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            34,
+            217,
+            48,
+            231
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            86,
+            23,
+            100,
+            37
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            86,
+            217,
+            100,
+            231
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            177,
+            23,
+            191,
+            37
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            259,
+            23,
+            273,
+            37
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            171,
+            79,
+            185,
+            93
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            171,
+            107,
+            185,
+            121
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            171,
+            135,
+            185,
+            149
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            171,
+            163,
+            185,
+            177
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            381,
+            79,
+            395,
+            93
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            381,
+            107,
+            395,
+            121
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            381,
+            135,
+            395,
+            149
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            381,
+            163,
+            395,
+            177
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            141,
+            217,
+            155,
+            231
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            188,
+            217,
+            202,
+            231
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            242,
+            217,
+            256,
+            231
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            34,
+            245,
+            48,
+            259
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            192,
+            245,
+            206,
+            259
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "xref": 334,
+        "crop_annotation_preview": [
+          210,
+          183,
+          777,
+          460
+        ],
+        "preview_to_native_scale": 1
+      }
+    },
+    {
+      "id": "govinfo-circles",
+      "source": "govinfo.pdf",
+      "category": "public",
+      "size": [
+        878,
+        1040
+      ],
+      "sha256": "0a70f69a86362370a6c6dc31577cf4ea89684191c59627826097b27088c8815f",
+      "truth": [
+        {
+          "box": [
+            66,
+            78,
+            92,
+            104
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            66,
+            114,
+            92,
+            140
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            630,
+            94,
+            656
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            672,
+            94,
+            698
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            714,
+            94,
+            740
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            756,
+            94,
+            782
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            798,
+            94,
+            824
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            840,
+            94,
+            866
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            882,
+            94,
+            908
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            68,
+            924,
+            94,
+            950
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            68,
+            966,
+            94,
+            992
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 47,
+        "crop_preview": [
+          205,
+          392,
+          644,
+          912
+        ],
+        "render_scale": 3.0
+      }
+    },
+    {
+      "id": "govinfo-squares",
+      "source": "govinfo.pdf",
+      "category": "public",
+      "size": [
+        1008,
+        334
+      ],
+      "sha256": "e403607c4f6c56440d77663d0092f207dfd6e28a932a73a330a88ee8692351df",
+      "truth": [
+        {
+          "box": [
+            38,
+            82,
+            66,
+            110
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            38,
+            128,
+            66,
+            156
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            172,
+            66,
+            200
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            216,
+            66,
+            244
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            38,
+            260,
+            66,
+            288
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "page": 48,
+        "crop_preview": [
+          133,
+          160,
+          637,
+          327
+        ],
+        "render_scale": 3.0
+      }
+    },
+    {
+      "id": "govinfo-arrows-negative",
+      "source": "govinfo.pdf",
+      "category": "public",
+      "size": [
+        1300,
+        318
+      ],
+      "sha256": "395d98bc43e527781e0515b3d83f856bce65f30952ecafdcd4bb04741bb472e4",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "page": 47,
+        "crop_preview": [
+          151,
+          180,
+          801,
+          339
+        ],
+        "render_scale": 3.0
+      }
+    },
+    {
+      "id": "tiny-square-8",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "16fe9bd83d3cc57ba645c9e5d710711a1c4936bd8d3d73b427f759608355f32c",
+      "truth": [
+        {
+          "box": [
+            25,
+            69,
+            33,
+            77
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            91,
+            33,
+            99
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            113,
+            33,
+            121
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            135,
+            33,
+            143
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            157,
+            33,
+            165
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            179,
+            33,
+            187
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            201,
+            33,
+            209
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            223,
+            33,
+            231
+          ],
+          "kind": "square",
+          "state": "marked"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "square",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "tiny-circle-10",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "762a75813789c7a10af905f77643436e96515e0b7a3cdd1b037c97505893e0ff",
+      "truth": [
+        {
+          "box": [
+            25,
+            69.5,
+            35,
+            79.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            94.5,
+            35,
+            104.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            119.5,
+            35,
+            129.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            144.5,
+            35,
+            154.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            169.5,
+            35,
+            179.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            194.5,
+            35,
+            204.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            219.5,
+            35,
+            229.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            244.5,
+            35,
+            254.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "circle",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "tiny-circle-12",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "8982445f1ce8d6085e2f142d2860271a1e2abbdc81fee89097e72a31cf989a31",
+      "truth": [
+        {
+          "box": [
+            25,
+            70.5,
+            37,
+            82.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            99.5,
+            37,
+            111.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            128.5,
+            37,
+            140.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            157.5,
+            37,
+            169.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            186.5,
+            37,
+            198.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            215.5,
+            37,
+            227.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            244.5,
+            37,
+            256.5
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            273.5,
+            37,
+            285.5
+          ],
+          "kind": "circle",
+          "state": "marked"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "circle",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "small-square-14",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "30ee2daa60c24a35a0d6a8041cf094364fb898d120d0082196e34f17ea01d183",
+      "truth": [
+        {
+          "box": [
+            25,
+            69.5,
+            39,
+            83.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            98.5,
+            39,
+            112.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            127.5,
+            39,
+            141.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            156.5,
+            39,
+            170.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            185.5,
+            39,
+            199.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            214.5,
+            39,
+            228.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            243.5,
+            39,
+            257.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            272.5,
+            39,
+            286.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "square",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "small-mixed-13",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "70cdf676bf5daa7cb5a031c7de4d5b2d0dcbd862b56715ab1db4acd8fecab904",
+      "truth": [
+        {
+          "box": [
+            25,
+            73,
+            38,
+            86
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            73,
+            530.5,
+            86
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            108,
+            38,
+            121
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            108,
+            530.5,
+            121
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            143,
+            38,
+            156
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            517.5,
+            143,
+            530.5,
+            156
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            178,
+            38,
+            191
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            178,
+            530.5,
+            191
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            213,
+            38,
+            226
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            213,
+            530.5,
+            226
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            248,
+            38,
+            261
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            517.5,
+            248,
+            530.5,
+            261
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            283,
+            38,
+            296
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            283,
+            530.5,
+            296
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            318,
+            38,
+            331
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            318,
+            530.5,
+            331
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "mixed",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "dense-form",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1400,
+        1200
+      ],
+      "sha256": "d381e7b3ef316476e536bdc9add5f7af89d712682f2779a6d47c2dc299918535",
+      "truth": [
+        {
+          "box": [
+            25,
+            71,
+            44,
+            90
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            71,
+            505.0625,
+            90
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            71,
+            982.78125,
+            90
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            108,
+            44,
+            127
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            108,
+            505.0625,
+            127
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            108,
+            982.78125,
+            127
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            145,
+            44,
+            164
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            145,
+            505.0625,
+            164
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            145,
+            982.78125,
+            164
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            182,
+            44,
+            201
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            182,
+            505.0625,
+            201
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            182,
+            982.78125,
+            201
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            219,
+            44,
+            238
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            219,
+            505.0625,
+            238
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            219,
+            982.78125,
+            238
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            256,
+            44,
+            275
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            256,
+            505.0625,
+            275
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            256,
+            982.78125,
+            275
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            293,
+            44,
+            312
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            293,
+            505.0625,
+            312
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            293,
+            982.78125,
+            312
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            330,
+            44,
+            349
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            330,
+            505.0625,
+            349
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            330,
+            982.78125,
+            349
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            367,
+            44,
+            386
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            367,
+            505.0625,
+            386
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            367,
+            982.78125,
+            386
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            404,
+            44,
+            423
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            404,
+            505.0625,
+            423
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            404,
+            982.78125,
+            423
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            441,
+            44,
+            460
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            441,
+            505.0625,
+            460
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            441,
+            982.78125,
+            460
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            478,
+            44,
+            497
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            478,
+            505.0625,
+            497
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            478,
+            982.78125,
+            497
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            515,
+            44,
+            534
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            515,
+            505.0625,
+            534
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            515,
+            982.78125,
+            534
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            552,
+            44,
+            571
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            552,
+            505.0625,
+            571
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            552,
+            982.78125,
+            571
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            589,
+            44,
+            608
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            589,
+            505.0625,
+            608
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            589,
+            982.78125,
+            608
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            626,
+            44,
+            645
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            626,
+            505.0625,
+            645
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            626,
+            982.78125,
+            645
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            663,
+            44,
+            682
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            663,
+            505.0625,
+            682
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            663,
+            982.78125,
+            682
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            700,
+            44,
+            719
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            700,
+            505.0625,
+            719
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            700,
+            982.78125,
+            719
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            737,
+            44,
+            756
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            737,
+            505.0625,
+            756
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            737,
+            982.78125,
+            756
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            774,
+            44,
+            793
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            774,
+            505.0625,
+            793
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            774,
+            982.78125,
+            793
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            811,
+            44,
+            830
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            811,
+            505.0625,
+            830
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            811,
+            982.78125,
+            830
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            848,
+            44,
+            867
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            848,
+            505.0625,
+            867
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            848,
+            982.78125,
+            867
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            885,
+            44,
+            904
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            885,
+            505.0625,
+            904
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            885,
+            982.78125,
+            904
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            922,
+            44,
+            941
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            486.0625,
+            922,
+            505.0625,
+            941
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            963.78125,
+            922,
+            982.78125,
+            941
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "dense",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "large-circle",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "5ac3f56a5d360a538d24aebc904da21dd30f8ba4706f23c7676a50acb5ee7823",
+      "truth": [
+        {
+          "box": [
+            25,
+            75,
+            52,
+            102
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            75,
+            544.5,
+            102
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            128,
+            52,
+            155
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            128,
+            544.5,
+            155
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            181,
+            52,
+            208
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            517.5,
+            181,
+            544.5,
+            208
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            234,
+            52,
+            261
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            234,
+            544.5,
+            261
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            287,
+            52,
+            314
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            517.5,
+            287,
+            544.5,
+            314
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            340,
+            52,
+            367
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            517.5,
+            340,
+            544.5,
+            367
+          ],
+          "kind": "circle",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "circle",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "native-14",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "cee418a5c09c9e6ce39b4b3f46a881ee865c8e27446cd980ce216e61750ae31d",
+      "truth": [
+        {
+          "box": [
+            25,
+            70.5,
+            39,
+            84.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            101.5,
+            39,
+            115.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            132.5,
+            39,
+            146.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            163.5,
+            39,
+            177.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            194.5,
+            39,
+            208.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            225.5,
+            39,
+            239.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            256.5,
+            39,
+            270.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            287.5,
+            39,
+            301.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            318.5,
+            39,
+            332.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            349.5,
+            39,
+            363.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "square",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "pale-circle",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "a90fffb242a9d7bf48d2943c9a9a2ac5cf1538767f2771a224e59443e78b63d1",
+      "truth": [
+        {
+          "box": [
+            25,
+            70,
+            39,
+            84
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            100,
+            39,
+            114
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            130,
+            39,
+            144
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            160,
+            39,
+            174
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            190,
+            39,
+            204
+          ],
+          "kind": "circle",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            220,
+            39,
+            234
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            250,
+            39,
+            264
+          ],
+          "kind": "circle",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            280,
+            39,
+            294
+          ],
+          "kind": "circle",
+          "state": "marked"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "circle",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "dark-control",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "6b90c708196e0f34c3a80e45a352d32b8a3eb3bfe04888d9a74065b98b5f0102",
+      "truth": [
+        {
+          "box": [
+            25,
+            74.5,
+            44,
+            93.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            118.5,
+            44,
+            137.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            162.5,
+            44,
+            181.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            206.5,
+            44,
+            225.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            250.5,
+            44,
+            269.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        },
+        {
+          "box": [
+            25,
+            294.5,
+            44,
+            313.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            338.5,
+            44,
+            357.5
+          ],
+          "kind": "square",
+          "state": "empty"
+        },
+        {
+          "box": [
+            25,
+            382.5,
+            44,
+            401.5
+          ],
+          "kind": "square",
+          "state": "marked"
+        }
+      ],
+      "negative": false,
+      "recipe": {
+        "group": "square",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-glyphs",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "6fdb5342c613c1c478e127c4213d9e17c309f48ebe310863c503031a8b6cfd30",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-grid",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "0a9ea5c0af02e09822fea5f8c3aa10fe3b30400ea850571ef62ee943680e24dc",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-solid-bullets",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "9e0793ce41a88f356c5b54d960d75d3acbea7df6b935eef4406c7bf271d9b90a",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-chart",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "8c9a5b21932c5a69eac67240b34ebd92853bfe87a3c91d0df61499a3c6cfcc2b",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-icon-row",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "d1c81f2a0ade590de581ba7bd0cb3e57aa5367f2e68af351888f1b0cc21653eb",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-diamonds",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "200c76b71e16fd2fe14932bd69e4b2e8facc40ae4fa94ae3184aa27c2e0888d2",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-partial",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "7160885835bcb25571b9184e8fee274f1bb79e64f61e09ddb463d363fcc13a2e",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    },
+    {
+      "id": "negative-dense-text",
+      "source": "browser-controlled",
+      "category": "controlled-browser",
+      "size": [
+        1000,
+        650
+      ],
+      "sha256": "44ed4709549286a4acd4c061d6ef1c229c3864ef6a9fb53c4409adf69ad742f1",
+      "truth": [],
+      "negative": true,
+      "recipe": {
+        "group": "negative",
+        "dom_truth_only": true
+      }
+    }
+  ]
+}
