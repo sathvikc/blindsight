@@ -1,0 +1,1946 @@
+{
+  "sources": [
+    {
+      "id": "yellowstone",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/lower-yellowstone-falls",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/yellowstonefalls.jpg?itok=8ErxWdw9",
+      "source_sha256": "ef81d1f0c3a29ab768ca01f2710b4696276cf9a3fba04c29f7322ead298874b4",
+      "source_size": [
+        1000,
+        737
+      ]
+    },
+    {
+      "id": "appalachian",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/waterfall-appalachian-forest",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/Austin-Water.jpg?itok=H7WJjpKI",
+      "source_sha256": "12d8b3a4d4e50fca863ff79a815ff0258ae56ec021e8d2aadf5bd930d5d86e7f",
+      "source_size": [
+        1000,
+        664
+      ]
+    },
+    {
+      "id": "wildlife-bear",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/4e2b1d8e-2364-4060-8d89-0616336e610b",
+      "url": "https://npgallery.nps.gov/GetAsset/4e2b1d8e-2364-4060-8d89-0616336e610b/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "f31b54b566d58db0ef634260dac3b351b3bce4d94b574b5aad62f08092006307",
+      "source_size": [
+        1000,
+        711
+      ]
+    },
+    {
+      "id": "chasm-lake",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/08bef08a-8ca2-461b-898e-c9527dc5bcfa",
+      "url": "https://npgallery.nps.gov/GetAsset/08bef08a-8ca2-461b-898e-c9527dc5bcfa/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "7c83723325f535490366688465267db5067769668234de045d203bb13c4e9f5d",
+      "source_size": [
+        999,
+        574
+      ]
+    },
+    {
+      "id": "record-temperature",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5376/",
+      "credit": "NASA GSFC SVS scientific visualization; source and related credits on page",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005300/a005376/GISTEMP_Records_English_C-00001_print.jpg?w=1024&h=1024&fit=clip",
+      "source_sha256": "443baf3443b86284d3fd1b65899bad487ba4ac8202d4d5afd402ace3dbe76742",
+      "source_size": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "id": "blue-marble-map",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/3525/",
+      "credit": "NASA GSFC SVS scientific visualization; source and related credits on page",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a003500/a003525/Sea_Ice_Poster_2009_12_08_lg-2736_print.jpg?w=1024&h=768&fit=clip",
+      "source_sha256": "4eab049f4a9c0a72c15fb501dead1b3b32904ec5d6d2b551e5ec15b054882560",
+      "source_size": [
+        1000,
+        750
+      ]
+    },
+    {
+      "id": "virtual-campus",
+      "family": "CDC",
+      "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10004",
+      "url": "https://wwwn.cdc.gov/phil///PHIL_Images/10004/10004_lores.jpg",
+      "credit": "CDC Public Health Image Library, public domain; John Anderton designed the space",
+      "kind": "graphics",
+      "source_sha256": "cf82fca97048871b1865a51e80350a9b7787a38a78410eb81c65b4a816f892e4",
+      "source_size": [
+        700,
+        527
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "yellowstone-duplicate",
+      "query": "yellowstone-duplicate-q.png",
+      "reference": "yellowstone-duplicate-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "130c7033011030efd980de3b01cf76ee2cef88d461fdcd4d2c5244e5ca8c5066",
+      "reference_sha256": "1ce95db19ab772a7b018af2c2eb05c905e030345543bed4332b109b6d6db64c4",
+      "truth": [
+        [
+          13,
+          9,
+          343,
+          229
+        ],
+        [
+          730,
+          483,
+          1060,
+          703
+        ]
+      ],
+      "family": "USGS",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "yellowstone-unique",
+      "query": "yellowstone-unique-q.png",
+      "reference": "yellowstone-unique-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "130c7033011030efd980de3b01cf76ee2cef88d461fdcd4d2c5244e5ca8c5066",
+      "reference_sha256": "868f97c4ddee0e57abdeb4b1f4090cad7204048e829e9d27809dfcacbba9a3d1",
+      "truth": [
+        [
+          13,
+          9,
+          343,
+          229
+        ]
+      ],
+      "family": "USGS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "yellowstone-near-distractor",
+      "query": "yellowstone-near-distractor-q.png",
+      "reference": "yellowstone-near-distractor-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "130c7033011030efd980de3b01cf76ee2cef88d461fdcd4d2c5244e5ca8c5066",
+      "reference_sha256": "a37ab909301c9abf737ace028965767d915e65ffa2f00554158796372208ed2c",
+      "truth": [
+        [
+          13,
+          9,
+          343,
+          229
+        ]
+      ],
+      "family": "USGS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "yellowstone-rotated",
+      "query": "yellowstone-rotated-q.png",
+      "reference": "yellowstone-rotated-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "abf2838a0a8478f46c732beec9ebf74d93b3a1fec20b9840a7b949bf39caed97",
+      "reference_sha256": "868f97c4ddee0e57abdeb4b1f4090cad7204048e829e9d27809dfcacbba9a3d1",
+      "truth": [],
+      "family": "USGS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "yellowstone-jpeg",
+      "query": "yellowstone-jpeg-q.jpg",
+      "reference": "yellowstone-jpeg-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "def235c1abdd21414831b9651261faef01de38570b76cac2575536f3cc14b85c",
+      "reference_sha256": "868f97c4ddee0e57abdeb4b1f4090cad7204048e829e9d27809dfcacbba9a3d1",
+      "truth": [],
+      "family": "USGS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "appalachian-duplicate",
+      "query": "appalachian-duplicate-q.png",
+      "reference": "appalachian-duplicate-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c459b163f2c3088f1e738f6fc772c2877f8a6c838ffc1ed0a97b06a61c1f7df2",
+      "reference_sha256": "5fbe458cc878f40d2917eebb3a7e3af06d562bb4aa9bb29a90a343df821c44b7",
+      "truth": [
+        [
+          30,
+          22,
+          372,
+          250
+        ],
+        [
+          713,
+          468,
+          1055,
+          696
+        ]
+      ],
+      "family": "USGS",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "appalachian-unique",
+      "query": "appalachian-unique-q.png",
+      "reference": "appalachian-unique-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c459b163f2c3088f1e738f6fc772c2877f8a6c838ffc1ed0a97b06a61c1f7df2",
+      "reference_sha256": "e046fcaf847d97faba0bd881fa7bca592487b1d76af3b8569b9db354f7e0ade8",
+      "truth": [
+        [
+          30,
+          22,
+          372,
+          250
+        ]
+      ],
+      "family": "USGS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "appalachian-near-distractor",
+      "query": "appalachian-near-distractor-q.png",
+      "reference": "appalachian-near-distractor-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c459b163f2c3088f1e738f6fc772c2877f8a6c838ffc1ed0a97b06a61c1f7df2",
+      "reference_sha256": "65c27b3358c9099911829e494471f916f9715950126a660e6c65e8097d00a7d0",
+      "truth": [
+        [
+          30,
+          22,
+          372,
+          250
+        ]
+      ],
+      "family": "USGS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "appalachian-rotated",
+      "query": "appalachian-rotated-q.png",
+      "reference": "appalachian-rotated-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "f60b7fabe8ccfd181473b881731d44b855193b24027486d57bde998e7e411d38",
+      "reference_sha256": "e046fcaf847d97faba0bd881fa7bca592487b1d76af3b8569b9db354f7e0ade8",
+      "truth": [],
+      "family": "USGS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "appalachian-jpeg",
+      "query": "appalachian-jpeg-q.jpg",
+      "reference": "appalachian-jpeg-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "d7a0da14190980c19afc06db87b91e8a1b17cd1bc4bfc550f1602787471305a9",
+      "reference_sha256": "e046fcaf847d97faba0bd881fa7bca592487b1d76af3b8569b9db354f7e0ade8",
+      "truth": [],
+      "family": "USGS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "wildlife-bear-duplicate",
+      "query": "wildlife-bear-duplicate-q.png",
+      "reference": "wildlife-bear-duplicate-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c443817eed25071e92b0ad815102008c66eaa65e2f606af4219c5b3f846a96fa",
+      "reference_sha256": "100299c5e4cefefa0d6e5e1215c119bfc212061592114f835ca2bff4cb4ee4b2",
+      "truth": [
+        [
+          47,
+          35,
+          401,
+          271
+        ],
+        [
+          696,
+          453,
+          1050,
+          689
+        ]
+      ],
+      "family": "NPS",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "wildlife-bear-unique",
+      "query": "wildlife-bear-unique-q.png",
+      "reference": "wildlife-bear-unique-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c443817eed25071e92b0ad815102008c66eaa65e2f606af4219c5b3f846a96fa",
+      "reference_sha256": "fba72f2fd0df141eb9444513efbd01a204c82199d3474df276999012afad74b5",
+      "truth": [
+        [
+          47,
+          35,
+          401,
+          271
+        ]
+      ],
+      "family": "NPS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "wildlife-bear-near-distractor",
+      "query": "wildlife-bear-near-distractor-q.png",
+      "reference": "wildlife-bear-near-distractor-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c443817eed25071e92b0ad815102008c66eaa65e2f606af4219c5b3f846a96fa",
+      "reference_sha256": "24e290be9eadaaeaeab62e145aae74b5d0841935d8a317831e4df966091d2d1f",
+      "truth": [
+        [
+          47,
+          35,
+          401,
+          271
+        ]
+      ],
+      "family": "NPS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "wildlife-bear-rotated",
+      "query": "wildlife-bear-rotated-q.png",
+      "reference": "wildlife-bear-rotated-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c6d1adc0febd816ff91ec39c0bf589b9ba0c7d5cdeb9a091674fcb13f5e74435",
+      "reference_sha256": "fba72f2fd0df141eb9444513efbd01a204c82199d3474df276999012afad74b5",
+      "truth": [],
+      "family": "NPS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "wildlife-bear-jpeg",
+      "query": "wildlife-bear-jpeg-q.jpg",
+      "reference": "wildlife-bear-jpeg-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "d59cee2d68744f789db3ff9253623b75f84c60a9961c5648a943dbafb86c6323",
+      "reference_sha256": "fba72f2fd0df141eb9444513efbd01a204c82199d3474df276999012afad74b5",
+      "truth": [],
+      "family": "NPS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "chasm-lake-duplicate",
+      "query": "chasm-lake-duplicate-q.png",
+      "reference": "chasm-lake-duplicate-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "ba18ea88e1ff0da18121d3476f6ba7ef258f8644d4f22edaae52c6c3cb57fba6",
+      "reference_sha256": "5928c3d02385c7d6d812c2768dd84052976aa92a297a32a3d568e523a0a5ccbf",
+      "truth": [
+        [
+          64,
+          9,
+          394,
+          229
+        ],
+        [
+          715,
+          483,
+          1045,
+          703
+        ]
+      ],
+      "family": "NPS",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "chasm-lake-unique",
+      "query": "chasm-lake-unique-q.png",
+      "reference": "chasm-lake-unique-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "ba18ea88e1ff0da18121d3476f6ba7ef258f8644d4f22edaae52c6c3cb57fba6",
+      "reference_sha256": "fb9cf1b56ac91b1d8df234dc0c685451e61ce75d3d974b72dc3ffd042fa2b130",
+      "truth": [
+        [
+          64,
+          9,
+          394,
+          229
+        ]
+      ],
+      "family": "NPS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "chasm-lake-near-distractor",
+      "query": "chasm-lake-near-distractor-q.png",
+      "reference": "chasm-lake-near-distractor-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "ba18ea88e1ff0da18121d3476f6ba7ef258f8644d4f22edaae52c6c3cb57fba6",
+      "reference_sha256": "fda8b289677808e9402357c244c7a99a77ab8adf7453aba763816ee8bcb94ceb",
+      "truth": [
+        [
+          64,
+          9,
+          394,
+          229
+        ]
+      ],
+      "family": "NPS",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "chasm-lake-rotated",
+      "query": "chasm-lake-rotated-q.png",
+      "reference": "chasm-lake-rotated-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "15cd6af68279da3f87739deb47bcc2f8fdfd293e2724def25eb30e7b6c739290",
+      "reference_sha256": "fb9cf1b56ac91b1d8df234dc0c685451e61ce75d3d974b72dc3ffd042fa2b130",
+      "truth": [],
+      "family": "NPS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "chasm-lake-jpeg",
+      "query": "chasm-lake-jpeg-q.jpg",
+      "reference": "chasm-lake-jpeg-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c20473f6d8fbb84c52ed2c023f33201a2b44e9fe082ac2fa46d024baebdd8976",
+      "reference_sha256": "fb9cf1b56ac91b1d8df234dc0c685451e61ce75d3d974b72dc3ffd042fa2b130",
+      "truth": [],
+      "family": "NPS",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "record-temperature-duplicate",
+      "query": "record-temperature-duplicate-q.png",
+      "reference": "record-temperature-duplicate-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "2f97dea683c5f0d1d457c02204f286b50437467af88176f165d69e67654bf651",
+      "reference_sha256": "51ab92ec38d34d57a035770e590cc4270258d6110ecd27a36b0a8b8048abbb8e",
+      "truth": [
+        [
+          13,
+          22,
+          355,
+          250
+        ],
+        [
+          718,
+          468,
+          1060,
+          696
+        ]
+      ],
+      "family": "NASA",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "record-temperature-unique",
+      "query": "record-temperature-unique-q.png",
+      "reference": "record-temperature-unique-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "2f97dea683c5f0d1d457c02204f286b50437467af88176f165d69e67654bf651",
+      "reference_sha256": "e82a358ce92467c9dd592a1ab9b268cbecc3ed187a5c71e2edc24d1f93e21d9a",
+      "truth": [
+        [
+          13,
+          22,
+          355,
+          250
+        ]
+      ],
+      "family": "NASA",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "record-temperature-near-distractor",
+      "query": "record-temperature-near-distractor-q.png",
+      "reference": "record-temperature-near-distractor-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "2f97dea683c5f0d1d457c02204f286b50437467af88176f165d69e67654bf651",
+      "reference_sha256": "72d2c49ef0475711bf5d426e9453f4e493870384f397b40ddbc9193ad5bd3a61",
+      "truth": [
+        [
+          13,
+          22,
+          355,
+          250
+        ]
+      ],
+      "family": "NASA",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "record-temperature-rotated",
+      "query": "record-temperature-rotated-q.png",
+      "reference": "record-temperature-rotated-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "3b89f865c70f213deb1cb308b42a4bd61b5b7be597ad51768cad44a52026ed18",
+      "reference_sha256": "e82a358ce92467c9dd592a1ab9b268cbecc3ed187a5c71e2edc24d1f93e21d9a",
+      "truth": [],
+      "family": "NASA",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "record-temperature-jpeg",
+      "query": "record-temperature-jpeg-q.jpg",
+      "reference": "record-temperature-jpeg-r.png",
+      "query_size": [
+        342,
+        228
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "d9fd5e37efec25b6edb4408587d898e324fc05a7c01d506a77989ab0ec931325",
+      "reference_sha256": "e82a358ce92467c9dd592a1ab9b268cbecc3ed187a5c71e2edc24d1f93e21d9a",
+      "truth": [],
+      "family": "NASA",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "blue-marble-map-duplicate",
+      "query": "blue-marble-map-duplicate-q.png",
+      "reference": "blue-marble-map-duplicate-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "0c102523f45770673d09ac5ca48d75e80ea28edfb19c21639242efb46e3d4366",
+      "reference_sha256": "74cc6a4102a7dcae9ddf9664546532e687909c08fbdfb9811ecdba85c8b3579d",
+      "truth": [
+        [
+          30,
+          35,
+          384,
+          271
+        ],
+        [
+          701,
+          453,
+          1055,
+          689
+        ]
+      ],
+      "family": "NASA",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "blue-marble-map-unique",
+      "query": "blue-marble-map-unique-q.png",
+      "reference": "blue-marble-map-unique-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "0c102523f45770673d09ac5ca48d75e80ea28edfb19c21639242efb46e3d4366",
+      "reference_sha256": "a7d28fe7331db1a170af3fe656d9d5412eb0530d7f7595b4e552281867a96783",
+      "truth": [
+        [
+          30,
+          35,
+          384,
+          271
+        ]
+      ],
+      "family": "NASA",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "blue-marble-map-near-distractor",
+      "query": "blue-marble-map-near-distractor-q.png",
+      "reference": "blue-marble-map-near-distractor-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "0c102523f45770673d09ac5ca48d75e80ea28edfb19c21639242efb46e3d4366",
+      "reference_sha256": "dc776d718ec14f1db28e8680d0c0a143473f90019da8878430ab82ef44e0f9cf",
+      "truth": [
+        [
+          30,
+          35,
+          384,
+          271
+        ]
+      ],
+      "family": "NASA",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "blue-marble-map-rotated",
+      "query": "blue-marble-map-rotated-q.png",
+      "reference": "blue-marble-map-rotated-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "2d0cc766903f73366f2ca4957cc1b9235a268725a6dd624bde617563fa6be868",
+      "reference_sha256": "a7d28fe7331db1a170af3fe656d9d5412eb0530d7f7595b4e552281867a96783",
+      "truth": [],
+      "family": "NASA",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "blue-marble-map-jpeg",
+      "query": "blue-marble-map-jpeg-q.jpg",
+      "reference": "blue-marble-map-jpeg-r.png",
+      "query_size": [
+        354,
+        236
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "c821a47afb3c5dc48d70f930bd1ec8f5a6d1d1ce3f0fb9b8d88f943975e3e882",
+      "reference_sha256": "a7d28fe7331db1a170af3fe656d9d5412eb0530d7f7595b4e552281867a96783",
+      "truth": [],
+      "family": "NASA",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "virtual-campus-duplicate",
+      "query": "virtual-campus-duplicate-q.png",
+      "reference": "virtual-campus-duplicate-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "55d4d7a6f898cc2fc3aa803447a004417b5056bbb2fa5e7c8577f372fd0e27ac",
+      "reference_sha256": "6516236b83f07b3ee9e623bd2c304cc929f5d649916862f1248c01e16db9b595",
+      "truth": [
+        [
+          47,
+          9,
+          377,
+          229
+        ],
+        [
+          720,
+          483,
+          1050,
+          703
+        ]
+      ],
+      "family": "CDC",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "virtual-campus-unique",
+      "query": "virtual-campus-unique-q.png",
+      "reference": "virtual-campus-unique-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "55d4d7a6f898cc2fc3aa803447a004417b5056bbb2fa5e7c8577f372fd0e27ac",
+      "reference_sha256": "f63eb6c299a95f7874ff746578fe09c9375e63faea99613a844549180110b644",
+      "truth": [
+        [
+          47,
+          9,
+          377,
+          229
+        ]
+      ],
+      "family": "CDC",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "virtual-campus-near-distractor",
+      "query": "virtual-campus-near-distractor-q.png",
+      "reference": "virtual-campus-near-distractor-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "55d4d7a6f898cc2fc3aa803447a004417b5056bbb2fa5e7c8577f372fd0e27ac",
+      "reference_sha256": "dcc8d8069d428025c4273f3f7a9ea52842a36dde2039bcc3efbbcb93eebc6b10",
+      "truth": [
+        [
+          47,
+          9,
+          377,
+          229
+        ]
+      ],
+      "family": "CDC",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "virtual-campus-rotated",
+      "query": "virtual-campus-rotated-q.png",
+      "reference": "virtual-campus-rotated-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "f8a6328e19eada88f476059302033fb4dbfe0950b60dfb7f80abf12f7445881c",
+      "reference_sha256": "f63eb6c299a95f7874ff746578fe09c9375e63faea99613a844549180110b644",
+      "truth": [],
+      "family": "CDC",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "virtual-campus-jpeg",
+      "query": "virtual-campus-jpeg-q.jpg",
+      "reference": "virtual-campus-jpeg-r.png",
+      "query_size": [
+        330,
+        220
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "eadf6d350604cc2617955d7f58154253e5ddbce9fc9bd8abc5fc3816af77486f",
+      "reference_sha256": "f63eb6c299a95f7874ff746578fe09c9375e63faea99613a844549180110b644",
+      "truth": [],
+      "family": "CDC",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-531-duplicate",
+      "query": "synthetic-panel-531-duplicate-q.png",
+      "reference": "synthetic-panel-531-duplicate-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "05e9ba4dfb95edbf6cd0f99132e3b9fee468e96dd97eb3e0db097cf3a7fed6c2",
+      "reference_sha256": "9071722457e374af65d21459361393156a736c21fe8a56c34fae5b5d738fb3f5",
+      "truth": [
+        [
+          13,
+          9,
+          357,
+          254
+        ],
+        [
+          716,
+          458,
+          1060,
+          703
+        ]
+      ],
+      "family": "controlled",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-531-unique",
+      "query": "synthetic-panel-531-unique-q.png",
+      "reference": "synthetic-panel-531-unique-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "05e9ba4dfb95edbf6cd0f99132e3b9fee468e96dd97eb3e0db097cf3a7fed6c2",
+      "reference_sha256": "df7ee8a13985ca08c289cc5b42084e8599e4cb69a56d8da8053ef4a190143080",
+      "truth": [
+        [
+          13,
+          9,
+          357,
+          254
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-531-near-distractor",
+      "query": "synthetic-panel-531-near-distractor-q.png",
+      "reference": "synthetic-panel-531-near-distractor-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "05e9ba4dfb95edbf6cd0f99132e3b9fee468e96dd97eb3e0db097cf3a7fed6c2",
+      "reference_sha256": "8aa741c67e52444bba1558e64d473eee5928b9b140467c43995af99e3f7cce49",
+      "truth": [
+        [
+          13,
+          9,
+          357,
+          254
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-531-rotated",
+      "query": "synthetic-panel-531-rotated-q.png",
+      "reference": "synthetic-panel-531-rotated-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "9b0098a5d585c5ff88637403834ff82670d60823b060d0577e2755b4c3ea0824",
+      "reference_sha256": "df7ee8a13985ca08c289cc5b42084e8599e4cb69a56d8da8053ef4a190143080",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-531-jpeg",
+      "query": "synthetic-panel-531-jpeg-q.jpg",
+      "reference": "synthetic-panel-531-jpeg-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "36ab77a827fc822898f81d7d5d700f3ce040f5e6ae9d0ad7f9653f80d2faa5d6",
+      "reference_sha256": "df7ee8a13985ca08c289cc5b42084e8599e4cb69a56d8da8053ef4a190143080",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-876-duplicate",
+      "query": "synthetic-panel-876-duplicate-q.png",
+      "reference": "synthetic-panel-876-duplicate-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "4ae3083346fe9639ec110d25af715e5f49126614cad6032bd8ef0577d46a0896",
+      "reference_sha256": "b26d3d6a086e96a807e6de75a6f1f34289439a53dd63a94e28ad9311135b7e73",
+      "truth": [
+        [
+          30,
+          22,
+          374,
+          267
+        ],
+        [
+          711,
+          451,
+          1055,
+          696
+        ]
+      ],
+      "family": "controlled",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-876-unique",
+      "query": "synthetic-panel-876-unique-q.png",
+      "reference": "synthetic-panel-876-unique-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "4ae3083346fe9639ec110d25af715e5f49126614cad6032bd8ef0577d46a0896",
+      "reference_sha256": "50db6ae12bb3cbf06057ffd46be89b9c60f397ca836b227ce02e9aa078083e37",
+      "truth": [
+        [
+          30,
+          22,
+          374,
+          267
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-876-near-distractor",
+      "query": "synthetic-panel-876-near-distractor-q.png",
+      "reference": "synthetic-panel-876-near-distractor-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "4ae3083346fe9639ec110d25af715e5f49126614cad6032bd8ef0577d46a0896",
+      "reference_sha256": "ff2e774d92c9c03b104c2577f0d6691d77022f392fa8c7576a2a9acd5da742c6",
+      "truth": [
+        [
+          30,
+          22,
+          374,
+          267
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-876-rotated",
+      "query": "synthetic-panel-876-rotated-q.png",
+      "reference": "synthetic-panel-876-rotated-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "8c7e4b24ec73a915e8cbee68a1c49ad5afc89d9aae9636ba505368ecba0cbe22",
+      "reference_sha256": "50db6ae12bb3cbf06057ffd46be89b9c60f397ca836b227ce02e9aa078083e37",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-876-jpeg",
+      "query": "synthetic-panel-876-jpeg-q.jpg",
+      "reference": "synthetic-panel-876-jpeg-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "80249ddcdecee56582b17763fc6930730bc80195794c89d48a30416ab9824f27",
+      "reference_sha256": "50db6ae12bb3cbf06057ffd46be89b9c60f397ca836b227ce02e9aa078083e37",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-1043-duplicate",
+      "query": "synthetic-panel-1043-duplicate-q.png",
+      "reference": "synthetic-panel-1043-duplicate-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "0fa0cd3e4e8cebe0a047f632db2a370fcd6bc0ef930639a7b37cdecfbd3cbd50",
+      "reference_sha256": "dfd5abc889564797b15085127ca56afa6846fd9e62d595e487c41282c47d81b4",
+      "truth": [
+        [
+          47,
+          35,
+          391,
+          280
+        ],
+        [
+          706,
+          444,
+          1050,
+          689
+        ]
+      ],
+      "family": "controlled",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-1043-unique",
+      "query": "synthetic-panel-1043-unique-q.png",
+      "reference": "synthetic-panel-1043-unique-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "0fa0cd3e4e8cebe0a047f632db2a370fcd6bc0ef930639a7b37cdecfbd3cbd50",
+      "reference_sha256": "b0a31dee714772c3c579b348ea4c2c46f2c84ca9665756917c85e6cabc05139d",
+      "truth": [
+        [
+          47,
+          35,
+          391,
+          280
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-1043-near-distractor",
+      "query": "synthetic-panel-1043-near-distractor-q.png",
+      "reference": "synthetic-panel-1043-near-distractor-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "0fa0cd3e4e8cebe0a047f632db2a370fcd6bc0ef930639a7b37cdecfbd3cbd50",
+      "reference_sha256": "8377637d44dbbce318d85aff6d5c1e36ead448360fd3232d457089279b85ab09",
+      "truth": [
+        [
+          47,
+          35,
+          391,
+          280
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-1043-rotated",
+      "query": "synthetic-panel-1043-rotated-q.png",
+      "reference": "synthetic-panel-1043-rotated-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "2f16cafb4fe51f4835d3f93a1d5c817fea1424ed91d8c8341cca0353c85909da",
+      "reference_sha256": "b0a31dee714772c3c579b348ea4c2c46f2c84ca9665756917c85e6cabc05139d",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-panel-1043-jpeg",
+      "query": "synthetic-panel-1043-jpeg-q.jpg",
+      "reference": "synthetic-panel-1043-jpeg-r.png",
+      "query_size": [
+        344,
+        245
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "f9af47743e4c1463d72cda8c23f9cdb13135008e43df881e073220c92b773b08",
+      "reference_sha256": "b0a31dee714772c3c579b348ea4c2c46f2c84ca9665756917c85e6cabc05139d",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-751-duplicate",
+      "query": "synthetic-noise-751-duplicate-q.png",
+      "reference": "synthetic-noise-751-duplicate-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "bbc386cc288a99a1071c65b8b2e98830e5e33a10062e62c26888321f4a4cfeaf",
+      "reference_sha256": "c885c564957a35caaa5d89e7e757070ead197fbe0bdccef23ab84840ebd30c97",
+      "truth": [
+        [
+          13,
+          9,
+          290,
+          206
+        ],
+        [
+          783,
+          506,
+          1060,
+          703
+        ]
+      ],
+      "family": "controlled",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-751-unique",
+      "query": "synthetic-noise-751-unique-q.png",
+      "reference": "synthetic-noise-751-unique-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "bbc386cc288a99a1071c65b8b2e98830e5e33a10062e62c26888321f4a4cfeaf",
+      "reference_sha256": "5437865e0dcb22d6e05d988c196f1163f6aed7f08778b00f1bae20ee977759a2",
+      "truth": [
+        [
+          13,
+          9,
+          290,
+          206
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-751-near-distractor",
+      "query": "synthetic-noise-751-near-distractor-q.png",
+      "reference": "synthetic-noise-751-near-distractor-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "bbc386cc288a99a1071c65b8b2e98830e5e33a10062e62c26888321f4a4cfeaf",
+      "reference_sha256": "54c8904328c55ea50b68888fdf7227f513e23235a85c0a6752f61329fdbfeb57",
+      "truth": [
+        [
+          13,
+          9,
+          290,
+          206
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-751-rotated",
+      "query": "synthetic-noise-751-rotated-q.png",
+      "reference": "synthetic-noise-751-rotated-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "012818fd2039e9c29b5e14c5aca289bbb173f47ed75c2691f017dadefda39785",
+      "reference_sha256": "5437865e0dcb22d6e05d988c196f1163f6aed7f08778b00f1bae20ee977759a2",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-751-jpeg",
+      "query": "synthetic-noise-751-jpeg-q.jpg",
+      "reference": "synthetic-noise-751-jpeg-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "4b39f33b10f21858e66e2f7cdf0dc2154e1d604612df6a35a7d69abaf71df912",
+      "reference_sha256": "5437865e0dcb22d6e05d988c196f1163f6aed7f08778b00f1bae20ee977759a2",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-1491-duplicate",
+      "query": "synthetic-noise-1491-duplicate-q.png",
+      "reference": "synthetic-noise-1491-duplicate-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "1c5cc4f41b99bd74317dfb7defbf4f14c58d324d505f4c40826c994ad978031b",
+      "reference_sha256": "6f30952245a3288b15b8d5b7d99b1316d73a26d2656d006fb326cfb86ba55bd7",
+      "truth": [
+        [
+          30,
+          22,
+          307,
+          219
+        ],
+        [
+          778,
+          499,
+          1055,
+          696
+        ]
+      ],
+      "family": "controlled",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-1491-unique",
+      "query": "synthetic-noise-1491-unique-q.png",
+      "reference": "synthetic-noise-1491-unique-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "1c5cc4f41b99bd74317dfb7defbf4f14c58d324d505f4c40826c994ad978031b",
+      "reference_sha256": "63b2e815e138386d2e347790424ac20db721a9fd493a4ba7d071e27635a90905",
+      "truth": [
+        [
+          30,
+          22,
+          307,
+          219
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-1491-near-distractor",
+      "query": "synthetic-noise-1491-near-distractor-q.png",
+      "reference": "synthetic-noise-1491-near-distractor-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "1c5cc4f41b99bd74317dfb7defbf4f14c58d324d505f4c40826c994ad978031b",
+      "reference_sha256": "88c059c465cfe3d515d13aa12c80765bda9a539e3ea43da123732ca61d5d24c7",
+      "truth": [
+        [
+          30,
+          22,
+          307,
+          219
+        ]
+      ],
+      "family": "controlled",
+      "kind": "unique",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-1491-rotated",
+      "query": "synthetic-noise-1491-rotated-q.png",
+      "reference": "synthetic-noise-1491-rotated-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "74c5e09242aedef0877b5baf32380c51e31fe6486686ec43f66e93d573c0eb99",
+      "reference_sha256": "63b2e815e138386d2e347790424ac20db721a9fd493a4ba7d071e27635a90905",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "synthetic-noise-1491-jpeg",
+      "query": "synthetic-noise-1491-jpeg-q.jpg",
+      "reference": "synthetic-noise-1491-jpeg-r.png",
+      "query_size": [
+        277,
+        197
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "50038be6e4dca4aaac786b30af8cb94c8ce8cde0925e88f6ecfb413aac5a26ad",
+      "reference_sha256": "63b2e815e138386d2e347790424ac20db721a9fd493a4ba7d071e27635a90905",
+      "truth": [],
+      "family": "controlled",
+      "kind": "unsupported-transform",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "periodic-overlap",
+      "query": "periodic-overlap-q.png",
+      "reference": "periodic-overlap-r.png",
+      "query_size": [
+        180,
+        160
+      ],
+      "reference_size": [
+        480,
+        320
+      ],
+      "query_sha256": "fc03922ba8985b77ed0a7b241c2fea6fb6b7821657558685fb3c0a99607ed530",
+      "reference_sha256": "d55dfe59ab5c538c6c2c4cc3ed09137974e33b3ac5a3355bb5cf20148819b756",
+      "truth": [
+        [
+          0,
+          0,
+          180,
+          160
+        ],
+        [
+          60,
+          0,
+          240,
+          160
+        ],
+        [
+          120,
+          0,
+          300,
+          160
+        ],
+        [
+          180,
+          0,
+          360,
+          160
+        ],
+        [
+          240,
+          0,
+          420,
+          160
+        ],
+        [
+          300,
+          0,
+          480,
+          160
+        ],
+        [
+          0,
+          40,
+          180,
+          200
+        ],
+        [
+          60,
+          40,
+          240,
+          200
+        ],
+        [
+          120,
+          40,
+          300,
+          200
+        ],
+        [
+          180,
+          40,
+          360,
+          200
+        ],
+        [
+          240,
+          40,
+          420,
+          200
+        ],
+        [
+          300,
+          40,
+          480,
+          200
+        ],
+        [
+          0,
+          80,
+          180,
+          240
+        ],
+        [
+          60,
+          80,
+          240,
+          240
+        ],
+        [
+          120,
+          80,
+          300,
+          240
+        ],
+        [
+          180,
+          80,
+          360,
+          240
+        ],
+        [
+          240,
+          80,
+          420,
+          240
+        ],
+        [
+          300,
+          80,
+          480,
+          240
+        ],
+        [
+          0,
+          120,
+          180,
+          280
+        ],
+        [
+          60,
+          120,
+          240,
+          280
+        ],
+        [
+          120,
+          120,
+          300,
+          280
+        ],
+        [
+          180,
+          120,
+          360,
+          280
+        ],
+        [
+          240,
+          120,
+          420,
+          280
+        ],
+        [
+          300,
+          120,
+          480,
+          280
+        ],
+        [
+          0,
+          160,
+          180,
+          320
+        ],
+        [
+          60,
+          160,
+          240,
+          320
+        ],
+        [
+          120,
+          160,
+          300,
+          320
+        ],
+        [
+          180,
+          160,
+          360,
+          320
+        ],
+        [
+          240,
+          160,
+          420,
+          320
+        ],
+        [
+          300,
+          160,
+          480,
+          320
+        ]
+      ],
+      "family": "controlled",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "anchor-cap",
+      "query": "anchor-cap-q.png",
+      "reference": "anchor-cap-r.png",
+      "query_size": [
+        128,
+        64
+      ],
+      "reference_size": [
+        1200,
+        1200
+      ],
+      "query_sha256": "e6f8068d538489719ea5319f7003620fa95134d4aafa11d90891617bdadad25f",
+      "reference_sha256": "4816538783091aa78d9e2e2111c7b2d7e54a2dbc4d29f918ff05271514f44b9e",
+      "truth": [],
+      "family": "controlled",
+      "kind": "cap-control",
+      "scope": "native",
+      "regression": false
+    },
+    {
+      "id": "resized-duplicate",
+      "query": "resized-duplicate-q.png",
+      "reference": "resized-duplicate-r.png",
+      "query_size": [
+        300,
+        200
+      ],
+      "reference_size": [
+        1500,
+        1300
+      ],
+      "query_sha256": "8261d6b4e889008b8951a86fbd1451209ba7a581b0f26e3ae20200fa4cd55639",
+      "reference_sha256": "d065136dfd8cdb9ff6ffec54705b296de3b3f147791e053b78a56afeb27b08c1",
+      "truth": [
+        [
+          55,
+          90,
+          355,
+          290
+        ],
+        [
+          1100,
+          1000,
+          1400,
+          1200
+        ]
+      ],
+      "family": "controlled",
+      "kind": "duplicate",
+      "scope": "resized",
+      "regression": false
+    },
+    {
+      "id": "ui-duplicate-441",
+      "query": "ui-duplicate-441-q.png",
+      "reference": "ui-duplicate-441-r.png",
+      "query_size": [
+        360,
+        240
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "94ab6bdc9e3cf0a1edf6ffd76f526bd28589aeb4770b3f0aa8d02df99adba386",
+      "reference_sha256": "d25b0ca3bcd455374a82dc2a93fcee1844f9f97a47015bb0badffe8cfe833a90",
+      "truth": [
+        [
+          32,
+          40,
+          392,
+          280
+        ],
+        [
+          675,
+          430,
+          1035,
+          670
+        ]
+      ],
+      "family": "prior-regression",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": true
+    },
+    {
+      "id": "ui-duplicate-875",
+      "query": "ui-duplicate-875-q.png",
+      "reference": "ui-duplicate-875-r.png",
+      "query_size": [
+        360,
+        240
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "82f80a4b5a21ff14a626706746569070536d438b8a8e95e85563ae7b0ef35ca5",
+      "reference_sha256": "d97d93771541f9e00f88552587d735d3ee9ea09eae74147d0faa13a90c876a8a",
+      "truth": [
+        [
+          32,
+          40,
+          392,
+          280
+        ],
+        [
+          675,
+          430,
+          1035,
+          670
+        ]
+      ],
+      "family": "prior-regression",
+      "kind": "duplicate",
+      "scope": "native",
+      "regression": true
+    }
+  ],
+  "versions": {
+    "opencv": "4.14.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0"
+  }
+}
