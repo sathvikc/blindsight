@@ -57,6 +57,6 @@ These are the signals that the descriptor is *insufficient* and the real image s
 ## Observed diagram word queries (0.16.0)
 
 - **Decision:** compose the already selected native OCR word extents and graph in an explicit Python descriptor query. A group is only consecutive definitely contained tokens. Query uniqueness is among observed groups, not semantic names; report ambiguous indices separately.
-- **Reason:** the line-based experiment attached too few full paths. A center alone cannot show that a measured word crosses an edge. The new source-disjoint freeze passed the predefined gate, but only two public paths were recovered.
+- **Reason:** the line-based experiment attached too few full paths. A center alone cannot show that a measured word crosses an edge. The new, largely source-disjoint freeze passed the predefined gate, but only two public paths were recovered.
 - **Alternatives:** nearest-node or whole-line assignment, inferred label reconstruction, or another OCR pass. All either discard measured boundary evidence, infer unobserved text, or change the cost and recognition contract.
 - **Trade-off:** no query for duplicate definite groups, truncated/unlocated OCR, split endpoint groups or unsupported paths. Scope-local queries never cross frames. Defaults, dependency set and recognition are unchanged. See [results](../../benchmark/word_diagram_labels/README.md).

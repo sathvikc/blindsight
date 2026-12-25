@@ -336,10 +336,19 @@ class ImageDescriptor:
         for i in links:
             x, y = graph["links"][i]["ends"]
             ids.append(y if x == ids[-1] else x)
+        # Index each observed group and ambiguous candidate once. Repeated
+        # membership scans along a long route otherwise exceed the pair budget.
+        groups_by_node: dict[int, list[dict]] = {}
+        ambiguous_by_node: dict[int, list[int]] = {}
+        for group in info["groups"]:
+            groups_by_node.setdefault(group["node"], []).append(group)
+        for record in info["words"]:
+            if record["status"] == "ambiguous":
+                for node in record["candidates"]:
+                    ambiguous_by_node.setdefault(node, []).append(record["word"])
         return {"frames": frames, "links": links,
-                "nodes": [{"node": i, "groups": [g for g in info["groups"] if g["node"] == i],
-                           "ambiguous_words": [r["word"] for r in info["words"]
-                                               if r["status"] == "ambiguous" and i in r["candidates"]]}
+                "nodes": [{"node": i, "groups": groups_by_node.get(i, []),
+                           "ambiguous_words": ambiguous_by_node.get(i, [])}
                           for i in ids]}
 
     def to_text(self, *, max_chars: int | None = None) -> str:

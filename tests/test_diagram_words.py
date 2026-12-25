@@ -113,3 +113,78 @@ def test_invalid_data_rejected(kind):
         if kind=="tokens":d.diagram_word_path("Read file",["Write"])
         elif kind=="direction":d.diagram_word_path(["Read","file"],["Write"],directed=1)
         else:d.diagram_word_evidence(frame=1 if kind=="cycle" else None)
+
+
+@pytest.mark.parametrize("bad_count", [True, False, 1.0, "1", None])
+def test_word_count_must_be_integer(bad_count):
+    d = make([word("A", [.13,.2,.17,.25])])
+    d.get("ocr").data["word_boxes_count"] = bad_count
+    with pytest.raises(ValueError, match="malformed diagram word evidence"):
+        d.diagram_word_evidence()
+    with pytest.raises(ValueError, match="malformed diagram word evidence"):
+        d.diagram_word_path(["A"], ["A"])
+
+
+@pytest.mark.parametrize("payload", [None, [], "ocr", 1, True])
+def test_ocr_payload_must_be_dictionary(payload):
+    d = make()
+    d.get("ocr").data = payload
+    with pytest.raises(ValueError, match="malformed diagram word evidence"):
+        d.diagram_word_evidence()
+    with pytest.raises(ValueError, match="malformed diagram word evidence"):
+        d.diagram_word_path(["Read", "file"], ["Write"])
+
+
+@pytest.mark.parametrize("number", [10**200, 1e308, 10**1000])
+def test_overflowing_quad_is_value_error(number):
+    d = make([word("A", [0, 0, number, number])])
+    with pytest.raises(ValueError, match="malformed diagram word evidence"):
+        d.diagram_word_evidence()
+    with pytest.raises(ValueError, match="malformed diagram word evidence"):
+        d.diagram_word_path(["A"], ["A"])
+
+
+def long_chain(count):
+    boxes = [[.05,.05,.2,.3]] + [[.4,.4,.6,.6]] * (count - 2) + [[.8,.7,.95,.95]]
+    d = make([word("A", [.08,.08,.15,.15]), word("overlap", [.45,.45,.55,.55]),
+              word("B", [.82,.75,.92,.85])], boxes)
+    d.get("diagram").data["links"] = [
+        {"ends": [i, i+1], "heads": [i+1]} for i in range(count - 1)]
+    return d
+
+
+def test_long_route_indexes_each_ambiguous_candidate_once(monkeypatch):
+    from blindsight import diagram_words
+
+    class Candidates(list):
+        # Iteration is allowed. Membership scans over the candidate list
+        # for each node caused quadratic work even below the pair cap.
+        def __contains__(self, value):
+            raise AssertionError("path construction scans ambiguous candidates")
+
+    original = diagram_words.evidence
+    def instrument(graph, ocr, frames):
+        info = original(graph, ocr, frames)
+        for record in info["words"]:
+            if record["status"] == "ambiguous":
+                record["candidates"] = Candidates(record["candidates"])
+        return info
+
+    monkeypatch.setattr(diagram_words, "evidence", instrument)
+    count = 10_000
+    result = long_chain(count).diagram_word_path(["A"], ["B"])
+    assert result["links"] == list(range(count - 1))
+    assert [entry["node"] for entry in result["nodes"]] == list(range(count))
+    assert result["nodes"][0]["groups"][0]["words"] == ["A"]
+    assert result["nodes"][-1]["groups"][0]["words"] == ["B"]
+    assert not result["nodes"][0]["ambiguous_words"]
+    assert not result["nodes"][-1]["ambiguous_words"]
+    assert all(entry["ambiguous_words"] == [1] and not entry["groups"]
+               for entry in result["nodes"][1:-1])
+
+
+def test_mixed_numeric_overflow_is_value_error():
+    d = make([word("A", [0, 0, 10**200, 10**200])])
+    d.get("ocr").data["word_extents"][0]["quad"][0][0] = 0.0
+    with pytest.raises(ValueError, match="malformed diagram word evidence"):
+        d.diagram_word_evidence()

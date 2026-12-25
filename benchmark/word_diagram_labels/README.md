@@ -1,6 +1,6 @@
 # Query observed words in diagrams
 
-In a fresh sample, measured word extents recovered 15 of 15 eligible public
+In a newly annotated sample, measured word extents recovered 15 of 15 eligible public
 recognized tokens, compared with seven from conservative full-line association.
 The word-center baseline also recovered all 15. On these images, full extents did
 not increase recall over centers; they provide evidence that a crossing or
@@ -24,6 +24,8 @@ index is explicitly reported and it is not part of either word sequence.
 | Correct via word centers | 55 | 15 |
 | Exact recognized groups across every node on expected path | 13/18 | 2/11 |
 | Exact runtime query (unique observed endpoints) | 11/18 | 2/11 |
+
+Nine public source URLs and SVG hashes are new to prior diagram benchmarks. The negative, unlabeled FlowChart.svg (source SHA-1 `17800c246800198b5bf063f5119c2da0f3844707`) was also used in the [earlier diagram-topology benchmark](../diagram_topology/PROTOCOL.md), rendered there at a different width; no earlier line-label or OCR-extent fixture is reused. It contributed no successful word query. The original frozen labels, protocol and scores remain unchanged.
 
 Synthetic oracle boxes/words returned 57/57 correct positive attachments and
 11/11 negative abstentions. Seven explicit boundary/nested/duplicate controls
@@ -87,3 +89,27 @@ and the actual runtime API. It reports source-level misses and ungraded words;
 | [Cups simple](https://commons.wikimedia.org/wiki/File:Cups_simple.svg) | Sven, public domain |
 | [Wireless power system](https://commons.wikimedia.org/wiki/File:Wireless_power_system.svg) | Chetvorno, CC0 |
 | [TRF receiver diagram](https://commons.wikimedia.org/wiki/File:Tuned_radio_frequency_(TRF)_receiver_block_diagram_2.svg) | Chetvorno, CC0 |
+
+## Route construction correction (0.16.1)
+
+A constructed 3-word graph can contain a long chain whose intermediate boxes
+all touch one ambiguous word extent. The first implementation scanned that
+candidate list again for every route node. The correction builds group and
+ambiguous-word indexes once, then walks the route. On this specific adversarial
+graph, the median of three installed-wheel queries (seconds) was:
+
+| Nodes | 0.16.0 | 0.16.1 |
+| ---: | ---: | ---: |
+| 1,000 | 0.0112 | 0.0052 |
+| 4,000 | 0.1110 | 0.0281 |
+| 10,000 | 0.6621 | 0.1330 |
+| 40,000 | not run | 0.5528 |
+| 83,333 (249,999 pairs) | not run | 0.9732 |
+
+The first three result hashes are identical. At 83,334 nodes (250,002 pairs)
+the unchanged pair cap refuses the query. These are local timings on constructed
+descriptor data, not image-processing speed claims. A deterministic 10,000-node
+test rejects repeated candidate membership scans. See the
+[raw timings and hashes](route-complexity-results.jsonl) and
+[reproducer](route_complexity.py). The original image results and protocol
+remain unchanged.

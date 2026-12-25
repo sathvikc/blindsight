@@ -57,11 +57,14 @@ def _extent(record: Any):
     # Native positive engine rectangles transformed by an affine map are
     # strictly convex. A collapsed or self-crossing caller quad is invalid.
     turns = []
-    for i in range(4):
-        a, b, c = quad[i], quad[(i+1)%4], quad[(i+2)%4]
-        turns.append((b[0]-a[0])*(c[1]-b[1])-(b[1]-a[1])*(c[0]-b[0]))
-    if not (all(t > 0 and math.isfinite(t) for t in turns)
-            or all(t < 0 and math.isfinite(t) for t in turns)):
+    try:
+        for i in range(4):
+            a, b, c = quad[i], quad[(i+1)%4], quad[(i+2)%4]
+            turns.append((b[0]-a[0])*(c[1]-b[1])-(b[1]-a[1])*(c[0]-b[0]))
+    except OverflowError as exc:
+        raise ValueError(_MALFORMED) from exc
+    if not (all(t > 0 and _number(t) for t in turns)
+            or all(t < 0 and _number(t) for t in turns)):
         raise ValueError(_MALFORMED)
     if box != (min(xs), min(ys), max(xs), max(ys)) or record["within_image"] != _within(box):
         raise ValueError(_MALFORMED)
@@ -91,14 +94,17 @@ def evidence(graph: dict, ocr: dict, frames: list[int]) -> dict | None:
     boxes = [_box(node.get("box")) for node in graph["nodes"]]
     if not all(_within(b) for b in boxes):
         raise ValueError(_MALFORMED)
+    if not isinstance(ocr, dict):
+        raise ValueError(_MALFORMED)
     words = ocr.get("word_extents")
     if words is None and "word_extents" not in ocr:
         return None  # Original OCR without opt-in.
     total, truncated = ocr.get("word_count"), ocr.get("word_boxes_truncated")
+    reported_count = ocr.get("word_boxes_count")
     if (not isinstance(words, list) or len(words) > _MAX_WORDS
             or type(total) is not int or total < len(words)
             or type(truncated) is not bool or truncated != (total > len(words))
-            or ocr.get("word_boxes_count") != len(words)):
+            or type(reported_count) is not int or reported_count != len(words)):
         raise ValueError(_MALFORMED)
     if count * len(words) > _MAX_PAIRS:
         return {"frames": frames, "truncated": truncated, "budget_exceeded": True,
