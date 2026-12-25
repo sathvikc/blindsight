@@ -73,8 +73,9 @@ def has_alpha_data(image: Image.Image) -> bool:
 def decoded_png_gray_key(image: Image.Image) -> int | None:
     """Validate PNG transparency before a decoder loses sample precision.
 
-    Pillow expands 2/4-bit grayscale samples to eight bits but leaves the
-    transparency key at source precision. Its 16-bit keyed conversions can
+    Pillow expands 1/2/4-bit grayscale samples to eight bits, but versions
+    differ in how they report a 1-bit white key and may leave keys at source
+    precision. Its 16-bit keyed conversions can
     lose information irreversibly. Reject those before any visual extraction.
     The opened source is seekable; restore the decoder's file position.
     """
@@ -94,9 +95,13 @@ def decoded_png_gray_key(image: Image.Image) -> int | None:
     depth, color_type = header[24:26]
     if color_type in (0, 2) and depth == 16:
         raise ValueError("16-bit PNG transparency keys are unsupported; composite using a decoder that preserves the original key first")
-    if color_type == 0 and depth in (2, 4):
+    if color_type == 0 and depth in (1, 2, 4):
         key = image.info["transparency"]
         maximum = (1 << depth) - 1
+        # Newer Pillow expands a 1-bit white key to 255 itself; older
+        # supported builds return the encoded sample 1. Normalize both.
+        if depth == 1 and key == 255:
+            key = 1
         if type(key) is not int or not 0 <= key <= maximum:
             raise ValueError("invalid grayscale PNG transparency key")
         return key * (255 // maximum)

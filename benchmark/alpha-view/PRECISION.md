@@ -9,3 +9,11 @@ Actual installed 0.19.1 was replayed against all 27 frozen source groups and 20 
 Installed precision fixture checks: 46 passed with Pillow 13.0.0 and 46 with Pillow 10.4.0 (including explicit associated-TIFF decoding-error tests for 10.4.0). Successful and failing CLI/MCP subprocess calls were tested; no new dependencies.
 
 Final full suite: 543 passed (Pillow 13.0.0); 40 wheel members, with only the context, MCP, version and distribution metadata changed versus 0.19.0.
+
+## 0.19.2: all grayscale sample keys
+
+A second independent review tested all valid grayscale sample keys on older Pillow. It found one missed case: 1-bit PNG with a white transparency key. Pillow 10.4.0 reports that key as source value 1 whereas Pillow 13.0.0 reports decoded value 255. The patch normalizes either representation and uses the existing exact low-bit mask for 1-bit files. Existing keyed 16-bit refusal and pairwise behavior are unchanged.
+
+The new file-backed matrix covers all 278 valid keys (2 + 4 + 16 + 256 across bit depths 1, 2, 4, 8), with exact full-resolution white RGB witnesses, full-image alpha counts, an unused-key opaque crop and an actual keyed crop for every case. Separate tests cover both black/white keys with used and unused key fixtures, palette/partial alpha, precision errors, TIFF and installed CLI/MCP behavior. 326 precision tests passed on each installed Pillow 10.4.0 and 13.0.0 with the same 0.19.2 wheel; the full suite passed 823 tests. This is exhaustive for valid grayscale sample key values, not all possible PNG encodings or malformed files.
+
+The patch's only runtime change is in the shared grayscale key normalization helper. None of the previous 74 frozen source/reference/mutant inputs uses keyed 1-bit PNG; all 74 full-resolution canonical RGB hashes and alpha view fields were replayed and exactly matched 0.19.1 with the installed 0.19.2 wheel. OCR was not rerun for this targeted patch; its inputs and runtime code are unchanged. Wheel members remain 40; only the context, package version and distribution METADATA/RECORD differ.

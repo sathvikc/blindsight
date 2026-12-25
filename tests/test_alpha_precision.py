@@ -84,12 +84,11 @@ def _check(source, expected, alpha, tmp_path):
         assert left.image_view is None
 
 
-@pytest.mark.parametrize("depth", [1, 2, 4, 8])
+@pytest.mark.parametrize("depth,key", [(1, 0), (1, 1), (2, 2), (4, 2), (8, 2)])
 @pytest.mark.parametrize("used", [True, False])
-def test_gray_key_precision(depth, used, tmp_path):
+def test_gray_key_precision(depth, key, used, tmp_path):
     maximum = (1 << depth) - 1
-    key = 0 if depth == 1 else 2
-    opaque = maximum
+    opaque = maximum if key != maximum else 0
     samples = ([key] * 16 if used else [opaque] * 16) + [opaque] * 16
     path = _png(tmp_path / "gray.png", depth, 0, [_packed(samples, depth)] * 16, trns=struct.pack("!H", key))
     raw = np.tile(np.array(samples, dtype="uint8"), (16, 1))
@@ -303,3 +302,28 @@ def test_installed_entrypoints_and_inline_crop_gray2(tmp_path):
     ref = tmp_path / "white.png"
     Image.new("RGB", (16, 16), "white").save(ref)
     assert crop["modules"] == extract(str(ref), modules=["stats", "colors"]).to_json()["modules"]
+
+
+@pytest.mark.parametrize("depth,key", [(depth, key) for depth in (1, 2, 4, 8) for key in range(1 << depth)])
+def test_exhaustive_gray_png_key_mask_and_crop(depth, key, tmp_path):
+    """All 278 valid source sample keys, including white mode-1 on Pillow 10."""
+    maximum = (1 << depth) - 1
+    half = max(8, maximum + 1)
+    opaque = 0 if key != 0 else maximum
+    mixed = list(range(maximum + 1)) * (half // (maximum + 1))
+    samples = [opaque] * half + mixed
+    path = _png(tmp_path / "all-keys.png", depth, 0, [_packed(samples, depth)] * 8,
+                trns=struct.pack("!H", key), width=2*half)
+    raw = np.tile(np.array(samples, dtype=np.uint8), (8, 1))
+    mask = raw == key
+    gray = np.where(mask, 255, raw * (255 // maximum)).astype(np.uint8)
+    expected = np.repeat(gray[:, :, None], 3, axis=2)
+    ctx = load_context(str(path), composite_alpha=True)
+    np.testing.assert_array_equal(np.asarray(ctx.visual_pil.convert("RGB")), expected)
+    d = extract(str(path), modules=["stats"])
+    assert d.image_view == dict(alpha_composite="#ffffff", alpha_zero_pixels=int(mask.sum()),
+                                alpha_partial_pixels=0, alpha_opaque_pixels=int((~mask).sum()))
+    assert _extract_from_source(str(path), modules=["stats"], crop=(0, 0, .5, 1)).image_view is None
+    right = _extract_from_source(str(path), modules=["stats"], crop=(.5, 0, 1, 1))
+    assert right.image_view == dict(alpha_composite="#ffffff", alpha_zero_pixels=int(mask[:, half:].sum()),
+                                    alpha_partial_pixels=0, alpha_opaque_pixels=int((~mask[:, half:]).sum()))
