@@ -1,0 +1,1566 @@
+[
+  {
+    "name": "icon-person",
+    "family": "nuvola",
+    "category": "ui",
+    "source": {
+      "file": "icons.png",
+      "source": "Icons example.png",
+      "license": "LGPL-2.1+ Nuvola icon compilation",
+      "source_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+      "raster_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+      "render": null,
+      "alpha": "white composite",
+      "original_size": [
+        335,
+        532
+      ],
+      "prepared_size": [
+        335,
+        532
+      ]
+    },
+    "query_box": [
+      141,
+      3,
+      205,
+      67
+    ],
+    "query": "icon-person-q.png",
+    "reference": "icon-person-r.png",
+    "query_sha": "ee11995e4876ac7e3ca1eb64626d89dc000198b8b6c039910b8118c638c85fa5",
+    "reference_sha": "6750e7628009457ea1346b5f87956ffd6aad5cef5da61d48e0c55698f9569098",
+    "query_size": [
+      64,
+      64
+    ],
+    "reference_size": [
+      335,
+      532
+    ],
+    "truth": [
+      {
+        "box": [
+          141,
+          3,
+          205,
+          67
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          16,
+          0,
+          40,
+          24
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          48,
+          0,
+          80,
+          32
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          89,
+          2,
+          137,
+          50
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          208,
+          0,
+          335,
+          128
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "icon-chart",
+    "family": "nuvola",
+    "category": "ui",
+    "source": {
+      "file": "icons.png",
+      "source": "Icons example.png",
+      "license": "LGPL-2.1+ Nuvola icon compilation",
+      "source_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+      "raster_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+      "render": null,
+      "alpha": "white composite",
+      "original_size": [
+        335,
+        532
+      ],
+      "prepared_size": [
+        335,
+        532
+      ]
+    },
+    "query_box": [
+      141,
+      132,
+      205,
+      196
+    ],
+    "query": "icon-chart-q.png",
+    "reference": "icon-chart-r.png",
+    "query_sha": "ea4a84b4431be13854d1c57fd9e7ed872ee1970c7452b1affc4d30e0227ca5fd",
+    "reference_sha": "6750e7628009457ea1346b5f87956ffd6aad5cef5da61d48e0c55698f9569098",
+    "query_size": [
+      64,
+      64
+    ],
+    "reference_size": [
+      335,
+      532
+    ],
+    "truth": [
+      {
+        "box": [
+          141,
+          132,
+          205,
+          196
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          0,
+          130,
+          16,
+          146
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          17,
+          130,
+          41,
+          154
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          48,
+          130,
+          80,
+          162
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          90,
+          131,
+          138,
+          179
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          208,
+          132,
+          335,
+          260
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "knoll-hearts",
+    "family": "knoll",
+    "category": "card-art",
+    "source": {
+      "file": "heart-knoll.svg",
+      "source": "3 of hearts.svg",
+      "license": "Public domain Byron Knoll",
+      "source_sha256": "427797d5e06b9926dab40626b10b795cee2b7ac95d1c159436785f96730e767e",
+      "raster_sha256": "4527af9531fa388b5245fcb438d6d42ec7949788cb919f098291aaff029864d5",
+      "render": "Inkscape export width 500, white background",
+      "alpha": "white composite",
+      "original_size": [
+        500,
+        726
+      ],
+      "prepared_size": [
+        500,
+        726
+      ]
+    },
+    "query_box": [
+      177,
+      67,
+      321,
+      217
+    ],
+    "query": "knoll-hearts-q.png",
+    "reference": "knoll-hearts-r.png",
+    "query_sha": "a92909ba639770a4b9820ac6f69b0f76f54085d1f1cc50817ac9637b02e781a7",
+    "reference_sha": "4b10f5769ccc77b7c6d4a32aa36ac99a2c17bc0d802622b6aa70c15d79328047",
+    "query_size": [
+      144,
+      150
+    ],
+    "reference_size": [
+      500,
+      726
+    ],
+    "truth": [
+      {
+        "box": [
+          177,
+          67,
+          321,
+          217
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          177,
+          280,
+          321,
+          430
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          177,
+          500,
+          321,
+          650
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          8,
+          92,
+          95,
+          182
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          406,
+          538,
+          493,
+          628
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "gw-spades",
+    "family": "gw",
+    "category": "card-art",
+    "source": {
+      "file": "spade-gw.svg",
+      "source": "Cards-6-Spade.svg",
+      "license": "Public domain GW Simulations",
+      "source_sha256": "836afb8de7970282581e00960bc8f584daa415572d7a07c8c261f9c75f10a4de",
+      "raster_sha256": "f4cde80bc49db19bd57fba333d9dafb28bbbd2c2ffb0c23655a35a1b7f10b73d",
+      "render": "Inkscape export width 500, white background",
+      "alpha": "white composite",
+      "original_size": [
+        500,
+        700
+      ],
+      "prepared_size": [
+        500,
+        700
+      ]
+    },
+    "query_box": [
+      111,
+      95,
+      201,
+      204
+    ],
+    "query": "gw-spades-q.png",
+    "reference": "gw-spades-r.png",
+    "query_sha": "eddba99ca0d8f550d48d56422610af141ed6a5782a7bcf06e4b34410a30d6298",
+    "reference_sha": "cd2e0c7a06b4f808d710474d631e184ccc1f3feed8d7d87d1b37c62ae0e6b6e2",
+    "query_size": [
+      90,
+      109
+    ],
+    "reference_size": [
+      500,
+      700
+    ],
+    "truth": [
+      {
+        "box": [
+          111,
+          95,
+          201,
+          204
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          299,
+          95,
+          389,
+          204
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          111,
+          295,
+          201,
+          404
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          299,
+          295,
+          389,
+          404
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          111,
+          496,
+          201,
+          605
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          299,
+          496,
+          389,
+          605
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          15,
+          115,
+          80,
+          194
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          420,
+          505,
+          485,
+          584
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "cburnett-hearts",
+    "family": "cburnett",
+    "category": "card-art",
+    "source": {
+      "file": "heart-cburnett.svg",
+      "source": "Playing card heart 3.svg",
+      "license": "CC BY-SA 3.0 Cburnett",
+      "source_sha256": "2b1a4ca6efb789a5a4c13524e047e9b55a66f7890cec0be6e7efd434a0d135ac",
+      "raster_sha256": "4acbbcfaea5fffc3d0dd54758cbf6455386432eddf84e25428c6d9b8fe7d7ba2",
+      "render": "Inkscape export width 500, white background",
+      "alpha": "white composite",
+      "original_size": [
+        500,
+        625
+      ],
+      "prepared_size": [
+        500,
+        625
+      ]
+    },
+    "query_box": [
+      192,
+      55,
+      305,
+      180
+    ],
+    "query": "cburnett-hearts-q.png",
+    "reference": "cburnett-hearts-r.png",
+    "query_sha": "00002f90a52227bf252651362cc1baf846a647822f93e3a94e8f88b3f6e3328b",
+    "reference_sha": "ac8749f96399d340466cda0d462791c45e8460fdf5c69133ac53ed1ad0e0c7f6",
+    "query_size": [
+      113,
+      125
+    ],
+    "reference_size": [
+      500,
+      625
+    ],
+    "truth": [
+      {
+        "box": [
+          192,
+          55,
+          305,
+          180
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          194,
+          255,
+          307,
+          380
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          191,
+          453,
+          304,
+          578
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          29,
+          104,
+          79,
+          159
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          419,
+          472,
+          469,
+          527
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "openclipart-hearts",
+    "family": "openclipart",
+    "category": "card-art",
+    "source": {
+      "file": "tangram.svg",
+      "source": "Simple h 3.svg",
+      "license": "CC0 Nicu Buculei OpenClipArt",
+      "source_sha256": "a8464fc7b0ae7d9317c96f5e2338e876125bc9df15cbde74f99f26cecc13fc33",
+      "raster_sha256": "c8cf369fd7a42b5aedb36da96ac9d5bdb968a3a542ef81f717dc55c839b8fc41",
+      "render": "Inkscape export width 500, white background",
+      "alpha": "white composite",
+      "original_size": [
+        500,
+        679
+      ],
+      "prepared_size": [
+        500,
+        679
+      ]
+    },
+    "query_box": [
+      216,
+      156,
+      282,
+      237
+    ],
+    "query": "openclipart-hearts-q.png",
+    "reference": "openclipart-hearts-r.png",
+    "query_sha": "c55bc1040e88b4b26053a258ebab935ae9dd03cc8fe6a5a8b37b315967b74627",
+    "reference_sha": "97539e6b798e9f6f58d0117a593a6c8e5f2c12e2f96754f8ada8fa7a45819ff3",
+    "query_size": [
+      66,
+      81
+    ],
+    "reference_size": [
+      500,
+      679
+    ],
+    "truth": [
+      {
+        "box": [
+          216,
+          156,
+          282,
+          237
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          218,
+          305,
+          284,
+          386
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          214,
+          435,
+          280,
+          516
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          18,
+          168,
+          130,
+          301
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          369,
+          375,
+          477,
+          506
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "historical-print",
+    "family": "french1850",
+    "category": "scan",
+    "source": {
+      "file": "heart-scan.jpg",
+      "source": "French Portrait card deck - 1850 - 4 of Hearts.jpg",
+      "license": "Public domain 1850",
+      "source_sha256": "eaabbd2558a3875ab0f9e286fe8c61eb78253ab2f8037f33a1efea0001c824b6",
+      "raster_sha256": "eaabbd2558a3875ab0f9e286fe8c61eb78253ab2f8037f33a1efea0001c824b6",
+      "render": null,
+      "alpha": null,
+      "original_size": [
+        1331,
+        2039
+      ],
+      "prepared_size": [
+        718,
+        1100
+      ]
+    },
+    "query_box": [
+      107,
+      55,
+      258,
+      241
+    ],
+    "query": "historical-print-q.png",
+    "reference": "historical-print-r.png",
+    "query_sha": "4bc151b2f41a6ee95d38a8b39b4deb9d8079a82b11468afdc9a7dcf473f841ce",
+    "reference_sha": "af16241d04f4d9cbe706b9205e49edf3d5d4ccd739afda7cd0aa1ff35bf0cf15",
+    "query_size": [
+      151,
+      186
+    ],
+    "reference_size": [
+      718,
+      1100
+    ],
+    "truth": [
+      {
+        "box": [
+          107,
+          55,
+          258,
+          241
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          488,
+          54,
+          639,
+          240
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          111,
+          864,
+          262,
+          1050
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          497,
+          862,
+          648,
+          1048
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          52,
+          113,
+          98,
+          162
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "printed-spades",
+    "family": "museum",
+    "category": "scan",
+    "source": {
+      "file": "spade-scan.jpg",
+      "source": "12 of spades.jpg",
+      "license": "CC0 World Web Playing Card Museum",
+      "source_sha256": "843a78e24e9bfe992398a076836ba6e3514de2f9f53b75fd7475be717e0c5a7f",
+      "raster_sha256": "843a78e24e9bfe992398a076836ba6e3514de2f9f53b75fd7475be717e0c5a7f",
+      "render": null,
+      "alpha": null,
+      "original_size": [
+        282,
+        423
+      ],
+      "prepared_size": [
+        282,
+        423
+      ]
+    },
+    "query_box": [
+      49,
+      51,
+      107,
+      132
+    ],
+    "query": "printed-spades-q.png",
+    "reference": "printed-spades-r.png",
+    "query_sha": "2db2f3c1108831c776122e85b76d0e091833b2a8789d859b43447d6f83ad87d7",
+    "reference_sha": "93d9a25cab929808722e8d979083946d4b9d7c136ba7010b13be33769b49c8e5",
+    "query_size": [
+      58,
+      81
+    ],
+    "reference_size": [
+      282,
+      423
+    ],
+    "truth": [
+      {
+        "box": [
+          49,
+          51,
+          107,
+          132
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          106,
+          51,
+          164,
+          132
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          164,
+          51,
+          222,
+          132
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          49,
+          133,
+          107,
+          214
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          106,
+          133,
+          164,
+          214
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          164,
+          133,
+          222,
+          214
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": false
+      },
+      {
+        "box": [
+          49,
+          212,
+          107,
+          293
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          106,
+          212,
+          164,
+          293
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          164,
+          212,
+          222,
+          293
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          49,
+          293,
+          107,
+          374
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          106,
+          293,
+          164,
+          374
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          164,
+          293,
+          222,
+          374
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          21,
+          72,
+          51,
+          105
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          219,
+          317,
+          249,
+          352
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "diagonal-diodes",
+    "family": "roo72",
+    "category": "diagram",
+    "source": {
+      "file": "diodebridge.png",
+      "source": "Diodebridge1.png",
+      "license": "GFDL Roo72",
+      "source_sha256": "701c1cfd28f5db61625390eff25b5989bafb4c1746424ca343578022a085c939",
+      "raster_sha256": "701c1cfd28f5db61625390eff25b5989bafb4c1746424ca343578022a085c939",
+      "render": null,
+      "alpha": null,
+      "original_size": [
+        300,
+        180
+      ],
+      "prepared_size": [
+        300,
+        180
+      ]
+    },
+    "query_box": [
+      96,
+      22,
+      136,
+      63
+    ],
+    "query": "diagonal-diodes-q.png",
+    "reference": "diagonal-diodes-r.png",
+    "query_sha": "4669899aa24f64d610b57f5aabf6be5aa97cbfddffbea806cb8eda35d1f0162d",
+    "reference_sha": "9d32c89386536f5b5f4e76905c7f0fec11c851b6ff95de3f4c4a2bb0c022ee84",
+    "query_size": [
+      40,
+      41
+    ],
+    "reference_size": [
+      300,
+      180
+    ],
+    "truth": [
+      {
+        "box": [
+          96,
+          22,
+          136,
+          63
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          155,
+          22,
+          196,
+          62
+        ],
+        "rotation": 270,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          96,
+          86,
+          137,
+          126
+        ],
+        "rotation": 90,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          155,
+          86,
+          195,
+          127
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "intersection-turn-marking",
+    "family": "padleckas",
+    "category": "diagram",
+    "source": {
+      "file": "intersection.png",
+      "source": "Street Intersection diagram.PNG",
+      "license": "CC BY-SA 2.5 H Padleckas",
+      "source_sha256": "202bb0b8fadb394d7a810cac86ece68c41a19ddc291e4f2c1f1530bbcac641fc",
+      "raster_sha256": "202bb0b8fadb394d7a810cac86ece68c41a19ddc291e4f2c1f1530bbcac641fc",
+      "render": null,
+      "alpha": null,
+      "original_size": [
+        530,
+        380
+      ],
+      "prepared_size": [
+        530,
+        380
+      ]
+    },
+    "query_box": [
+      92,
+      175,
+      141,
+      206
+    ],
+    "query": "intersection-turn-marking-q.png",
+    "reference": "intersection-turn-marking-r.png",
+    "query_sha": "924f1231afcfa8fcc21f1defbea9c9df5ca0933dcd42f197f5ab2a2988e593c4",
+    "reference_sha": "43e6eab1ad50d241b109418c19fbf7c997aba975f2746391f83d0cef2a67a7f4",
+    "query_size": [
+      49,
+      31
+    ],
+    "reference_size": [
+      530,
+      380
+    ],
+    "truth": [
+      {
+        "box": [
+          92,
+          175,
+          141,
+          206
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      },
+      {
+        "box": [
+          390,
+          175,
+          439,
+          206
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "different-color-symbol",
+    "family": "cross-card",
+    "category": "negative",
+    "source": {
+      "query": {
+        "file": "heart-knoll.svg",
+        "source": "3 of hearts.svg",
+        "license": "Public domain Byron Knoll",
+        "source_sha256": "427797d5e06b9926dab40626b10b795cee2b7ac95d1c159436785f96730e767e",
+        "raster_sha256": "4527af9531fa388b5245fcb438d6d42ec7949788cb919f098291aaff029864d5",
+        "render": "Inkscape export width 500, white background",
+        "alpha": "white composite",
+        "original_size": [
+          500,
+          726
+        ],
+        "prepared_size": [
+          500,
+          726
+        ]
+      },
+      "reference": {
+        "file": "spade-gw.svg",
+        "source": "Cards-6-Spade.svg",
+        "license": "Public domain GW Simulations",
+        "source_sha256": "836afb8de7970282581e00960bc8f584daa415572d7a07c8c261f9c75f10a4de",
+        "raster_sha256": "f4cde80bc49db19bd57fba333d9dafb28bbbd2c2ffb0c23655a35a1b7f10b73d",
+        "render": "Inkscape export width 500, white background",
+        "alpha": "white composite",
+        "original_size": [
+          500,
+          700
+        ],
+        "prepared_size": [
+          500,
+          700
+        ]
+      }
+    },
+    "query_box": [
+      177,
+      67,
+      321,
+      217
+    ],
+    "query": "different-color-symbol-q.png",
+    "reference": "different-color-symbol-r.png",
+    "query_sha": "a92909ba639770a4b9820ac6f69b0f76f54085d1f1cc50817ac9637b02e781a7",
+    "reference_sha": "cd2e0c7a06b4f808d710474d631e184ccc1f3feed8d7d87d1b37c62ae0e6b6e2",
+    "query_size": [
+      144,
+      150
+    ],
+    "reference_size": [
+      500,
+      700
+    ],
+    "truth": [],
+    "expect": "no_match"
+  },
+  {
+    "name": "ui-vs-road",
+    "family": "cross-diagram",
+    "category": "negative",
+    "source": {
+      "query": {
+        "file": "icons.png",
+        "source": "Icons example.png",
+        "license": "LGPL-2.1+ Nuvola icon compilation",
+        "source_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+        "raster_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+        "render": null,
+        "alpha": "white composite",
+        "original_size": [
+          335,
+          532
+        ],
+        "prepared_size": [
+          335,
+          532
+        ]
+      },
+      "reference": {
+        "file": "intersection.png",
+        "source": "Street Intersection diagram.PNG",
+        "license": "CC BY-SA 2.5 H Padleckas",
+        "source_sha256": "202bb0b8fadb394d7a810cac86ece68c41a19ddc291e4f2c1f1530bbcac641fc",
+        "raster_sha256": "202bb0b8fadb394d7a810cac86ece68c41a19ddc291e4f2c1f1530bbcac641fc",
+        "render": null,
+        "alpha": null,
+        "original_size": [
+          530,
+          380
+        ],
+        "prepared_size": [
+          530,
+          380
+        ]
+      }
+    },
+    "query_box": [
+      141,
+      3,
+      205,
+      67
+    ],
+    "query": "ui-vs-road-q.png",
+    "reference": "ui-vs-road-r.png",
+    "query_sha": "ee11995e4876ac7e3ca1eb64626d89dc000198b8b6c039910b8118c638c85fa5",
+    "reference_sha": "43e6eab1ad50d241b109418c19fbf7c997aba975f2746391f83d0cef2a67a7f4",
+    "query_size": [
+      64,
+      64
+    ],
+    "reference_size": [
+      530,
+      380
+    ],
+    "truth": [],
+    "expect": "no_match"
+  },
+  {
+    "name": "photo-composite",
+    "family": "photo-composite",
+    "category": "controlled",
+    "source": {
+      "query": {
+        "file": "icons.png",
+        "source": "Icons example.png",
+        "license": "LGPL-2.1+ Nuvola icon compilation",
+        "source_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+        "raster_sha256": "cd24ae2d7145c8b4db172fdcfc6901078864297dfaca2f9ec89843d21f18086a",
+        "render": null,
+        "alpha": "white composite",
+        "original_size": [
+          335,
+          532
+        ],
+        "prepared_size": [
+          335,
+          532
+        ]
+      },
+      "background": {
+        "file": "background.jpg",
+        "source": "Big Bend National Park PB112611.jpg",
+        "license": "NPS public domain",
+        "source_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+        "raster_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+        "render": null,
+        "alpha": null,
+        "original_size": [
+          2288,
+          1712
+        ],
+        "prepared_size": [
+          700,
+          524
+        ]
+      }
+    },
+    "query_box": null,
+    "query": "photo-composite-q.png",
+    "reference": "photo-composite-r.png",
+    "query_sha": "ee11995e4876ac7e3ca1eb64626d89dc000198b8b6c039910b8118c638c85fa5",
+    "reference_sha": "bc7136f16456c60d9ab5ca76b849252e84e2e9a2403ab917a72c613c7a6f02d0",
+    "query_size": [
+      64,
+      64
+    ],
+    "reference_size": [
+      700,
+      524
+    ],
+    "truth": [
+      {
+        "box": [
+          30,
+          40,
+          62,
+          72
+        ],
+        "rotation": 90,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          170,
+          60,
+          234,
+          124
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          320,
+          20,
+          416,
+          116
+        ],
+        "rotation": 270,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          500,
+          100,
+          548,
+          148
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          55,
+          260,
+          135,
+          340
+        ],
+        "rotation": 90,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          300,
+          280,
+          428,
+          408
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "photo-composite-jpeg",
+    "family": "photo-composite-jpeg",
+    "category": "controlled",
+    "source": {
+      "query": {
+        "file": "background.jpg",
+        "source": "Big Bend National Park PB112611.jpg",
+        "license": "NPS public domain",
+        "source_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+        "raster_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+        "render": null,
+        "alpha": null,
+        "original_size": [
+          2288,
+          1712
+        ],
+        "prepared_size": [
+          700,
+          524
+        ]
+      },
+      "background": {
+        "file": "background.jpg",
+        "source": "Big Bend National Park PB112611.jpg",
+        "license": "NPS public domain",
+        "source_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+        "raster_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+        "render": null,
+        "alpha": null,
+        "original_size": [
+          2288,
+          1712
+        ],
+        "prepared_size": [
+          700,
+          524
+        ]
+      }
+    },
+    "query_box": null,
+    "query": "photo-composite-jpeg-q.png",
+    "reference": "photo-composite-jpeg-r.png",
+    "query_sha": "4466dab666433a19d191e6be6a473cf5e5bf7d14837c124f922497fe4ec7d57c",
+    "reference_sha": "8e098918a45d2625c76f31adce264e85c94212f22142037581b77c654f0a58b9",
+    "query_size": [
+      56,
+      56
+    ],
+    "reference_size": [
+      700,
+      524
+    ],
+    "truth": [
+      {
+        "box": [
+          30,
+          40,
+          58,
+          68
+        ],
+        "rotation": 90,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          170,
+          60,
+          226,
+          116
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          320,
+          20,
+          404,
+          104
+        ],
+        "rotation": 270,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          500,
+          100,
+          542,
+          142
+        ],
+        "rotation": 0,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          55,
+          260,
+          125,
+          330
+        ],
+        "rotation": 90,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          300,
+          280,
+          412,
+          392
+        ],
+        "rotation": 180,
+        "transformed": true,
+        "anchor": false
+      },
+      {
+        "box": [
+          290,
+          150,
+          346,
+          206
+        ],
+        "rotation": 0,
+        "transformed": false,
+        "anchor": true
+      }
+    ],
+    "expect": "matches"
+  },
+  {
+    "name": "unsupported-angle",
+    "family": "controls",
+    "category": "controlled",
+    "source": {
+      "file": "background.jpg",
+      "source": "Big Bend National Park PB112611.jpg",
+      "license": "NPS public domain",
+      "source_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+      "raster_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+      "render": null,
+      "alpha": null,
+      "original_size": [
+        2288,
+        1712
+      ],
+      "prepared_size": [
+        700,
+        524
+      ]
+    },
+    "query_box": null,
+    "query": "unsupported-angle-q.png",
+    "reference": "unsupported-angle-r.png",
+    "query_sha": "ee11995e4876ac7e3ca1eb64626d89dc000198b8b6c039910b8118c638c85fa5",
+    "reference_sha": "2b33b51f66a33022433f28232f01c78ee11a4f7c0142c596e39f5977df990e01",
+    "query_size": [
+      64,
+      64
+    ],
+    "reference_size": [
+      700,
+      524
+    ],
+    "truth": [],
+    "expect": "no_match"
+  },
+  {
+    "name": "flat",
+    "family": "controls",
+    "category": "controlled",
+    "source": {
+      "file": "background.jpg",
+      "source": "Big Bend National Park PB112611.jpg",
+      "license": "NPS public domain",
+      "source_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+      "raster_sha256": "22a56ebce1317e86649f87b1cd6ea7d4842f0507e99874179b17f371a6f9bb1c",
+      "render": null,
+      "alpha": null,
+      "original_size": [
+        2288,
+        1712
+      ],
+      "prepared_size": [
+        700,
+        524
+      ]
+    },
+    "query_box": null,
+    "query": "flat-q.png",
+    "reference": "flat-r.png",
+    "query_sha": "fdff64773d8bb64b2acb670f8f01166c51b3a0eb90f8e9b34768b3921619f39c",
+    "reference_sha": "4a8baa3e2390ddc4363194d14196d0fa0ccd9f6cbc91b45d08c837582d415afc",
+    "query_size": [
+      40,
+      40
+    ],
+    "reference_size": [
+      700,
+      524
+    ],
+    "truth": [],
+    "expect": "abstain"
+  },
+  {
+    "name": "overlap",
+    "family": "controls",
+    "category": "controlled",
+    "source": null,
+    "query_box": null,
+    "query": "overlap-q.png",
+    "reference": "overlap-r.png",
+    "query_sha": "9e838d654239c9f9324d451e46a7ad37ab5953f4e6de001f206fe22b31cd1343",
+    "reference_sha": "f82f35f4cff647be3ec91970c1c177e35864c6bc9ec9cfd0492e8d500719fbfd",
+    "query_size": [
+      24,
+      20
+    ],
+    "reference_size": [
+      72,
+      20
+    ],
+    "truth": [],
+    "expect": "abstain"
+  }
+]
