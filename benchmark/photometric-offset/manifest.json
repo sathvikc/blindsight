@@ -1,0 +1,3290 @@
+{
+  "sources": [
+    {
+      "id": "guadalupe",
+      "family": "USGS",
+      "kind": "photo",
+      "credit": "USGS, Geology and Ecology of National Parks, public domain",
+      "page": "https://www.usgs.gov/media/images/guadalupe-mountains-national-parks-desert-landscape",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/8%20desert%20landscape.jpg?itok=HxHpFY4K",
+      "source_sha256": "de1177cca7b4f9ed67b0ac27f43fcdda6ef7813aed0679a13a610b50ebf19cf5",
+      "reference": "guadalupe-ref.png",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "size": [
+        733,
+        488
+      ]
+    },
+    {
+      "id": "grand-bay",
+      "family": "USGS",
+      "kind": "photo",
+      "credit": "USGS Grand Bay marsh geomorphology, public domain",
+      "page": "https://www.usgs.gov/media/images/photo-showing-complex-geomorphology-grand-bay-marsh-landscape",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/v20-4-marsh_replacement2__1546465525116-bb.jpg?itok=x31-xWwF",
+      "source_sha256": "723290c39bdcd1837c4bf080b8986d9515f1a9ff039d9ea98e94027e0ad3a5c5",
+      "reference": "grand-bay-ref.png",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "size": [
+        1000,
+        667
+      ]
+    },
+    {
+      "id": "balanced-rock",
+      "family": "USGS",
+      "kind": "photo",
+      "credit": "USGS, public domain",
+      "page": "https://www.usgs.gov/media/images/canyonlands-a-balanced-rock",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/Canyonlands18_0.jpg?itok=dYQxJsW2",
+      "source_sha256": "de82bff292de00a6f8a2b47355f8ec0318ae36d611619892002f06ec3e1ed4bb",
+      "reference": "balanced-rock-ref.png",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "size": [
+        800,
+        600
+      ]
+    },
+    {
+      "id": "denali",
+      "family": "NPS",
+      "kind": "photo",
+      "credit": "NPS Photo / Mary Lewandowski, public domain",
+      "page": "https://npgallery.nps.gov/AssetDetail/d23b20ab-79d8-4ec7-8e15-5364c3242bb7",
+      "url": "https://npgallery.nps.gov/GetAsset/d23b20ab-79d8-4ec7-8e15-5364c3242bb7/proxymdres.jpg",
+      "source_sha256": "149a324541e771aeee33260e0cc22fcc9dc3f4d9ff9cddcaf193a71d64711d27",
+      "reference": "denali-ref.png",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "size": [
+        1000,
+        667
+      ]
+    },
+    {
+      "id": "mammoth-cave",
+      "family": "NPS",
+      "kind": "photo",
+      "credit": "NPS Photo, public domain",
+      "page": "https://npgallery.nps.gov/AssetDetail/2738e39e-b277-4cd7-a9d6-41af65535ab1",
+      "url": "https://npgallery.nps.gov/GetAsset/2738e39e-b277-4cd7-a9d6-41af65535ab1/proxymdres.jpg",
+      "source_sha256": "0cd492c505f3881e71affa748b71c43a1fd0ed8291fe185e3f636e9a3bcf6308",
+      "reference": "mammoth-cave-ref.png",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "size": [
+        1000,
+        750
+      ]
+    },
+    {
+      "id": "badlands",
+      "family": "NPS",
+      "kind": "photo",
+      "credit": "NPS Photo / Mackenzie Reed, public domain",
+      "page": "https://npgallery.nps.gov/AssetDetail/57d69301-f084-40ee-a254-80c7a3e74bd6",
+      "url": "https://npgallery.nps.gov/GetAsset/57d69301-f084-40ee-a254-80c7a3e74bd6/proxylores.jpg",
+      "source_sha256": "d4ac3b647cdcda8040a9063437638e922d5586afab5a4954f8e19b553e86a62a",
+      "reference": "badlands-ref.png",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "size": [
+        699,
+        393
+      ]
+    },
+    {
+      "id": "blue-clouds",
+      "family": "NASA",
+      "kind": "visualization",
+      "credit": "NASA GSFC Scientific Visualization Studio, public-domain NASA work",
+      "page": "https://svs.gsfc.nasa.gov/2632/",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a002600/a002632/blue_clouds-0001.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "54384f0a532ef6e6e4b10154090e88f282e85e4840047b2eecce1c71f0689173",
+      "reference": "blue-clouds-ref.png",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "size": [
+        1000,
+        563
+      ]
+    },
+    {
+      "id": "hurricane-season",
+      "family": "NASA",
+      "kind": "visualization",
+      "credit": "NASA GSFC Scientific Visualization Studio, public-domain NASA work",
+      "page": "https://svs.gsfc.nasa.gov/5305",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005300/a005305/hurr2023_v34_ALL_2024-06-26_1103-00001_print.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "010d394b9bd60bbb1433b19598fe74d324a64b78a0c9934993bb6c49cff77ca1",
+      "reference": "hurricane-season-ref.png",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "size": [
+        1000,
+        563
+      ]
+    },
+    {
+      "id": "night-lights",
+      "family": "NASA",
+      "kind": "visualization",
+      "credit": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC; public-domain NASA work",
+      "page": "https://svs.gsfc.nasa.gov/5058",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005000/a005058/black_marble_slide_line4-00001_print.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "caaeaabae9f7a7f55f24f1d808094dea74adc892ea0d825fb293f8a093e21265",
+      "reference": "night-lights-ref.png",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "size": [
+        1000,
+        563
+      ]
+    },
+    {
+      "id": "florida-aug",
+      "family": "NASA",
+      "kind": "temporal-control",
+      "credit": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC; public-domain NASA work",
+      "page": "https://svs.gsfc.nasa.gov/5058",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005058/black_marble_aug2160_print.jpg",
+      "source_sha256": "69a26b28c89cd797d1248b9aa417869c7a40dccfc688ac831c322b708b1cfb45",
+      "reference": "florida-aug-ref.png",
+      "reference_sha256": "f110d562b3089aebe28937d88d0b9483f5d961e6f3ac4f16d27854cf1280b400",
+      "size": [
+        1000,
+        281
+      ]
+    },
+    {
+      "id": "florida-sep",
+      "family": "NASA",
+      "kind": "temporal-control",
+      "credit": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Roman, NASA GSFC; public-domain NASA work",
+      "page": "https://svs.gsfc.nasa.gov/5058",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005058/black_marble_sep2160_print.jpg",
+      "source_sha256": "d0b21e8bcb0201d9d075e96023188214ae0ab28baf36df4fdbdc8da000b29565",
+      "reference": "florida-sep-ref.png",
+      "reference_sha256": "17c11129e596427a72b3481f44bd9ad4a099267190a174470ba7ff9161a991c0",
+      "size": [
+        1000,
+        281
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "guadalupe-full",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "full",
+      "query": "guadalupe-full.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "5ae899ef5ec076e00143e3322049fee05134b29156ab726f954f88df0246f019",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "guadalupe-rotation",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "rotate",
+      "query": "guadalupe-rotation.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        364,
+        242
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "9b8caf4ba8799002ccf8b1c202a328a99ae0ce4c762d1a5f36e2e19337510016",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1.0718070712637588,
+          0.24744615977825152,
+          127.48975431234842
+        ],
+        [
+          -0.24744615977825152,
+          1.0718070712637588,
+          164.63872591246968
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "guadalupe-jpeg",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "resampled-jpeg",
+      "query": "guadalupe-jpeg.jpg",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        364,
+        242
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "95a8bb371d38e2675e08f81233f82edbd64aef0b362a4c727e89dbad6bbe0b7e",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          114.07499999999996
+        ],
+        [
+          0.0,
+          1.31,
+          91.02499999999998
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "guadalupe-unchanged",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "unchanged",
+      "query": "guadalupe-unchanged.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "guadalupe-jpeg-control",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "jpeg-resampling",
+      "query": "guadalupe-jpeg-control.jpg",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        364,
+        242
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "b1418ce68a9e4922b54753e07d0e3e72130b5ae7a4ebd722cccfcb821f13ca6b",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          114.07499999999996
+        ],
+        [
+          0.0,
+          1.31,
+          91.02499999999998
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "guadalupe-local-object",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "local-object",
+      "query": "guadalupe-local-object.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "e6399072b5ad10e21aa4ca0f110e15e31bded5397149dc56f1bd22389b7d3e93",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "guadalupe-half-tint",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "half-tint",
+      "query": "guadalupe-half-tint.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "7baf940a62b7f415201efe2279a3e66afa184b94505aa8b024b35be142e78b42",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "guadalupe-stripe-untouched",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "92%-tinted",
+      "query": "guadalupe-stripe-untouched.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "6222081ed417ef765113466c048b09a514b4663b400b302be6df1de3f34508fd",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "guadalupe-gain",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "multiplicative-gain",
+      "query": "guadalupe-gain.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "b01de386e55d7a0d37a30d92eb4ab01482bfea33990885402fc431de6188ebb8",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "guadalupe-gradient",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "gradient",
+      "query": "guadalupe-gradient.png",
+      "reference": "guadalupe-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        733,
+        488
+      ],
+      "query_sha256": "af51a0a4e248673f0fed72beb0f519906a90974dd960444a0078ac72b7b99c02",
+      "reference_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "grand-bay-full",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "full",
+      "query": "grand-bay-full.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "7277da8715cb03c17b7b08e1298c26e563e290987fde45c55602ee84c1159248",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "grand-bay-rotation",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "rotate",
+      "query": "grand-bay-rotation.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        496,
+        331
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "f0ac867aae6de0d3f0c6b21483953b9436e934f90e9800452b646324b063dff4",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1.0797899017924304,
+          -0.2098898949141993,
+          247.38383196721637
+        ],
+        [
+          0.2098898949141993,
+          1.0797899017924304,
+          110.05691721298467
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "grand-bay-jpeg",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "resampled-jpeg",
+      "query": "grand-bay-jpeg.jpg",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        496,
+        331
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "ff10b05979b0f817b09386865423bb1911a1a543ab5dccc97a37b2dbc7708904",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          124.02000000000001
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "grand-bay-unchanged",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "unchanged",
+      "query": "grand-bay-unchanged.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "grand-bay-jpeg-control",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "jpeg-resampling",
+      "query": "grand-bay-jpeg-control.jpg",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        496,
+        331
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "c4f97aea5e3a4f8d6da490aebc4b67a17d26b97f9eba0aed577c78cc8c76eef4",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          124.02000000000001
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "grand-bay-local-object",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "local-object",
+      "query": "grand-bay-local-object.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "54c1373400e5976f67afd39459a30bf692b9a9b611362be36b9280fa13f57c38",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "grand-bay-half-tint",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "half-tint",
+      "query": "grand-bay-half-tint.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "20dfc6665a727154bfe96321017fa6fd63ac98009c78998fa16c38f660075591",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "grand-bay-stripe-untouched",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "92%-tinted",
+      "query": "grand-bay-stripe-untouched.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "e5b55e944c6d68b9519e7b7b5a38e022b79205b6fc96f53778359c1c1b58a38a",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "grand-bay-gain",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "multiplicative-gain",
+      "query": "grand-bay-gain.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "ba330dcde01631285a53413224f0707c3df1fb6aa9f9addaed33378c6bce98ca",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "grand-bay-gradient",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "gradient",
+      "query": "grand-bay-gradient.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "376ffb05a4d3e5177b69d290452183e6ef0e565707b998bc74186d6fb214fd03",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "balanced-rock-full",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "full",
+      "query": "balanced-rock-full.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        800,
+        600
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "91ddff151416f706ec9d60f5dc51d21ed8a93d6ddb5a0ae6c25a7d6b483409bd",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "balanced-rock-rotation",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "rotate",
+      "query": "balanced-rock-rotation.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        397,
+        298
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "b45399b298d4364b48730ca6d86137cab68cd0fda759f8aac976c60e622edeea",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1.0718070712637588,
+          0.24744615977825152,
+          135.0364451627054
+        ],
+        [
+          -0.24744615977825152,
+          1.0718070712637588,
+          195.8309895534256
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "balanced-rock-jpeg",
+      "kind": "positive",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "resampled-jpeg",
+      "query": "balanced-rock-jpeg.jpg",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        397,
+        298
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "5a01e909716a6bf6617bedb724003367216d686aab1610b2a8c7ec7980f1908b",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          124.62
+        ],
+        [
+          0.0,
+          1.31,
+          111.465
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "balanced-rock-unchanged",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "unchanged",
+      "query": "balanced-rock-unchanged.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        800,
+        600
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "balanced-rock-jpeg-control",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "jpeg-resampling",
+      "query": "balanced-rock-jpeg-control.jpg",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        397,
+        298
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "aeef75b9d97e759b77d93903aacf9cc68c00c96c9538961b49840c487f0389e0",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          124.62
+        ],
+        [
+          0.0,
+          1.31,
+          111.465
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "balanced-rock-local-object",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "local-object",
+      "query": "balanced-rock-local-object.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        800,
+        600
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "e8a2cc8ed11154e33e3f003d8bdb206e198bd441e6c9553129adfb2d361bacbb",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "balanced-rock-half-tint",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "half-tint",
+      "query": "balanced-rock-half-tint.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        800,
+        600
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "e3047bb98cf831be8697d239eaeebe32641640e3c5bdcad0a201a5fb3aef1ed0",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "balanced-rock-stripe-untouched",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "92%-tinted",
+      "query": "balanced-rock-stripe-untouched.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        800,
+        600
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "abf19c931d40635bd25082fcd70da6cb35ba4606a90d8fece7cbafc1c2a66d1f",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "balanced-rock-gain",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "multiplicative-gain",
+      "query": "balanced-rock-gain.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        800,
+        600
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "310caa6ecad26bb6a84e9d8c3d7b017fefb1bf80581f9af37b7c30905cca58e6",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "balanced-rock-gradient",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "photo",
+      "variant": "gradient",
+      "query": "balanced-rock-gradient.png",
+      "reference": "balanced-rock-ref.png",
+      "query_size": [
+        800,
+        600
+      ],
+      "reference_size": [
+        800,
+        600
+      ],
+      "query_sha256": "5c155d8962cde939db951bcf607b1e2da86b503f3e07efe98adf72ef6b52774c",
+      "reference_sha256": "b06d3bbd6008c7b03c50cafc499686aa4c59bdc4326c5d43a74d1be0f5af93f3",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "denali-full",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "full",
+      "query": "denali-full.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "5f01b8bde013821a67b8baed445b68d47af08df6622a70755fdf19657ecb8d7a",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "denali-rotation",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "rotate",
+      "query": "denali-rotation.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        496,
+        331
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "b48faecc1cc69117d4a34fde270792bab218bee3a1b83b4b69d1a4d31537b71c",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1.0797899017924304,
+          -0.2098898949141993,
+          247.38383196721637
+        ],
+        [
+          0.2098898949141993,
+          1.0797899017924304,
+          110.05691721298467
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "denali-jpeg",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "resampled-jpeg",
+      "query": "denali-jpeg.jpg",
+      "reference": "denali-ref.png",
+      "query_size": [
+        496,
+        331
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "2852d424b11d0cda7f5a230b5b97ed0943baae56573f34cb7b4d22982d59235d",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          124.02000000000001
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "denali-unchanged",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "unchanged",
+      "query": "denali-unchanged.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "denali-jpeg-control",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "jpeg-resampling",
+      "query": "denali-jpeg-control.jpg",
+      "reference": "denali-ref.png",
+      "query_size": [
+        496,
+        331
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "1168e8f7598739bafa772c3554d4c258d28c67745792cebe1eaf26391ffd5d2e",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          124.02000000000001
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "denali-local-object",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "local-object",
+      "query": "denali-local-object.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "43a6142cc7b4f64947b4db9a9a941b72371ab693f3f21ffc1fa4b0f77ec7a46f",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "denali-half-tint",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "half-tint",
+      "query": "denali-half-tint.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "38e56dcc0e191a4b163a45b06392f2f7186e7d83386d6feaad2b9c2869efa61d",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "denali-stripe-untouched",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "92%-tinted",
+      "query": "denali-stripe-untouched.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "b921688b0959a746b66ba09563298a55ef025f3f4c72cca7fab9da9d322f9d23",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "denali-gain",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "multiplicative-gain",
+      "query": "denali-gain.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "5ff6a9ac60905856073fb186e02e4ef888cfce24d98d91e2288f3177b07c8d54",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "denali-gradient",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "gradient",
+      "query": "denali-gradient.png",
+      "reference": "denali-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "28dd816721d43c1c5ea1d9df49f267bad8d0d1ff09b161207f048418b75b3b22",
+      "reference_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "mammoth-cave-full",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "full",
+      "query": "mammoth-cave-full.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "1be6d6073a3800a7438dbd2b80e74f1ff324c85a3ff5bd08bf1e0b0a90fce409",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "mammoth-cave-rotation",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "rotate",
+      "query": "mammoth-cave-rotation.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        496,
+        372
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "d45037c03dc73734188de3dac66895d0cc9b40bd7f28c8e6ace918c9ba4d07cb",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1.0718070712637588,
+          0.24744615977825152,
+          168.82648722335404
+        ],
+        [
+          -0.24744615977825152,
+          1.0718070712637588,
+          244.92271282568998
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "mammoth-cave-jpeg",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "resampled-jpeg",
+      "query": "mammoth-cave-jpeg.jpg",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        496,
+        372
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "27158ff3bac318c2a66e21196bb6b6d0a93358a9ed7c3ab7776c8ca2eebc26f7",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          139.49499999999998
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "mammoth-cave-unchanged",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "unchanged",
+      "query": "mammoth-cave-unchanged.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "mammoth-cave-jpeg-control",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "jpeg-resampling",
+      "query": "mammoth-cave-jpeg-control.jpg",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        496,
+        372
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "a8206c10546e57348788a4161ee77dcd95e250ea125ef226cd52782202dc6163",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          139.49499999999998
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "mammoth-cave-local-object",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "local-object",
+      "query": "mammoth-cave-local-object.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "843a84a4621a1b9fd22664043d83bb956d5aa77799a66d472d8d7fc3b2c1b7ab",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "mammoth-cave-half-tint",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "half-tint",
+      "query": "mammoth-cave-half-tint.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "c86a0b261d9eb8fb79a19e674bead1514cde4855e742cdf042e0a7482f709df6",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "mammoth-cave-stripe-untouched",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "92%-tinted",
+      "query": "mammoth-cave-stripe-untouched.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "319e58f2357c61df95b79ef7b015e2eb1557f0a65e31132dc61146398fad7c4f",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "mammoth-cave-gain",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "multiplicative-gain",
+      "query": "mammoth-cave-gain.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "063748671c8fe2f84caa452b976c52ca4c0f0bc85f659d08f3c1c9512dac0c43",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "mammoth-cave-gradient",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "gradient",
+      "query": "mammoth-cave-gradient.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        750
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "e14e2efab58a84c85a64bdc42bdddb8b78644b36604fe6c86864eb336977c303",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "badlands-full",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "full",
+      "query": "badlands-full.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        699,
+        393
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "1b68fd1f07694d22e28cc29a1db18d4b6ac62e491e7735555788c83d70b987be",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "badlands-rotation",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "rotate",
+      "query": "badlands-rotation.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        347,
+        195
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "d9c2fd51a04b08f8e988d22d009b5890887bcaac95fd620c8c81e7ddd8cf87e5",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1.0797899017924304,
+          -0.2098898949141993,
+          169.07566679658686
+        ],
+        [
+          0.2098898949141993,
+          1.0797899017924304,
+          59.379427705977776
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "badlands-jpeg",
+      "kind": "positive",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "resampled-jpeg",
+      "query": "badlands-jpeg.jpg",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        347,
+        195
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "e7a2aeeba13ece2a2e8bfdda35befcf6d14bb2d3fe86c74c5c2a3733705f5e54",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          108.88999999999999
+        ],
+        [
+          0.0,
+          1.31,
+          73.36
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "badlands-unchanged",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "unchanged",
+      "query": "badlands-unchanged.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        699,
+        393
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "badlands-jpeg-control",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "jpeg-resampling",
+      "query": "badlands-jpeg-control.jpg",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        347,
+        195
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "385bbc01e6219a1f2e149c733e897f09bf76d25abca534b9bfa25b8d54930884",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          108.88999999999999
+        ],
+        [
+          0.0,
+          1.31,
+          73.36
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "badlands-local-object",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "local-object",
+      "query": "badlands-local-object.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        699,
+        393
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "8f34c7ca6213ee70e733b4720df65efc2635248b8815f0f2e06e2517f6b15f41",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "badlands-half-tint",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "half-tint",
+      "query": "badlands-half-tint.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        699,
+        393
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "c3d317394080487c65a29ec64b207f3f7ae58b261942c3e685f658afbcdb6139",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "badlands-stripe-untouched",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "92%-tinted",
+      "query": "badlands-stripe-untouched.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        699,
+        393
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "b04c8cda87e0ffa66e226f2b8f31c7863cbbadfb48c105ea35cba9d2e2691765",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "badlands-gain",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "multiplicative-gain",
+      "query": "badlands-gain.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        699,
+        393
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "b87a7293a188a5916c2c4665eedc2c751fe3a590ade9f190dffe4bfb3dc7907f",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "badlands-gradient",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "photo",
+      "variant": "gradient",
+      "query": "badlands-gradient.png",
+      "reference": "badlands-ref.png",
+      "query_size": [
+        699,
+        393
+      ],
+      "reference_size": [
+        699,
+        393
+      ],
+      "query_sha256": "4c79cc3e1c9137c9fdd155b2098213c08c119bbb232603c049c36f6b4b4bdd73",
+      "reference_sha256": "5099e1970da44250bb47659b6e9ff26e53166190ab90f22d365a2b3c26a58a4e",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "blue-clouds-full",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "full",
+      "query": "blue-clouds-full.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "cf838214e1fb21406d29243b52af187c6709b51c7a431f089c5a087e2ac42084",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "blue-clouds-rotation",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "rotate",
+      "query": "blue-clouds-rotation.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "8f3a36cc584f19d19b9a50df0ebe44a6d1e8fe75a5420219d12ad0129f590232",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1.0718070712637588,
+          0.24744615977825152,
+          180.33273365304274
+        ],
+        [
+          -0.24744615977825152,
+          1.0718070712637588,
+          199.39174163945478
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "blue-clouds-jpeg",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "resampled-jpeg",
+      "query": "blue-clouds-jpeg.jpg",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "38e07a1cda4441020309e680041ed7ecbedf0a2a98b20c502cb09c1385a900fa",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          105.03999999999999
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "blue-clouds-unchanged",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "unchanged",
+      "query": "blue-clouds-unchanged.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "blue-clouds-jpeg-control",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "jpeg-resampling",
+      "query": "blue-clouds-jpeg-control.jpg",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "e9342b2dcb86b640cbda32244f858fb0fc381785600477e1fed7ff3eba3afc44",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          105.03999999999999
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "blue-clouds-local-object",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "local-object",
+      "query": "blue-clouds-local-object.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "accd7a4fa15b44dffe409f54f4509f6afd4184231ffd4a95055189e3670ac9cb",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "blue-clouds-half-tint",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "half-tint",
+      "query": "blue-clouds-half-tint.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "3b76bd298fbccc85fbfcc0e72f5702e5fbfa7c8c04c7c51430b5291f322a769c",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "blue-clouds-stripe-untouched",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "92%-tinted",
+      "query": "blue-clouds-stripe-untouched.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "da19684bc08b44612b738b1ecb883253aeb5dab9c2e3d862d86b22e25f6c84de",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "blue-clouds-gain",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "multiplicative-gain",
+      "query": "blue-clouds-gain.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "02873fac27a80460c986242381580a9e43e19879963a673b756c413a135449ef",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "blue-clouds-gradient",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "gradient",
+      "query": "blue-clouds-gradient.png",
+      "reference": "blue-clouds-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "4472ee53c4a18a4a33d430105c76ca6b1df1ec7eccaea331c2e4fcfcadfbd4bb",
+      "reference_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "hurricane-season-full",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "full",
+      "query": "hurricane-season-full.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "633de5808aa66b21570f2d7c8b1353244de5cb4e5b172a0a80482ed6e6f6c717",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "hurricane-season-rotation",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "rotate",
+      "query": "hurricane-season-rotation.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "c7fe5f64c7da96a9c98a6adf2ac44e358a3cc2bd00fdfd9f7d365a19e3d41e18",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1.0797899017924304,
+          -0.2098898949141993,
+          241.92669469944718
+        ],
+        [
+          0.2098898949141993,
+          1.0797899017924304,
+          85.09145465958784
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "hurricane-season-jpeg",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "resampled-jpeg",
+      "query": "hurricane-season-jpeg.jpg",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "c060cf000a05fec9367b1ba46ca104c235fe1d391d3c6d32674bb2e4a20a7753",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          105.03999999999999
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "hurricane-season-unchanged",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "unchanged",
+      "query": "hurricane-season-unchanged.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "hurricane-season-jpeg-control",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "jpeg-resampling",
+      "query": "hurricane-season-jpeg-control.jpg",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "74102f462eb700e46e6d71d7b4d1bafa6e19092fa008b5c89cc8315758b5b94b",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          105.03999999999999
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "hurricane-season-local-object",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "local-object",
+      "query": "hurricane-season-local-object.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "ee6a4981d7a8b9824452041006b2800dea7bae59d4007aff132b47a45328e836",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "hurricane-season-half-tint",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "half-tint",
+      "query": "hurricane-season-half-tint.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "96f5dff302ad0b1fc9014a982721a05cb738c87e84b0b7cab3c3cd456b45f707",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "hurricane-season-stripe-untouched",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "92%-tinted",
+      "query": "hurricane-season-stripe-untouched.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "f3bcb0d863625ca21bdc3aec52286c49e6bb010b5be7deb712d7b3c319dc9734",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "hurricane-season-gain",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "multiplicative-gain",
+      "query": "hurricane-season-gain.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "88de0e5d04a8cc4af5bd6f3e7340de099fa041c894a69a2b47eca56f95c76192",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "hurricane-season-gradient",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "gradient",
+      "query": "hurricane-season-gradient.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "6e3d218cf4cbf05fdd13b1ce83f8f075e292cfab55f5e76b350b3d52cb8c2075",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "night-lights-full",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "full",
+      "query": "night-lights-full.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "5948da2ea31b5732fe0c10c221f909f0d4bb1e88e084205fef696d13192cbf7a",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": [
+        9,
+        -7,
+        5
+      ]
+    },
+    {
+      "id": "night-lights-rotation",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "rotate",
+      "query": "night-lights-rotation.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "15be7f65d82d82d4f307b6d5300ca42fe70ffd1f9d4fcda7d7f278770a974ba7",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1.0718070712637588,
+          0.24744615977825152,
+          180.33273365304274
+        ],
+        [
+          -0.24744615977825152,
+          1.0718070712637588,
+          199.39174163945478
+        ]
+      ],
+      "delta": [
+        -6,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "night-lights-jpeg",
+      "kind": "positive",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "resampled-jpeg",
+      "query": "night-lights-jpeg.jpg",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "f07fbf64c2e85311ee6f91b098349a999a9a02bb648018cf3d96ed0dfa6e518b",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          105.03999999999999
+        ]
+      ],
+      "delta": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "night-lights-unchanged",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "unchanged",
+      "query": "night-lights-unchanged.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "night-lights-jpeg-control",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "jpeg-resampling",
+      "query": "night-lights-jpeg-control.jpg",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        496,
+        279
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "ead01e8edf87e040407f0f657415516cb4f2bfb23bd11e61108196edb2fdce0d",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1.31,
+          -0.0,
+          155.77499999999998
+        ],
+        [
+          0.0,
+          1.31,
+          105.03999999999999
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "night-lights-local-object",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "local-object",
+      "query": "night-lights-local-object.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "b9ee76687e675b5b76314c156fc37d893c3a722a099a656ff3cb9f3c062822da",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "night-lights-half-tint",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "half-tint",
+      "query": "night-lights-half-tint.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "3ff8c8a724c565bf38c571faa0a899316e463e1ef08cb5c5b3b055d8b5a15f59",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "night-lights-stripe-untouched",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "92%-tinted",
+      "query": "night-lights-stripe-untouched.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "27fc4a830db2cd217d7dc33c8862875dbc147d1f0dda6a7870709befafa3f29f",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "night-lights-gain",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "multiplicative-gain",
+      "query": "night-lights-gain.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "aaa6c4b3e4d223f001141a4c6eea720145149a55eef7b8a9853a1151b1c06e4b",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "night-lights-gradient",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "visualization",
+      "variant": "gradient",
+      "query": "night-lights-gradient.png",
+      "reference": "night-lights-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "880e0bb8cc334b6995671e4c898778cf6f5717ca850b034dab94ebaf7f1f0e2a",
+      "reference_sha256": "31047e0f712eb63e208e351696b6f845dc5284c0509e1aa31e79b03e94725a11",
+      "truth": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "delta": null
+    },
+    {
+      "id": "usgs-different",
+      "kind": "negative",
+      "family": "USGS",
+      "source_kind": "genuine-different-source",
+      "variant": "unrelated",
+      "query": "usgs-different.png",
+      "reference": "grand-bay-ref.png",
+      "query_size": [
+        733,
+        488
+      ],
+      "reference_size": [
+        1000,
+        667
+      ],
+      "query_sha256": "e51a0907789a4a6f0950cbea157e86300eb65f03c485baf4d6563b612b9e6c65",
+      "reference_sha256": "235ca41688e4069931aaa62884564432cdaa32e994053bd3cee4e54615778002",
+      "truth": null,
+      "delta": null
+    },
+    {
+      "id": "nps-different",
+      "kind": "negative",
+      "family": "NPS",
+      "source_kind": "genuine-different-source",
+      "variant": "unrelated",
+      "query": "nps-different.png",
+      "reference": "mammoth-cave-ref.png",
+      "query_size": [
+        1000,
+        667
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "query_sha256": "692576ae3582edbc40bae9d114d3ae70e4eef8daa717fef88bb0851672e4bc92",
+      "reference_sha256": "e4bd7473cec45d470f61ccf4c5631aae6c0d62d6c82a17c5bdb94460cd8c4f8a",
+      "truth": null,
+      "delta": null
+    },
+    {
+      "id": "nasa-different",
+      "kind": "negative",
+      "family": "NASA",
+      "source_kind": "genuine-different-source",
+      "variant": "unrelated",
+      "query": "nasa-different.png",
+      "reference": "hurricane-season-ref.png",
+      "query_size": [
+        1000,
+        563
+      ],
+      "reference_size": [
+        1000,
+        563
+      ],
+      "query_sha256": "68ada12729c6edd99b71a20dbabbc8b8a91a444f4bab5f338eef126bcac0fa71",
+      "reference_sha256": "7f1f4f622b317517b1ebf56f2ef704e47589cdeb49d4c7cbf71f40fd6dd97a3d",
+      "truth": null,
+      "delta": null
+    },
+    {
+      "id": "florida-temporal",
+      "kind": "challenge",
+      "family": "NASA",
+      "source_kind": "separate-source-observations",
+      "variant": "temporal",
+      "query": "florida-temporal.png",
+      "reference": "florida-aug-ref.png",
+      "query_size": [
+        1000,
+        281
+      ],
+      "reference_size": [
+        1000,
+        281
+      ],
+      "query_sha256": "17c11129e596427a72b3481f44bd9ad4a099267190a174470ba7ff9161a991c0",
+      "reference_sha256": "f110d562b3089aebe28937d88d0b9483f5d961e6f3ac4f16d27854cf1280b400",
+      "truth": null,
+      "delta": null
+    },
+    {
+      "id": "duplicate",
+      "kind": "negative",
+      "family": "controlled",
+      "source_kind": "synthetic",
+      "variant": "duplicate",
+      "query": "duplicate.png",
+      "reference": "duplicates-ref.png",
+      "query_size": [
+        240,
+        180
+      ],
+      "reference_size": [
+        640,
+        480
+      ],
+      "query_sha256": "789093323faafebea588ebd26c1ed7eaaa4aa1381973ca6918f511b61da68bc9",
+      "reference_sha256": "c339611dc310dec95d6a303f264c61e86779918a44b2f0d53963156a4585fa48",
+      "truth": null,
+      "delta": null
+    },
+    {
+      "id": "flat",
+      "kind": "negative",
+      "family": "controlled",
+      "source_kind": "synthetic",
+      "variant": "flat",
+      "query": "flat.png",
+      "reference": "flat-ref.png",
+      "query_size": [
+        240,
+        180
+      ],
+      "reference_size": [
+        240,
+        180
+      ],
+      "query_sha256": "b03b73bc8fe9ffe69f042b20269b0aeb7df8ccdd79142d8a43bbfa89c6132e4e",
+      "reference_sha256": "4e9be611418b7d1e8a403e7666e63e7ef17590d38fe4737c988a94ebae38be77",
+      "truth": null,
+      "delta": null
+    }
+  ],
+  "versions": {
+    "Pillow": "13.0.0",
+    "opencv": "4.14.0",
+    "numpy": "2.5.5"
+  }
+}
