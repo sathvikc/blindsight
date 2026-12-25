@@ -1,0 +1,74 @@
+browser 156.0.8078.4
+go desktop {
+  title: 'Effective Go - The Go Programming Language',
+  scrollHeight: 46541,
+  viewport: [ 1024, 720 ],
+  dpr: 1,
+  bodyLength: 99944
+} 18 2
+go mobile {
+  title: 'Effective Go - The Go Programming Language',
+  scrollHeight: 70996,
+  viewport: [ 390, 720 ],
+  dpr: 1,
+  bodyLength: 99867
+} 19 2
+postgres desktop {
+  title: 'PostgreSQL: Documentation: 18: 7.2. Table Expressions',
+  scrollHeight: 18855,
+  viewport: [ 1024, 720 ],
+  dpr: 1,
+  bodyLength: 33782
+} 9 0
+postgres mobile {
+  title: 'PostgreSQL: Documentation: 18: 7.2. Table Expressions',
+  scrollHeight: 25615,
+  viewport: [ 390, 720 ],
+  dpr: 1,
+  bodyLength: 33699
+} 9 0
+kubernetes desktop {
+  title: 'Deployments | Kubernetes',
+  scrollHeight: 42444,
+  viewport: [ 1024, 720 ],
+  dpr: 1,
+  bodyLength: 61373
+} 7 1
+kubernetes mobile {
+  title: 'Deployments | Kubernetes',
+  scrollHeight: 54706,
+  viewport: [ 390, 720 ],
+  dpr: 1,
+  bodyLength: 61290
+} 7 1
+apache desktop {
+  title: 'mod_rewrite - Apache HTTP Server Version 2.4',
+  scrollHeight: 22133,
+  viewport: [ 1024, 720 ],
+  dpr: 1,
+  bodyLength: 43480
+} 9 0
+apache mobile {
+  title: 'mod_rewrite - Apache HTTP Server Version 2.4',
+  scrollHeight: 31755,
+  viewport: [ 390, 720 ],
+  dpr: 1,
+  bodyLength: 43190
+} 9 0
+sphinx desktop {
+  title: 'reStructuredText Primer — Sphinx documentation',
+  scrollHeight: 11624,
+  viewport: [ 1024, 720 ],
+  dpr: 1,
+  bodyLength: 19671
+} 6 0
+sphinx mobile {
+  title: 'reStructuredText Primer — Sphinx documentation',
+  scrollHeight: 16179,
+  viewport: [ 390, 720 ],
+  dpr: 1,
+  bodyLength: 18780
+} 6 0
+no source github
+no source github
+captures 55
