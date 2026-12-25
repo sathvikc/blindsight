@@ -1,0 +1,1795 @@
+{
+  "cases": [
+    {
+      "id": "cdc545-f1",
+      "family": "cdc",
+      "kind": "real_positive",
+      "file": "cdc545-f1.png",
+      "sha256": "9220bff7b6ee6cad2a5c090c84d94da6316b2303d8734b1e12c3091d2b4eebfd",
+      "size": [
+        960,
+        665
+      ],
+      "axis": "y",
+      "plot": [
+        80,
+        89,
+        936,
+        563
+      ],
+      "ticks": [
+        [
+          562,
+          0
+        ],
+        [
+          359.5,
+          15
+        ],
+        [
+          89.5,
+          35
+        ]
+      ],
+      "slots": [
+        {
+          "center": 190,
+          "value": 31.7,
+          "label": "Any allergic condition"
+        },
+        {
+          "center": 402,
+          "value": 25.2,
+          "label": "Seasonal allergy"
+        },
+        {
+          "center": 615,
+          "value": 7.7,
+          "label": "Eczema"
+        },
+        {
+          "center": 827,
+          "value": 6.7,
+          "label": "Food allergy"
+        }
+      ],
+      "source": "https://www.cdc.gov/nchs/products/databriefs/db545.htm table Figure 1"
+    },
+    {
+      "id": "cdc545-f2",
+      "family": "cdc",
+      "kind": "real_positive",
+      "file": "cdc545-f2.png",
+      "sha256": "56d1951e5a186e0664779fb9956f0ce4b80063958072c24c9938a07b8082b5ce",
+      "size": [
+        960,
+        665
+      ],
+      "axis": "x",
+      "plot": [
+        186,
+        83,
+        929,
+        466
+      ],
+      "ticks": [
+        [
+          186.5,
+          0
+        ],
+        [
+          504.5,
+          15
+        ],
+        [
+          928,
+          35
+        ]
+      ],
+      "slots": [
+        {
+          "center": 113,
+          "value": 20.7,
+          "label": "Men"
+        },
+        {
+          "center": 138,
+          "value": 29.5,
+          "label": "Women"
+        },
+        {
+          "center": 181,
+          "value": 24.3,
+          "label": "18\u201344"
+        },
+        {
+          "center": 206,
+          "value": 27.7,
+          "label": "45\u201364"
+        },
+        {
+          "center": 230,
+          "value": 25.5,
+          "label": "65\u201374"
+        },
+        {
+          "center": 255,
+          "value": 21.7,
+          "label": "75+"
+        },
+        {
+          "center": 298,
+          "value": 17.2,
+          "label": "Asian non-Hispanic"
+        },
+        {
+          "center": 321,
+          "value": 24.4,
+          "label": "Black non-Hispanic"
+        },
+        {
+          "center": 343,
+          "value": 28.5,
+          "label": "White non-Hispanic"
+        },
+        {
+          "center": 367,
+          "value": 16.5,
+          "label": "Hispanic"
+        },
+        {
+          "center": 410,
+          "value": 24.8,
+          "label": "Metropolitan"
+        },
+        {
+          "center": 433,
+          "value": 28.1,
+          "label": "Nonmetropolitan"
+        }
+      ],
+      "source": "https://www.cdc.gov/nchs/products/databriefs/db545.htm table Figure 2"
+    },
+    {
+      "id": "cdc555-f1",
+      "family": "cdc",
+      "kind": "real_positive",
+      "file": "cdc555-f1.png",
+      "sha256": "107cf05f09e89c69fb3afd476421f9e8f0805b7029396bed2daca25066a956d2",
+      "size": [
+        1950,
+        1350
+      ],
+      "axis": "x",
+      "plot": [
+        381,
+        170,
+        1884,
+        816
+      ],
+      "ticks": [
+        [
+          381.5,
+          0
+        ],
+        [
+          1132.5,
+          30
+        ],
+        [
+          1883.5,
+          60
+        ]
+      ],
+      "slots": [
+        {
+          "center": 219,
+          "value": 47.2,
+          "label": "Total"
+        },
+        {
+          "center": 311,
+          "value": 52.3,
+          "label": "Men"
+        },
+        {
+          "center": 357,
+          "value": 42.4,
+          "label": "Women"
+        },
+        {
+          "center": 424,
+          "value": 54,
+          "label": "18\u201334"
+        },
+        {
+          "center": 470,
+          "value": 49.8,
+          "label": "35\u201349"
+        },
+        {
+          "center": 516,
+          "value": 44.6,
+          "label": "50\u201364"
+        },
+        {
+          "center": 562,
+          "value": 38.4,
+          "label": "65+"
+        },
+        {
+          "center": 629,
+          "value": 49.2,
+          "label": "White non-Hispanic"
+        },
+        {
+          "center": 675,
+          "value": 47.9,
+          "label": "Asian non-Hispanic"
+        },
+        {
+          "center": 722,
+          "value": 43.8,
+          "label": "Hispanic"
+        },
+        {
+          "center": 768,
+          "value": 41.4,
+          "label": "Black non-Hispanic"
+        }
+      ],
+      "source": "https://www.cdc.gov/nchs/products/databriefs/db555.htm table Figure 1"
+    },
+    {
+      "id": "statcan-f2",
+      "family": "statcan",
+      "kind": "real_positive",
+      "file": "statcan-f2.png",
+      "sha256": "e3dcfa9fc00ff157623ca981ae834f3e8d8eb6c9e497de0caecca6a0a2e9895f",
+      "size": [
+        643,
+        605
+      ],
+      "axis": "x",
+      "plot": [
+        163,
+        99,
+        620,
+        474
+      ],
+      "ticks": [
+        [
+          163.5,
+          -400
+        ],
+        [
+          254.5,
+          0
+        ],
+        [
+          619.5,
+          1600
+        ]
+      ],
+      "slots": [
+        {
+          "center": 113,
+          "value": 109,
+          "label": "NL primary"
+        },
+        {
+          "center": 123,
+          "value": -1,
+          "label": "NL other"
+        },
+        {
+          "center": 150,
+          "value": 465,
+          "label": "PEI primary"
+        },
+        {
+          "center": 161,
+          "value": 8,
+          "label": "PEI other"
+        },
+        {
+          "center": 188,
+          "value": 272,
+          "label": "NS primary"
+        },
+        {
+          "center": 198,
+          "value": -13,
+          "label": "NS other"
+        },
+        {
+          "center": 225,
+          "value": -179,
+          "label": "NB primary"
+        },
+        {
+          "center": 236,
+          "value": -16,
+          "label": "NB other"
+        },
+        {
+          "center": 262,
+          "value": 1095,
+          "label": "QC primary"
+        },
+        {
+          "center": 273,
+          "value": -1,
+          "label": "QC other"
+        },
+        {
+          "center": 300,
+          "value": -138,
+          "label": "ON primary"
+        },
+        {
+          "center": 310,
+          "value": -13,
+          "label": "ON other"
+        },
+        {
+          "center": 337,
+          "value": 1096,
+          "label": "MB primary"
+        },
+        {
+          "center": 348,
+          "value": 41,
+          "label": "MB other"
+        },
+        {
+          "center": 375,
+          "value": 1126,
+          "label": "SK primary"
+        },
+        {
+          "center": 385,
+          "value": 74,
+          "label": "SK other"
+        },
+        {
+          "center": 412,
+          "value": 1291,
+          "label": "AB primary"
+        },
+        {
+          "center": 422,
+          "value": 32,
+          "label": "AB other"
+        },
+        {
+          "center": 449,
+          "value": 1351,
+          "label": "BC primary"
+        },
+        {
+          "center": 460,
+          "value": 18,
+          "label": "BC other"
+        }
+      ],
+      "source": "https://www150.statcan.gc.ca/n1/pub/89-652-x/89-652-x2015008-eng.htm data table Chart 2"
+    },
+    {
+      "id": "statcan-f3",
+      "family": "statcan",
+      "kind": "real_positive",
+      "file": "statcan-f3.png",
+      "sha256": "bc31bd7898bf6da0d9456ec32273f1a72555787f17dd083d7624eca34545c479",
+      "size": [
+        644,
+        492
+      ],
+      "axis": "y",
+      "plot": [
+        30,
+        109,
+        628,
+        372
+      ],
+      "ticks": [
+        [
+          371.5,
+          0
+        ],
+        [
+          240.5,
+          20
+        ],
+        [
+          109.5,
+          40
+        ]
+      ],
+      "slots": [
+        {
+          "center": 73,
+          "value": 4,
+          "label": "quintile 1 not weekly"
+        },
+        {
+          "center": 107,
+          "value": 17,
+          "label": "quintile 1 weekly"
+        },
+        {
+          "center": 192,
+          "value": 2,
+          "label": "quintile 2 not weekly"
+        },
+        {
+          "center": 227,
+          "value": 32,
+          "label": "quintile 2 weekly"
+        },
+        {
+          "center": 312,
+          "value": 5,
+          "label": "quintile 3 not weekly"
+        },
+        {
+          "center": 347,
+          "value": 33,
+          "label": "quintile 3 weekly"
+        },
+        {
+          "center": 431,
+          "value": 6,
+          "label": "quintile 4 not weekly"
+        },
+        {
+          "center": 466,
+          "value": 37,
+          "label": "quintile 4 weekly"
+        },
+        {
+          "center": 551,
+          "value": 10,
+          "label": "quintile 5 not weekly"
+        },
+        {
+          "center": 586,
+          "value": 35,
+          "label": "quintile 5 weekly"
+        }
+      ],
+      "source": "https://www150.statcan.gc.ca/n1/pub/89-652-x/89-652-x2015008-eng.htm data table Chart 3"
+    },
+    {
+      "id": "ons-f11",
+      "family": "ons",
+      "kind": "real_positive",
+      "file": "ons-f11.png",
+      "sha256": "07c9c86150beef41d6e804b04c583489d8fdf6661b4aac29973d7aec89d6d914",
+      "size": [
+        700,
+        549
+      ],
+      "axis": "y",
+      "plot": [
+        57,
+        149,
+        665,
+        353
+      ],
+      "ticks": [
+        [
+          352.5,
+          0
+        ],
+        [
+          285.5,
+          20000
+        ],
+        [
+          149.5,
+          60000
+        ]
+      ],
+      "slots": [
+        {
+          "center": 86,
+          "value": 21000,
+          "label": "Indian work"
+        },
+        {
+          "center": 119,
+          "value": 51000,
+          "label": "Indian study"
+        },
+        {
+          "center": 151,
+          "value": 3000,
+          "label": "Indian other"
+        },
+        {
+          "center": 208,
+          "value": 3000,
+          "label": "Chinese work"
+        },
+        {
+          "center": 240,
+          "value": 42000,
+          "label": "Chinese study"
+        },
+        {
+          "center": 272,
+          "value": 1000,
+          "label": "Chinese other"
+        },
+        {
+          "center": 329,
+          "value": 0,
+          "label": "Ukrainian work"
+        },
+        {
+          "center": 361,
+          "value": 0,
+          "label": "Ukrainian study"
+        },
+        {
+          "center": 394,
+          "value": 18000,
+          "label": "Ukrainian other"
+        },
+        {
+          "center": 450,
+          "value": 3000,
+          "label": "Pakistani work"
+        },
+        {
+          "center": 482,
+          "value": 9000,
+          "label": "Pakistani study"
+        },
+        {
+          "center": 514,
+          "value": 7000,
+          "label": "Pakistani other"
+        },
+        {
+          "center": 572,
+          "value": 4000,
+          "label": "Nigerian work"
+        },
+        {
+          "center": 604,
+          "value": 13000,
+          "label": "Nigerian study"
+        },
+        {
+          "center": 637,
+          "value": 2000,
+          "label": "Nigerian other"
+        }
+      ],
+      "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingdecember2025 Figure 11 downloadable CSV"
+    },
+    {
+      "id": "eia-page24",
+      "family": "eia",
+      "kind": "real_positive",
+      "file": "eia-page24.png",
+      "sha256": "9158f722aacd0f39ad8733f307f9a28bfa85ee23e7ac247d1fb374371d2236f7",
+      "size": [
+        1584,
+        1224
+      ],
+      "axis": "y",
+      "plot": [
+        149,
+        643,
+        684,
+        986
+      ],
+      "ticks": [
+        [
+          985,
+          0
+        ],
+        [
+          813.5,
+          60
+        ],
+        [
+          643,
+          120
+        ]
+      ],
+      "slots": [
+        {
+          "center": 216,
+          "value": 78.096,
+          "label": "Production"
+        },
+        {
+          "center": 349,
+          "value": 28.587,
+          "label": "Imports"
+        },
+        {
+          "center": 483,
+          "value": 10.356,
+          "label": "Exports"
+        },
+        {
+          "center": 617,
+          "value": 97.301,
+          "label": "Consumption"
+        }
+      ],
+      "source": "https://www.eia.gov/totalenergy/data/annual/pdf/aer.pdf page 24 lower-left, page 25 Table 1.1 2011P"
+    },
+    {
+      "id": "justice-page19",
+      "family": "justice",
+      "kind": "real_positive",
+      "file": "justice-page19.png",
+      "sha256": "965eea97c071fc9d94321ec8c791c56f28691a6abe90d3d588900920b247c9b7",
+      "size": [
+        842,
+        1191
+      ],
+      "axis": "y",
+      "plot": [
+        474,
+        345,
+        709,
+        581
+      ],
+      "ticks": [
+        [
+          580,
+          0
+        ],
+        [
+          496.5,
+          500000
+        ],
+        [
+          412.5,
+          1000000
+        ]
+      ],
+      "slots": [
+        {
+          "center": 486,
+          "value": 1291142,
+          "label": "2018"
+        },
+        {
+          "center": 513,
+          "value": 1323750,
+          "label": "2019"
+        },
+        {
+          "center": 540,
+          "value": 727438,
+          "label": "2020"
+        },
+        {
+          "center": 566,
+          "value": 980474,
+          "label": "2021"
+        },
+        {
+          "center": 593,
+          "value": 901278,
+          "label": "2022"
+        },
+        {
+          "center": 620,
+          "value": 1058964,
+          "label": "2023"
+        },
+        {
+          "center": 647,
+          "value": 1091032,
+          "label": "2024"
+        },
+        {
+          "center": 674,
+          "value": 1202109,
+          "label": "2025"
+        }
+      ],
+      "source": "https://assets.publishing.service.gov.uk/media/6b255c21e5a4867a05ed29b5/JiN_Pocketbook_2026-12-18.pdf PDF page 19, 2018\u20132025 table only"
+    },
+    {
+      "id": "justice-page20",
+      "family": "justice",
+      "kind": "real_positive",
+      "file": "justice-page20.png",
+      "sha256": "784b9856ce252d1c6d7824d6030b7bbbbcb0eb0d0c7e7ba1175eea95974cf242",
+      "size": [
+        842,
+        1191
+      ],
+      "axis": "y",
+      "plot": [
+        436,
+        316,
+        709,
+        540
+      ],
+      "ticks": [
+        [
+          539,
+          0
+        ],
+        [
+          449.5,
+          100000
+        ],
+        [
+          316.5,
+          250000
+        ]
+      ],
+      "slots": [
+        {
+          "center": 451,
+          "value": 213119,
+          "label": "2018"
+        },
+        {
+          "center": 483,
+          "value": 233112,
+          "label": "2019"
+        },
+        {
+          "center": 514,
+          "value": 225102,
+          "label": "2020"
+        },
+        {
+          "center": 545,
+          "value": 249045,
+          "label": "2021"
+        },
+        {
+          "center": 576,
+          "value": 203931,
+          "label": "2022"
+        },
+        {
+          "center": 607,
+          "value": 235386,
+          "label": "2023"
+        },
+        {
+          "center": 639,
+          "value": 246419,
+          "label": "2024"
+        },
+        {
+          "center": 671,
+          "value": 242976,
+          "label": "2025"
+        }
+      ],
+      "source": "https://assets.publishing.service.gov.uk/media/6b255c21e5a4867a05ed29b5/JiN_Pocketbook_2026-12-18.pdf PDF page 20, 2018\u20132025 table only"
+    },
+    {
+      "id": "statcan-f4",
+      "family": "statcan",
+      "kind": "real_negative",
+      "file": "statcan-f4.png",
+      "sha256": "14eb37f6081c42215c250a8d62539514c46ce81d6458edd8c4eb79ff58700f0b",
+      "size": [
+        643,
+        643
+      ],
+      "axis": "x",
+      "plot": [
+        225,
+        98,
+        622,
+        527
+      ],
+      "ticks": [
+        [
+          225.5,
+          0
+        ],
+        [
+          423.5,
+          50
+        ],
+        [
+          621.5,
+          100
+        ]
+      ],
+      "slots": [],
+      "source": "https://www150.statcan.gc.ca/n1/pub/89-652-x/89-652-x2015008-eng.htm stacked Chart 4"
+    },
+    {
+      "id": "eia-stacked",
+      "family": "eia",
+      "kind": "real_negative",
+      "file": "eia-page24.png",
+      "sha256": "9158f722aacd0f39ad8733f307f9a28bfa85ee23e7ac247d1fb374371d2236f7",
+      "size": [
+        1584,
+        1224
+      ],
+      "axis": "y",
+      "plot": [
+        894,
+        203,
+        1439,
+        554
+      ],
+      "ticks": [
+        [
+          553,
+          0
+        ],
+        [
+          378.5,
+          60
+        ],
+        [
+          204,
+          120
+        ]
+      ],
+      "slots": [],
+      "source": "https://www.eia.gov/totalenergy/data/annual/pdf/aer.pdf upper-right stacked plot"
+    },
+    {
+      "id": "eia-line",
+      "family": "eia",
+      "kind": "real_negative",
+      "file": "eia-page24.png",
+      "sha256": "9158f722aacd0f39ad8733f307f9a28bfa85ee23e7ac247d1fb374371d2236f7",
+      "size": [
+        1584,
+        1224
+      ],
+      "axis": "y",
+      "plot": [
+        149,
+        203,
+        775,
+        547
+      ],
+      "ticks": [
+        [
+          546,
+          0
+        ],
+        [
+          374.5,
+          60
+        ],
+        [
+          204,
+          120
+        ]
+      ],
+      "slots": [],
+      "source": "https://www.eia.gov/totalenergy/data/annual/pdf/aer.pdf upper-left line plot"
+    },
+    {
+      "id": "owid",
+      "family": "owid",
+      "kind": "real_negative",
+      "file": "owid.png",
+      "sha256": "41f5d6d57d42dbf67a96f98a5ffe216e46e4cd03413128d5c414ce4949901025",
+      "size": [
+        850,
+        600
+      ],
+      "axis": "x",
+      "plot": [
+        215,
+        103,
+        751,
+        553
+      ],
+      "ticks": [
+        [
+          219,
+          0
+        ]
+      ],
+      "slots": [],
+      "source": "https://ourworldindata.org/grapher/total-wealth-by-asset-group?time=2014&country=~OWID_WRL no numeric ticks"
+    },
+    {
+      "id": "controlled-x-plain",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-x-plain.png",
+      "sha256": "2f6859fb9c8b9d87b0209b9145595f152df743f6ee184f9435ecacae9b2f8fad",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": 12,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": 20,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 33,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 47,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 58,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control plain"
+    },
+    {
+      "id": "controlled-x-labels",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-x-labels.png",
+      "sha256": "f0f327e7eaddf4364a07887eada35996a7bb297e75965d8237863aafe36331d2",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": 12,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": 20,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 33,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 47,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 58,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control labels"
+    },
+    {
+      "id": "controlled-x-grid",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-x-grid.png",
+      "sha256": "b168ddb78f31d8728beebb3f71e1d2dd6752ef39490a0b9f610237e815bc6755",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": 12,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": 20,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 33,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 47,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 58,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control grid"
+    },
+    {
+      "id": "controlled-x-signed",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-x-signed.png",
+      "sha256": "2f07f664b73a340864e3ca7963a78440058d25b9c7020a8298008683fcfa5d21",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          100,
+          -40
+        ],
+        [
+          300,
+          0
+        ],
+        [
+          500,
+          40
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": -25,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": -10,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 12,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 24,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 39,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control signed"
+    },
+    {
+      "id": "controlled-x-stacked",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-x-stacked.png",
+      "sha256": "f904e33c12a7cbc51aefa5f8cce407d9057036fc3524e1e82574c404d5b7391c",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control stacked"
+    },
+    {
+      "id": "controlled-x-line",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-x-line.png",
+      "sha256": "21d9de1d11f235b7b835686a2d6e286e7bfd53645951deab2c544889040a9485",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control line"
+    },
+    {
+      "id": "controlled-x-scatter",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-x-scatter.png",
+      "sha256": "b4a0e131a6eac2354a6ef9a748052875feda029baba9556763e6bb1d0b795761",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control scatter"
+    },
+    {
+      "id": "controlled-x-blank",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-x-blank.png",
+      "sha256": "abf996e82d5a9ba1980b81f46bd1f549ec1205af7a48acaa7c07f2ae85d84a92",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control blank"
+    },
+    {
+      "id": "controlled-x-log",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-x-log.png",
+      "sha256": "2f6859fb9c8b9d87b0209b9145595f152df743f6ee184f9435ecacae9b2f8fad",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          1
+        ],
+        [
+          240,
+          10
+        ],
+        [
+          390,
+          100
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control log"
+    },
+    {
+      "id": "controlled-x-offscreen",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-x-offscreen.png",
+      "sha256": "75fd14a34e3f11eb98272718a8f2c468c06cae58a9295a1968ca28d389fbf47e",
+      "size": [
+        600,
+        440
+      ],
+      "axis": "x",
+      "plot": [
+        60,
+        50,
+        560,
+        390
+      ],
+      "ticks": [
+        [
+          90,
+          0
+        ],
+        [
+          240,
+          30
+        ],
+        [
+          390,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control offscreen"
+    },
+    {
+      "id": "controlled-y-plain",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-y-plain.png",
+      "sha256": "d40c1118137c3c97d767a8d42c3d66791e69a3a8ac21ade20ab50012bb0716ed",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": 12,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": 20,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 33,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 47,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 58,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control plain"
+    },
+    {
+      "id": "controlled-y-labels",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-y-labels.png",
+      "sha256": "f8b363be56995d805b3fac7711d12f07932fedd06648532908a3418e09332bfc",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": 12,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": 20,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 33,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 47,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 58,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control labels"
+    },
+    {
+      "id": "controlled-y-grid",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-y-grid.png",
+      "sha256": "a56465ff0757c924f34f514433d734aae11c5c569c340fe9c0c24bd12498599c",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": 12,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": 20,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 33,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 47,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 58,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control grid"
+    },
+    {
+      "id": "controlled-y-signed",
+      "family": "controlled",
+      "kind": "controlled_positive",
+      "file": "controlled-y-signed.png",
+      "sha256": "7bef6f3f5f3776b889a0d74d19243d26ed8894999c83f0b333a8316044b68698",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          500,
+          -40
+        ],
+        [
+          300,
+          0
+        ],
+        [
+          100,
+          40
+        ]
+      ],
+      "slots": [
+        {
+          "center": 85,
+          "value": -25,
+          "label": "0"
+        },
+        {
+          "center": 145,
+          "value": -10,
+          "label": "1"
+        },
+        {
+          "center": 205,
+          "value": 12,
+          "label": "2"
+        },
+        {
+          "center": 265,
+          "value": 24,
+          "label": "3"
+        },
+        {
+          "center": 325,
+          "value": 39,
+          "label": "4"
+        }
+      ],
+      "source": "generated deterministic PIL control signed"
+    },
+    {
+      "id": "controlled-y-stacked",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-y-stacked.png",
+      "sha256": "6f266b780a692f88d5f12afb017eb566db019475781258ce227b21c583b2347e",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control stacked"
+    },
+    {
+      "id": "controlled-y-line",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-y-line.png",
+      "sha256": "ed27e64178429282a9cc40ceae6cef700bc5d121ba6a20f73baa01ff9af93765",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control line"
+    },
+    {
+      "id": "controlled-y-scatter",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-y-scatter.png",
+      "sha256": "656e0bb817368a59b2e5f3c743f7b592ae9b2611c39699637235e8e22a080e4c",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control scatter"
+    },
+    {
+      "id": "controlled-y-blank",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-y-blank.png",
+      "sha256": "57ab0243a458abebe1776bbff8c51127d2096bfbde441cb22d46694456611465",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control blank"
+    },
+    {
+      "id": "controlled-y-log",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-y-log.png",
+      "sha256": "d40c1118137c3c97d767a8d42c3d66791e69a3a8ac21ade20ab50012bb0716ed",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          1
+        ],
+        [
+          360,
+          10
+        ],
+        [
+          210,
+          100
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control log"
+    },
+    {
+      "id": "controlled-y-offscreen",
+      "family": "controlled",
+      "kind": "controlled_negative",
+      "file": "controlled-y-offscreen.png",
+      "sha256": "fcecfee4db192026e2b50d71db045afe7083b4621575bb570871a35b8372dc76",
+      "size": [
+        440,
+        600
+      ],
+      "axis": "y",
+      "plot": [
+        50,
+        40,
+        390,
+        540
+      ],
+      "ticks": [
+        [
+          510,
+          0
+        ],
+        [
+          360,
+          30
+        ],
+        [
+          210,
+          60
+        ]
+      ],
+      "slots": [],
+      "source": "generated deterministic PIL control offscreen"
+    }
+  ]
+}
