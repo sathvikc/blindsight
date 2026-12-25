@@ -1,0 +1,1229 @@
+[
+  {
+    "id": "gif-ball",
+    "author": "Branko",
+    "license": "Public domain",
+    "category": "Wikimedia authored animation",
+    "page": "https://commons.wikimedia.org/wiki/File:Animexample.gif",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Animexample.gif",
+    "file": "originals/gif-ball.gif",
+    "sha256": "42392f2f86d2ff7f3ef112b7b5fcb70246c51ff745593b2c71137515af19dd1a",
+    "family": "Branko",
+    "kind": "published",
+    "format": "GIF",
+    "size": [
+      82,
+      82
+    ],
+    "decoder_observed_count": 6,
+    "container_frame_count": 6,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "afe22da764cf03ec522acd7f4d72f65b994fd7b3e1d11a0da6c0e17da0d4e0fe",
+        "reference": "prepared/gif-ball-ref-0.png",
+        "crop_reference": "prepared/gif-ball-ref-crop-0.png",
+        "crop_box": [
+          8,
+          16,
+          49,
+          66
+        ],
+        "duration_ms": 100
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "3094798d6197e8fb1f1c9e3c098ab8d5194afff7f3448b6e303059995649629f",
+        "reference": "prepared/gif-ball-ref-1.png",
+        "crop_reference": "prepared/gif-ball-ref-crop-1.png",
+        "crop_box": [
+          8,
+          16,
+          49,
+          66
+        ],
+        "duration_ms": 100
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "3094798d6197e8fb1f1c9e3c098ab8d5194afff7f3448b6e303059995649629f",
+        "reference": "prepared/gif-ball-ref-3.png",
+        "crop_reference": "prepared/gif-ball-ref-crop-3.png",
+        "crop_box": [
+          8,
+          16,
+          49,
+          66
+        ],
+        "duration_ms": 100
+      },
+      {
+        "index": 5,
+        "pixel_sha256": "a7160ab43793c635449c534ce98bc9390b06db404a0b874138744329b457cfd8",
+        "reference": "prepared/gif-ball-ref-5.png",
+        "crop_reference": "prepared/gif-ball-ref-crop-5.png",
+        "crop_box": [
+          8,
+          16,
+          49,
+          66
+        ],
+        "duration_ms": 100
+      }
+    ]
+  },
+  {
+    "id": "gif-jump",
+    "author": "Andrikkos",
+    "license": "CC BY-SA 3.0",
+    "category": "Wikimedia authored animation",
+    "page": "https://commons.wikimedia.org/wiki/File:Jumping-balls.gif",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jumping-balls.gif",
+    "file": "originals/gif-jump.gif",
+    "sha256": "1378cfdeb394d8fd69bb000169f662c1ac33cddcee5fe7a4e3274fe5f25d157b",
+    "family": "Andrikkos",
+    "kind": "published",
+    "format": "GIF",
+    "size": [
+      303,
+      587
+    ],
+    "decoder_observed_count": 7,
+    "container_frame_count": 7,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "145693938359c154375e4ba22be2cfb92569af45fff2960f5e15c49009a2a090",
+        "reference": "prepared/gif-jump-ref-0.png",
+        "crop_reference": "prepared/gif-jump-ref-crop-0.png",
+        "crop_box": [
+          30,
+          117,
+          182,
+          470
+        ],
+        "duration_ms": 100
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "43509d7784d4142e286e8a570749e2f0c856c2837ea0e236476e4ec48de4e86f",
+        "reference": "prepared/gif-jump-ref-1.png",
+        "crop_reference": "prepared/gif-jump-ref-crop-1.png",
+        "crop_box": [
+          30,
+          117,
+          182,
+          470
+        ],
+        "duration_ms": 100
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "e6bfb903797a6bc7f90b621e6a188cdd96c9d2d448b70d84de1e61a5f9845adf",
+        "reference": "prepared/gif-jump-ref-3.png",
+        "crop_reference": "prepared/gif-jump-ref-crop-3.png",
+        "crop_box": [
+          30,
+          117,
+          182,
+          470
+        ],
+        "duration_ms": 100
+      },
+      {
+        "index": 6,
+        "pixel_sha256": "4c23a3de81d6f18d068187ca631cf26b87191d168bdb7c393e4bd6289bc0764e",
+        "reference": "prepared/gif-jump-ref-6.png",
+        "crop_reference": "prepared/gif-jump-ref-crop-6.png",
+        "crop_box": [
+          30,
+          117,
+          182,
+          470
+        ],
+        "duration_ms": 100
+      }
+    ]
+  },
+  {
+    "id": "gif-orbit",
+    "author": "Thierry Dugnolle",
+    "license": "CC BY-SA 4.0",
+    "category": "Wikimedia authored animation",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouncing_ball.gif",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bouncing_ball.gif",
+    "file": "originals/gif-orbit.gif",
+    "sha256": "473493e2895b73736e5641d6ecfbe69782e92be67cd3cfb1e0235c4d15b8334e",
+    "family": "Thierry Dugnolle",
+    "kind": "published",
+    "format": "GIF",
+    "size": [
+      530,
+      300
+    ],
+    "decoder_observed_count": 132,
+    "container_frame_count": 132,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "5eb93c062525af48addf2a1db842bf7d9071deedf9f4fe29924d0dce0130fe61",
+        "reference": "prepared/gif-orbit-ref-0.png",
+        "crop_reference": "prepared/gif-orbit-ref-crop-0.png",
+        "crop_box": [
+          53,
+          60,
+          318,
+          240
+        ],
+        "duration_ms": 40
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "0b3fdca78ece1fc631a3a67781fb90cabbdad6bb76fcff0ed81d86feb223e3d3",
+        "reference": "prepared/gif-orbit-ref-1.png",
+        "crop_reference": "prepared/gif-orbit-ref-crop-1.png",
+        "crop_box": [
+          53,
+          60,
+          318,
+          240
+        ],
+        "duration_ms": 40
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "026f6a62fb0e94bd9e587f2e2ae1a1745386587800cbd8ab469c72f0002b3ee7",
+        "reference": "prepared/gif-orbit-ref-3.png",
+        "crop_reference": "prepared/gif-orbit-ref-crop-3.png",
+        "crop_box": [
+          53,
+          60,
+          318,
+          240
+        ],
+        "duration_ms": 40
+      },
+      {
+        "index": 7,
+        "pixel_sha256": "f82995b33a033b80f81f273f10c06f32875d6cceb99562716368db164cdc570a",
+        "reference": "prepared/gif-orbit-ref-7.png",
+        "crop_reference": "prepared/gif-orbit-ref-crop-7.png",
+        "crop_box": [
+          53,
+          60,
+          318,
+          240
+        ],
+        "duration_ms": 40
+      }
+    ]
+  },
+  {
+    "id": "apng-ball",
+    "author": "Holger Will",
+    "license": "Public domain",
+    "category": "Wikimedia authored animation",
+    "page": "https://commons.wikimedia.org/wiki/File:Animated_PNG_example_bouncing_beach_ball.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Animated_PNG_example_bouncing_beach_ball.png",
+    "file": "originals/apng-ball.png",
+    "sha256": "3b28e2462f1b31d0d15d795e6e58baf397899c3f864be7034bf47939b5bbbc3b",
+    "family": "Holger Will",
+    "kind": "published",
+    "format": "PNG",
+    "size": [
+      100,
+      100
+    ],
+    "decoder_observed_count": 20,
+    "container_frame_count": 20,
+    "apng_container": true,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "1d3cfd148290150fc6c4cb2c91f2ec3b4fac655819f21f8f6abf3e3ea9d4675e",
+        "reference": "prepared/apng-ball-ref-0.png",
+        "crop_reference": "prepared/apng-ball-ref-crop-0.png",
+        "crop_box": [
+          10,
+          20,
+          60,
+          80
+        ],
+        "duration_ms": 75.0
+      }
+    ]
+  },
+  {
+    "id": "apng-cuki",
+    "author": "Dimasprase",
+    "license": "CC BY-SA 4.0",
+    "category": "Wikimedia authored animation",
+    "page": "https://commons.wikimedia.org/wiki/File:Animated.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Animated.png",
+    "file": "originals/apng-cuki.png",
+    "sha256": "d83aaef9bd5a9216b86b9cf2f9793911c6071c9ff12ad32dd6f469a6fa5340ae",
+    "family": "Dimasprase",
+    "kind": "published",
+    "format": "PNG",
+    "size": [
+      50,
+      50
+    ],
+    "decoder_observed_count": 10,
+    "container_frame_count": 10,
+    "apng_container": true,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "28b7098db402628730cfb7cc734e3accdee87e0dbc01719e0469e527ff5d184e",
+        "reference": "prepared/apng-cuki-ref-0.png",
+        "crop_reference": "prepared/apng-cuki-ref-crop-0.png",
+        "crop_box": [
+          5,
+          10,
+          30,
+          40
+        ],
+        "duration_ms": 200.0
+      }
+    ]
+  },
+  {
+    "id": "webp-sample",
+    "author": "Hqwebsite",
+    "license": "CC BY-SA 4.0",
+    "category": "Wikimedia authored animation",
+    "page": "https://commons.wikimedia.org/wiki/File:AnimatedWebPSample.webp",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/AnimatedWebPSample.webp",
+    "file": "originals/webp-sample.webp",
+    "sha256": "3f24267941a9253f49a7d8ab8401132fe868bcb229618a9970db4d3049303d29",
+    "family": "Hqwebsite",
+    "kind": "published",
+    "format": "WEBP",
+    "size": [
+      1920,
+      1080
+    ],
+    "decoder_observed_count": 67,
+    "container_frame_count": 67,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "65acbb806ed0f4d8478da6ccbcee0ad98585a4290d8d812d6271b05a476a069d",
+        "reference": "prepared/webp-sample-ref-0.png",
+        "crop_reference": "prepared/webp-sample-ref-crop-0.png",
+        "crop_box": [
+          192,
+          216,
+          1152,
+          864
+        ],
+        "duration_ms": 33
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "fc213e0d0077cad0236938775d43a5f3940752629b11cfdc0a2f9059274a8db1",
+        "reference": "prepared/webp-sample-ref-1.png",
+        "crop_reference": "prepared/webp-sample-ref-crop-1.png",
+        "crop_box": [
+          192,
+          216,
+          1152,
+          864
+        ],
+        "duration_ms": 34
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "f145fc077681b508d8b6ceca870357fc7e2ccabb26931a3ec16952fa247dbab1",
+        "reference": "prepared/webp-sample-ref-3.png",
+        "crop_reference": "prepared/webp-sample-ref-crop-3.png",
+        "crop_box": [
+          192,
+          216,
+          1152,
+          864
+        ],
+        "duration_ms": 33
+      },
+      {
+        "index": 7,
+        "pixel_sha256": "bf5b593ab24e2a1471ea20c1710c49f99ea3a1fb1b2f443ea1cb9a92c2ab8924",
+        "reference": "prepared/webp-sample-ref-7.png",
+        "crop_reference": "prepared/webp-sample-ref-crop-7.png",
+        "crop_box": [
+          192,
+          216,
+          1152,
+          864
+        ],
+        "duration_ms": 34
+      }
+    ]
+  },
+  {
+    "id": "animation-loading1",
+    "file": "gifgrep/gifdecode/testdata/animation-loading1.gif",
+    "sha256": "c21d9c8bfcd928f625e8261a9c40aa3b90d3fe0a1a7ae22dcf1da676a6979a4e",
+    "kind": "published",
+    "family": "Mallikarjunharalalli",
+    "author": "Mallikarjunharalalli",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Animation_-_Loading1.gif",
+    "url": "https://raw.githubusercontent.com/steipete/gifgrep/bdd0a8d29574dc885a31be04102ae143921e321d/gifdecode/testdata/animation-loading1.gif",
+    "format": "GIF",
+    "size": [
+      150,
+      84
+    ],
+    "decoder_observed_count": 41,
+    "container_frame_count": 41,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "602953d40a6e5d0ac0a657e5ffcb501a21fd74a7870fe958b89a78f6d01668f6",
+        "reference": "prepared/animation-loading1-ref-0.png",
+        "crop_reference": "prepared/animation-loading1-ref-crop-0.png",
+        "crop_box": [
+          15,
+          17,
+          90,
+          67
+        ],
+        "duration_ms": 30
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "602953d40a6e5d0ac0a657e5ffcb501a21fd74a7870fe958b89a78f6d01668f6",
+        "reference": "prepared/animation-loading1-ref-1.png",
+        "crop_reference": "prepared/animation-loading1-ref-crop-1.png",
+        "crop_box": [
+          15,
+          17,
+          90,
+          67
+        ],
+        "duration_ms": 40
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "58e562e6bbae0273d7234b0eadba0eca1da971eed737799684a68ff1813a7a1a",
+        "reference": "prepared/animation-loading1-ref-3.png",
+        "crop_reference": "prepared/animation-loading1-ref-crop-3.png",
+        "crop_box": [
+          15,
+          17,
+          90,
+          67
+        ],
+        "duration_ms": 30
+      },
+      {
+        "index": 7,
+        "pixel_sha256": "d7d9fa03cb99ed930e6ac8a8d4efe5de3ee9ecec9bfbd2ad36e13b9eaf96b025",
+        "reference": "prepared/animation-loading1-ref-7.png",
+        "crop_reference": "prepared/animation-loading1-ref-crop-7.png",
+        "crop_box": [
+          15,
+          17,
+          90,
+          67
+        ],
+        "duration_ms": 40
+      }
+    ]
+  },
+  {
+    "id": "walk-cycle",
+    "file": "gifgrep/gifdecode/testdata/walk-cycle.gif",
+    "sha256": "c17188c6325f245fa3b1eae5f463769cafecba503f9f9f8bb4a78d2efbb58112",
+    "kind": "published",
+    "family": "Persian Poet Gal",
+    "author": "Persian Poet Gal",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Walk-Cycle.gif",
+    "url": "https://raw.githubusercontent.com/steipete/gifgrep/bdd0a8d29574dc885a31be04102ae143921e321d/gifdecode/testdata/walk-cycle.gif",
+    "format": "GIF",
+    "size": [
+      296,
+      400
+    ],
+    "decoder_observed_count": 10,
+    "container_frame_count": 10,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "305637339098ef5f8e3d51fd50cdf6051174c1f504b5da5dbe4f1818de47ee05",
+        "reference": "prepared/walk-cycle-ref-0.png",
+        "crop_reference": "prepared/walk-cycle-ref-crop-0.png",
+        "crop_box": [
+          30,
+          80,
+          178,
+          320
+        ],
+        "duration_ms": 200
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "1fe26dff342559419cc511196f99d305d4a707a0641feb852256d63170d5ebbb",
+        "reference": "prepared/walk-cycle-ref-1.png",
+        "crop_reference": "prepared/walk-cycle-ref-crop-1.png",
+        "crop_box": [
+          30,
+          80,
+          178,
+          320
+        ],
+        "duration_ms": 200
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "6140411289beb1aaa377f40272862bfc6e668f5b4808a75bf546ced9c2bf77ed",
+        "reference": "prepared/walk-cycle-ref-3.png",
+        "crop_reference": "prepared/walk-cycle-ref-crop-3.png",
+        "crop_box": [
+          30,
+          80,
+          178,
+          320
+        ],
+        "duration_ms": 200
+      },
+      {
+        "index": 7,
+        "pixel_sha256": "6140411289beb1aaa377f40272862bfc6e668f5b4808a75bf546ced9c2bf77ed",
+        "reference": "prepared/walk-cycle-ref-7.png",
+        "crop_reference": "prepared/walk-cycle-ref-crop-7.png",
+        "crop_box": [
+          30,
+          80,
+          178,
+          320
+        ],
+        "duration_ms": 200
+      }
+    ]
+  },
+  {
+    "id": "fixture-gif",
+    "file": "fixture-images/animated.GIF",
+    "sha256": "08717005c0e87f168c6fa62bb5f5dd068b4f70fb60ec332275d52d28e08c5ace",
+    "kind": "published-fixture",
+    "family": "59naga same animation",
+    "author": "59naga fixture-images contributors",
+    "license": "MIT as published",
+    "page": "https://github.com/59naga/fixture-images/tree/7b8e9bcae5a5f6e6dd6827e02014e925f15bdcbd",
+    "url": "https://raw.githubusercontent.com/59naga/fixture-images/7b8e9bcae5a5f6e6dd6827e02014e925f15bdcbd/animated.GIF",
+    "format": "GIF",
+    "size": [
+      73,
+      73
+    ],
+    "decoder_observed_count": 34,
+    "container_frame_count": 34,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "7cd219c63bcaee9ae081abf5ddb65a5f3286c41fb5a4e550c389efa4b5b1eaae",
+        "reference": "prepared/fixture-gif-ref-0.png",
+        "crop_reference": "prepared/fixture-gif-ref-crop-0.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 1000
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "3743e3a5f8e6dfc33657a6fd0e01b20fe0b60f6120d7677a1a93f5635c2a9d02",
+        "reference": "prepared/fixture-gif-ref-1.png",
+        "crop_reference": "prepared/fixture-gif-ref-crop-1.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 900
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "3743e3a5f8e6dfc33657a6fd0e01b20fe0b60f6120d7677a1a93f5635c2a9d02",
+        "reference": "prepared/fixture-gif-ref-3.png",
+        "crop_reference": "prepared/fixture-gif-ref-crop-3.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 700
+      },
+      {
+        "index": 7,
+        "pixel_sha256": "3743e3a5f8e6dfc33657a6fd0e01b20fe0b60f6120d7677a1a93f5635c2a9d02",
+        "reference": "prepared/fixture-gif-ref-7.png",
+        "crop_reference": "prepared/fixture-gif-ref-crop-7.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 200
+      }
+    ]
+  },
+  {
+    "id": "fixture-png",
+    "file": "fixture-images/animated.PNG",
+    "sha256": "86a24c9d18f3a575f3281332aa7b171c429faa9c40479f59fb9606435578bc86",
+    "kind": "published-fixture",
+    "family": "59naga same animation",
+    "author": "59naga fixture-images contributors",
+    "license": "MIT as published",
+    "page": "https://github.com/59naga/fixture-images/tree/7b8e9bcae5a5f6e6dd6827e02014e925f15bdcbd",
+    "url": "https://raw.githubusercontent.com/59naga/fixture-images/7b8e9bcae5a5f6e6dd6827e02014e925f15bdcbd/animated.PNG",
+    "format": "PNG",
+    "size": [
+      73,
+      73
+    ],
+    "decoder_observed_count": 34,
+    "container_frame_count": 34,
+    "apng_container": true,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "7cd219c63bcaee9ae081abf5ddb65a5f3286c41fb5a4e550c389efa4b5b1eaae",
+        "reference": "prepared/fixture-png-ref-0.png",
+        "crop_reference": "prepared/fixture-png-ref-crop-0.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 1000.0
+      }
+    ]
+  },
+  {
+    "id": "fixture-webp",
+    "file": "fixture-images/animated.WEBP",
+    "sha256": "e24f644ba05755418af52c967264b7be26b7a3a41e47fee0057352a14192f963",
+    "kind": "published-fixture",
+    "family": "59naga same animation",
+    "author": "59naga fixture-images contributors",
+    "license": "MIT as published",
+    "page": "https://github.com/59naga/fixture-images/tree/7b8e9bcae5a5f6e6dd6827e02014e925f15bdcbd",
+    "url": "https://raw.githubusercontent.com/59naga/fixture-images/7b8e9bcae5a5f6e6dd6827e02014e925f15bdcbd/animated.WEBP",
+    "format": "WEBP",
+    "size": [
+      73,
+      73
+    ],
+    "decoder_observed_count": 34,
+    "container_frame_count": 34,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "7cd219c63bcaee9ae081abf5ddb65a5f3286c41fb5a4e550c389efa4b5b1eaae",
+        "reference": "prepared/fixture-webp-ref-0.png",
+        "crop_reference": "prepared/fixture-webp-ref-crop-0.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 1000
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "3743e3a5f8e6dfc33657a6fd0e01b20fe0b60f6120d7677a1a93f5635c2a9d02",
+        "reference": "prepared/fixture-webp-ref-1.png",
+        "crop_reference": "prepared/fixture-webp-ref-crop-1.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 900
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "3743e3a5f8e6dfc33657a6fd0e01b20fe0b60f6120d7677a1a93f5635c2a9d02",
+        "reference": "prepared/fixture-webp-ref-3.png",
+        "crop_reference": "prepared/fixture-webp-ref-crop-3.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 700
+      },
+      {
+        "index": 7,
+        "pixel_sha256": "3743e3a5f8e6dfc33657a6fd0e01b20fe0b60f6120d7677a1a93f5635c2a9d02",
+        "reference": "prepared/fixture-webp-ref-7.png",
+        "crop_reference": "prepared/fixture-webp-ref-crop-7.png",
+        "crop_box": [
+          7,
+          15,
+          44,
+          58
+        ],
+        "duration_ms": 200
+      }
+    ]
+  },
+  {
+    "id": "gif-document",
+    "file": "prepared/gif-document.gif",
+    "sha256": "c2a661025a1f67d411eac47e33c339609770a709037c42436bc93baf6baf2453",
+    "kind": "controlled",
+    "family": "gif-document",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "GIF",
+    "size": [
+      320,
+      240
+    ],
+    "decoder_observed_count": 4,
+    "container_frame_count": 4,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 2,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "fc63b58d485ae361ec7d2033dcbad67b81474fd97cd99973997a091fe5926d73",
+        "reference": "prepared/gif-document-ref-0.png",
+        "crop_reference": "prepared/gif-document-ref-crop-0.png",
+        "crop_box": [
+          32,
+          48,
+          192,
+          192
+        ],
+        "duration_ms": 40
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "a51997dffd9d79240f645cc94fd32b4aa902ef6dbe67aa3aaec463cc0f2ca771",
+        "reference": "prepared/gif-document-ref-1.png",
+        "crop_reference": "prepared/gif-document-ref-crop-1.png",
+        "crop_box": [
+          32,
+          48,
+          192,
+          192
+        ],
+        "duration_ms": 90
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "330a8fc5ec4736c98567b0120840a8e84fefc44cb52ab652bdbe416c1c5ac3bb",
+        "reference": "prepared/gif-document-ref-3.png",
+        "crop_reference": "prepared/gif-document-ref-crop-3.png",
+        "crop_box": [
+          32,
+          48,
+          192,
+          192
+        ],
+        "duration_ms": 230
+      }
+    ]
+  },
+  {
+    "id": "webp-document",
+    "file": "prepared/webp-document.webp",
+    "sha256": "81e30e0c1df25eefe60ebae5507936d7e0e0393167a76cc6237076876a97bfa1",
+    "kind": "controlled",
+    "family": "webp-document",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "WEBP",
+    "size": [
+      320,
+      240
+    ],
+    "decoder_observed_count": 4,
+    "container_frame_count": 4,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 2,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "17920f6304eb428c6fffa3920d77e3dd92274c75c547ebca364cb50297a2a71a",
+        "reference": "prepared/webp-document-ref-0.png",
+        "crop_reference": "prepared/webp-document-ref-crop-0.png",
+        "crop_box": [
+          32,
+          48,
+          192,
+          192
+        ],
+        "duration_ms": 40
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "f8f8886ee8ce2c89062b60b1b9fa3317a0388aa994f471d54ab967b7ecb68563",
+        "reference": "prepared/webp-document-ref-1.png",
+        "crop_reference": "prepared/webp-document-ref-crop-1.png",
+        "crop_box": [
+          32,
+          48,
+          192,
+          192
+        ],
+        "duration_ms": 90
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "29d91f678d02262a3c37a674859888ad6f7a8f7c77ea3d06e56ced983af80a79",
+        "reference": "prepared/webp-document-ref-3.png",
+        "crop_reference": "prepared/webp-document-ref-crop-3.png",
+        "crop_box": [
+          32,
+          48,
+          192,
+          192
+        ],
+        "duration_ms": 230
+      }
+    ]
+  },
+  {
+    "id": "webp-alpha",
+    "file": "prepared/webp-alpha.webp",
+    "sha256": "61d848bd068126d6b688a09e07b61633504d022362c21ce7adeeab8f2df5730c",
+    "kind": "controlled",
+    "family": "webp-alpha",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "WEBP",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 4,
+    "container_frame_count": 4,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "8fb6f1694a31eb0a697dfc621283cc70de7f58c4e28718b7ef104febff07a7dd",
+        "reference": "prepared/webp-alpha-ref-0.png",
+        "crop_reference": "prepared/webp-alpha-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 20
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "5c907315f34f9ee9054dc00f0cad04c57bd36b662aa78365e691c0dde1985870",
+        "reference": "prepared/webp-alpha-ref-1.png",
+        "crop_reference": "prepared/webp-alpha-ref-crop-1.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 75
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "785d478bab2c160c447a5fb30341622dcc03be64248e510401e4a75b031ac225",
+        "reference": "prepared/webp-alpha-ref-3.png",
+        "crop_reference": "prepared/webp-alpha-ref-crop-3.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 350
+      }
+    ]
+  },
+  {
+    "id": "gif-disposal",
+    "file": "prepared/gif-disposal.gif",
+    "sha256": "8e81380464c97972ad0a1673c16b8ab9bea0d5b6ab0acdd99a454cf6990f66c8",
+    "kind": "controlled",
+    "family": "gif-disposal",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "GIF",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 4,
+    "container_frame_count": 4,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "30a84455510426d3ed13011944be508393ccc91163a5b6a523c9207eac61fadb",
+        "reference": "prepared/gif-disposal-ref-0.png",
+        "crop_reference": "prepared/gif-disposal-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 50
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "e7f3a57258f0b3fb0669ec4598062771fe24ef54ea6f3e01e39a8672d52ee324",
+        "reference": "prepared/gif-disposal-ref-1.png",
+        "crop_reference": "prepared/gif-disposal-ref-crop-1.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 70
+      },
+      {
+        "index": 3,
+        "pixel_sha256": "fe5cdd0f47f24cc1a03cb893db2cb956d057427948fd9fc0d68f5361db6775eb",
+        "reference": "prepared/gif-disposal-ref-3.png",
+        "crop_reference": "prepared/gif-disposal-ref-crop-3.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 110
+      }
+    ]
+  },
+  {
+    "id": "gif-repeat",
+    "file": "prepared/gif-repeat.gif",
+    "sha256": "89402460cc2caa54325730ea3c4cdfd8f0a7773c8f33a10424585b3c91c1561f",
+    "kind": "controlled",
+    "family": "gif-repeat",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "GIF",
+    "size": [
+      48,
+      48
+    ],
+    "decoder_observed_count": 2,
+    "container_frame_count": 2,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": 1,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "59c886a13573679fa72901626249277d10f11d9ca8d78c0a41399ca1ca6a5b72",
+        "reference": "prepared/gif-repeat-ref-0.png",
+        "crop_reference": "prepared/gif-repeat-ref-crop-0.png",
+        "crop_box": [
+          5,
+          10,
+          29,
+          38
+        ],
+        "duration_ms": 60
+      },
+      {
+        "index": 1,
+        "pixel_sha256": "59c886a13573679fa72901626249277d10f11d9ca8d78c0a41399ca1ca6a5b72",
+        "reference": "prepared/gif-repeat-ref-1.png",
+        "crop_reference": "prepared/gif-repeat-ref-crop-1.png",
+        "crop_box": [
+          5,
+          10,
+          29,
+          38
+        ],
+        "duration_ms": 110
+      }
+    ]
+  },
+  {
+    "id": "apng-alpha-over",
+    "file": "prepared/apng-alpha-over.png",
+    "sha256": "b6042af46f52b056cae2acf83de5108fad136de1c2e03f3e20ec1d51f9533de2",
+    "kind": "controlled",
+    "family": "apng-alpha-over",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "PNG",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 2,
+    "container_frame_count": 2,
+    "apng_container": true,
+    "poster": false,
+    "loop_field": 0,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "c9740d69ed7e9e114c77e573887cb3e1ef787ab5fe6451de6b9949f96e57d960",
+        "reference": "prepared/apng-alpha-over-ref-0.png",
+        "crop_reference": "prepared/apng-alpha-over-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 100.0
+      }
+    ]
+  },
+  {
+    "id": "apng-poster",
+    "file": "prepared/apng-poster.png",
+    "sha256": "03478b97c8e1f7b4ac62fd28e99fc540c7e4a3ff66a443b331b7ad56802b9d0e",
+    "kind": "controlled",
+    "family": "apng-poster",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "PNG",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 3,
+    "container_frame_count": 3,
+    "apng_container": true,
+    "poster": true,
+    "loop_field": 2,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "55436c12ae1cf933a37e07852d8242641ff4ce23eae437f75c7119428cf59206",
+        "reference": "prepared/apng-poster-ref-0.png",
+        "crop_reference": "prepared/apng-poster-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": null
+      }
+    ]
+  },
+  {
+    "id": "apng-one",
+    "file": "prepared/apng-one.png",
+    "sha256": "cb84d3ad0123927be2ebbe7e141d40e1eaf419ca9fbcebdd4175d74546c29a0b",
+    "kind": "controlled",
+    "family": "apng-one",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "PNG",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 1,
+    "container_frame_count": 1,
+    "apng_container": true,
+    "poster": false,
+    "loop_field": 1,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "c9740d69ed7e9e114c77e573887cb3e1ef787ab5fe6451de6b9949f96e57d960",
+        "reference": "prepared/apng-one-ref-0.png",
+        "crop_reference": "prepared/apng-one-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": 100.0
+      }
+    ]
+  },
+  {
+    "id": "still-png",
+    "file": "prepared/still-png.png",
+    "sha256": "ca5a0544f4e7ea310cd101a5e464e54c7b83bd3355b713cae149baa82c174941",
+    "kind": "still",
+    "family": "still-png",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "PNG",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 1,
+    "container_frame_count": 1,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": null,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "e4edeec90e2ec88e6ffccad2c90279f8d6c07cec5e694b46e8cac695d3160848",
+        "reference": "prepared/still-png-ref-0.png",
+        "crop_reference": "prepared/still-png-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": null
+      }
+    ]
+  },
+  {
+    "id": "still-gif",
+    "file": "prepared/still-gif.gif",
+    "sha256": "607ad14969f239fe34af4dc30ae3b6dfbb78830dca3c59820cc53f7467aa111a",
+    "kind": "still",
+    "family": "still-gif",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "GIF",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 1,
+    "container_frame_count": 1,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": null,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "e4edeec90e2ec88e6ffccad2c90279f8d6c07cec5e694b46e8cac695d3160848",
+        "reference": "prepared/still-gif-ref-0.png",
+        "crop_reference": "prepared/still-gif-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": null
+      }
+    ]
+  },
+  {
+    "id": "still-webp",
+    "file": "prepared/still-webp.webp",
+    "sha256": "643fd0bd466c9bbb44ed5190f43ad11e324ac846dafb21642c2a225ca0c3041f",
+    "kind": "still",
+    "family": "still-webp",
+    "author": "BlindSight fixture",
+    "license": "repo test fixture",
+    "page": "",
+    "url": "",
+    "format": "WEBP",
+    "size": [
+      96,
+      80
+    ],
+    "decoder_observed_count": 1,
+    "container_frame_count": 1,
+    "apng_container": false,
+    "poster": false,
+    "loop_field": null,
+    "frames": [
+      {
+        "index": 0,
+        "pixel_sha256": "58b5d63370fc02666c85eba4e44a3e96f033e3ffc90ef2dd88bb01f9b3de8596",
+        "reference": "prepared/still-webp-ref-0.png",
+        "crop_reference": "prepared/still-webp-ref-crop-0.png",
+        "crop_box": [
+          10,
+          16,
+          58,
+          64
+        ],
+        "duration_ms": null
+      }
+    ]
+  }
+]
