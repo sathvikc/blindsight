@@ -181,6 +181,8 @@ def render_changes(result: dict) -> str:
         lines.append("reason: "+result["reason"])
         if result["location"]["status"]=="abstain":
             lines.append("location: "+result["location"]["reason"])
+            if "exact_duplicate_boxes" in result["location"]:
+                lines.append("Exact native reference RGB boxes (pixel edges): "+str(result["location"]["exact_duplicate_boxes"]))
         lines.append("No supported comparison; absence of differences is not established.")
     else:
         lines.append(f"checked query: {result['checked_query_fraction']:.1%}")

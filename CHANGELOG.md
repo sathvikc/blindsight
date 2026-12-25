@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.24.1] — Unreleased
+
+### Fixed
+
+- Locate and compare now refuse a mapped query when a bounded exact native RGB search witnesses two distinct integer translations. The refusal includes both native reference pixel boxes. Resampled images and unestablished alternatives retain the prior bounded behavior; this is not an exhaustive uniqueness check. [Evidence](benchmark/exact-placement-ambiguity/README.md).
+
 ## [0.24.0] — Unreleased
 
 ### Added

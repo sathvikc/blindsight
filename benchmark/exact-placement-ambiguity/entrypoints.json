@@ -1,0 +1,34 @@
+{
+  "operation_pairs": 16,
+  "installed_api_cli_mcp_match": true,
+  "digests": {
+    "ui-duplicate-441:locate_image": "3f7473088bc02aaae1b8533c62f3a124c67283d1fc6a456520ed510f9953b77b",
+    "ui-duplicate-441:compare_images": "2c1dde72ac28b4a33ec715a8a504c626f4cd342f772aac54b1209bb0e997bf94",
+    "ui-duplicate-875:locate_image": "3f7473088bc02aaae1b8533c62f3a124c67283d1fc6a456520ed510f9953b77b",
+    "ui-duplicate-875:compare_images": "2c1dde72ac28b4a33ec715a8a504c626f4cd342f772aac54b1209bb0e997bf94",
+    "synthetic-panel-1043-duplicate:locate_image": "8bf3cd2cf8c460d84de0a6d532ebd8858037a367a94c65e052ab4758cede7098",
+    "synthetic-panel-1043-duplicate:compare_images": "76b5407de149f7f577be44681f7ffe1604c25edb8f3d4912e145f5672e2af9db",
+    "yellowstone-unique:locate_image": "02f0094f3f981a9c7ee76ddafbe85b5bff8ec858214a055385740ed7c3549b08",
+    "yellowstone-unique:compare_images": "40d2d00566941933955f016e0612f37655ecf2914321cd5c5b239136b9b3111a",
+    "appalachian-near-distractor:locate_image": "b5c91d848c2fefdfc35b508247aef305b8923c928d735a2d7a2c656a41ede9a7",
+    "appalachian-near-distractor:compare_images": "677e52b547252630128db240daab7a5c578ebb7c85db4e4267ccd608530aa6ff",
+    "virtual-campus-jpeg:locate_image": "038ebbe22f54e60088e6a19989d55a0f9b5230c43cb2d71bd08c9b0baa9df3f5",
+    "virtual-campus-jpeg:compare_images": "f9293c03e5e1f003ebda8ac9626eadbd952086f472229336c4334afdd2d6b201",
+    "resized-duplicate:locate_image": "791a88087ce56bdc15b5731249e181f7538726f363b9c68bb92dcef153c70cfa",
+    "resized-duplicate:compare_images": "d7df522e8d944ab32ad0bcad289edf15780dc47b64ada40835cc311a81f9ecaf",
+    "anchor-cap:locate_image": "f4ea02c7c3e059ef9bc7e7aaec4956f8ec3d9eafd4abb40a6271a3a3eb00d356",
+    "anchor-cap:compare_images": "10b417dadf3e5079aba90fa62a8abd9c2c736cc88d11025da5e3357a9fa927bc"
+  },
+  "wheel": {
+    "members": 42,
+    "changed_normalized_members": [
+      "METADATA",
+      "RECORD",
+      "blindsight/__init__.py",
+      "blindsight/image_changes.py",
+      "blindsight/image_relation.py"
+    ],
+    "baseline_wheel_sha256": "c197879eadbe353275e743417e833fbd74f9ddec6f704272a6778c482bd00638",
+    "candidate_wheel_sha256": "f02c7b4b56e1919f8027df30c9c91251dcda4ac662c585df1e0f5c23f312fa13"
+  }
+}

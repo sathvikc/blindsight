@@ -76,3 +76,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** independent human PAGE order and actual published multi-column pages found that we were reordering correctly sequenced native engine blocks. The default word center/extent stream already retains raw engine order; emitted text and line/paragraph boxes did not.
 - **Alternatives:** automatic XY-cut or Docstrum-like segmentation (additional evidence and ambiguous semantics), or unconditional default reorder (compatibility break and engine order can also be wrong).
 - **Trade-off:** extra linear grouping work and optional metadata, no extra OCR call. Keep derived layout's original spatial line priority. Engine order is not a human-order guarantee; missing or wrong recognized words remain. [Frozen evaluation](../../benchmark/ocr-engine-order/README.md).
+
+
+## Exact native duplicate placement (0.24.1)
+
+- **Decision:** after the existing strict location and competing-placement checks pass, reject only when a bounded exact RGB row search independently verifies two distinct native integer translations. Return both native reference boxes. The comparison shares this check.
+- **Reason:** feature ranking and a single bounded competing-fit path missed two byte-identical repeated UI panels. Matching a placement with subpixel accuracy is not evidence of a unique placement.
+- **Alternatives:** change feature thresholds, search arbitrary transformations exhaustively, or reuse approximate correlation scores as equality. These would change the established accuracy/resource contract or infer unobserved equality. Full-row exact matching is a necessary condition; full raster equality confirms it.
+- **Trade-off:** only native-size rasters, existing raw decoder RGB/frame scope, explicit search caps; if no second exact copy is witnessed, the previous bounded result is retained. No universal uniqueness or provenance guarantee. [Evidence](../../benchmark/exact-placement-ambiguity/README.md).

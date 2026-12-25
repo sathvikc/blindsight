@@ -32,6 +32,10 @@ _MIN_EDGE_PIXELS = 60
 _MAX_MEDIAN_RESIDUAL = 1.7
 _ALT_DISTANCE = 240  # SIFT L2 descriptor units; competing plausible match
 _ALT_RATIO = 1.45
+# Exact native RGB witness search only, after the existing strict checks.
+_EXACT_ROW_MATCH_CAP = 8192
+_EXACT_FULL_CHECK_CAP = 128
+_EXACT_FULL_PIXEL_BUDGET = 16_000_000
 
 
 def _features(gray):
@@ -195,6 +199,61 @@ def _alternative(rows, fitted, qpts, rpts, qshape, query, reference, pixel_check
     return pixels is not None
 
 
+def _exact_translation_duplicates(query, reference):
+    """Find two exact native RGB translations, or stop at explicit limits.
+
+    A complete matching row is a necessary condition for exact pixel equality.
+    Search its bytes at pixel-aligned offsets, then independently verify the
+    full query. None of the approximate feature or pixel-fit thresholds change.
+    The private result records caps; only two verified boxes affect the caller.
+    """
+    h, w = query.shape[:2]
+    rh, rw = reference.shape[:2]
+    result = {"status": "not_found", "boxes": [], "row_matches": 0,
+              "full_checks": 0, "checked_pixels": 0}
+    if (h > rh or w > rw or (h == rh and w == rw)
+            or min(h, w) < 1 or max(h, w, rh, rw) > _MAX_SIDE):
+        return result
+
+    # A row with many color transitions tends to have fewer exact accidental
+    # matches. The optimization cannot discard a genuine exact copy.
+    transitions = np.count_nonzero(np.any(query[:, 1:] != query[:, :-1], axis=2), axis=1)
+    anchor = int(np.argmax(transitions))
+    opposite = np.arange(h//2, h) if anchor < h//2 else np.arange(0, h//2)
+    second = int(opposite[np.argmax(transitions[opposite])]) if opposite.size else anchor
+    needle = query[anchor].tobytes()
+    second_row = query[second].tobytes()
+
+    for y in range(rh-h+1):
+        row = reference[y+anchor].tobytes()
+        start = 0
+        while True:
+            offset = row.find(needle, start)
+            if offset < 0:
+                break
+            # Only full RGB pixel boundaries are candidates. Advance to the
+            # next possible aligned byte, including overlapping placements.
+            start = (offset//3 + 1)*3
+            if result["row_matches"] >= _EXACT_ROW_MATCH_CAP:
+                return {**result, "status": "cap"}
+            result["row_matches"] += 1
+            if offset % 3:
+                continue
+            x = offset//3
+            if reference[y+second, x:x+w].tobytes() != second_row:
+                continue
+            if (result["full_checks"] >= _EXACT_FULL_CHECK_CAP
+                    or result["checked_pixels"] + h*w > _EXACT_FULL_PIXEL_BUDGET):
+                return {**result, "status": "cap"}
+            result["full_checks"] += 1
+            result["checked_pixels"] += h*w
+            if np.array_equal(query, reference[y:y+h, x:x+w]):
+                result["boxes"].append([x, y, x+w, y+h])
+                if len(result["boxes"]) == 2:
+                    return {**result, "status": "two_exact"}
+    return result
+
+
 def _normalize(matrix, qshape, rshape):
     # Pixel center index to normalized edge coordinates (including resize
     # center offset). Both working images share the original extent.
@@ -247,6 +306,14 @@ def _locate_loaded(q, r, *, pixel_check=_pixel_agreement, method="sift_similarit
         return abstain(reason)
     if _alternative(rows,fit,qpts,rpts,q.gray.shape,q.rgb,r.rgb,pixel_check):
         return abstain("competing_placement")
+    # Resampling can erase real pixel differences. Only native, already
+    # decoded RGB arrays are valid witnesses for this separate exact check.
+    if (q.rgb.shape[:2] == (q.height, q.width)
+            and r.rgb.shape[:2] == (r.height, r.width)):
+        exact = _exact_translation_duplicates(q.rgb, r.rgb)
+        if exact["status"] == "two_exact":
+            return {**abstain("exact_duplicate_placement"),
+                    "exact_duplicate_boxes": exact["boxes"]}
     norm=_normalize(fit["matrix"],q.gray.shape,r.gray.shape)
     corners=np.array([[0,0],[1,0],[1,1],[0,1]],float)
     mapped=corners@norm[:,:2].T+norm[:,2]
@@ -296,6 +363,8 @@ def render_location(result: dict) -> str:
             lines.append(name + " " + frame_notice(scope))
     if result["status"]!="mapped":
         lines.append("reason: "+result["reason"])
+        if "exact_duplicate_boxes" in result:
+            lines.append("Exact native reference RGB boxes (pixel edges): "+str(result["exact_duplicate_boxes"]))
         lines.append("Insufficient evidence; absence of shared content is not established.")
     else:
         ev=result["evidence"]
