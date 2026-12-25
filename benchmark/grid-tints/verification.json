@@ -1,0 +1,35 @@
+{
+  "boundaries": {
+    "mismatch": "size_mismatch",
+    "alpha": "nonopaque_image",
+    "key": "nonopaque_image",
+    "apng": "animated_image",
+    "global": "widespread_difference",
+    "limit": [
+      36,
+      32
+    ],
+    "2049x80": "input_cap",
+    "1920x1081": "input_cap"
+  },
+  "version": "0.24.1",
+  "dependencies": [
+    "numpy>=1.24",
+    "Pillow>=10.0",
+    "opencv-python<5,>=4.8",
+    "pytesseract>=0.3.10; extra == \"ocr\"",
+    "zxing-cpp<4,>=3.2.2; extra == \"codes\"",
+    "pytest>=7.4; extra == \"dev\""
+  ],
+  "checked_links": 39,
+  "wheel_members_equal": 42,
+  "sdist_files_equal": 87,
+  "baseline": {
+    "blindsight-0.24.1-py3-none-any.whl": "a0284801050814bca0f00ff385944d1b88a84a61d7e2d090f1cd0ede7576a12f",
+    "blindsight-0.24.1.tar.gz": "3c0102497ee3137f403ba9117180865a14a68c2269288d638233f8c3e29d320d"
+  },
+  "archive": {
+    "blindsight-0.24.1-py3-none-any.whl": "044563e654b18a10b4f1dfe2ada7793713a313b4e18367b91c25bf0595c9c639",
+    "blindsight-0.24.1.tar.gz": "e1b6cc955f79be30476c7e2e087bd1eea2ab5b2a2c6d5368aed448f136435d73"
+  }
+}

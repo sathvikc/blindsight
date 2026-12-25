@@ -1,0 +1,153 @@
+{
+  "gates": {
+    "abstentions": true,
+    "breadth": false,
+    "complete": true,
+    "false": false,
+    "families": false,
+    "jpeg": true,
+    "lead": false,
+    "leave_one_out": true,
+    "resources": true,
+    "synthetic": true,
+    "wrong_and_extra": false
+  },
+  "lead": -1,
+  "leaders": [
+    "axis5"
+  ],
+  "stats": {
+    "axis5": {
+      "document": 18,
+      "extra": 4,
+      "false": 1,
+      "graphic": 30,
+      "jpeg": 27,
+      "photo": 24,
+      "screen": 14,
+      "success": 86,
+      "synthetic": 4,
+      "wrong": 0
+    },
+    "blur5": {
+      "document": 16,
+      "extra": 16,
+      "false": 35,
+      "graphic": 21,
+      "jpeg": 20,
+      "photo": 24,
+      "screen": 9,
+      "success": 70,
+      "synthetic": 4,
+      "wrong": 0
+    },
+    "blur7": {
+      "document": 18,
+      "extra": 23,
+      "false": 28,
+      "graphic": 25,
+      "jpeg": 20,
+      "photo": 24,
+      "screen": 11,
+      "success": 78,
+      "synthetic": 4,
+      "wrong": 0
+    },
+    "candidate": {
+      "document": 18,
+      "extra": 9,
+      "false": 2,
+      "graphic": 30,
+      "jpeg": 26,
+      "photo": 24,
+      "screen": 13,
+      "success": 85,
+      "synthetic": 4,
+      "wrong": 0
+    },
+    "legacy": {
+      "extra": 0,
+      "false": 1,
+      "synthetic": 0,
+      "wrong": 0
+    },
+    "median5": {
+      "document": 16,
+      "extra": 3,
+      "false": 1,
+      "graphic": 25,
+      "jpeg": 28,
+      "photo": 24,
+      "screen": 13,
+      "success": 78,
+      "synthetic": 4,
+      "wrong": 0
+    },
+    "pm0.015": {
+      "document": 6,
+      "extra": 246,
+      "false": 38,
+      "graphic": 7,
+      "jpeg": 1,
+      "photo": 8,
+      "screen": 3,
+      "success": 24,
+      "synthetic": 3,
+      "wrong": 1
+    },
+    "pm0.03": {
+      "document": 3,
+      "extra": 100,
+      "false": 14,
+      "graphic": 7,
+      "jpeg": 1,
+      "photo": 5,
+      "screen": 3,
+      "success": 18,
+      "synthetic": 3,
+      "wrong": 2
+    },
+    "pm0.1": {
+      "extra": 0,
+      "false": 0,
+      "synthetic": 3,
+      "wrong": 0
+    },
+    "rgb1": {
+      "document": 6,
+      "extra": 137,
+      "false": 45,
+      "graphic": 9,
+      "jpeg": 0,
+      "photo": 8,
+      "screen": 6,
+      "success": 29,
+      "synthetic": 3,
+      "wrong": 0
+    },
+    "rgb5": {
+      "document": 6,
+      "extra": 394,
+      "false": 29,
+      "graphic": 11,
+      "jpeg": 2,
+      "photo": 8,
+      "screen": 6,
+      "success": 31,
+      "synthetic": 3,
+      "wrong": 0
+    },
+    "rgb8": {
+      "document": 9,
+      "extra": 73,
+      "false": 10,
+      "graphic": 13,
+      "jpeg": 9,
+      "photo": 9,
+      "screen": 6,
+      "success": 37,
+      "synthetic": 3,
+      "wrong": 1
+    }
+  }
+}

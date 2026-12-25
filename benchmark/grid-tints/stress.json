@@ -1,0 +1,179 @@
+[
+  {
+    "case": "patch",
+    "method": "candidate",
+    "cpu": 0.139581519,
+    "wall": 0.1395908449999297,
+    "rssKiB": 162464,
+    "result": {
+      "status": "measured",
+      "regions": [
+        {
+          "box": [
+            112,
+            384,
+            384,
+            536
+          ],
+          "support": 41344,
+          "mean": [
+            -9.77842,
+            3.96021,
+            -7.86179
+          ]
+        }
+      ],
+      "count": 1,
+      "truncated": false
+    }
+  },
+  {
+    "case": "islands",
+    "method": "candidate",
+    "cpu": 0.203516202,
+    "wall": 0.20401964299981046,
+    "rssKiB": 162484,
+    "result": {
+      "status": "measured",
+      "regions": [],
+      "count": 0,
+      "truncated": false
+    }
+  },
+  {
+    "case": "patch",
+    "method": "exact",
+    "cpu": 0.16358834899999997,
+    "wall": 0.14575809500001924,
+    "rssKiB": 137856,
+    "result": {
+      "count": 1
+    }
+  },
+  {
+    "case": "islands",
+    "method": "exact",
+    "cpu": 0.17778330800000003,
+    "wall": 0.1538373829998818,
+    "rssKiB": 137956,
+    "result": {
+      "count": 0
+    }
+  },
+  {
+    "case": "patch",
+    "method": "median5",
+    "cpu": 0.23394676200000003,
+    "wall": 0.21738124599983166,
+    "rssKiB": 178224,
+    "result": {
+      "count": 1
+    }
+  },
+  {
+    "case": "islands",
+    "method": "median5",
+    "cpu": 0.21338330500000002,
+    "wall": 0.19605634499998814,
+    "rssKiB": 178156,
+    "result": {
+      "count": 0
+    }
+  },
+  {
+    "case": "patch",
+    "method": "pixelmatch",
+    "cpu": 0.24894184599999997,
+    "wall": 0.4196183680001013,
+    "rssKiB": 142604,
+    "result": {
+      "boxes": [
+        0,
+        0,
+        1
+      ],
+      "node": [
+        {
+          "threshold": 0.1,
+          "count": 0,
+          "cpu": 0.053693,
+          "wall": 0.027713656000000014,
+          "rssKiB": 142604
+        },
+        {
+          "threshold": 0.03,
+          "count": 12800,
+          "cpu": 0.036438,
+          "wall": 0.02256354400000001,
+          "rssKiB": 142604
+        },
+        {
+          "threshold": 0.015,
+          "count": 42098,
+          "cpu": 0.026478,
+          "wall": 0.02652103200000002,
+          "rssKiB": 142604
+        }
+      ]
+    }
+  },
+  {
+    "case": "islands",
+    "method": "pixelmatch",
+    "cpu": 0.23959694799999998,
+    "wall": 0.5413679109999521,
+    "rssKiB": 142592,
+    "result": {
+      "boxes": [
+        0,
+        0,
+        0
+      ],
+      "node": [
+        {
+          "threshold": 0.1,
+          "count": 0,
+          "cpu": 0.061167,
+          "wall": 0.036194180999999985,
+          "rssKiB": 142592
+        },
+        {
+          "threshold": 0.03,
+          "count": 246005,
+          "cpu": 0.10509,
+          "wall": 0.08564091400000001,
+          "rssKiB": 142592
+        },
+        {
+          "threshold": 0.015,
+          "count": 290514,
+          "cpu": 0.100224,
+          "wall": 0.10027126299999997,
+          "rssKiB": 142592
+        }
+      ]
+    }
+  },
+  {
+    "case": "patch",
+    "method": "legacy",
+    "cpu": 1.332509369,
+    "wall": 0.6930775800001356,
+    "rssKiB": 312816,
+    "result": {
+      "count": 0,
+      "reason": null
+    }
+  },
+  {
+    "case": "islands",
+    "method": "legacy",
+    "cpu": 1.226694288,
+    "wall": 0.6377612629999021,
+    "rssKiB": 304964,
+    "result": {
+      "count": 0,
+      "reason": null
+    }
+  }
+]
