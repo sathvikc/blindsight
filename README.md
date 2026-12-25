@@ -115,7 +115,7 @@ if result.available:
     print([(m["kind"], m["state"]) for m in result.data["controls"]])
 ```
 
-The states describe visible interior ink, not whether a user selected something. See [what the states mean](https://github.com/sathvikc/blindsight/blob/4ece931f97473edbbc795b1bf905625dbe7e26d2/docs/reference/control-marks.md) and [measured results, including missed marks](https://github.com/sathvikc/blindsight/blob/4ece931f97473edbbc795b1bf905625dbe7e26d2/benchmark/control-proposal-only/README.md).
+The states describe visible interior ink, not whether a user selected something. See [what the states mean](https://github.com/sathvikc/blindsight/blob/149351b86bbd013e99bdc23d0e9afe9dfdc57210/docs/reference/control-marks.md) and [measured results, including missed marks](https://github.com/sathvikc/blindsight/blob/149351b86bbd013e99bdc23d0e9afe9dfdc57210/benchmark/control-proposal-only/README.md).
 
 ## What it extracts
 
