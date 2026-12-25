@@ -29,12 +29,13 @@ from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
                       has_alpha_data, load_measured_source, visual_rgba, orient_visual)
 from .formatter import alpha_notice, orientation_notice, validate_budget
-from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .modules import codes, load_registry
+from .modules.ocr import ORDER_NOTICE
 
 # Protocol revisions this server implements. The tools-only subset is
 # identical across them, so we accept any of these and echo it back;
@@ -65,6 +66,9 @@ _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "def
 
 _COORDINATE_PROP = {"type": "string", "enum": ["native", "display"], "default": "native",
                     "description": "Use decoder pixels (native), or apply EXIF for still JPEG/PNG/single-page classic TIFF. Use the same choice for overview and crop."}
+
+_OCR_ORDER_PROP = {"type": "string", "enum": ["spatial", "engine"], "default": "spatial",
+                   "description": "Existing spatial OCR order, or original Tesseract sequence and groups (not verified human order)."}
 
 _BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
 _FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}
@@ -106,6 +110,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
+                "ocr_order": _OCR_ORDER_PROP,
                 "codes_backend": {
                     "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
                     "description": "Reader for codes. zxing requires blindsight[codes].",
@@ -131,8 +136,9 @@ _TOOLS: list[dict[str, Any]] = [
         "name": "read_text",
         "description": (
             "Deep-read a text-heavy image (receipt, invoice, document scan, "
-            "screenshot, slide): full OCR in reading order with paragraph "
-            "breaks, plus any ruled tables reconstructed cell by cell. "
+            "screenshot, slide): OCR text with line and paragraph breaks, "
+            "plus any ruled tables reconstructed cell by cell. "
+            "Use ocr_order=engine to preserve the original Tesseract sequence, not verified human order. "
             "Handles tilted scans and light-on-dark text. Use this instead "
             "of describe_image when you only care about what the image says. "
             "Set include_positions=true to get each line's bounding box for "
@@ -144,6 +150,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
+                "ocr_order": _OCR_ORDER_PROP,
                 "include_positions": {
                     "type": "boolean",
                     "description": ("Also list each text line's relative "
@@ -171,6 +178,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
+                "ocr_order": _OCR_ORDER_PROP,
                 **_REGION_PROPS,
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "ocr_word_extents": {"type": "boolean", "default": False,
@@ -350,13 +358,14 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          crop: tuple[float, float, float, float] | None = None, *,
                          ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                          ocr_word_extents: bool = False, frame_index: int = 0,
-                         coordinate_frame: str = "native"):
+                         coordinate_frame: str = "native", ocr_order: str = "spatial"):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
     """
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
+    validate_ocr_order(ocr_order)
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
@@ -435,7 +444,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
         descriptor = extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
                                       ocr_word_extents=ocr_word_extents,
                                       frame_index=0 if region_info is not None else frame_index,
-                                      coordinate_frame="native" if region_info is not None else coordinate_frame)
+                                      coordinate_frame="native" if region_info is not None else coordinate_frame,
+                                      ocr_order=ocr_order)
         descriptor.source = label
         descriptor.region = region_info
         if region_info is not None:
@@ -480,14 +490,16 @@ def _tool_describe_image(args: dict[str, Any]) -> str:
                                       ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT),
                                       ocr_word_extents=args.get("ocr_word_extents", False),
                                       frame_index=args.get("frame_index", 0),
-                                      coordinate_frame=args.get("coordinate_frame", "native"))
+                                      coordinate_frame=args.get("coordinate_frame", "native"),
+                                      ocr_order=args.get("ocr_order", "spatial"))
     return _render_descriptor(descriptor, args)
 
 
 def _tool_read_text(args: dict[str, Any]) -> str:
     descriptor = _extract_from_source(args["source"],
                                       modules=["ocr", "tables"], frame_index=args.get("frame_index", 0),
-                                      coordinate_frame=args.get("coordinate_frame", "native"))
+                                      coordinate_frame=args.get("coordinate_frame", "native"),
+                                      ocr_order=args.get("ocr_order", "spatial"))
     ocr = descriptor.get("ocr")
     tables = descriptor.get("tables")
 
@@ -501,6 +513,9 @@ def _tool_read_text(args: dict[str, Any]) -> str:
             lines.insert(3, alpha_notice(descriptor.image_view))
     elif args.get("coordinate_frame") == "display" and descriptor.image_view is not None:
         lines.insert(3, alpha_notice(descriptor.image_view))
+
+    if ocr is not None and ocr.available and "reading_order" in ocr.data:
+        lines.append(ORDER_NOTICE)
 
     if ocr is None or not ocr.available:
         note = ocr.note if ocr is not None else "module missing"
@@ -556,7 +571,8 @@ def _tool_inspect_region(args: dict[str, Any]) -> str:
                                       ocr_word_limit=args.get("ocr_word_limit", DEFAULT_OCR_WORD_LIMIT),
                                       ocr_word_extents=args.get("ocr_word_extents", False),
                                       frame_index=args.get("frame_index", 0),
-                                      coordinate_frame=args.get("coordinate_frame", "native"))
+                                      coordinate_frame=args.get("coordinate_frame", "native"),
+                                      ocr_order=args.get("ocr_order", "spatial"))
     return _render_descriptor(descriptor, args)
 
 
@@ -619,6 +635,8 @@ def _tool_capabilities(_args: dict[str, Any]) -> str:
 def _pair_tool(args: dict[str, Any], operation, render, names=("query", "reference")) -> str:
     if args.get("coordinate_frame", "native") != "native":
         raise SourceError("pairwise operations do not accept display coordinates")
+    if args.get("ocr_order", "spatial") != "spatial":
+        raise SourceError("pairwise operations do not accept OCR order selection")
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")

@@ -68,3 +68,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** the browser/photo-viewer position of an asymmetrically encoded JPEG or PNG differs from native coordinates. Users should be able to ask for that coordinate frame rather than manually rotate or map each returned box.
 - **Alternatives:** always rotate (breaks existing coordinates), transform only returned bounding boxes (different OCR and image segmentation inputs), or require callers to write a new image (loses source metadata and costs an extra tool step).
 - **Trade-off:** explicit frame choice and an extra full-raster copy; no new dependency. Reject invalid/unverifiable IFD0 Orientation, later/animated frames, BigTIFF and unsupported formats. TIFF decoder transforms are not duplicated. Pairwise operations retain their existing contract. See [the frozen evidence](../../benchmark/display-coordinates/README.md).
+
+
+## Explicit engine OCR order (0.23.0)
+
+- **Decision:** retain existing spatial block sorting by default. Offer the actual winning OCR pass's engine sequence as an explicit choice, including real block/paragraph line ranges. Do not invent reading order or article structure.
+- **Reason:** independent human PAGE order and actual published multi-column pages found that we were reordering correctly sequenced native engine blocks. The default word center/extent stream already retains raw engine order; emitted text and line/paragraph boxes did not.
+- **Alternatives:** automatic XY-cut or Docstrum-like segmentation (additional evidence and ambiguous semantics), or unconditional default reorder (compatibility break and engine order can also be wrong).
+- **Trade-off:** extra linear grouping work and optional metadata, no extra OCR call. Keep derived layout's original spatial line priority. Engine order is not a human-order guarantee; missing or wrong recognized words remain. [Frozen evaluation](../../benchmark/ocr-engine-order/README.md).

@@ -51,6 +51,9 @@ class ImageContext:
     image_view: dict | None = None
     source_orientation: dict | None = None
     source_frame: dict | None = None
+    ocr_order: str = "spatial"
+    # The geometry-link pass preserves its original spatial-line priority.
+    ocr_spatial_line_boxes: list[dict] | None = None
 
     @property
     def visual_pil(self) -> Image.Image:

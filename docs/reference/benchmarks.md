@@ -48,3 +48,6 @@ The [same-scale patch search evaluation](../../benchmark/local-occurrences/READM
 The [vertical viewport overlap evaluation](../../benchmark/viewport-overlap/README.md) recovered 34/36 exact actual sandboxed browser scroll offsets across six source families, with zero wrong displacements; it abstains rather than claiming overlap where evidence is insufficient.
 
 The [display-coordinate evaluation](../../benchmark/display-coordinates/README.md) matched independent full and crop pixel references on six fresh oriented camera JPEGs and 29 controlled inputs. Native output matched only 11/35 display references because it deliberately keeps the original decoder frame. Five unsupported/invalid controls refused; all 35 native descriptors remained unchanged. This tests coordinates, not general OCR accuracy.
+
+
+The [engine-order evaluation](../../benchmark/ocr-engine-order/README.md) compares actual winning OCR observations on five independent authored multi-column body scopes and separate controls. Explicit engine sequence recovered all graded cross-zone line pairs in the five scopes versus substantially interleaved default spatial block sorting. Text recognition itself is unchanged; complex layouts and missed words remain limitations.

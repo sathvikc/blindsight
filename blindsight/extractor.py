@@ -20,7 +20,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
             enable_plugins: bool = False, *, codes_backend: str = "opencv",
             ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
             ocr_word_extents: bool = False, frame_index: int = 0,
-            coordinate_frame: str = "native") -> ImageDescriptor:
+            coordinate_frame: str = "native", ocr_order: str = "spatial") -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -36,6 +36,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
         ocr_word_limit: Limit returned OCR word centers (80–2000, default 80).
             Does not limit recognized text or line boxes.
         ocr_word_extents: Include measured word quadrilaterals and native confidence.
+        ocr_order: "spatial" (default), or preserve original winning Tesseract "engine" sequence.
         frame_index: Zero-based decoder index (default 0); bounded later-frame GIF/WebP selection.
         coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page classic TIFF).
 
@@ -44,12 +45,14 @@ def extract(path: str, modules: Iterable[str] | None = None,
     """
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
+    validate_ocr_order(ocr_order)
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
     registry = load_registry(enable_plugins=enable_plugins)
     selected = resolve_modules(registry, modules, codes_backend)
     return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
-                            ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame)
+                            ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame,
+                            ocr_order=ocr_order)
 
 
 class SelectionError(ValueError):
@@ -64,6 +67,11 @@ def validate_ocr_word_limit(value: int) -> None:
 def validate_ocr_word_extents(value: bool) -> None:
     if type(value) is not bool:
         raise SelectionError("ocr_word_extents must be a boolean")
+
+
+def validate_ocr_order(value: str) -> None:
+    if type(value) is not str or value not in ("spatial", "engine"):
+        raise SelectionError("ocr_order must be spatial or engine")
 
 
 def validate_frame_index(value: int) -> None:
@@ -105,22 +113,24 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
 def extract_selected(path: str, selected: list, codes_backend: str, *,
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                      ocr_word_extents: bool = False, frame_index: int = 0,
-                     coordinate_frame: str = "native") -> ImageDescriptor:
+                     coordinate_frame: str = "native", ocr_order: str = "spatial") -> ImageDescriptor:
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
+    validate_ocr_order(ocr_order)
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
     ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame)
     ctx.codes_backend = codes_backend
     ctx.ocr_word_limit = ocr_word_limit
     ctx.ocr_word_extents = ocr_word_extents
+    ctx.ocr_order = ocr_order
     results = [_run_module(module, ctx) for module in selected]
 
     # Derived cross-module section: link OCR text to the regions it sits in.
     # Built after the modules so it never affects their independence; absent
     # when either side is unavailable or empty.
-    linked = layout.build(results, ctx.layout_region_masks)
+    linked = layout.build(results, ctx.layout_region_masks, spatial_line_boxes=ctx.ocr_spatial_line_boxes)
     if linked is not None:
         anchor = next(
             (i for i, r in enumerate(results) if r.name == "regions"), None)

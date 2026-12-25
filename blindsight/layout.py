@@ -112,7 +112,8 @@ def _label_baseline(group: dict[str, Any],
 
 
 def build(results: list[ModuleResult],
-          masks: list[np.ndarray | None] | None = None) -> ModuleResult | None:
+          masks: list[np.ndarray | None] | None = None, *,
+          spatial_line_boxes: list[dict[str, Any]] | None = None) -> ModuleResult | None:
     """Derive the layout section, or ``None`` when there is nothing to link.
 
     Contract: an *available* OCR result always carries ``line_boxes`` and
@@ -129,6 +130,10 @@ def build(results: list[ModuleResult],
         return None
 
     line_boxes = ocr.data["line_boxes"]
+    # Explicit engine-order text must not change which geometric associations
+    # get the existing first-eight spatial priority.
+    if spatial_line_boxes is not None:
+        line_boxes = spatial_line_boxes
     regions = reg.data["regions"]
     if not line_boxes or not regions:
         return None

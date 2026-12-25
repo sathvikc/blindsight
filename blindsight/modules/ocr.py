@@ -2,7 +2,7 @@
 
 Optional module. It degrades gracefully to "unavailable" when either the ``pytesseract`` Python package or the system ``tesseract`` binary is missing, so the rest of the descriptor is unaffected. Word-level confidences are aggregated into a single reliability hint, and the dominant text block's position and relative size are reported.
 
-Words are reassembled in reading order from Tesseract's block/paragraph/line indices rather than raw detection order; line *and* paragraph structure are preserved in the output, and side-by-side blocks (columns) are kept contiguous instead of interleaved.
+Words are reassembled from Tesseract's block/paragraph/line indices. The default prioritizes block top-left position and keeps each block together; separate blocks in a column can interleave. Explicit engine order instead preserves the winning Tesseract sequence, without verifying human reading order.
 
 Hard images get extra candidate passes, each targeting a specific classical failure mode:
 
@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import math
+from itertools import groupby
 from typing import Any, Callable, Iterator
 
 import cv2
@@ -26,6 +27,7 @@ from ..geometry import region_name
 
 NAME = "ocr"
 TITLE = "OCR"
+ORDER_NOTICE = "reading order: Tesseract engine sequence (not verified human order)"
 
 _LOW_CONF = 75.0   # below this mean confidence, candidate passes are attempted
 _UPSCALE = 2.0     # magnification for the binarized/inverted passes
@@ -92,20 +94,30 @@ def _extract_words(pil: Image.Image) -> list[dict[str, Any]]:
     return words
 
 
-def _order_lines(words: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def _order_lines(words: list[dict[str, Any]], *, order: str = "spatial") -> list[dict[str, Any]]:
     """Reassemble words into reading-ordered lines.
 
-    Words are grouped by their (block, paragraph, line) key and ordered left to right within a line. Lines are then ordered block-first: blocks sort by their top-left corner, and lines sort spatially *within* their block. For a single column this is identical to a plain top-to-bottom sort; for side-by-side columns it keeps each column contiguous instead of interleaving the two texts line by line.
+    Words are grouped by their (block, paragraph, line) key and ordered left to right within a line. Lines are then ordered block-first: blocks sort by their top-left corner, and lines sort spatially *within* their block. This keeps each individual block contiguous, but separate blocks across columns may interleave, especially if they start at different heights.
 
     Each record carries a ``para`` key (block, paragraph) so callers can recover paragraph structure from the flat line list.
+    Engine order is an explicit alternative: preserve the native winning pass sequence without spatial reordering or human-order inference.
     """
-    grouped: dict[tuple[int, int, int], list[dict[str, Any]]] = {}
-    for w in words:
-        grouped.setdefault(w["line"], []).append(w)
+    if order == "engine":
+        # Preserve contiguous native line runs and word order exactly. Do
+        # not sort by position or merge a repeated noncontiguous line key.
+        runs = ((key, list(group)) for key, group in groupby(words, key=lambda w: w["line"]))
+    elif order == "spatial":
+        grouped: dict[tuple[int, int, int], list[dict[str, Any]]] = {}
+        for w in words:
+            grouped.setdefault(w["line"], []).append(w)
+        runs = grouped.items()
+    else:
+        raise ValueError("ocr_order must be spatial or engine")
 
     records: list[dict[str, Any]] = []
-    for key, ws in grouped.items():
-        ws.sort(key=lambda w: w["left"])
+    for key, ws in runs:
+        if order == "spatial":
+            ws.sort(key=lambda w: w["left"])
         records.append({
             "text": " ".join(w["text"] for w in ws),
             "left": min(w["left"] for w in ws),
@@ -114,6 +126,9 @@ def _order_lines(words: list[dict[str, Any]]) -> list[dict[str, Any]]:
             "bottom": max(w["top"] + w["height"] for w in ws),
             "para": key[:2],
         })
+
+    if order == "engine":
+        return records
 
     block_bbox: dict[int, tuple[int, int]] = {}
     for r in records:
@@ -135,6 +150,22 @@ def _paragraphs(line_records: list[dict[str, Any]]) -> list[list[str]]:
             current_key = r["para"]
         paras[-1].append(r["text"])
     return paras
+
+
+def _engine_order_evidence(records: list[dict[str, Any]]) -> dict[str, Any]:
+    """The engine's contiguous block/paragraph runs, not inferred articles."""
+    blocks = []
+    for block_id, group in groupby(enumerate(records), key=lambda item: item[1]["para"][0]):
+        items = list(group)
+        paragraphs = []
+        for para_id, part in groupby(items, key=lambda item: item[1]["para"][1]):
+            positions = list(part)
+            paragraphs.append({"paragraph_id": para_id,
+                               "line_range": [positions[0][0], positions[-1][0] + 1]})
+        blocks.append({"block_id": block_id,
+                       "line_range": [items[0][0], items[-1][0] + 1],
+                       "paragraphs": paragraphs})
+    return {"mode": "engine", "human_order_verified": False, "blocks": blocks}
 
 
 def _to_gray(pil: Image.Image) -> np.ndarray:
@@ -315,6 +346,7 @@ def _word_extent(word: dict[str, Any], width: int, height: int) -> dict[str, Any
 
 
 def run(ctx: ImageContext) -> dict[str, Any]:
+    ctx.ocr_spatial_line_boxes = None
     if pytesseract is None:
         raise ModuleUnavailable("pytesseract is not installed (pip install pytesseract)")
 
@@ -349,9 +381,12 @@ def run(ctx: ImageContext) -> dict[str, Any]:
                 "word_boxes": [], "word_count": 0, "word_boxes_count": 0,
                 "word_boxes_truncated": False, "confidence": None,
                 "position": None, "size": None, "pass": used_pass,
-                **({"word_extents": []} if ctx.ocr_word_extents else {})}
+                **({"word_extents": []} if ctx.ocr_word_extents else {}),
+                **({"reading_order": _engine_order_evidence([])} if ctx.ocr_order == "engine" else {})}
 
-    line_records = _order_lines(words)
+    spatial_records = _order_lines(words)
+    line_records = (_order_lines(words, order="engine")
+                    if ctx.ocr_order == "engine" else spatial_records)
     line_texts = [r["text"] for r in line_records]
     paragraphs = _paragraphs(line_records)
     avg_conf = round(_conf_mass(words) / len(words), 1)
@@ -364,12 +399,15 @@ def run(ctx: ImageContext) -> dict[str, Any]:
     def _rel(value: float, extent: int) -> float:
         return round(value / max(extent, 1), 3)
 
-    line_boxes = [
-        {"text": r["text"],
-         "x0": _rel(r["left"], img_w), "y0": _rel(r["top"], img_h),
-         "x1": _rel(r["right"], img_w), "y1": _rel(r["bottom"], img_h)}
-        for r in line_records
-    ]
+    def boxes(records):
+        return [{"text": r["text"],
+                 "x0": _rel(r["left"], img_w), "y0": _rel(r["top"], img_h),
+                 "x1": _rel(r["right"], img_w), "y1": _rel(r["bottom"], img_h)}
+                for r in records]
+
+    line_boxes = boxes(line_records)
+    if ctx.ocr_order == "engine":
+        ctx.ocr_spatial_line_boxes = boxes(spatial_records)
     word_boxes = [
         {"text": w["text"],
          "cx": _rel(w["left"] + w["width"] / 2, img_w),
@@ -399,19 +437,22 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         "position": position,
         "size": size,
         "pass": used_pass,
+        **({"reading_order": _engine_order_evidence(line_records)} if ctx.ocr_order == "engine" else {}),
         **({"numeric_disagreements": conflicts} if conflicts else {}),
     }
 
 
 def render(data: dict[str, Any]) -> list[str]:
+    notice = [ORDER_NOTICE] if "reading_order" in data else []
     if data["word_count"] == 0:
-        return ["text: (none detected)"]
+        return [*notice, "text: (none detected)"]
     reliability = "reliable" if (data["confidence"] or 0) >= 75 and not data.get("numeric_disagreements") else "uncertain"
     # Lines join with " / ", paragraph breaks with " // " — one string, but the
     # document's structure survives for the model to read.
     paragraphs = data.get("paragraphs") or [data.get("lines") or [data["text"]]]
     text_repr = " // ".join(" / ".join(para) for para in paragraphs)
     lines = [
+        *notice,
         f'text: "{text_repr}"',
         f"confidence: {data['confidence']}% ({reliability})",
         f"position: {data['position']}",

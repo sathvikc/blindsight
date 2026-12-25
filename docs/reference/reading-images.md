@@ -37,6 +37,26 @@ Use `codes_backend="zxing"` with `extract` or add `"codes_backend":"zxing"` to M
 - A checksum can pass on a wrong label. OpenCV checks for repeated UPC-A bar-width contradictions. ZXing filters weaker conflicting EAN-13 readings on continuous bars. Both can miss real labels. Verify important reads against the package.
 - A missed or damaged label may need a closer crop. [See the decoder evaluation](../../benchmark/codes/README.md) for the exact test images, errors, timing and limits.
 
+## Preserve OCR engine order
+
+The default OCR text sorts detected blocks by their top-left position. On pages with several paragraphs in adjacent columns, this can interleave otherwise correctly recognized blocks. Use the original Tesseract sequence explicitly:
+
+```python
+from blindsight import extract
+
+d = extract("report.png", modules=["ocr"], ocr_order="engine")
+ocr = d.get("ocr")
+print(ocr.data["text"] if ocr.available else ocr.note)
+```
+
+CLI: `blindsight report.png -m ocr --ocr-order engine -f json`. MCP: set `"ocr_order":"engine"` in `describe_image`, `read_text` or `inspect_region`. `spatial` is the unchanged default.
+
+Engine mode changes the order of `text`, `lines`, `paragraphs` and `line_boxes` together. JSON `reading_order` records the actual engine's contiguous block and paragraph runs, with their native IDs and zero-based, end-exclusive `line_range` indices into `lines` / `line_boxes`. A block is an OCR engine group, not a semantic article, form field or section. `human_order_verified: false` is always explicit; an inset, table, side panel or complex page may not have a unique human order.
+
+The recognized words, confidence, original word center/extent order, caps and OCR pass selection are unchanged. This adds no OCR call. Tables, diagrams and geometry modules, including the derived layout's spatial link priority, are unchanged. A crop gets its own engine sequence. Missing words and wrong text remain missing or wrong.
+
+[Run the staggered-column example](../../examples/ocr-engine-order/README.md) and [see the independent real-page evidence](../../benchmark/ocr-engine-order/README.md).
+
 ## Locate words in dense documents
 
 OCR returns full recognized text and line boxes. Individual word centers in JSON are limited to 80 by default. `word_count` is the total recognized word count; `word_boxes_count` is the number of centers returned, and `word_boxes_truncated` tells you whether more recognized words lack returned centers. This is not an estimate of unread or misrecognized words.

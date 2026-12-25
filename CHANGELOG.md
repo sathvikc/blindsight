@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.23.0] — Unreleased
+
+### Added
+
+- Opt in to original Tesseract sequence with `ocr_order="engine"` using Python, CLI or MCP (including crops). Emitted text, lines, paragraphs and line boxes follow the winning OCR pass's actual sequence; JSON includes native block/paragraph line ranges, explicitly not verified human order. No extra OCR call, default change or geometry-module reordering. [Example and limits](examples/ocr-engine-order/README.md).
+
 ## [0.22.1] — Unreleased
 
 ### Fixed

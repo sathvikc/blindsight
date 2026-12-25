@@ -36,6 +36,8 @@ if ocr is not None and ocr.available:
 
 The committed [full QR-code descriptor](../../examples/results/qr_code.descriptor.txt) shows all default sections on the original example. It is a historical snapshot; output can differ by environment.
 
+For a multi-column document, try `extract("report.png", ocr_order="engine")` or `blindsight report.png --ocr-order engine` to preserve the original Tesseract sequence rather than the default spatial block order. [Engine groups and limits](../reference/reading-images.md#preserve-ocr-engine-order).
+
 ## Locate a crop in an image
 
 Use `blindsight crop.jpg --locate-in original.jpg -f json` or `locate_image("crop.jpg", "original.jpg")`. This is a separate, explicit local two-image operation, not a descriptor module. See [the result contract](../reference/image-location.md).

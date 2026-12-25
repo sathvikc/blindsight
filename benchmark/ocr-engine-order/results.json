@@ -1,0 +1,336 @@
+{
+  "gate_pass": true,
+  "independent_measurable": 5,
+  "independent_mean_spatial": 0.3129352291089818,
+  "independent_mean_engine": 1.0,
+  "mean_uplift_excluding_highest": 0.629664296947106,
+  "grouping_median_seconds": {
+    "spatial": 0.0002268379998895398,
+    "engine": 0.0001777139996193
+  },
+  "cases": [
+    {
+      "id": "mmwr-3",
+      "kind": "positive",
+      "family": "CDC MMWR",
+      "word_count": 808,
+      "line_count": 96,
+      "graded_lines": 91,
+      "spatial_accuracy": 0.15087040618955516,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.5024177949709865,
+      "raw_word_accuracy": 1.0,
+      "anchors": {
+        "To determine whether the severity": true,
+        "Prevalence of CAP-Associated Pediatric Hospitalizations": true,
+        "highest total number and proportion": true,
+        "Discussion": true
+      },
+      "ocr_calls": 1,
+      "uplift": 0.8491295938104448
+    },
+    {
+      "id": "noaa-4",
+      "kind": "positive",
+      "family": "NOAA scanned technical memo",
+      "word_count": 644,
+      "line_count": 89,
+      "graded_lines": 88,
+      "spatial_accuracy": 0.5124223602484472,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.5212215320910973,
+      "raw_word_accuracy": 1.0,
+      "anchors": {
+        "REPORTED FISHING LOCATIONS IN 1998": true,
+        "CPUE DATA": true,
+        "The data summarized here are considered": true,
+        "SWORDFISH STOCK STATUS": true
+      },
+      "ocr_calls": 1,
+      "uplift": 0.48757763975155277
+    },
+    {
+      "id": "usda-2",
+      "kind": "positive",
+      "family": "USDA Forest Service",
+      "word_count": 459,
+      "line_count": 57,
+      "graded_lines": 57,
+      "spatial_accuracy": 0.42487684729064035,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.48275862068965514,
+      "raw_word_accuracy": 1.0,
+      "anchors": {
+        "Monitoring Phases": true,
+        "Short-term Monitoring": true,
+        "How do treatments affect carbon storage": true,
+        "Source": true,
+        "Citation": false
+      },
+      "ocr_calls": 1,
+      "uplift": 0.5751231527093597
+    },
+    {
+      "id": "nara-4-article",
+      "kind": "positive",
+      "family": "National Archives newsletter",
+      "word_count": 204,
+      "line_count": 50,
+      "graded_lines": 49,
+      "spatial_accuracy": 0.393173198482933,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.4348925410872313,
+      "raw_word_accuracy": 1.0,
+      "anchors": {
+        "Records Management Training Re-starts": true,
+        "Knowledge Area 4": true,
+        "We will also be offering Electronic": true
+      },
+      "ocr_calls": 1,
+      "uplift": 0.606826801517067
+    },
+    {
+      "id": "nist-1-body",
+      "kind": "positive",
+      "family": "Journal of Research NIST",
+      "word_count": 193,
+      "line_count": 25,
+      "graded_lines": 25,
+      "spatial_accuracy": 0.08333333333333337,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.5064102564102564,
+      "raw_word_accuracy": 1.0,
+      "anchors": {
+        "In a previous paper": true,
+        "radiometers that have uncertainties": true,
+        "In the study reported here": true
+      },
+      "ocr_calls": 1,
+      "uplift": 0.9166666666666666
+    },
+    {
+      "id": "nasa-2",
+      "kind": "single",
+      "family": "NASA fact sheet",
+      "word_count": 468,
+      "line_count": 37,
+      "graded_lines": 0,
+      "spatial_accuracy": null,
+      "engine_accuracy": null,
+      "topdown_accuracy": null,
+      "raw_word_accuracy": null,
+      "anchors": {
+        "Key Questions": false,
+        "Focus Areas": true
+      },
+      "ocr_calls": 1
+    },
+    {
+      "id": "cdc-timeline",
+      "kind": "ambiguous",
+      "family": "CDC educational brochure",
+      "word_count": 408,
+      "line_count": 56,
+      "graded_lines": 0,
+      "spatial_accuracy": null,
+      "engine_accuracy": null,
+      "topdown_accuracy": null,
+      "raw_word_accuracy": null,
+      "anchors": {},
+      "ocr_calls": 1
+    },
+    {
+      "id": "nist-2-mixed",
+      "kind": "ambiguous",
+      "family": "Journal of Research NIST",
+      "word_count": 607,
+      "line_count": 78,
+      "graded_lines": 0,
+      "spatial_accuracy": null,
+      "engine_accuracy": null,
+      "topdown_accuracy": null,
+      "raw_word_accuracy": null,
+      "anchors": {},
+      "ocr_calls": 1
+    },
+    {
+      "id": "wiki-sidebar",
+      "kind": "ambiguous",
+      "family": "Wikipedia screenshot",
+      "word_count": 1282,
+      "line_count": 115,
+      "graded_lines": 0,
+      "spatial_accuracy": null,
+      "engine_accuracy": null,
+      "topdown_accuracy": null,
+      "raw_word_accuracy": null,
+      "anchors": {},
+      "ocr_calls": 1
+    },
+    {
+      "id": "bhl-951",
+      "kind": "supplement",
+      "family": "BHL Reeve same-book supplement",
+      "word_count": 479,
+      "line_count": 84,
+      "graded_lines": 82,
+      "spatial_accuracy": 0.7920822942643392,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.7646508728179551,
+      "raw_word_accuracy": 1.0,
+      "anchors": {},
+      "ocr_calls": 1,
+      "uplift": 0.20791770573566082
+    },
+    {
+      "id": "bhl-952",
+      "kind": "supplement",
+      "family": "BHL Reeve same-book supplement",
+      "word_count": 392,
+      "line_count": 69,
+      "graded_lines": 65,
+      "spatial_accuracy": 0.7153614457831325,
+      "engine_accuracy": 0.998995983935743,
+      "topdown_accuracy": 0.7274096385542168,
+      "raw_word_accuracy": 0.9997736019923025,
+      "anchors": {},
+      "ocr_calls": 1,
+      "uplift": 0.2836345381526104
+    },
+    {
+      "id": "bhl-959",
+      "kind": "supplement",
+      "family": "BHL Reeve same-book supplement",
+      "word_count": 656,
+      "line_count": 90,
+      "graded_lines": 89,
+      "spatial_accuracy": 0.6423297785069729,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.7571780147662018,
+      "raw_word_accuracy": 1.0,
+      "anchors": {},
+      "ocr_calls": 1,
+      "uplift": 0.3576702214930271
+    },
+    {
+      "id": "enp-fraktur-1",
+      "kind": "challenge",
+      "family": "ENP German newspaper",
+      "word_count": 371,
+      "line_count": 56,
+      "graded_lines": 31,
+      "spatial_accuracy": 0.875,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.8630952380952381,
+      "raw_word_accuracy": 0.9993229213686016,
+      "anchors": {},
+      "ocr_calls": 2,
+      "uplift": 0.125
+    },
+    {
+      "id": "drawn-staggered",
+      "kind": "synthetic-positive",
+      "family": "controlled",
+      "word_count": 68,
+      "line_count": 18,
+      "graded_lines": 18,
+      "spatial_accuracy": 0.26249999999999996,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.3375,
+      "raw_word_accuracy": 1.0,
+      "anchors": {
+        "First section begins here": true,
+        "Second section follows": true
+      },
+      "ocr_calls": 1,
+      "uplift": 0.7375
+    },
+    {
+      "id": "drawn-three",
+      "kind": "synthetic-positive",
+      "family": "controlled",
+      "word_count": 42,
+      "line_count": 15,
+      "graded_lines": 15,
+      "spatial_accuracy": 0.6133333333333333,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 0.5733333333333333,
+      "raw_word_accuracy": 1.0,
+      "anchors": {
+        "SECTION A": true,
+        "SECTION B": true,
+        "SECTION C": true
+      },
+      "ocr_calls": 1,
+      "uplift": 0.3866666666666667
+    },
+    {
+      "id": "drawn-full-title",
+      "kind": "synthetic-positive",
+      "family": "controlled",
+      "word_count": 68,
+      "line_count": 11,
+      "graded_lines": 4,
+      "spatial_accuracy": 1.0,
+      "engine_accuracy": 1.0,
+      "topdown_accuracy": 1.0,
+      "raw_word_accuracy": 0.7370343316289263,
+      "anchors": {
+        "FIELD TEST REPORT": true,
+        "END OF FIELD TEST": true
+      },
+      "ocr_calls": 1,
+      "uplift": 0.0
+    },
+    {
+      "id": "drawn-single",
+      "kind": "single",
+      "family": "controlled",
+      "word_count": 43,
+      "line_count": 11,
+      "graded_lines": 0,
+      "spatial_accuracy": null,
+      "engine_accuracy": null,
+      "topdown_accuracy": null,
+      "raw_word_accuracy": null,
+      "anchors": {
+        "A SINGLE COLUMN": true
+      },
+      "ocr_calls": 1
+    },
+    {
+      "id": "drawn-table",
+      "kind": "ambiguous",
+      "family": "controlled",
+      "word_count": 8,
+      "line_count": 2,
+      "graded_lines": 0,
+      "spatial_accuracy": null,
+      "engine_accuracy": null,
+      "topdown_accuracy": null,
+      "raw_word_accuracy": null,
+      "anchors": {},
+      "ocr_calls": 1
+    },
+    {
+      "id": "drawn-inset",
+      "kind": "ambiguous",
+      "family": "controlled",
+      "word_count": 50,
+      "line_count": 14,
+      "graded_lines": 0,
+      "spatial_accuracy": null,
+      "engine_accuracy": null,
+      "topdown_accuracy": null,
+      "raw_word_accuracy": null,
+      "anchors": {},
+      "ocr_calls": 1
+    },
+    {
+      "id": "drawn-blank",
+      "kind": "blank",
+      "empty": true,
+      "ocr_calls": 2
+    }
+  ]
+}
