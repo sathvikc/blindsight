@@ -86,6 +86,17 @@ print([m["box_pixels"] for m in result["matches"]])
 
 Find distinct same-scale raster appearances, not objects. [Usage](https://github.com/sathvikc/blindsight/blob/d4e5ae8cad4e4bacdfc5619a32612a3f0bff8693/docs/reference/image-occurrences.md) and [frozen results](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/benchmark/local-occurrences/README.md): 46/54 non-anchor real patches versus 43/54 for exact pixel equality; eight patches missed and no false matches on these particular images.
 
+## Locate pixels of a color
+
+```python
+from blindsight import measure_color_regions
+
+result = measure_color_regions("chart.png", "#002b5c", min_pixels=16)
+print(result["matched_pixels"], result["regions"])
+```
+
+Find exact or tolerance-matched RGB pixels and connected-region bounds at native resolution. In a [published CDC chart](https://github.com/sathvikc/blindsight/blob/c745b40f6ee795fcfb4085cdbfb66a83654b99a1/docs/reference/color-regions.md), the navy query finds three bars **and their legend swatch**, not four data values. [Measured scope and results](https://github.com/sathvikc/blindsight/blob/c745b40f6ee795fcfb4085cdbfb66a83654b99a1/benchmark/color-region-query/README.md).
+
 ## Find salient visual differences
 
 ```python
