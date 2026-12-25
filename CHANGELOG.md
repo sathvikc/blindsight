@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.22.1] — Unreleased
+
+### Fixed
+
+- Explicit display coordinates require a verifiable classic IFD0 Orientation entry if present, and agreement with the decoder. Refuse malformed or duplicate entries, unreadable/out-of-bounds tables and BigTIFF instead of silently declaring identity after a decoder discards a tag. Native and pairwise loading are unchanged. [Precision follow-up](benchmark/display-coordinates/IFD0-PRECISION.md).
+
 ## [0.22.0] — Unreleased
 
 ### Added

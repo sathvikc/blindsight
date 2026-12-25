@@ -38,4 +38,4 @@ OMP_THREAD_LIMIT=1 OPENBLAS_NUM_THREADS=1 python benchmark/display-coordinates/m
 python benchmark/display-coordinates/verify.py /tmp/display-fixtures
 ```
 
-The predeclared gate required exact real and controlled pixel/crop results, actual module parity, correct refusals and no default regressions. It passes. The generated evidence is not a recognition-accuracy benchmark. The final supported scope is still JPEG, PNG and single-page TIFF; later animation frames and other formats are refused when display coordinates are requested.
+The predeclared gate required exact real and controlled pixel/crop results, actual module parity, correct refusals and no default regressions. It passes. The generated evidence is not a recognition-accuracy benchmark. The supported 0.22.0 scope was still JPEG, PNG and single-page TIFF; later animation frames and other formats are refused when display coordinates are requested. See [0.22.1 IFD0 precision follow-up](IFD0-PRECISION.md) for explicit malformed metadata and BigTIFF refusals.

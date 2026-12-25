@@ -37,7 +37,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
             Does not limit recognized text or line boxes.
         ocr_word_extents: Include measured word quadrilaterals and native confidence.
         frame_index: Zero-based decoder index (default 0); bounded later-frame GIF/WebP selection.
-        coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page TIFF).
+        coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page classic TIFF).
 
     Returns:
         An :class:`ImageDescriptor` with one result per requested module.

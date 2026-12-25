@@ -8,6 +8,8 @@ or OpenCV's BGR) without re-decoding the file.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from io import BytesIO
+import struct
 import warnings
 
 import numpy as np
@@ -146,6 +148,56 @@ _EXIF_TRANSFORMS = {
 }
 
 
+def _read_ifd0_orientation(stream) -> int | None:
+    """Check only the classic TIFF IFD0 Orientation entry, not other tag payloads.
+
+    A decoder may discard malformed entries and report no tag. Read at most
+    the 16-bit entry count (65,535 * 12 bytes), with bounds and cursor restore.
+    BigTIFF and unreadable IFD0 are not verified by this narrow check.
+    """
+    position = stream.tell()
+    try:
+        stream.seek(0, 2)
+        size = stream.tell()
+        stream.seek(0)
+        header = stream.read(8)
+        if len(header) != 8 or header[:2] not in (b"II", b"MM"):
+            raise ValueError("unrecognized TIFF/EXIF header")
+        endian = "<" if header[:2] == b"II" else ">"
+        magic, offset = struct.unpack(endian + "HI", header[2:])
+        if magic != 42:
+            raise ValueError("display coordinates require classic TIFF/EXIF IFD0 (not BigTIFF)")
+        if offset < 8 or offset + 2 > size:
+            raise ValueError("IFD0 offset outside source metadata")
+        stream.seek(offset)
+        count_data = stream.read(2)
+        if len(count_data) != 2:
+            raise ValueError("truncated IFD0 entry count")
+        count = struct.unpack(endian + "H", count_data)[0]
+        length = count * 12
+        # The table must include the next-IFD pointer, but never follow it.
+        if offset + 2 + length + 4 > size:
+            raise ValueError("IFD0 table outside source metadata")
+        entries = stream.read(length)
+        if len(entries) != length:
+            raise ValueError("truncated IFD0 table")
+        code = None
+        found = False
+        for pos in range(0, length, 12):
+            tag, field_type, field_count = struct.unpack_from(endian + "HHI", entries, pos)
+            if tag != 274:
+                continue
+            if found:
+                raise ValueError("duplicate IFD0 Orientation entries")
+            found = True
+            if field_type != 3 or field_count != 1:
+                raise ValueError("IFD0 Orientation must be one SHORT value")
+            code = struct.unpack_from(endian + "H", entries, pos + 8)[0]
+        return code
+    finally:
+        stream.seek(position)
+
+
 def _orientation_tag(image: Image.Image, *, strict: bool = False):
     try:
         if strict:
@@ -156,20 +208,33 @@ def _orientation_tag(image: Image.Image, *, strict: bool = False):
                 # Reparse available raw metadata, not the image pixels, before
                 # accepting the decoder's orientation or absent-tag report.
                 raw_exif = image.info.get("exif") if image.format in ("JPEG", "PNG") else None
-                if raw_exif is not None:
+                if image.format == "TIFF":
+                    fp = getattr(image, "fp", None)
+                    if fp is None:
+                        raise ValueError("original TIFF IFD0 unavailable")
+                    raw_code = _read_ifd0_orientation(fp)
+                elif raw_exif is not None:
+                    if not isinstance(raw_exif, bytes):
+                        raise ValueError("raw EXIF bytes unavailable")
+                    tiff = raw_exif[6:] if raw_exif.startswith(b"Exif\0\0") else raw_exif
+                    raw_code = _read_ifd0_orientation(BytesIO(tiff))
                     parsed = Image.Exif()
                     parsed.load(raw_exif)
                     parsed.get(274)
+                else:
+                    raw_code = None
                 value = image.getexif().get(274)
             if recorded:
                 raise ValueError("cannot verify source EXIF orientation")
+            if raw_code != value:
+                raise ValueError("IFD0 Orientation disagrees with decoder-reported orientation")
             return value
         return image.getexif().get(274)
-    except Exception:
+    except Exception as exc:
         # Malformed optional metadata must not break unrelated visual modules.
         # The TIFF decoder's own handling of corrupt headers can still raise.
         if strict:
-            raise ValueError("cannot read source EXIF orientation")
+            raise ValueError(f"cannot read source EXIF orientation: {exc}") from exc
         if image.format == "TIFF":
             return image.tag_v2.get(274)
         return None
@@ -197,7 +262,7 @@ def validate_coordinate_frame(value: str, frame_index: int = 0) -> None:
 def display_orientation(image: Image.Image, view: dict | None) -> dict:
     """Select the display contract only after examining the original tag."""
     if view is None:
-        # A decoder that reports no orientation implies identity, not an EXIF tag.
+        # Verified absence of the raw and decoder-reported orientation is identity.
         size = list(image.size)
         return {"code": None, "valid": None, "transform": "identity",
                 "encoded_size": size, "display_size": size, "decoded_size": size,

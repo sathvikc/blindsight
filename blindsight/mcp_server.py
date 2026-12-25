@@ -64,7 +64,7 @@ _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "def
                "description": "Decoder frame index; later GIF/WebP only. APNG index 0 may be a fallback image."}
 
 _COORDINATE_PROP = {"type": "string", "enum": ["native", "display"], "default": "native",
-                    "description": "Use decoder pixels (native), or apply EXIF for still JPEG/PNG/single-page TIFF. Use the same choice for overview and crop."}
+                    "description": "Use decoder pixels (native), or apply EXIF for still JPEG/PNG/single-page classic TIFF. Use the same choice for overview and crop."}
 
 _BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
 _FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}

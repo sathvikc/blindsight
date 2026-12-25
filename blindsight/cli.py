@@ -48,7 +48,7 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--frame-index", type=int, default=0,
                         help="decoder frame index (0 default); later GIF/WebP frames only, 0–31")
     parser.add_argument("--coordinate-frame", choices=("native", "display"), default="native",
-                        help="native decoder coordinates, or explicit display EXIF coordinates (still JPEG/PNG/TIFF)")
+                        help="native decoder coordinates, or explicit display EXIF coordinates (still JPEG/PNG/single-page classic TIFF)")
     parser.add_argument("--ocr-word-extents", action="store_true",
                         help="include measured OCR word bounds and confidence")
     parser.add_argument("--enable-plugins", action="store_true",
