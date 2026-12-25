@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.23.2] — Unreleased
+
+### Fixed
+
+- Use each rectangle's own width and height for the early ring witness, matching the unchanged geometry test. Preserve valid non-square circular outlines that the 0.23.1 prefilter could incorrectly reject. [Independent counterexample and replay](benchmark/control-proposal-only/RECTANGULAR-WITNESS.md).
+
 ## [0.23.1] — Unreleased
 
 ### Fixed

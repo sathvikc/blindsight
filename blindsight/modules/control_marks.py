@@ -220,9 +220,10 @@ def _preflight(boxes, gray):
                   &side_hits(np.broadcast_to((x+w-1)[:,None],yy.shape),yy,False))
         th = np.arange(32)*2*np.pi/32
         cx=x+(w-1)/2;cy=y+(h-1)/2
-        radius=(w[:,None,None]-1)/2+offsets
-        rx=np.rint(cx[:,None,None]+radius*np.cos(th)).astype(int)
-        ry=np.rint(cy[:,None,None]+radius*np.sin(th)).astype(int)
+        rx_radius=(w[:,None,None]-1)/2+offsets
+        ry_radius=(h[:,None,None]-1)/2+offsets
+        rx=np.rint(cx[:,None,None]+rx_radius*np.cos(th)).astype(int)
+        ry=np.rint(cy[:,None,None]+ry_radius*np.sin(th)).astype(int)
         ring=np.any(sample(rx,ry),axis=1)
         circle=(ring.sum(axis=1)>=28)&(ring.reshape((-1,4,8)).sum(axis=2).min(axis=1)>=6)&(w/h>=.87)&(w/h<=1.15)
         # Match the exact small corner tolerance for the square branch.

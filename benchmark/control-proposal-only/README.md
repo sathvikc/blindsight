@@ -2,6 +2,8 @@
 
 The existing opt-in `control_marks` detector sometimes runs out of proposals on ordinary forms before reaching any verified outlines. This patch skips impossible perimeter candidates and indexes horizontal strip pairs by their possible local vertical distance. Shape, state and grouping tests stay the same. No OCR, label association, new dependency, semantic inference or default selection change.
 
+The independent post-push review found and fixed a rectangular ring-axis regression in 0.23.2. All 273 frozen/historical payloads and grades replayed exactly after the correction. [Counterexample and corrected replay](RECTANGULAR-WITNESS.md).
+
 ## What changed on actual forms?
 
 | Independent agency family | Exact before | Exact after |

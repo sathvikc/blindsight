@@ -167,3 +167,66 @@ def test_dense_form_preserves_all_mark_witnesses(tmp_path):
     assert len(marks['controls'])==66
     assert all(m['kind']=='circle' for m in marks['controls'])
     assert sum(m['state']=='marked' for m in marks['controls'])==21
+
+
+def test_rectangular_ring_witness_matches_geometry():
+    # Independent peer counterexample: valid local elliptical ring under
+    # unchanged detector tolerances; the necessary prefilter must keep it.
+    g=np.full((160,160),255,np.uint8)
+    x=y=42;w=47;h=54;b=(x,y,w,h)
+    cv2.ellipse(g,(2*x+w-1,2*y+h-1),(w-1,h-1),0,0,360,0,1,cv2.LINE_AA,shift=1)
+    mask=cv2.adaptiveThreshold(g,255,cv2.ADAPTIVE_THRESH_GAUSSIAN_C,cv2.THRESH_BINARY_INV,41,13)
+    result=control_marks._geometry(b,mask,g)
+    assert result and result['kind']=='circle' and result['state']=='empty'
+    assert result['support']==[8,8,8,8]
+    assert b in control_marks._preflight([b],g)
+
+
+def test_rectangular_preflight_necessary_for_varied_witnesses():
+    """Compare the necessary prefilter directly with unmodified geometry."""
+    from collections import Counter
+    accepted=Counter()
+    for w in range(8,65):
+        for h in sorted({max(8,min(64,round(w*r))) for r in (.79,.87,.90,.96,1,1.04,1.10,1.15,1.27)}):
+            if not .78<=w/h<=1.28:
+                continue
+            for variant in range(4):
+                g=np.full((160,160),[255,245,205,255][variant],np.uint8)
+                pad=max(3,round(.41*min(w,h)))
+                x,y=([(42,42),(pad,pad),(160-w-pad,160-h-pad),(43,41)])[variant]
+                b=(x,y,w,h)
+                color=[0,50,80,90][variant]
+                if variant==3:
+                    cv2.rectangle(g,(x,y),(x+w-1,y+h-1),color,1,cv2.LINE_AA)
+                else:
+                    cv2.ellipse(g,(2*x+w-1,2*y+h-1),(w-1,h-1),0,0,360,color,1,cv2.LINE_AA,shift=1)
+                mask=cv2.adaptiveThreshold(g,255,cv2.ADAPTIVE_THRESH_GAUSSIAN_C,cv2.THRESH_BINARY_INV,41,13)
+                boxes=[b,(x-1,y,w+1,h),(x,y-1,w,h+1),(x+1,y,w-1,h),(x,y+1,w,h-1)]
+                boxes=[z for z in boxes if 8<=z[2]<=64 and 8<=z[3]<=64 and .78<=z[2]/z[3]<=1.28]
+                viable=set(control_marks._preflight(boxes,g))
+                for z in boxes:
+                    result=control_marks._geometry(z,mask,g)
+                    if result:
+                        accepted[(result['kind'],z[2]!=z[3])]+=1
+                        assert z in viable,(variant,z,result)
+    assert accepted[('circle',True)]>100
+    assert accepted[('square',True)]>100
+    assert sum(accepted.values())>1000
+
+
+def test_rectangular_circles_in_repeated_column(tmp_path):
+    """Baseline-compatible actual extraction, not a private helper alone."""
+    g=np.full((420,420),255,np.uint8)
+    x=42;w=54;h=47
+    for y in (42,150,258):
+        cv2.ellipse(g,(2*x+w-1,2*y+h-1),(w-1,h-1),0,0,360,0,1,cv2.LINE_AA,shift=1)
+        cv2.putText(g,'Item ABA',(x+w+35,y+int(h*.7)),cv2.FONT_HERSHEY_SIMPLEX,.85,0,2,cv2.LINE_AA)
+    p=tmp_path/'peer-rectangular.png'
+    assert cv2.imwrite(str(p),g)
+    result=extract(str(p),modules=['control_marks']).get('control_marks').data
+    assert result['status']=='observed'
+    assert len(result['controls'])==3
+    for mark,y in zip(result['controls'],(41,149,257)):
+        assert mark['kind']=='circle' and mark['state']=='empty'
+        assert mark['outline_support']==[8,8,8,8]
+        assert [round(v*420) for v in mark['box']]==[41,y,56,49]
