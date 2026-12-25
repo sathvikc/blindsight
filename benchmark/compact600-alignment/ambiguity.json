@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "duplicate-4573",
+    "query_file_sha256": "8de25f0bfe3b1cf4ba715f935a3d53ea810bc03ed5fa0c26f6c9c380dd392764",
+    "reference_file_sha256": "2c501d6efebbeaecab022264282e3b1556d1640370ccd8ef9cf56e563dcf4018",
+    "query_rgb_sha256": "2d6d582bcc9bb65b46e3f96f92162c59cbe53caab762801176594dc8b6de371b",
+    "copies": [
+      {
+        "bbox_px": [
+          55,
+          38,
+          335,
+          258
+        ],
+        "sha256_rgb_bytes": "2d6d582bcc9bb65b46e3f96f92162c59cbe53caab762801176594dc8b6de371b"
+      },
+      {
+        "bbox_px": [
+          585,
+          435,
+          865,
+          655
+        ],
+        "sha256_rgb_bytes": "2d6d582bcc9bb65b46e3f96f92162c59cbe53caab762801176594dc8b6de371b"
+      }
+    ],
+    "results": [
+      {
+        "cap": 1200,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            940,
+            720
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_distinct_matches"
+        }
+      },
+      {
+        "cap": 800,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            800,
+            613
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_consistent_matches"
+        }
+      },
+      {
+        "cap": 600,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            600,
+            460
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_consistent_matches"
+        }
+      }
+    ],
+    "strict_comparison": {
+      "status": "abstain",
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          280,
+          220
+        ],
+        "reference_size": [
+          940,
+          720
+        ],
+        "query_working_size": [
+          280,
+          220
+        ],
+        "reference_working_size": [
+          940,
+          720
+        ],
+        "method": "sift_similarity_bounded_change_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "insufficient_distinct_matches"
+      },
+      "reason": "location_not_supported"
+    }
+  },
+  {
+    "id": "duplicate-7731",
+    "query_file_sha256": "7c505fb487f3c2de8586dcc5161e26c871c6ad8f0e4bcae62e6eb27c2ae551bd",
+    "reference_file_sha256": "210a42e1dc87bad0fa4f43a974d857546de1c1708f427927d179301ca0305c63",
+    "query_rgb_sha256": "c2b0342bb473f61c61f966ab798fbca1ebbc0b9ba49cac2f65118c82f5521f5c",
+    "copies": [
+      {
+        "bbox_px": [
+          55,
+          38,
+          335,
+          258
+        ],
+        "sha256_rgb_bytes": "c2b0342bb473f61c61f966ab798fbca1ebbc0b9ba49cac2f65118c82f5521f5c"
+      },
+      {
+        "bbox_px": [
+          585,
+          435,
+          865,
+          655
+        ],
+        "sha256_rgb_bytes": "c2b0342bb473f61c61f966ab798fbca1ebbc0b9ba49cac2f65118c82f5521f5c"
+      }
+    ],
+    "results": [
+      {
+        "cap": 1200,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            940,
+            720
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_distinct_matches"
+        }
+      },
+      {
+        "cap": 800,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            800,
+            613
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_consistent_matches"
+        }
+      },
+      {
+        "cap": 600,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            600,
+            460
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_consistent_matches"
+        }
+      }
+    ],
+    "strict_comparison": {
+      "status": "abstain",
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          280,
+          220
+        ],
+        "reference_size": [
+          940,
+          720
+        ],
+        "query_working_size": [
+          280,
+          220
+        ],
+        "reference_working_size": [
+          940,
+          720
+        ],
+        "method": "sift_similarity_bounded_change_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "insufficient_distinct_matches"
+      },
+      "reason": "location_not_supported"
+    }
+  },
+  {
+    "id": "duplicate-12982",
+    "query_file_sha256": "83e12f421d88131f45bd9433f72586f6e2c48f9b4c6d02184682dcc2cf46a8ce",
+    "reference_file_sha256": "2ba67f5b0eca745a49ec68471dda2d971bfc312a8375c7309834a72499ccc794",
+    "query_rgb_sha256": "8296bcc742635187122d881815c71c63f836cc9aa0acf6877e5ee8978fe93401",
+    "copies": [
+      {
+        "bbox_px": [
+          55,
+          38,
+          335,
+          258
+        ],
+        "sha256_rgb_bytes": "8296bcc742635187122d881815c71c63f836cc9aa0acf6877e5ee8978fe93401"
+      },
+      {
+        "bbox_px": [
+          585,
+          435,
+          865,
+          655
+        ],
+        "sha256_rgb_bytes": "8296bcc742635187122d881815c71c63f836cc9aa0acf6877e5ee8978fe93401"
+      }
+    ],
+    "results": [
+      {
+        "cap": 1200,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            940,
+            720
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_distinct_matches"
+        }
+      },
+      {
+        "cap": 800,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            800,
+            613
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_consistent_matches"
+        }
+      },
+      {
+        "cap": 600,
+        "result": {
+          "status": "mapped",
+          "query_size": [
+            280,
+            220
+          ],
+          "reference_size": [
+            940,
+            720
+          ],
+          "query_working_size": [
+            280,
+            220
+          ],
+          "reference_working_size": [
+            600,
+            460
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "query_to_reference": [
+            [
+              0.2980125866,
+              -5.5923e-06,
+              0.0585822702
+            ],
+            [
+              9.2836e-06,
+              0.3054166261,
+              0.0530366001
+            ]
+          ],
+          "reference_quad": [
+            [
+              0.05858227,
+              0.0530366
+            ],
+            [
+              0.35659486,
+              0.05304588
+            ],
+            [
+              0.35658926,
+              0.35846251
+            ],
+            [
+              0.05857668,
+              0.35845323
+            ]
+          ],
+          "evidence": {
+            "inlier_count": 13,
+            "distinct_matches": 18,
+            "median_residual_reference_working_px": 0.04398,
+            "max_residual_reference_working_px": 0.13915,
+            "query_inlier_hull_fraction": 0.51238,
+            "query_occupied_grid_cells": 10,
+            "pixels": {
+              "coverage": 1.0,
+              "mean_absolute_rgb_error": 4.23751,
+              "max_grid_mean_rgb_error": 4.45477,
+              "edge_mean_rgb_error": 4.26831,
+              "edge_pixel_count": 41094
+            },
+            "observed_correspondences": [
+              {
+                "query": [
+                  0.90631403,
+                  0.2392321
+                ],
+                "reference": [
+                  0.32865201,
+                  0.1260814
+                ]
+              },
+              {
+                "query": [
+                  0.19336632,
+                  0.37543928
+                ],
+                "reference": [
+                  0.11625337,
+                  0.16778525
+                ]
+              },
+              {
+                "query": [
+                  0.3562749,
+                  0.4184262
+                ],
+                "reference": [
+                  0.1648896,
+                  0.18080542
+                ]
+              },
+              {
+                "query": [
+                  0.68974048,
+                  0.36024378
+                ],
+                "reference": [
+                  0.26427564,
+                  0.16316256
+                ]
+              },
+              {
+                "query": [
+                  0.40253536,
+                  0.53477329
+                ],
+                "reference": [
+                  0.17836829,
+                  0.21657249
+                ]
+              },
+              {
+                "query": [
+                  0.7555288,
+                  0.74787528
+                ],
+                "reference": [
+                  0.28369423,
+                  0.28139486
+                ]
+              },
+              {
+                "query": [
+                  0.14342033,
+                  0.94231047
+                ],
+                "reference": [
+                  0.10139002,
+                  0.34085345
+                ]
+              },
+              {
+                "query": [
+                  0.35392227,
+                  0.8841174
+                ],
+                "reference": [
+                  0.16383233,
+                  0.32309159
+                ]
+              },
+              {
+                "query": [
+                  0.85773604,
+                  0.83306108
+                ],
+                "reference": [
+                  0.31416967,
+                  0.30745816
+                ]
+              }
+            ]
+          }
+        },
+        "max_corner_error_px_by_copy": [
+          0.27736261876382606,
+          662.0986820916776
+        ]
+      }
+    ],
+    "strict_comparison": {
+      "status": "abstain",
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          280,
+          220
+        ],
+        "reference_size": [
+          940,
+          720
+        ],
+        "query_working_size": [
+          280,
+          220
+        ],
+        "reference_working_size": [
+          940,
+          720
+        ],
+        "method": "sift_similarity_bounded_change_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "insufficient_distinct_matches"
+      },
+      "reason": "location_not_supported"
+    }
+  },
+  {
+    "id": "ui-duplicate-441",
+    "query_file_sha256": "94ab6bdc9e3cf0a1edf6ffd76f526bd28589aeb4770b3f0aa8d02df99adba386",
+    "reference_file_sha256": "d25b0ca3bcd455374a82dc2a93fcee1844f9f97a47015bb0badffe8cfe833a90",
+    "query_rgb_sha256": "50141aac3bd4301e6c986a1f08444b3bb2828d1223eb9f7c63aacdd8437acd40",
+    "copies": [
+      {
+        "bbox_px": [
+          32,
+          40,
+          392,
+          280
+        ],
+        "sha256_rgb_bytes": "50141aac3bd4301e6c986a1f08444b3bb2828d1223eb9f7c63aacdd8437acd40"
+      },
+      {
+        "bbox_px": [
+          675,
+          430,
+          1035,
+          670
+        ],
+        "sha256_rgb_bytes": "50141aac3bd4301e6c986a1f08444b3bb2828d1223eb9f7c63aacdd8437acd40"
+      }
+    ],
+    "results": [
+      {
+        "cap": 1200,
+        "result": {
+          "status": "mapped",
+          "query_size": [
+            360,
+            240
+          ],
+          "reference_size": [
+            1080,
+            720
+          ],
+          "query_working_size": [
+            360,
+            240
+          ],
+          "reference_working_size": [
+            1080,
+            720
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "query_to_reference": [
+            [
+              0.3333324242,
+              3.33e-08,
+              0.0296301931
+            ],
+            [
+              -7.5e-08,
+              0.3333324242,
+              0.0555560972
+            ]
+          ],
+          "reference_quad": [
+            [
+              0.02963019,
+              0.0555561
+            ],
+            [
+              0.36296262,
+              0.05555602
+            ],
+            [
+              0.36296265,
+              0.38888845
+            ],
+            [
+              0.02963023,
+              0.38888852
+            ]
+          ],
+          "evidence": {
+            "inlier_count": 23,
+            "distinct_matches": 23,
+            "median_residual_reference_working_px": 0.00019,
+            "max_residual_reference_working_px": 0.00233,
+            "query_inlier_hull_fraction": 0.37239,
+            "query_occupied_grid_cells": 8,
+            "pixels": {
+              "coverage": 1.0,
+              "mean_absolute_rgb_error": 0.0,
+              "max_grid_mean_rgb_error": 0.0,
+              "edge_mean_rgb_error": 0.0,
+              "edge_pixel_count": 11934
+            },
+            "observed_correspondences": [
+              {
+                "query": [
+                  0.15772867,
+                  0.47751748
+                ],
+                "reference": [
+                  0.08220586,
+                  0.21472806
+                ]
+              },
+              {
+                "query": [
+                  0.71406937,
+                  0.34012407
+                ],
+                "reference": [
+                  0.26765275,
+                  0.16893024
+                ]
+              },
+              {
+                "query": [
+                  0.15939222,
+                  0.65280927
+                ],
+                "reference": [
+                  0.08276037,
+                  0.27315865
+                ]
+              },
+              {
+                "query": [
+                  0.68899307,
+                  0.60365798
+                ],
+                "reference": [
+                  0.25929399,
+                  0.25677488
+                ]
+              },
+              {
+                "query": [
+                  0.83243824,
+                  0.51555637
+                ],
+                "reference": [
+                  0.30710904,
+                  0.22740769
+                ]
+              },
+              {
+                "query": [
+                  0.15872824,
+                  0.82745317
+                ],
+                "reference": [
+                  0.08253904,
+                  0.33137328
+                ]
+              },
+              {
+                "query": [
+                  0.53101968,
+                  0.77815653
+                ],
+                "reference": [
+                  0.20663619,
+                  0.31494107
+                ]
+              },
+              {
+                "query": [
+                  0.75727454,
+                  0.7781292
+                ],
+                "reference": [
+                  0.28205448,
+                  0.31493195
+                ]
+              }
+            ]
+          }
+        },
+        "max_corner_error_px_by_copy": [
+          0.0007210624383515271,
+          752.0303724905093
+        ]
+      },
+      {
+        "cap": 800,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            360,
+            240
+          ],
+          "reference_size": [
+            1080,
+            720
+          ],
+          "query_working_size": [
+            360,
+            240
+          ],
+          "reference_working_size": [
+            800,
+            533
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "competing_placement"
+        }
+      },
+      {
+        "cap": 600,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            360,
+            240
+          ],
+          "reference_size": [
+            1080,
+            720
+          ],
+          "query_working_size": [
+            360,
+            240
+          ],
+          "reference_working_size": [
+            600,
+            400
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "competing_placement"
+        }
+      }
+    ],
+    "strict_comparison": {
+      "status": "compared",
+      "location": {
+        "status": "mapped",
+        "query_size": [
+          360,
+          240
+        ],
+        "reference_size": [
+          1080,
+          720
+        ],
+        "query_working_size": [
+          360,
+          240
+        ],
+        "reference_working_size": [
+          1080,
+          720
+        ],
+        "method": "sift_similarity_bounded_change_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "query_to_reference": [
+          [
+            0.3333324242,
+            3.33e-08,
+            0.0296301931
+          ],
+          [
+            -7.5e-08,
+            0.3333324242,
+            0.0555560972
+          ]
+        ],
+        "reference_quad": [
+          [
+            0.02963019,
+            0.0555561
+          ],
+          [
+            0.36296262,
+            0.05555602
+          ],
+          [
+            0.36296265,
+            0.38888845
+          ],
+          [
+            0.02963023,
+            0.38888852
+          ]
+        ],
+        "evidence": {
+          "inlier_count": 23,
+          "distinct_matches": 23,
+          "median_residual_reference_working_px": 0.00019,
+          "max_residual_reference_working_px": 0.00233,
+          "query_inlier_hull_fraction": 0.37239,
+          "query_occupied_grid_cells": 8,
+          "pixels": {
+            "coverage": 1.0,
+            "mean_absolute_rgb_error": 0.0,
+            "max_grid_mean_rgb_error": 0.0,
+            "edge_mean_rgb_error": 0.0,
+            "edge_pixel_count": 11934,
+            "excluded_fraction": 0.0,
+            "excluded_regions": 0
+          },
+          "observed_correspondences": [
+            {
+              "query": [
+                0.15772867,
+                0.47751748
+              ],
+              "reference": [
+                0.08220586,
+                0.21472806
+              ]
+            },
+            {
+              "query": [
+                0.71406937,
+                0.34012407
+              ],
+              "reference": [
+                0.26765275,
+                0.16893024
+              ]
+            },
+            {
+              "query": [
+                0.15939222,
+                0.65280927
+              ],
+              "reference": [
+                0.08276037,
+                0.27315865
+              ]
+            },
+            {
+              "query": [
+                0.68899307,
+                0.60365798
+              ],
+              "reference": [
+                0.25929399,
+                0.25677488
+              ]
+            },
+            {
+              "query": [
+                0.83243824,
+                0.51555637
+              ],
+              "reference": [
+                0.30710904,
+                0.22740769
+              ]
+            },
+            {
+              "query": [
+                0.15872824,
+                0.82745317
+              ],
+              "reference": [
+                0.08253904,
+                0.33137328
+              ]
+            },
+            {
+              "query": [
+                0.53101968,
+                0.77815653
+              ],
+              "reference": [
+                0.20663619,
+                0.31494107
+              ]
+            },
+            {
+              "query": [
+                0.75727454,
+                0.7781292
+              ],
+              "reference": [
+                0.28205448,
+                0.31493195
+              ]
+            }
+          ]
+        }
+      },
+      "regions": [],
+      "region_count": 0,
+      "regions_truncated": false,
+      "checked_query_fraction": 0.91833,
+      "minimum_region_pixels": 130,
+      "comparison_working_size": [
+        360,
+        240
+      ],
+      "method": "symmetric_local_smoothed_rgb_residual"
+    }
+  },
+  {
+    "id": "ui-duplicate-875",
+    "query_file_sha256": "82f80a4b5a21ff14a626706746569070536d438b8a8e95e85563ae7b0ef35ca5",
+    "reference_file_sha256": "d97d93771541f9e00f88552587d735d3ee9ea09eae74147d0faa13a90c876a8a",
+    "query_rgb_sha256": "4228b65de8ff2cc43f97384896afe7a6437df9f9f60225f12ed4285c2f3d7693",
+    "copies": [
+      {
+        "bbox_px": [
+          32,
+          40,
+          392,
+          280
+        ],
+        "sha256_rgb_bytes": "4228b65de8ff2cc43f97384896afe7a6437df9f9f60225f12ed4285c2f3d7693"
+      },
+      {
+        "bbox_px": [
+          675,
+          430,
+          1035,
+          670
+        ],
+        "sha256_rgb_bytes": "4228b65de8ff2cc43f97384896afe7a6437df9f9f60225f12ed4285c2f3d7693"
+      }
+    ],
+    "results": [
+      {
+        "cap": 1200,
+        "result": {
+          "status": "mapped",
+          "query_size": [
+            360,
+            240
+          ],
+          "reference_size": [
+            1080,
+            720
+          ],
+          "query_working_size": [
+            360,
+            240
+          ],
+          "reference_working_size": [
+            1080,
+            720
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "query_to_reference": [
+            [
+              0.3333342288,
+              6.16e-08,
+              0.0296289672
+            ],
+            [
+              -1.386e-07,
+              0.3333342288,
+              0.0555551502
+            ]
+          ],
+          "reference_quad": [
+            [
+              0.02962897,
+              0.05555515
+            ],
+            [
+              0.3629632,
+              0.05555501
+            ],
+            [
+              0.36296326,
+              0.38888924
+            ],
+            [
+              0.02962903,
+              0.38888938
+            ]
+          ],
+          "evidence": {
+            "inlier_count": 20,
+            "distinct_matches": 20,
+            "median_residual_reference_working_px": 0.00024,
+            "max_residual_reference_working_px": 0.00478,
+            "query_inlier_hull_fraction": 0.3725,
+            "query_occupied_grid_cells": 8,
+            "pixels": {
+              "coverage": 1.0,
+              "mean_absolute_rgb_error": 0.0,
+              "max_grid_mean_rgb_error": 0.0,
+              "edge_mean_rgb_error": 0.0,
+              "edge_pixel_count": 13489
+            },
+            "observed_correspondences": [
+              {
+                "query": [
+                  0.15693985,
+                  0.30246045
+                ],
+                "reference": [
+                  0.08194291,
+                  0.1563757
+                ]
+              },
+              {
+                "query": [
+                  0.53105007,
+                  0.34055681
+                ],
+                "reference": [
+                  0.20664632,
+                  0.16907449
+                ]
+              },
+              {
+                "query": [
+                  0.15851528,
+                  0.65269763
+                ],
+                "reference": [
+                  0.08246805,
+                  0.27312143
+                ]
+              },
+              {
+                "query": [
+                  0.74306013,
+                  0.6029513
+                ],
+                "reference": [
+                  0.27731634,
+                  0.25653932
+                ]
+              },
+              {
+                "query": [
+                  0.75371925,
+                  0.69055996
+                ],
+                "reference": [
+                  0.28086938,
+                  0.28574221
+                ]
+              },
+              {
+                "query": [
+                  0.15749753,
+                  0.82730204
+                ],
+                "reference": [
+                  0.08212881,
+                  0.3313229
+                ]
+              },
+              {
+                "query": [
+                  0.53096818,
+                  0.77813702
+                ],
+                "reference": [
+                  0.20661902,
+                  0.31493456
+                ]
+              },
+              {
+                "query": [
+                  0.75067673,
+                  0.77808145
+                ],
+                "reference": [
+                  0.27985521,
+                  0.31491604
+                ]
+              }
+            ]
+          }
+        },
+        "max_corner_error_px_by_copy": [
+          0.0007699206192833228,
+          752.0306801633778
+        ]
+      },
+      {
+        "cap": 800,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            360,
+            240
+          ],
+          "reference_size": [
+            1080,
+            720
+          ],
+          "query_working_size": [
+            360,
+            240
+          ],
+          "reference_working_size": [
+            800,
+            533
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_consistent_matches"
+        }
+      },
+      {
+        "cap": 600,
+        "result": {
+          "status": "abstain",
+          "query_size": [
+            360,
+            240
+          ],
+          "reference_size": [
+            1080,
+            720
+          ],
+          "query_working_size": [
+            360,
+            240
+          ],
+          "reference_working_size": [
+            600,
+            400
+          ],
+          "method": "sift_similarity_pixel_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "competing_placement"
+        }
+      }
+    ],
+    "strict_comparison": {
+      "status": "compared",
+      "location": {
+        "status": "mapped",
+        "query_size": [
+          360,
+          240
+        ],
+        "reference_size": [
+          1080,
+          720
+        ],
+        "query_working_size": [
+          360,
+          240
+        ],
+        "reference_working_size": [
+          1080,
+          720
+        ],
+        "method": "sift_similarity_bounded_change_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "query_to_reference": [
+          [
+            0.3333342288,
+            6.16e-08,
+            0.0296289672
+          ],
+          [
+            -1.386e-07,
+            0.3333342288,
+            0.0555551502
+          ]
+        ],
+        "reference_quad": [
+          [
+            0.02962897,
+            0.05555515
+          ],
+          [
+            0.3629632,
+            0.05555501
+          ],
+          [
+            0.36296326,
+            0.38888924
+          ],
+          [
+            0.02962903,
+            0.38888938
+          ]
+        ],
+        "evidence": {
+          "inlier_count": 20,
+          "distinct_matches": 20,
+          "median_residual_reference_working_px": 0.00024,
+          "max_residual_reference_working_px": 0.00478,
+          "query_inlier_hull_fraction": 0.3725,
+          "query_occupied_grid_cells": 8,
+          "pixels": {
+            "coverage": 1.0,
+            "mean_absolute_rgb_error": 0.0,
+            "max_grid_mean_rgb_error": 0.0,
+            "edge_mean_rgb_error": 0.0,
+            "edge_pixel_count": 13489,
+            "excluded_fraction": 0.0,
+            "excluded_regions": 0
+          },
+          "observed_correspondences": [
+            {
+              "query": [
+                0.15693985,
+                0.30246045
+              ],
+              "reference": [
+                0.08194291,
+                0.1563757
+              ]
+            },
+            {
+              "query": [
+                0.53105007,
+                0.34055681
+              ],
+              "reference": [
+                0.20664632,
+                0.16907449
+              ]
+            },
+            {
+              "query": [
+                0.15851528,
+                0.65269763
+              ],
+              "reference": [
+                0.08246805,
+                0.27312143
+              ]
+            },
+            {
+              "query": [
+                0.74306013,
+                0.6029513
+              ],
+              "reference": [
+                0.27731634,
+                0.25653932
+              ]
+            },
+            {
+              "query": [
+                0.75371925,
+                0.69055996
+              ],
+              "reference": [
+                0.28086938,
+                0.28574221
+              ]
+            },
+            {
+              "query": [
+                0.15749753,
+                0.82730204
+              ],
+              "reference": [
+                0.08212881,
+                0.3313229
+              ]
+            },
+            {
+              "query": [
+                0.53096818,
+                0.77813702
+              ],
+              "reference": [
+                0.20661902,
+                0.31493456
+              ]
+            },
+            {
+              "query": [
+                0.75067673,
+                0.77808145
+              ],
+              "reference": [
+                0.27985521,
+                0.31491604
+              ]
+            }
+          ]
+        }
+      },
+      "regions": [],
+      "region_count": 0,
+      "regions_truncated": false,
+      "checked_query_fraction": 0.91833,
+      "minimum_region_pixels": 130,
+      "comparison_working_size": [
+        360,
+        240
+      ],
+      "method": "symmetric_local_smoothed_rgb_residual"
+    }
+  }
+]
