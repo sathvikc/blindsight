@@ -24,7 +24,8 @@ MCP: call `find_occurrences` with local `query`, `reference`, and optional
 |---|---|
 | `matches` | These non-overlapping local candidates passed the full RGB pixel checks. |
 | `no_match` | No candidate passed the fixed search. An altered or missed patch may still be present. |
-| `abstain` | Low variation, unsupported input, overlapping candidates or a resource cap; no partial match list. |
+| `abstain` | Low variation, nonopaque or animated input, overlapping candidates, or a detected search limit; no partial match list. |
+| Exception | Missing/nonregular paths, malformed or unsupported image data, unavailable decoder, or a decoder safety limit may raise instead of returning a result. |
 
 Each match includes the half-open `box_pixels` [left, top, right, bottom] in
 the original encoded reference, normalized `reference_bbox`, correlation,
@@ -35,8 +36,15 @@ compositing. The search checks local peaks after correlation; it does not
 certify every visually similar location or object in the image.
 
 Only opaque still images, query sides 8–256 pixels, reference sides <=4096
-pixels and <=8 million pixels. Over 1024 proposals or 128 distinct
-placements abstains. Near-duplicate local maxima within two pixels are
+pixels and <=8 million pixels. The library checks readable image dimensions
+before allocating the RGB arrays for search. Pillow can raise a protective
+`DecompressionBombError` while opening a very large image header, before
+the library can return `input_cap`. These pixel and candidate limits bound
+the search and its decoded working arrays, not compressed input bytes,
+decoder work, or the time needed to parse image and frame headers. They are
+not a guarantee of safety for arbitrary untrusted image files.
+
+Over 1024 proposals or 128 distinct placements abstains. Near-duplicate local maxima within two pixels are
 collapsed; other overlapping placements abstain. Different backgrounds,
 scale, rotation, occlusion and changed interiors can be rejected. This is
 not semantic object counting, OCR, identity, or provenance. Use the
