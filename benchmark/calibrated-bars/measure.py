@@ -28,4 +28,4 @@ for c in json.loads(Path('freeze.json').read_text())['cases']:
  for name,func in [('candidate',candidate),('native',lambda *a:baseline(*a,native=True)),('cc',baseline)]:
   start=time.perf_counter();out=func(im,c['axis'],c['plot'],c['ticks']);duration=time.perf_counter()-start
   results[name]={'output':out,'score':score(out,c),'seconds':duration}
- print(json.dumps(dict(id=c['id'],family=c['family'],kind=c['kind'],results=results),separators=(',',':')),flush=True)
+ print(json.dumps(dict(id=c['id'],family=c['family'],kind=c['kind'],results=results),separators=(',',':'),default=lambda x:x.item()),flush=True)
