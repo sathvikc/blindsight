@@ -1,0 +1,2443 @@
+{
+  "sources": [
+    {
+      "id": "equipment",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/usgs-equipment",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/IMG_1529.jpg?itok=29WHvWxk",
+      "source_sha256": "1de354b0daf31cb966027224bfe40c8c62d9f94cb7782626dbda4af75af0768c",
+      "split": "holdout",
+      "size": [
+        1336,
+        1002
+      ],
+      "reference": "equipment-reference.png",
+      "reference_sha256": "13680b61f64b4d07d41f64a17e385946f2656da484e639498bdd0e7a942c2cad"
+    },
+    {
+      "id": "weather",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/remote-weather-station",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/185.JPG?itok=phETnTVV",
+      "source_sha256": "87b1783e174d85ccbafa2d1e5d46676d3773cac8432d2a621453f96bdcae203c",
+      "split": "holdout",
+      "size": [
+        1200,
+        1600
+      ],
+      "reference": "weather-reference.png",
+      "reference_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef"
+    },
+    {
+      "id": "gemsc",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/gemsc-alaska-landscape-photo",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/Alaska_Banner_0.png?itok=CGWPJ4Yn",
+      "source_sha256": "75663913771894a1c45fd5939bbb6ba7c1f4073f1c4664982ac73245f260e6d0",
+      "split": "holdout",
+      "size": [
+        1336,
+        236
+      ],
+      "reference": "gemsc-reference.png",
+      "reference_sha256": "1763aa477f7f2a80107ca2de594bd6190aee04156cf36d9c801abe9c56f6433c"
+    },
+    {
+      "id": "yosemite-bear",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/533ad7b8-94ce-4b25-af9a-294411f0a11c",
+      "url": "https://npgallery.nps.gov/GetAsset/533ad7b8-94ce-4b25-af9a-294411f0a11c/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "c5043c39f7fdfa44919151ab12f2aa8c183611b92d5895c22bd45a45a812da25",
+      "split": "holdout",
+      "size": [
+        1000,
+        668
+      ],
+      "reference": "yosemite-bear-reference.png",
+      "reference_sha256": "e6b90bca2a7f6954b52cb751cc8034ee08a4b9279d0b9e8a20542e05751820ef"
+    },
+    {
+      "id": "cabin-historic",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/90cd0bdc-cd6b-93cd-e637-f725e16e5d31",
+      "url": "https://npgallery.nps.gov/GetAsset/90cd0bdc-cd6b-93cd-e637-f725e16e5d31/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "9b4e526ef163f245b52f4d6c004b7ffeed4e8570f7471e654f32564019136721",
+      "split": "holdout",
+      "size": [
+        780,
+        999
+      ],
+      "reference": "cabin-historic-reference.png",
+      "reference_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927"
+    },
+    {
+      "id": "chestnuts",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/35D7B28E-1DD8-B71B-0B18B3A90AA64E05",
+      "url": "https://npgallery.nps.gov/GetAsset/35D7B28E-1DD8-B71B-0B18B3A90AA64E05/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "b1b4b53054b868347bf2480145251910e51b814edada5e4c2bc4f018a5dd8979",
+      "split": "holdout",
+      "size": [
+        1000,
+        560
+      ],
+      "reference": "chestnuts-reference.png",
+      "reference_sha256": "0d2054c0ca508bee8a769276de9d625ae3e31fd61fb877022d262655e55b2b4c"
+    },
+    {
+      "id": "satellites",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5258/",
+      "credit": "NASA GSFC SVS public-domain scientific visualization",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005200/a005258/all_trackable_wActive-02100_print.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "81bd4829a6ba001770907bd043103c3a663529d6f231fee8ce51574e141516b4",
+      "split": "holdout",
+      "size": [
+        1024,
+        576
+      ],
+      "reference": "satellites-reference.png",
+      "reference_sha256": "6b52eaf8aa8113fc922aed0e72c18c0ff4f186bc14edba696e871a7d6b75c836"
+    },
+    {
+      "id": "lucy",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5429/",
+      "credit": "NASA GSFC SVS public-domain scientific visualization",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005400/a005429/lucy_ega2_top-down_vertical-04300_print.jpg?w=576&h=1024&fit=clip",
+      "source_sha256": "25841012d5db0d39617972d79b9f5f623390df9d098c7ff25a5008e4ea2afc15",
+      "split": "holdout",
+      "size": [
+        576,
+        1024
+      ],
+      "reference": "lucy-reference.png",
+      "reference_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66"
+    },
+    {
+      "id": "pace",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5259/",
+      "credit": "NASA GSFC SVS public-domain scientific visualization",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005200/a005259/PACE_EarthDay2024_part2-04500_print.jpg?w=1024&h=576&fit=clip",
+      "source_sha256": "c02c5382ec28534f1b4dc2fa795303abd655871364762f9dc0f8545d6df3845c",
+      "split": "holdout",
+      "size": [
+        1024,
+        576
+      ],
+      "reference": "pace-reference.png",
+      "reference_sha256": "68f5662bda87cbc1a92346b784a692e425370233f7303bc8817152e531631673"
+    },
+    {
+      "id": "aids-poster",
+      "family": "CDC",
+      "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=20079",
+      "credit": "CDC Public Health Image Library, public domain; CDC Creative Services for environment diagram",
+      "kind": "graphic",
+      "url": "https://wwwn.cdc.gov/phil///PHIL_Images/20079/20079_lores.jpg",
+      "source_sha256": "4180e3fa2e45ea49295e6df01be2a735956e0ce3ebc0b9b121e667644f393be4",
+      "split": "holdout",
+      "size": [
+        700,
+        700
+      ],
+      "reference": "aids-poster-reference.png",
+      "reference_sha256": "c575ffe14eb537a22f62acfe4f4f76610682908f691612c40ab76d0b5d0eea01"
+    },
+    {
+      "id": "environment-diagram",
+      "family": "CDC",
+      "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=22748",
+      "credit": "CDC Public Health Image Library, public domain; CDC Creative Services for environment diagram",
+      "kind": "graphic",
+      "url": "https://wwwn.cdc.gov/phil///PHIL_Images/22748/22748_lores.jpg",
+      "source_sha256": "0334d0050fe19c6e2a6b2597ed4d7ef80dd8d6b1068a762bddef845cb86921c4",
+      "split": "holdout",
+      "size": [
+        700,
+        697
+      ],
+      "reference": "environment-diagram-reference.png",
+      "reference_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408"
+    },
+    {
+      "id": "tape-storage",
+      "family": "CDC",
+      "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=1",
+      "credit": "CDC Public Health Image Library, public domain; CDC Creative Services for environment diagram",
+      "kind": "photo",
+      "url": "https://wwwn.cdc.gov/phil///PHIL_Images/1/1_lores.jpg",
+      "source_sha256": "94ea161facd7ba7998576fd9a3f338741adca9a57fde28dac1d852058fe4d653",
+      "split": "holdout",
+      "size": [
+        700,
+        465
+      ],
+      "reference": "tape-storage-reference.png",
+      "reference_sha256": "3626c8b37681a977200b0e8cedafd695963ee3ecb183be2f2defe09f25a2962c"
+    }
+  ],
+  "cases": [
+    {
+      "id": "equipment-crop",
+      "query": "equipment-crop.png",
+      "reference": "equipment-reference.png",
+      "query_size": [
+        908,
+        681
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "5f8a3a630350d7a293e586d70165dd5f69edbe4cef5c708b3bf91a513554200b",
+      "reference_sha256": "13680b61f64b4d07d41f64a17e385946f2656da484e639498bdd0e7a942c2cad",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          184.60000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          169.89
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "equipment-rotation",
+      "query": "equipment-rotation.png",
+      "reference": "equipment-reference.png",
+      "query_size": [
+        592,
+        444
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "8badbad738d2334afdd806a1e3a1b368dee3c120a4a7df1acf4172b13bcfaa30",
+      "reference_sha256": "13680b61f64b4d07d41f64a17e385946f2656da484e639498bdd0e7a942c2cad",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          382.35531327167433
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          96.09450706290829
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "equipment-jpeg",
+      "query": "equipment-jpeg.jpg",
+      "reference": "equipment-reference.png",
+      "query_size": [
+        649,
+        487
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "79655e1f5879aef9bb9660df0b9f298cfca956816e158e4fe7979b2649c3b654",
+      "reference_sha256": "13680b61f64b4d07d41f64a17e385946f2656da484e639498bdd0e7a942c2cad",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          86.99000000000001
+        ],
+        [
+          0.0,
+          1.75,
+          79.52499999999998
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "equipment-quarter",
+      "query": "equipment-quarter.png",
+      "reference": "equipment-reference.png",
+      "query_size": [
+        453,
+        604
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "9e08c0d4b8883f26659687c72d7a10ca34e1e98715c48ae4070be2fc82a58115",
+      "reference_sha256": "13680b61f64b4d07d41f64a17e385946f2656da484e639498bdd0e7a942c2cad",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          969.8764999999999
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          254.79600000000005
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "equipment-small",
+      "query": "equipment-small.png",
+      "reference": "equipment-reference.png",
+      "query_size": [
+        303,
+        227
+      ],
+      "reference_size": [
+        1336,
+        1002
+      ],
+      "query_sha256": "a20d5408200a24f7c669c0ed40ecf73b6cd1fe46eb8513b35820cef7d054de2c",
+      "reference_sha256": "13680b61f64b4d07d41f64a17e385946f2656da484e639498bdd0e7a942c2cad",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          442.90556318962285
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          340.6961544533364
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "weather-crop",
+      "query": "weather-crop.png",
+      "reference": "weather-reference.png",
+      "query_size": [
+        816,
+        1088
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "8a6f46da361c2ee22068a021cb423da3f8bafdd8df32220d6d3826268e36a9a5",
+      "reference_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          195.76
+        ],
+        [
+          0.0,
+          1.0,
+          240.88
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "weather-rotation",
+      "query": "weather-rotation.png",
+      "reference": "weather-reference.png",
+      "query_size": [
+        531,
+        708
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "645337e366fd420a1a4edc6dda6bb8da0ef669a864177b25e60ccf2bdd4a9f35",
+      "reference_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          122.82744762738275
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          459.98810250246504
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "weather-jpeg",
+      "query": "weather-jpeg.jpg",
+      "reference": "weather-reference.png",
+      "query_size": [
+        583,
+        777
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "1514537ce4dce3437979152ef6315712210181998370f0671b22b044d047eab1",
+      "reference_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          91.97500000000002
+        ],
+        [
+          0.0,
+          1.75,
+          113.50999999999999
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "weather-quarter",
+      "query": "weather-quarter.png",
+      "reference": "weather-reference.png",
+      "query_size": [
+        723,
+        543
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "94c10ef160fbb302a066e7a60da737c261cf5295da7ca332cc168e376ece2cf3",
+      "reference_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          916.827
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          361.5290000000001
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "weather-small",
+      "query": "weather-small.png",
+      "reference": "weather-reference.png",
+      "query_size": [
+        272,
+        362
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "2b6d1985d79e8badb4026d80e5beccb5f3f0cd7a5847dda1cb9ccaafbb019134",
+      "reference_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          399.81376971237006
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          566.0261298751377
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "gemsc-crop",
+      "query": "gemsc-crop.png",
+      "reference": "gemsc-reference.png",
+      "query_size": [
+        908,
+        160
+      ],
+      "reference_size": [
+        1336,
+        236
+      ],
+      "query_sha256": "2035057b30b200da298d47fb76297860d38c2b7f972e5c613991ab7425987a13",
+      "reference_sha256": "1763aa477f7f2a80107ca2de594bd6190aee04156cf36d9c801abe9c56f6433c",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          184.60000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          40.03999999999999
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "gemsc-rotation",
+      "query": "gemsc-rotation.png",
+      "reference": "gemsc-reference.png",
+      "query_size": [
+        592,
+        104
+      ],
+      "reference_size": [
+        1336,
+        236
+      ],
+      "query_sha256": "94154d942f1b3f711c024051c91033552615b9a334c106f07fce789fedb5457e",
+      "reference_sha256": "1763aa477f7f2a80107ca2de594bd6190aee04156cf36d9c801abe9c56f6433c",
+      "truth": [
+        [
+          0.6911946910768513,
+          -0.26532478311181784,
+          414.5339111731346
+        ],
+        [
+          0.26532478311181784,
+          0.6911946910768513,
+          3.4699999999999847
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "gemsc-jpeg",
+      "query": "gemsc-jpeg.jpg",
+      "reference": "gemsc-reference.png",
+      "query_size": [
+        649,
+        115
+      ],
+      "reference_size": [
+        1336,
+        236
+      ],
+      "query_sha256": "ac767c6028e4c1b4b167dcb6854d1bd84f9d48de295aa39bca87bb2076469535",
+      "reference_sha256": "1763aa477f7f2a80107ca2de594bd6190aee04156cf36d9c801abe9c56f6433c",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          86.99000000000001
+        ],
+        [
+          0.0,
+          1.75,
+          18.575000000000003
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "gemsc-quarter",
+      "query": "gemsc-quarter.png",
+      "reference": "gemsc-reference.png",
+      "query_size": [
+        107,
+        604
+      ],
+      "reference_size": [
+        1336,
+        236
+      ],
+      "query_sha256": "5b3d5fd82771a9a2304e5ec3d4a65aab333300a84714db25b16225059b420b29",
+      "reference_sha256": "1763aa477f7f2a80107ca2de594bd6190aee04156cf36d9c801abe9c56f6433c",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          969.8764999999999
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          59.702999999999975
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "gemsc-small",
+      "query": "gemsc-small.png",
+      "reference": "gemsc-reference.png",
+      "query_size": [
+        303,
+        64
+      ],
+      "reference_size": [
+        1336,
+        236
+      ],
+      "query_sha256": "aa0536e62179ca38a592aa1796d134835e3d707a3377635562e1b8ce4703fc65",
+      "reference_sha256": "1763aa477f7f2a80107ca2de594bd6190aee04156cf36d9c801abe9c56f6433c",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          420.21364157626635
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          43.26370309723231
+        ]
+      ],
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "yosemite-bear-crop",
+      "query": "yosemite-bear-crop.png",
+      "reference": "yosemite-bear-reference.png",
+      "query_size": [
+        680,
+        454
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "7723c737ef578611899abd6d5c7e115d32dd25928a622c12d404c26ddc3554f3",
+      "reference_sha256": "e6b90bca2a7f6954b52cb751cc8034ee08a4b9279d0b9e8a20542e05751820ef",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          163.12
+        ],
+        [
+          0.0,
+          1.0,
+          100.82
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "yosemite-bear-rotation",
+      "query": "yosemite-bear-rotation.png",
+      "reference": "yosemite-bear-reference.png",
+      "query_size": [
+        443,
+        296
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "51c729c5b07b044acdd2afe498c55a804aa08dc9be736bd0502ba59fc04c1361",
+      "reference_sha256": "e6b90bca2a7f6954b52cb751cc8034ee08a4b9279d0b9e8a20542e05751820ef",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          166.03211074392277
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          241.9045934167376
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "yosemite-bear-jpeg",
+      "query": "yosemite-bear-jpeg.jpg",
+      "reference": "yosemite-bear-reference.png",
+      "query_size": [
+        486,
+        324
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "b7c8f296341ef352bb0672f64e380fc4fdd977163b115b2671bd5fda34524dfd",
+      "reference_sha256": "e6b90bca2a7f6954b52cb751cc8034ee08a4b9279d0b9e8a20542e05751820ef",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          76.54750000000001
+        ],
+        [
+          0.0,
+          1.75,
+          48.0625
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "yosemite-bear-quarter",
+      "query": "yosemite-bear-quarter.png",
+      "reference": "yosemite-bear-reference.png",
+      "query_size": [
+        302,
+        452
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "12ad5dde7412c5ec95453699faf6d861d6a31b6f93a413121f1cc35f94421164",
+      "reference_sha256": "e6b90bca2a7f6954b52cb751cc8034ee08a4b9279d0b9e8a20542e05751820ef",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          763.5485
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          151.03950000000003
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "yosemite-bear-small",
+      "query": "yosemite-bear-small.png",
+      "reference": "yosemite-bear-reference.png",
+      "query_size": [
+        227,
+        151
+      ],
+      "reference_size": [
+        1000,
+        668
+      ],
+      "query_sha256": "0ede64168aa01c69ccf57d20afeb204e37f3589dd11f17a15e1b63ff08b6a8a2",
+      "reference_sha256": "e6b90bca2a7f6954b52cb751cc8034ee08a4b9279d0b9e8a20542e05751820ef",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          348.37551076790623
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          248.58528602951895
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "cabin-historic-crop",
+      "query": "cabin-historic-crop.png",
+      "reference": "cabin-historic-reference.png",
+      "query_size": [
+        530,
+        679
+      ],
+      "reference_size": [
+        780,
+        999
+      ],
+      "query_sha256": "7c7d7716aa283f695ee501a5f3414892bf6391d72769de087565f3cf89692294",
+      "reference_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          108.06
+        ],
+        [
+          0.0,
+          1.0,
+          169.36
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "cabin-historic-rotation",
+      "query": "cabin-historic-rotation.png",
+      "reference": "cabin-historic-reference.png",
+      "query_size": [
+        345,
+        442
+      ],
+      "reference_size": [
+        780,
+        999
+      ],
+      "query_sha256": "834756974dcacde7925b396fcf1b4325c68ce0c4f76d2a602f10d932748cf642",
+      "reference_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          272.6339325745542
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          157.2581490833599
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "cabin-historic-jpeg",
+      "query": "cabin-historic-jpeg.jpg",
+      "reference": "cabin-historic-reference.png",
+      "query_size": [
+        379,
+        485
+      ],
+      "reference_size": [
+        780,
+        999
+      ],
+      "query_sha256": "8a2b3c642ad984f484791b3684fdda4d84aeab4f4d14baf0d541ee1f42d47019",
+      "reference_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          51.08499999999998
+        ],
+        [
+          0.0,
+          1.75,
+          79.79000000000002
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "cabin-historic-quarter",
+      "query": "cabin-historic-quarter.png",
+      "reference": "cabin-historic-reference.png",
+      "query_size": [
+        452,
+        353
+      ],
+      "reference_size": [
+        780,
+        999
+      ],
+      "query_sha256": "5289dfb61a8a8e6a03c6df22c8b118e25d26554c776cd7661da583c66769d7f3",
+      "reference_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          566.266
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          253.8155
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "cabin-historic-small",
+      "query": "cabin-historic-small.png",
+      "reference": "cabin-historic-reference.png",
+      "query_size": [
+        177,
+        226
+      ],
+      "reference_size": [
+        780,
+        999
+      ],
+      "query_sha256": "72c6f7a1c604fe56b5313ca927464a7f7d832ebd7855f00c1cb93b2763c24df7",
+      "reference_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          271.762586769565
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          356.0821379649818
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "chestnuts-crop",
+      "query": "chestnuts-crop.png",
+      "reference": "chestnuts-reference.png",
+      "query_size": [
+        680,
+        381
+      ],
+      "reference_size": [
+        1000,
+        560
+      ],
+      "query_sha256": "d0618709e8f069f6eb0bca69806154d43eef04704f74a4aa157b0d440e3db6c3",
+      "reference_sha256": "0d2054c0ca508bee8a769276de9d625ae3e31fd61fb877022d262655e55b2b4c",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          163.12
+        ],
+        [
+          0.0,
+          1.0,
+          84.37
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "chestnuts-rotation",
+      "query": "chestnuts-rotation.png",
+      "reference": "chestnuts-reference.png",
+      "query_size": [
+        443,
+        248
+      ],
+      "reference_size": [
+        1000,
+        560
+      ],
+      "query_sha256": "33a02a39781e1cfcb54a7243e9b9ae915a36e0f1af96f5f58d5f56a1eb9d0dd3",
+      "reference_sha256": "0d2054c0ca508bee8a769276de9d625ae3e31fd61fb877022d262655e55b2b4c",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          176.47269077557849
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          219.08807119256954
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "chestnuts-jpeg",
+      "query": "chestnuts-jpeg.jpg",
+      "reference": "chestnuts-reference.png",
+      "query_size": [
+        486,
+        272
+      ],
+      "reference_size": [
+        1000,
+        560
+      ],
+      "query_sha256": "fa8c869acb2b9d0c5e12e12e96550919e18f5523d532242ae6356999efaa9c55",
+      "reference_sha256": "0d2054c0ca508bee8a769276de9d625ae3e31fd61fb877022d262655e55b2b4c",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          76.54750000000001
+        ],
+        [
+          0.0,
+          1.75,
+          40.07249999999999
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "chestnuts-quarter",
+      "query": "chestnuts-quarter.png",
+      "reference": "chestnuts-reference.png",
+      "query_size": [
+        253,
+        452
+      ],
+      "reference_size": [
+        1000,
+        560
+      ],
+      "query_sha256": "4e1f823bbf5089cea5cdfb7aad8903406a2f44a1a1f72674f3cf29b6cbf8acf0",
+      "reference_sha256": "0d2054c0ca508bee8a769276de9d625ae3e31fd61fb877022d262655e55b2b4c",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          763.5485
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          126.76399999999998
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "chestnuts-small",
+      "query": "chestnuts-small.png",
+      "reference": "chestnuts-reference.png",
+      "query_size": [
+        227,
+        127
+      ],
+      "reference_size": [
+        1000,
+        560
+      ],
+      "query_sha256": "b490bc0195b1eef9050cb7266978c5bf032c61c9a17d43b9294afd235e614e89",
+      "reference_sha256": "0d2054c0ca508bee8a769276de9d625ae3e31fd61fb877022d262655e55b2b4c",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          350.8264008185846
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          212.08592536636772
+        ]
+      ],
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "satellites-crop",
+      "query": "satellites-crop.png",
+      "reference": "satellites-reference.png",
+      "query_size": [
+        696,
+        392
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "f0134735d5748af32cd9c2626846966e96583eadfdcccbe052dfac6a8e9d7f71",
+      "reference_sha256": "6b52eaf8aa8113fc922aed0e72c18c0ff4f186bc14edba696e871a7d6b75c836",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          141.60000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          97.27999999999997
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "satellites-rotation",
+      "query": "satellites-rotation.png",
+      "reference": "satellites-reference.png",
+      "query_size": [
+        453,
+        255
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "f794c2f4a56e754d34aa9f93c37bb49744b1574b3611f9633c24fb2a30c810bd",
+      "reference_sha256": "6b52eaf8aa8113fc922aed0e72c18c0ff4f186bc14edba696e871a7d6b75c836",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          270.71830425393586
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          27.406717859355695
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "satellites-jpeg",
+      "query": "satellites-jpeg.jpg",
+      "reference": "satellites-reference.png",
+      "query_size": [
+        497,
+        280
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "33b309527df11c2050ea4b5c508800ddf6a41b676d8da95403d9d594a1db8522",
+      "reference_sha256": "6b52eaf8aa8113fc922aed0e72c18c0ff4f186bc14edba696e871a7d6b75c836",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          67.20999999999998
+        ],
+        [
+          0.0,
+          1.75,
+          45.73750000000001
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "satellites-quarter",
+      "query": "satellites-quarter.png",
+      "reference": "satellites-reference.png",
+      "query_size": [
+        260,
+        463
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "98fd20ec580bd1b0dc0a89ad7b483bb117e5ce07f0ef826b89f71d18a84c22bd",
+      "reference_sha256": "6b52eaf8aa8113fc922aed0e72c18c0ff4f186bc14edba696e871a7d6b75c836",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          743.2909999999999
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          146.6495
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "satellites-small",
+      "query": "satellites-small.png",
+      "reference": "satellites-reference.png",
+      "query_size": [
+        232,
+        130
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "9e15d6cd08b8cec8c4244362c82cb7001388ab02eb8c3e6b6059d905cedfc5f5",
+      "reference_sha256": "6b52eaf8aa8113fc922aed0e72c18c0ff4f186bc14edba696e871a7d6b75c836",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          333.6022013416715
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          188.702517329578
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "lucy-crop",
+      "query": "lucy-crop.png",
+      "reference": "lucy-reference.png",
+      "query_size": [
+        392,
+        696
+      ],
+      "reference_size": [
+        576,
+        1024
+      ],
+      "query_sha256": "1552864f8a271827661bdda4431f4f2724190db290d6b5050c5445fc61d73454",
+      "reference_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          93.75999999999999
+        ],
+        [
+          0.0,
+          1.0,
+          154.39999999999998
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "lucy-rotation",
+      "query": "lucy-rotation.png",
+      "reference": "lucy-reference.png",
+      "query_size": [
+        255,
+        453
+      ],
+      "reference_size": [
+        576,
+        1024
+      ],
+      "query_sha256": "a582f81116da151acb7dec3c540cae5b2500f91a75e4aac11f410aa20ee366bd",
+      "reference_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          34.40249410433492
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          275.3302445660417
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "lucy-jpeg",
+      "query": "lucy-jpeg.jpg",
+      "reference": "lucy-reference.png",
+      "query_size": [
+        280,
+        497
+      ],
+      "reference_size": [
+        576,
+        1024
+      ],
+      "query_sha256": "17f51d66a1bfb761d2cd0660f683c528557ed1e19172a56ec337e44da6241c2b",
+      "reference_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          44.16250000000002
+        ],
+        [
+          0.0,
+          1.75,
+          73.09000000000003
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "lucy-quarter",
+      "query": "lucy-quarter.png",
+      "reference": "lucy-reference.png",
+      "query_size": [
+        463,
+        260
+      ],
+      "reference_size": [
+        576,
+        1024
+      ],
+      "query_sha256": "2474a955de8b46e0acfe23825ea62efa58afd1c56995026cff477e4af50d176b",
+      "reference_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          439.1165
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          231.33900000000006
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "lucy-small",
+      "query": "lucy-small.png",
+      "reference": "lucy-reference.png",
+      "query_size": [
+        130,
+        232
+      ],
+      "reference_size": [
+        576,
+        1024
+      ],
+      "query_sha256": "b574676d3cc6773338dd2cad0474b5a642bb6b54bfa02bbff9d31c002218d43a",
+      "reference_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          186.4057628746961
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          357.48148958257474
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "pace-crop",
+      "query": "pace-crop.png",
+      "reference": "pace-reference.png",
+      "query_size": [
+        696,
+        392
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "b57988fdaa14dea20127815bb3a8965a623ced6f0e43573d428fb323fa950af4",
+      "reference_sha256": "68f5662bda87cbc1a92346b784a692e425370233f7303bc8817152e531631673",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          141.60000000000002
+        ],
+        [
+          0.0,
+          1.0,
+          97.27999999999997
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "pace-rotation",
+      "query": "pace-rotation.png",
+      "reference": "pace-reference.png",
+      "query_size": [
+        453,
+        255
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "11093e2a539aa10e5c2dc8f65c96d74bd21cd255cde2e2d6dec5c469cbe30978",
+      "reference_sha256": "68f5662bda87cbc1a92346b784a692e425370233f7303bc8817152e531631673",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          270.71830425393586
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          27.406717859355695
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "pace-jpeg",
+      "query": "pace-jpeg.jpg",
+      "reference": "pace-reference.png",
+      "query_size": [
+        497,
+        280
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "8f075f38f4fd2983ee36a795a14103b382b80cb89eaf1e1f9ec68ccefaa7e239",
+      "reference_sha256": "68f5662bda87cbc1a92346b784a692e425370233f7303bc8817152e531631673",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          67.20999999999998
+        ],
+        [
+          0.0,
+          1.75,
+          45.73750000000001
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "pace-quarter",
+      "query": "pace-quarter.png",
+      "reference": "pace-reference.png",
+      "query_size": [
+        260,
+        463
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "a5db5d31b19ee1e30f880f4ea2e43bf51894bc234aed39a8b32ac77fce0d6823",
+      "reference_sha256": "68f5662bda87cbc1a92346b784a692e425370233f7303bc8817152e531631673",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          743.2909999999999
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          146.6495
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "pace-small",
+      "query": "pace-small.png",
+      "reference": "pace-reference.png",
+      "query_size": [
+        232,
+        130
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "46a82cb3d95643c09d63bd21cabac564a154f5dee62110d8af15c7a125191431",
+      "reference_sha256": "68f5662bda87cbc1a92346b784a692e425370233f7303bc8817152e531631673",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          333.6022013416715
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          188.702517329578
+        ]
+      ],
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "aids-poster-crop",
+      "query": "aids-poster-crop.png",
+      "reference": "aids-poster-reference.png",
+      "query_size": [
+        476,
+        476
+      ],
+      "reference_size": [
+        700,
+        700
+      ],
+      "query_sha256": "5d1289ab39f48a3377a8d04b78e2c8ae1391be8dff24abb7c524901159e3f215",
+      "reference_sha256": "c575ffe14eb537a22f62acfe4f4f76610682908f691612c40ab76d0b5d0eea01",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          114.15999999999997
+        ],
+        [
+          0.0,
+          1.0,
+          105.51999999999998
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "aids-poster-rotation",
+      "query": "aids-poster-rotation.png",
+      "reference": "aids-poster-reference.png",
+      "query_size": [
+        310,
+        310
+      ],
+      "reference_size": [
+        700,
+        700
+      ],
+      "query_sha256": "caf40f47632ac434801738e8d39b2ad695b7bce1d773d8fb1283092576851452",
+      "reference_sha256": "c575ffe14eb537a22f62acfe4f4f76610682908f691612c40ab76d0b5d0eea01",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          94.00316929562445
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          218.73083043671932
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "aids-poster-jpeg",
+      "query": "aids-poster-jpeg.jpg",
+      "reference": "aids-poster-reference.png",
+      "query_size": [
+        340,
+        340
+      ],
+      "reference_size": [
+        700,
+        700
+      ],
+      "query_sha256": "58378912a62213ec13c2ab24e9b5fd99cbcc800472f229f997bc1886ca782a78",
+      "reference_sha256": "c575ffe14eb537a22f62acfe4f4f76610682908f691612c40ab76d0b5d0eea01",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          53.85250000000002
+        ],
+        [
+          0.0,
+          1.75,
+          49.942499999999995
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "aids-poster-quarter",
+      "query": "aids-poster-quarter.png",
+      "reference": "aids-poster-reference.png",
+      "query_size": [
+        317,
+        317
+      ],
+      "reference_size": [
+        700,
+        700
+      ],
+      "query_sha256": "4e05f06d231bed83ff19e2bd9caa8a0bada353d30349b9d2dd24c2c4c1d36f98",
+      "reference_sha256": "c575ffe14eb537a22f62acfe4f4f76610682908f691612c40ab76d0b5d0eea01",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          534.476
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          157.97200000000004
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "aids-poster-small",
+      "query": "aids-poster-small.png",
+      "reference": "aids-poster-reference.png",
+      "query_size": [
+        159,
+        159
+      ],
+      "reference_size": [
+        700,
+        700
+      ],
+      "query_sha256": "f2695712dc823159021516bdc64bdf87f1d88a9a3ace059b012614395beccf65",
+      "reference_sha256": "c575ffe14eb537a22f62acfe4f4f76610682908f691612c40ab76d0b5d0eea01",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          238.40242793203456
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          251.65522999023875
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "environment-diagram-crop",
+      "query": "environment-diagram-crop.png",
+      "reference": "environment-diagram-reference.png",
+      "query_size": [
+        476,
+        474
+      ],
+      "reference_size": [
+        700,
+        697
+      ],
+      "query_sha256": "4d13ffaae6a1a8cfadf0c3fa2ec95908e29d4c3917265adb5b53467eb8fd273f",
+      "reference_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          96.88
+        ],
+        [
+          0.0,
+          1.0,
+          117.94999999999999
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "environment-diagram-rotation",
+      "query": "environment-diagram-rotation.png",
+      "reference": "environment-diagram-reference.png",
+      "query_size": [
+        310,
+        309
+      ],
+      "reference_size": [
+        700,
+        697
+      ],
+      "query_sha256": "b4b99d2648370434a30203d13f2448eb34dbe18a323111971f32d44f85cfe328",
+      "reference_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408",
+      "truth": [
+        [
+          1.2229903587113344,
+          -0.4694620139043434,
+          221.0500221990715
+        ],
+        [
+          0.4694620139043434,
+          1.2229903587113344,
+          92.11525982684748
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "environment-diagram-jpeg",
+      "query": "environment-diagram-jpeg.jpg",
+      "reference": "environment-diagram-reference.png",
+      "query_size": [
+        340,
+        339
+      ],
+      "reference_size": [
+        700,
+        697
+      ],
+      "query_sha256": "45c7fe2c22b744b9df3cf3be683d042512d3094f39ce000f4519bde835c386a0",
+      "reference_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          46.03250000000003
+        ],
+        [
+          0.0,
+          1.75,
+          55.14499999999998
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "environment-diagram-quarter",
+      "query": "environment-diagram-quarter.png",
+      "reference": "environment-diagram-reference.png",
+      "query_size": [
+        315,
+        317
+      ],
+      "reference_size": [
+        700,
+        697
+      ],
+      "query_sha256": "16d73035effbb02c2cb381272b6694c22f2de2f42413f7101459f5edc6d435cf",
+      "reference_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          508.268
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          177.257
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "environment-diagram-small",
+      "query": "environment-diagram-small.png",
+      "reference": "environment-diagram-reference.png",
+      "query_size": [
+        159,
+        158
+      ],
+      "reference_size": [
+        700,
+        697
+      ],
+      "query_sha256": "8487061cfa0dcaa131ecda1f93ff1bcd2816a30244f78fc26e93f4b5d45ffb6a",
+      "reference_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408",
+      "truth": [
+        [
+          1.25648279481301,
+          -0.24423551408197736,
+          237.62119507560027
+        ],
+        [
+          0.24423551408197736,
+          1.25648279481301,
+          243.63578469438465
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "tape-storage-crop",
+      "query": "tape-storage-crop.png",
+      "reference": "tape-storage-reference.png",
+      "query_size": [
+        476,
+        316
+      ],
+      "reference_size": [
+        700,
+        465
+      ],
+      "query_sha256": "4508d0480740e5919a506c720de18d0cf1b503d8d063d77a26ec14785471e1b9",
+      "reference_sha256": "3626c8b37681a977200b0e8cedafd695963ee3ecb183be2f2defe09f25a2962c",
+      "truth": [
+        [
+          1.0,
+          -0.0,
+          114.15999999999997
+        ],
+        [
+          0.0,
+          1.0,
+          70.27000000000001
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "crop"
+    },
+    {
+      "id": "tape-storage-rotation",
+      "query": "tape-storage-rotation.png",
+      "reference": "tape-storage-reference.png",
+      "query_size": [
+        310,
+        206
+      ],
+      "reference_size": [
+        700,
+        465
+      ],
+      "query_sha256": "9bc81cb1b61869013641270249060ebf6f5a4a4d4064bcefb5ee36c489ecfefb",
+      "reference_sha256": "3626c8b37681a977200b0e8cedafd695963ee3ecb183be2f2defe09f25a2962c",
+      "truth": [
+        [
+          1.2386293340351051,
+          0.4264942823388753,
+          116.6244260308784
+        ],
+        [
+          -0.4264942823388753,
+          1.2386293340351051,
+          168.82503228435522
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "rotation"
+    },
+    {
+      "id": "tape-storage-jpeg",
+      "query": "tape-storage-jpeg.jpg",
+      "reference": "tape-storage-reference.png",
+      "query_size": [
+        340,
+        226
+      ],
+      "reference_size": [
+        700,
+        465
+      ],
+      "query_sha256": "1bcf6655dc28faa0fe8a25d724a18badaf5c002cff36df61110c9041ac160594",
+      "reference_sha256": "3626c8b37681a977200b0e8cedafd695963ee3ecb183be2f2defe09f25a2962c",
+      "truth": [
+        [
+          1.75,
+          -0.0,
+          53.85250000000002
+        ],
+        [
+          0.0,
+          1.75,
+          33.25749999999999
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "jpeg"
+    },
+    {
+      "id": "tape-storage-quarter",
+      "query": "tape-storage-quarter.png",
+      "reference": "tape-storage-reference.png",
+      "query_size": [
+        210,
+        317
+      ],
+      "reference_size": [
+        700,
+        465
+      ],
+      "query_sha256": "ae62e755fd7e0886838acc3e019cca692144a5acdc8497c88c636b5315c86e3c",
+      "reference_sha256": "3626c8b37681a977200b0e8cedafd695963ee3ecb183be2f2defe09f25a2962c",
+      "truth": [
+        [
+          7.04171909509728e-17,
+          -1.15,
+          534.476
+        ],
+        [
+          1.15,
+          7.04171909509728e-17,
+          105.35550000000002
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "quarter"
+    },
+    {
+      "id": "tape-storage-small",
+      "query": "tape-storage-small.png",
+      "reference": "tape-storage-reference.png",
+      "query_size": [
+        159,
+        105
+      ],
+      "reference_size": [
+        700,
+        465
+      ],
+      "query_sha256": "a3d06e0aa6ae0d167c44a12670cbb31597851fdb1aa5e1a799672c57a63ddee4",
+      "reference_sha256": "3626c8b37681a977200b0e8cedafd695963ee3ecb183be2f2defe09f25a2962c",
+      "truth": [
+        [
+          1.2642410759617764,
+          0.2002361152514955,
+          243.9169305460607
+        ],
+        [
+          -0.2002361152514955,
+          1.2642410759617764,
+          173.29166849814862
+        ]
+      ],
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "positive",
+      "variant": "small"
+    },
+    {
+      "id": "CDC-holdout-unrelated-0",
+      "query": "CDC-holdout-unrelated-0.png",
+      "reference": "environment-diagram-reference.png",
+      "query_size": [
+        700,
+        700
+      ],
+      "reference_size": [
+        700,
+        697
+      ],
+      "query_sha256": "c575ffe14eb537a22f62acfe4f4f76610682908f691612c40ab76d0b5d0eea01",
+      "reference_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408",
+      "truth": null,
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "CDC-holdout-unrelated-1",
+      "query": "CDC-holdout-unrelated-1.png",
+      "reference": "tape-storage-reference.png",
+      "query_size": [
+        700,
+        697
+      ],
+      "reference_size": [
+        700,
+        465
+      ],
+      "query_sha256": "e7369f3a208cbc132a2f235c7072a492d6396fe0f660f780282afddd5082b408",
+      "reference_sha256": "3626c8b37681a977200b0e8cedafd695963ee3ecb183be2f2defe09f25a2962c",
+      "truth": null,
+      "family": "CDC",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NASA-holdout-unrelated-0",
+      "query": "NASA-holdout-unrelated-0.png",
+      "reference": "lucy-reference.png",
+      "query_size": [
+        1024,
+        576
+      ],
+      "reference_size": [
+        576,
+        1024
+      ],
+      "query_sha256": "6b52eaf8aa8113fc922aed0e72c18c0ff4f186bc14edba696e871a7d6b75c836",
+      "reference_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66",
+      "truth": null,
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NASA-holdout-unrelated-1",
+      "query": "NASA-holdout-unrelated-1.png",
+      "reference": "pace-reference.png",
+      "query_size": [
+        576,
+        1024
+      ],
+      "reference_size": [
+        1024,
+        576
+      ],
+      "query_sha256": "9954cd851a6275715c2ba2f0d7176c60de8c1c90b48eeab7a21e84bcd2baaf66",
+      "reference_sha256": "68f5662bda87cbc1a92346b784a692e425370233f7303bc8817152e531631673",
+      "truth": null,
+      "family": "NASA",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NPS-holdout-unrelated-0",
+      "query": "NPS-holdout-unrelated-0.png",
+      "reference": "cabin-historic-reference.png",
+      "query_size": [
+        1000,
+        668
+      ],
+      "reference_size": [
+        780,
+        999
+      ],
+      "query_sha256": "e6b90bca2a7f6954b52cb751cc8034ee08a4b9279d0b9e8a20542e05751820ef",
+      "reference_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927",
+      "truth": null,
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "NPS-holdout-unrelated-1",
+      "query": "NPS-holdout-unrelated-1.png",
+      "reference": "chestnuts-reference.png",
+      "query_size": [
+        780,
+        999
+      ],
+      "reference_size": [
+        1000,
+        560
+      ],
+      "query_sha256": "a6dfd48dab3175093f47356f7c98a62b5bb81e8b251f59b3c19580fe561d7927",
+      "reference_sha256": "0d2054c0ca508bee8a769276de9d625ae3e31fd61fb877022d262655e55b2b4c",
+      "truth": null,
+      "family": "NPS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "USGS-holdout-unrelated-0",
+      "query": "USGS-holdout-unrelated-0.png",
+      "reference": "weather-reference.png",
+      "query_size": [
+        1336,
+        1002
+      ],
+      "reference_size": [
+        1200,
+        1600
+      ],
+      "query_sha256": "13680b61f64b4d07d41f64a17e385946f2656da484e639498bdd0e7a942c2cad",
+      "reference_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef",
+      "truth": null,
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "USGS-holdout-unrelated-1",
+      "query": "USGS-holdout-unrelated-1.png",
+      "reference": "gemsc-reference.png",
+      "query_size": [
+        1200,
+        1600
+      ],
+      "reference_size": [
+        1336,
+        236
+      ],
+      "query_sha256": "ee3d1095013e5d910939b7a72ab91c6cec5dfe194054f6d83e64d463feaa7bef",
+      "reference_sha256": "1763aa477f7f2a80107ca2de594bd6190aee04156cf36d9c801abe9c56f6433c",
+      "truth": null,
+      "family": "USGS",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "different-original"
+    },
+    {
+      "id": "duplicate-4573",
+      "query": "duplicate-4573.png",
+      "reference": "duplicate-ref-4573.png",
+      "query_size": [
+        280,
+        220
+      ],
+      "reference_size": [
+        940,
+        720
+      ],
+      "query_sha256": "8de25f0bfe3b1cf4ba715f935a3d53ea810bc03ed5fa0c26f6c9c380dd392764",
+      "reference_sha256": "2c501d6efebbeaecab022264282e3b1556d1640370ccd8ef9cf56e563dcf4018",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "duplicate"
+    },
+    {
+      "id": "partial-4573",
+      "query": "partial-4573.png",
+      "reference": "partial-ref-4573.png",
+      "query_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "query_sha256": "6a57a88a3d48ff7b3c982d62994e7db1e39f4d112a590e9e082404c8b9ae5b32",
+      "reference_sha256": "b79be671ff133e7929f426e71ccfea5c308908721a35b6d4bbffeec07a6319bc",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "partial-shared"
+    },
+    {
+      "id": "flat-4573",
+      "query": "flat-4573.png",
+      "reference": "flat-ref-4573.png",
+      "query_size": [
+        440,
+        320
+      ],
+      "reference_size": [
+        440,
+        320
+      ],
+      "query_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "reference_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "flat"
+    },
+    {
+      "id": "duplicate-7731",
+      "query": "duplicate-7731.png",
+      "reference": "duplicate-ref-7731.png",
+      "query_size": [
+        280,
+        220
+      ],
+      "reference_size": [
+        940,
+        720
+      ],
+      "query_sha256": "7c505fb487f3c2de8586dcc5161e26c871c6ad8f0e4bcae62e6eb27c2ae551bd",
+      "reference_sha256": "210a42e1dc87bad0fa4f43a974d857546de1c1708f427927d179301ca0305c63",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "duplicate"
+    },
+    {
+      "id": "partial-7731",
+      "query": "partial-7731.png",
+      "reference": "partial-ref-7731.png",
+      "query_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "query_sha256": "7cf3c4aab0b5e8da2a6c73dd7ef0e91c32b01378e227b3ad0484e68d2a928257",
+      "reference_sha256": "33413d445c77d8eb7cbe841f0bd2ed3b887ba92d1f630368a364bc624b55aefb",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "partial-shared"
+    },
+    {
+      "id": "flat-7731",
+      "query": "flat-7731.png",
+      "reference": "flat-ref-7731.png",
+      "query_size": [
+        440,
+        320
+      ],
+      "reference_size": [
+        440,
+        320
+      ],
+      "query_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "reference_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "flat"
+    },
+    {
+      "id": "duplicate-12982",
+      "query": "duplicate-12982.png",
+      "reference": "duplicate-ref-12982.png",
+      "query_size": [
+        280,
+        220
+      ],
+      "reference_size": [
+        940,
+        720
+      ],
+      "query_sha256": "83e12f421d88131f45bd9433f72586f6e2c48f9b4c6d02184682dcc2cf46a8ce",
+      "reference_sha256": "2ba67f5b0eca745a49ec68471dda2d971bfc312a8375c7309834a72499ccc794",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "duplicate"
+    },
+    {
+      "id": "partial-12982",
+      "query": "partial-12982.png",
+      "reference": "partial-ref-12982.png",
+      "query_size": [
+        600,
+        400
+      ],
+      "reference_size": [
+        600,
+        400
+      ],
+      "query_sha256": "1beabce138a98a14584e985abd92f4ded981caba3a85dff35c838fc9eb884005",
+      "reference_sha256": "ad4c81116c414eab6302fc875f5b13933953254b6d579b9ab164a2edd777fdfc",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "partial-shared"
+    },
+    {
+      "id": "flat-12982",
+      "query": "flat-12982.png",
+      "reference": "flat-ref-12982.png",
+      "query_size": [
+        440,
+        320
+      ],
+      "reference_size": [
+        440,
+        320
+      ],
+      "query_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "reference_sha256": "c6b4e7b1d618f439d166d41707cd8d4a9d8ca8430a2788d5657f1293a4eae849",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "flat"
+    },
+    {
+      "id": "ui-duplicate-441",
+      "query": "ui-duplicate-441.png",
+      "reference": "ui-duplicate-ref-441.png",
+      "query_size": [
+        360,
+        240
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "94ab6bdc9e3cf0a1edf6ffd76f526bd28589aeb4770b3f0aa8d02df99adba386",
+      "reference_sha256": "d25b0ca3bcd455374a82dc2a93fcee1844f9f97a47015bb0badffe8cfe833a90",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "duplicate-ui"
+    },
+    {
+      "id": "ui-duplicate-875",
+      "query": "ui-duplicate-875.png",
+      "reference": "ui-duplicate-ref-875.png",
+      "query_size": [
+        360,
+        240
+      ],
+      "reference_size": [
+        1080,
+        720
+      ],
+      "query_sha256": "82f80a4b5a21ff14a626706746569070536d438b8a8e95e85563ae7b0ef35ca5",
+      "reference_sha256": "d97d93771541f9e00f88552587d735d3ee9ea09eae74147d0faa13a90c876a8a",
+      "truth": null,
+      "family": "controlled",
+      "split": "holdout",
+      "kind": "negative",
+      "variant": "duplicate-ui"
+    }
+  ],
+  "versions": {
+    "opencv": "4.14.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0"
+  }
+}
