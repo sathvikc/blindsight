@@ -182,6 +182,7 @@ class ImageDescriptor:
     results: list[ModuleResult] = field(default_factory=list)
 
     region: dict[str, Any] | None = None
+    image_view: dict[str, Any] | None = None
 
     def get(self, name: str) -> ModuleResult | None:
         """Return the result for a module by machine name, if present."""

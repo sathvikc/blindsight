@@ -30,6 +30,13 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
         f"size: {descriptor.width}x{descriptor.height}",
         f"modules: {available}/{len(descriptor.results)} available",
     ]
+    if descriptor.image_view is not None:
+        view = descriptor.image_view
+        lines.append(
+            f"image view: transparency composited on white ({view['alpha_composite']}); "
+            f"{view['alpha_zero_pixels']} fully transparent and "
+            f"{view['alpha_partial_pixels']} partially transparent pixels. Other backgrounds may differ."
+        )
     if descriptor.region is not None:
         region = descriptor.region
         lines += [
@@ -82,6 +89,7 @@ def to_json(descriptor: ImageDescriptor) -> dict[str, Any]:
         "source": descriptor.source,
         "width": descriptor.width,
         "height": descriptor.height,
+        **({"image_view": descriptor.image_view} if descriptor.image_view is not None else {}),
         **({"region": descriptor.region} if descriptor.region is not None else {}),
         "modules": {
             result.name: {

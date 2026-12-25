@@ -138,7 +138,7 @@ def _grid(rgb: np.ndarray) -> list[list[dict[str, str]]]:
 
 
 def run(ctx: ImageContext) -> dict[str, Any]:
-    bins = _palette_bins(ctx.pil)
+    bins = _palette_bins(ctx.visual_pil)
     dominant = _dominant_colors(bins)
     return {
         "dominant": dominant,

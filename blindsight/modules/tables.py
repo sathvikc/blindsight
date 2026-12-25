@@ -108,13 +108,13 @@ def _cell_texts(ctx: ImageContext, bbox: tuple[int, int, int, int],
                 work_w: int, work_h: int) -> list[list[str]] | None:
     """One Tesseract pass over the table crop; words fall into cells by centre.
 
-    Returns ``None`` when OCR is unavailable — the grid geometry is still worth reporting without text. The crop is taken from the full-resolution original (``ctx.pil``), not the downscaled working copy, so small cell text keeps its pixels.
+    Returns ``None`` when OCR is unavailable — the grid geometry is still worth reporting without text. The crop is taken from the full-resolution original (``ctx.visual_pil``), not the downscaled working copy, so small cell text keeps its pixels.
     """
     if pytesseract is None:
         return None
     x0, y0, x1, y1 = bbox
-    full_w, full_h = ctx.pil.size
-    crop = ctx.pil.convert("RGB").crop((
+    full_w, full_h = ctx.visual_pil.size
+    crop = ctx.visual_pil.convert("RGB").crop((
         int(x0 / work_w * full_w), int(y0 / work_h * full_h),
         int(x1 / work_w * full_w), int(y1 / work_h * full_h),
     ))

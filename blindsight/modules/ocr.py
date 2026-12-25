@@ -319,7 +319,7 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         raise ModuleUnavailable("pytesseract is not installed (pip install pytesseract)")
 
     try:
-        words = _extract_words(ctx.pil)
+        words = _extract_words(ctx.visual_pil)
     except (pytesseract.TesseractNotFoundError, EnvironmentError) as exc:
         raise ModuleUnavailable(f"tesseract binary not available: {exc}") from exc
 
@@ -331,7 +331,7 @@ def run(ctx: ImageContext) -> dict[str, Any]:
     # than low-confidence words — but then the rescue bar in _beats applies,
     # so text-free images stay honestly text-free.
     if not words or (_conf_mass(words) / len(words)) < _LOW_CONF:
-        gray = _to_gray(ctx.pil)
+        gray = _to_gray(ctx.visual_pil)
         for name, image, mapper in _candidates(gray):
             try:
                 alt = _extract_words(image)
@@ -356,10 +356,10 @@ def run(ctx: ImageContext) -> dict[str, Any]:
     paragraphs = _paragraphs(line_records)
     avg_conf = round(_conf_mass(words) / len(words), 1)
 
-    # Word boxes are already mapped into ctx.pil space (the original image),
+    # Word boxes are already mapped into ctx.visual_pil space (the original image),
     # so normalise against the original dimensions — ctx.rgb may be a
     # downscaled working copy.
-    img_w, img_h = ctx.pil.size
+    img_w, img_h = ctx.visual_pil.size
 
     def _rel(value: float, extent: int) -> float:
         return round(value / max(extent, 1), 3)

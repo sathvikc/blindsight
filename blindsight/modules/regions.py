@@ -125,7 +125,7 @@ def run(ctx: ImageContext) -> dict[str, Any]:
     if cv2 is None:
         raise ModuleUnavailable("opencv-python is not installed")
 
-    labels, rgb, gray = _segment(ctx.pil)
+    labels, rgb, gray = _segment(ctx.visual_pil)
     ctx.layout_region_masks = []
     regions = _components(labels, rgb, gray, ctx.layout_region_masks)
     bands, stacks, gradients = bands_stacks_gradients(regions)

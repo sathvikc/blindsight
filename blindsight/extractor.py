@@ -90,7 +90,7 @@ def extract_selected(path: str, selected: list, codes_backend: str, *,
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
-    ctx = load_context(path)
+    ctx = load_context(path, composite_alpha=True)
     ctx.codes_backend = codes_backend
     ctx.ocr_word_limit = ocr_word_limit
     ctx.ocr_word_extents = ocr_word_extents
@@ -113,6 +113,7 @@ def extract_selected(path: str, selected: list, codes_backend: str, *,
         width=ctx.width,
         height=ctx.height,
         results=results,
+        image_view=ctx.image_view,
     )
 
 

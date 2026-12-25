@@ -25,7 +25,7 @@ import urllib.request
 from typing import Any
 
 from . import __version__
-from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, check_image_size
+from .context import has_alpha_data, DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, check_image_size
 from .formatter import validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents
 from .image_relation import locate_image, render_location
@@ -369,7 +369,13 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                     raise SourceError(
                         f"region {crop} is smaller than 4x4 pixels of this "
                         f"{w}x{h} image — widen it")
-                region = img.convert("RGB").crop(box)
+                if has_alpha_data(img):
+                    # Convert while the source transparency key is still present.
+                    region = img.crop(box).convert("RGBA")
+                    if region.getchannel("A").getextrema() == (255, 255):
+                        region = region.convert("RGB")
+                else:
+                    region = img.convert("RGB").crop(box)
                 # Do not mistake copied source metadata for crop metadata.
                 region.info.clear()
                 region_info = {"original_width": w, "original_height": h,
