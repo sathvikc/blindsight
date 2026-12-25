@@ -62,7 +62,7 @@ result = locate_image("crop.jpg", "original.jpg")
 print(result["status"], result.get("reference_quad"))
 ```
 
-The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/reference/image-location.md). It measures local appearance, not identity or provenance.
+The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/be2324da4f800d44edde008f6faf94299ee5c74a/docs/reference/image-location.md). Two witnessed exact native copies cause an abstention with both reference boxes; the [measured correction](https://github.com/sathvikc/blindsight/blob/be2324da4f800d44edde008f6faf94299ee5c74a/benchmark/exact-placement-ambiguity/README.md) is bounded, not a proof of uniqueness. It measures local appearance, not identity or provenance.
 
 ## Measure overlap between screenshots
 
