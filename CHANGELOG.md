@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.19.0] — Unreleased
+
+### Fixed
+
+- Built-in extraction consistently measures transparency on a declared white canvas, including full-resolution OCR, colors, regions and table cells. Text/JSON report the rendering assumption and alpha counts when nonopaque; opaque output is unchanged. MCP region inspection preserves transparency. Raw EXIF and legacy pairwise loading remain unchanged.
+
 ## [0.18.0] — Unreleased
 
 ### Added

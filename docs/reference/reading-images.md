@@ -86,3 +86,11 @@ CLI: `blindsight document.png -m ocr -f json --ocr-word-extents`. MCP: set `ocr_
 The array follows the existing word-center order and uses the same 80–2000 cap. Empty OCR returns an empty array. Unavailable OCR remains unavailable. No extra OCR pass, semantic labeling or recognition change. The bounds describe the engine's rectangle, not exact glyph outlines. JSON preserves the quadrilateral; text shows a rounded envelope.
 
 See the [frozen comparison](../../benchmark/ocr-extents/README.md).
+
+## Transparent images
+
+Extraction describes the decoded first frame on a white canvas when any pixel is not fully opaque. This includes PNG alpha, grayscale alpha and palette/transparency-key images. Another background can look different. Fully transparent pixels contribute white, not their stored hidden RGB values.
+
+JSON includes `image_view` with `alpha_composite` (#ffffff) and counts of zero, partial and fully opaque source pixels. Text includes the same rendering assumption even if you omit Stats. In a region request these counts describe the crop. Fully opaque images do not get this field or notice. EXIF still describes the original source, not the composite. No EXIF rotation or color-profile conversion is added.
+
+All built-in visual modules use the same rendering, including OCR, code detection and table cells. This is a rendering correction, not a promise of perfect recognition or a privacy/security tool. Optional plugins can access the raw source. The older explicit two-image locator/comparator keep their original loading behavior; occurrence and viewport overlap operations keep their existing input rules. Composite images yourself before a pairwise operation if that is the intended comparison.

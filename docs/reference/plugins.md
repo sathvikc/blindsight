@@ -27,3 +27,5 @@ BLINDSIGHT_ENABLE_PLUGINS=1 python -m blindsight.mcp_server   # MCP server
 ```
 
 Plugins always run *after* every built-in module — the built-in output order stays exactly as deliberate as it always was (see `REGISTRY` in `blindsight/modules/__init__.py`) — and a plugin cannot claim a `NAME` already used by a built-in module or another plugin. A plugin that fails to import or doesn't match the contract is skipped with a warning: one bad plugin never breaks discovery of the others, or of the built-ins, following the same graceful-degradation contract every built-in module already honors for its own failures.
+
+For visible pixel analysis, use `ctx.visual_pil` (full resolution), `ctx.rgb`, `ctx.gray` or `ctx.bgr`. `ctx.pil` retains the decoded source, including raw alpha and metadata, for existing plugins. Plugin code can inspect that raw image; the white-composite rule is a built-in extraction contract, not a plugin sandbox.

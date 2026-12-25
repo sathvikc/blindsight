@@ -16,7 +16,7 @@ Historical results were a single graded pass on 11 showcase images and 36 questi
                        ┌─────────────────────────────────────────────┐
    CLI                 │                 extractor.extract()          │
    blindsight.py ──┐   │                                             │
-   __main__.py ────┼──▶│  context.load_context(path)                 │
+   __main__.py ────┼──▶│  context.load_context(path, composite_alpha=True)                 │
    cli.main() ─────┘   │    │  decode ONCE → ImageContext             │
                        │    │  (pil original, rgb ≤1600px, gray,     │
    Library             │    │   true width/height)                   │
@@ -44,7 +44,7 @@ Historical results were a single graded pass on 11 showcase images and 36 questi
 
 Three load-bearing decisions:
 
-1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (PIL image with EXIF, RGB ndarray, grayscale, BGR view). Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the true dimensions.
+1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (raw PIL image with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the true dimensions.
 2. **Modules are independent and fallible.** The orchestrator wraps every module call; `ModuleUnavailable` (missing optional dep) and any other exception both become an `available=False` result with a note. A broken module degrades one section, never the descriptor.
 3. **All geometry is relative** (fractions 0.0–1.0 of image extent). This is what lets `layout.py` link OCR text to regions with pure arithmetic even though OCR ran on the original-size image and regions ran on a ≤256px thumbnail.
 

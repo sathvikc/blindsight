@@ -112,7 +112,7 @@ def test_tiny_decoded_input_modes(tmp_path, mode, fill, extension):
     path = tmp_path / f"mode.{extension}"
     img.save(path)
     with Image.open(path) as decoded:
-        expected = to_hex(decoded.convert("RGB").getpixel((0, 0)))
+        expected = "#FFFFFF" if mode == "RGBA" else to_hex(decoded.convert("RGB").getpixel((0, 0)))
     result = extract(str(path), modules=["colors"]).get("colors")
     assert result.available, result.note
     assert [[cell["hex"] for cell in row] for row in result.data["grid"]] == [[expected, expected]]

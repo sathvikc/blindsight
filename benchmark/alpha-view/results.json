@@ -1,0 +1,592 @@
+{
+  "rows": [
+    {
+      "id": "mars",
+      "kind": "native",
+      "family": "NASA",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 1.18917,
+      "candidate_seconds": 1.10153
+    },
+    {
+      "id": "blank",
+      "kind": "native",
+      "family": "blank",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "stats"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.62456,
+      "candidate_seconds": 0.42381
+    },
+    {
+      "id": "fermi",
+      "kind": "native",
+      "family": "NASA",
+      "nonopaque": true,
+      "baseline_differences": [],
+      "baseline_mutant_differences": [
+        "codes",
+        "colors",
+        "control_marks",
+        "regions",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 5.40525,
+      "candidate_seconds": 6.45502
+    },
+    {
+      "id": "leaflet-marker",
+      "kind": "native",
+      "family": "Leaflet",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "layout",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.37504,
+      "candidate_seconds": 0.54194
+    },
+    {
+      "id": "leaflet-shadow",
+      "kind": "native",
+      "family": "Leaflet",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.67228,
+      "candidate_seconds": 0.40011
+    },
+    {
+      "id": "openmoji",
+      "kind": "native",
+      "family": "openmoji",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.79291,
+      "candidate_seconds": 0.80867
+    },
+    {
+      "id": "cdc",
+      "kind": "native",
+      "family": "cdc",
+      "nonopaque": false,
+      "baseline_differences": [],
+      "baseline_mutant_differences": null,
+      "candidate_differences": [],
+      "candidate_mutant_differences": null,
+      "baseline_seconds": 1.26374,
+      "candidate_seconds": 1.38464
+    },
+    {
+      "id": "cdc-doc",
+      "kind": "authored-render",
+      "family": "cdc-doc",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "layout",
+        "page_outline",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "containment",
+        "control_marks",
+        "layout",
+        "page_outline",
+        "regions",
+        "scoped_diagram",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 2.75608,
+      "candidate_seconds": 3.09991
+    },
+    {
+      "id": "census-infographic",
+      "kind": "authored-render",
+      "family": "census-infographic",
+      "nonopaque": false,
+      "baseline_differences": [],
+      "baseline_mutant_differences": null,
+      "candidate_differences": [],
+      "candidate_mutant_differences": null,
+      "baseline_seconds": 2.8884,
+      "candidate_seconds": 3.18802
+    },
+    {
+      "id": "coffee",
+      "kind": "native",
+      "family": "coffee",
+      "nonopaque": false,
+      "baseline_differences": [],
+      "baseline_mutant_differences": null,
+      "candidate_differences": [],
+      "candidate_mutant_differences": null,
+      "baseline_seconds": 1.30934,
+      "candidate_seconds": 1.50749
+    },
+    {
+      "id": "text",
+      "kind": "native",
+      "family": "text",
+      "nonopaque": false,
+      "baseline_differences": [],
+      "baseline_mutant_differences": null,
+      "candidate_differences": [],
+      "candidate_mutant_differences": null,
+      "baseline_seconds": 0.47925,
+      "candidate_seconds": 0.48432
+    },
+    {
+      "id": "calculator0",
+      "kind": "native",
+      "family": "GNOME",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "layout",
+        "page_outline",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "layout",
+        "page_outline",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.77234,
+      "candidate_seconds": 0.82163
+    },
+    {
+      "id": "calculator1",
+      "kind": "native",
+      "family": "GNOME",
+      "nonopaque": true,
+      "baseline_differences": [
+        "codes",
+        "colors",
+        "layout",
+        "ocr",
+        "regions",
+        "shapes",
+        "stats"
+      ],
+      "baseline_mutant_differences": [
+        "codes",
+        "colors",
+        "layout",
+        "ocr",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 1.11506,
+      "candidate_seconds": 1.2561
+    },
+    {
+      "id": "texteditor0",
+      "kind": "native",
+      "family": "GNOME",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 2.02026,
+      "candidate_seconds": 1.98555
+    },
+    {
+      "id": "texteditor1",
+      "kind": "native",
+      "family": "GNOME",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "layout",
+        "ocr",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "layout",
+        "ocr",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 3.10503,
+      "candidate_seconds": 3.25903
+    },
+    {
+      "id": "fontviewer0",
+      "kind": "native",
+      "family": "GNOME",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "layout",
+        "regions",
+        "shapes",
+        "stats"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "layout",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 1.37002,
+      "candidate_seconds": 1.02754
+    },
+    {
+      "id": "fontviewer1",
+      "kind": "native",
+      "family": "GNOME",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "layout",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "layout",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 2.31428,
+      "candidate_seconds": 1.76893
+    },
+    {
+      "id": "control-hidden",
+      "kind": "controlled",
+      "family": "control-hidden",
+      "nonopaque": true,
+      "baseline_differences": [
+        "codes",
+        "colors",
+        "containment",
+        "diagram",
+        "regions",
+        "scoped_diagram",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "layout",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.66821,
+      "candidate_seconds": 0.63205
+    },
+    {
+      "id": "control-visible",
+      "kind": "controlled",
+      "family": "control-visible",
+      "nonopaque": false,
+      "baseline_differences": [],
+      "baseline_mutant_differences": null,
+      "candidate_differences": [],
+      "candidate_mutant_differences": null,
+      "baseline_seconds": 0.7248,
+      "candidate_seconds": 0.55814
+    },
+    {
+      "id": "control-partial",
+      "kind": "controlled",
+      "family": "control-partial",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.57983,
+      "candidate_seconds": 0.4791
+    },
+    {
+      "id": "control-opaque",
+      "kind": "controlled",
+      "family": "control-opaque",
+      "nonopaque": false,
+      "baseline_differences": [],
+      "baseline_mutant_differences": null,
+      "candidate_differences": [],
+      "candidate_mutant_differences": null,
+      "baseline_seconds": 0.53017,
+      "candidate_seconds": 0.42349
+    },
+    {
+      "id": "control-la",
+      "kind": "controlled",
+      "family": "control-la",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.56703,
+      "candidate_seconds": 0.54527
+    },
+    {
+      "id": "control-palette",
+      "kind": "controlled",
+      "family": "control-palette",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "stats"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.68917,
+      "candidate_seconds": 0.546
+    },
+    {
+      "id": "control-unused-palette",
+      "kind": "controlled",
+      "family": "control-unused-palette",
+      "nonopaque": false,
+      "baseline_differences": [],
+      "baseline_mutant_differences": null,
+      "candidate_differences": [],
+      "candidate_mutant_differences": null,
+      "baseline_seconds": 0.41515,
+      "candidate_seconds": 0.48329
+    },
+    {
+      "id": "control-rgb-key",
+      "kind": "controlled",
+      "family": "control-rgb-key",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "stats"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.46907,
+      "candidate_seconds": 0.36792
+    },
+    {
+      "id": "control-l-key",
+      "kind": "controlled",
+      "family": "control-l-key",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "stats"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.57113,
+      "candidate_seconds": 0.47496
+    },
+    {
+      "id": "control-apng",
+      "kind": "controlled",
+      "family": "control-apng",
+      "nonopaque": true,
+      "baseline_differences": [
+        "colors",
+        "regions",
+        "stats"
+      ],
+      "baseline_mutant_differences": [
+        "colors",
+        "regions",
+        "shapes",
+        "stats",
+        "structure"
+      ],
+      "candidate_differences": [],
+      "candidate_mutant_differences": [],
+      "baseline_seconds": 0.40787,
+      "candidate_seconds": 0.34048
+    }
+  ],
+  "native_nonopaque": 12,
+  "native_baseline_mismatches": 11,
+  "families": [
+    "GNOME",
+    "Leaflet",
+    "NASA",
+    "blank",
+    "openmoji"
+  ],
+  "strongest_family": "GNOME",
+  "baseline_mismatches_outside_strongest": 5,
+  "native_candidate_mismatches": 0,
+  "opaque_exact": 7,
+  "mutants": 20,
+  "median_observed_baseline_seconds": 0.7248,
+  "median_observed_candidate_seconds": 0.63205
+}
