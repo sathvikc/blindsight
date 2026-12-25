@@ -2,9 +2,9 @@
 
 <img src="https://raw.githubusercontent.com/sathvikc/blindsight/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/examples/images/blindsight_logo.png" alt="Blindsight logo" width="150">
 
-Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/ea31ad7165585e72ce54295803d8e10a3f9055f3/docs/reference/reading-images.md#transparent-images).
+Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/497657a6156d44045c27500b1a23a7be2056e5e4/docs/reference/reading-images.md#transparent-images).
 
-For oriented images, the descriptor reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/ea31ad7165585e72ce54295803d8e10a3f9055f3/docs/reference/reading-images.md#source-orientation-and-coordinates), including decoder-oriented TIFF.
+For oriented images, the descriptor reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/497657a6156d44045c27500b1a23a7be2056e5e4/docs/reference/reading-images.md#source-orientation-and-coordinates), including decoder-oriented TIFF. [Inspect a later GIF or WebP frame](https://github.com/sathvikc/blindsight/blob/497657a6156d44045c27500b1a23a7be2056e5e4/examples/animation-frames/README.md) with `--frame-index`; APNG index zero is disclosed, later APNG frames are unsupported.
 
 ## Example
 
@@ -154,7 +154,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="read-a-code"></a>
 <a name="locate-words-in-dense-documents"></a>
 <a name="ordinary-photographs-and-diagrams"></a>
-- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/ea31ad7165585e72ce54295803d8e10a3f9055f3/docs/reference/reading-images.md)
+- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/497657a6156d44045c27500b1a23a7be2056e5e4/docs/reference/reading-images.md)
 
 <a name="plugins"></a>
 - [Plugins](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/reference/plugins.md)
