@@ -44,7 +44,7 @@ claude mcp add blindsight -- /absolute/path/to/blindsight/.venv/bin/python -m bl
 
 Either way, to also load [third-party plugin modules](../reference/plugins.md) in the server, set `BLINDSIGHT_ENABLE_PLUGINS=1` in the client's `env` block for this server.
 
-Eight tools: start with an overview and request details as needed; use explicit location or change comparison for two images.
+Nine tools: start with an overview and request details as needed; use explicit location or change comparison for two images.
 
 | Tool | What it does |
 |---|---|
@@ -59,3 +59,34 @@ Eight tools: start with an overview and request details as needed; use explicit 
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
 Use `inspect_region` when the overview cannot resolve small details. Set `ocr_order: "engine"` on describe, read or crop to preserve the actual Tesseract sequence instead of spatial block sorting; it is not verified human order. For photo-viewer coordinates, set `coordinate_frame: "display"` on both the initial request and crop (still JPEG/PNG/single-page classic TIFF only). Missing or uncertain output is not proof a feature is absent. The server accepts explicit file paths, URLs and inline images, so use it only with trusted clients and appropriate file/network permissions. Decoded URLs are never automatically opened. See [output budgets and coordinate conventions](usage.md#output-budgets-and-crop-coordinates).
+
+## Machine-readable results
+
+Use `format: "json"` when your code needs exact measured fields. After negotiating MCP `2025-06-18`, the seven tools that support JSON also return the same object as native `result.structuredContent`. The original pretty-printed JSON remains in `result.content[0].text` for clients that render it. Text requests are unchanged; clients using `2025-03-26` or `2024-11-05` still receive only the old text block. Python `to_json()` and CLI `-f json` are unchanged.
+
+For a client that discovers and validates tool output schemas, set this server's environment variable:
+
+```json
+{
+  "mcpServers": {
+    "blindsight": {
+      "command": "blindsight-mcp",
+      "env": { "BLINDSIGHT_MCP_JSON_ONLY": "1" }
+    }
+  }
+}
+```
+
+In this opt-in mode, a modern session advertises an `outputSchema` for each of the seven JSON tools and defaults them to JSON. Explicit text requests fail instead of returning an invalid schema result; `max_chars` is text-only. `read_text` and `capabilities` remain text tools. Older negotiated versions ignore the opt-in. For machine-readable OCR, request `describe_image` with `modules: ["ocr", "tables"]`. To use compact text and native JSON in the same session, omit the environment variable; the normal tool definitions do not advertise an output schema because an ordinary successful text call has no structured result.
+
+For example, after initialization, send:
+
+```json
+{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"describe_image","arguments":{"source":"/absolute/path/qr.png","modules":["codes"],"format":"json"}}}
+```
+
+In a modern session read `result.structuredContent.modules.codes` directly; if unavailable in an older client, parse the JSON text. Check `isError` first. A successful measured abstention, unavailable module, omitted module, empty match list or capped/truncated evidence is not a transport error and does not prove absence. An actual call error has `isError: true` and no structured evidence. Native JSON also refuses malformed non-object module data or nonfinite numbers from a faulty plugin rather than returning invalid structured evidence; the plugin module contract already requires a serializable dictionary. The server version comes from the negotiated `initialize` result; no new version or confidence field is added to the measurement JSON.
+
+Schemas describe the descriptor envelope (including crop mapping, alpha, frame and orientation metadata), module availability and pairwise/color result shapes and status-specific required fields. Module-specific `data` is intentionally open because its optional fields depend on selected modules, OCR evidence and explicitly enabled plugins. They do not validate the truth or completeness of image measurements, cross-field geometry invariants or a universal confidence score. Coordinates retain their [operation-specific conventions](usage.md#output-budgets-and-crop-coordinates).
+
+Native JSON carries two representations on the wire for compatibility. This increases response bytes and serialization work for explicit JSON requests but does not rerun image extraction. Use default text for a compact model context, select only needed modules for JSON, and read the native object rather than feeding both copies to a model. No client-side SDK or new runtime dependency is required by Blindsight. See the [MCP 2025-06-18 tool specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) and [transport evidence](../../benchmark/mcp-structured-evidence/README.md).

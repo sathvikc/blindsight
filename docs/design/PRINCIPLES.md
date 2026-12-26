@@ -84,3 +84,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** feature ranking and a single bounded competing-fit path missed two byte-identical repeated UI panels. Matching a placement with subpixel accuracy is not evidence of a unique placement.
 - **Alternatives:** change feature thresholds, search arbitrary transformations exhaustively, or reuse approximate correlation scores as equality. These would change the established accuracy/resource contract or infer unobserved equality. Full-row exact matching is a necessary condition; full raster equality confirms it.
 - **Trade-off:** only native-size rasters, existing raw decoder RGB/frame scope, explicit search caps; if no second exact copy is witnessed, the previous bounded result is retained. No universal uniqueness or provenance guarantee. [Evidence](../../benchmark/exact-placement-ambiguity/README.md).
+
+
+## Native MCP evidence (0.25.0)
+
+- **Decision:** after MCP 2025-06-18 negotiation, return the existing JSON payload natively as well as in its original text block on explicit JSON requests. Offer discoverable schemas through a JSON-only server opt-in; never advertise a schema on a mixed-output tool that can return an ordinary successful text response.
+- **Reason:** programmatic clients can directly access the object. The versioned [MCP specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) requires structured results when an output schema is declared; the official Python client validates this on every successful call. Default compact text should not silently acquire all module data.
+- **Alternatives:** duplicate tool names for JSON and text; attach an additional full descriptor to every text result; or declare a permissive schema that text results cannot satisfy. These increase discovery overhead, context size or incompatibility.
+- **Trade-off:** explicit JSON duplicates its payload for compatibility; schema validation covers evidence structure, not visual correctness. Module data remains extensible. No extra image processing or runtime dependencies; older revisions retain their previous wire shape. [Transport verification](../../benchmark/mcp-structured-evidence/README.md).

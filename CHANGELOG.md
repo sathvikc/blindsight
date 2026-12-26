@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.25.0] — Unreleased
+
+### Added
+
+- MCP clients negotiating 2025-06-18 can read native JSON evidence from `structuredContent` on all seven JSON tools. The previous JSON text remains available; text calls, older MCP revisions, Python and CLI output are unchanged. Opt in to JSON-only tool schemas with `BLINDSIGHT_MCP_JSON_ONLY=1` when your client validates every successful tool result. [Usage and limitations](docs/guides/mcp.md#machine-readable-results).
+
 ## [0.24.1] — Unreleased
 
 ### Fixed

@@ -37,11 +37,13 @@ from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import measure_color_regions, render_color_regions
 from .modules import codes, load_registry
 from .modules.ocr import ORDER_NOTICE
+from .mcp_schemas import OUTPUT_SCHEMAS
 
-# Protocol revisions this server implements. The tools-only subset is
-# identical across them, so we accept any of these and echo it back;
-# anything unknown gets the newest we know.
+# Only 2025-06-18 supports native structured tool results. Unknown
+# protocol requests still negotiate the newest revision we implement.
 _PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
+_STRUCTURED_PROTOCOL = "2025-06-18"
+_JSON_ONLY = os.environ.get("BLINDSIGHT_MCP_JSON_ONLY", "").strip().lower() in ("1", "true", "yes", "on")
 
 _MAX_DOWNLOAD = 30 * 1024 * 1024  # refuse image downloads larger than this
 # Allow the base64 expansion plus framing overhead. Drain overlong lines
@@ -498,16 +500,17 @@ def _output_options(args):
         raise SourceError("max_chars is text-only")
 
 
-def _render_descriptor(descriptor, args):
+def _render_descriptor(descriptor, args, *, native=False):
     if args.get("format", "text") == "json":
-        return json.dumps(descriptor.to_json(), indent=2)
+        data = descriptor.to_json()
+        return data if native else json.dumps(data, indent=2)
     try:
         return descriptor.to_text(max_chars=args.get("max_chars"))
     except ValueError as exc:
         raise SourceError(str(exc)) from exc
 
 
-def _tool_describe_image(args: dict[str, Any]) -> str:
+def _tool_describe_image(args: dict[str, Any], *, native=False) -> str | dict:
     _output_options(args)
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
                                       codes_backend=args.get("codes_backend", "opencv"),
@@ -516,7 +519,7 @@ def _tool_describe_image(args: dict[str, Any]) -> str:
                                       frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
                                       ocr_order=args.get("ocr_order", "spatial"))
-    return _render_descriptor(descriptor, args)
+    return _render_descriptor(descriptor, args, native=native)
 
 
 def _tool_read_text(args: dict[str, Any]) -> str:
@@ -578,7 +581,7 @@ def _tool_read_text(args: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def _tool_inspect_region(args: dict[str, Any]) -> str:
+def _tool_inspect_region(args: dict[str, Any], *, native=False) -> str | dict:
     _output_options(args)
     coords = []
     for key in ("x0", "y0", "x1", "y1"):
@@ -597,7 +600,7 @@ def _tool_inspect_region(args: dict[str, Any]) -> str:
                                       frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
                                       ocr_order=args.get("ocr_order", "spatial"))
-    return _render_descriptor(descriptor, args)
+    return _render_descriptor(descriptor, args, native=native)
 
 
 _BUILTIN_NAMES = frozenset(m.NAME for m in load_registry(enable_plugins=False))
@@ -656,7 +659,7 @@ def _tool_capabilities(_args: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def _pair_tool(args: dict[str, Any], operation, render, names=("query", "reference")) -> str:
+def _pair_tool(args: dict[str, Any], operation, render, names=("query", "reference"), *, native=False) -> str | dict:
     if args.get("coordinate_frame", "native") != "native":
         raise SourceError("pairwise operations do not accept display coordinates")
     if args.get("ocr_order", "spatial") != "spatial":
@@ -669,26 +672,26 @@ def _pair_tool(args: dict[str, Any], operation, render, names=("query", "referen
         if not isinstance(path, str) or not os.path.isfile(path):
             raise SourceError(f"{name} must be an existing local image file")
     result=operation(args[names[0]], args[names[1]])
-    return json.dumps(result,indent=2) if fmt=="json" else render(result)
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render(result)
 
 
-def _tool_locate_image(args: dict[str, Any]) -> str:
-    return _pair_tool(args,locate_image,render_location)
+def _tool_locate_image(args: dict[str, Any], *, native=False) -> str | dict:
+    return _pair_tool(args, locate_image, render_location, native=native)
 
 
-def _tool_compare_images(args: dict[str, Any]) -> str:
-    return _pair_tool(args,compare_images,render_changes)
+def _tool_compare_images(args: dict[str, Any], *, native=False) -> str | dict:
+    return _pair_tool(args, compare_images, render_changes, native=native)
 
 
-def _tool_find_occurrences(args: dict[str, Any]) -> str:
-    return _pair_tool(args, find_occurrences, render_occurrences)
+def _tool_find_occurrences(args: dict[str, Any], *, native=False) -> str | dict:
+    return _pair_tool(args, find_occurrences, render_occurrences, native=native)
 
 
-def _tool_measure_viewport_overlap(args: dict[str, Any]) -> str:
-    return _pair_tool(args, measure_viewport_overlap, render_viewport_overlap, ("first", "second"))
+def _tool_measure_viewport_overlap(args: dict[str, Any], *, native=False) -> str | dict:
+    return _pair_tool(args, measure_viewport_overlap, render_viewport_overlap, ("first", "second"), native=native)
 
 
-def _tool_measure_color_regions(args: dict[str, Any]) -> str:
+def _tool_measure_color_regions(args: dict[str, Any], *, native=False) -> str | dict:
     if set(args) - {"source", "color", "tolerance", "min_pixels", "format"}:
         raise SourceError("measure_color_regions accepts only source, color, tolerance, min_pixels and format")
     fmt = args.get("format", "text")
@@ -699,7 +702,7 @@ def _tool_measure_color_regions(args: dict[str, Any]) -> str:
         raise SourceError("source must be an existing local image file")
     result = measure_color_regions(source, args["color"], tolerance=args.get("tolerance", 0),
                                    min_pixels=args.get("min_pixels", 1))
-    return json.dumps(result, indent=2) if fmt=="json" else render_color_regions(result)
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_regions(result)
 
 
 _TOOL_HANDLERS = {
@@ -750,7 +753,27 @@ def _handle_initialize(params: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def _handle_tools_call(params: dict[str, Any]) -> dict[str, Any]:
+def _list_tools(json_only: bool) -> list[dict]:
+    if not json_only:
+        return _TOOLS
+    tools = []
+    for tool in _TOOLS:
+        schema = OUTPUT_SCHEMAS.get(tool["name"])
+        if schema is None:
+            tools.append(tool)
+            continue
+        # Never mutate the legacy definitions. An advertised outputSchema
+        # applies to every successful invocation, not just format=json.
+        properties = dict(tool["inputSchema"]["properties"])
+        properties.pop("max_chars", None)
+        properties["format"] = {"type": "string", "enum": ["json"], "default": "json"}
+        tools.append({**tool, "inputSchema": {**tool["inputSchema"], "properties": properties},
+                      "outputSchema": schema,
+                      "description": tool["description"] + " Returns JSON evidence in this server mode."})
+    return tools
+
+
+def _handle_tools_call(params: dict[str, Any], *, structured=False, json_only=False) -> dict[str, Any]:
     name = params.get("name")
     handler = _TOOL_HANDLERS.get(name)
     if handler is None:
@@ -759,6 +782,27 @@ def _handle_tools_call(params: dict[str, Any]) -> dict[str, Any]:
     if not isinstance(args, dict):
         return _tool_text("error: arguments must be an object", is_error=True)
     try:
+        if structured and name in OUTPUT_SCHEMAS:
+            if json_only:
+                if args.get("format", "json") != "json":
+                    raise SourceError("JSON-only MCP mode requires format=json")
+                args = {**args, "format": "json"}
+            if args.get("format") == "json":
+                data = handler(args, native=True)
+                if not isinstance(data, dict):
+                    raise SourceError("native evidence must be an object")
+                if name in ("describe_image", "inspect_region"):
+                    # Third-party modules are expected to return dictionaries,
+                    # but old text JSON tolerated arbitrary plugin JSON values.
+                    # Do not advertise schema-valid evidence for a broken module.
+                    if any(not isinstance(module["data"], dict)
+                           for module in data["modules"].values()):
+                        raise SourceError("native module evidence must be an object")
+                # Keep the same JSON TextContent for older client rendering.
+                # Strict JSON rejects nonfinite plugin values instead of emitting
+                # invalid JSON-RPC or inventing replacements.
+                text = json.dumps(data, indent=2, allow_nan=False)
+                return {**_tool_text(text), "structuredContent": data}
         return _tool_text(handler(args))
     except (SourceError, SelectionError) as exc:
         return _tool_text(f"error: {exc}", is_error=True)
@@ -770,7 +814,7 @@ def _handle_tools_call(params: dict[str, Any]) -> dict[str, Any]:
                           is_error=True)
 
 
-def handle_message(message: Any) -> dict[str, Any] | None:
+def handle_message(message: Any, *, protocol_version: str | None = None) -> dict[str, Any] | None:
     """Handle one decoded JSON-RPC message; ``None`` means nothing to send."""
     if not isinstance(message, dict):
         return _error(None, -32600, "invalid request")
@@ -780,16 +824,18 @@ def handle_message(message: Any) -> dict[str, Any] | None:
     is_notification = "id" not in message
     params = message.get("params") or {}
 
+    structured = protocol_version == _STRUCTURED_PROTOCOL
+    json_only = structured and _JSON_ONLY
     try:
         if method == "initialize":
             return _result(msg_id, _handle_initialize(params))
         if method == "ping":
             return _result(msg_id, {})
         if method == "tools/list":
-            return _result(msg_id, {"tools": _TOOLS})
+            return _result(msg_id, {"tools": _list_tools(json_only)})
         if method == "tools/call":
             try:
-                return _result(msg_id, _handle_tools_call(params))
+                return _result(msg_id, _handle_tools_call(params, structured=structured, json_only=json_only))
             except KeyError as exc:
                 return _error(msg_id, -32602, f"unknown tool: {exc}")
         if method and method.startswith("notifications/"):
@@ -812,6 +858,7 @@ def serve(stdin=None, stdout=None) -> int:
         stdout.write(json.dumps(payload, ensure_ascii=True) + "\n")
         stdout.flush()
 
+    protocol_version = None
     while raw := stdin.readline(_MAX_FRAME + 1):
         if len(raw) > _MAX_FRAME:
             while raw and not raw.endswith("\n"):
@@ -829,8 +876,11 @@ def serve(stdin=None, stdout=None) -> int:
         # A JSON-RPC batch is a list; MCP clients don't usually send them,
         # but answering each entry is cheap and correct for the ones that do.
         for msg in message if isinstance(message, list) else [message]:
-            response = handle_message(msg)
+            response = handle_message(msg, protocol_version=protocol_version)
             if response is not None:
+                if (isinstance(msg, dict) and msg.get("method") == "initialize"
+                        and "result" in response):
+                    protocol_version = response["result"]["protocolVersion"]
                 send(response)
     return 0
 

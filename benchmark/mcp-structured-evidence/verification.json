@@ -1,0 +1,123 @@
+{
+  "cases": 26,
+  "python_cli_parity": 25,
+  "official_sdk_validated": 26,
+  "baseline_sessions": {
+    "modern-json": {
+      "seconds": 8.347406937000414,
+      "response_bytes": 264031,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 92524
+    },
+    "modern-text": {
+      "seconds": 7.816775892999885,
+      "response_bytes": 31816,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 9695
+    },
+    "legacy-json": {
+      "seconds": 7.559934898000392,
+      "response_bytes": 264031,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 92524
+    },
+    "legacy2-json": {
+      "seconds": 7.543701749999855,
+      "response_bytes": 264031,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 92524
+    }
+  },
+  "candidate_sessions": {
+    "modern-json": {
+      "seconds": 7.542679339000188,
+      "response_bytes": 381373,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 134015
+    },
+    "modern-text": {
+      "seconds": 7.430266932999984,
+      "response_bytes": 31816,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 9695
+    },
+    "legacy-json": {
+      "seconds": 7.440487901999859,
+      "response_bytes": 264031,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 92524
+    },
+    "legacy2-json": {
+      "seconds": 7.441592058999959,
+      "response_bytes": 264031,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 92524
+    },
+    "strict-json": {
+      "seconds": 7.554260403000171,
+      "response_bytes": 381373,
+      "tool_schema_bytes": 34936,
+      "max_response_bytes": 134015
+    }
+  },
+  "baseline_peak_child_rss_kib": 413116,
+  "candidate_peak_child_rss_kib": 409100,
+  "serialization_case": "government-chart-1",
+  "serialization_legacy": {
+    "median_ms": 4.02314736000335,
+    "peak_python_bytes": 388415
+  },
+  "serialization_native": {
+    "median_ms": 5.309801659996083,
+    "peak_python_bytes": 388415
+  },
+  "input_sha256": {
+    "cdc-562-2.png": "e7cf35cffaec5e6fb3c240499341a3bf86a2d5409c944282f32bf2094de1e7cc",
+    "cdc-556-1.png": "b801ad156b31ea540b73bfe8fa80587dc5bdb47727f06d39a1b35bd40e50e228",
+    "yellowstone.jpg": "ef81d1f0c3a29ab768ca01f2710b4696276cf9a3fba04c29f7322ead298874b4",
+    "appalachian.jpg": "12d8b3a4d4e50fca863ff79a815ff0258ae56ec021e8d2aadf5bd930d5d86e7f",
+    "receipt.png": "8825a0215f7c0b45dba8fde14a7ab9159351f33952241aa1ec14a5b213176155",
+    "dense.png": "678ad40b0036d4ba1956ee64f2b4c24ea4f38cc933860b42001150c790332d93",
+    "alpha.png": "1c9cf85a890bc1545a3c1e953749cb04090f79145de95b0ba449514983d43c67",
+    "qr_code.png": "84afd2fcdeb2aa0d38813bede76bda75914e6824e2b880a87ef8aef935d8ae87",
+    "whole.png": "a0b0ce15421e1c051c82ef61fe8a756b2b0d4fc977fa172f667c5f653542c512",
+    "status.gif": "c2a661025a1f67d411eac47e33c339609770a709037c42436bc93baf6baf2453",
+    "order-encoded.jpg": "416e0e8ca9354a242c15ce5c25cb8d41ad6269a2c27526f99c27ecbd49527846",
+    "crop.png": "7e55276426117d1e488e6560a4827e9ac0250d953d4d95028f4272b30e714d1e",
+    "blank.png": "692d7a6763ee066b0dd2744ff17e8e0cd73244a6419bcc177f82ab86a35d61c6",
+    "duplicate.png": "6ebd6b66470fac1a0c7ab0277cc3632b5fe6467c335642e2d94bb8efa90ae808",
+    "changed.png": "0ae24d37f5ad8be24d4e6f9d1d28110aeaa5996a0818f5b90516f530a93b5395",
+    "unrelated.png": "49a33800f846633a1a0349218fc69293dda0740d30bf09b9addcee5928ca4aa0",
+    "first.png": "b27a397469f945af0a61366ed7f5369828a94f3cf9189f96d701a7b74e951da3",
+    "second.png": "3ce153b7c29e6a5d17d75f85e4953ad6e955bcb8e12ac2b94192ead98faad6df",
+    "cap.png": "61e9e05a446edd91a56ee4090e07219a9b017b1ad8bf69bf2162de03da781cec"
+  },
+  "statuses": {
+    "government-chart-1": null,
+    "government-chart-2": null,
+    "usgs-waterfall": null,
+    "usgs-second-photo": null,
+    "receipt": null,
+    "dense-ocr-limit": null,
+    "alpha": null,
+    "qr": null,
+    "diagram": null,
+    "animation": null,
+    "oriented": null,
+    "crop-display": null,
+    "locate-photo": "mapped",
+    "locate-blank": "abstain",
+    "locate-duplicate": "abstain",
+    "compare-photo": "compared",
+    "compare-unrelated": "abstain",
+    "occurrences-photo": "abstain",
+    "occurrences-unrelated": "abstain",
+    "viewport-positive": "aligned",
+    "viewport-identical": "identical_raster",
+    "viewport-mismatch": "abstain",
+    "color-real": "component_cap",
+    "color-empty": "no_match",
+    "color-cap": "component_cap",
+    "color-animation-abstain": "abstain"
+  }
+}

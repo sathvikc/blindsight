@@ -1,0 +1,183 @@
+"""Schemas for opt-in MCP JSON-only results.
+
+Validate transport evidence, not truth: nested module data is intentionally
+open (optional measured fields and third-party modules have their own contracts).
+There is no cross-tool confidence score.
+"""
+from __future__ import annotations
+
+from typing import Any
+
+
+def _object(properties: dict, required=None, **extra) -> dict:
+    return {"type": "object", "properties": properties,
+            "required": list(properties) if required is None else required, **extra}
+
+
+def _array(items: dict, length: int | None = None, **extra) -> dict:
+    return {"type": "array", "items": items,
+            **({"minItems": length, "maxItems": length} if length is not None else {}),
+            **extra}
+
+
+def _enum(*values: str) -> dict:
+    return {"type": "string", "enum": list(values)}
+
+
+def _state(status: str, *required: str, **properties) -> dict:
+    return {"properties": {"status": {"const": status}, **properties},
+            "required": ["status", *required]}
+
+
+_INT = {"type": "integer"}
+_COUNT = {"type": "integer", "minimum": 0}
+_SIZE = _array({"type": "integer", "minimum": 1}, 2)
+_NUMBER = {"type": "number"}
+_FRACTION = {"type": "number", "minimum": 0, "maximum": 1}
+_TEXT = {"type": "string"}
+_BOOL = {"type": "boolean"}
+_BOX = _array(_COUNT, 4)
+_BBOX = _array(_FRACTION, 4)
+_POINT = _array(_NUMBER, 2)
+_QUAD = _array(_POINT, 4)  # transformed corners may extend outside the image
+_RGB = _array({"type": "integer", "minimum": 0, "maximum": 255}, 3)
+_REASON = {"type": "string", "minLength": 1}
+_FRAME = _object({
+    "format": _TEXT, "animation_status": _TEXT, "decoder_frame_index": _COUNT,
+    "animation_frame_index": {"type": ["integer", "null"]}, "frame_role": _TEXT,
+    "has_default_image": _BOOL, "decoder_frame_count": {"type": ["integer", "null"]},
+    "duration_ms": {"type": ["number", "null"]}, "loop_field": {"type": ["integer", "null"]},
+    "loop_field_kind": _TEXT,
+})
+_ORIENTATION = _object({
+    "code": {"type": ["integer", "null"]}, "valid": {"type": ["boolean", "null"]},
+    "transform": {"type": ["string", "null"]}, "encoded_size": _SIZE,
+    "display_size": {"anyOf": [_SIZE, {"type": "null"}]}, "decoded_size": _SIZE,
+    "coordinate_frame": _enum("encoded-image-normalized", "display-image-normalized"),
+    "exif_applied": _BOOL, "requested_frame": _enum("display"), "applied_by": _TEXT,
+    "analyzed_size": _SIZE,
+}, ["code", "valid", "transform", "encoded_size", "display_size", "decoded_size",
+    "coordinate_frame", "exif_applied"])
+_REGION = _object({
+    "original_width": {"type": "integer", "minimum": 1},
+    "original_height": {"type": "integer", "minimum": 1},
+    "box_pixels": _BOX,
+    "coordinate_frame": _enum("crop-local-encoded", "crop-local-display"),
+    "exif_applied": _BOOL, "requested_frame": _enum("display"),
+}, ["original_width", "original_height", "box_pixels", "coordinate_frame", "exif_applied"])
+_MODULE = _object({
+    "title": _TEXT, "available": _BOOL, "note": {"type": ["string", "null"]},
+    "data": {"type": "object", "description": "Module-specific measured data; absent or truncated evidence is not proof of absence."},
+})
+_DESCRIPTOR_PROPERTIES = {
+    "source": _TEXT, "width": {"type": "integer", "minimum": 1},
+    "height": {"type": "integer", "minimum": 1},
+    "source_frame": _FRAME, "source_orientation": _ORIENTATION,
+    "image_view": _object({"alpha_composite": {"const": "#ffffff"}, "alpha_zero_pixels": _COUNT,
+                           "alpha_partial_pixels": _COUNT, "alpha_opaque_pixels": _COUNT}),
+    "modules": {"type": "object", "additionalProperties": _MODULE},
+}
+_DESCRIPTOR = _object(_DESCRIPTOR_PROPERTIES, ["source", "width", "height", "modules"])
+_CROP = _object({**_DESCRIPTOR_PROPERTIES, "region": _REGION},
+                ["source", "width", "height", "modules", "region"])
+
+_PAIR = {"query_size": _SIZE, "reference_size": _SIZE, "method": _TEXT,
+         "coordinate_frame": _TEXT, "exif_applied": {"const": False}}
+_PIXELS = _object({
+    "coverage": _FRACTION, "mean_absolute_rgb_error": _NUMBER,
+    "max_grid_mean_rgb_error": _NUMBER, "edge_mean_rgb_error": _NUMBER, "edge_pixel_count": _COUNT,
+    "excluded_fraction": _FRACTION, "excluded_regions": _COUNT,
+}, ["coverage", "mean_absolute_rgb_error", "max_grid_mean_rgb_error", "edge_mean_rgb_error", "edge_pixel_count"])
+_LOCATION_EVIDENCE = _object({
+    "inlier_count": _COUNT, "distinct_matches": _COUNT,
+    "median_residual_reference_working_px": _NUMBER,
+    "max_residual_reference_working_px": _NUMBER, "query_inlier_hull_fraction": _FRACTION,
+    "query_occupied_grid_cells": _COUNT, "pixels": _PIXELS,
+    "observed_correspondences": _array(_object({"query": _POINT, "reference": _POINT})),
+})
+_LOCATION = _object({
+    **_PAIR, "coordinate_frame": {"const": "encoded-image-normalized"},
+    "status": _enum("mapped", "abstain"), "reason": _REASON,
+    "query_working_size": _SIZE, "reference_working_size": _SIZE,
+    "query_source_frame": _FRAME, "reference_source_frame": _FRAME,
+    "query_to_reference": _array(_array(_NUMBER, 3), 2), "reference_quad": _QUAD,
+    "evidence": _LOCATION_EVIDENCE, "exact_duplicate_boxes": _array(_BOX, 2),
+}, [*_PAIR, "status", "query_working_size", "reference_working_size"],
+    oneOf=[_state("mapped", "query_to_reference", "reference_quad", "evidence"),
+           _state("abstain", "reason")])
+_CHANGE = _object({
+    "status": _enum("compared", "abstain"), "location": _LOCATION, "reason": _REASON,
+    "regions": _array(_object({
+        "query_bbox": _BBOX, "reference_quad": _QUAD, "sampled_pixels": _COUNT,
+        "core_pixels": _COUNT, "mean_local_rgb_residual": _NUMBER, "max_local_rgb_residual": _NUMBER,
+        "witness": _object({"query": _POINT, "local_rgb_residual": _NUMBER,
+                            "query_smoothed_rgb": _RGB, "aligned_reference_smoothed_rgb": _RGB}),
+    })),
+    "region_count": _COUNT, "regions_truncated": _BOOL, "checked_query_fraction": _FRACTION,
+    "minimum_region_pixels": _COUNT, "comparison_working_size": _SIZE, "method": _TEXT,
+}, ["status", "location"],
+    oneOf=[_state("compared", "regions", "region_count", "regions_truncated",
+                  "checked_query_fraction", "minimum_region_pixels", "comparison_working_size", "method"),
+           _state("abstain", "reason")])
+_OCCURRENCES = _object({
+    **_PAIR, "coordinate_frame": {"const": "encoded-image-pixel-edges"},
+    "status": _enum("matches", "no_match", "abstain"), "reason": _REASON,
+    "matches": _array(_object({"box_pixels": _BOX, "reference_bbox": _BBOX,
+                               "correlation": _NUMBER, "mean_rgb_error": _NUMBER,
+                               "fraction_max_channel_error_gt35": _FRACTION,
+                               "worst_tile_mean_rgb_error": _NUMBER})),
+    "proposal_count": _COUNT,
+}, [*_PAIR, "status", "matches", "proposal_count"],
+    oneOf=[_state("matches", matches={"minItems": 1}),
+           _state("no_match", matches={"maxItems": 0}),
+           _state("abstain", "reason", matches={"maxItems": 0})])
+_VIEWPORT = _object({
+    "first_size": _SIZE, "second_size": _SIZE, "method": _TEXT,
+    "coordinate_frame": {"const": "encoded-image-pixel-edges"}, "exif_applied": {"const": False},
+    "status": _enum("aligned", "identical_raster", "abstain"), "reason": _REASON,
+    "offset": _INT, "first_overlap": _BOX, "second_overlap": _BOX,
+    "supported": _BOOL, "matched_tiles": _COUNT, "eligible_tiles": _COUNT,
+    "excluded_fixed_tiles": _COUNT, "informative_tiles": _COUNT, "matched_area": _COUNT,
+    "matched_overlap_fraction": _FRACTION, "mean_matched_tile_error": {"type": ["number", "null"]},
+    "sample_tiles": _array(_object({"first": _BOX, "second": _BOX, "mean_rgb_error": _NUMBER,
+                                    "fraction_error_gt24": _FRACTION})),
+    "proposal_votes": _COUNT, "candidate_count": _COUNT, "patch_count": _COUNT,
+    "repetitive_patches": _COUNT, "competing_offsets": _array(_INT),
+}, ["first_size", "second_size", "method", "coordinate_frame", "exif_applied", "status"],
+    oneOf=[_state("aligned", "offset", "first_overlap", "second_overlap", "supported",
+                  "matched_tiles", "eligible_tiles", "excluded_fixed_tiles", "informative_tiles",
+                  "matched_area", "matched_overlap_fraction", "mean_matched_tile_error",
+                  "sample_tiles", "proposal_votes", "candidate_count", "patch_count", "repetitive_patches"),
+           _state("identical_raster", "reason"), _state("abstain", "reason")])
+_NULL_COUNT = {"type": ["integer", "null"], "minimum": 0}
+_COLOR = _object({
+    "color": {"type": "string", "pattern": "^#[0-9a-f]{6}$"}, "tolerance": _COUNT, "min_pixels": _COUNT,
+    "connectivity": {"const": 8}, "color_space": {"const": "decoded-rgb8"}, "alpha_canvas": {"const": "#ffffff"},
+    "coordinate_frame": {"const": "decoded-image-pixel-edges"}, "exif_applied": {"const": False},
+    "image_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "status": _enum("measured", "no_match", "component_cap", "abstain"), "reason": _REASON,
+    "matched_pixels": _NULL_COUNT, "matched_fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "components": _NULL_COUNT, "eligible_components": _NULL_COUNT, "regions_complete": _BOOL,
+    "regions": _array(_object({"box_pixels": _BOX, "pixels": _COUNT, "bbox": _BBOX})),
+}, ["color", "tolerance", "min_pixels", "connectivity", "color_space", "alpha_canvas",
+    "coordinate_frame", "exif_applied", "image_size", "status", "matched_pixels", "matched_fraction",
+    "components", "eligible_components", "regions_complete", "regions"],
+    oneOf=[_state("measured", matched_pixels={"type": "integer", "minimum": 1}, regions_complete={"const": True}),
+           _state("no_match", matched_pixels={"const": 0}, regions_complete={"const": True}, regions={"maxItems": 0}),
+           _state("component_cap", "reason", matched_pixels={"type": "integer", "minimum": 1},
+                  regions_complete={"const": False}, regions={"maxItems": 0}),
+           _state("abstain", "reason", matched_pixels={"type": "null"},
+                  matched_fraction={"type": "null"}, components={"type": "null"},
+                  eligible_components={"type": "null"}, regions_complete={"const": False},
+                  regions={"maxItems": 0})])
+
+
+OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
+    "describe_image": _DESCRIPTOR,
+    "inspect_region": _CROP,
+    "locate_image": _LOCATION,
+    "compare_images": _CHANGE,
+    "find_occurrences": _OCCURRENCES,
+    "measure_viewport_overlap": _VIEWPORT,
+    "measure_color_regions": _COLOR,
+}

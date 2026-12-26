@@ -1,0 +1,86 @@
+{
+  "cases": 3,
+  "python_cli_parity": 3,
+  "official_sdk_validated": 3,
+  "baseline_sessions": {
+    "modern-json": {
+      "seconds": 1.9004534219998277,
+      "response_bytes": 3362,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 1708
+    },
+    "modern-text": {
+      "seconds": 1.9482632250001188,
+      "response_bytes": 1353,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 607
+    },
+    "legacy-json": {
+      "seconds": 1.6726552329996593,
+      "response_bytes": 3362,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 1708
+    },
+    "legacy2-json": {
+      "seconds": 1.6020379860001412,
+      "response_bytes": 3362,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 1708
+    }
+  },
+  "candidate_sessions": {
+    "modern-json": {
+      "seconds": 1.7237521930001094,
+      "response_bytes": 5386,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 2709
+    },
+    "modern-text": {
+      "seconds": 1.8229982549996748,
+      "response_bytes": 1353,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 607
+    },
+    "legacy-json": {
+      "seconds": 1.6727695280001171,
+      "response_bytes": 3362,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 1708
+    },
+    "legacy2-json": {
+      "seconds": 1.7205148120001468,
+      "response_bytes": 3362,
+      "tool_schema_bytes": 11546,
+      "max_response_bytes": 1708
+    },
+    "strict-json": {
+      "seconds": 1.5641606509998383,
+      "response_bytes": 5386,
+      "tool_schema_bytes": 34936,
+      "max_response_bytes": 2709
+    }
+  },
+  "baseline_peak_child_rss_kib": 188696,
+  "candidate_peak_child_rss_kib": 188580,
+  "serialization_case": "color-real-navy",
+  "serialization_legacy": {
+    "median_ms": 0.09461841999836906,
+    "peak_python_bytes": 11857
+  },
+  "serialization_native": {
+    "median_ms": 0.09986600000047474,
+    "peak_python_bytes": 11857
+  },
+  "input_sha256": {
+    "small-crop.png": "7461b56247733491b029d71cacdd418e97740cc164e3321bf67f8237491621e3",
+    "duplicate.png": "6ebd6b66470fac1a0c7ab0277cc3632b5fe6467c335642e2d94bb8efa90ae808",
+    "small-unrelated.png": "dad775c8e7f3db64b4115eb9bcf483380b3a85ac0cab57bb09a369ad3a2dde43",
+    "yellowstone.jpg": "ef81d1f0c3a29ab768ca01f2710b4696276cf9a3fba04c29f7322ead298874b4",
+    "cdc-562-2.png": "e7cf35cffaec5e6fb3c240499341a3bf86a2d5409c944282f32bf2094de1e7cc"
+  },
+  "statuses": {
+    "occurrences-within-limit": "matches",
+    "occurrences-within-limit-unrelated": "no_match",
+    "color-real-navy": "measured"
+  }
+}
