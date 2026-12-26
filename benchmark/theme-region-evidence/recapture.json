@@ -1,0 +1,103 @@
+{
+  "captured": 98,
+  "exact_raster_hashes": 92,
+  "all_DOM_and_metadata_equal": true,
+  "changed": [
+    {
+      "case": "bootstrap-cart-shift.png",
+      "original_sha256": "ba02ff811040d7481e4d7bf62bfb5fbee2b31d032409cc9aead134e2346abf83",
+      "repeat_sha256": "34ead9e1571f924f975d6581bc81b4586a76175760d5c98a169dc61ea7326e3b",
+      "changed_pixels": 27,
+      "total_pixels": 936000,
+      "target_changed_pixels": 0,
+      "maximum_channel_delta": 1,
+      "mean_rgb_error": 1.388888888888889e-05,
+      "changed_inclusive_extent": [
+        132,
+        413,
+        133,
+        617
+      ]
+    },
+    {
+      "case": "bootstrap-cart-missing.png",
+      "original_sha256": "6f66a8ebce19694ee877347edc120ad77b4e36d549f87f5a63348434ae5ab8c3",
+      "repeat_sha256": "0b75bffd5adf8874429484b85592834ab27a750610d9fc4a79f81b85edfe1342",
+      "changed_pixels": 27,
+      "total_pixels": 936000,
+      "target_changed_pixels": 0,
+      "maximum_channel_delta": 1,
+      "mean_rgb_error": 1.388888888888889e-05,
+      "changed_inclusive_extent": [
+        132,
+        460,
+        133,
+        664
+      ]
+    },
+    {
+      "case": "bootstrap-cart-clipped.png",
+      "original_sha256": "cae0d55f7754d2fe3f0da7ec19cf19b363369570ffa644a8956958fb23b2ee34",
+      "repeat_sha256": "1ff0fe3ed059eb246c860c6345bab74d3d3a0de507f4677a7855db68518c419a",
+      "changed_pixels": 20,
+      "total_pixels": 936000,
+      "target_changed_pixels": 0,
+      "maximum_channel_delta": 2,
+      "mean_rgb_error": 1.1396011396011395e-05,
+      "changed_inclusive_extent": [
+        132,
+        223,
+        1067,
+        406
+      ]
+    },
+    {
+      "case": "bootstrap-field-light.png",
+      "original_sha256": "65b148e7ca535610dbfc8f3388b76ff371962e3f5b4877312b70915a26771820",
+      "repeat_sha256": "928dd8bcb89ae20841f2e64dbd8d36f5ac0b2ab63e956f8c869460e18624ed72",
+      "changed_pixels": 36,
+      "total_pixels": 936000,
+      "target_changed_pixels": 0,
+      "maximum_channel_delta": 2,
+      "mean_rgb_error": 2.3504273504273504e-05,
+      "changed_inclusive_extent": [
+        132,
+        475,
+        134,
+        680
+      ]
+    },
+    {
+      "case": "bootstrap-field-missing.png",
+      "original_sha256": "bb19e92804451bd0a4a29d306d8b29432fd7c62bcd2b02261ca0a47a27699d38",
+      "repeat_sha256": "f537a3dca7ce004d0aba09dc0eedf1795b191c01f24416e5bfd157792aca9fc1",
+      "changed_pixels": 27,
+      "total_pixels": 936000,
+      "target_changed_pixels": 0,
+      "maximum_channel_delta": 1,
+      "mean_rgb_error": 1.388888888888889e-05,
+      "changed_inclusive_extent": [
+        132,
+        476,
+        133,
+        680
+      ]
+    },
+    {
+      "case": "bootstrap-field-reflow.png",
+      "original_sha256": "66e528d41942370070c9d983debfaec5095aa2490e64fbd1f17788913d101f9a",
+      "repeat_sha256": "9b7584c5e11fc3dc9cccdad36d5bd4d8ea5a02d3481f85dc5d584ed9d37cb1f0",
+      "changed_pixels": 44,
+      "total_pixels": 748800,
+      "target_changed_pixels": 12,
+      "maximum_channel_delta": 1,
+      "mean_rgb_error": 2.0477207977207976e-05,
+      "changed_inclusive_extent": [
+        15,
+        319,
+        16,
+        750
+      ]
+    }
+  ]
+}

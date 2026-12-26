@@ -57,3 +57,5 @@ The [native MCP evidence verification](../../benchmark/mcp-structured-evidence/R
 The [region-composition verification](../../benchmark/region-composition/README.md) compares independent arithmetic, actual mapped crop pixel edges and installed transport parity on measured public-source transforms. It does not improve or re-grade the underlying location detector.
 
 The [known-size occurrence study](../../benchmark/explicit-scale-occurrences/README.md) found 30/30 complete controlled lossless browser placements using independently rendered templates at four known sizes and the existing same-scale finder. The independent SQDIFF baseline matched all results; 24/30 matched in the JPEG stress. No multiscale detector was added.
+
+The [cross-theme edge geometry experiment](../../benchmark/theme-region-evidence/README.md) tested 42 actual theme-altered region placements across seven sources. The candidate matched 25, versus 26 for a safe tested gray-polarity baseline, and accepted three partially changed diagram regions. No theme-independent locator was released.

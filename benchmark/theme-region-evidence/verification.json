@@ -1,0 +1,76 @@
+{
+  "base_commit": "5c3a3409aea6350be5be6a31ff22eee967b760ab",
+  "base_tree": "5c954810d2109731e4a78fcd2da556d91ce99baa",
+  "version": "0.28.0",
+  "scope": "research-only rejection",
+  "source_check": {
+    "prior_tracked_benchmark_paths": 804,
+    "exact_document_url_hash_hits": [
+      [
+        "benchmark/viewport-overlap/assets.json",
+        "https://getbootstrap.com/docs/5.3/examples/checkout/"
+      ],
+      [
+        "benchmark/viewport-overlap/assets.json",
+        "fccbbe9dc5b987e693da2253fb71ed2fb7f29f5c52faff5b329eb90549c77b5b"
+      ],
+      [
+        "benchmark/viewport-overlap/download.py",
+        "https://getbootstrap.com/docs/5.3/examples/checkout/"
+      ],
+      [
+        "benchmark/viewport-overlap/freeze.json",
+        "https://getbootstrap.com/docs/5.3/examples/checkout/"
+      ]
+    ],
+    "overlap": "Bootstrap checkout HTML exact previously used in vertical viewport-overlap; retained, not replaced or rescored. Other six page URLs/hashes not found.",
+    "excluding_bootstrap": {
+      "candidate": 25,
+      "safe_gray": 26,
+      "canny": 29,
+      "sobel": 28,
+      "truth": 36
+    }
+  },
+  "pre_measurement_sha256": {
+    "PROTOCOL.md": "162a4ead12da55cb04521ee717be2c23a7ff6b88bb24b3b17fb4815e901dbff7",
+    "sources.json": "2d5e67bece28ea7213ea393fc6e61840518c0566c959839c1b786cdf3e5aa477",
+    "acquire.py": "a3c9f6c7be6ba3970ac84aab83fd5ab64495826d8a80ac0629ab706db1b1cb4f",
+    "capture.cjs": "714b1e08602cfdaf6334ffb16b8242d71df635102dc202f5dec775c987e73cf1",
+    "freeze.py": "18088af7669481c42eca9a9a67ff5573658076eea1b1c533285b833d1ad0b947",
+    "freeze.json.gz": "72d25739ee9656f7b2d3fb26516ba3c29df51ec3c791dda0e8f9e949510bc89c",
+    "methods.py": "12151747d590d19c0f8f4a7ce6d285fb7cb80637a974a616fe4429afbc975ffe",
+    "measure.py": "be12d4b0acdb40b98ae7b0bf3edbfe34d93f4e2fa4ab74271051e375a43379f3"
+  },
+  "raw_results_sha256": "54fb6560d7a415cc05e840518e90449ae84ef1c815974dcefff414047c7a84f6",
+  "raw_rows": 847,
+  "pytest": {
+    "passed": 1434,
+    "warnings": 13,
+    "seconds": 67.76
+  },
+  "wheel": {
+    "members_equal": 46,
+    "runtime_members_equal": 40,
+    "baseline_container_sha256": "13ecfd1c5f8789c06a0a787eb6a5c2ac2b7f648d0b014b22ab3819e46b760755",
+    "research_container_sha256": "a799db77dbc57b3ddd39732f49650fdc8781ad93ef8d855cbb12d47e9cd25468"
+  },
+  "installed": {
+    "version": "0.28.0",
+    "pairs": 17,
+    "python_cli_equal": 51,
+    "actual_mcp_equal": 102,
+    "strict_schemas_validated": 51,
+    "statuses": [
+      "abstain",
+      "compared",
+      "mapped"
+    ]
+  },
+  "recapture": {
+    "exact_raster_hashes": 92,
+    "total": 98,
+    "all_DOM_and_metadata_equal": true,
+    "note": "Six Bootstrap images have small pixel drift; see recapture.json. Original freeze unchanged, no rescore."
+  }
+}

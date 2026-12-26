@@ -1,0 +1,616 @@
+{
+  "same_scale": {
+    "kinds": {
+      "ambiguous": {
+        "refused_control": 16
+      },
+      "identity": {
+        "abstain": 14
+      },
+      "negative": {
+        "refused_control": 35
+      },
+      "out_of_scope": {
+        "out_of_scope_refusal": 12
+      },
+      "positive": {
+        "abstain": 42
+      },
+      "reflow_same_size": {
+        "abstain": 2
+      }
+    },
+    "positive_by_source": {
+      "bootstrap": {
+        "abstain": 6
+      },
+      "furo": {
+        "abstain": 6
+      },
+      "graphviz": {
+        "abstain": 6
+      },
+      "material": {
+        "abstain": 6
+      },
+      "mdbook": {
+        "abstain": 6
+      },
+      "pico": {
+        "abstain": 6
+      },
+      "python": {
+        "abstain": 6
+      }
+    },
+    "positive_by_variant": {
+      "dark": {
+        "abstain": 14
+      },
+      "shift": {
+        "abstain": 14
+      },
+      "forced": {
+        "abstain": 14
+      }
+    },
+    "positive_reasons": {
+      "input_cap": 42
+    },
+    "control_returns": [],
+    "wrong_positives": [],
+    "raw_maps_nonaxis": [],
+    "milliseconds": {
+      "median": 0.1309510000737646,
+      "max": 37.19365300003119
+    }
+  },
+  "locate": {
+    "kinds": {
+      "ambiguous": {
+        "refused_control": 16
+      },
+      "identity": {
+        "correct": 9,
+        "abstain": 5
+      },
+      "negative": {
+        "refused_control": 35
+      },
+      "out_of_scope": {
+        "out_of_scope_refusal": 12
+      },
+      "positive": {
+        "abstain": 42
+      },
+      "reflow_same_size": {
+        "abstain": 2
+      }
+    },
+    "positive_by_source": {
+      "bootstrap": {
+        "abstain": 6
+      },
+      "furo": {
+        "abstain": 6
+      },
+      "graphviz": {
+        "abstain": 6
+      },
+      "material": {
+        "abstain": 6
+      },
+      "mdbook": {
+        "abstain": 6
+      },
+      "pico": {
+        "abstain": 6
+      },
+      "python": {
+        "abstain": 6
+      }
+    },
+    "positive_by_variant": {
+      "dark": {
+        "abstain": 14
+      },
+      "shift": {
+        "abstain": 14
+      },
+      "forced": {
+        "abstain": 14
+      }
+    },
+    "positive_reasons": {
+      "insufficient_distinct_matches": 34,
+      "matches_too_concentrated": 3,
+      "image_too_small": 3,
+      "insufficient_features": 2
+    },
+    "control_returns": [],
+    "wrong_positives": [],
+    "raw_maps_nonaxis": [],
+    "milliseconds": {
+      "median": 247.22931700000572,
+      "max": 1059.2120879999811
+    }
+  },
+  "compare": {
+    "kinds": {
+      "ambiguous": {
+        "refused_control": 16
+      },
+      "identity": {
+        "correct": 9,
+        "abstain": 5
+      },
+      "negative": {
+        "refused_control": 35
+      },
+      "out_of_scope": {
+        "out_of_scope_refusal": 12
+      },
+      "positive": {
+        "abstain": 42
+      },
+      "reflow_same_size": {
+        "abstain": 2
+      }
+    },
+    "positive_by_source": {
+      "bootstrap": {
+        "abstain": 6
+      },
+      "furo": {
+        "abstain": 6
+      },
+      "graphviz": {
+        "abstain": 6
+      },
+      "material": {
+        "abstain": 6
+      },
+      "mdbook": {
+        "abstain": 6
+      },
+      "pico": {
+        "abstain": 6
+      },
+      "python": {
+        "abstain": 6
+      }
+    },
+    "positive_by_variant": {
+      "dark": {
+        "abstain": 14
+      },
+      "shift": {
+        "abstain": 14
+      },
+      "forced": {
+        "abstain": 14
+      }
+    },
+    "positive_reasons": {
+      "location_not_supported": 42
+    },
+    "control_returns": [],
+    "wrong_positives": [],
+    "raw_maps_nonaxis": [],
+    "milliseconds": {
+      "median": 237.7849030000334,
+      "max": 664.5057659999338
+    }
+  },
+  "gray": {
+    "kinds": {
+      "ambiguous": {
+        "refused_control": 16
+      },
+      "identity": {
+        "correct": 14
+      },
+      "negative": {
+        "refused_control": 35
+      },
+      "out_of_scope": {
+        "out_of_scope_refusal": 12
+      },
+      "positive": {
+        "abstain": 16,
+        "correct": 26
+      },
+      "reflow_same_size": {
+        "abstain": 1,
+        "correct": 1
+      }
+    },
+    "positive_by_source": {
+      "bootstrap": {
+        "abstain": 6
+      },
+      "furo": {
+        "correct": 6
+      },
+      "graphviz": {
+        "abstain": 4,
+        "correct": 2
+      },
+      "material": {
+        "correct": 6
+      },
+      "mdbook": {
+        "correct": 6
+      },
+      "pico": {
+        "abstain": 4,
+        "correct": 2
+      },
+      "python": {
+        "correct": 4,
+        "abstain": 2
+      }
+    },
+    "positive_by_variant": {
+      "dark": {
+        "abstain": 4,
+        "correct": 10
+      },
+      "shift": {
+        "abstain": 4,
+        "correct": 10
+      },
+      "forced": {
+        "abstain": 8,
+        "correct": 6
+      }
+    },
+    "positive_reasons": {
+      "insufficient_edge_support": 16
+    },
+    "control_returns": [],
+    "wrong_positives": [],
+    "raw_maps_nonaxis": [],
+    "milliseconds": {
+      "median": 30.574256000022615,
+      "max": 85.39044200006174
+    }
+  },
+  "canny": {
+    "kinds": {
+      "ambiguous": {
+        "refused_control": 16
+      },
+      "identity": {
+        "correct": 13,
+        "abstain": 1
+      },
+      "negative": {
+        "refused_control": 33,
+        "accepted_control": 2
+      },
+      "out_of_scope": {
+        "out_of_scope_refusal": 12
+      },
+      "positive": {
+        "abstain": 13,
+        "correct": 29
+      },
+      "reflow_same_size": {
+        "abstain": 1,
+        "correct": 1
+      }
+    },
+    "positive_by_source": {
+      "bootstrap": {
+        "abstain": 6
+      },
+      "furo": {
+        "correct": 6
+      },
+      "graphviz": {
+        "abstain": 4,
+        "correct": 2
+      },
+      "material": {
+        "correct": 6
+      },
+      "mdbook": {
+        "correct": 6
+      },
+      "pico": {
+        "abstain": 3,
+        "correct": 3
+      },
+      "python": {
+        "correct": 6
+      }
+    },
+    "positive_by_variant": {
+      "dark": {
+        "abstain": 4,
+        "correct": 10
+      },
+      "shift": {
+        "abstain": 4,
+        "correct": 10
+      },
+      "forced": {
+        "abstain": 5,
+        "correct": 9
+      }
+    },
+    "positive_reasons": {
+      "insufficient_edge_support": 13
+    },
+    "control_returns": [
+      {
+        "id": "graphviz-cluster-b-missing",
+        "boxes": [
+          [
+            310,
+            129,
+            459,
+            650
+          ]
+        ],
+        "status": "matched"
+      },
+      {
+        "id": "graphviz-cluster-b-clipped",
+        "boxes": [
+          [
+            310,
+            129,
+            459,
+            650
+          ]
+        ],
+        "status": "matched"
+      }
+    ],
+    "wrong_positives": [],
+    "raw_maps_nonaxis": [],
+    "milliseconds": {
+      "median": 29.570669999998245,
+      "max": 59.108573999992586
+    }
+  },
+  "gradient": {
+    "kinds": {
+      "ambiguous": {
+        "refused_control": 16
+      },
+      "identity": {
+        "correct": 12,
+        "abstain": 2
+      },
+      "negative": {
+        "refused_control": 31,
+        "accepted_control": 4
+      },
+      "out_of_scope": {
+        "out_of_scope_refusal": 11,
+        "out_of_scope_return": 1
+      },
+      "positive": {
+        "abstain": 14,
+        "correct": 28
+      },
+      "reflow_same_size": {
+        "correct": 2
+      }
+    },
+    "positive_by_source": {
+      "bootstrap": {
+        "abstain": 6
+      },
+      "furo": {
+        "correct": 6
+      },
+      "graphviz": {
+        "correct": 4,
+        "abstain": 2
+      },
+      "material": {
+        "correct": 3,
+        "abstain": 3
+      },
+      "mdbook": {
+        "correct": 6
+      },
+      "pico": {
+        "abstain": 3,
+        "correct": 3
+      },
+      "python": {
+        "correct": 6
+      }
+    },
+    "positive_by_variant": {
+      "dark": {
+        "abstain": 4,
+        "correct": 10
+      },
+      "shift": {
+        "abstain": 4,
+        "correct": 10
+      },
+      "forced": {
+        "abstain": 6,
+        "correct": 8
+      }
+    },
+    "positive_reasons": {
+      "insufficient_edge_support": 11,
+      "competing_placements": 3
+    },
+    "control_returns": [
+      {
+        "id": "material-code-missing",
+        "boxes": [
+          [
+            16,
+            678,
+            942,
+            757
+          ]
+        ],
+        "status": "matched"
+      },
+      {
+        "id": "material-code-clipped",
+        "boxes": [
+          [
+            16,
+            678,
+            942,
+            757
+          ]
+        ],
+        "status": "matched"
+      },
+      {
+        "id": "graphviz-cluster-b-missing",
+        "boxes": [
+          [
+            310,
+            129,
+            459,
+            650
+          ]
+        ],
+        "status": "matched"
+      },
+      {
+        "id": "graphviz-cluster-b-clipped",
+        "boxes": [
+          [
+            310,
+            129,
+            459,
+            650
+          ]
+        ],
+        "status": "matched"
+      }
+    ],
+    "wrong_positives": [],
+    "raw_maps_nonaxis": [],
+    "milliseconds": {
+      "median": 51.42078699998365,
+      "max": 103.55807100006587
+    }
+  },
+  "candidate": {
+    "kinds": {
+      "ambiguous": {
+        "refused_control": 16
+      },
+      "identity": {
+        "correct": 11,
+        "abstain": 3
+      },
+      "negative": {
+        "refused_control": 32,
+        "accepted_control": 3
+      },
+      "out_of_scope": {
+        "out_of_scope_refusal": 12
+      },
+      "positive": {
+        "abstain": 17,
+        "correct": 25
+      },
+      "reflow_same_size": {
+        "correct": 2
+      }
+    },
+    "positive_by_source": {
+      "bootstrap": {
+        "abstain": 6
+      },
+      "furo": {
+        "correct": 6
+      },
+      "graphviz": {
+        "correct": 4,
+        "abstain": 2
+      },
+      "material": {
+        "abstain": 6
+      },
+      "mdbook": {
+        "correct": 6
+      },
+      "pico": {
+        "abstain": 3,
+        "correct": 3
+      },
+      "python": {
+        "correct": 6
+      }
+    },
+    "positive_by_variant": {
+      "dark": {
+        "abstain": 5,
+        "correct": 9
+      },
+      "shift": {
+        "abstain": 5,
+        "correct": 9
+      },
+      "forced": {
+        "abstain": 7,
+        "correct": 7
+      }
+    },
+    "positive_reasons": {
+      "insufficient_edge_support": 17
+    },
+    "control_returns": [
+      {
+        "id": "graphviz-cluster-a-missing",
+        "boxes": [
+          [
+            101,
+            129,
+            263,
+            650
+          ]
+        ],
+        "status": "matched"
+      },
+      {
+        "id": "graphviz-cluster-b-missing",
+        "boxes": [
+          [
+            310,
+            129,
+            459,
+            650
+          ]
+        ],
+        "status": "matched"
+      },
+      {
+        "id": "graphviz-cluster-b-clipped",
+        "boxes": [
+          [
+            310,
+            129,
+            459,
+            650
+          ]
+        ],
+        "status": "matched"
+      }
+    ],
+    "wrong_positives": [],
+    "raw_maps_nonaxis": [],
+    "milliseconds": {
+      "median": 86.4326109999638,
+      "max": 276.3159959999939
+    }
+  }
+}
