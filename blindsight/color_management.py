@@ -96,7 +96,7 @@ def _decompress_iccp(payload: bytes) -> bytes:
 
 
 def _png_profile(image: Image.Image) -> bytes:
-    """Check one pre-IDAT iCCP and disallow conflicting color/frame metadata.
+    """Check one pre-PLTE/pre-IDAT iCCP and disallow conflicting color/frame metadata.
 
     Scan only chunk headers and bounded ICC bytes; skip raster payloads.
     Verify IHDR/iCCP CRCs and framing, not every image chunk or compressed pixel.
@@ -115,6 +115,7 @@ def _png_profile(image: Image.Image) -> bytes:
             raise ValueError("invalid PNG header")
         profile = None
         idat = False
+        seen_palette = False
         for index in range(_MAX_PNG_CHUNKS):
             head = fp.read(8)
             if len(head) != 8:
@@ -142,7 +143,7 @@ def _png_profile(image: Image.Image) -> bytes:
             if name == b"acTL":
                 raise ValueError("icc-srgb supports still images only")
             if name == b"iCCP":
-                if idat or profile is not None:
+                if seen_palette or idat or profile is not None:
                     raise ValueError("late or duplicate PNG iCCP")
                 if length > MAX_ICC_BYTES + 65536:
                     raise ValueError("PNG iCCP compressed byte cap exceeded")
@@ -152,6 +153,8 @@ def _png_profile(image: Image.Image) -> bytes:
                     raise ValueError("invalid PNG iCCP checksum")
                 profile = _decompress_iccp(payload)
                 continue
+            if name == b"PLTE":
+                seen_palette = True
             if name == b"IDAT":
                 idat = True
             fp.seek(length + 4, 1)

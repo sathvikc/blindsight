@@ -60,3 +60,10 @@ Three alternating fresh installed processes per mode, extracting Stats and Color
 | eciRGB switch | 0.053 s | 0.058 s | 66 / 67 |
 
 This is a measured extra cost, not a speed improvement. See [raw timings](stress.json). The installed tests compared 18 Python/CLI overviews and 18 independently composed crop results; 72 MCP successes (36 strict-schema validations) and 142 error responses. The 1,478-test suite passed. Historical regression checks matched 236 archived geometry results, eight archived descriptors, 91 old wire responses (version label excepted) and unchanged defaults on all 14 original source files. The only discovery schema changes were the explicit input and optional output fields. See [verification](verification.json), [installed receipts](installed.json), [archive parity](archive-parity.json) and runtime results for [Pillow 13](runtime-pillow13.json) and [Pillow 10.4](runtime-pillow10.4.json).
+
+
+## Peer-review regression: PNG palette order
+
+[PNG 3, chunk ordering](https://www.w3.org/TR/png-3/#5ChunkOrdering) requires iCCP before both PLTE and IDAT. The initial implementation only enforced the IDAT constraint. The corrected candidate refuses either late placement. This is a strict-mode metadata fix, not a new color transform.
+
+The review moved the original frozen palette control's iCCP chunk immediately after PLTE, leaving every chunk and CRC intact. The original still converts; the modified file now refuses in ICC mode for installed Python, CLI, and MCP overview/crop under both Pillow 13.0 and 10.4. Decoded outputs are unchanged. This is one supplementary negative, **not** a change to the 52-case frozen study. Run `verify_palette_order.py` with the installed target, regenerated controls directory and output JSON path to reproduce the [peer regression receipt](peer-ordering.json).

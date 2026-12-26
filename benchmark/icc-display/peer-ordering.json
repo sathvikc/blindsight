@@ -1,0 +1,86 @@
+{
+  "scope": "Supplementary peer regression only; original 52 frozen cases unchanged.",
+  "standard": "https://www.w3.org/TR/png-3/#5ChunkOrdering",
+  "package": {
+    "prior_commit": "c3433e6acfb9aab31c2e0c9dd08f0e400551c087",
+    "wheel_records": 47,
+    "different_records": [
+      "blindsight/color_management.py",
+      "blindsight-0.29.0.dist-info/RECORD"
+    ],
+    "version_unchanged": "0.29.0"
+  },
+  "supplemental_cases": [
+    {
+      "version": "0.29.0",
+      "pillow": "13.0.0",
+      "source_sha256": "eb8a94258bbc488f6b34b7315e435bd3391cdabfe973067ca45ef6560c0160c5",
+      "supplemental_invalid_sha256": "d014c03c4346659210cc25880063d6006259d2dd96a854e086dfde1828cb84ec",
+      "original_chunks": [
+        "IHDR",
+        "iCCP",
+        "PLTE",
+        "tRNS",
+        "IDAT",
+        "IEND"
+      ],
+      "invalid_chunks": [
+        "IHDR",
+        "PLTE",
+        "iCCP",
+        "tRNS",
+        "IDAT",
+        "IEND"
+      ],
+      "all_original_chunk_crcs_valid_and_unchanged": true,
+      "valid_python_overview_crop_accepted": 2,
+      "invalid_python_overview_crop_refused": 2,
+      "valid_cli_accepted": 1,
+      "invalid_cli_refused": 1,
+      "valid_mcp_overview_crop_accepted": 4,
+      "invalid_mcp_overview_crop_refused": 4,
+      "decoded_python_cli_mcp_before_after_exact": true
+    },
+    {
+      "version": "0.29.0",
+      "pillow": "10.4.0",
+      "source_sha256": "eb8a94258bbc488f6b34b7315e435bd3391cdabfe973067ca45ef6560c0160c5",
+      "supplemental_invalid_sha256": "d014c03c4346659210cc25880063d6006259d2dd96a854e086dfde1828cb84ec",
+      "original_chunks": [
+        "IHDR",
+        "iCCP",
+        "PLTE",
+        "tRNS",
+        "IDAT",
+        "IEND"
+      ],
+      "invalid_chunks": [
+        "IHDR",
+        "PLTE",
+        "iCCP",
+        "tRNS",
+        "IDAT",
+        "IEND"
+      ],
+      "all_original_chunk_crcs_valid_and_unchanged": true,
+      "valid_python_overview_crop_accepted": 2,
+      "invalid_python_overview_crop_refused": 2,
+      "valid_cli_accepted": 1,
+      "invalid_cli_refused": 1,
+      "valid_mcp_overview_crop_accepted": 4,
+      "invalid_mcp_overview_crop_refused": 4,
+      "decoded_python_cli_mcp_before_after_exact": true
+    }
+  ],
+  "full_tests_passed": 1479,
+  "full_tests_existing_warnings": 13,
+  "focused_tests_passed_each_pillow": 45,
+  "frozen_manifest_sha256": "91f52817c44b8f7d48546374986fe03cf3a8de9dfc3031179dfabdad7bc3d006",
+  "original_receipts_replayed_byte_identically": {
+    "runtime-pillow13.json": "58d9b8ab4e241af7b8ef755a0aaa7e7b3b6fd4e52fc16a55573a9214c2f666a6",
+    "runtime-pillow10.4.json": "6dd98cb23d8f645b43eda6e0236bd5736c52c8e3e8b49129d183e3b60a80dd0b",
+    "installed.json": "380fdfb1afb3b986360ca472b4769829dfe3894895117f6af4add7531bf7a84f",
+    "archive-parity.json": "94a8265e0d15d272287506fa1241d1692ed3f83f60699b6a15f4442de9cbcd1f"
+  },
+  "original_frozen_references_and_results_unchanged": true
+}

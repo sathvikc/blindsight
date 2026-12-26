@@ -211,6 +211,36 @@ def test_png_profile_metadata_refusal(tmp_path, srgb, variant):
         extract(str(f),modules=["colors"],color_mode="icc-srgb")
 
 
+def test_png_iccp_must_precede_plte(tmp_path, swapped, capsys):
+    # All chunks retain valid CRCs; only the iCCP order is invalid (PNG 3 §5.6).
+    path = tmp_path / "palette.png"
+    im = Image.new("P", (16, 16), 0)
+    im.putpalette([153, 0, 0] + [0] * 765)
+    im.save(path, icc_profile=swapped, bits=8)
+    good = extract(str(path), modules=["colors"], color_mode="icc-srgb")
+    assert good.get("colors").data["dominant"][0]["hex"] == "#009900"
+    before = extract(str(path), modules=["stats", "colors"]).to_json()
+    before_crop = mcp_server._extract_from_source(
+        str(path), modules=["stats", "colors"], crop=(0, 0, .5, .5)).to_json()
+    parts = _chunks(path.read_bytes())
+    i = next(i for i, (name, _) in enumerate(parts) if name == b"iCCP")
+    profile = parts.pop(i)
+    j = next(i for i, (name, _) in enumerate(parts) if name == b"PLTE")
+    parts.insert(j + 1, profile)
+    path.write_bytes(b"\x89PNG\r\n\x1a\n" + b"".join(_chunk(*x) for x in parts))
+    assert extract(str(path), modules=["stats", "colors"]).to_json() == before
+    assert mcp_server._extract_from_source(
+        str(path), modules=["stats", "colors"], crop=(0, 0, .5, .5)).to_json() == before_crop
+    with pytest.raises(ValueError, match="late or duplicate PNG iCCP"):
+        extract(str(path), modules=["colors"], color_mode="icc-srgb")
+    with pytest.raises(ValueError, match="late or duplicate PNG iCCP"):
+        mcp_server._extract_from_source(
+            str(path), modules=["colors"], crop=(0, 0, .5, .5), color_mode="icc-srgb")
+    assert main([str(path), "--color-mode", "icc-srgb", "-m", "colors", "-f", "json"]) == 1
+    captured = capsys.readouterr()
+    assert not captured.out and "late or duplicate PNG iCCP" in captured.err
+
+
 @pytest.mark.parametrize("variant", ["size","signature","version","class","offset","duplicate","count","lut","overlap"])
 def test_icc_header_and_tag_refusal(tmp_path, srgb, variant):
     b=bytearray(srgb)
