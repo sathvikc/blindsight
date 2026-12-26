@@ -1,0 +1,206 @@
+[
+  {
+    "file": "gray-0000.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-0001.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-00ff.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-0100.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-1234.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-8000.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-ffff.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "rgb-collision.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "rgb-key-zero.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "rgb-key-max.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "rgb-unused.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-unused.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gray-interlaced.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "rgb-interlaced.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "rgb-tagged-key.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "commons-graphic-kiwiana.png",
+    "refused": true,
+    "reason": "only still 16-bit gray/RGB keyed PNG"
+  },
+  {
+    "file": "commons-graphic-linotype.png",
+    "refused": true,
+    "reason": "missing pre-IDAT tRNS"
+  },
+  {
+    "file": "commons-map-jurassic.png",
+    "refused": true,
+    "reason": "only still 16-bit gray/RGB keyed PNG"
+  },
+  {
+    "file": "commons-photo-tower.png",
+    "refused": true,
+    "reason": "missing pre-IDAT tRNS"
+  },
+  {
+    "file": "commons-photo-transparent.png",
+    "refused": true,
+    "reason": "only still 16-bit gray/RGB keyed PNG"
+  },
+  {
+    "file": "gdal-idat_broken.png",
+    "refused": true,
+    "reason": "only still 16-bit gray/RGB keyed PNG"
+  },
+  {
+    "file": "gdal-rgba16.png",
+    "refused": true,
+    "reason": "only still 16-bit gray/RGB keyed PNG"
+  },
+  {
+    "file": "gdal-tbbn2c16.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "gdal-uint16_interlaced.png",
+    "refused": true,
+    "reason": "missing pre-IDAT tRNS"
+  },
+  {
+    "file": "go-basn0g16.png",
+    "refused": true,
+    "reason": "missing pre-IDAT tRNS"
+  },
+  {
+    "file": "go-basn2c16.png",
+    "refused": true,
+    "reason": "missing pre-IDAT tRNS"
+  },
+  {
+    "file": "go-basn4a16.png",
+    "refused": true,
+    "reason": "only still 16-bit gray/RGB keyed PNG"
+  },
+  {
+    "file": "go-basn6a16.png",
+    "refused": true,
+    "reason": "only still 16-bit gray/RGB keyed PNG"
+  },
+  {
+    "file": "go-ftbbn2c16.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "go-ftbgn2c16.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "go-ftbwn0g16.png",
+    "refused": false,
+    "alpha_exact": true,
+    "white_rgb8_exact": true
+  },
+  {
+    "file": "bad-duplicate-key.png",
+    "refused": true,
+    "reason": "invalid PNG transparency key"
+  },
+  {
+    "file": "bad-key-crc.png",
+    "refused": true,
+    "reason": "invalid PNG metadata CRC"
+  },
+  {
+    "file": "bad-late-key.png",
+    "refused": true,
+    "reason": "missing pre-IDAT tRNS"
+  },
+  {
+    "file": "bad-short-key.png",
+    "refused": true,
+    "reason": "invalid PNG transparency key"
+  },
+  {
+    "file": "bad-truncated.png",
+    "refused": true,
+    "reason": "truncated PNG chunk"
+  },
+  {
+    "file": "bounded-oversize.png",
+    "refused": true,
+    "reason": "PNG raster limit"
+  }
+]
