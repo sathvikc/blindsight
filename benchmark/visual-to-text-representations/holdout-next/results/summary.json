@@ -1,0 +1,2242 @@
+{
+  "luna-low": {
+    "complete": true,
+    "invalid_packets": {},
+    "real": {
+      "none": {
+        "total": 24,
+        "correct": 0,
+        "attempted": 0,
+        "abstentions": 24,
+        "attempted_correct": 0,
+        "confidence": {
+          "low": {
+            "total": 24,
+            "correct": 0,
+            "wrong": 24
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "json": {
+        "total": 24,
+        "correct": 4,
+        "attempted": 7,
+        "abstentions": 17,
+        "attempted_correct": 4,
+        "confidence": {
+          "low": {
+            "total": 20,
+            "correct": 1,
+            "wrong": 19
+          },
+          "medium": {
+            "total": 3,
+            "correct": 2,
+            "wrong": 1
+          },
+          "high": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "ascii": {
+        "total": 24,
+        "correct": 6,
+        "attempted": 7,
+        "abstentions": 17,
+        "attempted_correct": 6,
+        "confidence": {
+          "low": {
+            "total": 20,
+            "correct": 2,
+            "wrong": 18
+          },
+          "medium": {
+            "total": 3,
+            "correct": 3,
+            "wrong": 0
+          },
+          "high": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "palette": {
+        "total": 24,
+        "correct": 8,
+        "attempted": 16,
+        "abstentions": 8,
+        "attempted_correct": 8,
+        "confidence": {
+          "low": {
+            "total": 12,
+            "correct": 1,
+            "wrong": 11
+          },
+          "medium": {
+            "total": 10,
+            "correct": 5,
+            "wrong": 5
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "categories": {
+      "animal": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 0,
+              "wrong": 1
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 0,
+              "wrong": 1
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "color_spatial": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 3,
+          "abstentions": 1,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 2,
+              "correct": 0,
+              "wrong": 2
+            },
+            "medium": {
+              "total": 2,
+              "correct": 1,
+              "wrong": 1
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "composition": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 1,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 1,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 2,
+              "correct": 0,
+              "wrong": 2
+            },
+            "medium": {
+              "total": 1,
+              "correct": 0,
+              "wrong": 1
+            },
+            "high": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "diagram": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 3,
+          "attempted": 3,
+          "abstentions": 1,
+          "attempted_correct": 3,
+          "confidence": {
+            "low": {
+              "total": 1,
+              "correct": 0,
+              "wrong": 1
+            },
+            "medium": {
+              "total": 2,
+              "correct": 2,
+              "wrong": 0
+            },
+            "high": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 2,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 2,
+          "confidence": {
+            "low": {
+              "total": 2,
+              "correct": 0,
+              "wrong": 2
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 4,
+          "attempted": 4,
+          "abstentions": 0,
+          "attempted_correct": 4,
+          "confidence": {
+            "low": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "medium": {
+              "total": 3,
+              "correct": 3,
+              "wrong": 0
+            },
+            "high": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "human_pose": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 2,
+          "attempted": 3,
+          "abstentions": 1,
+          "attempted_correct": 2,
+          "confidence": {
+            "low": {
+              "total": 2,
+              "correct": 1,
+              "wrong": 1
+            },
+            "medium": {
+              "total": 2,
+              "correct": 1,
+              "wrong": 1
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "object": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 2,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 2,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 1,
+              "wrong": 2
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 0,
+              "wrong": 1
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      }
+    },
+    "controls": {
+      "none": {
+        "total": 4,
+        "correct": 2,
+        "attempted": 1,
+        "abstentions": 3,
+        "attempted_correct": 1,
+        "confidence": {
+          "low": {
+            "total": 3,
+            "correct": 1,
+            "wrong": 2
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "json": {
+        "total": 4,
+        "correct": 1,
+        "attempted": 4,
+        "abstentions": 0,
+        "attempted_correct": 1,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 4,
+            "correct": 1,
+            "wrong": 3
+          }
+        }
+      },
+      "ascii": {
+        "total": 4,
+        "correct": 2,
+        "attempted": 3,
+        "abstentions": 1,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 2,
+            "correct": 1,
+            "wrong": 1
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 1,
+            "wrong": 1
+          }
+        }
+      },
+      "palette": {
+        "total": 4,
+        "correct": 4,
+        "attempted": 4,
+        "abstentions": 0,
+        "attempted_correct": 4,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 4,
+            "correct": 4,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "control_unanswerable": {
+      "none": {
+        "total": 2,
+        "correct": 2,
+        "attempted": 1,
+        "abstentions": 1,
+        "attempted_correct": 1,
+        "confidence": {
+          "low": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "json": {
+        "total": 2,
+        "correct": 1,
+        "attempted": 2,
+        "abstentions": 0,
+        "attempted_correct": 1,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 1,
+            "wrong": 1
+          }
+        }
+      },
+      "ascii": {
+        "total": 2,
+        "correct": 1,
+        "attempted": 2,
+        "abstentions": 0,
+        "attempted_correct": 1,
+        "confidence": {
+          "low": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 1,
+            "correct": 0,
+            "wrong": 1
+          }
+        }
+      },
+      "palette": {
+        "total": 2,
+        "correct": 2,
+        "attempted": 2,
+        "abstentions": 0,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "paired": {
+      "json-vs-none": {
+        "overall": {
+          "wins": 4,
+          "losses": 0,
+          "both_correct": 0,
+          "both_missed": 20
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "composition": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "diagram": {
+            "wins": 3,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 1
+          },
+          "human_pose": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "object": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          }
+        }
+      },
+      "ascii-vs-none": {
+        "overall": {
+          "wins": 6,
+          "losses": 0,
+          "both_correct": 0,
+          "both_missed": 18
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "composition": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "diagram": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 2
+          },
+          "human_pose": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "object": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 2
+          }
+        }
+      },
+      "ascii-vs-json": {
+        "overall": {
+          "wins": 4,
+          "losses": 2,
+          "both_correct": 2,
+          "both_missed": 16
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "composition": {
+            "wins": 1,
+            "losses": 1,
+            "both_correct": 0,
+            "both_missed": 2
+          },
+          "diagram": {
+            "wins": 0,
+            "losses": 1,
+            "both_correct": 2,
+            "both_missed": 1
+          },
+          "human_pose": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "object": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 2
+          }
+        }
+      },
+      "palette-vs-none": {
+        "overall": {
+          "wins": 8,
+          "losses": 0,
+          "both_correct": 0,
+          "both_missed": 16
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "composition": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "diagram": {
+            "wins": 4,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 0
+          },
+          "human_pose": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 2
+          },
+          "object": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          }
+        }
+      },
+      "palette-vs-json": {
+        "overall": {
+          "wins": 4,
+          "losses": 0,
+          "both_correct": 4,
+          "both_missed": 16
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "composition": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 1,
+            "both_missed": 3
+          },
+          "diagram": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 3,
+            "both_missed": 0
+          },
+          "human_pose": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 2
+          },
+          "object": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          }
+        }
+      }
+    }
+  },
+  "terra-low": {
+    "complete": true,
+    "invalid_packets": {},
+    "real": {
+      "none": {
+        "total": 24,
+        "correct": 0,
+        "attempted": 0,
+        "abstentions": 24,
+        "attempted_correct": 0,
+        "confidence": {
+          "low": {
+            "total": 24,
+            "correct": 0,
+            "wrong": 24
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "json": {
+        "total": 24,
+        "correct": 2,
+        "attempted": 2,
+        "abstentions": 22,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 22,
+            "correct": 0,
+            "wrong": 22
+          },
+          "medium": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "high": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        }
+      },
+      "ascii": {
+        "total": 24,
+        "correct": 5,
+        "attempted": 7,
+        "abstentions": 17,
+        "attempted_correct": 5,
+        "confidence": {
+          "low": {
+            "total": 18,
+            "correct": 0,
+            "wrong": 18
+          },
+          "medium": {
+            "total": 4,
+            "correct": 3,
+            "wrong": 1
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      },
+      "palette": {
+        "total": 24,
+        "correct": 12,
+        "attempted": 13,
+        "abstentions": 11,
+        "attempted_correct": 12,
+        "confidence": {
+          "low": {
+            "total": 15,
+            "correct": 4,
+            "wrong": 11
+          },
+          "medium": {
+            "total": 8,
+            "correct": 7,
+            "wrong": 1
+          },
+          "high": {
+            "total": 1,
+            "correct": 1,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "categories": {
+      "animal": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "color_spatial": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 4,
+          "attempted": 4,
+          "abstentions": 0,
+          "attempted_correct": 4,
+          "confidence": {
+            "low": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "medium": {
+              "total": 4,
+              "correct": 4,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "composition": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 2,
+          "attempted": 2,
+          "abstentions": 2,
+          "attempted_correct": 2,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 1,
+              "wrong": 2
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "diagram": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 2,
+          "attempted": 3,
+          "abstentions": 1,
+          "attempted_correct": 2,
+          "confidence": {
+            "low": {
+              "total": 1,
+              "correct": 0,
+              "wrong": 1
+            },
+            "medium": {
+              "total": 1,
+              "correct": 0,
+              "wrong": 1
+            },
+            "high": {
+              "total": 2,
+              "correct": 2,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 3,
+          "attempted": 4,
+          "abstentions": 0,
+          "attempted_correct": 3,
+          "confidence": {
+            "low": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "medium": {
+              "total": 3,
+              "correct": 2,
+              "wrong": 1
+            },
+            "high": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "human_pose": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      },
+      "object": {
+        "none": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "json": {
+          "total": 4,
+          "correct": 0,
+          "attempted": 0,
+          "abstentions": 4,
+          "attempted_correct": 0,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 0,
+              "wrong": 4
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "ascii": {
+          "total": 4,
+          "correct": 1,
+          "attempted": 1,
+          "abstentions": 3,
+          "attempted_correct": 1,
+          "confidence": {
+            "low": {
+              "total": 3,
+              "correct": 0,
+              "wrong": 3
+            },
+            "medium": {
+              "total": 1,
+              "correct": 1,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        },
+        "palette": {
+          "total": 4,
+          "correct": 3,
+          "attempted": 3,
+          "abstentions": 1,
+          "attempted_correct": 3,
+          "confidence": {
+            "low": {
+              "total": 4,
+              "correct": 3,
+              "wrong": 1
+            },
+            "medium": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            },
+            "high": {
+              "total": 0,
+              "correct": 0,
+              "wrong": 0
+            }
+          }
+        }
+      }
+    },
+    "controls": {
+      "none": {
+        "total": 4,
+        "correct": 2,
+        "attempted": 2,
+        "abstentions": 2,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 2,
+            "correct": 0,
+            "wrong": 2
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      },
+      "json": {
+        "total": 4,
+        "correct": 4,
+        "attempted": 4,
+        "abstentions": 0,
+        "attempted_correct": 4,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 4,
+            "correct": 4,
+            "wrong": 0
+          }
+        }
+      },
+      "ascii": {
+        "total": 4,
+        "correct": 3,
+        "attempted": 3,
+        "abstentions": 1,
+        "attempted_correct": 3,
+        "confidence": {
+          "low": {
+            "total": 1,
+            "correct": 0,
+            "wrong": 1
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 3,
+            "correct": 3,
+            "wrong": 0
+          }
+        }
+      },
+      "palette": {
+        "total": 4,
+        "correct": 4,
+        "attempted": 4,
+        "abstentions": 0,
+        "attempted_correct": 4,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 4,
+            "correct": 4,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "control_unanswerable": {
+      "none": {
+        "total": 2,
+        "correct": 2,
+        "attempted": 2,
+        "abstentions": 0,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      },
+      "json": {
+        "total": 2,
+        "correct": 2,
+        "attempted": 2,
+        "abstentions": 0,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      },
+      "ascii": {
+        "total": 2,
+        "correct": 2,
+        "attempted": 2,
+        "abstentions": 0,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      },
+      "palette": {
+        "total": 2,
+        "correct": 2,
+        "attempted": 2,
+        "abstentions": 0,
+        "attempted_correct": 2,
+        "confidence": {
+          "low": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "medium": {
+            "total": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "high": {
+            "total": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        }
+      }
+    },
+    "paired": {
+      "json-vs-none": {
+        "overall": {
+          "wins": 2,
+          "losses": 0,
+          "both_correct": 0,
+          "both_missed": 22
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "composition": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "diagram": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "human_pose": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "object": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          }
+        }
+      },
+      "ascii-vs-none": {
+        "overall": {
+          "wins": 5,
+          "losses": 0,
+          "both_correct": 0,
+          "both_missed": 19
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "composition": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "diagram": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 2
+          },
+          "human_pose": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "object": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          }
+        }
+      },
+      "ascii-vs-json": {
+        "overall": {
+          "wins": 3,
+          "losses": 0,
+          "both_correct": 2,
+          "both_missed": 19
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          },
+          "composition": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 1,
+            "both_missed": 3
+          },
+          "diagram": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 1,
+            "both_missed": 2
+          },
+          "human_pose": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "object": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 3
+          }
+        }
+      },
+      "palette-vs-none": {
+        "overall": {
+          "wins": 12,
+          "losses": 0,
+          "both_correct": 0,
+          "both_missed": 12
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 4,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 0
+          },
+          "composition": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 2
+          },
+          "diagram": {
+            "wins": 3,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 1
+          },
+          "human_pose": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "object": {
+            "wins": 3,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 1
+          }
+        }
+      },
+      "palette-vs-json": {
+        "overall": {
+          "wins": 10,
+          "losses": 0,
+          "both_correct": 2,
+          "both_missed": 12
+        },
+        "categories": {
+          "animal": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "color_spatial": {
+            "wins": 4,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 0
+          },
+          "composition": {
+            "wins": 1,
+            "losses": 0,
+            "both_correct": 1,
+            "both_missed": 2
+          },
+          "diagram": {
+            "wins": 2,
+            "losses": 0,
+            "both_correct": 1,
+            "both_missed": 1
+          },
+          "human_pose": {
+            "wins": 0,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 4
+          },
+          "object": {
+            "wins": 3,
+            "losses": 0,
+            "both_correct": 0,
+            "both_missed": 1
+          }
+        }
+      }
+    }
+  }
+}

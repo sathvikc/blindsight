@@ -1,0 +1,407 @@
+{
+  "versions": {
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "opencv": "4.14.0"
+  },
+  "packets": {
+    "packet-1": {
+      "bytes": 24180,
+      "sha256": "83964e13a6163a058867d58488a90f502c0272cd6de2302fd9a1f7f841b50cbc",
+      "real_arm_counts": {
+        "palette": 6,
+        "ascii": 6,
+        "none": 6,
+        "json": 6
+      },
+      "real_correct_letter_counts": {
+        "C": 6,
+        "A": 6,
+        "B": 6,
+        "D": 6
+      }
+    },
+    "packet-2": {
+      "bytes": 24105,
+      "sha256": "c9e2c12373e03f2f896bc39bdf87adca97b5b2ae77eb3c938bbe556495bfe6ff",
+      "real_arm_counts": {
+        "ascii": 6,
+        "none": 6,
+        "palette": 6,
+        "json": 6
+      },
+      "real_correct_letter_counts": {
+        "C": 6,
+        "A": 6,
+        "B": 6,
+        "D": 6
+      }
+    },
+    "packet-3": {
+      "bytes": 24285,
+      "sha256": "909cf6709845c4afb391b9b42b301404c1928c0330e8fa33aebd7847aae39c3c",
+      "real_arm_counts": {
+        "ascii": 6,
+        "json": 6,
+        "palette": 6,
+        "none": 6
+      },
+      "real_correct_letter_counts": {
+        "A": 6,
+        "C": 6,
+        "D": 6,
+        "B": 6
+      }
+    },
+    "packet-4": {
+      "bytes": 24117,
+      "sha256": "f1dce06c9905e46a619bdd09ece020c2eabcad56842fffec357df86fdc61a8ee",
+      "real_arm_counts": {
+        "palette": 6,
+        "json": 6,
+        "ascii": 6,
+        "none": 6
+      },
+      "real_correct_letter_counts": {
+        "D": 6,
+        "A": 6,
+        "C": 6,
+        "B": 6
+      }
+    }
+  },
+  "cases": {
+    "q01": {
+      "bytes": {
+        "none": 0,
+        "json": 715,
+        "ascii": 822,
+        "palette": 712
+      },
+      "native_json_bytes_without_source": 3199,
+      "ascii_luma_mae": 6.991666666666666,
+      "palette_rgb_mae": 5.649963689179375
+    },
+    "q02": {
+      "bytes": {
+        "none": 0,
+        "json": 621,
+        "ascii": 822,
+        "palette": 712
+      },
+      "native_json_bytes_without_source": 2272,
+      "ascii_luma_mae": 7.184722222222222,
+      "palette_rgb_mae": 2.05519244734931
+    },
+    "q03": {
+      "bytes": {
+        "none": 0,
+        "json": 745,
+        "ascii": 862,
+        "palette": 740
+      },
+      "native_json_bytes_without_source": 3068,
+      "ascii_luma_mae": 8.737771739130435,
+      "palette_rgb_mae": 6.996438746438747
+    },
+    "q04": {
+      "bytes": {
+        "none": 0,
+        "json": 715,
+        "ascii": 852,
+        "palette": 725
+      },
+      "native_json_bytes_without_source": 2972,
+      "ascii_luma_mae": 7.474666666666667,
+      "palette_rgb_mae": 5.1555059523809526
+    },
+    "q05": {
+      "bytes": {
+        "none": 0,
+        "json": 783,
+        "ascii": 822,
+        "palette": 716
+      },
+      "native_json_bytes_without_source": 3282,
+      "ascii_luma_mae": 8.108333333333333,
+      "palette_rgb_mae": 3.7182280319535224
+    },
+    "q06": {
+      "bytes": {
+        "none": 0,
+        "json": 756,
+        "ascii": 822,
+        "palette": 752
+      },
+      "native_json_bytes_without_source": 2999,
+      "ascii_luma_mae": 7.191666666666666,
+      "palette_rgb_mae": 7.207697893972404
+    },
+    "q07": {
+      "bytes": {
+        "none": 0,
+        "json": 682,
+        "ascii": 813,
+        "palette": 726
+      },
+      "native_json_bytes_without_source": 2890,
+      "ascii_luma_mae": 7.2296918767507,
+      "palette_rgb_mae": 6.66882183908046
+    },
+    "q08": {
+      "bytes": {
+        "none": 0,
+        "json": 730,
+        "ascii": 849,
+        "palette": 714
+      },
+      "native_json_bytes_without_source": 2994,
+      "ascii_luma_mae": 7.32520325203252,
+      "palette_rgb_mae": 5.304347826086956
+    },
+    "q09": {
+      "bytes": {
+        "none": 0,
+        "json": 745,
+        "ascii": 825,
+        "palette": 765
+      },
+      "native_json_bytes_without_source": 2974,
+      "ascii_luma_mae": 7.152777777777778,
+      "palette_rgb_mae": 4.23859649122807
+    },
+    "q10": {
+      "bytes": {
+        "none": 0,
+        "json": 741,
+        "ascii": 825,
+        "palette": 749
+      },
+      "native_json_bytes_without_source": 3205,
+      "ascii_luma_mae": 7.045833333333333,
+      "palette_rgb_mae": 7.451929824561404
+    },
+    "q11": {
+      "bytes": {
+        "none": 0,
+        "json": 704,
+        "ascii": 822,
+        "palette": 724
+      },
+      "native_json_bytes_without_source": 2576,
+      "ascii_luma_mae": 6.916666666666667,
+      "palette_rgb_mae": 8.816267247639797
+    },
+    "q12": {
+      "bytes": {
+        "none": 0,
+        "json": 762,
+        "ascii": 825,
+        "palette": 744
+      },
+      "native_json_bytes_without_source": 3457,
+      "ascii_luma_mae": 6.8805555555555555,
+      "palette_rgb_mae": 7.094035087719298
+    },
+    "q13": {
+      "bytes": {
+        "none": 0,
+        "json": 717,
+        "ascii": 855,
+        "palette": 769
+      },
+      "native_json_bytes_without_source": 3394,
+      "ascii_luma_mae": 6.280701754385965,
+      "palette_rgb_mae": 1.6551226551226552
+    },
+    "q14": {
+      "bytes": {
+        "none": 0,
+        "json": 586,
+        "ascii": 813,
+        "palette": 727
+      },
+      "native_json_bytes_without_source": 1885,
+      "ascii_luma_mae": 4.661064425770308,
+      "palette_rgb_mae": 2.3397988505747125
+    },
+    "q15": {
+      "bytes": {
+        "none": 0,
+        "json": 646,
+        "ascii": 837,
+        "palette": 701
+      },
+      "native_json_bytes_without_source": 2770,
+      "ascii_luma_mae": 4.920377867746288,
+      "palette_rgb_mae": 7.495535714285714
+    },
+    "q16": {
+      "bytes": {
+        "none": 0,
+        "json": 724,
+        "ascii": 855,
+        "palette": 750
+      },
+      "native_json_bytes_without_source": 2852,
+      "ascii_luma_mae": 3.824561403508772,
+      "palette_rgb_mae": 3.4956709956709955
+    },
+    "q17": {
+      "bytes": {
+        "none": 0,
+        "json": 733,
+        "ascii": 862,
+        "palette": 759
+      },
+      "native_json_bytes_without_source": 3130,
+      "ascii_luma_mae": 7.725543478260869,
+      "palette_rgb_mae": 5.831908831908832
+    },
+    "q18": {
+      "bytes": {
+        "none": 0,
+        "json": 744,
+        "ascii": 827,
+        "palette": 737
+      },
+      "native_json_bytes_without_source": 3375,
+      "ascii_luma_mae": 7.017857142857143,
+      "palette_rgb_mae": 13.219827586206897
+    },
+    "q19": {
+      "bytes": {
+        "none": 0,
+        "json": 511,
+        "ascii": 855,
+        "palette": 716
+      },
+      "native_json_bytes_without_source": 1525,
+      "ascii_luma_mae": 7.186234817813765,
+      "palette_rgb_mae": 6.105339105339105
+    },
+    "q20": {
+      "bytes": {
+        "none": 0,
+        "json": 717,
+        "ascii": 822,
+        "palette": 716
+      },
+      "native_json_bytes_without_source": 3322,
+      "ascii_luma_mae": 7.558333333333334,
+      "palette_rgb_mae": 6.705156136528686
+    },
+    "q21": {
+      "bytes": {
+        "none": 0,
+        "json": 719,
+        "ascii": 825,
+        "palette": 758
+      },
+      "native_json_bytes_without_source": 3198,
+      "ascii_luma_mae": 7.458333333333333,
+      "palette_rgb_mae": 4.658245614035088
+    },
+    "q22": {
+      "bytes": {
+        "none": 0,
+        "json": 744,
+        "ascii": 889,
+        "palette": 697
+      },
+      "native_json_bytes_without_source": 3217,
+      "ascii_luma_mae": 7.26525198938992,
+      "palette_rgb_mae": 3.450892857142857
+    },
+    "q23": {
+      "bytes": {
+        "none": 0,
+        "json": 665,
+        "ascii": 841,
+        "palette": 767
+      },
+      "native_json_bytes_without_source": 2792,
+      "ascii_luma_mae": 7.59375,
+      "palette_rgb_mae": 3.4515669515669516
+    },
+    "q24": {
+      "bytes": {
+        "none": 0,
+        "json": 708,
+        "ascii": 822,
+        "palette": 709
+      },
+      "native_json_bytes_without_source": 3327,
+      "ascii_luma_mae": 7.2875,
+      "palette_rgb_mae": 11.33841684822077
+    },
+    "c01": {
+      "bytes": {
+        "none": 0,
+        "json": 561,
+        "ascii": 839,
+        "palette": 642
+      },
+      "native_json_bytes_without_source": 1713,
+      "ascii_luma_mae": 10.943912448700411,
+      "palette_rgb_mae": 0.0
+    },
+    "c02": {
+      "bytes": {
+        "none": 0,
+        "json": 561,
+        "ascii": 839,
+        "palette": 746
+      },
+      "native_json_bytes_without_source": 1907,
+      "ascii_luma_mae": 10.433652530779753,
+      "palette_rgb_mae": 0.0014619883040935672
+    },
+    "c03": {
+      "bytes": {
+        "none": 0,
+        "json": 626,
+        "ascii": 839,
+        "palette": 705
+      },
+      "native_json_bytes_without_source": 2335,
+      "ascii_luma_mae": 10.395348837209303,
+      "palette_rgb_mae": 0.2309941520467836
+    },
+    "c04": {
+      "bytes": {
+        "none": 0,
+        "json": 588,
+        "ascii": 839,
+        "palette": 736
+      },
+      "native_json_bytes_without_source": 1932,
+      "ascii_luma_mae": 10.622435020519836,
+      "palette_rgb_mae": 0.36622807017543857
+    }
+  },
+  "real_payload_bytes": {
+    "none": {
+      "min": 0,
+      "median": 0.0,
+      "max": 0
+    },
+    "json": {
+      "min": 511,
+      "median": 718.0,
+      "max": 783
+    },
+    "ascii": {
+      "min": 813,
+      "median": 825.0,
+      "max": 889
+    },
+    "palette": {
+      "min": 697,
+      "median": 726.5,
+      "max": 769
+    }
+  },
+  "token_counts": null,
+  "tokenizer_reason": "No verified tokenizer for the specific native judge models available."
+}

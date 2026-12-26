@@ -1,0 +1,166 @@
+Actual held-out evidence; never give to judges.
+
+q01 none
+---
+
+---
+
+q01 json
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,213],"brightness":"mid","contrast":"high","gray":false,"color3x3":[["white","white","black"],["white","white","black"],["gray","light gray","black"]],"dominant":[["white","#F6FDFE"],["black","#030303"],["gray","#6E6D6C"]],"accents":[],"edge_ratio":0.053,"lines":["vertical"],"shape_count":4,"shapes_kind_size_position":[["rectangle","medium","center"],["polygon(5)","small","left"]],"region_count":10,"regions_color_xyxy_area_pct":[["black",75,0,100,100,13],["white",23,6,52,86,8],["gray",12,0,23,100,7],["black",66,48,94,100,7],["white",29,0,46,34,4],["dark gray",55,48,82,100,4],["gray",9,2,15,95,3],["light gray",52,49,66,86,3]]}
+---
+
+q01 ascii
+---
+Grayscale ASCII 48x15; dark @ to light space; tall cells.
+|  -#=-=+++=: +      .::::..::=--+*##%@@@@@@@@@@@|
+|  -*===+*++. +         .:::.:---#*##%@@@@@@@@@@@|
+|::+*===**++..+            ::--=-#%##%%@@@@@@@@@@|
+|--**+==***+..:           .:--==:+#++*%@@@@@@@@@@|
+|-:##+=+***+.            .:-=-=-::=*#*%%%%@@@@@@@|
+|::##+=+***+.:...   .-:  .:-=-+++++*#*@%%@@@@@@@@|
+|==%#+=+**+=       .::.  .:-==**+*++#%@@@@@@@@@@@|
+|.-%#==+*++-.           .:-----=****%%@@@@@@@@@@@|
+|+=%#==++++-....  .... :-=-::.:-+**##*#%%%%@@@@@@|
+|-=%#==++++-..      .   :++-:::--=+****#%%%@@@@@@|
+|=+##+=++++--:........   -:--:::-==+**##%@@@@@@@@|
+|-+##+=++++====--:::-:   =:-:-::-=**#%%%@@@@@@@@@|
+|-+#*+=+++====--:-----  .----=+**###%%%%%@@@@@@@@|
+|-*#*+=+++==-------------==++**###%%%%%%%%%%@@@@@|
+|=##*+++++====++=======++++**####%%%%%%%%%%@@@@@@|
+---
+
+q01 palette
+---
+Indexed RGB 27x17; square cells. a=#040404/black b=#131110/dark orange c=#29292a/black d=#403d3c/dark gray e=#685e58/orange f=#72797d/gray g=#8a8c8e/gray h=#a3a5a5/gray i=#b4babd/gray j=#d1d6d9/light gray k=#e8f4f8/white l=#f8fcfd/white
+lgghffjillljijjjhhedbbaaaaa
+lgggefjillllljjjhhedbaaaaaa
+jeggefjilllllljihhcdcbaaaaa
+hdggeejilllllljihhcddaaaaaa
+idffeejllllllkjhghgeebaaaaa
+idffeejlklljkkihghhedbcaaaa
+idffeejjjlkhkkiheeeedbbaaaa
+hcffeekkllkjkkigeeeebaaaaaa
+jcffefkkkklkljhhheedbabaaaa
+gcffefjkkkkkjhijjgeddbbbaaa
+gcffegjklllkkhhijheeecbbaaa
+gcfffgikllkllihijigeedbbaaa
+gdfffgghjjjjljiiiigedcbaaaa
+gdfffgghiihikiihigedcbbaaaa
+gdfffgghiihikihgeddcbbbbbaa
+gcfffghhiihhhgfeddccbbbbbaa
+fcfffggfffgfffeddccbbbbbaaa
+---
+
+q13 none
+---
+
+---
+
+q13 json
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,320],"brightness":"bright","contrast":"medium","gray":false,"color3x3":[["white","light blue","white"],["light blue","sky blue","light blue"],["white","light blue","white"]],"dominant":[["white","#FFFFFF"],["light blue","#9AB5F1"],["sky blue","#5A7FDC"]],"accents":[],"edge_ratio":0.04,"lines":[],"shape_count":1,"shapes_kind_size_position":[["square","large","center"]],"region_count":10,"regions_color_xyxy_area_pct":[["light blue",65,25,99,75,10],["light blue",1,25,35,75,10],["light blue",25,2,74,35,10],["light blue",26,65,75,98,9],["white",0,58,49,100,8],["white",56,0,100,42,8],["white",52,58,100,100,8],["white",0,0,42,42,8]]}
+---
+
+q13 ascii
+---
+Grayscale ASCII 39x19; dark @ to light space; tall cells.
+|              .:::---::..              |
+|           .:-------------:            |
+|          :-----------------.          |
+|         :-------------------          |
+|      ..:====-------------===-...      |
+|   .:----+=======-----========----:.   |
+|  :------==========-=========-------:  |
+| ---------========+++========--------- |
+|:----------=====++***++====-----------:|
+|-------------=++++***++++=-------------|
+|:-----------=====++++=======----------:|
+| ---------========++=========--------- |
+|  :-------=========-==========------:  |
+|   .:----========-----========----:.   |
+|       ..-==---------------===:.       |
+|          -------------------:         |
+|           :----------------:          |
+|            .:------------:            |
+|               ..::::::..              |
+---
+
+q13 palette
+---
+Indexed RGB 22x21; square cells. a=#3867d7/sky blue b=#5a84e5/sky blue c=#6487e5/sky blue d=#7592db/sky blue e=#8ca5e5/light sky blue f=#99b2e9/light sky blue g=#9ab5f1/light sky blue h=#a6b4f1/light blue i=#a7b7e4/light sky blue j=#c3cde6/light sky blue k=#eef0f4/white l=#ffffff/white
+lllllllljiiijkllllllll
+llllllkigggggfjlllllll
+lllllkiggggggggjllllll
+llllljgggggggggfklllll
+lllllffggggggggfjlllll
+llkjfbbcdfggfdccdijkll
+lkfggbbbbceeccccdhhikl
+kfgggcbbbbccccccehhhik
+jggggebbbbbbcccchhhhhj
+igggggdbbbaabccehhhhhi
+fggggggdaaaaaadhhhhhhi
+igggggebbbaacccdhhhhhi
+jggggfbbbbbbccccehhhhj
+kfgggdbbbbccccccdhhhik
+lkfggdbbbceeccccchhikl
+llkjidbcdggggdccbijkll
+llllljggggggggggilllll
+lllllkfgggggggggjlllll
+lllllljggggggggillllll
+llllllljfggggfjlllllll
+llllllllkjjjjkllllllll
+---
+
+q18 none
+---
+
+---
+
+q18 json
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,180],"brightness":"mid","contrast":"high","gray":false,"color3x3":[["black","black","black"],["light blue","white","black"],["black","black","black"]],"dominant":[["dark brown","#281D19"],["black","#070505"],["light blue","#8FCBDE"]],"accents":[],"edge_ratio":0.237,"lines":["horizontal","diagonal"],"shape_count":6,"shapes_kind_size_position":[["polygon(7)","small","top-right"],["blob","small","top-center"]],"region_count":10,"regions_color_xyxy_area_pct":[["sky blue",20,10,54,49,5],["black",86,40,100,85,4],["black",0,0,30,26,2],["black",21,76,51,97,2],["sky blue",54,14,72,40,2],["light blue",0,32,10,58,2],["gold",57,30,72,46,1],["white",22,39,37,54,1]]}
+---
+
+q18 ascii
+---
+Grayscale ASCII 52x14; dark @ to light space; tall cells.
+|@%%@@%#*+-:.   ..@#*++*****##%@%**##%%%%#**=*%%##%%#|
+|#-#%@#**#%%@@%#*#@.:-++**#%###%@####**%###%%#%%%#%##|
+|-=@**%+--=--+++-#%-----:-==+==*%#*===+%%%%#%#%%%%%%%|
+|*%+*-....:.  .--=------=+++++=-==--=++%@@#*##%@%%%%%|
+|#*+:....-..:::::-::-*=+======--:::-:--**##*****%%%%%|
+|+::::=+==---:..:++****##=::-=:::-----==*##====++%@@@|
+|:::=*#%##+=:   . ..-++==:...:..-::--=****+*####%@@@%|
+|::+***+==----:-*+===+===+*++=-  . ::=+=++*#%%@@@@@@%|
+|..++####*==++-::..:.:====+****=::===+*##%##%%@@@@@@@|
+|.=**%%%%##+=-=-+-=--:.-=++-:-::::*#*+##%%%%%@%%@@@@@|
+|-++#%%%#####++---=---=-----+###%#########+#@@%*%%@@@|
+|***%#####%%%%%%#%%%#####**%#%#%%#%%%###%+#%##*=*%@@#|
+|*+#%##%%%%%#%%%%%#%%%%%%#%%%%%%%%%%%%#%%+=%%%+-=***+|
+|=*%%%%%%%%%%%%%%%%%%%%%*%%%%%%#%%#%%#%%%+=*##*::+*++|
+---
+
+q18 palette
+---
+Indexed RGB 29x16; square cells. a=#100f0c/dark gold b=#2c201a/dark orange c=#2f312f/dark gray d=#4d3831/dark red e=#4b5a5d/cyan f=#59739c/sky blue g=#8a6865/red h=#c54eba/magenta i=#a5ab9d/gray j=#8ab7eb/light sky blue k=#e1aa52/orange l=#cee8de/light gray
+aaaefllllgdgffecabecabeegbdbb
+ecacaaadedifecceeaeefccbcabbb
+jbeeieecfajjjjhhgaeffbbbdbaab
+ecelllljjejjjhhhhgjjjbagdadba
+celllllljjjjjhhhhjjigdbhhddaa
+ejlliljjjjjffjjjjkkkkgegggbaa
+jjjegijllfffffliikkkigdeeedaa
+jjeddgillllffililijjfeeecbaaa
+legghkkkggghhhggllllhffeaaaaa
+lgdddffiilljhhfefikhhdcbbaaaa
+lgbbcfiihkllihiiklgffcaaaaaaa
+igbbbehiikgiiiifggddcbccabaaa
+gdbddbbdggfggigddbbbdceeadcaa
+ddcdcbcbbbbbbbbbbbbbdbeccggad
+gdcbbbcacbaabcbbbbbbbbedbiigg
+gbbbbbbabbbabdbccbcbbbegcgige
+---

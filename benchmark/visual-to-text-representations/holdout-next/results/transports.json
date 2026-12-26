@@ -1,0 +1,275 @@
+{
+  "evaluation": "Eight fresh sequential native agent sessions, four per model; no Codex. Requested native model overrides and low effort are the recorded runtime configuration, not a self-estimated model label.",
+  "transport": "Two designated connector reads in one invocation were the only authorized input transport. Administrator independently fetched each exact range at sealed commit, reassembled original packet bytes and verified blob identity/byte equality before judging. Judge agent internals/tool-call trace are not exposed via collaboration API, so no independent execution-history attestation; judge compliance is a constrained task instruction, not observed absence of all additional tool use. No reported failure; every final was retained, no reruns or edits. Gold and source labels withheld from remote checkpoint until all finals.",
+  "completed_utc_date": "2026-12-26",
+  "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+  "prejudge_tree": "4063e7e09a9f479d8b799077a909cb7ae25d2df6",
+  "seal_sha256": "c20ad57a7b649e33ad2a0d4502aa1b7a08da0a56e88e296bd59f5e12d088efaf",
+  "all_sealed_files_verified_before_scoring": true,
+  "runs": [
+    {
+      "agent": "blind_l01",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-1",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "0f9b89deb7068f8b4b68ab49acfebef514e9bb7e",
+      "packet_sha256": "83964e13a6163a058867d58488a90f502c0272cd6de2302fd9a1f7f841b50cbc",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          270
+        ],
+        [
+          271,
+          535
+        ]
+      ],
+      "readback_fragment_bytes": [
+        11084,
+        13094
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-1.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:270,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:271,end_line:535,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "luna-low/packet-1.txt",
+      "raw_response_sha256": "ea659b16999dfabf504f2038ee83805ca55ac9579ba35fedb529cfd78e09b398",
+      "response_bytes": 1101,
+      "response_format_valid": true,
+      "retries": 0
+    },
+    {
+      "agent": "blind_l02",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-2",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "013c52932678a9ecfa1d868470c84b070168ea5f",
+      "packet_sha256": "c9e2c12373e03f2f896bc39bdf87adca97b5b2ae77eb3c938bbe556495bfe6ff",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          272
+        ],
+        [
+          273,
+          543
+        ]
+      ],
+      "readback_fragment_bytes": [
+        11626,
+        12477
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-2.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:272,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:273,end_line:543,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "luna-low/packet-2.txt",
+      "raw_response_sha256": "7c158c32882115b06e96a4245dcdef6b5cf99367ce46dc35f0d1b05ec0a6b75d",
+      "response_bytes": 1102,
+      "response_format_valid": true,
+      "retries": 0
+    },
+    {
+      "agent": "blind_l03",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-3",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "399c9a955984d915d2946b15ea24f8fab4b9b3d8",
+      "packet_sha256": "909cf6709845c4afb391b9b42b301404c1928c0330e8fa33aebd7847aae39c3c",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          274
+        ],
+        [
+          275,
+          547
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12926,
+        11357
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-3.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:274,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:275,end_line:547,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "luna-low/packet-3.txt",
+      "raw_response_sha256": "57343b2aca3bcf54c29063d798bd1a7a082407c962cd27c0e047c7f97baef111",
+      "response_bytes": 1109,
+      "response_format_valid": true,
+      "retries": 0
+    },
+    {
+      "agent": "blind_l04",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-4",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "62710b0a8cefe0fadeb615d69be4d3cb3248395f",
+      "packet_sha256": "f1dce06c9905e46a619bdd09ece020c2eabcad56842fffec357df86fdc61a8ee",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          270
+        ],
+        [
+          271,
+          539
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12285,
+        11830
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-4.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:270,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:271,end_line:539,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "luna-low/packet-4.txt",
+      "raw_response_sha256": "ef725e6483f5ad832da5afcf61975b7a6ae3a56006d2076e8ed3780cc0de83ec",
+      "response_bytes": 1087,
+      "response_format_valid": true,
+      "retries": 0
+    },
+    {
+      "agent": "blind_t01",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-1",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "0f9b89deb7068f8b4b68ab49acfebef514e9bb7e",
+      "packet_sha256": "83964e13a6163a058867d58488a90f502c0272cd6de2302fd9a1f7f841b50cbc",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          270
+        ],
+        [
+          271,
+          535
+        ]
+      ],
+      "readback_fragment_bytes": [
+        11084,
+        13094
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-1.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:270,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:271,end_line:535,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "terra-low/packet-1.txt",
+      "raw_response_sha256": "66a74fa2a5996482e91773689eaeb3ab51fa0c84bd94dd31b5ac34baac976275",
+      "response_bytes": 1095,
+      "response_format_valid": true,
+      "retries": 0
+    },
+    {
+      "agent": "blind_t02",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-2",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "013c52932678a9ecfa1d868470c84b070168ea5f",
+      "packet_sha256": "c9e2c12373e03f2f896bc39bdf87adca97b5b2ae77eb3c938bbe556495bfe6ff",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          272
+        ],
+        [
+          273,
+          543
+        ]
+      ],
+      "readback_fragment_bytes": [
+        11626,
+        12477
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-2.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:272,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:273,end_line:543,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "terra-low/packet-2.txt",
+      "raw_response_sha256": "b26c82c3d91d1acda9f02709ac4ad75a059001137a427296a4aa847a9f4ba24c",
+      "response_bytes": 1097,
+      "response_format_valid": true,
+      "retries": 0
+    },
+    {
+      "agent": "blind_t03",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-3",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "399c9a955984d915d2946b15ea24f8fab4b9b3d8",
+      "packet_sha256": "909cf6709845c4afb391b9b42b301404c1928c0330e8fa33aebd7847aae39c3c",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          274
+        ],
+        [
+          275,
+          547
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12926,
+        11357
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-3.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:274,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:275,end_line:547,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "terra-low/packet-3.txt",
+      "raw_response_sha256": "c3b999018a2be4816323739b4f856ae3e0b118a4a94761582d3709dbb9072da6",
+      "response_bytes": 1100,
+      "response_format_valid": true,
+      "retries": 0
+    },
+    {
+      "agent": "blind_t04",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-4",
+      "prejudge_commit": "de4079df2948c76420e7e5365135c30a19701b9c",
+      "packet_git_blob": "62710b0a8cefe0fadeb615d69be4d3cb3248395f",
+      "packet_sha256": "f1dce06c9905e46a619bdd09ece020c2eabcad56842fffec357df86fdc61a8ee",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          270
+        ],
+        [
+          271,
+          539
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12285,
+        11830
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly the two designated fragments of your sole input using ONE functions.exec call (this is only input delivery, not research). Use exactly the following code, with no other tool calls, directory/branch listing, metadata lookups, shell, internet, images, or other file reads:\n// @exec: {\"max_output_tokens\": 16000}\nconst path=\"benchmark/visual-to-text-representations/holdout-next/packets/packet-4.txt\",ref=\"de4079df2948c76420e7e5365135c30a19701b9c\",repository_full_name=\"sathvikc/blindsight\"; const a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:1,end_line:270,encoding:\"utf-8\"});const b=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line:271,end_line:539,encoding:\"utf-8\"});text(a.structuredContent.content+\"\\n\"+b.structuredContent.content+\"\\n\");\nRead the full input, follow its instructions and answer each independent item just from the supplied content. No further tools, reasoning aids, context lookups, or evidence. Return only the raw JSON object requested by the packet; no markdown, extra metadata, or commentary. Do not retry reads if failure; return the actual failure instead.",
+      "raw_response_file": "terra-low/packet-4.txt",
+      "raw_response_sha256": "c318b5406029e5d0770b86d24771958199857b0629cff1f7c61ec7582e0434bd",
+      "response_bytes": 1100,
+      "response_format_valid": true,
+      "retries": 0
+    }
+  ]
+}

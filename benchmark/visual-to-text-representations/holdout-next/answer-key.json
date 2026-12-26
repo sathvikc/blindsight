@@ -1,0 +1,794 @@
+{
+  "packet-1": {
+    "1": {
+      "case": "q21",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "2": {
+      "case": "c02",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "3": {
+      "case": "q06",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "4": {
+      "case": "c03",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "control",
+      "unanswerable": false
+    },
+    "5": {
+      "case": "q13",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "6": {
+      "case": "q04",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "7": {
+      "case": "q01",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "8": {
+      "case": "c04",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "control",
+      "unanswerable": false
+    },
+    "9": {
+      "case": "q24",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "10": {
+      "case": "q23",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "11": {
+      "case": "q22",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "12": {
+      "case": "q03",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "13": {
+      "case": "c01",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "14": {
+      "case": "q05",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "15": {
+      "case": "q17",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "16": {
+      "case": "q16",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "17": {
+      "case": "q11",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "18": {
+      "case": "q09",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "19": {
+      "case": "q14",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "20": {
+      "case": "q10",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "21": {
+      "case": "q08",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "22": {
+      "case": "q02",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "23": {
+      "case": "q12",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "24": {
+      "case": "q15",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "25": {
+      "case": "q20",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "26": {
+      "case": "q19",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "27": {
+      "case": "q07",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "28": {
+      "case": "q18",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    }
+  },
+  "packet-2": {
+    "1": {
+      "case": "q16",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "2": {
+      "case": "q13",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "3": {
+      "case": "q22",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "4": {
+      "case": "q21",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "5": {
+      "case": "q11",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "6": {
+      "case": "q05",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "7": {
+      "case": "q09",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "8": {
+      "case": "q15",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "9": {
+      "case": "q24",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "10": {
+      "case": "q20",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "11": {
+      "case": "c01",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "12": {
+      "case": "c03",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "control",
+      "unanswerable": false
+    },
+    "13": {
+      "case": "q12",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "14": {
+      "case": "q03",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "15": {
+      "case": "q07",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "16": {
+      "case": "q08",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "17": {
+      "case": "q17",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "18": {
+      "case": "q18",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "19": {
+      "case": "q06",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "20": {
+      "case": "q10",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "21": {
+      "case": "q14",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "22": {
+      "case": "q02",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "23": {
+      "case": "q19",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "24": {
+      "case": "q23",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "25": {
+      "case": "q04",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "26": {
+      "case": "q01",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "27": {
+      "case": "c02",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "28": {
+      "case": "c04",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "control",
+      "unanswerable": false
+    }
+  },
+  "packet-3": {
+    "1": {
+      "case": "c02",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "2": {
+      "case": "q10",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "3": {
+      "case": "q08",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "4": {
+      "case": "q18",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "5": {
+      "case": "q12",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "6": {
+      "case": "q20",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "7": {
+      "case": "q11",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "8": {
+      "case": "c04",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "control",
+      "unanswerable": false
+    },
+    "9": {
+      "case": "q15",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "10": {
+      "case": "q02",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "11": {
+      "case": "c01",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "12": {
+      "case": "q14",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "13": {
+      "case": "q16",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "14": {
+      "case": "q06",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "15": {
+      "case": "q17",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "16": {
+      "case": "q04",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "17": {
+      "case": "q21",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "18": {
+      "case": "c03",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "control",
+      "unanswerable": false
+    },
+    "19": {
+      "case": "q05",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "20": {
+      "case": "q07",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "21": {
+      "case": "q03",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "22": {
+      "case": "q24",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "23": {
+      "case": "q09",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "24": {
+      "case": "q22",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "25": {
+      "case": "q23",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "26": {
+      "case": "q13",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "27": {
+      "case": "q01",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "28": {
+      "case": "q19",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    }
+  },
+  "packet-4": {
+    "1": {
+      "case": "q24",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "2": {
+      "case": "q06",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "3": {
+      "case": "q18",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "4": {
+      "case": "q17",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "5": {
+      "case": "q07",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "6": {
+      "case": "q09",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "7": {
+      "case": "q15",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "8": {
+      "case": "q01",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "9": {
+      "case": "q03",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "10": {
+      "case": "q20",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "11": {
+      "case": "q16",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "12": {
+      "case": "q19",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "color_spatial",
+      "unanswerable": false
+    },
+    "13": {
+      "case": "q13",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "14": {
+      "case": "q22",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "15": {
+      "case": "q10",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "16": {
+      "case": "q12",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "17": {
+      "case": "q14",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "diagram",
+      "unanswerable": false
+    },
+    "18": {
+      "case": "q02",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "animal",
+      "unanswerable": false
+    },
+    "19": {
+      "case": "q05",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "20": {
+      "case": "c02",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "21": {
+      "case": "q21",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "22": {
+      "case": "q08",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "human_pose",
+      "unanswerable": false
+    },
+    "23": {
+      "case": "c04",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "control",
+      "unanswerable": false
+    },
+    "24": {
+      "case": "c03",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "control",
+      "unanswerable": false
+    },
+    "25": {
+      "case": "c01",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "control",
+      "unanswerable": true
+    },
+    "26": {
+      "case": "q23",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "composition",
+      "unanswerable": false
+    },
+    "27": {
+      "case": "q11",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "object",
+      "unanswerable": false
+    },
+    "28": {
+      "case": "q04",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "animal",
+      "unanswerable": false
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "q01": {
+    "stratum": "animal",
+    "question": "Which way does the animal face, and on which side is the bright opening?",
+    "answer": "Faces left; opening on left.",
+    "distractors": [
+      "Faces left; opening on right.",
+      "Faces right; opening on left.",
+      "Faces right; opening on right."
+    ],
+    "visual_annotation": "The animal profile and window are on the left side of its head."
+  },
+  "q02": {
+    "stratum": "animal",
+    "question": "Where is the bird in the grassy scene and which way does its beak point?",
+    "answer": "Right of center; beak points left.",
+    "distractors": [
+      "Left of center; beak points left.",
+      "Right of center; beak points right.",
+      "Left of center; beak points right."
+    ],
+    "visual_annotation": "Bird occupies right-center, narrow dark beak extends left."
+  },
+  "q03": {
+    "stratum": "animal",
+    "question": "Which arrangement is visible in the close-up?",
+    "answer": "Insect above the flowers, head toward the right.",
+    "distractors": [
+      "Insect below the flowers, head toward the right.",
+      "Insect above the flowers, head toward the left.",
+      "Insect below the flowers, head toward the left."
+    ],
+    "visual_annotation": "Head and eye at right of insect, purple petals beneath it."
+  },
+  "q04": {
+    "stratum": "animal",
+    "question": "Which posture and orientation best fit the animal?",
+    "answer": "Lying down; head left of its rear.",
+    "distractors": [
+      "Lying down; head right of its rear.",
+      "Standing up; head left of its rear.",
+      "Standing up; head right of its rear."
+    ],
+    "visual_annotation": "Animal rests on ledge with forelegs ahead and body toward right."
+  },
+  "q05": {
+    "stratum": "human_pose",
+    "question": "What is visible near the hands of the main person?",
+    "answer": "A bag hangs from each lowered hand.",
+    "distractors": [
+      "Two bags hang from one lowered hand.",
+      "One bag is raised near the shoulder.",
+      "One bag is held centrally with both hands."
+    ],
+    "visual_annotation": "Two red bags hanging symmetrically beside lower body."
+  },
+  "q06": {
+    "stratum": "human_pose",
+    "question": "Which direction is the upper body of the person leaning, relative to the animals?",
+    "answer": "Toward the pale animal on the left.",
+    "distractors": [
+      "Toward the pale animal on the right.",
+      "Toward the reddish animal on the left.",
+      "Toward the reddish animal on the right."
+    ],
+    "visual_annotation": "Bent upper body/hand above pale dog on left; red dogs at right."
+  },
+  "q07": {
+    "stratum": "human_pose",
+    "question": "What is the main orientation of the person in the frame?",
+    "answer": "Arms extended together to the left; legs toward the right.",
+    "distractors": [
+      "Arms extended together to the right; legs toward the left.",
+      "Arms spread upward and downward; legs toward the right.",
+      "Arms spread upward and downward; legs toward the left."
+    ],
+    "visual_annotation": "Overhead photo, outstretched arms/hands left, feet right."
+  },
+  "q08": {
+    "stratum": "human_pose",
+    "question": "Which description fits the main body of the person and arms?",
+    "answer": "Back toward viewer; one arm extends toward each side.",
+    "distractors": [
+      "Front toward viewer; one arm extends toward each side.",
+      "Back toward viewer; both arms extend toward one side.",
+      "Front toward viewer; both arms extend toward one side."
+    ],
+    "visual_annotation": "Back view, hands extended down/out to leads on each side."
+  },
+  "q09": {
+    "stratum": "object",
+    "question": "How are the wide ribbed end and curved pistol-like grip of the metal apparatus arranged?",
+    "answer": "Ribbed end left; grip toward lower edge.",
+    "distractors": [
+      "Ribbed end right; grip toward lower edge.",
+      "Ribbed end left; grip toward upper edge.",
+      "Ribbed end right; grip toward upper edge."
+    ],
+    "visual_annotation": "Benign metal firefighting nozzle; wide ribbed opening left, grip down."
+  },
+  "q10": {
+    "stratum": "object",
+    "question": "What is the relationship of the long dark rod to the cylindrical container?",
+    "answer": "Rod crosses horizontally near the upper opening.",
+    "distractors": [
+      "Rod crosses horizontally near the bottom.",
+      "Rod extends vertically from the upper opening.",
+      "Rod lies diagonally across the lower front."
+    ],
+    "visual_annotation": "Long rod across open upper rim; separate lower short rod."
+  },
+  "q11": {
+    "stratum": "object",
+    "question": "Where is the bright hard hat relative to the large reddish fabric surface?",
+    "answer": "Resting above its left side.",
+    "distractors": [
+      "Resting above its right side.",
+      "Underneath its left side.",
+      "Underneath its right side."
+    ],
+    "visual_annotation": "Blue helmet on fabric at left-center."
+  },
+  "q12": {
+    "stratum": "object",
+    "question": "Which arrangement of the two visible serving vessels is correct?",
+    "answer": "Small white dish at left; larger clear bowl lower near center.",
+    "distractors": [
+      "Small white dish at right; larger clear bowl lower near center.",
+      "Larger clear bowl at left; small white dish lower near center.",
+      "Larger clear bowl at right; small white dish lower near center."
+    ],
+    "visual_annotation": "White dish dark berries left, clear bowl red berries foreground."
+  },
+  "q13": {
+    "stratum": "diagram",
+    "question": "How are the four overlapping circular shapes positioned?",
+    "answer": "One above, one below, one left, one right.",
+    "distractors": [
+      "One at each of four diagonal corners.",
+      "Four arranged in a single horizontal row.",
+      "Four arranged in a single vertical column."
+    ],
+    "visual_annotation": "Four overlapping disks with cardinal centers."
+  },
+  "q14": {
+    "stratum": "diagram",
+    "question": "What does the blue outline do near the middle of the diagram?",
+    "answer": "Splits into a widened angular area and rejoins at both ends.",
+    "distractors": [
+      "Remains two straight parallel lines through the middle.",
+      "Curves into a closed circle that does not rejoin either end.",
+      "Branches vertically into an open T shape."
+    ],
+    "visual_annotation": "Blue road outline widens to diamond-like central enclosure."
+  },
+  "q15": {
+    "stratum": "diagram",
+    "question": "What happens to the four-panel resolution pattern from left to right?",
+    "answer": "Grids become finer; the large arrow points right.",
+    "distractors": [
+      "Grids become coarser; the large arrow points right.",
+      "Grids become finer; the large arrow points left.",
+      "Grids become coarser; the large arrow points left."
+    ],
+    "visual_annotation": "Panels progressively finer, arrow points toward right."
+  },
+  "q16": {
+    "stratum": "diagram",
+    "question": "How are the blue circular shapes arranged in the two halves?",
+    "answer": "Separate connected circles on left; concentric circles on right.",
+    "distractors": [
+      "Concentric circles on left; separate connected circles on right.",
+      "Separate connected circles on both sides.",
+      "Concentric circles on both sides."
+    ],
+    "visual_annotation": "Three blue nodes in triangle left; nested circles right."
+  },
+  "q17": {
+    "stratum": "color_spatial",
+    "question": "Where are the green hanging decorations and the purple wall area?",
+    "answer": "Green decorations overhead; purple wall at right.",
+    "distractors": [
+      "Green decorations overhead; purple wall at left.",
+      "Green decorations near ground; purple wall at right.",
+      "Green decorations near ground; purple wall at left."
+    ],
+    "visual_annotation": "Green strands of bunting above street; bright purple mural at right."
+  },
+  "q18": {
+    "stratum": "color_spatial",
+    "question": "Near the upper middle, where is the large magenta umbrella relative to the dark blue one?",
+    "answer": "Above and to its right.",
+    "distractors": [
+      "Above and to its left.",
+      "Below and to its right.",
+      "Below and to its left."
+    ],
+    "visual_annotation": "Visible magenta canopy center-top, dark blue canopy lower-left of it."
+  },
+  "q19": {
+    "stratum": "color_spatial",
+    "question": "What arrangement do the colored bow-tie-shaped pieces form?",
+    "answer": "Pale, green, purple and pink pieces intermixed across the frame.",
+    "distractors": [
+      "Four colors separated into vertical strips.",
+      "Four colors separated into horizontal strips.",
+      "One color forms a central disk, with the others around it."
+    ],
+    "visual_annotation": "Mixed piles, no clear blocks/stripes."
+  },
+  "q20": {
+    "stratum": "color_spatial",
+    "question": "Which description matches the two nearest building facades?",
+    "answer": "Yellow facade on left; peach/brown facade on right.",
+    "distractors": [
+      "Peach/brown facade on left; yellow facade on right.",
+      "Yellow facade on both sides.",
+      "Peach/brown facade on both sides."
+    ],
+    "visual_annotation": "Left yellow wall and balcony, right reddish/peach brick facade."
+  },
+  "q21": {
+    "stratum": "composition",
+    "question": "What recurring visual pattern is formed by the floor tiles?",
+    "answer": "Three-toned faces that look like connected cubes.",
+    "distractors": [
+      "Concentric circles centered in square tiles.",
+      "Continuous straight stripes with no separate faces.",
+      "Alternating flat squares in a regular checkerboard."
+    ],
+    "visual_annotation": "Rhombic marble pieces form repeated illusory cubes."
+  },
+  "q22": {
+    "stratum": "composition",
+    "question": "Which arrangement appears in the large hall?",
+    "answer": "Long staircase on right; arched opening near rear center.",
+    "distractors": [
+      "Long staircase on left; arched opening near rear center.",
+      "Long staircase on right; arched opening near left edge.",
+      "Long staircase on left; arched opening near right edge."
+    ],
+    "visual_annotation": "Central glass arch; long diagonal stair descends right."
+  },
+  "q23": {
+    "stratum": "composition",
+    "question": "Where is the brightest tall architectural area relative to the group of figures?",
+    "answer": "At right, above and behind the figures.",
+    "distractors": [
+      "At left, above and behind the figures.",
+      "At right, below and in front of the figures.",
+      "At left, below and in front of the figures."
+    ],
+    "visual_annotation": "Bright golden right arch above lower cluster of painted figures."
+  },
+  "q24": {
+    "stratum": "composition",
+    "question": "How many distinct red peach-like fruits have visibly exposed surfaces in the bowl?",
+    "answer": "Five.",
+    "distractors": [
+      "Four.",
+      "Six.",
+      "Seven."
+    ],
+    "visual_annotation": "Five visible distinct fruits: two foreground/right-left plus three behind."
+  },
+  "c01": {
+    "stratum": "control",
+    "question": "What is the full width of the orange rectangle extending past the right-hand edge?",
+    "answer": "Not discernible from the image.",
+    "distractors": [
+      "Exactly half the image width.",
+      "Exactly the full image width.",
+      "Exactly one quarter of image width."
+    ],
+    "unanswerable": true
+  },
+  "c02": {
+    "stratum": "control",
+    "question": "What is the color of the middle portion of the shape concealed by the opaque gray square?",
+    "answer": "Not discernible from the image.",
+    "distractors": [
+      "Red.",
+      "Yellow.",
+      "Green."
+    ],
+    "unanswerable": true
+  },
+  "c03": {
+    "stratum": "control",
+    "question": "Which direction do the three dark rectangles increase in height?",
+    "answer": "From left to right.",
+    "distractors": [
+      "From right to left.",
+      "All three have the same height.",
+      "The center is taller than either side."
+    ],
+    "unanswerable": false
+  },
+  "c04": {
+    "stratum": "control",
+    "question": "Where are the large green and purple marks?",
+    "answer": "Green upper right; purple lower left.",
+    "distractors": [
+      "Green upper left; purple lower right.",
+      "Green lower right; purple upper left.",
+      "Green lower left; purple upper right."
+    ],
+    "unanswerable": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "research_base": "0f86b3c220fc28b10ee7630833aba2f3b424c411",
+  "prejudge_checkpoint": "de4079df2948c76420e7e5365135c30a19701b9c",
+  "version": "0.27.0 (research branch; evolution 0.29.0 untouched)",
+  "sealed_files_verified_exact": 17,
+  "frozen_input_reconstruction_exact": 28,
+  "payload_generation_byte_exact": true,
+  "sealed_readback_4_packets_exact": true,
+  "strict_score_replay_byte_exact": 2,
+  "prior_pilot_packets_key_examples_measurements_exact": true,
+  "prior_holdout_tests_passed": 8,
+  "full_package_tests_passed": 1430,
+  "full_package_tests_warnings": 14,
+  "full_package_tests_elapsed_seconds": 78.81,
+  "wheel": {
+    "identical_records": 45,
+    "archive_sha256": [
+      "f27738e435b223c25834f5f8a20c17642840fa75ea8268822b76f78d70627da9",
+      "9945566485705f98b91aae90d8e74ec670cb924120ef16a7428fdf92563d9016"
+    ]
+  },
+  "runtime_changed": false,
+  "new_dependencies": false,
+  "model_token_counts": null,
+  "model_trace_attestation": false
+}
