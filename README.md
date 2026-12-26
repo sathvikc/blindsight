@@ -62,7 +62,7 @@ result = locate_image("crop.jpg", "original.jpg")
 print(result["status"], result.get("reference_quad"))
 ```
 
-The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/docs/reference/image-location.md). Two witnessed exact native copies cause an abstention with both reference boxes; the [measured correction](https://github.com/sathvikc/blindsight/blob/be2324da4f800d44edde008f6faf94299ee5c74a/benchmark/exact-placement-ambiguity/README.md) is bounded, not a proof of uniqueness. It measures local appearance, not identity or provenance. [Map a smaller measured region](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/docs/reference/region-mapping.md) into a follow-up native crop without repeating detection (Python, CLI or MCP).
+The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/image-location.md). Two witnessed exact native copies cause an abstention with both reference boxes; the [measured correction](https://github.com/sathvikc/blindsight/blob/be2324da4f800d44edde008f6faf94299ee5c74a/benchmark/exact-placement-ambiguity/README.md) is bounded, not a proof of uniqueness. It measures local appearance, not identity or provenance. [Map a smaller measured region](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/region-mapping.md) into a follow-up native crop without repeating detection (Python, CLI or MCP).
 
 ## Measure overlap between screenshots
 
@@ -107,7 +107,7 @@ if result["status"] == "compared":
     print([r["query_bbox"] for r in result["regions"]])
 ```
 
-Compare aligned local images using observed pixel evidence, not an AI vision call. A [controlled public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/aligned_changes/README.md) localized a known high-contrast patch; mild changes can be missed. See [the comparison contract](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/docs/reference/image-changes.md). No regions is not proof that two images are equal.
+Compare aligned local images using observed pixel evidence, not an AI vision call. A [controlled public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/aligned_changes/README.md) localized a known high-contrast patch; mild changes can be missed. See [the comparison contract](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/image-changes.md). No regions is not proof that two images are equal.
 
 ## Find a photographed page outline
 
@@ -147,7 +147,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
@@ -157,7 +157,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 - [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/docs/guides/mcp.md)
+- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
@@ -179,7 +179,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 
 <a name="what-the-scores-cover"></a>
 
-We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
+We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
 
 ## What it deliberately won't do
 
@@ -192,7 +192,7 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/0224d5089cbdc28d8cf4d2c9aa03311abd0e9fe/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/CHANGELOG.md) for changes.
 
 ## License
 
