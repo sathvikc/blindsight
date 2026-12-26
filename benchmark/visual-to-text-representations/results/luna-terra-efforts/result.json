@@ -1,0 +1,1524 @@
+{
+  "pilot_commit": "88eeff581f2d59721c151c4b49b69dcf11922558",
+  "previous_astra_commit": "526741aab51c6c49794612de9d72e52e7decfbc7",
+  "protocol": "Same four frozen packets per model/effort; 16 fresh independent conversations sequential, exactly one answer per packet, fork none; no images, prior answers, source URLs, key, or tools provided. Returned transcripts show delegation and final answer; prompt exact except terminal LF. No retries, no selection.",
+  "wrapper": "This is a controlled blind text-only evaluation. Use only the provided text below. Do not call any tools, browse, inspect files, render the grids, generate images, or access other tasks. Answer the requested JSON object only, with no explanation or code fence.",
+  "runs": {
+    "luna_medium": {
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "packets": {
+        "packet-1": {
+          "packet_blob": "947338b82e32be3bc5455c41bbda29821c2f0b55",
+          "started_utc": "2026-12-26T07:08:06.000Z",
+          "elapsed_ms": 3052,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "B",
+            "2": "D",
+            "3": "D",
+            "4": "C",
+            "5": "D",
+            "6": "A",
+            "7": "B",
+            "8": "C",
+            "9": "D",
+            "10": "C",
+            "11": "B",
+            "12": "B",
+            "13": "C",
+            "14": "D",
+            "15": "C",
+            "16": "D"
+          }
+        },
+        "packet-2": {
+          "packet_blob": "a0f46e28e10ae25e70e9dfbee47e53217e8fb6ac",
+          "started_utc": "2026-12-26T07:08:44.000Z",
+          "elapsed_ms": 2247,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "C",
+            "3": "C",
+            "4": "B",
+            "5": "C",
+            "6": "D",
+            "7": "A",
+            "8": "C",
+            "9": "A",
+            "10": "D",
+            "11": "C",
+            "12": "D",
+            "13": "D",
+            "14": "C",
+            "15": "D",
+            "16": "B"
+          }
+        },
+        "packet-3": {
+          "packet_blob": "b2fc021b25e734cfcafd0cf5b67251301be045f4",
+          "started_utc": "2026-12-26T07:10:00.000Z",
+          "elapsed_ms": 11619,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "D",
+            "3": "B",
+            "4": "B",
+            "5": "C",
+            "6": "A",
+            "7": "A",
+            "8": "C",
+            "9": "C",
+            "10": "B",
+            "11": "D",
+            "12": "C",
+            "13": "B",
+            "14": "B",
+            "15": "C",
+            "16": "D"
+          }
+        },
+        "packet-4": {
+          "packet_blob": "0a1ae63f8ee25303cc18d23b5787557e3b587b98",
+          "started_utc": "2026-12-26T07:10:16.000Z",
+          "elapsed_ms": 2325,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "C",
+            "3": "D",
+            "4": "B",
+            "5": "D",
+            "6": "A",
+            "7": "A",
+            "8": "A",
+            "9": "C",
+            "10": "D",
+            "11": "B",
+            "12": "B",
+            "13": "C",
+            "14": "A",
+            "15": "C",
+            "16": "B"
+          }
+        }
+      }
+    },
+    "terra_medium": {
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "packets": {
+        "packet-1": {
+          "packet_blob": "947338b82e32be3bc5455c41bbda29821c2f0b55",
+          "started_utc": "2026-12-26T07:10:30.000Z",
+          "elapsed_ms": 6122,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "B",
+            "3": "A",
+            "4": "C",
+            "5": "D",
+            "6": "A",
+            "7": "B",
+            "8": "B",
+            "9": "A",
+            "10": "A",
+            "11": "B",
+            "12": "B",
+            "13": "C",
+            "14": "D",
+            "15": "C",
+            "16": "D"
+          }
+        },
+        "packet-2": {
+          "packet_blob": "a0f46e28e10ae25e70e9dfbee47e53217e8fb6ac",
+          "started_utc": "2026-12-26T07:10:45.000Z",
+          "elapsed_ms": 7240,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "D",
+            "2": "C",
+            "3": "B",
+            "4": "B",
+            "5": "A",
+            "6": "D",
+            "7": "A",
+            "8": "D",
+            "9": "A",
+            "10": "B",
+            "11": "C",
+            "12": "B",
+            "13": "D",
+            "14": "A",
+            "15": "A",
+            "16": "D"
+          }
+        },
+        "packet-3": {
+          "packet_blob": "b2fc021b25e734cfcafd0cf5b67251301be045f4",
+          "started_utc": "2026-12-26T07:11:01.000Z",
+          "elapsed_ms": 10620,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "D",
+            "2": "D",
+            "3": "B",
+            "4": "D",
+            "5": "A",
+            "6": "A",
+            "7": "A",
+            "8": "B",
+            "9": "B",
+            "10": "C",
+            "11": "C",
+            "12": "A",
+            "13": "B",
+            "14": "B",
+            "15": "C",
+            "16": "C"
+          }
+        },
+        "packet-4": {
+          "packet_blob": "0a1ae63f8ee25303cc18d23b5787557e3b587b98",
+          "started_utc": "2026-12-26T07:11:16.000Z",
+          "elapsed_ms": 7823,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "D",
+            "2": "D",
+            "3": "B",
+            "4": "C",
+            "5": "D",
+            "6": "A",
+            "7": "D",
+            "8": "B",
+            "9": "C",
+            "10": "B",
+            "11": "B",
+            "12": "D",
+            "13": "A",
+            "14": "C",
+            "15": "C",
+            "16": "B"
+          }
+        }
+      }
+    },
+    "luna_low": {
+      "model": "gpt-6-luna",
+      "effort": "low",
+      "packets": {
+        "packet-1": {
+          "packet_blob": "947338b82e32be3bc5455c41bbda29821c2f0b55",
+          "started_utc": "2026-12-26T07:11:31.000Z",
+          "elapsed_ms": 2881,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "D",
+            "3": "C",
+            "4": "C",
+            "5": "D",
+            "6": "A",
+            "7": "B",
+            "8": "D",
+            "9": "B",
+            "10": "C",
+            "11": "A",
+            "12": "A",
+            "13": "C",
+            "14": "D",
+            "15": "A",
+            "16": "D"
+          }
+        },
+        "packet-2": {
+          "packet_blob": "a0f46e28e10ae25e70e9dfbee47e53217e8fb6ac",
+          "started_utc": "2026-12-26T07:11:46.000Z",
+          "elapsed_ms": 2302,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "B",
+            "2": "C",
+            "3": "A",
+            "4": "D",
+            "5": "C",
+            "6": "D",
+            "7": "B",
+            "8": "C",
+            "9": "A",
+            "10": "D",
+            "11": "C",
+            "12": "B",
+            "13": "D",
+            "14": "A",
+            "15": "A",
+            "16": "B"
+          }
+        },
+        "packet-3": {
+          "packet_blob": "b2fc021b25e734cfcafd0cf5b67251301be045f4",
+          "started_utc": "2026-12-26T07:12:02.000Z",
+          "elapsed_ms": 6603,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "D",
+            "3": "B",
+            "4": "D",
+            "5": "A",
+            "6": "B",
+            "7": "A",
+            "8": "D",
+            "9": "D",
+            "10": "B",
+            "11": "C",
+            "12": "C",
+            "13": "B",
+            "14": "B",
+            "15": "C",
+            "16": "A"
+          }
+        },
+        "packet-4": {
+          "packet_blob": "0a1ae63f8ee25303cc18d23b5787557e3b587b98",
+          "started_utc": "2026-12-26T07:12:17.000Z",
+          "elapsed_ms": 2305,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "D",
+            "3": "B",
+            "4": "D",
+            "5": "D",
+            "6": "D",
+            "7": "A",
+            "8": "B",
+            "9": "C",
+            "10": "D",
+            "11": "B",
+            "12": "B",
+            "13": "C",
+            "14": "A",
+            "15": "C",
+            "16": "B"
+          }
+        }
+      }
+    },
+    "terra_low": {
+      "model": "gpt-6.1-terra",
+      "effort": "low",
+      "packets": {
+        "packet-1": {
+          "packet_blob": "947338b82e32be3bc5455c41bbda29821c2f0b55",
+          "started_utc": "2026-12-26T07:12:32.000Z",
+          "elapsed_ms": 6718,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "A",
+            "2": "B",
+            "3": "A",
+            "4": "C",
+            "5": "B",
+            "6": "B",
+            "7": "B",
+            "8": "B",
+            "9": "A",
+            "10": "A",
+            "11": "B",
+            "12": "A",
+            "13": "C",
+            "14": "D",
+            "15": "C",
+            "16": "D"
+          }
+        },
+        "packet-2": {
+          "packet_blob": "a0f46e28e10ae25e70e9dfbee47e53217e8fb6ac",
+          "started_utc": "2026-12-26T07:12:47.000Z",
+          "elapsed_ms": 15482,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "D",
+            "2": "C",
+            "3": "C",
+            "4": "B",
+            "5": "A",
+            "6": "D",
+            "7": "A",
+            "8": "D",
+            "9": "A",
+            "10": "B",
+            "11": "C",
+            "12": "B",
+            "13": "D",
+            "14": "A",
+            "15": "A",
+            "16": "D"
+          }
+        },
+        "packet-3": {
+          "packet_blob": "b2fc021b25e734cfcafd0cf5b67251301be045f4",
+          "started_utc": "2026-12-26T07:13:20.000Z",
+          "elapsed_ms": 8919,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "D",
+            "2": "D",
+            "3": "B",
+            "4": "D",
+            "5": "A",
+            "6": "A",
+            "7": "A",
+            "8": "C",
+            "9": "B",
+            "10": "C",
+            "11": "B",
+            "12": "A",
+            "13": "B",
+            "14": "B",
+            "15": "C",
+            "16": "C"
+          }
+        },
+        "packet-4": {
+          "packet_blob": "0a1ae63f8ee25303cc18d23b5787557e3b587b98",
+          "started_utc": "2026-12-26T07:13:34.000Z",
+          "elapsed_ms": 8005,
+          "prompt_exact_except_terminal_lf": true,
+          "answer_exact": true,
+          "visible_roles": [
+            "assistant",
+            "tool"
+          ],
+          "answers": {
+            "1": "D",
+            "2": "D",
+            "3": "B",
+            "4": "B",
+            "5": "A",
+            "6": "A",
+            "7": "D",
+            "8": "B",
+            "9": "C",
+            "10": "B",
+            "11": "B",
+            "12": "D",
+            "13": "B",
+            "14": "C",
+            "15": "C",
+            "16": "B"
+          }
+        }
+      }
+    }
+  },
+  "stats": {
+    "luna_medium": {
+      "primary": {
+        "correct": 19,
+        "total": 56,
+        "accuracy": 0.3393,
+        "expected_correct_uniform_guessing": 14
+      },
+      "by_arm": {
+        "ascii": {
+          "correct": 3,
+          "total": 11,
+          "accuracy": 0.2727,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "edge": {
+          "correct": 3,
+          "total": 11,
+          "accuracy": 0.2727,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json": {
+          "correct": 2,
+          "total": 11,
+          "accuracy": 0.1818,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json_palette": {
+          "correct": 4,
+          "total": 11,
+          "accuracy": 0.3636,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "palette": {
+          "correct": 7,
+          "total": 12,
+          "accuracy": 0.5833,
+          "expected_correct_uniform_guessing": 3
+        }
+      },
+      "by_stratum": {
+        "animal": {
+          "correct": 4,
+          "total": 12,
+          "accuracy": 0.3333,
+          "expected_correct_uniform_guessing": 3
+        },
+        "color": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25,
+          "expected_correct_uniform_guessing": 1
+        },
+        "diagram": {
+          "correct": 1,
+          "total": 8,
+          "accuracy": 0.125,
+          "expected_correct_uniform_guessing": 2
+        },
+        "human_face": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25,
+          "expected_correct_uniform_guessing": 1
+        },
+        "human_pose": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 2
+        },
+        "object": {
+          "correct": 6,
+          "total": 12,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3
+        },
+        "synthetic_face": {
+          "correct": 2,
+          "total": 8,
+          "accuracy": 0.25,
+          "expected_correct_uniform_guessing": 2
+        }
+      },
+      "by_packet": {
+        "packet-1": {
+          "correct": 6,
+          "total": 14,
+          "accuracy": 0.4286,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-2": {
+          "correct": 4,
+          "total": 14,
+          "accuracy": 0.2857,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-3": {
+          "correct": 4,
+          "total": 14,
+          "accuracy": 0.2857,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-4": {
+          "correct": 5,
+          "total": 14,
+          "accuracy": 0.3571,
+          "expected_correct_uniform_guessing": 3.5
+        }
+      },
+      "controls": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 2
+      },
+      "controls_by_arm": {
+        "ascii": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "edge": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json_palette": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "palette": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        }
+      },
+      "incorrect_items_by_packet": {
+        "packet-1": [
+          "1",
+          "2",
+          "5",
+          "8",
+          "9",
+          "10",
+          "11",
+          "15"
+        ],
+        "packet-2": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "packet-3": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "6",
+          "8",
+          "9",
+          "10",
+          "11",
+          "16"
+        ],
+        "packet-4": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "7",
+          "10",
+          "12",
+          "14"
+        ]
+      },
+      "json_palette_vs_json_same_cases": {
+        "pairs": 8,
+        "combined_only_correct": 2,
+        "baseline_only_correct": 0,
+        "both_correct": 1,
+        "both_incorrect": 5
+      },
+      "json_palette_vs_palette_same_cases": {
+        "pairs": 9,
+        "combined_only_correct": 1,
+        "baseline_only_correct": 4,
+        "both_correct": 2,
+        "both_incorrect": 2
+      }
+    },
+    "terra_medium": {
+      "primary": {
+        "correct": 30,
+        "total": 56,
+        "accuracy": 0.5357,
+        "expected_correct_uniform_guessing": 14
+      },
+      "by_arm": {
+        "ascii": {
+          "correct": 5,
+          "total": 11,
+          "accuracy": 0.4545,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "edge": {
+          "correct": 5,
+          "total": 11,
+          "accuracy": 0.4545,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json": {
+          "correct": 8,
+          "total": 11,
+          "accuracy": 0.7273,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json_palette": {
+          "correct": 5,
+          "total": 11,
+          "accuracy": 0.4545,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "palette": {
+          "correct": 7,
+          "total": 12,
+          "accuracy": 0.5833,
+          "expected_correct_uniform_guessing": 3
+        }
+      },
+      "by_stratum": {
+        "animal": {
+          "correct": 2,
+          "total": 12,
+          "accuracy": 0.1667,
+          "expected_correct_uniform_guessing": 3
+        },
+        "color": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 1
+        },
+        "diagram": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 2
+        },
+        "human_face": {
+          "correct": 3,
+          "total": 4,
+          "accuracy": 0.75,
+          "expected_correct_uniform_guessing": 1
+        },
+        "human_pose": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 2
+        },
+        "object": {
+          "correct": 7,
+          "total": 12,
+          "accuracy": 0.5833,
+          "expected_correct_uniform_guessing": 3
+        },
+        "synthetic_face": {
+          "correct": 8,
+          "total": 8,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 2
+        }
+      },
+      "by_packet": {
+        "packet-1": {
+          "correct": 8,
+          "total": 14,
+          "accuracy": 0.5714,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-2": {
+          "correct": 7,
+          "total": 14,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-3": {
+          "correct": 7,
+          "total": 14,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-4": {
+          "correct": 8,
+          "total": 14,
+          "accuracy": 0.5714,
+          "expected_correct_uniform_guessing": 3.5
+        }
+      },
+      "controls": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 2
+      },
+      "controls_by_arm": {
+        "ascii": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "edge": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json_palette": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "palette": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        }
+      },
+      "incorrect_items_by_packet": {
+        "packet-1": [
+          "3",
+          "5",
+          "8",
+          "10",
+          "11",
+          "15"
+        ],
+        "packet-2": [
+          "7",
+          "8",
+          "10",
+          "11",
+          "13",
+          "14",
+          "16"
+        ],
+        "packet-3": [
+          "2",
+          "4",
+          "6",
+          "8",
+          "9",
+          "11",
+          "12"
+        ],
+        "packet-4": [
+          "4",
+          "5",
+          "7",
+          "8",
+          "10",
+          "13"
+        ]
+      },
+      "json_palette_vs_json_same_cases": {
+        "pairs": 8,
+        "combined_only_correct": 1,
+        "baseline_only_correct": 3,
+        "both_correct": 3,
+        "both_incorrect": 1
+      },
+      "json_palette_vs_palette_same_cases": {
+        "pairs": 9,
+        "combined_only_correct": 0,
+        "baseline_only_correct": 2,
+        "both_correct": 4,
+        "both_incorrect": 3
+      }
+    },
+    "luna_low": {
+      "primary": {
+        "correct": 25,
+        "total": 56,
+        "accuracy": 0.4464,
+        "expected_correct_uniform_guessing": 14
+      },
+      "by_arm": {
+        "ascii": {
+          "correct": 6,
+          "total": 11,
+          "accuracy": 0.5455,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "edge": {
+          "correct": 4,
+          "total": 11,
+          "accuracy": 0.3636,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json": {
+          "correct": 4,
+          "total": 11,
+          "accuracy": 0.3636,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json_palette": {
+          "correct": 5,
+          "total": 11,
+          "accuracy": 0.4545,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "palette": {
+          "correct": 6,
+          "total": 12,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3
+        }
+      },
+      "by_stratum": {
+        "animal": {
+          "correct": 5,
+          "total": 12,
+          "accuracy": 0.4167,
+          "expected_correct_uniform_guessing": 3
+        },
+        "color": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25,
+          "expected_correct_uniform_guessing": 1
+        },
+        "diagram": {
+          "correct": 3,
+          "total": 8,
+          "accuracy": 0.375,
+          "expected_correct_uniform_guessing": 2
+        },
+        "human_face": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 1
+        },
+        "human_pose": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 2
+        },
+        "object": {
+          "correct": 6,
+          "total": 12,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3
+        },
+        "synthetic_face": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 2
+        }
+      },
+      "by_packet": {
+        "packet-1": {
+          "correct": 7,
+          "total": 14,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-2": {
+          "correct": 5,
+          "total": 14,
+          "accuracy": 0.3571,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-3": {
+          "correct": 7,
+          "total": 14,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-4": {
+          "correct": 6,
+          "total": 14,
+          "accuracy": 0.4286,
+          "expected_correct_uniform_guessing": 3.5
+        }
+      },
+      "controls": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 2
+      },
+      "controls_by_arm": {
+        "ascii": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "edge": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json_palette": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "palette": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        }
+      },
+      "incorrect_items_by_packet": {
+        "packet-1": [
+          "2",
+          "3",
+          "5",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "packet-2": [
+          "1",
+          "3",
+          "4",
+          "5",
+          "7",
+          "10",
+          "11",
+          "13",
+          "14"
+        ],
+        "packet-3": [
+          "1",
+          "2",
+          "4",
+          "6",
+          "10",
+          "11",
+          "16"
+        ],
+        "packet-4": [
+          "1",
+          "5",
+          "6",
+          "7",
+          "8",
+          "10",
+          "12",
+          "14"
+        ]
+      },
+      "json_palette_vs_json_same_cases": {
+        "pairs": 8,
+        "combined_only_correct": 3,
+        "baseline_only_correct": 1,
+        "both_correct": 2,
+        "both_incorrect": 2
+      },
+      "json_palette_vs_palette_same_cases": {
+        "pairs": 9,
+        "combined_only_correct": 2,
+        "baseline_only_correct": 2,
+        "both_correct": 2,
+        "both_incorrect": 3
+      }
+    },
+    "terra_low": {
+      "primary": {
+        "correct": 28,
+        "total": 56,
+        "accuracy": 0.5,
+        "expected_correct_uniform_guessing": 14
+      },
+      "by_arm": {
+        "ascii": {
+          "correct": 5,
+          "total": 11,
+          "accuracy": 0.4545,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "edge": {
+          "correct": 4,
+          "total": 11,
+          "accuracy": 0.3636,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json": {
+          "correct": 7,
+          "total": 11,
+          "accuracy": 0.6364,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "json_palette": {
+          "correct": 6,
+          "total": 11,
+          "accuracy": 0.5455,
+          "expected_correct_uniform_guessing": 2.75
+        },
+        "palette": {
+          "correct": 6,
+          "total": 12,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3
+        }
+      },
+      "by_stratum": {
+        "animal": {
+          "correct": 2,
+          "total": 12,
+          "accuracy": 0.1667,
+          "expected_correct_uniform_guessing": 3
+        },
+        "color": {
+          "correct": 2,
+          "total": 4,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 1
+        },
+        "diagram": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 2
+        },
+        "human_face": {
+          "correct": 1,
+          "total": 4,
+          "accuracy": 0.25,
+          "expected_correct_uniform_guessing": 1
+        },
+        "human_pose": {
+          "correct": 4,
+          "total": 8,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 2
+        },
+        "object": {
+          "correct": 7,
+          "total": 12,
+          "accuracy": 0.5833,
+          "expected_correct_uniform_guessing": 3
+        },
+        "synthetic_face": {
+          "correct": 8,
+          "total": 8,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 2
+        }
+      },
+      "by_packet": {
+        "packet-1": {
+          "correct": 6,
+          "total": 14,
+          "accuracy": 0.4286,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-2": {
+          "correct": 6,
+          "total": 14,
+          "accuracy": 0.4286,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-3": {
+          "correct": 7,
+          "total": 14,
+          "accuracy": 0.5,
+          "expected_correct_uniform_guessing": 3.5
+        },
+        "packet-4": {
+          "correct": 9,
+          "total": 14,
+          "accuracy": 0.6429,
+          "expected_correct_uniform_guessing": 3.5
+        }
+      },
+      "controls": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 2
+      },
+      "controls_by_arm": {
+        "ascii": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "edge": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        },
+        "json_palette": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.25
+        },
+        "palette": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1,
+          "expected_correct_uniform_guessing": 0.5
+        }
+      },
+      "incorrect_items_by_packet": {
+        "packet-1": [
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "11",
+          "12",
+          "15"
+        ],
+        "packet-2": [
+          "3",
+          "7",
+          "8",
+          "10",
+          "11",
+          "13",
+          "14",
+          "16"
+        ],
+        "packet-3": [
+          "2",
+          "4",
+          "6",
+          "8",
+          "9",
+          "11",
+          "12"
+        ],
+        "packet-4": [
+          "4",
+          "7",
+          "8",
+          "10",
+          "13"
+        ]
+      },
+      "json_palette_vs_json_same_cases": {
+        "pairs": 8,
+        "combined_only_correct": 1,
+        "baseline_only_correct": 1,
+        "both_correct": 4,
+        "both_incorrect": 2
+      },
+      "json_palette_vs_palette_same_cases": {
+        "pairs": 9,
+        "combined_only_correct": 0,
+        "baseline_only_correct": 0,
+        "both_correct": 5,
+        "both_incorrect": 4
+      }
+    }
+  },
+  "low_vs_medium_matched": {
+    "luna": {
+      "primary": {
+        "pairs": 56,
+        "medium_only_correct": 5,
+        "low_only_correct": 11,
+        "both_correct": 14,
+        "both_incorrect": 26
+      },
+      "by_arm": {
+        "ascii": {
+          "pairs": 11,
+          "medium_only_correct": 0,
+          "low_only_correct": 3,
+          "both_correct": 3,
+          "both_incorrect": 5
+        },
+        "edge": {
+          "pairs": 11,
+          "medium_only_correct": 0,
+          "low_only_correct": 1,
+          "both_correct": 3,
+          "both_incorrect": 7
+        },
+        "json": {
+          "pairs": 11,
+          "medium_only_correct": 1,
+          "low_only_correct": 3,
+          "both_correct": 1,
+          "both_incorrect": 6
+        },
+        "json_palette": {
+          "pairs": 11,
+          "medium_only_correct": 1,
+          "low_only_correct": 2,
+          "both_correct": 3,
+          "both_incorrect": 5
+        },
+        "palette": {
+          "pairs": 12,
+          "medium_only_correct": 3,
+          "low_only_correct": 2,
+          "both_correct": 4,
+          "both_incorrect": 3
+        }
+      }
+    },
+    "terra": {
+      "primary": {
+        "pairs": 56,
+        "medium_only_correct": 3,
+        "low_only_correct": 1,
+        "both_correct": 27,
+        "both_incorrect": 25
+      },
+      "by_arm": {
+        "ascii": {
+          "pairs": 11,
+          "medium_only_correct": 0,
+          "low_only_correct": 0,
+          "both_correct": 5,
+          "both_incorrect": 6
+        },
+        "edge": {
+          "pairs": 11,
+          "medium_only_correct": 1,
+          "low_only_correct": 0,
+          "both_correct": 4,
+          "both_incorrect": 6
+        },
+        "json": {
+          "pairs": 11,
+          "medium_only_correct": 1,
+          "low_only_correct": 0,
+          "both_correct": 7,
+          "both_incorrect": 3
+        },
+        "json_palette": {
+          "pairs": 11,
+          "medium_only_correct": 0,
+          "low_only_correct": 1,
+          "both_correct": 5,
+          "both_incorrect": 5
+        },
+        "palette": {
+          "pairs": 12,
+          "medium_only_correct": 1,
+          "low_only_correct": 0,
+          "both_correct": 6,
+          "both_incorrect": 5
+        }
+      }
+    }
+  },
+  "within_run_same_case": {
+    "luna_medium": {
+      "ascii_vs_json": {
+        "pairs": 8,
+        "a_only": 2,
+        "b_only": 1,
+        "both_correct": 1,
+        "both_wrong": 4
+      },
+      "palette_vs_json": {
+        "pairs": 9,
+        "a_only": 4,
+        "b_only": 1,
+        "both_correct": 0,
+        "both_wrong": 4
+      },
+      "json_palette_vs_json": {
+        "pairs": 8,
+        "a_only": 2,
+        "b_only": 0,
+        "both_correct": 1,
+        "both_wrong": 5
+      },
+      "ascii_vs_palette": {
+        "pairs": 9,
+        "a_only": 1,
+        "b_only": 4,
+        "both_correct": 1,
+        "both_wrong": 3
+      }
+    },
+    "terra_medium": {
+      "ascii_vs_json": {
+        "pairs": 8,
+        "a_only": 2,
+        "b_only": 2,
+        "both_correct": 3,
+        "both_wrong": 1
+      },
+      "palette_vs_json": {
+        "pairs": 9,
+        "a_only": 1,
+        "b_only": 2,
+        "both_correct": 5,
+        "both_wrong": 1
+      },
+      "json_palette_vs_json": {
+        "pairs": 8,
+        "a_only": 1,
+        "b_only": 3,
+        "both_correct": 3,
+        "both_wrong": 1
+      },
+      "ascii_vs_palette": {
+        "pairs": 9,
+        "a_only": 2,
+        "b_only": 2,
+        "both_correct": 2,
+        "both_wrong": 3
+      }
+    },
+    "luna_low": {
+      "ascii_vs_json": {
+        "pairs": 8,
+        "a_only": 3,
+        "b_only": 1,
+        "both_correct": 3,
+        "both_wrong": 1
+      },
+      "palette_vs_json": {
+        "pairs": 9,
+        "a_only": 3,
+        "b_only": 1,
+        "both_correct": 2,
+        "both_wrong": 3
+      },
+      "json_palette_vs_json": {
+        "pairs": 8,
+        "a_only": 3,
+        "b_only": 1,
+        "both_correct": 2,
+        "both_wrong": 2
+      },
+      "ascii_vs_palette": {
+        "pairs": 9,
+        "a_only": 2,
+        "b_only": 3,
+        "both_correct": 2,
+        "both_wrong": 2
+      }
+    },
+    "terra_low": {
+      "ascii_vs_json": {
+        "pairs": 8,
+        "a_only": 2,
+        "b_only": 1,
+        "both_correct": 3,
+        "both_wrong": 2
+      },
+      "palette_vs_json": {
+        "pairs": 9,
+        "a_only": 1,
+        "b_only": 3,
+        "both_correct": 4,
+        "both_wrong": 1
+      },
+      "json_palette_vs_json": {
+        "pairs": 8,
+        "a_only": 1,
+        "b_only": 1,
+        "both_correct": 4,
+        "both_wrong": 2
+      },
+      "ascii_vs_palette": {
+        "pairs": 9,
+        "a_only": 2,
+        "b_only": 2,
+        "both_correct": 2,
+        "both_wrong": 3
+      }
+    }
+  }
+}
