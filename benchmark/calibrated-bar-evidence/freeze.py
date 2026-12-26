@@ -64,7 +64,7 @@ bar('uk4-stacked',im,'uk4','x',[236,91,1125,326],[],[117,143],(400,130),72,1,'st
 im=source('uk','DfT','https://assets.publishing.service.gov.uk/media/652949df6b6fbf000db75635/05-image-5.svg',transport,'svg1200')
 bar('uk-line',im,'uk','y',[120,49,938,691],[[690.5,0],[49,300]],[300,320],(310,229),None,1,'line','abstain')
 im=source('rail','DfT','https://assets.publishing.service.gov.uk/media/66e844adc069f68b7681bb9d/DfT-Chart2-LRTPassengerJourneysBySystem.svg',railpage,'svg1200')
-# Independent article names only the first and last exact values. The first lies beyond the final tick.
+# Chart 2 narrative names first/last values; Table 1 also lists intermediate values not selected before freeze. The first lies beyond the final tick.
 bar('rail-blackpool',im,'rail','x',[424,144,980,705],[[425,0],[925,90]],[652,688],(439,675),4.7)
 bar('rail-dlr-outside',im,'rail','x',[424,144,980,705],[[425,0],[925,90]],[160,195],(500,175),98.9,0.1,'linear-solid','abstain')
 # Synthetic controls, known exact axis/shape. Draw using half-open rectangles.
