@@ -62,7 +62,9 @@ result = locate_image("crop.jpg", "original.jpg")
 print(result["status"], result.get("reference_quad"))
 ```
 
-The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/image-location.md). Two witnessed exact native copies cause an abstention with both reference boxes; the [measured correction](https://github.com/sathvikc/blindsight/blob/be2324da4f800d44edde008f6faf94299ee5c74a/benchmark/exact-placement-ambiguity/README.md) is bounded, not a proof of uniqueness. It measures local appearance, not identity or provenance. [Map a smaller measured region](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/region-mapping.md) into a follow-up native crop without repeating detection (Python, CLI or MCP).
+The explicit two-image operation locates a transformed whole crop or abstains. A [measured public-photo example](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/image_relation/README.md) includes exact geometry and misses; see [result semantics](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/image-location.md). Two witnessed exact native copies cause an abstention with both reference boxes; the [measured correction](https://github.com/sathvikc/blindsight/blob/be2324da4f800d44edde008f6faf94299ee5c74a/benchmark/exact-placement-ambiguity/README.md) is bounded, not a proof of uniqueness. It measures local appearance, not identity or provenance. [Map a smaller measured region](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/reference/region-mapping.md) into a follow-up native crop without repeating detection (Python, CLI or MCP).
+
+[Measure required-region retention](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/reference/region-retention.md) when a master rectangle may extend outside its located derivative. Get estimated full, partial, outside or indeterminate geometric coverage; it does not establish pixel agreement. The [published map crop pilot](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/benchmark/region-retention/README.md) includes observed misses and an independent OpenCV baseline.
 
 ## Measure overlap between screenshots
 
@@ -147,17 +149,17 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/guides/mcp.md)
+- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
@@ -192,7 +194,7 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/CHANGELOG.md) for changes.
 
 ## License
 
