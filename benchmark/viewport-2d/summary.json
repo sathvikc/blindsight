@@ -1,0 +1,464 @@
+{
+  "candidate": {
+    "total": {
+      "abstain": 18,
+      "exact_identity": 6,
+      "refused": 12,
+      "exact": 18
+    },
+    "moving_by_source": {
+      "weather": {
+        "abstain": 6
+      },
+      "earthquake": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "requests": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "jquery": {
+        "exact": 3,
+        "abstain": 3
+      },
+      "topo": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "solar": {
+        "abstain": 6
+      }
+    },
+    "by_kind": {
+      "diagonal_forward": {
+        "abstain": 2,
+        "exact": 4
+      },
+      "diagonal_reverse": {
+        "abstain": 3,
+        "exact": 3
+      },
+      "dimension_mismatch": {
+        "refused": 1
+      },
+      "horizontal_forward": {
+        "abstain": 2,
+        "exact": 4
+      },
+      "horizontal_reverse": {
+        "abstain": 2,
+        "exact": 4
+      },
+      "larger_displacement": {
+        "abstain": 3,
+        "exact": 3
+      },
+      "no_motion_changed_overlay": {
+        "refused": 1
+      },
+      "no_overlap_x": {
+        "refused": 5
+      },
+      "no_overlap_y": {
+        "refused": 1
+      },
+      "periodic_ambiguity": {
+        "refused": 1
+      },
+      "sticky_diagonal": {
+        "abstain": 6
+      },
+      "unrelated_sources": {
+        "refused": 3
+      },
+      "zero_repeat": {
+        "exact_identity": 6
+      }
+    }
+  },
+  "vertical": {
+    "total": {
+      "abstain": 36,
+      "exact_identity": 6,
+      "refused": 12
+    },
+    "moving_by_source": {
+      "weather": {
+        "abstain": 6
+      },
+      "earthquake": {
+        "abstain": 6
+      },
+      "requests": {
+        "abstain": 6
+      },
+      "jquery": {
+        "abstain": 6
+      },
+      "topo": {
+        "abstain": 6
+      },
+      "solar": {
+        "abstain": 6
+      }
+    },
+    "by_kind": {
+      "diagonal_forward": {
+        "abstain": 6
+      },
+      "diagonal_reverse": {
+        "abstain": 6
+      },
+      "dimension_mismatch": {
+        "refused": 1
+      },
+      "horizontal_forward": {
+        "abstain": 6
+      },
+      "horizontal_reverse": {
+        "abstain": 6
+      },
+      "larger_displacement": {
+        "abstain": 6
+      },
+      "no_motion_changed_overlay": {
+        "refused": 1
+      },
+      "no_overlap_x": {
+        "refused": 5
+      },
+      "no_overlap_y": {
+        "refused": 1
+      },
+      "periodic_ambiguity": {
+        "refused": 1
+      },
+      "sticky_diagonal": {
+        "abstain": 6
+      },
+      "unrelated_sources": {
+        "refused": 3
+      },
+      "zero_repeat": {
+        "exact_identity": 6
+      }
+    }
+  },
+  "transposed_vertical": {
+    "total": {
+      "exact": 10,
+      "abstain": 26,
+      "exact_identity": 6,
+      "refused": 12
+    },
+    "moving_by_source": {
+      "weather": {
+        "exact": 2,
+        "abstain": 4
+      },
+      "earthquake": {
+        "exact": 2,
+        "abstain": 4
+      },
+      "requests": {
+        "exact": 2,
+        "abstain": 4
+      },
+      "jquery": {
+        "exact": 2,
+        "abstain": 4
+      },
+      "topo": {
+        "exact": 2,
+        "abstain": 4
+      },
+      "solar": {
+        "abstain": 6
+      }
+    },
+    "by_kind": {
+      "diagonal_forward": {
+        "abstain": 6
+      },
+      "diagonal_reverse": {
+        "abstain": 6
+      },
+      "dimension_mismatch": {
+        "refused": 1
+      },
+      "horizontal_forward": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "horizontal_reverse": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "larger_displacement": {
+        "abstain": 6
+      },
+      "no_motion_changed_overlay": {
+        "refused": 1
+      },
+      "no_overlap_x": {
+        "refused": 5
+      },
+      "no_overlap_y": {
+        "refused": 1
+      },
+      "periodic_ambiguity": {
+        "refused": 1
+      },
+      "sticky_diagonal": {
+        "abstain": 6
+      },
+      "unrelated_sources": {
+        "refused": 3
+      },
+      "zero_repeat": {
+        "exact_identity": 6
+      }
+    }
+  },
+  "phase_verified": {
+    "total": {
+      "exact": 19,
+      "abstain": 17,
+      "exact_identity": 6,
+      "refused": 12
+    },
+    "moving_by_source": {
+      "weather": {
+        "exact": 1,
+        "abstain": 5
+      },
+      "earthquake": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "requests": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "jquery": {
+        "exact": 3,
+        "abstain": 3
+      },
+      "topo": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "solar": {
+        "abstain": 6
+      }
+    },
+    "by_kind": {
+      "diagonal_forward": {
+        "abstain": 2,
+        "exact": 4
+      },
+      "diagonal_reverse": {
+        "abstain": 3,
+        "exact": 3
+      },
+      "dimension_mismatch": {
+        "refused": 1
+      },
+      "horizontal_forward": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "horizontal_reverse": {
+        "abstain": 2,
+        "exact": 4
+      },
+      "larger_displacement": {
+        "abstain": 3,
+        "exact": 3
+      },
+      "no_motion_changed_overlay": {
+        "refused": 1
+      },
+      "no_overlap_x": {
+        "refused": 5
+      },
+      "no_overlap_y": {
+        "refused": 1
+      },
+      "periodic_ambiguity": {
+        "refused": 1
+      },
+      "sticky_diagonal": {
+        "abstain": 6
+      },
+      "unrelated_sources": {
+        "refused": 3
+      },
+      "zero_repeat": {
+        "exact_identity": 6
+      }
+    }
+  },
+  "sift_verified": {
+    "total": {
+      "exact": 21,
+      "wrong": 1,
+      "abstain": 14,
+      "exact_identity": 6,
+      "refused": 12
+    },
+    "moving_by_source": {
+      "weather": {
+        "exact": 3,
+        "wrong": 1,
+        "abstain": 2
+      },
+      "earthquake": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "requests": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "jquery": {
+        "exact": 3,
+        "abstain": 3
+      },
+      "topo": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "solar": {
+        "abstain": 6
+      }
+    },
+    "by_kind": {
+      "diagonal_forward": {
+        "wrong": 1,
+        "exact": 4,
+        "abstain": 1
+      },
+      "diagonal_reverse": {
+        "exact": 4,
+        "abstain": 2
+      },
+      "dimension_mismatch": {
+        "refused": 1
+      },
+      "horizontal_forward": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "horizontal_reverse": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "larger_displacement": {
+        "abstain": 3,
+        "exact": 3
+      },
+      "no_motion_changed_overlay": {
+        "refused": 1
+      },
+      "no_overlap_x": {
+        "refused": 5
+      },
+      "no_overlap_y": {
+        "refused": 1
+      },
+      "periodic_ambiguity": {
+        "refused": 1
+      },
+      "sticky_diagonal": {
+        "abstain": 6
+      },
+      "unrelated_sources": {
+        "refused": 3
+      },
+      "zero_repeat": {
+        "exact_identity": 6
+      }
+    }
+  },
+  "union_verified": {
+    "total": {
+      "exact": 19,
+      "abstain": 17,
+      "exact_identity": 6,
+      "refused": 12
+    },
+    "moving_by_source": {
+      "weather": {
+        "exact": 1,
+        "abstain": 5
+      },
+      "earthquake": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "requests": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "jquery": {
+        "exact": 3,
+        "abstain": 3
+      },
+      "topo": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "solar": {
+        "abstain": 6
+      }
+    },
+    "by_kind": {
+      "diagonal_forward": {
+        "abstain": 2,
+        "exact": 4
+      },
+      "diagonal_reverse": {
+        "abstain": 3,
+        "exact": 3
+      },
+      "dimension_mismatch": {
+        "refused": 1
+      },
+      "horizontal_forward": {
+        "exact": 5,
+        "abstain": 1
+      },
+      "horizontal_reverse": {
+        "abstain": 2,
+        "exact": 4
+      },
+      "larger_displacement": {
+        "abstain": 3,
+        "exact": 3
+      },
+      "no_motion_changed_overlay": {
+        "refused": 1
+      },
+      "no_overlap_x": {
+        "refused": 5
+      },
+      "no_overlap_y": {
+        "refused": 1
+      },
+      "periodic_ambiguity": {
+        "refused": 1
+      },
+      "sticky_diagonal": {
+        "abstain": 6
+      },
+      "unrelated_sources": {
+        "refused": 3
+      },
+      "zero_repeat": {
+        "exact_identity": 6
+      }
+    }
+  }
+}

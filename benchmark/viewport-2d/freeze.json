@@ -1,0 +1,2049 @@
+{
+  "source_manifest_sha256": "b4e70bffa3bf56704d15fcd4e0aa16fbec229903dc9c75edd3b510ba2373beeb",
+  "capture_script_sha256": "56a426a22bfc57813f80ca3ae9a7e0903b054b1c4a1077cbcb72c6c932c925ef",
+  "browser": "159.0.8154.112",
+  "chromium_sandbox": true,
+  "viewport": [
+    640,
+    480
+  ],
+  "device_scale_factor": 1,
+  "layouts": {
+    "weather": {
+      "plain_extent": [
+        2497,
+        4420
+      ],
+      "sticky_extent": [
+        2497,
+        4420
+      ]
+    },
+    "earthquake": {
+      "plain_extent": [
+        1699,
+        4420
+      ],
+      "sticky_extent": [
+        1699,
+        4420
+      ]
+    },
+    "requests": {
+      "plain_extent": [
+        516,
+        6836
+      ],
+      "sticky_extent": [
+        516,
+        6836
+      ]
+    },
+    "jquery": {
+      "plain_extent": [
+        660,
+        6836
+      ],
+      "sticky_extent": [
+        660,
+        6836
+      ]
+    },
+    "topo": {
+      "plain_extent": [
+        896,
+        1056
+      ],
+      "sticky_extent": [
+        896,
+        1056
+      ]
+    },
+    "solar": {
+      "plain_extent": [
+        896,
+        1894
+      ],
+      "sticky_extent": [
+        896,
+        1894
+      ]
+    }
+  },
+  "captures": {
+    "v000.png": {
+      "sha256": "50b9706ee4429c4dcea88be3cf65751a06646ae16c7c6d9302d9b76554586a72",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v001.png": {
+      "sha256": "157f0577e6904e39555baa8a4494d2cbc8094ebdcf7f73d2e31d35e91587bf5f",
+      "scroll": [
+        190,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v002.png": {
+      "sha256": "bb8078493629098269635ce76577f59eabca8fc23a2f50219bda5a8eff55aeae",
+      "scroll": [
+        315,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v003.png": {
+      "sha256": "0b65731688270a051cfc836996be43745c56d9e6ae1f618df7bd8e3da905715e",
+      "scroll": [
+        142,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v004.png": {
+      "sha256": "1de83ca748af71708a49d48a82d8268156d9498eb585cc4b31973d2bed63552a",
+      "scroll": [
+        110,
+        80
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v005.png": {
+      "sha256": "bc76da1635e9ef7331870946cad40ec14145ad97c5612e5c3fb85f4daeee4364",
+      "scroll": [
+        280,
+        230
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v006.png": {
+      "sha256": "f874506ccfc151f16845eb139066fddbd8792529e9c14f72db77ac62a2924f72",
+      "scroll": [
+        390,
+        300
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v007.png": {
+      "sha256": "8f7e63bd1ed522fcae5399cfae82c2d39af18658d299737518f8bded2f71c99b",
+      "scroll": [
+        230,
+        110
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v008.png": {
+      "sha256": "35124ef4cb8a2557e6cfd2183af55f1e42102570f1d55ec9c592108232c46e2a",
+      "scroll": [
+        420,
+        220
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v009.png": {
+      "sha256": "50b9706ee4429c4dcea88be3cf65751a06646ae16c7c6d9302d9b76554586a72",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v010.png": {
+      "sha256": "d8f3737590d723c2952c1e2cb13767e577417cd18a59cc4fe29fa315daa5f67b",
+      "scroll": [
+        660,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v011.png": {
+      "sha256": "c70dd959d3a039cfcbebce2a3af5654acf13c98c6d2e6d20d1cf9d14377acc51",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v012.png": {
+      "sha256": "f75f2f1a3d05328ec38c90ccb1044c14779c23cd0c4e231517cb836d5718f238",
+      "scroll": [
+        180,
+        160
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v013.png": {
+      "sha256": "2162794db3aa31fe4670fcecd7820d31315b4c4f6e44f264257e98ed55a5ac9f",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v014.png": {
+      "sha256": "f1643a6499e2d64ab4147931c55c238265c730305ec8e8048717338a18ce3c95",
+      "scroll": [
+        190,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v015.png": {
+      "sha256": "389426610cf7a34162745f189838bb5214cc99f90dacbf6475f1fb93a8e0465d",
+      "scroll": [
+        315,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v016.png": {
+      "sha256": "9c7fdcb432f1363fb5850295d7196cac7c2ece4596bcc566a785a5be51b885aa",
+      "scroll": [
+        142,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v017.png": {
+      "sha256": "7041e02244c71462e0aa6be5d4b93cad250f510a46400500ab0bd2512b7f7d6f",
+      "scroll": [
+        110,
+        80
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v018.png": {
+      "sha256": "44ae558fb4b0f50984503f3a62ab3ce66b70d93e3cc85c442b478c36456083de",
+      "scroll": [
+        280,
+        230
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v019.png": {
+      "sha256": "8475f05595ff23094c62f2a4ef1ad4a833fe8fc72fbd7027cb485696bd934110",
+      "scroll": [
+        390,
+        300
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v020.png": {
+      "sha256": "57e1f74f494a9af6ca7e611323bc93116ba12742e9fb2b9b56bf68592aed6546",
+      "scroll": [
+        230,
+        110
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v021.png": {
+      "sha256": "033a7b011553a3261be2329ea7a9d3c286e66cf3d81227e51363e488294de464",
+      "scroll": [
+        420,
+        220
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v022.png": {
+      "sha256": "2162794db3aa31fe4670fcecd7820d31315b4c4f6e44f264257e98ed55a5ac9f",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v023.png": {
+      "sha256": "ff3c12c0194ba06bae725c30ecc2fa478ca12e56c3cd8f289a480d2b8f4a3c4b",
+      "scroll": [
+        660,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v024.png": {
+      "sha256": "c26ad82c18815ae95735a44823adf0c9abcc98560b45d9aed57942dadae6fa01",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v025.png": {
+      "sha256": "f95af032d8d8f1ba7e072ece4e2df30fb9b06df3f0bf3bb8f1e9afc6e6663bc2",
+      "scroll": [
+        180,
+        160
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v026.png": {
+      "sha256": "61c9b9f81d07fbb786a703df05d7cbd35ab4d76bda7a9c56c4154a7ae4b55971",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v027.png": {
+      "sha256": "5dbfe4ce74f2e44ebcdba55c0e34b803f34b4ff1f5ed6087afb92d33eb2a91d4",
+      "scroll": [
+        190,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v028.png": {
+      "sha256": "3c378b86582299712ff355225bb30336215ca00f158bed65230ade036b6e0e69",
+      "scroll": [
+        315,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v029.png": {
+      "sha256": "4fd93546ae290d50e2b5bd421ba1c36c21d4acd9cef38cba57d68a0ab4293bb7",
+      "scroll": [
+        142,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v030.png": {
+      "sha256": "ee1e45252fb90ab2e1b43af35428c321c68861e55ba8997532861537467ed9ee",
+      "scroll": [
+        110,
+        80
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v031.png": {
+      "sha256": "e1d2210b8bff2306a8b3c8b6eac61d09f8e4b1aebba639f35b72435dbee3fd8e",
+      "scroll": [
+        280,
+        230
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v032.png": {
+      "sha256": "cac6d35470d46a18aed682dc1bcb30670646de291a3972c78958c4876ee40c7f",
+      "scroll": [
+        390,
+        300
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v033.png": {
+      "sha256": "50a118b6922a1d3c7fba6658f8cf47deeef879d7439c30b3e4cce75323b417b4",
+      "scroll": [
+        230,
+        110
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v034.png": {
+      "sha256": "aa559ee8d84c204661bd1e3b7b806fd9ee5fa2e9903f2de5f0038b42d609724e",
+      "scroll": [
+        420,
+        220
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v035.png": {
+      "sha256": "61c9b9f81d07fbb786a703df05d7cbd35ab4d76bda7a9c56c4154a7ae4b55971",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v036.png": {
+      "sha256": "b24597ffd96217cf782006822c74d3ccdada3b6f92c9aefd87e60513c2d2925f",
+      "scroll": [
+        0,
+        500
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v037.png": {
+      "sha256": "46470b0f40b32df31452441830678c4645ed731e99353a648e783f05d370a2ce",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v038.png": {
+      "sha256": "57d9f0d72479d3211419573e7b4340ff45077cd396c646f272b181184041d1c0",
+      "scroll": [
+        180,
+        160
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v039.png": {
+      "sha256": "beb928e2280c848d5ea8de0043c5544779942dff73a218d3b73755a8b48492f1",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v040.png": {
+      "sha256": "7f158377b9a308d6bf6c1d7dbf6d6134adfac6aa07d3246d6d497bab43d5a2d9",
+      "scroll": [
+        190,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v041.png": {
+      "sha256": "e97fbbc07f18732a41729e12b311924e2388c41b5d8d7846c56bca3388c0d29c",
+      "scroll": [
+        315,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v042.png": {
+      "sha256": "7b7e6afe705c1d63740aef261d7ec4f1f6e55d3d646d5639304e188c6aa93eaa",
+      "scroll": [
+        142,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v043.png": {
+      "sha256": "dc59739f1dfd89120b6cf7d4571d6f8ba4b69a642a9b630c4f2433ac571d00da",
+      "scroll": [
+        110,
+        80
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v044.png": {
+      "sha256": "1bdcf623faced5c21df34462f1e6a37d521435fbbd73731043a0ddf5eb213dd4",
+      "scroll": [
+        280,
+        230
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v045.png": {
+      "sha256": "8081f2c06e43588bf2f38e706522ca99819f7a4ee6702b749ad0d13845e3917e",
+      "scroll": [
+        390,
+        300
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v046.png": {
+      "sha256": "9048fbd487a2d728348bb428b329773c1f2829198b4422a3694c46e91419828a",
+      "scroll": [
+        230,
+        110
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v047.png": {
+      "sha256": "fdc51b5b11d5aee6b661b74eb9e8b552a8963a31cca471e001a53f9051868413",
+      "scroll": [
+        420,
+        220
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v048.png": {
+      "sha256": "beb928e2280c848d5ea8de0043c5544779942dff73a218d3b73755a8b48492f1",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v049.png": {
+      "sha256": "a0413b70d5bae66e10415b29d5896521665772e0582a4c952ce6fb63ac472a88",
+      "scroll": [
+        660,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v050.png": {
+      "sha256": "4453a982f03bb751bca4ba9048df1fc08686b007f0a2ef35a902fcc9ca35b757",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v051.png": {
+      "sha256": "23581f71187215bc89fe7960fe9f87c7568c2cc2296f0142be9c9b26f374be97",
+      "scroll": [
+        180,
+        160
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v052.png": {
+      "sha256": "d00a797dce702dbc91e75f0a1e4782f24cca04773c2728c5bf51f38561ff7645",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v053.png": {
+      "sha256": "80fae97abf36fa553160c12f5245d60c4f1c71b6176b89db9b2ce43d13532f2c",
+      "scroll": [
+        190,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v054.png": {
+      "sha256": "44a63810c56ddd1f1720fb1b739873ed664d8233e2afc8a17b438a0072da6ca4",
+      "scroll": [
+        315,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v055.png": {
+      "sha256": "6eafdf2d1f8794c3eec1c91cfc0d74655a21be20e9d19372ac56a4832a3c82a9",
+      "scroll": [
+        142,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v056.png": {
+      "sha256": "dc699e85cb696e2a1445d3af18f653bddd598cffe850c571d7d02c7df6239940",
+      "scroll": [
+        110,
+        80
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v057.png": {
+      "sha256": "18099d95d2c78310b256b1e6897d27c79d7f024d2c2965d5fe7f943c4f0a9efa",
+      "scroll": [
+        280,
+        230
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v058.png": {
+      "sha256": "e15843e10b6c3614c23075b757270395178844297a6bd00eb8ecfd36421730b6",
+      "scroll": [
+        390,
+        300
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v059.png": {
+      "sha256": "b0d86fdc9eaf1bba60699db1cd89279599f5e4d4d7dcc9490b1e10ab0f2c44d2",
+      "scroll": [
+        230,
+        110
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v060.png": {
+      "sha256": "3a0c4a5fa7d6e99a9cbbdafebf90471d221feab306074a2da114adf5869691a8",
+      "scroll": [
+        420,
+        220
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v061.png": {
+      "sha256": "d00a797dce702dbc91e75f0a1e4782f24cca04773c2728c5bf51f38561ff7645",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v062.png": {
+      "sha256": "02aafccf67f6c98441d3428e8af24cf6bbebb70e363fbc75438839194f5f8fe4",
+      "scroll": [
+        660,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v063.png": {
+      "sha256": "726f699f1aea38a8c2e67bea2a66e6afd722addf59b36cf3fd3fb43173d97ab7",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v064.png": {
+      "sha256": "11e8ffae8a4805c77e62117b74aa0f1d7884fec3486287c83ca23c34f969e707",
+      "scroll": [
+        180,
+        160
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v065.png": {
+      "sha256": "1978b3ef03f2c8d1f23c46d0d8091ccac592a6905ae42133b61a2c12c96bd5cf",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v066.png": {
+      "sha256": "b755caeb040854aa942e7ea7bd7ac2c1b889e8af2c81f89605e1671fcfaf79fe",
+      "scroll": [
+        190,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v067.png": {
+      "sha256": "db930daf4e1816092577dd6b7c2808df91a22cdf5cabca44c7fb99477167693b",
+      "scroll": [
+        315,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v068.png": {
+      "sha256": "17625b251b1cf53bbb7e9d0c209233750d78ebef7457992db94e63e10ef8e382",
+      "scroll": [
+        142,
+        90
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v069.png": {
+      "sha256": "ba4e512be1c72210d1f1fc01a2305b5c0ebbe59706c59aa3a00afb2459ec6332",
+      "scroll": [
+        110,
+        80
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v070.png": {
+      "sha256": "f9c61c23f07661c3206925a57d77ec494e2ccce07834ebe1a303517b51068678",
+      "scroll": [
+        280,
+        230
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v071.png": {
+      "sha256": "927c5b2276b9a5aeea7ff93b947409e8ae415a9d058ec71cd2d029ed9fe01910",
+      "scroll": [
+        390,
+        300
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v072.png": {
+      "sha256": "652046b41a3f22f0a72b9728dcf0aa6dd52fa1deb118810486580e4585243f66",
+      "scroll": [
+        230,
+        110
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v073.png": {
+      "sha256": "ddb86ce342ed20ff3836c931a49f0e05bc62ccdf30314fcf2bf92cbc70cbd3ff",
+      "scroll": [
+        420,
+        220
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v074.png": {
+      "sha256": "1978b3ef03f2c8d1f23c46d0d8091ccac592a6905ae42133b61a2c12c96bd5cf",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v075.png": {
+      "sha256": "c67c5af802628443eced92d4876cb6cb4befa19e719c633fdb470aed815858f0",
+      "scroll": [
+        660,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v076.png": {
+      "sha256": "bca528e983c55de498f46c6e836aa7c7e33674d07a0c4856823b5340126e4efc",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v077.png": {
+      "sha256": "65e41cfc2f8b4d3b6262f857c2087d7e28527cf5f1b8c4758ce7a813f0e26678",
+      "scroll": [
+        180,
+        160
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v078.png": {
+      "sha256": "d5537dab6b66c904b12e0b8b9d62c2e10ab8412c01f3844e7ddba743c0e37924",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v079.png": {
+      "sha256": "0b83fbf860b6abc8f81017f5cabf102dd89dbc2ad6b5e02b6394266345be4d09",
+      "scroll": [
+        74,
+        81
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v080.png": {
+      "sha256": "62257e81a5e785d09fd75c60cf8af8578598dcfb347f282a69ce58bf017997a7",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v081.png": {
+      "sha256": "f878a8c0972d5627b23b2170f663d58a82770a82c7112b36b6fa61c3f47bcc4a",
+      "scroll": [
+        0,
+        0
+      ],
+      "size": [
+        640,
+        480
+      ]
+    },
+    "v082.png": {
+      "sha256": "d9eab2b93f90ecb708456469b6781a386f5a266f2dfeb79b92cdc18c2e111c72",
+      "scroll": null,
+      "size": [
+        620,
+        460
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "id": "p00",
+      "first": "v000.png",
+      "second": "v001.png",
+      "source": "weather",
+      "kind": "horizontal_forward",
+      "expected": "aligned",
+      "offset": [
+        190,
+        0
+      ],
+      "first_overlap": [
+        190,
+        0,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        450,
+        480
+      ]
+    },
+    {
+      "id": "p01",
+      "first": "v002.png",
+      "second": "v003.png",
+      "source": "weather",
+      "kind": "horizontal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -173,
+        0
+      ],
+      "first_overlap": [
+        0,
+        0,
+        467,
+        480
+      ],
+      "second_overlap": [
+        173,
+        0,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p02",
+      "first": "v004.png",
+      "second": "v005.png",
+      "source": "weather",
+      "kind": "diagonal_forward",
+      "expected": "aligned",
+      "offset": [
+        170,
+        150
+      ],
+      "first_overlap": [
+        170,
+        150,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        470,
+        330
+      ]
+    },
+    {
+      "id": "p03",
+      "first": "v006.png",
+      "second": "v007.png",
+      "source": "weather",
+      "kind": "diagonal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -160,
+        -190
+      ],
+      "first_overlap": [
+        0,
+        0,
+        480,
+        290
+      ],
+      "second_overlap": [
+        160,
+        190,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p04",
+      "first": "v000.png",
+      "second": "v008.png",
+      "source": "weather",
+      "kind": "larger_displacement",
+      "expected": "aligned",
+      "offset": [
+        420,
+        220
+      ],
+      "first_overlap": [
+        420,
+        220,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        220,
+        260
+      ]
+    },
+    {
+      "id": "p05",
+      "first": "v000.png",
+      "second": "v009.png",
+      "source": "weather",
+      "kind": "zero_repeat",
+      "expected": "identical",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p06",
+      "first": "v000.png",
+      "second": "v010.png",
+      "source": "weather",
+      "kind": "no_overlap_x",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p07",
+      "first": "v011.png",
+      "second": "v012.png",
+      "source": "weather",
+      "kind": "sticky_diagonal",
+      "expected": "aligned",
+      "offset": [
+        180,
+        160
+      ],
+      "first_overlap": [
+        180,
+        160,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        460,
+        320
+      ]
+    },
+    {
+      "id": "p08",
+      "first": "v013.png",
+      "second": "v014.png",
+      "source": "earthquake",
+      "kind": "horizontal_forward",
+      "expected": "aligned",
+      "offset": [
+        190,
+        0
+      ],
+      "first_overlap": [
+        190,
+        0,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        450,
+        480
+      ]
+    },
+    {
+      "id": "p09",
+      "first": "v015.png",
+      "second": "v016.png",
+      "source": "earthquake",
+      "kind": "horizontal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -173,
+        0
+      ],
+      "first_overlap": [
+        0,
+        0,
+        467,
+        480
+      ],
+      "second_overlap": [
+        173,
+        0,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p10",
+      "first": "v017.png",
+      "second": "v018.png",
+      "source": "earthquake",
+      "kind": "diagonal_forward",
+      "expected": "aligned",
+      "offset": [
+        170,
+        150
+      ],
+      "first_overlap": [
+        170,
+        150,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        470,
+        330
+      ]
+    },
+    {
+      "id": "p11",
+      "first": "v019.png",
+      "second": "v020.png",
+      "source": "earthquake",
+      "kind": "diagonal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -160,
+        -190
+      ],
+      "first_overlap": [
+        0,
+        0,
+        480,
+        290
+      ],
+      "second_overlap": [
+        160,
+        190,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p12",
+      "first": "v013.png",
+      "second": "v021.png",
+      "source": "earthquake",
+      "kind": "larger_displacement",
+      "expected": "aligned",
+      "offset": [
+        420,
+        220
+      ],
+      "first_overlap": [
+        420,
+        220,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        220,
+        260
+      ]
+    },
+    {
+      "id": "p13",
+      "first": "v013.png",
+      "second": "v022.png",
+      "source": "earthquake",
+      "kind": "zero_repeat",
+      "expected": "identical",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p14",
+      "first": "v013.png",
+      "second": "v023.png",
+      "source": "earthquake",
+      "kind": "no_overlap_x",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p15",
+      "first": "v024.png",
+      "second": "v025.png",
+      "source": "earthquake",
+      "kind": "sticky_diagonal",
+      "expected": "aligned",
+      "offset": [
+        180,
+        160
+      ],
+      "first_overlap": [
+        180,
+        160,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        460,
+        320
+      ]
+    },
+    {
+      "id": "p16",
+      "first": "v026.png",
+      "second": "v027.png",
+      "source": "requests",
+      "kind": "horizontal_forward",
+      "expected": "aligned",
+      "offset": [
+        190,
+        0
+      ],
+      "first_overlap": [
+        190,
+        0,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        450,
+        480
+      ]
+    },
+    {
+      "id": "p17",
+      "first": "v028.png",
+      "second": "v029.png",
+      "source": "requests",
+      "kind": "horizontal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -173,
+        0
+      ],
+      "first_overlap": [
+        0,
+        0,
+        467,
+        480
+      ],
+      "second_overlap": [
+        173,
+        0,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p18",
+      "first": "v030.png",
+      "second": "v031.png",
+      "source": "requests",
+      "kind": "diagonal_forward",
+      "expected": "aligned",
+      "offset": [
+        170,
+        150
+      ],
+      "first_overlap": [
+        170,
+        150,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        470,
+        330
+      ]
+    },
+    {
+      "id": "p19",
+      "first": "v032.png",
+      "second": "v033.png",
+      "source": "requests",
+      "kind": "diagonal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -160,
+        -190
+      ],
+      "first_overlap": [
+        0,
+        0,
+        480,
+        290
+      ],
+      "second_overlap": [
+        160,
+        190,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p20",
+      "first": "v026.png",
+      "second": "v034.png",
+      "source": "requests",
+      "kind": "larger_displacement",
+      "expected": "aligned",
+      "offset": [
+        420,
+        220
+      ],
+      "first_overlap": [
+        420,
+        220,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        220,
+        260
+      ]
+    },
+    {
+      "id": "p21",
+      "first": "v026.png",
+      "second": "v035.png",
+      "source": "requests",
+      "kind": "zero_repeat",
+      "expected": "identical",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p22",
+      "first": "v026.png",
+      "second": "v036.png",
+      "source": "requests",
+      "kind": "no_overlap_y",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p23",
+      "first": "v037.png",
+      "second": "v038.png",
+      "source": "requests",
+      "kind": "sticky_diagonal",
+      "expected": "aligned",
+      "offset": [
+        180,
+        160
+      ],
+      "first_overlap": [
+        180,
+        160,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        460,
+        320
+      ]
+    },
+    {
+      "id": "p24",
+      "first": "v039.png",
+      "second": "v040.png",
+      "source": "jquery",
+      "kind": "horizontal_forward",
+      "expected": "aligned",
+      "offset": [
+        190,
+        0
+      ],
+      "first_overlap": [
+        190,
+        0,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        450,
+        480
+      ]
+    },
+    {
+      "id": "p25",
+      "first": "v041.png",
+      "second": "v042.png",
+      "source": "jquery",
+      "kind": "horizontal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -173,
+        0
+      ],
+      "first_overlap": [
+        0,
+        0,
+        467,
+        480
+      ],
+      "second_overlap": [
+        173,
+        0,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p26",
+      "first": "v043.png",
+      "second": "v044.png",
+      "source": "jquery",
+      "kind": "diagonal_forward",
+      "expected": "aligned",
+      "offset": [
+        170,
+        150
+      ],
+      "first_overlap": [
+        170,
+        150,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        470,
+        330
+      ]
+    },
+    {
+      "id": "p27",
+      "first": "v045.png",
+      "second": "v046.png",
+      "source": "jquery",
+      "kind": "diagonal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -160,
+        -190
+      ],
+      "first_overlap": [
+        0,
+        0,
+        480,
+        290
+      ],
+      "second_overlap": [
+        160,
+        190,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p28",
+      "first": "v039.png",
+      "second": "v047.png",
+      "source": "jquery",
+      "kind": "larger_displacement",
+      "expected": "aligned",
+      "offset": [
+        420,
+        220
+      ],
+      "first_overlap": [
+        420,
+        220,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        220,
+        260
+      ]
+    },
+    {
+      "id": "p29",
+      "first": "v039.png",
+      "second": "v048.png",
+      "source": "jquery",
+      "kind": "zero_repeat",
+      "expected": "identical",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p30",
+      "first": "v039.png",
+      "second": "v049.png",
+      "source": "jquery",
+      "kind": "no_overlap_x",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p31",
+      "first": "v050.png",
+      "second": "v051.png",
+      "source": "jquery",
+      "kind": "sticky_diagonal",
+      "expected": "aligned",
+      "offset": [
+        180,
+        160
+      ],
+      "first_overlap": [
+        180,
+        160,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        460,
+        320
+      ]
+    },
+    {
+      "id": "p32",
+      "first": "v052.png",
+      "second": "v053.png",
+      "source": "topo",
+      "kind": "horizontal_forward",
+      "expected": "aligned",
+      "offset": [
+        190,
+        0
+      ],
+      "first_overlap": [
+        190,
+        0,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        450,
+        480
+      ]
+    },
+    {
+      "id": "p33",
+      "first": "v054.png",
+      "second": "v055.png",
+      "source": "topo",
+      "kind": "horizontal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -173,
+        0
+      ],
+      "first_overlap": [
+        0,
+        0,
+        467,
+        480
+      ],
+      "second_overlap": [
+        173,
+        0,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p34",
+      "first": "v056.png",
+      "second": "v057.png",
+      "source": "topo",
+      "kind": "diagonal_forward",
+      "expected": "aligned",
+      "offset": [
+        170,
+        150
+      ],
+      "first_overlap": [
+        170,
+        150,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        470,
+        330
+      ]
+    },
+    {
+      "id": "p35",
+      "first": "v058.png",
+      "second": "v059.png",
+      "source": "topo",
+      "kind": "diagonal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -160,
+        -190
+      ],
+      "first_overlap": [
+        0,
+        0,
+        480,
+        290
+      ],
+      "second_overlap": [
+        160,
+        190,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p36",
+      "first": "v052.png",
+      "second": "v060.png",
+      "source": "topo",
+      "kind": "larger_displacement",
+      "expected": "aligned",
+      "offset": [
+        420,
+        220
+      ],
+      "first_overlap": [
+        420,
+        220,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        220,
+        260
+      ]
+    },
+    {
+      "id": "p37",
+      "first": "v052.png",
+      "second": "v061.png",
+      "source": "topo",
+      "kind": "zero_repeat",
+      "expected": "identical",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p38",
+      "first": "v052.png",
+      "second": "v062.png",
+      "source": "topo",
+      "kind": "no_overlap_x",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p39",
+      "first": "v063.png",
+      "second": "v064.png",
+      "source": "topo",
+      "kind": "sticky_diagonal",
+      "expected": "aligned",
+      "offset": [
+        180,
+        160
+      ],
+      "first_overlap": [
+        180,
+        160,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        460,
+        320
+      ]
+    },
+    {
+      "id": "p40",
+      "first": "v065.png",
+      "second": "v066.png",
+      "source": "solar",
+      "kind": "horizontal_forward",
+      "expected": "aligned",
+      "offset": [
+        190,
+        0
+      ],
+      "first_overlap": [
+        190,
+        0,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        450,
+        480
+      ]
+    },
+    {
+      "id": "p41",
+      "first": "v067.png",
+      "second": "v068.png",
+      "source": "solar",
+      "kind": "horizontal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -173,
+        0
+      ],
+      "first_overlap": [
+        0,
+        0,
+        467,
+        480
+      ],
+      "second_overlap": [
+        173,
+        0,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p42",
+      "first": "v069.png",
+      "second": "v070.png",
+      "source": "solar",
+      "kind": "diagonal_forward",
+      "expected": "aligned",
+      "offset": [
+        170,
+        150
+      ],
+      "first_overlap": [
+        170,
+        150,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        470,
+        330
+      ]
+    },
+    {
+      "id": "p43",
+      "first": "v071.png",
+      "second": "v072.png",
+      "source": "solar",
+      "kind": "diagonal_reverse",
+      "expected": "aligned",
+      "offset": [
+        -160,
+        -190
+      ],
+      "first_overlap": [
+        0,
+        0,
+        480,
+        290
+      ],
+      "second_overlap": [
+        160,
+        190,
+        640,
+        480
+      ]
+    },
+    {
+      "id": "p44",
+      "first": "v065.png",
+      "second": "v073.png",
+      "source": "solar",
+      "kind": "larger_displacement",
+      "expected": "aligned",
+      "offset": [
+        420,
+        220
+      ],
+      "first_overlap": [
+        420,
+        220,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        220,
+        260
+      ]
+    },
+    {
+      "id": "p45",
+      "first": "v065.png",
+      "second": "v074.png",
+      "source": "solar",
+      "kind": "zero_repeat",
+      "expected": "identical",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p46",
+      "first": "v065.png",
+      "second": "v075.png",
+      "source": "solar",
+      "kind": "no_overlap_x",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p47",
+      "first": "v076.png",
+      "second": "v077.png",
+      "source": "solar",
+      "kind": "sticky_diagonal",
+      "expected": "aligned",
+      "offset": [
+        180,
+        160
+      ],
+      "first_overlap": [
+        180,
+        160,
+        640,
+        480
+      ],
+      "second_overlap": [
+        0,
+        0,
+        460,
+        320
+      ]
+    },
+    {
+      "id": "p48",
+      "first": "v000.png",
+      "second": "v013.png",
+      "source": "weather+earthquake",
+      "kind": "unrelated_sources",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p49",
+      "first": "v026.png",
+      "second": "v039.png",
+      "source": "requests+jquery",
+      "kind": "unrelated_sources",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p50",
+      "first": "v052.png",
+      "second": "v065.png",
+      "source": "topo+solar",
+      "kind": "unrelated_sources",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p51",
+      "first": "v078.png",
+      "second": "v079.png",
+      "source": "controlled-repeat",
+      "kind": "periodic_ambiguity",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p52",
+      "first": "v080.png",
+      "second": "v081.png",
+      "source": "controlled-overlay",
+      "kind": "no_motion_changed_overlay",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    },
+    {
+      "id": "p53",
+      "first": "v000.png",
+      "second": "v082.png",
+      "source": "controlled-crop",
+      "kind": "dimension_mismatch",
+      "expected": "abstain",
+      "offset": null,
+      "first_overlap": null,
+      "second_overlap": null
+    }
+  ]
+}

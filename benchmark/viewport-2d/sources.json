@@ -1,0 +1,78 @@
+[
+  {
+    "kind": "csv",
+    "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2024/74486094789.csv",
+    "page": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc%3AC00516",
+    "license": "Public domain US federal data",
+    "credit": "NOAA NCEI GSOD, station 74486094789, 2024",
+    "lines": 367,
+    "sha256": "c16355c1c0fe4c017308d2a084d63b49fa6a93405ff3d8a765b195d23b244307",
+    "bytes": 88881,
+    "id": "weather"
+  },
+  {
+    "kind": "csv",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2025-01-01&endtime=2025-01-05&minmagnitude=3&eventtype=earthquake&catalog=us",
+    "page": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "license": "USGS public domain data, catalog=us",
+    "credit": "USGS Earthquake Catalog, fixed period 2025-01-01 to 2025-01-05",
+    "lines": 265,
+    "sha256": "c50d93a70ceabe438441ae76089bd919e8487a8bedb1925fb4d402c7509157f2",
+    "bytes": 49727,
+    "id": "earthquake"
+  },
+  {
+    "kind": "code",
+    "url": "https://raw.githubusercontent.com/psf/requests/v2.32.3/src/requests/sessions.py",
+    "page": "https://github.com/psf/requests/blob/v2.32.3/src/requests/sessions.py",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/psf/requests/blob/v2.32.3/LICENSE",
+    "credit": "Requests project, PSF, v2.32.3",
+    "lines": 831,
+    "license_sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+    "sha256": "ca44c8f145864a5b4e7c7d3b1caa25947ee44c11b0e168620556901a67244f0e",
+    "bytes": 30495,
+    "id": "requests"
+  },
+  {
+    "kind": "code",
+    "url": "https://raw.githubusercontent.com/jquery/jquery/3.7.1/src/manipulation.js",
+    "page": "https://github.com/jquery/jquery/blob/3.7.1/src/manipulation.js",
+    "license": "MIT",
+    "license_url": "https://github.com/jquery/jquery/blob/3.7.1/LICENSE.txt",
+    "credit": "OpenJS Foundation and jQuery contributors, v3.7.1",
+    "lines": 488,
+    "license_sha256": "d4db9ebe6f29f5168eac45ad713f055623ac5d0dcd5ba92da23d650ae012020d",
+    "sha256": "3047be623f31c0790fa88bca470b08a1dcd6fd0c127949753bf0b362a9176421",
+    "bytes": 12686,
+    "id": "jquery"
+  },
+  {
+    "kind": "image",
+    "page": "https://www.usgs.gov/media/images/tnmcorps-national-map-base-layer",
+    "license": "Public domain (item rights)",
+    "credit": "USGS National Geospatial Program, The National Map base layer",
+    "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/TNMC_TNM_base_layer_07July25.png",
+    "size": [
+      800,
+      800
+    ],
+    "sha256": "630561c15373324482f0442272dab0c69a39dd1430b5280e79bff0f8d14a51e5",
+    "bytes": 1125890,
+    "id": "topo"
+  },
+  {
+    "kind": "image",
+    "page": "https://science.nasa.gov/resource/our-solar-system-poster-version-a/",
+    "license": "Public domain NASA federal image (credit NASA)",
+    "credit": "NASA Solar System Exploration poster",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/p/o/poster_ss_front_a_web.jpg?w=662&h=1024&fit=clip",
+    "size": [
+      662,
+      1023
+    ],
+    "sha256": "e3bcdbb2476461c009127230931d42f6dbb6a3ba5e32d3ac0751bf6e5b7e816d",
+    "bytes": 70897,
+    "id": "solar"
+  }
+]
