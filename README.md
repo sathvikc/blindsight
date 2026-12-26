@@ -157,7 +157,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 - [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/guides/mcp.md)
+- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/fc3db21108816d6980f7562c9aa03311abd0e9fe/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
@@ -179,7 +179,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 
 <a name="what-the-scores-cover"></a>
 
-We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
+We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/fc3db21108816d6980f7562c9aa03311abd0e9fe/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
 
 ## What it deliberately won't do
 
@@ -192,7 +192,7 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/fc3db21108816d6980f7562c9aa03311abd0e9fe/CHANGELOG.md) for changes.
 
 ## License
 
