@@ -11,4 +11,16 @@ The first command returns zero decoded codes. The second returns `{"type":"QR","
 
 ![The actual independently decoded frame 2, with a visible QR code](frame-2.png)
 
-Use the same frame index when inspecting a region of an animated source. Later-frame selection supports GIF and WebP only; APNG decoder index zero is described and explicitly identified if it is a fallback image. See [the frame contract](../../docs/reference/reading-images.md#animated-raster-frames).
+Use the same frame index when inspecting a region of an animated source. Later-frame selection supports GIF, WebP and a strict noninterlaced 8-bit APNG subset. APNG decoder index zero may be a separate fallback image. See [the frame contract](../../docs/reference/reading-images.md#animated-raster-frames).
+
+## APNG fallback versus animation
+
+The generated APNG has a blue fallback image, a partially transparent red rectangle in animation frame zero, and a green rectangle in animation frame one. The fallback is not carried into the animation canvas.
+
+```sh
+blindsight examples/animation-frames/poster-apng.png -m colors -f json
+blindsight examples/animation-frames/poster-apng.png --frame-index 1 -m colors -f json
+blindsight examples/animation-frames/poster-apng.png --frame-index 2 -m colors -f json
+```
+
+Decoder indices 1 and 2 report animation indices 0 and 1. Pixels are measured on the usual white background; disposal clears the first rectangle before the second frame. The fallback and these later frames were checked against literal source pixels and Chrome WebCodecs. Partial-alpha OVER onto nontransparent pixels refuses the selected prefix rather than inventing a composite.

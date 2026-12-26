@@ -73,7 +73,7 @@ def _apng_poster(path):
     path.write_bytes(b"\x89PNG\r\n\x1a\n"+header+poster+frame+image+_chunk(b"IEND",b""))
 
 
-def test_apng_poster_notice_and_explicit_later_refusal(tmp_path):
+def test_apng_poster_notice_and_strict_later_selection(tmp_path):
     p=tmp_path/"poster.png";_apng_poster(p)
     ctx=load_context(str(p),composite_alpha=True)
     assert ctx.visual_pil.convert("RGB").getpixel((0,0))==(0,0,255)
@@ -83,9 +83,13 @@ def test_apng_poster_notice_and_explicit_later_refusal(tmp_path):
     assert view["duration_ms"] is None and view["decoder_frame_count"]==2 and view["has_default_image"]
     assert "not an animation frame" in d.to_text()
     assert _extract_from_source(str(p),modules=["colors"],crop=(0,0,.5,.5)).source_frame==view
-    for run in (lambda:extract(str(p),modules=["colors"],frame_index=1),
-                lambda:_extract_from_source(str(p),modules=["colors"],crop=(0,0,.5,.5),frame_index=1)):
-        with pytest.raises(ValueError,match="later APNG frames are unsupported"):run()
+    selected=load_context(str(p),composite_alpha=True,frame_index=1)
+    assert selected.visual_pil.getpixel((0,0))==(255,0,0)
+    later=extract(str(p),modules=["colors"],frame_index=1)
+    assert later.source_frame["animation_frame_index"]==0
+    assert later.source_frame["duration_ms"]==100
+    cropped=_extract_from_source(str(p),modules=["colors"],crop=(0,0,.5,.5),frame_index=1)
+    assert cropped.source_frame==later.source_frame
 
 
 @pytest.mark.parametrize("fmt",["gif","png","webp","tiff"])

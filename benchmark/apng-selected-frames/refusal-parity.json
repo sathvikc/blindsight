@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "case": "bad-sequence",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "bad-count",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "bad-bounds",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "bad-dispose",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "bad-blend",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "missing-ctl",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "duplicate-actl",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "unsupported-depth",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "unsupported-interlace",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "zlib-extra",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "truncated",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "trailing",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "bad-crc",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "partial-over-refuse",
+      "index": 1,
+      "python_crop_cli_refused": true
+    },
+    {
+      "case": "partial-over-refuse",
+      "index": 2,
+      "python_crop_cli_refused": true
+    }
+  ],
+  "strict_mcp_refusals": 30
+}

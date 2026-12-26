@@ -27,7 +27,7 @@ from typing import Any
 from . import __version__
 from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
-                      has_alpha_data, load_measured_source, visual_rgba, orient_visual)
+                      has_alpha_data, load_measured_image, visual_rgba, orient_visual)
 from .formatter import alpha_notice, orientation_notice, validate_budget
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order
 from .image_relation import locate_image, render_location
@@ -67,7 +67,7 @@ _SOURCE_DESC = (
 )
 
 _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "default": 0,
-               "description": "Decoder frame index; later GIF/WebP only. APNG index 0 may be a fallback image."}
+               "description": "Decoder frame index; later GIF/WebP and strict APNG. APNG index 0 may be a fallback image."}
 
 _COORDINATE_PROP = {"type": "string", "enum": ["native", "display"], "default": "native",
                     "description": "Use decoder pixels (native), or apply EXIF for still JPEG/PNG/single-page classic TIFF. Use the same choice for overview and crop."}
@@ -461,11 +461,16 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
         if crop is not None:
             from PIL import Image
+            from contextlib import ExitStack
 
             x0, y0, x1, y1 = crop
             check_frame_request(path, frame_index)
-            with Image.open(path) as img:
-                gray_key, source_orientation, source_frame = load_measured_source(img, frame_index, coordinate_frame=coordinate_frame)
+            with ExitStack() as images:
+                original = images.enter_context(Image.open(path))
+                img, gray_key, source_orientation, source_frame = load_measured_image(
+                    original, frame_index, coordinate_frame=coordinate_frame)
+                if img is not original:
+                    images.callback(img.close)
                 display = coordinate_frame == "display"
                 if display:
                     # Keep alpha/key samples until after transformation and crop.

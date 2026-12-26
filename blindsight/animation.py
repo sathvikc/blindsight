@@ -105,8 +105,8 @@ def prepare_frame(image: Image.Image, index: int = 0) -> dict[str, Any] | None:
     if index and fmt not in ("GIF", "WEBP"):
         if fmt == "PNG" and (getattr(image, "is_animated", False)
                              or getattr(image, "custom_mimetype", None) == "image/apng"):
-            raise ValueError("later APNG frames are unsupported; only decoder index 0 is measured")
-        raise ValueError("later frame selection supports GIF and WebP only")
+            raise ValueError("later APNG frames require the strict selected-frame loader")
+        raise ValueError("later frame selection supports GIF, WebP and strict APNG only")
     if index:
         w, h = image.size
         if w * h * (index + 1) > MAX_FRAME_WORK_PIXELS:
@@ -197,14 +197,18 @@ def frame_notice(scope: dict[str, Any]) -> str:
         label += f" (animation frame {scope['animation_frame_index']})"
     fields = ["only this decoded frame was analyzed"]
     count = scope["decoder_frame_count"]
+    strict_apng = scope["format"] == "APNG" and scope["decoder_frame_index"] > 0
     if count is not None:
-        fields.append(f"decoder-reported count {count}" + (" including fallback image" if scope["has_default_image"] else ""))
+        count_label = "validated frame-control count" if strict_apng else "decoder-reported count"
+        fields.append(f"{count_label} {count}" + (" including fallback image" if scope["has_default_image"] else ""))
     else:
         fields.append("total frame count unknown")
     if scope["duration_ms"] is not None:
-        fields.append(f"decoder delay {scope['duration_ms']} ms")
+        fields.append(f"{'frame-control' if strict_apng else 'decoder'} delay {scope['duration_ms']} ms")
     if scope["loop_field"] is not None:
         fields.append(f"raw loop field {scope['loop_field']} ({scope['loop_field_kind']})")
     if scope["format"] == "APNG":
-        fields.append("later APNG indices unsupported")
+        fields.append("later APNG indices use strict 8-bit selection; partial-alpha overlaps may be refused"
+                      if scope["decoder_frame_index"] == 0 else
+                      "strict APNG composition; partial-alpha overlaps refused")
     return f"source frame: {label}; " + "; ".join(fields)

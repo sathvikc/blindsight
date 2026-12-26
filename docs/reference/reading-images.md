@@ -143,9 +143,9 @@ CLI: `blindsight phone.jpg --coordinate-frame display -f json`. MCP: set `"coord
 
 ## Animated raster frames
 
-The default descriptor measures **decoder index 0 only**. JSON `source_frame` and the text notice state the measured index, role, and animation status for GIF, APNG and WebP when known or uncertain. No whole-animation conclusion follows from one frame. APNG can supply a fallback/poster at index 0, separate from its actual animation. Later APNG indices are explicitly unsupported: partial-alpha blend/disposal can be decoded incorrectly by the current dependency.
+The default descriptor measures **decoder index 0 only**. JSON `source_frame` and the text notice state the measured index, role, and animation status for GIF, APNG and WebP when known or uncertain. No whole-animation conclusion follows from one frame. APNG can supply a fallback/poster at index 0, separate from its actual animation. Explicit later APNG selection uses a separate strict subframe decoder; it never trusts the existing dependency's animation compositor for that path.
 
-To inspect one later GIF or WebP frame:
+To inspect one later GIF, WebP or supported APNG frame:
 
 ```python
 from blindsight import extract
@@ -155,4 +155,14 @@ print(d.to_json())
 
 `frame_index` is a zero-based decoder index (0–31), not a timestamp. Later selection is limited to 16 MiB compressed source files and 32 million cumulative canvas pixels through the selected index. These limits reduce work; they are not a guarantee of total memory, decode time or compressed-header safety. Invalid, oversized or unavailable indices fail instead of returning a different frame. GIF default probing reads at most a 4 MiB prefix, stops at a second image header or trailer, and does not decode later pixels or enumerate the frame count. An incomplete/malformed probe reports unknown animation status. GIF total count stays unknown.
 
-APNG and WebP `decoder_frame_count` is the decoder's reported count, not verification that every frame is decodable; APNG count includes a separate fallback image. `duration_ms` is the decoder's selected-frame delay, not actual playback pacing. `loop_field` is the raw format-specific field; `loop_field_kind` explains which field it is (GIF Netscape, APNG num_plays, WebP loop count). Do not compare them as a shared loop-count definition. A selected frame uses the existing alpha and source-coordinate rules. Legacy locate/compare operations remain frame-zero-only; still-only occurrence and viewport searches abstain on animated or uncertain GIF inputs.
+WebP and default APNG `decoder_frame_count` is the decoder's reported count. Selected later APNG validates the declared count against frame-control chunks; neither is verification that every frame is decodable. APNG count includes a separate fallback image. `duration_ms` is the selected-frame delay (raw frame-control rational delay for strict APNG), not actual playback pacing. `loop_field` is the raw format-specific field; `loop_field_kind` explains which field it is (GIF Netscape, APNG num_plays, WebP loop count). Do not compare them as a shared loop-count definition. A selected frame uses the existing alpha and source-coordinate rules.
+
+### Strict APNG later frames
+
+Strict APNG accepts local non-interlaced 8-bit grayscale, RGB, indexed, grayscale-alpha and RGBA PNGs only. Its separate fallback is not part of animation composition. It validates bounded chunks, sequence, CRC, palette/transparency, dimensions and selected compressed scanlines, then decodes each selected subframe as a still PNG.
+
+- SOURCE, opaque/transparent OVER and partial-alpha OVER onto clear pixels are exact in this subset. Any partial-alpha OVER onto a nontransparent pixel in the selected prefix is refused. All three disposal modes are supported; first-frame PREVIOUS clears the affected rectangle.
+- Additional selected APNG limits: 4 million canvas pixels, 16,384 chunks and 4,096 declared animation frames. Unselected compressed frame pixels are not verified. Hidden RGB under zero alpha is not measured.
+- The existing white matte and native coordinate rules apply; no color management, playback timing guarantee, or whole-animation claim. See the [frozen evaluation](../../benchmark/apng-selected-frames/README.md).
+
+Legacy locate/compare operations remain frame-zero-only; still-only occurrence and viewport searches abstain on animated or uncertain GIF inputs.

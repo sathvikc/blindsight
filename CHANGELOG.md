@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.28.0] — Unreleased
+
+### Added
+
+- Select later frames from supported 8-bit non-interlaced APNGs via the existing `frame_index` (Python, CLI and MCP including crops). Decode validated subframes as still PNGs and compose exact supported SOURCE/OVER/disposal operations. Refuse partial-alpha OVER onto nontransparent pixels and malformed/out-of-scope inputs. Existing index-zero pixels and JSON unchanged; the outdated APNG text notice and frame-index help now describe the restricted support. [Limits and evidence](docs/reference/reading-images.md#animated-raster-frames).
+
 ## [0.27.0] — Unreleased
 
 ### Added

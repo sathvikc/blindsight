@@ -15,7 +15,8 @@ import warnings
 import numpy as np
 from PIL import Image
 
-from .animation import check_frame_request, finish_frame, prepare_frame
+from .animation import (MAX_SELECTED_SOURCE_BYTES, check_frame_request,
+                        finish_frame, prepare_frame)
 
 
 DEFAULT_OCR_WORD_LIMIT = 80
@@ -355,6 +356,51 @@ def load_measured_source(image: Image.Image, frame_index: int = 0, *,
     return gray_key, display_orientation(image, view) if display else view, frame_scope
 
 
+def load_measured_image(image: Image.Image, frame_index: int = 0, *,
+                        coordinate_frame: str = "native"):
+    """Return the measured image plus source metadata.
+
+    The legacy still/GIF/WebP path retains its original decoder image. A
+    selected APNG uses an independently composited RGBA canvas instead of
+    Pillow's APNG animation blending. The caller owns both open images.
+    """
+    validate_coordinate_frame(coordinate_frame, frame_index)
+    if (frame_index and image.format == "PNG"
+            and (getattr(image, "is_animated", False)
+                 or getattr(image, "custom_mimetype", None) == "image/apng")):
+        from .apng import decode_apng
+
+        check_image_size(image)
+        fp = getattr(image, "fp", None)
+        if fp is None:
+            raise ValueError("selected APNG source bytes unavailable")
+        position = fp.tell()
+        try:
+            fp.seek(0)
+            raw = fp.read(MAX_SELECTED_SOURCE_BYTES + 1)
+        finally:
+            fp.seek(position)
+        selected, scope = decode_apng(raw, frame_index)
+        # Keep original decoder-exposed source metadata, but never carry
+        # stale frame-local transparency, rectangle, disposal or timing
+        # fields into the reconstructed canvas. The raw eXIf chunk, when
+        # present after IDAT, is supplied by the bounded parser.
+        selected.format = "PNG"
+        metadata = {k: v for k, v in image.info.items()
+                    if k not in ("transparency", "duration", "loop", "default_image",
+                                 "bbox", "disposal", "blend")}
+        metadata.update(selected.info)
+        metadata.update(duration=scope["duration_ms"], loop=scope["loop_field"])
+        selected.info = metadata
+        try:
+            gray_key, orientation, _ = load_measured_source(selected)
+        except Exception:
+            selected.close()
+            raise
+        return selected, gray_key, orientation, scope
+    return image, *load_measured_source(image, frame_index, coordinate_frame=coordinate_frame)
+
+
 def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native") -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
@@ -372,7 +418,11 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     pil_original = Image.open(path)
     try:
         if composite_alpha:
-            gray_key, source_orientation, source_frame = load_measured_source(pil_original, frame_index, coordinate_frame=coordinate_frame)
+            measured, gray_key, source_orientation, source_frame = load_measured_image(
+                pil_original, frame_index, coordinate_frame=coordinate_frame)
+            if measured is not pil_original:
+                pil_original.close()
+                pil_original = measured
         else:
             check_image_size(pil_original)
             reject_decoder_oriented_tiff(pil_original)
