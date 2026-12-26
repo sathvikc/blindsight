@@ -1,6 +1,6 @@
 # Visual-to-text holdout
 
-Research only. **No model has answered this holdout yet.** Nothing here changes BlindSight's package, API, defaults or version. This tests whether a small text model really gains information from a compact visual representation rather than guessing from the question alone.
+Research only. **Frozen before model evaluation.** See the [completed Luna/Terra Low holdout result](results/luna-terra-low/README.md). Nothing here changes BlindSight's package, API, defaults or version. This tests whether a small text model really gains information from a compact visual representation rather than guessing from the question alone.
 
 ## Design
 
