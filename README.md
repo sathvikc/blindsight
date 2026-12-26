@@ -132,6 +132,14 @@ if result.available:
 
 The states describe visible interior ink, not whether a user selected something. See [what the states mean](https://github.com/sathvikc/blindsight/blob/149351b86bbd013e99bdc23d0e9afe9dfdc57210/docs/reference/control-marks.md) and [measured results, including missed marks](https://github.com/sathvikc/blindsight/blob/149351b86bbd013e99bdc23d0e9afe9dfdc57210/benchmark/control-proposal-only/README.md).
 
+## Experimental indexed color
+
+```sh
+blindsight examples/indexed-color/simple.png -m indexed_color
+```
+
+A small letter grid maps coarse color placement to an RGB legend. For example, `a=#002b5c/sky blue` means cells marked `a` represent that quantized RGB color. The default descriptor stays unchanged; this does not identify objects or people. [See actual output and the limits](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/reference/indexed-color.md).
+
 ## What it extracts
 
 | Task | Module |
@@ -140,28 +148,29 @@ The states describe visible interior ink, not whether a user selected something.
 | Estimate the outline of a marked sheet (opt-in) | `page_outline` |
 | Read text or drawn tables | `ocr`, `tables` |
 | Decode QR and supported barcodes | `codes` |
+| See coarse color placement (experimental opt-in) | `indexed_color` |
 | Inspect colors, regions and contour shapes | `colors`, `regions`, `structure`, `shapes` |
 | Measure box connections and enclosures (opt-in) | `diagram`, `containment`, `scoped_diagram` |
 | Check image size, face detections and metadata | `stats`, `faces`, `exif` |
 
-Omit the module selector for defaults; `layout` is derived from OCR and regions. [Full module reference](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/docs/reference/modules.md).
+Omit the module selector for defaults; `layout` is derived from OCR and regions. [Full module reference](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/reference/modules.md).
 
 [Query observed words along box connections](https://github.com/sathvikc/blindsight/blob/c68d69877f6809ecd405402c15381b82a1eb2410/docs/reference/geometry.md#find-a-route-between-observed-words-python) in Python. It recovered only 2/11 expected public paths in a [newly annotated evaluation](https://github.com/sathvikc/blindsight/blob/c68d69877f6809ecd405402c15381b82a1eb2410/benchmark/word_diagram_labels/README.md).
 
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/docs/guides/mcp.md)
+- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
@@ -183,7 +192,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 
 <a name="what-the-scores-cover"></a>
 
-We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/7a180a6c2da128a9736c047142868ce8af3a6bbb/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
+We test extraction against labelled images and keep the failures visible. The scoped diagram module recovered 14/15 synthetic positive routes versus 0/15 for the baseline; its public-image positive results did not improve. See [results and limitations](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/benchmark/scoped_diagrams/README.md) and the [benchmark index](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/reference/benchmarks.md). These measurements are not proof of broad image understanding.
 
 ## What it deliberately won't do
 
@@ -196,7 +205,7 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/69c1de3c8c64638a0861d32f2bcd2a1413dc7c9b/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/CHANGELOG.md) for changes.
 
 ## License
 
