@@ -1,0 +1,68 @@
+[
+  {
+    "id": "twemoji",
+    "repo": "twitter/twemoji",
+    "commit": "bad3bceeafc901ace42a3dfe0421db6388daafb9",
+    "license": "CC-BY-4.0",
+    "license_path": "LICENSE-GRAPHICS",
+    "credit": "Twitter, Inc. and Twemoji contributors",
+    "category": "color illustration",
+    "target": "assets/72x72/1f3a8.png",
+    "distractor": "assets/72x72/1f3ad.png"
+  },
+  {
+    "id": "noto",
+    "repo": "googlefonts/noto-emoji",
+    "commit": "8998f5dd683424a73e2314a8c1f1e359c19e8742",
+    "license": "Apache-2.0",
+    "license_path": "svg/LICENSE",
+    "credit": "Google LLC / Noto Emoji contributors",
+    "category": "color illustration",
+    "target": "svg/emoji_u1f680.svg",
+    "distractor": "svg/emoji_u1f6f0.svg"
+  },
+  {
+    "id": "openmoji",
+    "repo": "hfg-gmuend/openmoji",
+    "commit": "122132b88b586f31f75e50794908a81c9718314e",
+    "license": "CC-BY-SA-4.0",
+    "license_path": "LICENSE.txt",
+    "credit": "All emojis designed by OpenMoji – the open-source emoji and icon project",
+    "category": "color illustration",
+    "target": "color/72x72/1F98B.png",
+    "distractor": "color/72x72/1F41B.png"
+  },
+  {
+    "id": "bootstrap",
+    "repo": "twbs/icons",
+    "commit": "6cfbca3118744b2f112eec7620aaf6fd0ec11465",
+    "license": "MIT",
+    "license_path": "LICENSE",
+    "credit": "The Bootstrap Authors",
+    "category": "UI icon",
+    "target": "icons/cloud-arrow-down.svg",
+    "distractor": "icons/cloud-arrow-up.svg"
+  },
+  {
+    "id": "material",
+    "repo": "google/material-design-icons",
+    "commit": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+    "license": "Apache-2.0",
+    "license_path": "LICENSE",
+    "credit": "Google LLC / Material Design Icons contributors",
+    "category": "UI icon",
+    "target": "png/action/settings/materialicons/48dp/2x/baseline_settings_black_48dp.png",
+    "distractor": "png/action/settings_applications/materialicons/48dp/2x/baseline_settings_applications_black_48dp.png"
+  },
+  {
+    "id": "tabler",
+    "repo": "tabler/tabler-icons",
+    "commit": "169bd1f5f60ebfd2db9c9f74b8eb0f10fd860621",
+    "license": "MIT",
+    "license_path": "LICENSE",
+    "credit": "Paweł Kuna / Tabler contributors",
+    "category": "diagram-style symbol",
+    "target": "icons/outline/hierarchy.svg",
+    "distractor": "icons/outline/hierarchy-2.svg"
+  }
+]

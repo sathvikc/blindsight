@@ -1,0 +1,41 @@
+{
+  "base_commit": "1d26199a5a672bed29b45e9e37cbfe84aa220fc3",
+  "base_tree": "2e63fd2dd8d1d215d6caa2f609b554f685ae30e5",
+  "runtime_version": "0.28.0",
+  "scope": "research and docs only",
+  "pre_measurement_sha256": {
+    "PROTOCOL.md": "12c00a441b9f98d05cd5883c5ad97ceda5a4be0090a062d25be90294347fac30",
+    "sources.json": "fbea4dcd67809a9c6ee12140b3bd9f0c8e2d4843c1f2b9db3eb5c35ff36200da",
+    "capture.cjs": "ea2c959085907ed174f6cd3ded69723448dbac91ce75116fbe661ba7a2044ee1",
+    "controls.py": "f02536369506bb75da00f5ba3fda77912aa1d46f7611b9f0077a7a6db5ed3c28",
+    "download.py": "167d0176a2c30daafe0e4499f177dd9ac3a3925204730a02871baa063a03ca15",
+    "measure.py": "f16eb874015394bbdc29c995271ad2b7e4cc887198b835114c9f6c53920ed0af",
+    "freeze.json": "11cdeb4b40823144a4723bcfe3bfc1ccc1ed3ba9763188d74e03585599b1eac1"
+  },
+  "raw_results_sha256": "bbd0f5036e43fe89c6787f83d040625abaea85d58c8c66a28fc6efed61420f3c",
+  "raw_results_rows": 168,
+  "browser_capture_repeat_manifest_byte_equal": true,
+  "pytest": {
+    "passed": 1434,
+    "warnings": 13,
+    "seconds": 93.3
+  },
+  "wheel": {
+    "members_equal": 46,
+    "runtime_members_equal": 40,
+    "base_sha256": "c7a461b491f94783a5bce59325d358700f49b17251aedf9af7874353f5b1d3ab",
+    "research_sha256": "c478cb74584f92dccbc37811c112a1a9ee082aecc186c7db8253e7a92d9f8b62",
+    "note": "Whole wheel SHA differs due zip timestamps; every member byte equal including metadata and RECORD."
+  },
+  "installed": {
+    "version": "0.28.0",
+    "python_cli_equal": 52,
+    "mcp_std_io_equal": 104,
+    "strict_schema_validated": 52,
+    "statuses": [
+      "abstain",
+      "matches",
+      "no_match"
+    ]
+  }
+}
