@@ -115,3 +115,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** actual P3, Adobe RGB and eciRGB photographs/graphics have different raw codes and display sRGB values. The eight observed supported sources agreed with the browser within one sampled channel code after conversion, while decoded values could be materially different.
 - **Alternatives:** always convert (breaks decoded color facts and exact-color/pairwise workflows), assume sRGB on untagged files (unverified), or accept all ICC transforms. The actual CMYK fixture and controlled CMYK patch did not meet the independently frozen browser gate despite agreement with ImageMagick, so printer/LUT profiles are deliberately out of scope.
 - **Trade-off:** explicit profile/decode bounds, extra local transform and full-raster memory; refuse rather than silently substitute unsupported colors. The independent browser comparison covers sampled code values, not every ICC profile, HDR, display device or file safety. [Evidence](../../benchmark/icc-display/README.md).
+
+## Experimental indexed color (0.30.0)
+
+- **Decision:** retain the original indexed RGB grid as an explicitly selected experimental module. It reuses the shared bounded visual RGB view, then applies the fixed researched 320px/475-cell/12-color preset. No inferred interpretation, new default or model dependency.
+- **Reason:** some diagram and spatial questions benefit from spatial evidence beyond a measured summary; the lower-model studies were mixed, so neither a default nor a general vision claim is justified.
+- **Alternative:** a separate standalone format or a more elaborate named grid would introduce extra presentation plumbing or change the studied representation. The existing module/whole-section budget contract already handles text and JSON.
+- **Trade-off:** samples average and quantize colors; the normal 1600px working cap makes some large original-file bodies differ from direct research normalization. Exact canonical body parity, differences and limits are recorded in [integration evidence](../../benchmark/indexed-color/README.md).

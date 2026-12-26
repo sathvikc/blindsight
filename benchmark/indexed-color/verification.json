@@ -1,0 +1,49 @@
+{
+  "full_suite": {
+    "passed": 1503,
+    "warnings": 14,
+    "elapsed_seconds": 170.22
+  },
+  "focused_pillow_13": 24,
+  "focused_pillow_10_4": 24,
+  "installed": {
+    "version": "0.30.0",
+    "python_cli_json_text_exact": 20,
+    "canonical_exact_judged_payload": 12,
+    "crop_static_module_exact": 12,
+    "explicit_view_cases": 5,
+    "normal_and_strict_mcp_json_exact": 64,
+    "strict_schema_validations": 32,
+    "normal_mcp_text_exact": 33,
+    "strict_text_refused": 1,
+    "default_python_base_candidate_cli_text_json_mcp_exact": 10,
+    "archived_geometry_exact": 236,
+    "archived_descriptors_exact": 8
+  },
+  "wheel_base_candidate": {
+    "base_entries": 47,
+    "candidate_entries": 48,
+    "unchanged_entry_contents": 40,
+    "changed_paths": [
+      "blindsight/__init__.py",
+      "blindsight/cli.py",
+      "blindsight/extractor.py",
+      "blindsight/mcp_server.py",
+      "blindsight/modules/__init__.py",
+      "dist-info/METADATA",
+      "dist-info/RECORD"
+    ],
+    "added_paths": [
+      "blindsight/modules/indexed_color.py"
+    ],
+    "removed_paths": [],
+    "requires_dist_exact": true,
+    "archive_sha256": [
+      "620c48d4c2e14b91913e1f1f3408e90c591f7c378f0bbe7952692844147372c3",
+      "122542b4b7dbed4e9122c20504ccd160b1f2dc9f310c39d0ad415a9bf2c3cbc3"
+    ]
+  },
+  "archive_comparator": "Existing alpha-view archive comparator (no source re-decoding): unchanged except elapsed time.",
+  "new_model_calls": 0,
+  "token_counts": "not measured"
+}

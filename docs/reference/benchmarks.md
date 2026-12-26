@@ -69,3 +69,5 @@ The [canvas-color evidence study](../../benchmark/canvas-color-evidence/README.m
 The [relative local sharpness study](../../benchmark/relative-sharpness/README.md) found the proposed matched-region frequency candidate inferior to standard normalized gradient comparisons; resize and noise-plus-blur confounds persisted. No optical sharpness detector or new runtime API was introduced.
 
 The [calibrated bar-endpoint study](../../benchmark/calibrated-bar-evidence/README.md) converts caller-confirmed linear axis ticks and existing exact color components to approximate values: 38/38 eligible real endpoints within the frozen raster/rounding tolerance. The proposed occupancy projection failed on confidence-line overlays. No automatic chart parser or new runtime API.
+
+The [experimental indexed-color integration study](../../benchmark/indexed-color/README.md) reproduces the exact original palette text bodies on 12 canonical prior-study images; nine larger original inputs differ after the existing working-raster cap. No new model or broad visual-accuracy claim.

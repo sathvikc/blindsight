@@ -1,0 +1,481 @@
+{
+  "research_commit": "78f4f528b14dd7c5b9ac35775140fac7249eeebf",
+  "original_encoder_sha256": "3292130aed0ff5f5fe20d8c07c549ffe030e558030cc2dbc87ce59fb87b398e5",
+  "original_normalizer_sha256": "7b6d3f18d048fc5fc7e1d59de501be9edaf49c125951c668b9e8ca28fcbbab3c",
+  "research_packet_sha256": {
+    "packet-1": "83964e13a6163a058867d58488a90f502c0272cd6de2302fd9a1f7f841b50cbc",
+    "packet-2": "c9e2c12373e03f2f896bc39bdf87adca97b5b2ae77eb3c938bbe556495bfe6ff",
+    "packet-3": "909cf6709845c4afb391b9b42b301404c1928c0330e8fa33aebd7847aae39c3c",
+    "packet-4": "f1dce06c9905e46a619bdd09ece020c2eabcad56842fffec357df86fdc61a8ee"
+  },
+  "cases": [
+    {
+      "source": {
+        "id": "q01",
+        "stratum": "animal",
+        "file": "animal-1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Picography-dog-looking-out-window-1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Picography-dog-looking-out-window-1.jpg",
+        "source_sha256": "9148e479b0fa892f33d5c8fb177987b4d12035d2fa6fef9c311e2c17ab27d24d",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Picography",
+          "Credit": "https://picography.co/dog-looking-out-window/",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          4896,
+          3264
+        ],
+        "title": "File:Picography-dog-looking-out-window-1.jpg",
+        "candidate_id": "animal-1"
+      },
+      "canonical": {
+        "png_sha256": "adfbac404ef0ca403166e6e3f21dbed84a14af495d5ab43104b6060dcc6b223a",
+        "rgb_sha256": "4ed38d839dd1f769cf71cd00657f3496874c1f966da0ef838c0908921c05388f",
+        "size": [
+          320,
+          213
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-1",
+        "item": "7",
+        "body_sha256": "88d54e487ddc836beb54a0267962a689ea033dbcf17f2ff290e6d6526af442fc",
+        "body_bytes": 712
+      }
+    },
+    {
+      "source": {
+        "id": "q03",
+        "stratum": "animal",
+        "file": "animal-3.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:ARS_Megachile_rotundata.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/ARS_Megachile_rotundata.jpg",
+        "source_sha256": "1e8c55589697438440d1aa2f8045646701ad9bfed1137675af31bff27efa9f77",
+        "license": "Public domain",
+        "license_url": null,
+        "rights_metadata": {
+          "Artist": "",
+          "Credit": "",
+          "UsageTerms": "Public domain",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          1803,
+          2700
+        ],
+        "title": "File:ARS Megachile rotundata.jpg",
+        "candidate_id": "animal-3"
+      },
+      "canonical": {
+        "png_sha256": "6de5864bd586b626372a05d1fdf4fc5070e7230b904c5c12b35cf0e6b90b1fa8",
+        "rgb_sha256": "ba68674a25d545e4e6085e0a77bd4d144d65516d927d79b033f6b86bbb27dd05",
+        "size": [
+          214,
+          320
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-4",
+        "item": "9",
+        "body_sha256": "519281d9b350b92452f0f3e075ca752985df6fdf69bddc0cb2f99fadef713c2c",
+        "body_bytes": 740
+      }
+    },
+    {
+      "source": {
+        "id": "q05",
+        "stratum": "human_pose",
+        "file": "human_pose-1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Person_walking_in_a_snowstorm_in_Quebec_City.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Person_walking_in_a_snowstorm_in_Quebec_City.jpg",
+        "source_sha256": "bc60b85a33be4d6141f26e43424f7fae587d9ad7cd69a4a228890757aee43338",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Wilfredo Rodr\u00edguez (Wilfredor)",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          6346,
+          4231
+        ],
+        "title": "File:Person walking in a snowstorm in Quebec City.jpg",
+        "candidate_id": "human_pose-1"
+      },
+      "canonical": {
+        "png_sha256": "f60b60426b3f1117e66269eed4a0145daf01a3705be5e666f47907869162aa56",
+        "rgb_sha256": "5d20b1bceb85db047bd1ed41194351799310a18e25b420ecf1de98d7817104aa",
+        "size": [
+          320,
+          213
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-1",
+        "item": "14",
+        "body_sha256": "5577316b733a49c477cc4aefa28198ec2fd956e87d0f78fb4367405366f821df",
+        "body_bytes": 716
+      }
+    },
+    {
+      "source": {
+        "id": "q07",
+        "stratum": "human_pose",
+        "file": "human_pose-3.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:US_Navy_100511-N-6932B-111_Lt._Melanie_Monts_de_Oca,_a_Navy_competitor,_dives_off_a_platform_while_practicing_for_her_upcoming_swimming_competitions.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/US_Navy_100511-N-6932B-111_Lt._Melanie_Monts_de_Oca%2C_a_Navy_competitor%2C_dives_off_a_platform_while_practicing_for_her_upcoming_swimming_competitions.jpg",
+        "source_sha256": "e9dcf9de910073c95d818d45d902ddb0ab325f06ee335d543899eb14c5800654",
+        "license": "Public domain",
+        "license_url": null,
+        "rights_metadata": {
+          "Artist": "U.S. Navy photo by Mass Communication Specialist 1st Class R. Jason Brunson",
+          "Credit": "This image was released by the United States Navy with the ID 100511-N-6932B-111 (next).\nThis tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.\n\n\n\u0627\u0644\u0639\u0631\u0628\u064a\u0629\u00a0\u2219 \u09ac\u09be\u0982\u09b2\u09be\u00a0\u2219 \nBahasa Indonesia\u00a0\u2219 \nBahaso Jambi\u00a0\u2219 \nDeutsch\u00a0\u2219 Deutsch (Sie-Form)\u00a0\u2219 English\u00a0\u2219 espa\u00f1ol\u00a0\u2219 euskara\u00a0\u2219 \u0641\u0627\u0631\u0633\u06cc\u00a0\u2219 fran\u00e7ais\u00a0\u2219 italiano\u00a0\u2219 \u65e5\u672c\u8a9e\u00a0\u2219 \ud55c\uad6d\uc5b4\u00a0\u2219 \u043c\u0430\u043a\u0435\u0434\u043e\u043d\u0441\u043a\u0438\u00a0\u2219 \u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02\u00a0\u2219 Plattd\u00fc\u00fctsch\u00a0\u2219 Nederlands\u00a0\u2219 polski\u00a0\u2219 \u067e\u069a\u062a\u0648\u00a0\u2219 portugu\u00eas\u00a0\u2219 \u0440\u0443\u0441\u0441\u043a\u0438\u0439\u00a0\u2219 sloven\u0161\u010dina\u00a0\u2219 svenska\u00a0\u2219 T\u00fcrk\u00e7e\u00a0\u2219 \u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\u00a0\u2219 \u7b80\u4f53\u4e2d\u6587\u00a0\u2219 \u7e41\u9ad4\u4e2d\u6587\u00a0\u2219 +/\u2212",
+          "UsageTerms": "Public domain",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          2100,
+          1208
+        ],
+        "title": "File:US Navy 100511-N-6932B-111 Lt. Melanie Monts de Oca, a Navy competitor, dives off a platform while practicing for her upcoming swimming competitions.jpg",
+        "candidate_id": "human_pose-3"
+      },
+      "canonical": {
+        "png_sha256": "3a80f1e9fd4c59cf17fb34581f676eb4965cdbd7f4408c66fa5544a64dbfdd76",
+        "rgb_sha256": "d4d4c4f1d320ef6b05487f2be0e087cd6ad6462238931f3268c907d500d2f466",
+        "size": [
+          320,
+          184
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-3",
+        "item": "20",
+        "body_sha256": "1561e1f36014ea745adee52a66a304462dc637618345034f9428347563f5bd4b",
+        "body_bytes": 726
+      }
+    },
+    {
+      "source": {
+        "id": "q09",
+        "stratum": "object",
+        "file": "object-1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Firefighting_tools_at_Yotsuya_museum_2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Firefighting_tools_at_Yotsuya_museum_2.jpg",
+        "source_sha256": "1eeb3a94c8aede535277548f52eeecfd652764271dc9d5d1d9832afc73281d8f",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Syced",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          4080,
+          3072
+        ],
+        "title": "File:Firefighting tools at Yotsuya museum 2.jpg",
+        "candidate_id": "object-1"
+      },
+      "canonical": {
+        "png_sha256": "299d282a1a3cb88045deb11377230ab4780193c7c84160c48144a9c1cff1ca83",
+        "rgb_sha256": "a19d94c7401ac7ae272bc19f1ae49aeb05b2abc63b88900aca7cdec112a3e7ee",
+        "size": [
+          320,
+          241
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-2",
+        "item": "7",
+        "body_sha256": "254f72209eb6d3700c23a33af16b683e620fec7b63fd2331458bec17685e45f9",
+        "body_bytes": 765
+      }
+    },
+    {
+      "source": {
+        "id": "q10",
+        "stratum": "object",
+        "file": "object-2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tools_and_utensils_in_the_Yunnan_Nationalities_Museum_-DSC03688.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tools_and_utensils_in_the_Yunnan_Nationalities_Museum_-DSC03688.jpg",
+        "source_sha256": "bcaf3ae67c46e59e41efe4ce1e35ef4e4cece3619d7b870c2fc0fb3ab3557329",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Daderot",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          4320,
+          3240
+        ],
+        "title": "File:Tools and utensils in the Yunnan Nationalities Museum -DSC03688.jpg",
+        "candidate_id": "object-2"
+      },
+      "canonical": {
+        "png_sha256": "a9648d2f021969262c49ab2f4a37554389423839441439e3038547f393c206d7",
+        "rgb_sha256": "b242c7254fb9f6f46f2e199c61e70a6fa6fb6032a5624a80183042581c27e63a",
+        "size": [
+          320,
+          240
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-4",
+        "item": "15",
+        "body_sha256": "20ef6abc484f036f0e307b91b0eca5c11ccf3dbf27a97281bd7ff501ec41acc3",
+        "body_bytes": 749
+      }
+    },
+    {
+      "source": {
+        "id": "q13",
+        "stratum": "diagram",
+        "file": "diagram-1.svg",
+        "page": "https://commons.wikimedia.org/wiki/File:4-set_Euler_diagram_in_blue_transparent_01.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/4-set_Euler_diagram_in_blue_transparent_01.svg",
+        "source_sha256": "5802f5c332c3878d6badbbf4c83f04bf8af5681997e9d55d970f1c5584cace5a",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Amousey",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          512,
+          512
+        ],
+        "title": "File:4-set Euler diagram in blue transparent 01.svg",
+        "candidate_id": "diagram-1"
+      },
+      "canonical": {
+        "png_sha256": "c1b5595c6ef065c86031266a11f74423bd5fcd0c744dc8b30e1ccf6e0c4ce934",
+        "rgb_sha256": "641856b3fc196b638d49946ce4440c70208630dbf145cdbec0dff83c08b93a97",
+        "size": [
+          320,
+          320
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-1",
+        "item": "5",
+        "body_sha256": "79f5efc5aeccbd22fec58df71577ff49b3d5b3cbfeea993499214eacdf810ef6",
+        "body_bytes": 769
+      }
+    },
+    {
+      "source": {
+        "id": "q16",
+        "stratum": "diagram",
+        "file": "diagram-5.png",
+        "page": "https://commons.wikimedia.org/wiki/File:Extranet_Diagram.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Extranet_Diagram.png",
+        "source_sha256": "f718500888d60dd6517d9837d5b4db8016b16fb99acf820fb6266ea9005bd4ff",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Slade74",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          445,
+          445
+        ],
+        "title": "File:Extranet Diagram.png",
+        "candidate_id": "diagram-5"
+      },
+      "canonical": {
+        "png_sha256": "0f933adff29e6839cf849622e81121bb0c0e3939a4153ea99e3951b1ce860636",
+        "rgb_sha256": "aa4a727c106773ac609b11e74e8ef12509c115ffa591e2753b969c39ec70c761",
+        "size": [
+          320,
+          320
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-3",
+        "item": "13",
+        "body_sha256": "3f21bd4af647e40832cbd76de0e0005eb0cfef4e9ae707eab5dedf15d360112f",
+        "body_bytes": 750
+      }
+    },
+    {
+      "source": {
+        "id": "q17",
+        "stratum": "color_spatial",
+        "file": "color_spatial-1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Colorful_Street_View_in_Kassel.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Colorful_Street_View_in_Kassel.jpg",
+        "source_sha256": "450ac7a157a005b160169e284d7209ff72b56761f1bb09cc5bb6ad8047bf6d18",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Sabaya95",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          3947,
+          5920
+        ],
+        "title": "File:Colorful Street View in Kassel.jpg",
+        "candidate_id": "color_spatial-1"
+      },
+      "canonical": {
+        "png_sha256": "7f94cdee9efcc1bd16433f141ad9cbb104ed9068287e143aefddf0f60e95a526",
+        "rgb_sha256": "d8fe3aefc859cbe068705f916bca5f216e2f91d2e7e4389ea7e8e713a292c8d8",
+        "size": [
+          213,
+          320
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-2",
+        "item": "17",
+        "body_sha256": "eb2c7262252a461479bca7b84308aecd5935e5db2085be7f939db394e0a87949",
+        "body_bytes": 759
+      }
+    },
+    {
+      "source": {
+        "id": "q18",
+        "stratum": "color_spatial",
+        "file": "color_spatial-3.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Colorful_umbrellas_over_the_Szinva_Bridge_01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Colorful_umbrellas_over_the_Szinva_Bridge_01.jpg",
+        "source_sha256": "f08a1d48acd20694cfbb52d496ab98006c4f5ceb7433ac31f8e09f3e52e0057e",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Szalax",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          2297,
+          1292
+        ],
+        "title": "File:Colorful umbrellas over the Szinva Bridge 01.jpg",
+        "candidate_id": "color_spatial-3"
+      },
+      "canonical": {
+        "png_sha256": "0d174fb74e28925208a9dac9eb5e47bde9ff290bc60ab1d3d218a5e198c702e2",
+        "rgb_sha256": "c842a62dc5c445cb033596b6177dd77333dc7fce9da015c1f0281e1c7c7c74d4",
+        "size": [
+          320,
+          180
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-1",
+        "item": "28",
+        "body_sha256": "938c9b286db8574ddc6a6ba29900dd9fb9eecefa408778c5d158ff8bcbec1ea4",
+        "body_bytes": 737
+      }
+    },
+    {
+      "source": {
+        "id": "q21",
+        "stratum": "composition",
+        "file": "composition-1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Architectural_elements_of_Beverley_Minster_(interior)_(1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Architectural_elements_of_Beverley_Minster_%28interior%29_%281%29.jpg",
+        "source_sha256": "7d48691dcc15ac82348a93283176ab3f669ec356fc77335cb0e7a385f1cccdef",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Immanuel Giel",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          4096,
+          3072
+        ],
+        "title": "File:Architectural elements of Beverley Minster (interior) (1).jpg",
+        "candidate_id": "composition-1"
+      },
+      "canonical": {
+        "png_sha256": "975546b3b050835240f11dd52420b0d79ec269b2f41fd358e7cc9d914c5db86f",
+        "rgb_sha256": "5c651ea33f2fa0171e819f7e065a21eb47b66333ad78dcbfddb51b59d9a854d9",
+        "size": [
+          320,
+          240
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-1",
+        "item": "1",
+        "body_sha256": "65ce8036689855771b6aae8651491606abe876e48deb27bdb24a4651ffc33ee4",
+        "body_bytes": 758
+      }
+    },
+    {
+      "source": {
+        "id": "q22",
+        "stratum": "composition",
+        "file": "composition-2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Architectural_interior_with_ceiling.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Architectural_interior_with_ceiling.jpg",
+        "source_sha256": "8702809576c36dbd4d890ff96705bbe8d4c30a0421a75f77ca06a12b6b1c9868",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "rights_metadata": {
+          "Artist": "Gapik51",
+          "Credit": "Own work",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "Restrictions": "",
+          "AttributionRequired": "false"
+        },
+        "encoded_size": [
+          844,
+          1500
+        ],
+        "title": "File:Architectural interior with ceiling.jpg",
+        "candidate_id": "composition-2"
+      },
+      "canonical": {
+        "png_sha256": "be456093e16c6dd3ed9415ad11b4f606e630858cdc506a4716a152fbc3d35d74",
+        "rgb_sha256": "282ae9b0f150182155778ef0b6e2c29e1c166c037a23fc76ed60c5db1d1ffd2b",
+        "size": [
+          180,
+          320
+        ]
+      },
+      "palette_payload": {
+        "packet": "packet-3",
+        "item": "24",
+        "body_sha256": "064f4afa8d41553ad915872144588bde8fbd40c392a45c10f0f1599dc1752d98",
+        "body_bytes": 697
+      }
+    }
+  ]
+}

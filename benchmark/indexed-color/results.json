@@ -1,0 +1,454 @@
+{
+  "versions": {
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "mupdf": "1.26.6"
+  },
+  "peak_process_rss_kib": 737460,
+  "rows": [
+    {
+      "id": "q01",
+      "stratum": "animal",
+      "rasterized_source": false,
+      "canonical_png_sha256": "adfbac404ef0ca403166e6e3f21dbed84a14af495d5ab43104b6060dcc6b223a",
+      "canonical_body_sha256": "88d54e487ddc836beb54a0267962a689ea033dbcf17f2ff290e6d6526af442fc",
+      "canonical_body_bytes": 712,
+      "canonical_grid_size": [
+        27,
+        17
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1139,
+      "original_size": [
+        4896,
+        3264
+      ],
+      "original_working_size": [
+        1600,
+        1067
+      ],
+      "original_sample_size": [
+        320,
+        213
+      ],
+      "original_grid_size": [
+        27,
+        17
+      ],
+      "original_body_bytes": 710,
+      "original_data_compact_bytes": 1137,
+      "original_body_sha256": "d822d90a05fc394d4c8d37768161bd55d52f322cb714075b0f5a6dbce188cc27",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 0.5548293391430646,
+      "full_original_extract_ms": 448.64445799998975,
+      "module_only_median_ms": 11.76964950002457
+    },
+    {
+      "id": "q03",
+      "stratum": "animal",
+      "rasterized_source": false,
+      "canonical_png_sha256": "6de5864bd586b626372a05d1fdf4fc5070e7230b904c5c12b35cf0e6b90b1fa8",
+      "canonical_body_sha256": "519281d9b350b92452f0f3e075ca752985df6fdf69bddc0cb2f99fadef713c2c",
+      "canonical_body_bytes": 740,
+      "canonical_grid_size": [
+        18,
+        26
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1185,
+      "original_size": [
+        1803,
+        2700
+      ],
+      "original_working_size": [
+        1068,
+        1600
+      ],
+      "original_sample_size": [
+        214,
+        320
+      ],
+      "original_grid_size": [
+        18,
+        26
+      ],
+      "original_body_bytes": 747,
+      "original_data_compact_bytes": 1192,
+      "original_body_sha256": "3f371766533ba5e2f8ba77f5bbf113700474116e7d1183900c0da07d0212213c",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 7.821225071225071,
+      "full_original_extract_ms": 219.50997900000857,
+      "module_only_median_ms": 23.92800100005843
+    },
+    {
+      "id": "q05",
+      "stratum": "human_pose",
+      "rasterized_source": false,
+      "canonical_png_sha256": "f60b60426b3f1117e66269eed4a0145daf01a3705be5e666f47907869162aa56",
+      "canonical_body_sha256": "5577316b733a49c477cc4aefa28198ec2fd956e87d0f78fb4367405366f821df",
+      "canonical_body_bytes": 716,
+      "canonical_grid_size": [
+        27,
+        17
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1143,
+      "original_size": [
+        6346,
+        4231
+      ],
+      "original_working_size": [
+        1600,
+        1067
+      ],
+      "original_sample_size": [
+        320,
+        213
+      ],
+      "original_grid_size": [
+        27,
+        17
+      ],
+      "original_body_bytes": 716,
+      "original_data_compact_bytes": 1143,
+      "original_body_sha256": "1fc2c9dc98267162b185ab10bf63ed103526105f9176cd703a450ac5d5141572",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 0.2607116920842411,
+      "full_original_extract_ms": 996.8497640001033,
+      "module_only_median_ms": 13.41726599997628
+    },
+    {
+      "id": "q07",
+      "stratum": "human_pose",
+      "rasterized_source": false,
+      "canonical_png_sha256": "3a80f1e9fd4c59cf17fb34581f676eb4965cdbd7f4408c66fa5544a64dbfdd76",
+      "canonical_body_sha256": "1561e1f36014ea745adee52a66a304462dc637618345034f9428347563f5bd4b",
+      "canonical_body_bytes": 726,
+      "canonical_grid_size": [
+        29,
+        16
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1151,
+      "original_size": [
+        2100,
+        1208
+      ],
+      "original_working_size": [
+        1600,
+        920
+      ],
+      "original_sample_size": [
+        320,
+        184
+      ],
+      "original_grid_size": [
+        29,
+        16
+      ],
+      "original_body_bytes": 725,
+      "original_data_compact_bytes": 1150,
+      "original_body_sha256": "a9b4ed6bd3605f1d014cce76c5ec0a57ec4338d4a360f9ab705885011bdaa568",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 1.2313218390804597,
+      "full_original_extract_ms": 127.56436699999085,
+      "module_only_median_ms": 10.413210500018977
+    },
+    {
+      "id": "q09",
+      "stratum": "object",
+      "rasterized_source": false,
+      "canonical_png_sha256": "299d282a1a3cb88045deb11377230ab4780193c7c84160c48144a9c1cff1ca83",
+      "canonical_body_sha256": "254f72209eb6d3700c23a33af16b683e620fec7b63fd2331458bec17685e45f9",
+      "canonical_body_bytes": 765,
+      "canonical_grid_size": [
+        25,
+        19
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1196,
+      "original_size": [
+        4080,
+        3072
+      ],
+      "original_working_size": [
+        1600,
+        1205
+      ],
+      "original_sample_size": [
+        320,
+        241
+      ],
+      "original_grid_size": [
+        25,
+        19
+      ],
+      "original_body_bytes": 765,
+      "original_data_compact_bytes": 1196,
+      "original_body_sha256": "0cfa46426714e1169dd4d668b9d49d284468d972413d52d3ff9c81c6efd92170",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 0.4280701754385965,
+      "full_original_extract_ms": 407.0394819999592,
+      "module_only_median_ms": 12.996051000072839
+    },
+    {
+      "id": "q10",
+      "stratum": "object",
+      "rasterized_source": false,
+      "canonical_png_sha256": "a9648d2f021969262c49ab2f4a37554389423839441439e3038547f393c206d7",
+      "canonical_body_sha256": "20ef6abc484f036f0e307b91b0eca5c11ccf3dbf27a97281bd7ff501ec41acc3",
+      "canonical_body_bytes": 749,
+      "canonical_grid_size": [
+        25,
+        19
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1180,
+      "original_size": [
+        4320,
+        3240
+      ],
+      "original_working_size": [
+        1600,
+        1200
+      ],
+      "original_sample_size": [
+        320,
+        240
+      ],
+      "original_grid_size": [
+        25,
+        19
+      ],
+      "original_body_bytes": 746,
+      "original_data_compact_bytes": 1177,
+      "original_body_sha256": "a034f09b640bdf853429f7219af40ae9749940bb3af3f9a7970ecd0916bb2d82",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 7.228070175438597,
+      "full_original_extract_ms": 458.18957300002694,
+      "module_only_median_ms": 12.70524349996549
+    },
+    {
+      "id": "q13",
+      "stratum": "diagram",
+      "rasterized_source": true,
+      "canonical_png_sha256": "c1b5595c6ef065c86031266a11f74423bd5fcd0c744dc8b30e1ccf6e0c4ce934",
+      "canonical_body_sha256": "79f5efc5aeccbd22fec58df71577ff49b3d5b3cbfeea993499214eacdf810ef6",
+      "canonical_body_bytes": 769,
+      "canonical_grid_size": [
+        22,
+        21
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1204,
+      "original_size": [
+        960,
+        960
+      ],
+      "original_working_size": [
+        960,
+        960
+      ],
+      "original_sample_size": [
+        320,
+        320
+      ],
+      "original_grid_size": [
+        22,
+        21
+      ],
+      "original_body_bytes": 769,
+      "original_data_compact_bytes": 1204,
+      "original_body_sha256": "79f5efc5aeccbd22fec58df71577ff49b3d5b3cbfeea993499214eacdf810ef6",
+      "original_exact_judged_payload": true,
+      "original_grid_rgb_mae_vs_research": 0.0,
+      "full_original_extract_ms": 40.86948300005133,
+      "module_only_median_ms": 13.065185500011012
+    },
+    {
+      "id": "q16",
+      "stratum": "diagram",
+      "rasterized_source": false,
+      "canonical_png_sha256": "0f933adff29e6839cf849622e81121bb0c0e3939a4153ea99e3951b1ce860636",
+      "canonical_body_sha256": "3f21bd4af647e40832cbd76de0e0005eb0cfef4e9ae707eab5dedf15d360112f",
+      "canonical_body_bytes": 750,
+      "canonical_grid_size": [
+        22,
+        21
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1185,
+      "original_size": [
+        445,
+        445
+      ],
+      "original_working_size": [
+        445,
+        445
+      ],
+      "original_sample_size": [
+        320,
+        320
+      ],
+      "original_grid_size": [
+        22,
+        21
+      ],
+      "original_body_bytes": 750,
+      "original_data_compact_bytes": 1185,
+      "original_body_sha256": "3f21bd4af647e40832cbd76de0e0005eb0cfef4e9ae707eab5dedf15d360112f",
+      "original_exact_judged_payload": true,
+      "original_grid_rgb_mae_vs_research": 0.0,
+      "full_original_extract_ms": 10.860993999926905,
+      "module_only_median_ms": 5.662117500037311
+    },
+    {
+      "id": "q17",
+      "stratum": "color_spatial",
+      "rasterized_source": false,
+      "canonical_png_sha256": "7f94cdee9efcc1bd16433f141ad9cbb104ed9068287e143aefddf0f60e95a526",
+      "canonical_body_sha256": "eb2c7262252a461479bca7b84308aecd5935e5db2085be7f939db394e0a87949",
+      "canonical_body_bytes": 759,
+      "canonical_grid_size": [
+        18,
+        26
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1204,
+      "original_size": [
+        3947,
+        5920
+      ],
+      "original_working_size": [
+        1067,
+        1600
+      ],
+      "original_sample_size": [
+        213,
+        320
+      ],
+      "original_grid_size": [
+        18,
+        26
+      ],
+      "original_body_bytes": 754,
+      "original_data_compact_bytes": 1199,
+      "original_body_sha256": "cf715b071d1929a99b53c0dadd50d932c431e6d6bca1cbbf0bb631ea68538a54",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 5.112535612535613,
+      "full_original_extract_ms": 883.7800290000359,
+      "module_only_median_ms": 11.176422500000172
+    },
+    {
+      "id": "q18",
+      "stratum": "color_spatial",
+      "rasterized_source": false,
+      "canonical_png_sha256": "0d174fb74e28925208a9dac9eb5e47bde9ff290bc60ab1d3d218a5e198c702e2",
+      "canonical_body_sha256": "938c9b286db8574ddc6a6ba29900dd9fb9eecefa408778c5d158ff8bcbec1ea4",
+      "canonical_body_bytes": 737,
+      "canonical_grid_size": [
+        29,
+        16
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1162,
+      "original_size": [
+        2297,
+        1292
+      ],
+      "original_working_size": [
+        1600,
+        900
+      ],
+      "original_sample_size": [
+        320,
+        180
+      ],
+      "original_grid_size": [
+        29,
+        16
+      ],
+      "original_body_bytes": 749,
+      "original_data_compact_bytes": 1174,
+      "original_body_sha256": "8dce015fc627e3cc88627e6e413082b604de6d893a632e5ad5eb5565599a383f",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 4.847701149425287,
+      "full_original_extract_ms": 145.6185470000264,
+      "module_only_median_ms": 12.635187499938638
+    },
+    {
+      "id": "q21",
+      "stratum": "composition",
+      "rasterized_source": false,
+      "canonical_png_sha256": "975546b3b050835240f11dd52420b0d79ec269b2f41fd358e7cc9d914c5db86f",
+      "canonical_body_sha256": "65ce8036689855771b6aae8651491606abe876e48deb27bdb24a4651ffc33ee4",
+      "canonical_body_bytes": 758,
+      "canonical_grid_size": [
+        25,
+        19
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1189,
+      "original_size": [
+        4096,
+        3072
+      ],
+      "original_working_size": [
+        1600,
+        1200
+      ],
+      "original_sample_size": [
+        320,
+        240
+      ],
+      "original_grid_size": [
+        25,
+        19
+      ],
+      "original_body_bytes": 758,
+      "original_data_compact_bytes": 1189,
+      "original_body_sha256": "0d14f4c38ad3ed49b59facdf2330741f06e9831442a58ecb6b39b3345acd08da",
+      "original_exact_judged_payload": false,
+      "original_grid_rgb_mae_vs_research": 3.176140350877193,
+      "full_original_extract_ms": 338.9930999999251,
+      "module_only_median_ms": 13.905912000041099
+    },
+    {
+      "id": "q22",
+      "stratum": "composition",
+      "rasterized_source": false,
+      "canonical_png_sha256": "be456093e16c6dd3ed9415ad11b4f606e630858cdc506a4716a152fbc3d35d74",
+      "canonical_body_sha256": "064f4afa8d41553ad915872144588bde8fbd40c392a45c10f0f1599dc1752d98",
+      "canonical_body_bytes": 697,
+      "canonical_grid_size": [
+        16,
+        28
+      ],
+      "canonical_exact_judged_payload": true,
+      "canonical_data_compact_bytes": 1146,
+      "original_size": [
+        844,
+        1500
+      ],
+      "original_working_size": [
+        844,
+        1500
+      ],
+      "original_sample_size": [
+        180,
+        320
+      ],
+      "original_grid_size": [
+        16,
+        28
+      ],
+      "original_body_bytes": 697,
+      "original_data_compact_bytes": 1146,
+      "original_body_sha256": "064f4afa8d41553ad915872144588bde8fbd40c392a45c10f0f1599dc1752d98",
+      "original_exact_judged_payload": true,
+      "original_grid_rgb_mae_vs_research": 0.0,
+      "full_original_extract_ms": 58.73509399998511,
+      "module_only_median_ms": 10.146323499952814
+    }
+  ]
+}

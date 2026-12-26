@@ -6,17 +6,17 @@ Modules are intentionally independent: one failing never aborts the others.
 """
 
 from . import (codes, colors, containment, diagram, exif, faces, ocr, regions, shapes, stats,
-               scoped_diagram, page_outline, control_marks, structure, tables)
+               scoped_diagram, page_outline, control_marks, indexed_color, structure, tables)
 
 # Output order is deliberate: cheap factual signals first (stats, text),
 # then visual/structural signals, then metadata. Tables sit right after OCR
 # because they are the same kind of signal — verbatim text, with its
 # row/column associations preserved.
 REGISTRY = [stats, ocr, tables, colors, regions, structure, shapes, faces,
-            codes, exif, diagram, containment, scoped_diagram, page_outline, control_marks]
+            codes, exif, diagram, containment, scoped_diagram, page_outline, control_marks, indexed_color]
 
 # Explicit selection only. Keep the cost and contents of default requests stable.
-OPT_IN = (diagram, containment, scoped_diagram, page_outline, control_marks)
+OPT_IN = (diagram, containment, scoped_diagram, page_outline, control_marks, indexed_color)
 
 __all__ = ["REGISTRY", "load_registry"]
 

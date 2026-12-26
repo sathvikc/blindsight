@@ -130,7 +130,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run "
-                                    "(diagram, containment, scoped_diagram, page_outline and control_marks require explicit selection)."),
+                                    "(diagram, containment, scoped_diagram, page_outline, control_marks and indexed_color require explicit selection)."),
                 },
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
                 "ocr_word_extents": {"type": "boolean", "default": False,
@@ -206,7 +206,7 @@ _TOOLS: list[dict[str, Any]] = [
                     "type": "array",
                     "items": {"type": "string", "enum": _MODULE_NAMES},
                     "description": ("Optional subset of modules to run on "
-                                    "the crop (diagram, containment, scoped_diagram, page_outline and control_marks require explicit selection)."),
+                                    "the crop (diagram, containment, scoped_diagram, page_outline, control_marks and indexed_color require explicit selection)."),
                 },
             },
             "required": ["source", "x0", "y0", "x1", "y1"],
@@ -701,6 +701,8 @@ def _probe_module(module) -> tuple[bool, str]:
             return True, f"tesseract {version}"
         except Exception as exc:
             return False, f"needs the tesseract binary ({exc})"
+    if module.NAME == "indexed_color":
+        return True, "opt-in experimental lossy RGB grid"
     if module.NAME not in _BUILTIN_NAMES:
         # Third-party plugin: no built-in probe knows its dependencies, so
         # report it loaded rather than guessing at an unrelated one (cv2).

@@ -20,6 +20,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Compare visible local changes](reference/image-changes.md): independent residual comparison of two local images.
 - [Measure a photographed page outline](reference/page-outline.md): four estimated boundary corners and a perspective preview.
 - [Measure outlined interior marks](reference/control-marks.md): repeated squares and circles with local ink evidence.
+- [Experimental indexed color grid](reference/indexed-color.md): compact spatial color approximation, explicit opt-in.
 - [Codes, word positions and photos](reference/reading-images.md): choose the right evidence.
 - [Historical showcase](../examples/SHOWCASE.md): original images and descriptor results; not a current accuracy claim.
 

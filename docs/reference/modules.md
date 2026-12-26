@@ -11,10 +11,11 @@
 | Where do repeated small outlines contain visible ink? | `control_marks` | Check outline samples, interior ink and ambiguity; opt-in. |
 | What does a QR or product label encode? | `codes` | Check format and value; printed text is separate OCR evidence. |
 | What text appears in a drawn grid? | `ocr,tables` | Confirm important digits and cell associations. |
+| What is the coarse spatial color arrangement? | `indexed_color` | Lossy letter grid and palette; experimental opt-in. |
 | Which colored regions and labels are present? | `ocr,regions,colors` | Inspect positions and confirm label/value pairings. |
 | What's the size or capture metadata? | `stats,exif` | Metadata can be missing or wrong. |
 
-Omit the selector for the default descriptor. `diagram`, `containment`, `scoped_diagram`, `page_outline` and `control_marks` run only when explicitly selected. Choosing fewer modules omits other evidence; unknown names and empty selections fail before image loading. To request derived layout, select `ocr,regions`. Plugins remain opt-in.
+Omit the selector for the default descriptor. `diagram`, `containment`, `scoped_diagram`, `page_outline`, `control_marks` and `indexed_color` run only when explicitly selected. Choosing fewer modules omits other evidence; unknown names and empty selections fail before image loading. To request derived layout, select `ocr,regions`. Plugins remain opt-in.
 
 ## What it extracts
 
@@ -32,6 +33,7 @@ Omit the selector for the default descriptor. `diagram`, `containment`, `scoped_
 | `scoped_diagram` | experimental opt-in local diagram graphs and frame ancestry |
 | `page_outline` | opt-in estimated quad with sampled boundary contrast |
 | `control_marks` | opt-in small outlined geometry, interior ink state and sampled evidence |
+| `indexed_color` | [experimental letter grid with indexed RGB palette](indexed-color.md), no semantic labels |
 | `shapes`    | reported contour count, shape class, size, position                         |
 | `faces`     | face count and rough positions (classical Haar cascades)          |
 | `codes`     | QR / barcode values                                               |

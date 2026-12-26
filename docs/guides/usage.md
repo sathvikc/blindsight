@@ -85,3 +85,7 @@ Use `blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f jso
 ## Profile-managed colors
 
 Keep decoded colors by default, or use `extract("photo.jpg", color_mode="icc-srgb")` / `blindsight photo.jpg --color-mode icc-srgb -f json` for an explicit embedded RGB/gray matrix ICC conversion. It is independent of EXIF coordinate selection. For crops use the same MCP color_mode. [Supported profiles and refusals](../reference/reading-images.md#profile-managed-colors).
+
+## Experimental indexed color
+
+Select `indexed_color` to get a bounded letter grid with a quantized RGB legend: `blindsight image.png -m indexed_color` or `extract("image.png", modules=["indexed_color"])`. It is not part of the default descriptor. [Example and limits](../reference/indexed-color.md).
