@@ -1,0 +1,51 @@
+{
+  "reviewed_commit": "02bf7f961ff11242de034c7ec1834d4109463787",
+  "reviewed_accepted_peer_mutations": [
+    "encoded-size",
+    "decoded-size",
+    "requested-display",
+    "analyzed-size",
+    "applied-by"
+  ],
+  "corrected_refused_mutations": [
+    "encoded-size",
+    "decoded-size",
+    "requested-display",
+    "analyzed-size",
+    "applied-by",
+    "missing-encoded",
+    "missing-decoded",
+    "missing-transform",
+    "wrong-display-size",
+    "wrong-transform",
+    "wrong-validity",
+    "wrong-code",
+    "boolean-code",
+    "analyzed-native-size",
+    "unused-application"
+  ],
+  "native_tagged_orientation": {
+    "code": 6,
+    "valid": true,
+    "transform": "rotate-90-clockwise",
+    "encoded_size": [
+      1423,
+      1012
+    ],
+    "display_size": [
+      1012,
+      1423
+    ],
+    "decoded_size": [
+      1423,
+      1012
+    ],
+    "coordinate_frame": "encoded-image-normalized",
+    "exif_applied": false
+  },
+  "native_tagged_and_bare_region_control_equal": true,
+  "untagged_native_accepted": true,
+  "display_refused": true,
+  "python_cli_and_four_mcp_modes": true,
+  "official_sdk_strict": true
+}

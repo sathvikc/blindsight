@@ -4,6 +4,8 @@ from __future__ import annotations
 import math
 from typing import Any
 
+from .context import _EXIF_TRANSFORMS
+
 DIRECTIONS = ("query_to_reference", "reference_to_query")
 _METHODS = ("sift_similarity_pixel_check", "sift_similarity_bounded_change_check")
 # Native decoder dimensions fit signed 32-bit pixel axes. This also ensures
@@ -107,6 +109,43 @@ def _geometry(location):
     return query, reference, matrix, det, residual
 
 
+def _native_crop_orientation(orientation, size):
+    """Validate optional source orientation against its actual native contract.
+
+    Untagged native crops emit no source_orientation. A tagged native crop
+    reports the original encoded/decoded dimensions, not the crop extent.
+    Display-only fields never occur on this native metadata object.
+    """
+    if orientation is None:
+        return
+    if (not isinstance(orientation, dict)
+            or orientation.get("coordinate_frame") != "encoded-image-normalized"
+            or orientation.get("exif_applied") is not False
+            or any(key in orientation for key in ("requested_frame", "analyzed_size", "applied_by"))):
+        raise ValueError("display or decoder-oriented crop is unsupported")
+    if (_size(orientation.get("encoded_size"), "crop encoded orientation size") != size
+            or _size(orientation.get("decoded_size"), "crop decoded orientation size") != size):
+        raise ValueError("crop source orientation dimensions do not match the location source")
+    # The original native metadata is either a valid EXIF tag (with a
+    # hypothetical display transform) or an invalid tag with null fields.
+    # Neither branch applies that transform to the measured native pixels.
+    if not all(key in orientation for key in ("code", "valid", "transform", "display_size")):
+        raise ValueError("crop source orientation metadata is incomplete")
+    code, valid = orientation["code"], orientation["valid"]
+    if code is not None and type(code) is not int:
+        raise ValueError("crop source orientation code is malformed")
+    expected_valid = code in _EXIF_TRANSFORMS
+    if valid is not expected_valid:
+        raise ValueError("crop source orientation validity is inconsistent")
+    if expected_valid:
+        expected_display = size[::-1] if code in (5, 6, 7, 8) else size
+        if (orientation["transform"] != _EXIF_TRANSFORMS[code]
+                or _size(orientation["display_size"], "crop display orientation size") != expected_display):
+            raise ValueError("crop source orientation display metadata is inconsistent")
+    elif orientation["transform"] is not None or orientation["display_size"] is not None:
+        raise ValueError("invalid crop source orientation must not claim a display transform")
+
+
 def _crop_source_region(crop, region, size):
     if not isinstance(crop, dict):
         raise ValueError("crop must be native inspect_region JSON or its region metadata")
@@ -114,11 +153,7 @@ def _crop_source_region(crop, region, size):
     if descriptor is not None:
         if "source_frame" in descriptor:
             raise ValueError("animated or uncertain frame crop is unsupported")
-        orientation = descriptor.get("source_orientation")
-        if orientation is not None and (not isinstance(orientation, dict)
-                or orientation.get("coordinate_frame") != "encoded-image-normalized"
-                or orientation.get("exif_applied") is not False):
-            raise ValueError("display or decoder-oriented crop is unsupported")
+        _native_crop_orientation(descriptor.get("source_orientation"), size)
         crop = descriptor["region"]
     if not isinstance(crop, dict):
         raise ValueError("crop region metadata is missing")

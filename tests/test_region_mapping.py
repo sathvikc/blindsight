@@ -252,3 +252,87 @@ def test_cli_mapping_json_size_cap(tmp_path,capsys):
     with p.open("wb") as f:f.truncate(8*1024*1024+1)
     assert main([str(p),"--map-region","0","0","1","1"])==1
     assert "8 MiB" in capsys.readouterr().err
+
+
+def _actual_native_crop(tmp_path, code, *, coordinate_frame="native"):
+    path = tmp_path / f"source-{code}.jpg"
+    image = Image.new("RGB", (128, 64), "white")
+    exif = Image.Exif()
+    if code is not None:
+        exif[274] = code
+    image.save(path, exif=exif)
+    reply = _exchange("2025-06-18", ("inspect_region", {
+        "source": str(path), "modules": ["stats"], "format": "json",
+        "coordinate_frame": coordinate_frame, "x0": .125, "y0": .125, "x1": .875, "y1": .875,
+    }))[0]
+    assert not reply["isError"], reply
+    return json.loads(reply["content"][0]["text"])
+
+
+@pytest.mark.parametrize("code", [None, 1, 2, 5, 6, 8, 9])
+def test_actual_native_crop_orientation_contract(tmp_path, code):
+    crop = _actual_native_crop(tmp_path, code)
+    region = [.25, .25, .75, .75]
+    loc = location()
+    expected = map_region(loc, region, crop=crop["region"])
+    assert map_region(loc, region, crop=crop) == expected
+    if code is None:
+        assert "source_orientation" not in crop
+        assert map_region(loc, region, crop=crop | {"source_orientation": None}) == expected
+    else:
+        orientation = crop["source_orientation"]
+        assert orientation["encoded_size"] == orientation["decoded_size"] == [128, 64]
+        assert orientation["exif_applied"] is False
+        assert orientation["valid"] is (code <= 8)
+        if code in (5, 6, 8):
+            assert orientation["display_size"] == [64, 128]
+        elif code == 9:
+            assert orientation["display_size"] is None and orientation["transform"] is None
+    _assert_encloses(expected)
+
+
+def test_actual_tagged_crop_rejects_peer_contradictions(tmp_path, capsys, monkeypatch):
+    crop = _actual_native_crop(tmp_path, 6)
+    orientation = crop["source_orientation"]
+    loc = location()
+    region = [.25, .25, .75, .75]
+    assert map_region(loc, region, crop=crop)["status"] == "mapped"
+    invalid = [
+        orientation | {"encoded_size": [5, 5]}, orientation | {"decoded_size": [5, 5]},
+        orientation | {"requested_frame": "display"}, orientation | {"analyzed_size": [5, 5]},
+        orientation | {"applied_by": "blindsight"},
+        orientation | {"requested_frame": "native"}, orientation | {"analyzed_size": [128, 64]},
+        orientation | {"applied_by": "none"}, orientation | {"encoded_size": [True, 64]},
+        orientation | {"code": True}, orientation | {"code": 8}, orientation | {"valid": False},
+        orientation | {"transform": "identity"}, orientation | {"display_size": [128, 64]},
+        orientation | {"display_size": None}, orientation | {"valid": None},
+        orientation | {"coordinate_frame": "display-image-normalized"},
+        orientation | {"exif_applied": True}, {}, "not orientation metadata",
+    ]
+    invalid.extend({k:v for k,v in orientation.items() if k!=removed}
+                   for removed in orientation)
+    saved_location = tmp_path/"location.json"
+    saved_location.write_text(json.dumps(loc))
+    saved_crop = tmp_path/"crop.json"
+    monkeypatch.setattr(mcp_server, "_JSON_ONLY", True)
+    for changed in invalid:
+        bad = crop | {"source_orientation": changed}
+        with pytest.raises(ValueError):
+            map_region(loc, region, crop=bad)
+        saved_crop.write_text(json.dumps(bad))
+        assert main([str(saved_location), "--map-region", *map(str, region),
+                     "--map-crop", str(saved_crop), "-f", "json"]) == 1
+        assert "error: could not map region" in capsys.readouterr().err
+        for version in ("2024-11-05", "2025-03-26", "2025-06-18"):
+            reply = _exchange(version, ("map_region", {
+                "location": loc, "region": region, "crop": bad, "format": "json",
+            }))[0]
+            assert reply["isError"] and "structuredContent" not in reply
+
+
+@pytest.mark.parametrize("code", [None, 1, 6])
+def test_actual_display_crop_refused_even_without_applied_transform(tmp_path, code):
+    crop = _actual_native_crop(tmp_path, code, coordinate_frame="display")
+    assert crop["region"]["coordinate_frame"] == "crop-local-display"
+    with pytest.raises(ValueError):
+        map_region(location(), [.25, .25, .75, .75], crop=crop)

@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Compose a supplied normalized measured rectangle through existing location or successful comparison JSON with `map_region` (Python, saved-JSON CLI and MCP). Supports forward/inverse encoded coordinates and explicit native crop metadata, returning the estimated polygon and safely enclosing native pixel edges for a follow-up crop. Refuses unsupported/outside geometry; no image decoding, new detector or accuracy claim. [Usage and limits](docs/reference/region-mapping.md).
 
+### Fixed
+
+- Reject contradictory or incomplete source orientation metadata in full native crop descriptors supplied to region composition. Preserve untagged native crops and valid unapplied EXIF tags; the unpublished 0.26.0 runtime and package documentation pins were corrected before release.
+
 ## [0.25.0] — Unreleased
 
 ### Added
