@@ -1,0 +1,400 @@
+{
+  "base": "2bc7ed720f65882e22dbc446f003136dfcc42add",
+  "version": "0.29.0",
+  "decision": "research-only rejection",
+  "production_changed": false,
+  "freeze_reconstruction_byte_exact": true,
+  "pre_measure_sha256": {
+    "PROTOCOL.md": "337dda19e508833345a6b4e2a1ba1e603af183cb5c433917daca2763eec84f28",
+    "sources.json": "20a37d65c57160b0b8fb97db9ca85f784f1d28e9f63481a9659b3ce121689731",
+    "freeze.py": "cc370dfb555fa0ac10533c392c28297ecb044179551926d954b2b5df6e501410",
+    "freeze.json": "a3ec0861bb7bc378a127c0cb277807b0f6bb4d32990d8d0eefcefc71b368f435",
+    "measure.py": "c616bd7eea0f8febecbe6deb7ffd11dd3dba846302a576b746b7bad511f331e4"
+  },
+  "raw_receipts": {
+    "freeze.json": {
+      "sha256": "a3ec0861bb7bc378a127c0cb277807b0f6bb4d32990d8d0eefcefc71b368f435",
+      "gzip_sha256": "8d445843b6ce6fbf53b8b3b20265447ef1bacc9403d2bb0652dcd1b445db07e0",
+      "raw_bytes": 140171
+    },
+    "results.json": {
+      "sha256": "66e456236a70e63cb134733a1cb79c298b2f84dcb163a1c93ddb976b4273ac70",
+      "gzip_sha256": "c41eaca490a5cb0e0d6102afc99d9c03e8966956c4242e9d4b03ca0a5c085dd3",
+      "raw_bytes": 310183
+    }
+  },
+  "methods": {
+    "candidate": {
+      "candidate": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 13,
+          "directional": 13
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 73,
+          "directional": 8
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    },
+    "laplacian": {
+      "raw": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 27,
+          "directional": 27
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 42,
+          "directional": 39
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 2,
+          "directional": 2
+        }
+      },
+      "shared_gated": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 15,
+          "directional": 15
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 62,
+          "directional": 19
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    },
+    "tenengrad": {
+      "raw": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 27,
+          "directional": 27
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 47,
+          "directional": 34
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 2,
+          "directional": 1
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 2,
+          "directional": 2
+        }
+      },
+      "shared_gated": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 15,
+          "directional": 15
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 67,
+          "directional": 14
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    },
+    "brenner": {
+      "raw": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 27,
+          "directional": 27
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 47,
+          "directional": 34
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 2,
+          "directional": 1
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 2,
+          "directional": 2
+        }
+      },
+      "shared_gated": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 15,
+          "directional": 15
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 67,
+          "directional": 14
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    },
+    "laplacian-norm": {
+      "raw": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 27,
+          "directional": 27
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 55,
+          "directional": 26
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 2,
+          "directional": 1
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 1,
+          "directional": 2
+        }
+      },
+      "shared_gated": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 15,
+          "directional": 15
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 66,
+          "directional": 15
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    },
+    "tenengrad-norm": {
+      "raw": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 27,
+          "directional": 27
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 63,
+          "directional": 18
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 2,
+          "directional": 1
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 2,
+          "directional": 2
+        }
+      },
+      "shared_gated": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 15,
+          "directional": 15
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 73,
+          "directional": 8
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    },
+    "brenner-norm": {
+      "raw": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 27,
+          "directional": 27
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 63,
+          "directional": 18
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 2,
+          "directional": 1
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 2,
+          "directional": 2
+        }
+      },
+      "shared_gated": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 15,
+          "directional": 15
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 73,
+          "directional": 8
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    },
+    "existing-edge-ratio": {
+      "raw": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 23,
+          "directional": 23
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 58,
+          "directional": 23
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 2,
+          "directional": 1
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 2,
+          "directional": 2
+        }
+      },
+      "shared_gated": {
+        "controlled-blur": {
+          "total": 27,
+          "matches_expected": 13,
+          "directional": 13
+        },
+        "confound": {
+          "total": 81,
+          "matches_expected": 72,
+          "directional": 9
+        },
+        "unidentifiable": {
+          "total": 3,
+          "matches_expected": 3,
+          "directional": 0
+        },
+        "native-optical-setting": {
+          "total": 2,
+          "matches_expected": 0,
+          "directional": 0
+        }
+      }
+    }
+  },
+  "candidate_median_ms": 4.264422999995077,
+  "tests": {
+    "passed": 1479,
+    "warnings": 14,
+    "elapsed_seconds": 103.99
+  },
+  "wheel": {
+    "identical_records": 47,
+    "archive_sha256": [
+      "a0c7ef51c68f2fb131980a0a64b0fe35f605db119f08af4b2cf0251b68f1fa05",
+      "89dfb461ba6199202e04c9451ef3d535eb9c7570fb4a17334e99516a79d5a7d1"
+    ],
+    "note": "ZIP record contents identical; timestamps may alter archive bytes"
+  },
+  "installed": {
+    "version": "0.29.0",
+    "selected_pairs": 23,
+    "python_cli_interior_overview_exact": 46,
+    "known_roi_crop_modules_exact": 46,
+    "python_cli_comparison_exact": 9,
+    "normal_and_strict_mcp_exact": 202,
+    "strict_schema_validations": 101,
+    "archived_geometry_exact": 236,
+    "archived_descriptors_exact": 8
+  },
+  "historical_alpha_receipts_exact_except_elapsed_time": 74
+}
