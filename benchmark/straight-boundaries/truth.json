@@ -1,0 +1,1248 @@
+{
+  "sources": [
+    {
+      "id": "channel",
+      "family": "USGS",
+      "kind": "diagram",
+      "page": "https://www.usgs.gov/media/images/example-cross-section-diagram",
+      "credit": "USGS public-domain diagram",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/Fig3_0.jpg?itok=QECkyYek",
+      "sha256_source": "868cd24493528fc9a0abea5f24a0e123001dd166019f935fb4195a5713732a98",
+      "sha256_rgb_png": "713be2c28cd4ee59054ad955ad7a04258d38fd60335ecd519f9dd8069f9033c7",
+      "size": [
+        493,
+        221
+      ]
+    },
+    {
+      "id": "mesa",
+      "family": "USGS",
+      "kind": "diagram",
+      "page": "https://www.usgs.gov/media/images/geologic-cross-section-mesa-verde-national-park",
+      "credit": "USGS public-domain diagram",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/GeologicCrossSectionMesaVerde.png?itok=rIJpRX1u",
+      "sha256_source": "9c0a212e8c6223d6d49a413354397b74ab989f224d675ec380cc8e59f4c88306",
+      "sha256_rgb_png": "514850223d6a2d9761a52331d158c6cddcc2aa658217ebc26be4d8f2f1991bba",
+      "size": [
+        533,
+        567
+      ]
+    },
+    {
+      "id": "barracks",
+      "family": "NPS",
+      "kind": "photo",
+      "page": "https://npgallery.nps.gov/AssetDetail/f13e0809-1dd8-b71b-0b43-ef5517bc5d55",
+      "url": "https://npgallery.nps.gov/GetAsset/f13e0809-1dd8-b71b-0b43-ef5517bc5d55/proxymdres.jpg",
+      "credit": "NPS asset, restored south face",
+      "sha256_source": "caead56a028589106e6b4a90f66d68d476d7ab74bd9f48381059764301226107",
+      "sha256_rgb_png": "a06311aecf3b8145a81f524c52593418fdf7bd08f34b0e8400ba1f365b53bf29",
+      "size": [
+        999,
+        749
+      ]
+    },
+    {
+      "id": "declaration",
+      "family": "NPS",
+      "kind": "photo",
+      "page": "https://npgallery.nps.gov/AssetDetail/9bdf7300-155d-451f-67e2-a9f758f6e836",
+      "url": "https://npgallery.nps.gov/GetAsset/9bdf7300-155d-451f-67e2-a9f758f6e836/proxylores.jpg",
+      "credit": "NPS asset, Declaration House",
+      "sha256_source": "b18ef5b1750a380ba283dad0189c989d135d73175885c48218bb9d3d7ddcd2df",
+      "sha256_rgb_png": "fd5b7024a476cb2f469f4f32b2ca393671732ad4af65b8d1de59d186b9a903ef",
+      "size": [
+        312,
+        500
+      ]
+    },
+    {
+      "id": "bridge-photo",
+      "family": "NPS",
+      "kind": "photo",
+      "page": "https://npgallery.nps.gov/AssetDetail/efcb4fc00eed4510b9bf9f3dc8f0a6ab",
+      "url": "https://npgallery.nps.gov/GetAsset/efcb4fc00eed4510b9bf9f3dc8f0a6ab/proxylores.jpg",
+      "credit": "NPS image, courtesy Zion National Park",
+      "sha256_source": "513b8d9669d3bd5c6d35f1a264758470eb401725723c8d3ae59964d3c8c7a585",
+      "sha256_rgb_png": "4f1f46426004e97a0f6ba7b4f319ef65ff319eb1345832c61b54f96ab017777c",
+      "size": [
+        500,
+        394
+      ]
+    },
+    {
+      "id": "school-plan",
+      "family": "CDC",
+      "kind": "document",
+      "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=8625",
+      "url": "https://wwwn.cdc.gov/phil///PHIL_Images/8625/8625_lores.jpg",
+      "credit": "CDC Public Health Image Library, public-domain historic plan",
+      "sha256_source": "422caae64eb0b4eb9a5b8dcafb9ed3720b923855ade783cae7a285b19e8fef5d",
+      "sha256_rgb_png": "983bfc6fa90c8e238952302f82c654cec5dd358d2b8910218646dea1f922f529",
+      "size": [
+        618,
+        1000
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "channel/frame-top",
+      "source": "channel",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          45.0,
+          3.5
+        ],
+        [
+          465.0,
+          8.5
+        ]
+      ],
+      "truth": [
+        [
+          45,
+          6.5
+        ],
+        [
+          465,
+          6.5
+        ]
+      ]
+    },
+    {
+      "id": "channel/frame-right",
+      "source": "channel",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          475.5,
+          25.0
+        ],
+        [
+          480.5,
+          180.0
+        ]
+      ],
+      "truth": [
+        [
+          477.5,
+          25
+        ],
+        [
+          477.5,
+          180
+        ]
+      ]
+    },
+    {
+      "id": "channel/blank-top",
+      "source": "channel",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          45.0,
+          34.0
+        ],
+        [
+          170.0,
+          39.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "channel/curved-stream",
+      "source": "channel",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          232.0,
+          133.0
+        ],
+        [
+          330.0,
+          128.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "mesa/profile-left-upper",
+      "source": "mesa",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          81.5,
+          170.0
+        ],
+        [
+          76.5,
+          320.0
+        ]
+      ],
+      "truth": [
+        [
+          78.5,
+          170
+        ],
+        [
+          78.5,
+          320
+        ]
+      ]
+    },
+    {
+      "id": "mesa/profile-left-lower",
+      "source": "mesa",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          76.5,
+          380.0
+        ],
+        [
+          81.5,
+          465.0
+        ]
+      ],
+      "truth": [
+        [
+          78.5,
+          380
+        ],
+        [
+          78.5,
+          465
+        ]
+      ]
+    },
+    {
+      "id": "mesa/color-column-left",
+      "source": "mesa",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          109.5,
+          56.0
+        ],
+        [
+          104.5,
+          130.0
+        ]
+      ],
+      "truth": [
+        [
+          106.5,
+          56
+        ],
+        [
+          106.5,
+          130
+        ]
+      ]
+    },
+    {
+      "id": "mesa/blank-right",
+      "source": "mesa",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          468.0,
+          270.0
+        ],
+        [
+          473.0,
+          425.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "mesa/uneven-right-profile",
+      "source": "mesa",
+      "kind": "real",
+      "family": "USGS",
+      "query": [
+        [
+          328.711,
+          377.716
+        ],
+        [
+          405.193,
+          550.856
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "barracks/front-gable",
+      "source": "barracks",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          130.357,
+          254.401
+        ],
+        [
+          326.429,
+          61.4
+        ]
+      ],
+      "truth": [
+        [
+          132.5,
+          256.5
+        ],
+        [
+          325,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "barracks/front-upper-roof",
+      "source": "barracks",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          432.704,
+          53.978
+        ],
+        [
+          640.444,
+          80.033
+        ]
+      ],
+      "truth": [
+        [
+          433,
+          52
+        ],
+        [
+          640,
+          83
+        ]
+      ]
+    },
+    {
+      "id": "barracks/porch-roof",
+      "source": "barracks",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          9.217,
+          427.104
+        ],
+        [
+          480.522,
+          304.931
+        ]
+      ],
+      "truth": [
+        [
+          10,
+          430
+        ],
+        [
+          480,
+          303
+        ]
+      ]
+    },
+    {
+      "id": "barracks/right-roof",
+      "source": "barracks",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          683.291,
+          127.039
+        ],
+        [
+          831.564,
+          361.442
+        ]
+      ],
+      "truth": [
+        [
+          685,
+          126
+        ],
+        [
+          829,
+          363
+        ]
+      ]
+    },
+    {
+      "id": "barracks/sky",
+      "source": "barracks",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          535.0,
+          13.0
+        ],
+        [
+          845.0,
+          18.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "barracks/siding-crossgrain",
+      "source": "barracks",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          398.0,
+          207.0
+        ],
+        [
+          403.0,
+          280.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "declaration/left-roof",
+      "source": "declaration",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          72.962,
+          121.977
+        ],
+        [
+          56.025,
+          195.682
+        ]
+      ],
+      "truth": [
+        [
+          70,
+          121.5
+        ],
+        [
+          58,
+          196
+        ]
+      ]
+    },
+    {
+      "id": "declaration/upper-roof",
+      "source": "declaration",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          82.891,
+          84.497
+        ],
+        [
+          175.163,
+          84.504
+        ]
+      ],
+      "truth": [
+        [
+          83,
+          82.5
+        ],
+        [
+          175,
+          87.5
+        ]
+      ]
+    },
+    {
+      "id": "declaration/sky",
+      "source": "declaration",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          23.0,
+          30.0
+        ],
+        [
+          18.0,
+          170.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "declaration/roof-texture",
+      "source": "declaration",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          113.566,
+          104.394
+        ],
+        [
+          152.151,
+          136.909
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "bridge-photo/far-top-beam",
+      "source": "bridge-photo",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          210.451,
+          185.034
+        ],
+        [
+          459.699,
+          227.977
+        ]
+      ],
+      "truth": [
+        [
+          210,
+          188
+        ],
+        [
+          460,
+          226
+        ]
+      ]
+    },
+    {
+      "id": "bridge-photo/front-top-beam",
+      "source": "bridge-photo",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          224.252,
+          262.984
+        ],
+        [
+          349.622,
+          242.024
+        ]
+      ],
+      "truth": [
+        [
+          224,
+          261
+        ],
+        [
+          350,
+          245
+        ]
+      ]
+    },
+    {
+      "id": "bridge-photo/landscape",
+      "source": "bridge-photo",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          267.0,
+          17.0
+        ],
+        [
+          448.0,
+          22.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "bridge-photo/uneven-ground",
+      "source": "bridge-photo",
+      "kind": "real",
+      "family": "NPS",
+      "query": [
+        [
+          310.0,
+          304.0
+        ],
+        [
+          460.0,
+          299.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "school-plan/top-floor-outline",
+      "source": "school-plan",
+      "kind": "real",
+      "family": "CDC",
+      "query": [
+        [
+          155.0,
+          614.0
+        ],
+        [
+          450.0,
+          619.0
+        ]
+      ],
+      "truth": [
+        [
+          155,
+          617
+        ],
+        [
+          450,
+          617
+        ]
+      ]
+    },
+    {
+      "id": "school-plan/left-building-outline",
+      "source": "school-plan",
+      "kind": "real",
+      "family": "CDC",
+      "query": [
+        [
+          140.0,
+          130.0
+        ],
+        [
+          145.0,
+          200.0
+        ]
+      ],
+      "truth": [
+        [
+          142,
+          130
+        ],
+        [
+          142,
+          200
+        ]
+      ]
+    },
+    {
+      "id": "school-plan/blank-paper",
+      "source": "school-plan",
+      "kind": "real",
+      "family": "CDC",
+      "query": [
+        [
+          40.0,
+          547.0
+        ],
+        [
+          220.0,
+          552.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "school-plan/hatch-and-wall",
+      "source": "school-plan",
+      "kind": "real",
+      "family": "CDC",
+      "query": [
+        [
+          459.0,
+          124.0
+        ],
+        [
+          464.0,
+          205.0
+        ]
+      ],
+      "truth": null
+    },
+    {
+      "id": "control-00",
+      "source": "control-00",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          30.0,
+          57.0
+        ],
+        [
+          170.0,
+          62.0
+        ]
+      ],
+      "truth": [
+        [
+          30,
+          60
+        ],
+        [
+          170,
+          60
+        ]
+      ],
+      "sha256_rgb_png": "8f364d32f8c4411287199eb5bf5e04ae5d0fbebcab9ca2258c760a0fcb2d84cf"
+    },
+    {
+      "id": "control-01",
+      "source": "control-01",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          30.357,
+          48.621
+        ],
+        [
+          169.762,
+          70.386
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          51.6
+        ],
+        [
+          170.0,
+          68.4
+        ]
+      ],
+      "sha256_rgb_png": "a7504bc5eaced89cba515af2bba1ae3749d7d3509fe6f426d65484918226357b"
+    },
+    {
+      "id": "control-02",
+      "source": "control-02",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          29.469,
+          69.647
+        ],
+        [
+          170.354,
+          49.368
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          72.6
+        ],
+        [
+          170.0,
+          47.4
+        ]
+      ],
+      "sha256_rgb_png": "7a31ba10e2cfd30ee2d715612fcef81ec359548eaae90d3db56f0c73e2defe8b"
+    },
+    {
+      "id": "control-03",
+      "source": "control-03",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          31.041,
+          31.286
+        ],
+        [
+          169.306,
+          87.776
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          34.1
+        ],
+        [
+          170.0,
+          85.9
+        ]
+      ],
+      "sha256_rgb_png": "381f8ce2b5a74e97e1114ef40754ba14518b867020c484640612c685daa86041"
+    },
+    {
+      "id": "control-04",
+      "source": "control-04",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          30.0,
+          57.0
+        ],
+        [
+          170.0,
+          62.0
+        ]
+      ],
+      "truth": [
+        [
+          30,
+          60
+        ],
+        [
+          170,
+          60
+        ]
+      ],
+      "sha256_rgb_png": "89fc435f21d4ac6a11c2e220dea6907e3981a1c50fae8f3f942666b7dd27f18f"
+    },
+    {
+      "id": "control-05",
+      "source": "control-05",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          30.357,
+          48.621
+        ],
+        [
+          169.762,
+          70.386
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          51.6
+        ],
+        [
+          170.0,
+          68.4
+        ]
+      ],
+      "sha256_rgb_png": "9400e7a2ab66d2ee4eca67ecb99e210587b48a13e005a9fd67a09dc9715e61a2"
+    },
+    {
+      "id": "control-06",
+      "source": "control-06",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          29.469,
+          69.647
+        ],
+        [
+          170.354,
+          49.368
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          72.6
+        ],
+        [
+          170.0,
+          47.4
+        ]
+      ],
+      "sha256_rgb_png": "708908bb8d0cb2d0995598128f96527c2d3c7ce76073f6e069bf379c31afdff3"
+    },
+    {
+      "id": "control-07",
+      "source": "control-07",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          31.041,
+          31.286
+        ],
+        [
+          169.306,
+          87.776
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          34.1
+        ],
+        [
+          170.0,
+          85.9
+        ]
+      ],
+      "sha256_rgb_png": "cbdc0956a13fd855df8bc4b3e4f3e397a14aa2041563858553519b6ad19f66a0"
+    },
+    {
+      "id": "control-08",
+      "source": "control-08",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          30.0,
+          57.0
+        ],
+        [
+          170.0,
+          62.0
+        ]
+      ],
+      "truth": [
+        [
+          30,
+          60
+        ],
+        [
+          170,
+          60
+        ]
+      ],
+      "sha256_rgb_png": "ed8a2568f374507a2126c107bf0be2135eefa4a3155248cf732ae3003460b0a3"
+    },
+    {
+      "id": "control-09",
+      "source": "control-09",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          30.357,
+          48.621
+        ],
+        [
+          169.762,
+          70.386
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          51.6
+        ],
+        [
+          170.0,
+          68.4
+        ]
+      ],
+      "sha256_rgb_png": "d3719ad70f83958e7cc6064e2d7c8c238be7549337b4b4db6165838e9795ac31"
+    },
+    {
+      "id": "control-10",
+      "source": "control-10",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          29.469,
+          69.647
+        ],
+        [
+          170.354,
+          49.368
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          72.6
+        ],
+        [
+          170.0,
+          47.4
+        ]
+      ],
+      "sha256_rgb_png": "da70b617ec1b17ddb568a15343af7341c842760922e516e448977a35b775bf2e"
+    },
+    {
+      "id": "control-11",
+      "source": "control-11",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "solid",
+      "query": [
+        [
+          31.041,
+          31.286
+        ],
+        [
+          169.306,
+          87.776
+        ]
+      ],
+      "truth": [
+        [
+          30.0,
+          34.1
+        ],
+        [
+          170.0,
+          85.9
+        ]
+      ],
+      "sha256_rgb_png": "5b7e19a8da5cbe153c29df64dc2b435e73149236c677b809ce6753eaba6c90b9"
+    },
+    {
+      "id": "control-12",
+      "source": "control-12",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "gap",
+      "query": [
+        [
+          30.0,
+          57.0
+        ],
+        [
+          170.0,
+          62.0
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "5ba8a51174efe9e0016c41ed7b171c00b36343dbc82f42e9edcc1ec20492c7e8"
+    },
+    {
+      "id": "control-13",
+      "source": "control-13",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "gap",
+      "query": [
+        [
+          30.357,
+          48.621
+        ],
+        [
+          169.762,
+          70.386
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "e73fd1a4f0532b46618cd80583aa3583a4ad592b902150578ce3dad19d213d0e"
+    },
+    {
+      "id": "control-14",
+      "source": "control-14",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "gap",
+      "query": [
+        [
+          29.469,
+          69.647
+        ],
+        [
+          170.354,
+          49.368
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "dccd9ce55a3077fdf8c283e7649d3d164e16b27ad582629a66bb41656f389526"
+    },
+    {
+      "id": "control-15",
+      "source": "control-15",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "parallel",
+      "query": [
+        [
+          31.041,
+          31.286
+        ],
+        [
+          169.306,
+          87.776
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "12e86e5cb5513bef829501ce96ed426a003a3461330f33c620e6db1571ede8a1"
+    },
+    {
+      "id": "control-16",
+      "source": "control-16",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "parallel",
+      "query": [
+        [
+          30.0,
+          57.0
+        ],
+        [
+          170.0,
+          62.0
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "d42f870e2fd0458caaf331d62e569fbe608254fbd697fd9ee4201fcc2b11ff87"
+    },
+    {
+      "id": "control-17",
+      "source": "control-17",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "parallel",
+      "query": [
+        [
+          30.357,
+          48.621
+        ],
+        [
+          169.762,
+          70.386
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "41977d98f1a76853f88255956548ccab073a7c2f1b50049fd557af9b855b86ca"
+    },
+    {
+      "id": "control-18",
+      "source": "control-18",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "curve",
+      "query": [
+        [
+          29.469,
+          69.647
+        ],
+        [
+          170.354,
+          49.368
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "abc5c3fe5465304443b346ebe8071e4dd7eab7ae3d701deb549066f448f6a3fe"
+    },
+    {
+      "id": "control-19",
+      "source": "control-19",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "curve",
+      "query": [
+        [
+          31.041,
+          31.286
+        ],
+        [
+          169.306,
+          87.776
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "2191d7ae14cae1a2ba613ba217fac58dff0efc153d2be98ea097ad5316e69f88"
+    },
+    {
+      "id": "control-20",
+      "source": "control-20",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "curve",
+      "query": [
+        [
+          30.0,
+          57.0
+        ],
+        [
+          170.0,
+          62.0
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "b9516a8c1f8b24c0c6cf7df2998cb88570e1a03d895229a8f99d3117df6951f6"
+    },
+    {
+      "id": "control-21",
+      "source": "control-21",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "blank",
+      "query": [
+        [
+          30.357,
+          48.621
+        ],
+        [
+          169.762,
+          70.386
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "091ad14675a9926822048673cc7bd5bc9a7112311a767c4f594b737fc53bedb0"
+    },
+    {
+      "id": "control-22",
+      "source": "control-22",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "blank",
+      "query": [
+        [
+          29.469,
+          69.647
+        ],
+        [
+          170.354,
+          49.368
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "8e7ed15bce5d460c0155344666dc4d5585b16cc39834cc8939cc8bda8573c3cb"
+    },
+    {
+      "id": "control-23",
+      "source": "control-23",
+      "kind": "synthetic",
+      "family": "synthetic",
+      "mode": "blank",
+      "query": [
+        [
+          31.041,
+          31.286
+        ],
+        [
+          169.306,
+          87.776
+        ]
+      ],
+      "truth": null,
+      "sha256_rgb_png": "9c1ef6e9d5dacb706df900380d7aa2a051a4b940921683866f659b357e3def0d"
+    }
+  ]
+}
