@@ -1,0 +1,308 @@
+{
+  "measured_rois": 54,
+  "exact_same_fit_manual_payloads": 54,
+  "existing_max_corner_error_px": 0.37959,
+  "independent_max_corner_error_px": 0.34132,
+  "interventions": [
+    {
+      "id": "pair-01",
+      "source": "p1",
+      "kind": "opaque_12x12",
+      "actual_decoded_different_query_centers": 144,
+      "literal_roi_different_centers": 144,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9409
+    },
+    {
+      "id": "pair-02",
+      "source": "p1",
+      "kind": "tiny_4x4",
+      "actual_decoded_different_query_centers": 16,
+      "literal_roi_different_centers": 16,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9506
+    },
+    {
+      "id": "pair-04",
+      "source": "p1",
+      "kind": "rotated_opaque_jpeg80",
+      "actual_decoded_different_query_centers": 881,
+      "literal_roi_different_centers": 881,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10215,
+      "manual_enclosing_roi_centers": 16384
+    },
+    {
+      "id": "pair-05",
+      "source": "p1",
+      "kind": "rotated_outside_roi_edit",
+      "actual_decoded_different_query_centers": 64,
+      "literal_roi_different_centers": 0,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10213,
+      "manual_enclosing_roi_centers": 16384
+    },
+    {
+      "id": "pair-07",
+      "source": "p1",
+      "kind": "photometric_shadow",
+      "actual_decoded_different_query_centers": 1571,
+      "literal_roi_different_centers": 1571,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10213,
+      "manual_enclosing_roi_centers": 16384
+    },
+    {
+      "id": "pair-10",
+      "source": "p2",
+      "kind": "opaque_12x12",
+      "actual_decoded_different_query_centers": 144,
+      "literal_roi_different_centers": 144,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9506
+    },
+    {
+      "id": "pair-11",
+      "source": "p2",
+      "kind": "tiny_4x4",
+      "actual_decoded_different_query_centers": 16,
+      "literal_roi_different_centers": 16,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9506
+    },
+    {
+      "id": "pair-13",
+      "source": "p2",
+      "kind": "rotated_opaque_jpeg80",
+      "actual_decoded_different_query_centers": 929,
+      "literal_roi_different_centers": 929,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10223,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-14",
+      "source": "p2",
+      "kind": "rotated_outside_roi_edit",
+      "actual_decoded_different_query_centers": 64,
+      "literal_roi_different_centers": 0,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10213,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-16",
+      "source": "p2",
+      "kind": "photometric_shadow",
+      "actual_decoded_different_query_centers": 1569,
+      "literal_roi_different_centers": 1569,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10215,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-19",
+      "source": "p3",
+      "kind": "opaque_12x12",
+      "actual_decoded_different_query_centers": 144,
+      "literal_roi_different_centers": 144,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9409
+    },
+    {
+      "id": "pair-20",
+      "source": "p3",
+      "kind": "tiny_4x4",
+      "actual_decoded_different_query_centers": 16,
+      "literal_roi_different_centers": 16,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9409
+    },
+    {
+      "id": "pair-22",
+      "source": "p3",
+      "kind": "rotated_opaque_jpeg80",
+      "actual_decoded_different_query_centers": 1148,
+      "literal_roi_different_centers": 1148,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10210,
+      "manual_enclosing_roi_centers": 16256
+    },
+    {
+      "id": "pair-23",
+      "source": "p3",
+      "kind": "rotated_outside_roi_edit",
+      "actual_decoded_different_query_centers": 64,
+      "literal_roi_different_centers": 0,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10210,
+      "manual_enclosing_roi_centers": 16256
+    },
+    {
+      "id": "pair-25",
+      "source": "p3",
+      "kind": "photometric_shadow",
+      "actual_decoded_different_query_centers": 1600,
+      "literal_roi_different_centers": 1600,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10211,
+      "manual_enclosing_roi_centers": 16256
+    },
+    {
+      "id": "pair-28",
+      "source": "g1",
+      "kind": "opaque_12x12",
+      "actual_decoded_different_query_centers": 144,
+      "literal_roi_different_centers": 144,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9409
+    },
+    {
+      "id": "pair-29",
+      "source": "g1",
+      "kind": "tiny_4x4",
+      "actual_decoded_different_query_centers": 16,
+      "literal_roi_different_centers": 16,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9409
+    },
+    {
+      "id": "pair-31",
+      "source": "g1",
+      "kind": "rotated_opaque_jpeg80",
+      "actual_decoded_different_query_centers": 818,
+      "literal_roi_different_centers": 818,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10208,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-32",
+      "source": "g1",
+      "kind": "rotated_outside_roi_edit",
+      "actual_decoded_different_query_centers": 64,
+      "literal_roi_different_centers": 0,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10211,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-34",
+      "source": "g1",
+      "kind": "photometric_shadow",
+      "actual_decoded_different_query_centers": 1600,
+      "literal_roi_different_centers": 1600,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10212,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-37",
+      "source": "g2",
+      "kind": "opaque_12x12",
+      "actual_decoded_different_query_centers": 144,
+      "literal_roi_different_centers": 144,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9409
+    },
+    {
+      "id": "pair-38",
+      "source": "g2",
+      "kind": "tiny_4x4",
+      "actual_decoded_different_query_centers": 16,
+      "literal_roi_different_centers": 16,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9409
+    },
+    {
+      "id": "pair-40",
+      "source": "g2",
+      "kind": "rotated_opaque_jpeg80",
+      "actual_decoded_different_query_centers": 425,
+      "literal_roi_different_centers": 425,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10214,
+      "manual_enclosing_roi_centers": 16384
+    },
+    {
+      "id": "pair-41",
+      "source": "g2",
+      "kind": "rotated_outside_roi_edit",
+      "actual_decoded_different_query_centers": 64,
+      "literal_roi_different_centers": 0,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10213,
+      "manual_enclosing_roi_centers": 16384
+    },
+    {
+      "id": "pair-43",
+      "source": "g2",
+      "kind": "photometric_shadow",
+      "actual_decoded_different_query_centers": 1600,
+      "literal_roi_different_centers": 1600,
+      "literal_roi_centers": 10212,
+      "fitted_roi_centers": 10213,
+      "manual_enclosing_roi_centers": 16384
+    },
+    {
+      "id": "pair-46",
+      "source": "g3",
+      "kind": "opaque_12x12",
+      "actual_decoded_different_query_centers": 144,
+      "literal_roi_different_centers": 144,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9506
+    },
+    {
+      "id": "pair-47",
+      "source": "g3",
+      "kind": "tiny_4x4",
+      "actual_decoded_different_query_centers": 16,
+      "literal_roi_different_centers": 16,
+      "literal_roi_centers": 9216,
+      "fitted_roi_centers": 9216,
+      "manual_enclosing_roi_centers": 9506
+    },
+    {
+      "id": "pair-49",
+      "source": "g3",
+      "kind": "rotated_opaque_jpeg80",
+      "actual_decoded_different_query_centers": 1121,
+      "literal_roi_different_centers": 1121,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10212,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-50",
+      "source": "g3",
+      "kind": "rotated_outside_roi_edit",
+      "actual_decoded_different_query_centers": 64,
+      "literal_roi_different_centers": 0,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10213,
+      "manual_enclosing_roi_centers": 16129
+    },
+    {
+      "id": "pair-52",
+      "source": "g3",
+      "kind": "photometric_shadow",
+      "actual_decoded_different_query_centers": 1600,
+      "literal_roi_different_centers": 1600,
+      "literal_roi_centers": 10211,
+      "fitted_roi_centers": 10211,
+      "manual_enclosing_roi_centers": 16129
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "first_run": {
+    "seconds_median": {
+      "existing_public_compare": 0.42233066499989036,
+      "independent_fit_native": 0.33351680299983855,
+      "roi_recipe_after_fit_and_residual": 0.0045353460000114865,
+      "manual_polygon_and_box_after_fit_and_residual": 0.006352343499884228
+    },
+    "sample_counts": {
+      "existing_public_compare": 59,
+      "independent_fit_native": 59,
+      "roi_recipe_after_fit_and_residual": 77,
+      "manual_polygon_and_box_after_fit_and_residual": 54
+    }
+  },
+  "final_replay": {
+    "seconds_median": {
+      "existing_public_compare": 0.5161991420000049,
+      "independent_fit_native": 0.40845612499992967,
+      "roi_recipe_after_fit_and_residual": 0.0056815479999841045,
+      "manual_polygon_and_box_after_fit_and_residual": 0.0070042559998455545
+    },
+    "sample_counts": {
+      "existing_public_compare": 59,
+      "independent_fit_native": 59,
+      "roi_recipe_after_fit_and_residual": 77,
+      "manual_polygon_and_box_after_fit_and_residual": 73
+    }
+  }
+}

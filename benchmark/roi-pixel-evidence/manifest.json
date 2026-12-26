@@ -1,0 +1,3049 @@
+{
+  "source_manifest_sha256": "22cc8f4af28466331794fe8b4e798304fe76279b05bcc88153f97ec6a9b86030",
+  "freeze_script_sha256": "49bed842ecaf4a4b31fd1b09acdc59bc3f98b3c611c03e140ebc64a8ce9818ac",
+  "pairs": [
+    {
+      "id": "pair-00",
+      "source": "p1",
+      "kind": "exact_crop",
+      "query": "q00-0.png",
+      "reference": "r00.png",
+      "query_sha256": "e2252127e7a9e71612381275b39e6c1389a450dcf8f1f9ff6050c49ac29289db",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          165.0
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "partial",
+          "box": [
+            186,
+            185,
+            234,
+            247
+          ],
+          "expected": "partial",
+          "literal_coverage": 0.5,
+          "literal_query_center_count": 1488,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "outside",
+          "box": [
+            4,
+            4,
+            40,
+            40
+          ],
+          "expected": "outside",
+          "literal_coverage": 0.0,
+          "literal_query_center_count": 0,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "tiny_roi",
+          "box": [
+            500,
+            375,
+            503,
+            378
+          ],
+          "expected": "too_small",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-01",
+      "source": "p1",
+      "kind": "opaque_12x12",
+      "query": "q00-1.png",
+      "reference": "r00.png",
+      "query_sha256": "c4121e15bccd25d27673dcfe6b9baf3cff19069058ceb522b812e0c5fb9eb25d",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          165.0
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        204,
+        296,
+        216
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-02",
+      "source": "p1",
+      "kind": "tiny_4x4",
+      "query": "q00-2.png",
+      "reference": "r00.png",
+      "query_sha256": "18afe722b41960a86e20a31d5a2f3a454ab39e79442bf3899163d148268c428e",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          165.0
+        ]
+      ],
+      "intervention_query_box": [
+        288,
+        208,
+        292,
+        212
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "tiny_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 16
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-03",
+      "source": "p1",
+      "kind": "rotated_jpeg80",
+      "query": "q00-3.jpg",
+      "reference": "r00.png",
+      "query_sha256": "2283bf353cdf5e271fd66a1a4b0f7af75869833a9bfac2fd9c1f001d081c0de3",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          178.20988463999774
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          264.7656058364884
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-04",
+      "source": "p1",
+      "kind": "rotated_opaque_jpeg80",
+      "query": "q00-4.jpg",
+      "reference": "r00.png",
+      "query_sha256": "2d437be4313d138de65832c033c38889bc7de0573d44c9bd0cb5e092defbc782",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          178.20988463999774
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          264.7656058364884
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        204,
+        296,
+        216
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-05",
+      "source": "p1",
+      "kind": "rotated_outside_roi_edit",
+      "query": "q00-5.png",
+      "reference": "r00.png",
+      "query_sha256": "2737d7279406d5ac4b88eef242199cc3a5d53d08cd9f2d9595d06664a4564d14",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          178.20988463999774
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          264.7656058364884
+        ]
+      ],
+      "intervention_query_box": [
+        228,
+        148,
+        236,
+        156
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "outside_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-06",
+      "source": "p1",
+      "kind": "resampled",
+      "query": "q00-6.jpg",
+      "reference": "r00.png",
+      "query_sha256": "b366a9fdb935085e17a67dda558269f154539bea91a853de0c3b06f5d1032091",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          0.77,
+          0.0,
+          276.7
+        ],
+        [
+          -0.0,
+          0.77,
+          213.3
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 15376,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-07",
+      "source": "p1",
+      "kind": "photometric_shadow",
+      "query": "q00-7.png",
+      "reference": "r00.png",
+      "query_sha256": "68e6d261ba4fd084d79e1d0d2a53a612d42b3aefe206ca4226a034ce5ce598e0",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          178.20988463999774
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          264.7656058364884
+        ]
+      ],
+      "intervention_query_box": [
+        270,
+        190,
+        310,
+        230
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "shadow",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 1600
+        }
+      ],
+      "notes": "Controlled local dimming; actual appearance difference, cause not inferred. Challenge not a semantic-edit label."
+    },
+    {
+      "id": "pair-08",
+      "source": "p1",
+      "kind": "rotated_jpeg30",
+      "query": "q00-8.jpg",
+      "reference": "r00.png",
+      "query_sha256": "0cb16d9f9fb3a819e029f95970e4955dca8f3fe89b62d6d8a166fc252d2b326d",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          178.20988463999774
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          264.7656058364884
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "low_quality",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": "Severe compression without intentional content edit; actual decoded pixels may differ."
+    },
+    {
+      "id": "pair-09",
+      "source": "p2",
+      "kind": "exact_crop",
+      "query": "q01-0.png",
+      "reference": "r01.png",
+      "query_sha256": "0a3945821c884d3f402b66f2cb37d00b62afe4f28c7a0d00e228a4add1e5ff6f",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          138.0
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "partial",
+          "box": [
+            186,
+            158,
+            234,
+            220
+          ],
+          "expected": "partial",
+          "literal_coverage": 0.5,
+          "literal_query_center_count": 1488,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "outside",
+          "box": [
+            4,
+            4,
+            40,
+            40
+          ],
+          "expected": "outside",
+          "literal_coverage": 0.0,
+          "literal_query_center_count": 0,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "tiny_roi",
+          "box": [
+            500,
+            314,
+            503,
+            317
+          ],
+          "expected": "too_small",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-10",
+      "source": "p2",
+      "kind": "opaque_12x12",
+      "query": "q01-1.png",
+      "reference": "r01.png",
+      "query_sha256": "c2d513283953aa95feb36fd330c3eab49d308498f84ad516e2bd7421837471ed",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          138.0
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        170,
+        296,
+        182
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-11",
+      "source": "p2",
+      "kind": "tiny_4x4",
+      "query": "q01-2.png",
+      "reference": "r01.png",
+      "query_sha256": "9082118775ea3c4a9b8bd0184a855d0da65e0901de1e89f24a7885241ebc3d5a",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          138.0
+        ]
+      ],
+      "intervention_query_box": [
+        288,
+        174,
+        292,
+        178
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "tiny_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 16
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-12",
+      "source": "p2",
+      "kind": "rotated_jpeg80",
+      "query": "q01-3.jpg",
+      "reference": "r01.png",
+      "query_sha256": "b29e78e217286dda140ff302301316b5e733229da3c7e2667710a36c251905c7",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.4225887618253
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          74.0574401518665
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-13",
+      "source": "p2",
+      "kind": "rotated_opaque_jpeg80",
+      "query": "q01-4.jpg",
+      "reference": "r01.png",
+      "query_sha256": "0d9847c68b5fa80a7ae32b1e87773ec14110c79357b2f527f8d0809b1fd06367",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.4225887618253
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          74.0574401518665
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        170,
+        296,
+        182
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-14",
+      "source": "p2",
+      "kind": "rotated_outside_roi_edit",
+      "query": "q01-5.png",
+      "reference": "r01.png",
+      "query_sha256": "23f49af9bbe2b2ec822521cae6c22cec0c28e59317e5a88fd83d298e76dd9939",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.4225887618253
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          74.0574401518665
+        ]
+      ],
+      "intervention_query_box": [
+        343,
+        229,
+        351,
+        237
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "outside_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-15",
+      "source": "p2",
+      "kind": "resampled",
+      "query": "q01-6.jpg",
+      "reference": "r01.png",
+      "query_sha256": "936461bec7e7e4fe232c84097aa83d0aa1b3a8ab2fffc6ed04e685baa5ca61fc",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          0.77,
+          0.0,
+          276.7
+        ],
+        [
+          -0.0,
+          0.77,
+          178.98000000000002
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 15500,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-16",
+      "source": "p2",
+      "kind": "photometric_shadow",
+      "query": "q01-7.png",
+      "reference": "r01.png",
+      "query_sha256": "47b65436ba0c875f69b371130a5fc8d1fa5fbc02ebf6fc1e443a26cdd8115e56",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.4225887618253
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          74.0574401518665
+        ]
+      ],
+      "intervention_query_box": [
+        270,
+        156,
+        310,
+        196
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "shadow",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 1600
+        }
+      ],
+      "notes": "Controlled local dimming; actual appearance difference, cause not inferred. Challenge not a semantic-edit label."
+    },
+    {
+      "id": "pair-17",
+      "source": "p2",
+      "kind": "rotated_jpeg30",
+      "query": "q01-8.jpg",
+      "reference": "r01.png",
+      "query_sha256": "8eae7ce9757b672b1020bb107c73ebd65df5d77cfb1f78d04e842c2ea100111b",
+      "reference_sha256": "da93da78d53c90ca25d40d624a7f4e2c2e31a3e2326fdfa7e8501524884d456f",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        629
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.4225887618253
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          74.0574401518665
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            266,
+            548,
+            362
+          ],
+          "expected": "low_quality",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": "Severe compression without intentional content edit; actual decoded pixels may differ."
+    },
+    {
+      "id": "pair-18",
+      "source": "p3",
+      "kind": "exact_crop",
+      "query": "q02-0.png",
+      "reference": "r02.png",
+      "query_sha256": "f6c16633fb0349d31f410431cde7f8a2dea1d6d18bbcedc13666119909aadf1a",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          74.0
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "partial",
+          "box": [
+            186,
+            94,
+            234,
+            156
+          ],
+          "expected": "partial",
+          "literal_coverage": 0.5,
+          "literal_query_center_count": 1488,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "outside",
+          "box": [
+            4,
+            4,
+            40,
+            40
+          ],
+          "expected": "outside",
+          "literal_coverage": 0.0,
+          "literal_query_center_count": 0,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "tiny_roi",
+          "box": [
+            500,
+            169,
+            503,
+            172
+          ],
+          "expected": "too_small",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-19",
+      "source": "p3",
+      "kind": "opaque_12x12",
+      "query": "q02-1.png",
+      "reference": "r02.png",
+      "query_sha256": "5685545a317eac583ce7acb6445a1c499965ce43cd5904950555b9197cf306c7",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          74.0
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        88,
+        296,
+        100
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-20",
+      "source": "p3",
+      "kind": "tiny_4x4",
+      "query": "q02-2.png",
+      "reference": "r02.png",
+      "query_sha256": "63c81db9333550f30e39824c419a2a1debac21726e90616e395eea3d705abe98",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          74.0
+        ]
+      ],
+      "intervention_query_box": [
+        288,
+        92,
+        292,
+        96
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "tiny_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 16
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-21",
+      "source": "p3",
+      "kind": "rotated_jpeg80",
+      "query": "q02-3.jpg",
+      "reference": "r02.png",
+      "query_sha256": "b1ae7c4582d446f56eda542ba37d9d20d7fdf9217b562cf1a7790703a307f01e",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          210.29036994070003
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          163.69614518453247
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-22",
+      "source": "p3",
+      "kind": "rotated_opaque_jpeg80",
+      "query": "q02-4.jpg",
+      "reference": "r02.png",
+      "query_sha256": "c3b420a8a71131080a22813ee037b699df878b5c1cb59ddf829e0ce97c7bf58d",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          210.29036994070003
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          163.69614518453247
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        88,
+        296,
+        100
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-23",
+      "source": "p3",
+      "kind": "rotated_outside_roi_edit",
+      "query": "q02-5.png",
+      "reference": "r02.png",
+      "query_sha256": "04812987e1d52733077eb11640db750520b606a1a5fbfc1e0fedc78d7a581d71",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          210.29036994070003
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          163.69614518453247
+        ]
+      ],
+      "intervention_query_box": [
+        343,
+        32,
+        351,
+        40
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "outside_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-24",
+      "source": "p3",
+      "kind": "resampled",
+      "query": "q02-6.jpg",
+      "reference": "r02.png",
+      "query_sha256": "9e4fa9f4268f0f0118b4e6b2f36ac6adc7f12c117d98e37c2051c33decb0ec8d",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          0.77,
+          0.0,
+          276.7
+        ],
+        [
+          -0.0,
+          0.77,
+          96.235
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 15500,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-25",
+      "source": "p3",
+      "kind": "photometric_shadow",
+      "query": "q02-7.png",
+      "reference": "r02.png",
+      "query_sha256": "fa4da7476039869be490446eb126bc86c0813bf1c2dccc6d76c443399b283215",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          210.29036994070003
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          163.69614518453247
+        ]
+      ],
+      "intervention_query_box": [
+        270,
+        74,
+        310,
+        114
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "shadow",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 1600
+        }
+      ],
+      "notes": "Controlled local dimming; actual appearance difference, cause not inferred. Challenge not a semantic-edit label."
+    },
+    {
+      "id": "pair-26",
+      "source": "p3",
+      "kind": "rotated_jpeg30",
+      "query": "q02-8.jpg",
+      "reference": "r02.png",
+      "query_sha256": "84e49e6cf85beaa7f5d65f53f5507bc213090ea1e7e17046d817a7e8d96c5c27",
+      "reference_sha256": "0269f8f4846ef07f602f2ca7fe7280bc2eaa5d7e246432e2afabf617c3206df5",
+      "query_size": [
+        580,
+        189
+      ],
+      "reference_size": [
+        1000,
+        338
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          210.29036994070003
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          163.69614518453247
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            121,
+            548,
+            217
+          ],
+          "expected": "low_quality",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": "Severe compression without intentional content edit; actual decoded pixels may differ."
+    },
+    {
+      "id": "pair-27",
+      "source": "g1",
+      "kind": "exact_crop",
+      "query": "q03-0.png",
+      "reference": "r03.png",
+      "query_sha256": "707bd0df048feab48b974c19a220759ea889bae30b5164a468efd4c126b73d0f",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          147.0
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "partial",
+          "box": [
+            186,
+            167,
+            234,
+            229
+          ],
+          "expected": "partial",
+          "literal_coverage": 0.5,
+          "literal_query_center_count": 1488,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "outside",
+          "box": [
+            4,
+            4,
+            40,
+            40
+          ],
+          "expected": "outside",
+          "literal_coverage": 0.0,
+          "literal_query_center_count": 0,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "tiny_roi",
+          "box": [
+            500,
+            335,
+            503,
+            338
+          ],
+          "expected": "too_small",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-28",
+      "source": "g1",
+      "kind": "opaque_12x12",
+      "query": "q03-1.png",
+      "reference": "r03.png",
+      "query_sha256": "918343a204864c4851be3ad95fcd5a1257cc6a34a62ff5d2cc8bdd589a71a79e",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          147.0
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        182,
+        296,
+        194
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-29",
+      "source": "g1",
+      "kind": "tiny_4x4",
+      "query": "q03-2.png",
+      "reference": "r03.png",
+      "query_sha256": "e5a51a3b81b00f23f53b3fc2228e34c7508c86cf7a4cbc6fa71b0dc819852b4c",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          147.0
+        ]
+      ],
+      "intervention_query_box": [
+        288,
+        186,
+        292,
+        190
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "tiny_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 16
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-30",
+      "source": "g1",
+      "kind": "rotated_jpeg80",
+      "query": "q03-3.jpg",
+      "reference": "r03.png",
+      "query_sha256": "d5c761d323b350828586b5fb09fb45efd950b9fe52808a8285ebe0ed221003eb",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          288.7556261956645
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          84.1555659338879
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-31",
+      "source": "g1",
+      "kind": "rotated_opaque_jpeg80",
+      "query": "q03-4.jpg",
+      "reference": "r03.png",
+      "query_sha256": "0d9353f6cd23c244e5d201824285dc067e2b3212fd21d22b83547d4687b1a7da",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          288.7556261956645
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          84.1555659338879
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        182,
+        296,
+        194
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-32",
+      "source": "g1",
+      "kind": "rotated_outside_roi_edit",
+      "query": "q03-5.png",
+      "reference": "r03.png",
+      "query_sha256": "b097b1d6c7f66a498aacdb8524b9fa03500e9ffb793acb5cc2632530a4211d05",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          288.7556261956645
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          84.1555659338879
+        ]
+      ],
+      "intervention_query_box": [
+        343,
+        241,
+        351,
+        249
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "outside_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-33",
+      "source": "g1",
+      "kind": "resampled",
+      "query": "q03-6.jpg",
+      "reference": "r03.png",
+      "query_sha256": "7a4803790f443ffffffe91cdd2a29fff1925fa13a7cc51b51d3bacde20372618",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          0.77,
+          0.0,
+          276.7
+        ],
+        [
+          -0.0,
+          0.77,
+          190.74
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 15500,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-34",
+      "source": "g1",
+      "kind": "photometric_shadow",
+      "query": "q03-7.png",
+      "reference": "r03.png",
+      "query_sha256": "adb59ae1a160c957576f5f4d433729f6c669c334884722d3dc73c91d8e2615ec",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          288.7556261956645
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          84.1555659338879
+        ]
+      ],
+      "intervention_query_box": [
+        270,
+        168,
+        310,
+        208
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "shadow",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 1600
+        }
+      ],
+      "notes": "Controlled local dimming; actual appearance difference, cause not inferred. Challenge not a semantic-edit label."
+    },
+    {
+      "id": "pair-35",
+      "source": "g1",
+      "kind": "rotated_jpeg30",
+      "query": "q03-8.jpg",
+      "reference": "r03.png",
+      "query_sha256": "76b98e335fd52f97c78d2f4f0010bc7b4510180a8e1966b8cdbcaa8e59fc651b",
+      "reference_sha256": "3c688a8bb5e9567a82822b0abd7ff444d6f35169a1e4e99c72530eb893d31748",
+      "query_size": [
+        580,
+        376
+      ],
+      "reference_size": [
+        1000,
+        671
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          288.7556261956645
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          84.1555659338879
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            287,
+            548,
+            383
+          ],
+          "expected": "low_quality",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": "Severe compression without intentional content edit; actual decoded pixels may differ."
+    },
+    {
+      "id": "pair-36",
+      "source": "g2",
+      "kind": "exact_crop",
+      "query": "q04-0.png",
+      "reference": "r04.png",
+      "query_sha256": "210d180a1d20f11beeb4b2171f2d065193de1bf3480fcc4094aef4ec810dac67",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          108.0
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "partial",
+          "box": [
+            186,
+            128,
+            234,
+            190
+          ],
+          "expected": "partial",
+          "literal_coverage": 0.5,
+          "literal_query_center_count": 1488,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "outside",
+          "box": [
+            4,
+            4,
+            40,
+            40
+          ],
+          "expected": "outside",
+          "literal_coverage": 0.0,
+          "literal_query_center_count": 0,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "tiny_roi",
+          "box": [
+            500,
+            246,
+            503,
+            249
+          ],
+          "expected": "too_small",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-37",
+      "source": "g2",
+      "kind": "opaque_12x12",
+      "query": "q04-1.png",
+      "reference": "r04.png",
+      "query_sha256": "7438aa3a13b23158f13fbaf31e7f17af1144b9394c37148b01759ae3bc7e009c",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          108.0
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        132,
+        296,
+        144
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-38",
+      "source": "g2",
+      "kind": "tiny_4x4",
+      "query": "q04-2.png",
+      "reference": "r04.png",
+      "query_sha256": "c69eef5a8292b29dedc967255af0a443096ef7b578ed1f803c53836bb24c6f03",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          108.0
+        ]
+      ],
+      "intervention_query_box": [
+        288,
+        136,
+        292,
+        140
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "tiny_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 16
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-39",
+      "source": "g2",
+      "kind": "rotated_jpeg80",
+      "query": "q04-3.jpg",
+      "reference": "r04.png",
+      "query_sha256": "edb727416b3b7fd8c68379416e6cf4e240bb055eba820a394d8229d8773eb351",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          198.20810924303294
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          201.17685114436003
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-40",
+      "source": "g2",
+      "kind": "rotated_opaque_jpeg80",
+      "query": "q04-4.jpg",
+      "reference": "r04.png",
+      "query_sha256": "7069b872bdc633f69b9e9e4f62cd0b4adf41e49fc0397820c149d93fea9c3596",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          198.20810924303294
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          201.17685114436003
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        132,
+        296,
+        144
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-41",
+      "source": "g2",
+      "kind": "rotated_outside_roi_edit",
+      "query": "q04-5.png",
+      "reference": "r04.png",
+      "query_sha256": "6848b31a5bfacc8f8f5773629332f06448090e5214192682c96515195a2659e1",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          198.20810924303294
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          201.17685114436003
+        ]
+      ],
+      "intervention_query_box": [
+        228,
+        76,
+        236,
+        84
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "outside_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-42",
+      "source": "g2",
+      "kind": "resampled",
+      "query": "q04-6.jpg",
+      "reference": "r04.png",
+      "query_sha256": "d9b39e22b0fe68e9ffff8c1b2c9a479b0ab6b7249db68a026288ef92838eef0b",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          0.77,
+          0.0,
+          276.7
+        ],
+        [
+          -0.0,
+          0.77,
+          139.74
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 15376,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-43",
+      "source": "g2",
+      "kind": "photometric_shadow",
+      "query": "q04-7.png",
+      "reference": "r04.png",
+      "query_sha256": "5aca1489fdc7846e0b458e8a1f1beb4d09df7405a07c838efd4f67c7609b1cc2",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          198.20810924303294
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          201.17685114436003
+        ]
+      ],
+      "intervention_query_box": [
+        270,
+        118,
+        310,
+        158
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "shadow",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 1600
+        }
+      ],
+      "notes": "Controlled local dimming; actual appearance difference, cause not inferred. Challenge not a semantic-edit label."
+    },
+    {
+      "id": "pair-44",
+      "source": "g2",
+      "kind": "rotated_jpeg30",
+      "query": "q04-8.jpg",
+      "reference": "r04.png",
+      "query_sha256": "6f8f83945063397532ea04bf20fdd665e8193e15c435de61bd2fc9225008a577",
+      "reference_sha256": "27860f465d85353e7dc62e49aeb308f4f8f370069924931ec3c6d7c8c6e80def",
+      "query_size": [
+        580,
+        276
+      ],
+      "reference_size": [
+        1000,
+        492
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          0.2777531194865999,
+          198.20810924303294
+        ],
+        [
+          -0.2777531194865999,
+          0.9084895181648837,
+          201.17685114436003
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            198,
+            548,
+            294
+          ],
+          "expected": "low_quality",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10212,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": "Severe compression without intentional content edit; actual decoded pixels may differ."
+    },
+    {
+      "id": "pair-45",
+      "source": "g3",
+      "kind": "exact_crop",
+      "query": "q05-0.png",
+      "reference": "r05.png",
+      "query_sha256": "09066e8db006b9c5f7c06e25aab987ad41e038f45c4ff2545c86e4da603d4ac4",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          137.0
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "partial",
+          "box": [
+            186,
+            157,
+            234,
+            219
+          ],
+          "expected": "partial",
+          "literal_coverage": 0.5,
+          "literal_query_center_count": 1488,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "outside",
+          "box": [
+            4,
+            4,
+            40,
+            40
+          ],
+          "expected": "outside",
+          "literal_coverage": 0.0,
+          "literal_query_center_count": 0,
+          "literal_edit_center_count": 0
+        },
+        {
+          "name": "tiny_roi",
+          "box": [
+            500,
+            312,
+            503,
+            315
+          ],
+          "expected": "too_small",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-46",
+      "source": "g3",
+      "kind": "opaque_12x12",
+      "query": "q05-1.png",
+      "reference": "r05.png",
+      "query_sha256": "65761fb88d78ebbc06cea49554c3ac8c7db43d189801f1252258f6a8c2b923f5",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          137.0
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        169,
+        296,
+        181
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-47",
+      "source": "g3",
+      "kind": "tiny_4x4",
+      "query": "q05-2.png",
+      "reference": "r05.png",
+      "query_sha256": "035694a80002a5e84356996a339693a83cdb7f24e823502c3faf1bb0163aec26",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          1.0,
+          0.0,
+          210.0
+        ],
+        [
+          -0.0,
+          1.0,
+          137.0
+        ]
+      ],
+      "intervention_query_box": [
+        288,
+        173,
+        292,
+        177
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "tiny_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 9216,
+          "literal_edit_center_count": 16
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-48",
+      "source": "g3",
+      "kind": "rotated_jpeg80",
+      "query": "q05-3.jpg",
+      "reference": "r05.png",
+      "query_sha256": "e4e1d233fa619c25a13a5f8da69b5b3e09244e5ed1ad01672442bad5a4dc068a",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.1448356423387
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          72.96592967003139
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-49",
+      "source": "g3",
+      "kind": "rotated_opaque_jpeg80",
+      "query": "q05-4.jpg",
+      "reference": "r05.png",
+      "query_sha256": "08f7273fa2a32f1a87275e16a6e950e056f7656e3c3b2a007cdfa9134f63a27c",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.1448356423387
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          72.96592967003139
+        ]
+      ],
+      "intervention_query_box": [
+        284,
+        169,
+        296,
+        181
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "edited",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 144
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-50",
+      "source": "g3",
+      "kind": "rotated_outside_roi_edit",
+      "query": "q05-5.png",
+      "reference": "r05.png",
+      "query_sha256": "8ef39ae653e256f2fedb5aef89e78c8a97ed00d1616a445e6b0561314f7cbe87",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.1448356423387
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          72.96592967003139
+        ]
+      ],
+      "intervention_query_box": [
+        343,
+        228,
+        351,
+        236
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "outside_edit",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-51",
+      "source": "g3",
+      "kind": "resampled",
+      "query": "q05-6.jpg",
+      "reference": "r05.png",
+      "query_sha256": "9940e86599c4770d8fd7e6eb42552028d673646b344f28a47f09fc857e18b464",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          0.77,
+          0.0,
+          276.7
+        ],
+        [
+          -0.0,
+          0.77,
+          177.75
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "benign",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 15500,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-52",
+      "source": "g3",
+      "kind": "photometric_shadow",
+      "query": "q05-7.png",
+      "reference": "r05.png",
+      "query_sha256": "f7429c3d1ac26c2ddfff36123cdd3c071495ed73127e3222fb2a600c9589d6e9",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.1448356423387
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          72.96592967003139
+        ]
+      ],
+      "intervention_query_box": [
+        270,
+        155,
+        310,
+        195
+      ],
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "shadow",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 1600
+        }
+      ],
+      "notes": "Controlled local dimming; actual appearance difference, cause not inferred. Challenge not a semantic-edit label."
+    },
+    {
+      "id": "pair-53",
+      "source": "g3",
+      "kind": "rotated_jpeg30",
+      "query": "q05-8.jpg",
+      "reference": "r05.png",
+      "query_sha256": "b1fa42ce9dc276af4ba933956469b0c77e3ca4d41c416317e8108d2508208e5a",
+      "reference_sha256": "8b5303dccee06b25087939d5cbe5c6ef8b0ca200a1a6c5d5eaf8be6bfead285e",
+      "query_size": [
+        580,
+        350
+      ],
+      "reference_size": [
+        1000,
+        625
+      ],
+      "literal_edge_matrix": [
+        [
+          0.9084895181648837,
+          -0.2777531194865999,
+          285.1448356423387
+        ],
+        [
+          0.2777531194865999,
+          0.9084895181648837,
+          72.96592967003139
+        ]
+      ],
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            264,
+            548,
+            360
+          ],
+          "expected": "low_quality",
+          "literal_coverage": 1.0,
+          "literal_query_center_count": 10211,
+          "literal_edit_center_count": 0
+        }
+      ],
+      "notes": "Severe compression without intentional content edit; actual decoded pixels may differ."
+    },
+    {
+      "id": "pair-54",
+      "source": "p1",
+      "kind": "reflect",
+      "query": "n00.png",
+      "reference": "r00.png",
+      "query_sha256": "929b4da2c71d557e6acf37636c97a6c04fddd8f9d7c1ab0984e37069081781b8",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": null,
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "unsupported",
+          "literal_coverage": null,
+          "literal_query_center_count": null,
+          "literal_edit_center_count": null
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-55",
+      "source": "p1",
+      "kind": "unrelated",
+      "query": "q01-0.png",
+      "reference": "r00.png",
+      "query_sha256": "0a3945821c884d3f402b66f2cb37d00b62afe4f28c7a0d00e228a4add1e5ff6f",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        352
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": null,
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "unsupported",
+          "literal_coverage": null,
+          "literal_query_center_count": null,
+          "literal_edit_center_count": null
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-56",
+      "source": "p1",
+      "kind": "blank",
+      "query": "n02.png",
+      "reference": "r00.png",
+      "query_sha256": "e93de4ed1f301b689d2148de3873427e04c6d30c87afe952178067a5e6b367be",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": null,
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "unsupported",
+          "literal_coverage": null,
+          "literal_query_center_count": null,
+          "literal_edit_center_count": null
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-57",
+      "source": "p1",
+      "kind": "duplicate",
+      "query": "q00-0.png",
+      "reference": "duplicate-ref.png",
+      "query_sha256": "e2252127e7a9e71612381275b39e6c1389a450dcf8f1f9ff6050c49ac29289db",
+      "reference_sha256": "65249a457e4dcc44319012b3c9342365d5a702fe8095b435cd59e30b2740264c",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1260,
+        470
+      ],
+      "literal_edge_matrix": null,
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            35,
+            35,
+            95,
+            95
+          ],
+          "expected": "unsupported",
+          "literal_coverage": null,
+          "literal_query_center_count": null,
+          "literal_edit_center_count": null
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "pair-58",
+      "source": "p1",
+      "kind": "animated",
+      "query": "n04.gif",
+      "reference": "r00.png",
+      "query_sha256": "8116273774d9a19bc64dd2abbe1c4cdb72508fd4d8dd3aee98a0db78f50d4e86",
+      "reference_sha256": "a41f9da4e5d5f8a11637064631ce9478537b01620de9ee528bc381d4e734633b",
+      "query_size": [
+        580,
+        420
+      ],
+      "reference_size": [
+        1000,
+        750
+      ],
+      "literal_edge_matrix": null,
+      "intervention_query_box": null,
+      "rois": [
+        {
+          "name": "interior",
+          "box": [
+            452,
+            327,
+            548,
+            423
+          ],
+          "expected": "unsupported",
+          "literal_coverage": null,
+          "literal_query_center_count": null,
+          "literal_edit_center_count": null
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

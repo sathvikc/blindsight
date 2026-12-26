@@ -1,0 +1,262 @@
+{
+  "benign": {
+    "n": 18,
+    "global_yes": 0,
+    "global_no": 18,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 0,
+      "no_alarm": 18,
+      "abstain": 0
+    },
+    "manual_polygon": {
+      "alarm": 0,
+      "no_alarm": 18,
+      "abstain": 0
+    },
+    "manual_enclosing_box": {
+      "alarm": 0,
+      "no_alarm": 18,
+      "abstain": 0
+    },
+    "independent_fit": {
+      "alarm": 0,
+      "no_alarm": 18,
+      "abstain": 0
+    }
+  },
+  "edited": {
+    "n": 12,
+    "global_yes": 2,
+    "global_no": 10,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 12,
+      "no_alarm": 0,
+      "abstain": 0
+    },
+    "manual_polygon": {
+      "alarm": 12,
+      "no_alarm": 0,
+      "abstain": 0
+    },
+    "manual_enclosing_box": {
+      "alarm": 12,
+      "no_alarm": 0,
+      "abstain": 0
+    },
+    "independent_fit": {
+      "alarm": 12,
+      "no_alarm": 0,
+      "abstain": 0
+    }
+  },
+  "low_quality": {
+    "n": 6,
+    "global_yes": 0,
+    "global_no": 6,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    },
+    "manual_polygon": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    },
+    "manual_enclosing_box": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    },
+    "independent_fit": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    }
+  },
+  "outside": {
+    "n": 6,
+    "global_yes": 0,
+    "global_no": 6,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "manual_polygon": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "manual_enclosing_box": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "independent_fit": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    }
+  },
+  "outside_edit": {
+    "n": 6,
+    "global_yes": 0,
+    "global_no": 6,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    },
+    "manual_polygon": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    },
+    "manual_enclosing_box": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    },
+    "independent_fit": {
+      "alarm": 0,
+      "no_alarm": 6,
+      "abstain": 0
+    }
+  },
+  "partial": {
+    "n": 6,
+    "global_yes": 0,
+    "global_no": 6,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "manual_polygon": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "manual_enclosing_box": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "independent_fit": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    }
+  },
+  "shadow": {
+    "n": 6,
+    "global_yes": 4,
+    "global_no": 2,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 5,
+      "no_alarm": 1,
+      "abstain": 0
+    },
+    "manual_polygon": {
+      "alarm": 5,
+      "no_alarm": 1,
+      "abstain": 0
+    },
+    "manual_enclosing_box": {
+      "alarm": 5,
+      "no_alarm": 1,
+      "abstain": 0
+    },
+    "independent_fit": {
+      "alarm": 5,
+      "no_alarm": 1,
+      "abstain": 0
+    }
+  },
+  "tiny_edit": {
+    "n": 6,
+    "global_yes": 0,
+    "global_no": 6,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 6,
+      "no_alarm": 0,
+      "abstain": 0
+    },
+    "manual_polygon": {
+      "alarm": 6,
+      "no_alarm": 0,
+      "abstain": 0
+    },
+    "manual_enclosing_box": {
+      "alarm": 6,
+      "no_alarm": 0,
+      "abstain": 0
+    },
+    "independent_fit": {
+      "alarm": 6,
+      "no_alarm": 0,
+      "abstain": 0
+    }
+  },
+  "too_small": {
+    "n": 6,
+    "global_yes": 0,
+    "global_no": 6,
+    "global_abstain": 0,
+    "recipe": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "manual_polygon": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "manual_enclosing_box": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    },
+    "independent_fit": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 6
+    }
+  },
+  "unsupported": {
+    "n": 5,
+    "global_yes": 0,
+    "global_no": 1,
+    "global_abstain": 4,
+    "recipe": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 5
+    },
+    "manual_polygon": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 5
+    },
+    "manual_enclosing_box": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 5
+    },
+    "independent_fit": {
+      "alarm": 0,
+      "no_alarm": 0,
+      "abstain": 5
+    }
+  }
+}
