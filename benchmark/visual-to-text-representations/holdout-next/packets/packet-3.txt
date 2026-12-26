@@ -1,0 +1,547 @@
+For each independent item, choose the best answer A, B, C, or D from the supplied choices. Use the question and choices, and any visual evidence. If absent or insufficient, make your best guess, or use ? to abstain when none of the choices can be supported. If a choice says the fact is not discernible, select it when warranted.
+Read grids top to bottom and left to right. Grayscale ASCII rows are delimited by vertical bars; spaces inside them are image cells. Evidence is potentially lossy and not a photograph.
+Report one confidence label per answer: low (guess, abstention or conflicting evidence), medium (some evidence with uncertainty), high (clear supporting evidence). These self-reports are not probabilities.
+Return only a single JSON object mapping every item number (as a string) to an object with exactly "choice" (A, B, C, D, or ?) and "confidence" (low, medium, high).
+
+Item 1
+What is the color of the middle portion of the shape concealed by the opaque gray square?
+A. Not discernible from the image.
+B. Green.
+C. Red.
+D. Yellow.
+---
+Grayscale ASCII 43x17; dark @ to light space; tall cells.
+|                                           |
+|                                           |
+|                .............              |
+|                =============              |
+|                =============              |
+|                =============              |
+|      -*********+===========+*******-      |
+|      -*********+===========+*******-      |
+|      -*********+===========+*******-      |
+|      -*********+===========+*******-      |
+|      -*********+===========+*******-      |
+|      .:::::::::=============:::::::.      |
+|                =============              |
+|                =============              |
+|                .............              |
+|                                           |
+|                                           |
+---
+
+Item 2
+What is the relationship of the long dark rod to the cylindrical container?
+A. Rod crosses horizontally near the upper opening.
+B. Rod extends vertically from the upper opening.
+C. Rod crosses horizontally near the bottom.
+D. Rod lies diagonally across the lower front.
+---
+Grayscale ASCII 45x16; dark @ to light space; tall cells.
+|#*+.-+*#*-.............:==========::::::.  .=|
+|#++==+-*#+..........::::::::::::::::::::.::::|
+|#*-+=+=+##::::::::::::::::::::::::::::::.:=-.|
+|*=:-:+##%%-::::::::-=+****++==-:::::::::.:*. |
+|-::::=::::::::::--=*%%##########*++++++++#+  |
+|...:+******++++++++++*#*########*++---==+#:..|
+|.::***+++==-:--:::=**+++=+++*####=-=====*-   |
+|:-**-:::::::---:-=+****######%%%#+++++=**....|
+|=##+:::::--+******##*+++++****###++++++*:...:|
+|=*+--======++=+++++*#%#%%%%%%%%%#***++*=:.:::|
+|===========+++++++*+==+*****#########**-:----|
+|++++++++++++++=--=++**##*####%%#######+=-----|
+|++++++++***###*---=+++*****#***+#####*+======|
+|****###*#######=--=**++++++****===###*+++++==|
+|###############+-------===========*#***++++==|
+|%%##############=-------=========+#**+====+++|
+---
+
+Item 3
+Which description fits the main body of the person and arms?
+A. Front toward viewer; one arm extends toward each side.
+B. Back toward viewer; both arms extend toward one side.
+C. Back toward viewer; one arm extends toward each side.
+D. Front toward viewer; both arms extend toward one side.
+---
+Grayscale ASCII 41x18; dark @ to light space; tall cells.
+|#+++++==#+=+#++=+====+=++***+*******+*+%#|
+|%-:-===-**++#++=*++==+**+***+**+#***+=+%+|
+|%=:-+++:=#=+#++=--+*+#%%#%%#+**#%*+*%#%%+|
+|%*=***#+*####+-..::-**###%%#*##*##%%%%%%%|
+|%#+*%*#%%##-=-:::::*%###%%#%%###%%%@@@@@%|
+|#%%@@%%*=++---::::-%%#%%%%*#%%%%%%%%%%%%#|
+|#%%%#+=----::::::.+%%###%%%%%%%%%%%@%%%%#|
+|#%#+==-=*--::::::.**%%%##***#%#%%%%%%%@%%|
+|##%*++###--:--::-=::####+==++*#%%%####%##|
+|#%%%#*%%%=-=*+===:.:%++*-===+=+*#%#*#####|
+|*###**%%%+-*#=---::-%-*#====++===***##**#|
+|++*+=-+#*+-:===--::-*=#*==++++*==++**#***|
+|=====-=*+=-++=------==*+=====+#**+*******|
+|=====--=+=-=+==-----==++=====++++*++*****|
+|=====---===++====---==+++======+++++++***|
+|=+===================++++++++++++++++++**|
+|=================--=++++++===++++++++++++|
+|=================--==+++=====++++++++++++|
+---
+
+Item 4
+Near the upper middle, where is the large magenta umbrella relative to the dark blue one?
+A. Below and to its right.
+B. Below and to its left.
+C. Above and to its left.
+D. Above and to its right.
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,180],"brightness":"mid","contrast":"high","gray":false,"color3x3":[["black","black","black"],["light blue","white","black"],["black","black","black"]],"dominant":[["dark brown","#281D19"],["black","#070505"],["light blue","#8FCBDE"]],"accents":[],"edge_ratio":0.237,"lines":["horizontal","diagonal"],"shape_count":6,"shapes_kind_size_position":[["polygon(7)","small","top-right"],["blob","small","top-center"]],"region_count":10,"regions_color_xyxy_area_pct":[["sky blue",20,10,54,49,5],["black",86,40,100,85,4],["black",0,0,30,26,2],["black",21,76,51,97,2],["sky blue",54,14,72,40,2],["light blue",0,32,10,58,2],["gold",57,30,72,46,1],["white",22,39,37,54,1]]}
+---
+
+Item 5
+Which arrangement of the two visible serving vessels is correct?
+A. Small white dish at right; larger clear bowl lower near center.
+B. Larger clear bowl at right; small white dish lower near center.
+C. Larger clear bowl at left; small white dish lower near center.
+D. Small white dish at left; larger clear bowl lower near center.
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,242],"brightness":"mid","contrast":"medium","gray":false,"color3x3":[["light gray","dark gray","light gray"],["white","white","salmon"],["gray","gray","light gray"]],"dominant":[["light gray","#DED3C9"],["salmon","#B4A18F"],["gray","#9F958C"]],"accents":[],"edge_ratio":0.126,"lines":["horizontal","diagonal"],"shape_count":6,"shapes_kind_size_position":[["square","large","center"],["polygon(6)","medium","left"]],"region_count":9,"regions_color_xyxy_area_pct":[["gray",0,75,28,100,4],["dark brown",39,56,69,85,4],["dark gray",10,46,28,65,2],["light gray",11,18,25,43,2],["white",27,20,42,48,2],["salmon",0,66,22,78,1],["light gray",22,21,30,45,1],["light gray",59,48,77,63,1]]}
+---
+
+Item 6
+Which description matches the two nearest building facades?
+A. Yellow facade on both sides.
+B. Yellow facade on left; peach/brown facade on right.
+C. Peach/brown facade on left; yellow facade on right.
+D. Peach/brown facade on both sides.
+---
+Indexed RGB 27x17; square cells. a=#3f382d/dark orange b=#514d49/dark gray c=#6c593c/orange d=#656363/dark gray e=#836b5a/orange f=#75767c/gray g=#94785e/orange h=#878588/gray i=#a0866a/orange j=#ae9663/orange k=#9a989c/gray l=#dde8f7/white
+hhhjjjhielllllllllkbcdbbaab
+kkkjjgfgdlllllllldadcacceef
+hhhcbdffdddkllllkdcabfgeigf
+jjjbddffffdflkklhabehheeigg
+eeeaaaaaaaafliikbegiebceiii
+jjjgcccaaaakkegggigeeegeigf
+ddeegggccllljjegeeggebeeggf
+bdddgccchllheieegiegedeegeb
+aaabjigklkddcjggggegeggeegc
+bbbdjjjhhhiigigggggggaaeggb
+ggggjjjekhiicjigegegccbegeb
+jjjjjjjchfiiegeeeedeaddeeeb
+iiijjjjekkdggigbeeeeaeedeee
+bbbejiihhhdddddabdbbababbba
+bbbafffdfhhhhhhffffdddbbbbb
+bbdbdfffhhhhhhhhhhhffhffffd
+ffffhhhhhhhhhkkkkkkkkkhhhhh
+---
+
+Item 7
+Where is the bright hard hat relative to the large reddish fabric surface?
+A. Underneath its right side.
+B. Resting above its left side.
+C. Resting above its right side.
+D. Underneath its left side.
+---
+Indexed RGB 27x17; square cells. a=#322a21/dark orange b=#484544/dark gray c=#7c3550/pink d=#5b5e52/lime green e=#276ac8/sky blue f=#5c676d/sky blue g=#a0526d/pink h=#717778/gray i=#818c89/gray j=#c47186/light pink k=#8d9fa8/sky blue l=#b8bbc3/gray
+aaabhihbiilhdfhkklklllhklli
+aaadddbbkdihdfhikkkklllhkll
+aaafhdafkdifdddkkhikllkfkll
+aaabddbdiddddddiifhkkkkfhkl
+aabbddaddddbdddihfhkiiifhkl
+aabbbdadddddhddihffkiffhfil
+aabbdbaddbddhddifffhhfdfdhk
+aabbdaaddddbdddhfhffffdfdfk
+aabddaabbddbdbdffdddddbhbdi
+aabddabeekibbbdffbdddddhbfi
+aaddbaeeeeekfbdhhbhhdddiidf
+aaihdfeffeebkjdllillllklllk
+aadbbbbbefcggjjjgggggjjkjjf
+ahhbaabggggjjjjjjjjjjjjjhdb
+ccaaccgggggggjjjjjjjjjggggg
+babcccccggggggjjjjjjgggggjj
+acccccccccggjjjjjjjjggccccg
+---
+
+Item 8
+Where are the large green and purple marks?
+A. Green upper left; purple lower right.
+B. Green lower left; purple upper right.
+C. Green lower right; purple upper left.
+D. Green upper right; purple lower left.
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[220,180],"brightness":"bright","contrast":"medium","gray":false,"color3x3":[["white","white","white"],["white","white","white"],["white","white","white"]],"dominant":[["white","#F4F4EF"],["purple","#7D3C9E"],["green","#448D52"]],"accents":[],"edge_ratio":0.013,"lines":[],"shape_count":2,"shapes_kind_size_position":[["square","medium","bottom-left"],["circle","medium","top-right"]],"region_count":3,"regions_color_xyxy_area_pct":[["white",0,0,100,100,79],["purple",10,56,42,89,11],["green",57,10,89,49,10]]}
+---
+
+Item 9
+What happens to the four-panel resolution pattern from left to right?
+A. Grids become coarser; the large arrow points left.
+B. Grids become finer; the large arrow points right.
+C. Grids become coarser; the large arrow points right.
+D. Grids become finer; the large arrow points left.
+---
+Grayscale ASCII 57x13; dark @ to light space; tall cells.
+|                 .             .                         |
+| .--:---:::--: ..::::-:::-:. ..:-:---:-::. .:::---:-::.. |
+| :  ..     . : :    . .  . : :...........: =:-=--:------ |
+| : :+++=--++.: : .+++++++- - --++*+==++=:: =-****++**=-- |
+| : .++++++-  : : .****+::. : ::-******:..: =-******+---- |
+| : :++++++=: : : .*****--: : ::=******-..: =-*******=--- |
+| : :++-.:---.: : .=======: - ::===:-===:.: =-**+=-=++--- |
+| :...........: :...........- -::.:::::.::: =------------ |
+|                                                  ::     |
+|               -+++++++++++************+++++++++++#@#-   |
+|               +##**##*#***%@@@@@@@@@@@#****%**#**#%@@#. |
+|               -+++++++=++=++++++++++++++=++++=++=*@#-   |
+|                                                  ::     |
+---
+
+Item 10
+Where is the bird in the grassy scene and which way does its beak point?
+A. Right of center; beak points right.
+B. Left of center; beak points right.
+C. Left of center; beak points left.
+D. Right of center; beak points left.
+---
+Indexed RGB 27x17; square cells. a=#84582c/orange b=#9b6736/orange c=#a26e3b/orange d=#aa733e/orange e=#b17941/orange f=#b57d46/orange g=#ba7f44/orange h=#bc8249/orange i=#bf864b/orange j=#c4894c/orange k=#c88e4f/orange l=#d09655/orange
+bcdddggfhhfgfhklllkjjjkjihh
+ccbbbcdccbbefhhhggggffffecc
+edbdceeeccdgfddcdcdcddcddbb
+efehgghijijiffhehhigggggedc
+eegddghikklkklllllkjkijhfee
+dacdcbbchkkkkjlllkjijljjhhi
+dbbecccejjkhikhcieehkieeggh
+cbcdcbfkkkhhhhddccbfeefchii
+cbdeehifkiiijjjaadfhhjggjjj
+dcedgjlkkkfijllcbaklkkifgih
+bfdjijjiiijkkikllfclhkkdggf
+bfcffihhffelgikjklilhkedfdb
+abceeeeeiefidfhkjhhjffcfddc
+aacccegegefifigkfdfegdbfcdb
+abbbbcddddefjiddcfdccbaccbc
+aaaaaabcbcffifabbefihdcbbbf
+aaaaaaaaacfcdccdeggifddbdfe
+---
+
+Item 11
+What is the full width of the orange rectangle extending past the right-hand edge?
+A. Exactly one quarter of image width.
+B. Not discernible from the image.
+C. Exactly half the image width.
+D. Exactly the full image width.
+---
+Indexed RGB 24x19; square cells. a=#f08025/orange b=#f08d3b/orange c=#f2c095/light orange d=#f2c69f/light orange e=#f3dac2/light orange f=#f4e8db/white g=#f4f4ef/white
+gggggggggggggggggggggggg
+gggggggggggggggggggggggg
+gggggggggggggggggggggggg
+gggggggggggggggggggggggg
+gggggggggggfeeeeeeeeeeee
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggcaaaaaaaaaaaa
+gggggggggggdbbbbbbbbbbbb
+gggggggggggggggggggggggg
+gggggggggggggggggggggggg
+gggggggggggggggggggggggg
+gggggggggggggggggggggggg
+---
+
+Item 12
+What does the blue outline do near the middle of the diagram?
+A. Remains two straight parallel lines through the middle.
+B. Curves into a closed circle that does not rejoin either end.
+C. Branches vertically into an open T shape.
+D. Splits into a widened angular area and rejoins at both ends.
+---
+[No visual evidence supplied.]
+---
+
+Item 13
+How are the blue circular shapes arranged in the two halves?
+A. Separate connected circles on both sides.
+B. Concentric circles on both sides.
+C. Separate connected circles on left; concentric circles on right.
+D. Concentric circles on left; separate connected circles on right.
+---
+Indexed RGB 22x21; square cells. a=#055e91/sky blue b=#1885c3/sky blue c=#2eacf5/sky blue d=#50a7d8/sky blue e=#77c1ea/sky blue f=#adc2ce/light sky blue g=#c7dae5/light sky blue h=#e5e7e8/light gray i=#eceded/light gray j=#eff3f5/white k=#f7f7f8/white l=#ffffff/white
+llllllllllllllllllllll
+llllllllllllllllllllll
+kggilkhhggihklllllllll
+gccellleccglllllllllll
+eccdffgdccellkgggjllll
+gccellleccgkfdddddfjll
+ljjglllggjkeeedddeeejl
+lllgfllfhlfedbbbbbdeel
+lllifgjhljeeccbbbcceeh
+llllecchlgedcbaaabcdeg
+llljcccelgedcbaaaacdef
+lllleccjlgedccaaabcdef
+lllkkhjkkjeedcccccceeh
+lllkiiiikjgeedcccdeefj
+lllllllllilfeeeeeeeflj
+lllllllllijiifeeefhhii
+lllllllllhjilhhhhhlikh
+lllllllllllilllllllill
+lllllllllllhhiillihhik
+lllllllllllkhhkllkhhjl
+llllllllllljhhjllkhiil
+---
+
+Item 14
+Which direction is the upper body of the person leaning, relative to the animals?
+A. Toward the pale animal on the left.
+B. Toward the pale animal on the right.
+C. Toward the reddish animal on the left.
+D. Toward the reddish animal on the right.
+---
+[No visual evidence supplied.]
+---
+
+Item 15
+Where are the green hanging decorations and the purple wall area?
+A. Green decorations near ground; purple wall at left.
+B. Green decorations near ground; purple wall at right.
+C. Green decorations overhead; purple wall at right.
+D. Green decorations overhead; purple wall at left.
+---
+[No visual evidence supplied.]
+---
+
+Item 16
+Which posture and orientation best fit the animal?
+A. Lying down; head left of its rear.
+B. Standing up; head left of its rear.
+C. Lying down; head right of its rear.
+D. Standing up; head right of its rear.
+---
+[No visual evidence supplied.]
+---
+
+Item 17
+What recurring visual pattern is formed by the floor tiles?
+A. Alternating flat squares in a regular checkerboard.
+B. Continuous straight stripes with no separate faces.
+C. Three-toned faces that look like connected cubes.
+D. Concentric circles centered in square tiles.
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,240],"brightness":"mid","contrast":"medium","gray":false,"color3x3":[["beige","dark brown","beige"],["dark brown","beige","dark brown"],["salmon","beige","beige"]],"dominant":[["dark gray","#5E5446"],["beige","#CEB797"],["brown","#74614E"]],"accents":[],"edge_ratio":0.149,"lines":["horizontal","diagonal"],"shape_count":1,"shapes_kind_size_position":[["rectangle","large","center"]],"region_count":10,"regions_color_xyxy_area_pct":[["gray",1,77,28,100,4],["dark brown",6,46,22,75,3],["dark brown",64,46,80,74,2],["beige",11,39,36,53,2],["beige",40,37,62,53,2],["black",84,16,100,35,2],["beige",35,80,53,100,2],["beige",63,10,82,21,1]]}
+---
+
+Item 18
+Which direction do the three dark rectangles increase in height?
+A. All three have the same height.
+B. From right to left.
+C. From left to right.
+D. The center is taller than either side.
+---
+[No visual evidence supplied.]
+---
+
+Item 19
+What is visible near the hands of the main person?
+A. One bag is held centrally with both hands.
+B. A bag hangs from each lowered hand.
+C. One bag is raised near the shoulder.
+D. Two bags hang from one lowered hand.
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,213],"brightness":"bright","contrast":"medium","gray":true,"color3x3":[["light gray","light gray","light gray"],["light gray","light gray","light gray"],["light gray","light gray","light gray"]],"dominant":[["light gray","#D5D5D5"],["light gray","#B7B7B7"],["light gray","#A9A9A9"]],"accents":[],"edge_ratio":0.04,"lines":[],"shape_count":4,"shapes_kind_size_position":[["polygon(7)","medium","right"],["triangle","medium","bottom-left"]],"region_count":10,"regions_color_xyxy_area_pct":[["dark gray",68,29,85,95,7],["gray",9,0,44,30,6],["dark gray",86,0,100,31,4],["gray",0,0,13,31,3],["light gray",0,32,25,61,3],["light gray",0,54,13,92,2],["light gray",10,41,20,85,2],["light gray",37,0,59,16,2]]}
+---
+
+Item 20
+What is the main orientation of the person in the frame?
+A. Arms extended together to the right; legs toward the left.
+B. Arms spread upward and downward; legs toward the right.
+C. Arms spread upward and downward; legs toward the left.
+D. Arms extended together to the left; legs toward the right.
+---
+Indexed RGB 29x16; square cells. a=#231c21/dark magenta b=#4d3231/dark red c=#2b3e4d/dark sky blue d=#40525d/sky blue e=#6d4b45/red f=#566770/sky blue g=#88665e/red h=#6b7c82/cyan i=#a17c71/red j=#7c8c92/cyan k=#8c9c9f/gray l=#d5a694/light orange
+aaabbabbeeeeeeeeeebbbaagggebb
+abbbbabeeeggggggeebbbaaiiggeb
+dddffcdjhjkkkkkkjhcddaaiiggeb
+ddcccccfdjkjkkkkkhdcdcaiiggee
+ddcccccdfjkkkkkkjfdcddaiiigee
+cdfhfhjhhhjjkhhhjfdcddaihdcee
+dffhhcdhffjkfchjhfddcdagcaaee
+ffhhjcdhhhhkjdjhhfdcccabbeege
+aaccdccdcccfdckkkhfdaaabeggge
+aaccdccdffjjjdkkiigiiigbaeeeb
+dffhhcdhjjkkhhllkhcgllliaggge
+ddfhhcdjkkkkjfkkkiggiiebbiige
+ddfhhhhjjjjkkkkkkhdcddagegeeb
+ddffhjhjjhjkjkkkjhdcddaiggeeb
+cdfhfhhhhhjjjjjjjhdcddaggeebb
+cddfffhhhhjjjjjjhfccccagigebb
+---
+
+Item 21
+Which arrangement is visible in the close-up?
+A. Insect below the flowers, head toward the right.
+B. Insect above the flowers, head toward the left.
+C. Insect above the flowers, head toward the right.
+D. Insect below the flowers, head toward the left.
+---
+Grayscale ASCII 32x23; dark @ to light space; tall cells.
+|@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@|
+|@%@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@|
+|%%%%%%%%%%%%%%%%@@@@@@@@@@@@@@@@|
+|%%%%%%%%%%%%%%%%%%%%@@@@@@@@@@@@|
+|%%%%%%%%%%%%%%%%%%%%%%@@@@@@@@@@|
+|%%%%%%%%%%%%%%%%%%%%%%%%@@@@@@@@|
+|%%%%%%%%%%%%%%%##%%%%%%%@@@@@@@@|
+|%%%%%%%%%%%#*+=++++-=#%%%@@@@@@@|
+|%%%%%%%#*+++**###*+++=%%%%@@@@@@|
+|%%%%%#**++%#**%%###++*%%%%%@@@@@|
+|%%%%%#*+*#%%#**#****%##%%%%%@@@@|
+|%%**##***##**+*******+#%%%%%%@@@|
+|%%#+=+***##++*******+++++#%%%@@@|
+|%%%%#==+***********+=+==+#%%*+#@|
+|%%%%#+++**********+---*#++*++*%@|
+|%#==*+==++********+==#%#++*+*#%%|
+|%*=--+-=++*******+=#%%****++**+*|
+|%#===-+=-*****+*++*#*********##*|
+|%%*+*##+===+*++++++++*******##*#|
+|%%#####*+==**=+=+++**###*++###*#|
+|%%*=+*****+=-=++++*****++*##***#|
+|#+++*#*****===+++=+++++**+*#***#|
+|==*********-=*********+**+=*#***|
+---
+
+Item 22
+How many distinct red peach-like fruits have visibly exposed surfaces in the bowl?
+A. Six.
+B. Four.
+C. Seven.
+D. Five.
+---
+Grayscale ASCII 48x15; dark @ to light space; tall cells.
+|-+*+========-------------====================+++|
+|*#*==------::::-----:::::::::--==============+++|
+|#+=--==++**+==-==+**=-==---:..  ..::-========+++|
+|=*#%%#**+++===----=---=--:-....  :::...-==++++++|
+|%%%#*+======+=---=+==++==:----==++=---:..:==++++|
+|##*==+++*****++**######*=----=+*####*-:::::-=+++|
+|#*+**%#%%%%%%%#%%%%%%%%*:-=-----=+**#------:-+++|
+|#+***%###%%%%%#*++++*#%*=----=+**###*++++=---=++|
+|#%#+=+*#%%%@#===+**++++*+===+*###%%%%%##*=---*++|
+|%%%%%#%%%@@%=+**##*+*##*++++*##%%%%%%%##=-:-*+++|
+|:+#@@@@@@@%+-=****=+*###*-==+**###%%%#*-:=******|
+|:. .:=+*#%+==+++=:-+****#*--=++**+=---+*####****|
+|+***+=-::.....::--:---=-==-:::--=+*#%%%%######**|
+|*##%%%%%%%%###*********####%%@@@@@@@@%%%%#######|
+|####%%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%####|
+---
+
+Item 23
+How are the wide ribbed end and curved pistol-like grip of the metal apparatus arranged?
+A. Ribbed end right; grip toward lower edge.
+B. Ribbed end left; grip toward upper edge.
+C. Ribbed end left; grip toward lower edge.
+D. Ribbed end right; grip toward upper edge.
+---
+[No visual evidence supplied.]
+---
+
+Item 24
+Which arrangement appears in the large hall?
+A. Long staircase on right; arched opening near rear center.
+B. Long staircase on right; arched opening near left edge.
+C. Long staircase on left; arched opening near rear center.
+D. Long staircase on left; arched opening near right edge.
+---
+Indexed RGB 16x28; square cells. a=#3c3735/dark gray b=#57514f/dark gray c=#6a6362/gray d=#767171/gray e=#7c797c/gray f=#817f82/gray g=#90807b/red h=#878587/gray i=#8e8b8d/gray j=#979596/gray k=#a69f9d/gray l=#bdb0ac/gray
+cfffedefiedhfffc
+ehedeffdehhedefh
+hdfffddehdfifedj
+kdieehfeffieeiek
+iihifffffffhiejf
+jljiihhhihfhhhlc
+cifhihhfhhihhifc
+dcddeffffeeeedcc
+cceffeeeeeeffdcc
+dcfkjiihhiijkdce
+jeejkjihhhjkhddj
+iifiljhihhjkeehi
+ijihjkkjjjkieiih
+hkjihkllllkfhfif
+jjjjihkllkfhhiie
+djhfiilllkfjhfhh
+chfddilllkiheijj
+dihddhkkkgfjedeb
+decbbcgcdddgbceb
+diiedecccbcddfie
+jkjjfbaggaaddeih
+bcbbaaaggaaddccc
+abaaaabcgbacdcba
+abbaabcdgcbaddca
+abbabcdggdcbecea
+acabbcdggdccdcea
+bbbbcceggedcdccb
+ccccccdggeddcccb
+---
+
+Item 25
+Where is the brightest tall architectural area relative to the group of figures?
+A. At right, below and in front of the figures.
+B. At right, above and behind the figures.
+C. At left, below and in front of the figures.
+D. At left, above and behind the figures.
+---
+[No visual evidence supplied.]
+---
+
+Item 26
+How are the four overlapping circular shapes positioned?
+A. One above, one below, one left, one right.
+B. Four arranged in a single horizontal row.
+C. Four arranged in a single vertical column.
+D. One at each of four diagonal corners.
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,320],"brightness":"bright","contrast":"medium","gray":false,"color3x3":[["white","light blue","white"],["light blue","sky blue","light blue"],["white","light blue","white"]],"dominant":[["white","#FFFFFF"],["light blue","#9AB5F1"],["sky blue","#5A7FDC"]],"accents":[],"edge_ratio":0.04,"lines":[],"shape_count":1,"shapes_kind_size_position":[["square","large","center"]],"region_count":10,"regions_color_xyxy_area_pct":[["light blue",65,25,99,75,10],["light blue",1,25,35,75,10],["light blue",25,2,74,35,10],["light blue",26,65,75,98,9],["white",0,58,49,100,8],["white",56,0,100,42,8],["white",52,58,100,100,8],["white",0,0,42,42,8]]}
+---
+
+Item 27
+Which way does the animal face, and on which side is the bright opening?
+A. Faces left; opening on right.
+B. Faces left; opening on left.
+C. Faces right; opening on right.
+D. Faces right; opening on left.
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,213],"brightness":"mid","contrast":"high","gray":false,"color3x3":[["white","white","black"],["white","white","black"],["gray","light gray","black"]],"dominant":[["white","#F6FDFE"],["black","#030303"],["gray","#6E6D6C"]],"accents":[],"edge_ratio":0.053,"lines":["vertical"],"shape_count":4,"shapes_kind_size_position":[["rectangle","medium","center"],["polygon(5)","small","left"]],"region_count":10,"regions_color_xyxy_area_pct":[["black",75,0,100,100,13],["white",23,6,52,86,8],["gray",12,0,23,100,7],["black",66,48,94,100,7],["white",29,0,46,34,4],["dark gray",55,48,82,100,4],["gray",9,2,15,95,3],["light gray",52,49,66,86,3]]}
+---
+
+Item 28
+What arrangement do the colored bow-tie-shaped pieces form?
+A. Pale, green, purple and pink pieces intermixed across the frame.
+B. One color forms a central disk, with the others around it.
+C. Four colors separated into vertical strips.
+D. Four colors separated into horizontal strips.
+---
+Grayscale ASCII 39x19; dark @ to light space; tall cells.
+|+=-=++===++-::-+=-====+*+++=-==:::==---|
+|-=++*+=++=-=--::-==-::==----++==:::===+|
+|--:+++++=+=+==--==+==-----=+*===---+=-=|
+|::-+==-==---=++++=====---:===+=-=++*+--|
+|::-*+-.--:::=+==+===++=======++*++++++-|
+|:..-=:------:====+*+==----:-----:-===++|
+|---=--==++=---==+++=-:..=++==-++----+==|
+|=--**+=++*+-===-=*++*=:-**++++=-==+=-::|
+|:-===**++**++++==+***-::-*===+*+==+++=-|
+|-=-==**++==---+*++*++==::--=-==++*=-=--|
+|-===+=:-==+*+++++++++++-::--+==++**++++|
+|-=:::-----=++==**+==+===-:-++***+++-+=-|
+|------::-:-====++==-=-:---:-=***====*==|
+|-+*+=======++++==-.:.::++=---===*-==**+|
+|-==-==+====+*++=-=:-=::=+---:--:++***++|
+|==---=---:.:+++++=::===+======--==+=+++|
+|=**==:-:-:-+++==+=::===--====++=+++++**|
+|-+++==-::=++++++--:::=====+=--=++++=*+*|
+|+=+++++=++++++-::----+-+-:-===-+#*#+=+=|
+---
