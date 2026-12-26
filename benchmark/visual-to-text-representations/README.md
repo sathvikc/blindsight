@@ -1,6 +1,6 @@
 # What can a text-only model read from an image?
 
-This pilot compares three model-free image encodings with a compact projection of BlindSight 0.27.0 JSON. Four packets are ready for independent text-only judging. A palette grid and palette-plus-JSON are the first candidates to examine because one retains color placement and the other also carries measured geometry. The edge grid is a third candidate for diagrams and high-contrast boundaries. Downstream accuracy is unmeasured.
+This pilot compares three model-free image encodings with a compact projection of BlindSight 0.27.0 JSON. Four packets are ready for independent text-only judging. A palette grid and palette-plus-JSON are the first candidates to examine because one retains color placement and the other also carries measured geometry. The edge grid is a third candidate for diagrams and high-contrast boundaries. Downstream accuracy was unmeasured when these packets were frozen. See the [first completed blind Astra Medium run](results/astra-6.3-medium/README.md) for the actual results.
 
 ## Run the blind packets
 

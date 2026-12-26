@@ -1,0 +1,267 @@
+{
+  "pilot_commit": "88eeff581f2d59721c151c4b49b69dcf11922558",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "medium",
+  "modality": "text only; no images, links, answer key, or earlier answers supplied",
+  "protocol": "Four fresh independent conversations; each receives only the exact corresponding frozen packet and wrapper; no tools requested or observed in returned transcript. Exactly one final JSON response; no retry or selection.",
+  "wrapper": "This is a controlled blind text-only evaluation. Use only the provided text below. Do not call any tools, browse, inspect files, render the grids, generate images, or access other tasks. Answer the requested JSON object only, with no explanation or code fence.",
+  "notes": "The delegation transcript has the terminal LF removed; all earlier characters including internal spaces and line breaks match the frozen packet exactly. Elapsed ms is recorded turn duration, not inference-only latency. Dates UTC.",
+  "packets": [
+    {
+      "packet": 1,
+      "git_blob_sha": "947338b82e32be3bc5455c41bbda29821c2f0b55",
+      "packet_bytes": 16960,
+      "lines": 441,
+      "started_utc": "2026-12-26T06:42:43.000Z",
+      "elapsed_ms": 6399,
+      "prompt_exact_except_terminal_lf": true,
+      "answer_exact": true
+    },
+    {
+      "packet": 2,
+      "git_blob_sha": "a0f46e28e10ae25e70e9dfbee47e53217e8fb6ac",
+      "packet_bytes": 15962,
+      "lines": 419,
+      "started_utc": "2026-12-26T06:43:19.000Z",
+      "elapsed_ms": 3967,
+      "prompt_exact_except_terminal_lf": true,
+      "answer_exact": true
+    },
+    {
+      "packet": 3,
+      "git_blob_sha": "b2fc021b25e734cfcafd0cf5b67251301be045f4",
+      "packet_bytes": 16463,
+      "lines": 409,
+      "started_utc": "2026-12-26T06:43:37.000Z",
+      "elapsed_ms": 5571,
+      "prompt_exact_except_terminal_lf": true,
+      "answer_exact": true
+    },
+    {
+      "packet": 4,
+      "git_blob_sha": "0a1ae63f8ee25303cc18d23b5787557e3b587b98",
+      "packet_bytes": 17035,
+      "lines": 412,
+      "started_utc": "2026-12-26T06:43:57.000Z",
+      "elapsed_ms": 6390,
+      "prompt_exact_except_terminal_lf": true,
+      "answer_exact": true
+    }
+  ],
+  "stats": {
+    "primary": {
+      "correct": 48,
+      "total": 56,
+      "accuracy": 0.8571,
+      "expected_correct_uniform_guessing": 14
+    },
+    "by_arm": {
+      "ascii": {
+        "correct": 11,
+        "total": 11,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 2.75
+      },
+      "edge": {
+        "correct": 7,
+        "total": 11,
+        "accuracy": 0.6364,
+        "expected_correct_uniform_guessing": 2.75
+      },
+      "json": {
+        "correct": 8,
+        "total": 11,
+        "accuracy": 0.7273,
+        "expected_correct_uniform_guessing": 2.75
+      },
+      "json_palette": {
+        "correct": 11,
+        "total": 11,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 2.75
+      },
+      "palette": {
+        "correct": 11,
+        "total": 12,
+        "accuracy": 0.9167,
+        "expected_correct_uniform_guessing": 3
+      }
+    },
+    "by_stratum": {
+      "animal": {
+        "correct": 9,
+        "total": 12,
+        "accuracy": 0.75,
+        "expected_correct_uniform_guessing": 3
+      },
+      "color": {
+        "correct": 3,
+        "total": 4,
+        "accuracy": 0.75,
+        "expected_correct_uniform_guessing": 1
+      },
+      "diagram": {
+        "correct": 7,
+        "total": 8,
+        "accuracy": 0.875,
+        "expected_correct_uniform_guessing": 2
+      },
+      "human_face": {
+        "correct": 4,
+        "total": 4,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 1
+      },
+      "human_pose": {
+        "correct": 7,
+        "total": 8,
+        "accuracy": 0.875,
+        "expected_correct_uniform_guessing": 2
+      },
+      "object": {
+        "correct": 10,
+        "total": 12,
+        "accuracy": 0.8333,
+        "expected_correct_uniform_guessing": 3
+      },
+      "synthetic_face": {
+        "correct": 8,
+        "total": 8,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 2
+      }
+    },
+    "by_packet": {
+      "packet-1": {
+        "correct": 13,
+        "total": 14,
+        "accuracy": 0.9286,
+        "expected_correct_uniform_guessing": 3.5
+      },
+      "packet-2": {
+        "correct": 11,
+        "total": 14,
+        "accuracy": 0.7857,
+        "expected_correct_uniform_guessing": 3.5
+      },
+      "packet-3": {
+        "correct": 10,
+        "total": 14,
+        "accuracy": 0.7143,
+        "expected_correct_uniform_guessing": 3.5
+      },
+      "packet-4": {
+        "correct": 14,
+        "total": 14,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 3.5
+      }
+    },
+    "controls": {
+      "correct": 8,
+      "total": 8,
+      "accuracy": 1,
+      "expected_correct_uniform_guessing": 2
+    },
+    "controls_by_arm": {
+      "ascii": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 0.25
+      },
+      "edge": {
+        "correct": 2,
+        "total": 2,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 0.5
+      },
+      "json": {
+        "correct": 2,
+        "total": 2,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 0.5
+      },
+      "json_palette": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 0.25
+      },
+      "palette": {
+        "correct": 2,
+        "total": 2,
+        "accuracy": 1,
+        "expected_correct_uniform_guessing": 0.5
+      }
+    },
+    "json_palette_vs_json_same_cases": {
+      "pairs": 8,
+      "combined_only_correct": 3,
+      "baseline_only_correct": 0,
+      "both_correct": 5,
+      "both_incorrect": 0
+    },
+    "json_palette_vs_palette_same_cases": {
+      "pairs": 9,
+      "combined_only_correct": 0,
+      "baseline_only_correct": 0,
+      "both_correct": 9,
+      "both_incorrect": 0
+    },
+    "incorrect_items_by_packet": {
+      "packet-1": [
+        "12"
+      ],
+      "packet-2": [
+        "11",
+        "14",
+        "16"
+      ],
+      "packet-3": [
+        "1",
+        "6",
+        "9",
+        "12"
+      ],
+      "packet-4": []
+    }
+  },
+  "additional_paired_comparisons": {
+    "ascii_vs_json": {
+      "pairs": 8,
+      "a_only": 2,
+      "b_only": 0,
+      "both_correct": 6,
+      "both_wrong": 0
+    },
+    "palette_vs_json": {
+      "pairs": 9,
+      "a_only": 2,
+      "b_only": 1,
+      "both_correct": 6,
+      "both_wrong": 0
+    },
+    "ascii_vs_palette": {
+      "pairs": 9,
+      "a_only": 1,
+      "b_only": 0,
+      "both_correct": 8,
+      "both_wrong": 0
+    },
+    "ascii_vs_json_palette": {
+      "pairs": 8,
+      "a_only": 0,
+      "b_only": 0,
+      "both_correct": 8,
+      "both_wrong": 0
+    },
+    "edge_vs_json": {
+      "pairs": 8,
+      "a_only": 2,
+      "b_only": 2,
+      "both_correct": 4,
+      "both_wrong": 0
+    }
+  }
+}
