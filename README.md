@@ -6,6 +6,8 @@ Turn an image into checkable facts as text or JSON, on your own CPU. Use it from
 
 Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF, WebP or supported APNG frame](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/examples/animation-frames/README.md) with `--frame-index`. APNG index zero may be a separate fallback; later selection uses a [strict 8-bit subset](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/docs/reference/reading-images.md#animated-raster-frames) and refuses ambiguous partial-alpha blends.
 
+For supported embedded RGB/gray color profiles, `--color-mode icc-srgb` measures the sRGB rendering; [scope and limits](https://github.com/sathvikc/blindsight/blob/28c87a67653b9aabc348de604d2517c17daaa3c0/docs/reference/reading-images.md#profile-managed-colors).
+
 ## Example
 
 Can you follow the arrows from the first box to the last? Here is an actual synthetic input, with two visible connections inside a panel:
