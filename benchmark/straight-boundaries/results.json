@@ -1,0 +1,1617 @@
+{
+  "opencv": "4.14.0",
+  "numpy": "2.5.5",
+  "peak_rss_kib": 89048,
+  "rows": [
+    {
+      "id": "channel/frame-top",
+      "family": "USGS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 4,
+        "ms": 99.82748800030095,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 105.35652499993375,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "ambiguous",
+        "ms": 8.128811999995378,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "channel/frame-right",
+      "family": "USGS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 4,
+        "ms": 34.629790999588295,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 35.80810299990844,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            476.77083015441895,
+            24.95900547888971
+          ],
+          [
+            476.77083015441895,
+            180.12029580147035
+          ]
+        ],
+        "ms": 0.4751579999719979,
+        "transverse_error_px": 0.7291698455810547,
+        "angle_error_deg": 0.0,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "channel/blank-top",
+      "family": "USGS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 29.182780000155617,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.06678299996565329,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.33679099988148664,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "channel/curved-stream",
+      "family": "USGS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 10,
+        "ms": 27.119418999973277,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 24.53647100037415,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "ambiguous",
+        "ms": 0.3984400000263122,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "mesa/profile-left-upper",
+      "family": "USGS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 15,
+        "ms": 35.4433119996429,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 33.82739299968307,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            77.78743369905234,
+            169.8762477899684
+          ],
+          [
+            77.7970321612425,
+            320.04323440537473
+          ]
+        ],
+        "ms": 0.6319059998531884,
+        "transverse_error_px": 0.7125663009476568,
+        "angle_error_deg": 0.0036622654882947493,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "mesa/profile-left-lower",
+      "family": "USGS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 17,
+        "ms": 21.519927999634092,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 21.79899700013266,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            78.06706582684963,
+            379.90781965724415
+          ],
+          [
+            78.11812801135919,
+            465.1989336463906
+          ]
+        ],
+        "ms": 0.4866250001214212,
+        "transverse_error_px": 0.43293417315037175,
+        "angle_error_deg": 0.03430190061713199,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "mesa/color-column-left",
+      "family": "USGS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 17,
+        "ms": 20.711794999897393,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 20.828362999964156,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            105.70955396893223,
+            55.74388878168461
+          ],
+          [
+            105.89199767892218,
+            130.09405389722448
+          ]
+        ],
+        "ms": 1.0549389999141567,
+        "transverse_error_px": 0.7904460310677734,
+        "angle_error_deg": 0.14059462523131008,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "mesa/blank-right",
+      "family": "USGS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 34.84198599971933,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.12115800018364098,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.2658539997355547,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "mesa/uneven-right-profile",
+      "family": "USGS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 44.19894599959662,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.6099110000832297,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 2.0979060000172467,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "barracks/front-gable",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 21,
+        "ms": 56.869352999910916,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 58.974304999992455,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "ambiguous",
+        "ms": 3.8265680000222346,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "barracks/front-upper-roof",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 27,
+        "ms": 47.35699900038526,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 43.53810099973998,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            432.9283940158937,
+            52.1888764973423
+          ],
+          [
+            639.9179998475148,
+            84.22686957118626
+          ]
+        ],
+        "ms": 1.0309979998055496,
+        "transverse_error_px": 1.2254836616041453,
+        "angle_error_deg": 0.28123148347338023,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "barracks/porch-roof",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "measured",
+        "points": [
+          [
+            10.722574511848595,
+            432.91203283300564
+          ],
+          [
+            480.2710709146919,
+            303.9629945278324
+          ]
+        ],
+        "support": 243,
+        "eligible": 9,
+        "ms": 96.93033399980777,
+        "transverse_error_px": 2.9996994383214965,
+        "angle_error_deg": 0.2352558392337259,
+        "grade": "correct"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            10.377628386723618,
+            431.5813391977341
+          ],
+          [
+            480.1894707489686,
+            303.64820675879804
+          ]
+        ],
+        "ms": 97.6876650001941,
+        "transverse_error_px": 1.625096199698577,
+        "angle_error_deg": 0.11177570968075594,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 7.235293000121601,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "barracks/right-roof",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 57.19504999979108,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.39626999978281674,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 3.9438759999939066,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "barracks/sky",
+      "family": "NPS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 65.23110999978599,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.09037400013767183,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.3266559997427976,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "barracks/siding-crossgrain",
+      "family": "NPS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 19.501537999985885,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.5242279999038146,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 1.144169999861333,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "declaration/left-roof",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 31,
+        "ms": 20.711641000161762,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 19.584518999636202,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            70.45579599056482,
+            121.40108822593035
+          ],
+          [
+            60.119499758926864,
+            196.62289332361365
+          ]
+        ],
+        "ms": 0.7634900002813083,
+        "transverse_error_px": 2.191583544912134,
+        "angle_error_deg": 1.3261904361943957,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "declaration/upper-roof",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "measured",
+        "points": [
+          [
+            82.89115172533336,
+            82.49700000575514
+          ],
+          [
+            175.1626965493333,
+            88.50399998848971
+          ]
+        ],
+        "support": 48,
+        "eligible": 25,
+        "ms": 22.76000399979239,
+        "transverse_error_px": 0.9936913405770814,
+        "angle_error_deg": 0.6139344473482479,
+        "grade": "correct"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            82.89113658275201,
+            82.69660518670327
+          ],
+          [
+            175.16263651215317,
+            89.29539294340282
+          ]
+        ],
+        "ms": 24.03115600009187,
+        "transverse_error_px": 1.7839213731106938,
+        "angle_error_deg": 0.9796976628351024,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.826641000003292,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "declaration/sky",
+      "family": "NPS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 33.85605799985569,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.06657199992332608,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.24137700029314146,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "declaration/roof-texture",
+      "family": "NPS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 13.624297000205843,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.6925789998604159,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.968229000136489,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "bridge-photo/far-top-beam",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 41,
+        "ms": 55.17809399998441,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            210.98726729131212,
+            181.9214193739384
+          ],
+          [
+            460.0375626163261,
+            226.01192874289057
+          ]
+        ],
+        "ms": 56.58467400007794,
+        "transverse_error_px": 6.157915221535531,
+        "angle_error_deg": 1.3965114755399408,
+        "grade": "wrong"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 5.397195000114152,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "bridge-photo/front-top-beam",
+      "family": "NPS",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "measured",
+        "points": [
+          [
+            224.41689651363956,
+            263.9703108738068
+          ],
+          [
+            350.7762755954769,
+            248.92817611664756
+          ]
+        ],
+        "support": 65,
+        "eligible": 19,
+        "ms": 30.353245999776846,
+        "transverse_error_px": 3.9946726082394464,
+        "angle_error_deg": 0.4482373803862363,
+        "grade": "wrong"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            224.3803038065295,
+            263.7514355068989
+          ],
+          [
+            350.68824678132637,
+            248.4016411724659
+          ]
+        ],
+        "ms": 28.76120200016885,
+        "transverse_error_px": 3.461242970946607,
+        "angle_error_deg": 0.30792946164583257,
+        "grade": "wrong"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 1.3406840002971876,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "bridge-photo/landscape",
+      "family": "NPS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 39.46785699963584,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.6254630002331396,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 1.2917040003230795,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "bridge-photo/uneven-ground",
+      "family": "NPS",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 34.813225000107195,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.4573270002765639,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 1.0337740000068152,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "school-plan/top-floor-outline",
+      "family": "CDC",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 40,
+        "ms": 64.36158799988334,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 58.96527000004426,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            154.95588312417553,
+            616.6028956736443
+          ],
+          [
+            450.0494640562011,
+            616.0816206841357
+          ]
+        ],
+        "ms": 1.1618989997259632,
+        "transverse_error_px": 0.9183793158642857,
+        "angle_error_deg": 0.10121137065908532,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "school-plan/left-building-outline",
+      "family": "CDC",
+      "kind": "real",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 40,
+        "ms": 19.89567500004341,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 18.488321999939217,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "ambiguous",
+        "ms": 0.6904460001351254,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "school-plan/blank-paper",
+      "family": "CDC",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 41.58475899976111,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.5991620000713738,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.45186199986346764,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "school-plan/hatch-and-wall",
+      "family": "CDC",
+      "kind": "real",
+      "positive": false,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 30,
+        "ms": 20.57472800015603,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.35629100011647097,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.7080760001372255,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-00",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 31.09109700017143,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.907031671995256,
+            59.603113184132845
+          ],
+          [
+            170.08517535127953,
+            59.61509016417275
+          ]
+        ],
+        "ms": 32.09865999997419,
+        "transverse_error_px": 0.39688681586715546,
+        "angle_error_deg": 0.004895416560081579,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.89868552344186,
+            59.83680534362793
+          ],
+          [
+            170.0772569520133,
+            59.83680534362793
+          ]
+        ],
+        "ms": 0.4607740002029459,
+        "transverse_error_px": 0.1631946563720703,
+        "angle_error_deg": 0.0,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-01",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "measured",
+        "points": [
+          [
+            29.739963810989348,
+            52.57312175185067
+          ],
+          [
+            169.91625904725265,
+            69.39796956203733
+          ]
+        ],
+        "support": 72,
+        "eligible": 23,
+        "ms": 33.419171000332426,
+        "transverse_error_px": 1.0008381979516765,
+        "angle_error_deg": 0.0014877983288539044,
+        "grade": "correct"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.932266048242763,
+            51.34142437604952
+          ],
+          [
+            170.13931205685017,
+            67.96931324212278
+          ]
+        ],
+        "ms": 38.332693000029394,
+        "transverse_error_px": 0.4442172722875454,
+        "angle_error_deg": 0.07935715882183561,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.91119406290541,
+            51.47639061156311
+          ],
+          [
+            170.08670884027873,
+            68.30623726721547
+          ]
+        ],
+        "ms": 0.3920710000784311,
+        "transverse_error_px": 0.11214809583115956,
+        "angle_error_deg": 0.0035397611828180864,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-02",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 35.537169000235735,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.903883934169357,
+            72.66828423815028
+          ],
+          [
+            170.0791915193738,
+            47.458813511858345
+          ]
+        ],
+        "ms": 33.18955500026277,
+        "transverse_error_px": 0.07191229269352598,
+        "angle_error_deg": 0.008743903393805692,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.876692183188318,
+            72.47937404351725
+          ],
+          [
+            170.04657908460095,
+            47.23224401272261
+          ]
+        ],
+        "ms": 0.6050329998288362,
+        "transverse_error_px": 0.15685102067931264,
+        "angle_error_deg": 0.006552683099261856,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-03",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 33.68255300028977,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            30.001831668861694,
+            33.829469805360915
+          ],
+          [
+            170.1733808927834,
+            85.65299735987438
+          ]
+        ],
+        "ms": 43.82743299993308,
+        "transverse_error_px": 0.2918190609442269,
+        "angle_error_deg": 0.014363171528665486,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.93787134365071,
+            33.98601918339768
+          ],
+          [
+            170.08857185962583,
+            85.86057606353047
+          ]
+        ],
+        "ms": 0.9820820000641106,
+        "transverse_error_px": 0.08533906312195408,
+        "angle_error_deg": 0.006759126889721964,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-04",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 32.896070000333566,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.907031671995256,
+            59.603113184132845
+          ],
+          [
+            170.08517535127953,
+            59.61509016417275
+          ]
+        ],
+        "ms": 33.533486999658635,
+        "transverse_error_px": 0.39688681586715546,
+        "angle_error_deg": 0.004895416560081579,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.898995535714285,
+            59.828125
+          ],
+          [
+            170.07756696428572,
+            59.828125
+          ]
+        ],
+        "ms": 0.2593129997876531,
+        "transverse_error_px": 0.171875,
+        "angle_error_deg": 0.0,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-05",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "measured",
+        "points": [
+          [
+            29.739963810989348,
+            52.57312175185067
+          ],
+          [
+            169.91625904725265,
+            69.39796956203733
+          ]
+        ],
+        "support": 72,
+        "eligible": 23,
+        "ms": 31.690237000020716,
+        "transverse_error_px": 1.0008381979516765,
+        "angle_error_deg": 0.0014877983288539044,
+        "grade": "correct"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.921852984038537,
+            51.40812013600312
+          ],
+          [
+            170.05508854274393,
+            68.50876552716664
+          ]
+        ],
+        "ms": 32.15227999999115,
+        "transverse_error_px": 0.18120222927712354,
+        "angle_error_deg": 0.11470685463628379,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.91403109410113,
+            51.45821940394358
+          ],
+          [
+            170.087212979788,
+            68.30300824960509
+          ]
+        ],
+        "ms": 0.5491849997270037,
+        "transverse_error_px": 0.13052788571164456,
+        "angle_error_deg": 0.009673372240407202,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-06",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 34.20848199993998,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.857280786010588,
+            72.34451657069388
+          ],
+          [
+            170.0171017806851,
+            47.02745531691988
+          ]
+        ],
+        "ms": 34.06234499971106,
+        "transverse_error_px": 0.36362263279762813,
+        "angle_error_deg": 0.03495682337011858,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.87734004712884,
+            72.48387497113993
+          ],
+          [
+            170.04684308083694,
+            47.23407808292867
+          ]
+        ],
+        "ms": 0.5502210001395724,
+        "transverse_error_px": 0.15499919164276443,
+        "angle_error_deg": 0.007635905569569768,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-07",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 36.21436199955497,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            30.001831668861694,
+            33.829469805360915
+          ],
+          [
+            170.1733808927834,
+            85.65299735987438
+          ]
+        ],
+        "ms": 35.273698000310105,
+        "transverse_error_px": 0.2918190609442269,
+        "angle_error_deg": 0.014363171528665486,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.936896466965884,
+            33.98840529288303
+          ],
+          [
+            170.0887248954868,
+            85.8602014927513
+          ]
+        ],
+        "ms": 0.5953310001132195,
+        "transverse_error_px": 0.08276293121489806,
+        "angle_error_deg": 0.005616399779606285,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-08",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 31.715660999907413,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.884400733200234,
+            60.23677947039347
+          ],
+          [
+            170.08262477933516,
+            59.68650617861508
+          ]
+        ],
+        "ms": 32.09910099985791,
+        "transverse_error_px": 0.31349382138491677,
+        "angle_error_deg": 0.22488284364431035,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.898047233713093,
+            59.854677456033365
+          ],
+          [
+            170.07702798256307,
+            59.84321648823444
+          ]
+        ],
+        "ms": 0.42442199992365204,
+        "transverse_error_px": 0.1567835117655605,
+        "angle_error_deg": 0.0046844760822385015,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-09",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "measured",
+        "points": [
+          [
+            29.739963810989348,
+            52.57312175185067
+          ],
+          [
+            169.91625904725265,
+            69.39796956203733
+          ]
+        ],
+        "support": 72,
+        "eligible": 23,
+        "ms": 35.9373449996383,
+        "transverse_error_px": 1.0008381979516765,
+        "angle_error_deg": 0.0014877983288539044,
+        "grade": "correct"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.932266048242763,
+            51.34142437604952
+          ],
+          [
+            170.13931205685017,
+            67.96931324212278
+          ]
+        ],
+        "ms": 33.777525999994396,
+        "transverse_error_px": 0.4442172722875454,
+        "angle_error_deg": 0.07935715882183561,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.911164389991047,
+            51.476580666818194
+          ],
+          [
+            170.0866965232891,
+            68.30631615763305
+          ]
+        ],
+        "ms": 0.40127200009010267,
+        "transverse_error_px": 0.11195585898442766,
+        "angle_error_deg": 0.0034941293661029118,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-10",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 36.28636900020865,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.857280786010588,
+            72.34451657069388
+          ],
+          [
+            170.0171017806851,
+            47.02745531691988
+          ]
+        ],
+        "ms": 33.96242400003757,
+        "transverse_error_px": 0.36362263279762813,
+        "angle_error_deg": 0.03495682337011858,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.87743400853958,
+            72.48452775250745
+          ],
+          [
+            170.04693726733387,
+            47.23473242804535
+          ]
+        ],
+        "ms": 0.41616799990151776,
+        "transverse_error_px": 0.15433851067047005,
+        "angle_error_deg": 0.007635270407343391,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-11",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": true,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 25,
+        "ms": 32.18530300000566,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "measured",
+        "points": [
+          [
+            29.92882833578501,
+            34.00815286161597
+          ],
+          [
+            170.04318810763385,
+            85.971657395964
+          ]
+        ],
+        "ms": 33.549977999882685,
+        "transverse_error_px": 0.0614427268353233,
+        "angle_error_deg": 0.0435779976595687,
+        "grade": "correct"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            29.93723774139576,
+            33.98756998912932
+          ],
+          [
+            170.08348008176813,
+            85.87303870586528
+          ]
+        ],
+        "ms": 0.8183220002138114,
+        "transverse_error_px": 0.0836647559908467,
+        "angle_error_deg": 0.011275873272206752,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "control-12",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 30.4678289999174,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.5783480000900454,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.5262660001790209,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-13",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 32.60188600006586,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.3954820003855275,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.5139989998497185,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-14",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 33.53949700021985,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.5786860001535388,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.5226960001891712,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-15",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 36,
+        "ms": 34.26426900023216,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 45.35475300008329,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "ambiguous",
+        "ms": 5.384150999816484,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-16",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 32,
+        "ms": 31.233719999818277,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 33.686038000269036,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "ambiguous",
+        "ms": 0.4114230000595853,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-17",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "ambiguous",
+        "eligible": 32,
+        "ms": 31.883890999779396,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "ambiguous",
+        "ms": 32.46201599995402,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "measured",
+        "points": [
+          [
+            30.451272293276553,
+            48.017185203573725
+          ],
+          [
+            170.6341807956247,
+            64.79967499131348
+          ]
+        ],
+        "ms": 0.6585119999726885,
+        "grade": "false"
+      }
+    },
+    {
+      "id": "control-18",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 29.70537900000636,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.588299999890296,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.40656399960425915,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-19",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 33.22867499991844,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.49493899996377877,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.5316730002959957,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-20",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 29.198555999755627,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.4399819999889587,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.43120400005136617,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-21",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 30.35017100000914,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.06804200029364438,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.3154880000693083,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-22",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 32.549383000059606,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.0656050001452968,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.29589299992949236,
+        "grade": "abstain"
+      }
+    },
+    {
+      "id": "control-23",
+      "family": "synthetic",
+      "kind": "synthetic",
+      "positive": false,
+      "candidate": {
+        "status": "unsupported",
+        "ms": 33.97948300016651,
+        "grade": "abstain"
+      },
+      "normal": {
+        "status": "unsupported",
+        "ms": 0.4384019998724398,
+        "grade": "abstain"
+      },
+      "lsd": {
+        "status": "unsupported",
+        "ms": 0.3685060000861995,
+        "grade": "abstain"
+      }
+    }
+  ]
+}
