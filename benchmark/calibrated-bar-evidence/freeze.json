@@ -1,0 +1,2370 @@
+{
+  "sources": [
+    {
+      "id": "cdc546",
+      "agency": "CDC",
+      "source_url": "https://www.cdc.gov/nchs/images/databriefs/501-550/db546-fig1.png",
+      "source_sha256": "89dae68f33c2b70eec9832eb91f4cabb8937bd37545894fea1047b4377ee2b51",
+      "source_file": "cdc546.png",
+      "page": "https://www.cdc.gov/nchs/products/databriefs/db546.htm",
+      "rights": "https://www.cdc.gov/nchs/products/citations.htm",
+      "license": "US government publication; no third-party credit in chart",
+      "render": "native",
+      "raster_sha256": "727acc7653ab1d8a044ef97c4a1e69e2746385af01e91b7b24b0735cc317e6b6",
+      "width": 960,
+      "height": 638
+    },
+    {
+      "id": "cdc537",
+      "agency": "CDC",
+      "source_url": "https://www.cdc.gov/nchs/images/databriefs/501-550/db537-fig2.png",
+      "source_sha256": "8cbe8a5ac65cc1011467f5a69a656c0bd75ad6c7f6d9bb193dd9fdd2fe3317eb",
+      "source_file": "cdc537.png",
+      "page": "https://www.cdc.gov/nchs/products/databriefs/db537.htm",
+      "rights": "https://www.cdc.gov/nchs/products/citations.htm",
+      "license": "US government publication; no third-party credit in chart",
+      "render": "native",
+      "raster_sha256": "812c724f1604c46af5d1e04e704414abb5ac4052d1576de0ff6988795d0fc77d",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "id": "cdc559",
+      "agency": "CDC",
+      "source_url": "https://www.cdc.gov/nchs/images/databriefs/551-560/db559-fig2.png",
+      "source_sha256": "ef2f0a23a252610a2007489b5a1305121d90563d075dfb2262c59273d1a2ae3b",
+      "source_file": "cdc559.png",
+      "page": "https://www.cdc.gov/nchs/products/databriefs/db559.htm",
+      "rights": "https://www.cdc.gov/nchs/products/citations.htm",
+      "license": "US government publication; no third-party credit in chart",
+      "render": "native",
+      "raster_sha256": "a1d06ae490bb4bf68fda81df75279e300dae6c39335abca944d102f3027e129b",
+      "width": 960,
+      "height": 691
+    },
+    {
+      "id": "food",
+      "agency": "USDA",
+      "source_url": "https://www.ers.usda.gov/media/21923/58350-chart-image-file.png",
+      "source_sha256": "b7da02da9d7a4806e441db1fa0440ecaab1bd4189fbe7c59816cc93821c80689",
+      "source_file": "food.png",
+      "page": "https://www.ers.usda.gov/data-products/chart-gallery/58350",
+      "rights": "https://www.nal.usda.gov/programs/speccoll",
+      "license": "US government publication; no third-party credit in chart",
+      "render": "half",
+      "raster_sha256": "d2c960b4baeaf6074596ebbe65e96ae580bc97702abb43af1a822bfde962f91b",
+      "width": 1024,
+      "height": 1050
+    },
+    {
+      "id": "usda",
+      "agency": "USDA",
+      "source_url": "https://www.ers.usda.gov/media/28586/108925-chart-image-file.png",
+      "source_sha256": "ab4a6a201ebc3a3cb0bf82609aa14a3353400ad8749bc348f8648737a41dff9c",
+      "source_file": "usda.png",
+      "page": "https://www.ers.usda.gov/data-products/charts-of-note/108925",
+      "rights": "https://www.nal.usda.gov/programs/speccoll",
+      "license": "US government publication; no third-party credit in chart",
+      "render": "half",
+      "raster_sha256": "a080eb5415c54b9c1acf91cc4323dcfb3ee57607356279085bdad95e66d09c0c",
+      "width": 1024,
+      "height": 993
+    },
+    {
+      "id": "uk5",
+      "agency": "DfT",
+      "source_url": "https://assets.publishing.service.gov.uk/media/65294a0e6b6fbf0014b7563e/08-image-8.svg",
+      "source_sha256": "d112b44c8fcb9ec2a4f364a12125b8299a8d9925d93c99cada19ce90c2838dc2",
+      "source_file": "uk5.svg",
+      "page": "https://www.gov.uk/government/statistics/transport-and-environment-statistics-2023/transport-and-environment-statistics-2023",
+      "rights": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "OGL 3.0",
+      "render": "svg1200",
+      "raster_sha256": "3e738fd721904369626894d00a39bd73de480c1aad31744321be03a71bb9e70b",
+      "width": 1200,
+      "height": 799
+    },
+    {
+      "id": "uk4",
+      "agency": "DfT",
+      "source_url": "https://assets.publishing.service.gov.uk/media/65294a016b6fbf0014b7563d/07-image-7.svg",
+      "source_sha256": "14ffc832b8d6b387003e6177a8f2a9a8ed434a72305aab442bb9aac9a5d74d08",
+      "source_file": "uk4.svg",
+      "page": "https://www.gov.uk/government/statistics/transport-and-environment-statistics-2023/transport-and-environment-statistics-2023",
+      "rights": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "OGL 3.0",
+      "render": "svg1200",
+      "raster_sha256": "cb7cfb8b566adfe5f0d54c05078f6fbe25903ef29758f84c4239d9e259b36fa6",
+      "width": 1200,
+      "height": 402
+    },
+    {
+      "id": "uk",
+      "agency": "DfT",
+      "source_url": "https://assets.publishing.service.gov.uk/media/652949df6b6fbf000db75635/05-image-5.svg",
+      "source_sha256": "d6b764f767a66be9664b6e366f4017d8e10635df62f6dd781fa008e80330aaa4",
+      "source_file": "uk.svg",
+      "page": "https://www.gov.uk/government/statistics/transport-and-environment-statistics-2023/transport-and-environment-statistics-2023",
+      "rights": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "OGL 3.0",
+      "render": "svg1200",
+      "raster_sha256": "56edfb3e1481b9777df71035b1bb80b822377d044f163c03ef8c65611658fc98",
+      "width": 1200,
+      "height": 799
+    },
+    {
+      "id": "rail",
+      "agency": "DfT",
+      "source_url": "https://assets.publishing.service.gov.uk/media/66e844adc069f68b7681bb9d/DfT-Chart2-LRTPassengerJourneysBySystem.svg",
+      "source_sha256": "97a9af82c22dd27736d1899022068d2053a30fee2ce88860ea7fb7c6b6dc8d85",
+      "source_file": "rail.svg",
+      "page": "https://www.gov.uk/government/statistics/light-rail-and-tram-statistics-england-year-ending-march-2024/light-rail-and-tram-statistics-england-year-ending-march-2024",
+      "rights": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "OGL 3.0",
+      "render": "svg1200",
+      "raster_sha256": "632383a5d1bd99dc2aa2428bea664bb7aa6ed71bd5f4029dfe56ab547f88749a",
+      "width": 1200,
+      "height": 858
+    },
+    {
+      "id": "syn-linear",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-truncated",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-reversed",
+      "agency": "synthetic",
+      "raster_sha256": "464acd063ae8a16cc90e9a8bb5c5f8ae0b4f2b1f14ffa6159e164bb84501bef1",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-absent",
+      "agency": "synthetic",
+      "raster_sha256": "69d1842fc1d146e0f77d98219d0db96e555c60c313f188d813117789223854aa",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-detached",
+      "agency": "synthetic",
+      "raster_sha256": "12168c1d24e9ed1d5725046f254bf2994ec7f6cb65b95f4a265fae8430f3727a",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-duplicate",
+      "agency": "synthetic",
+      "raster_sha256": "1550cb9be1b4a441b96535c0c50dc9788c32200bbee208e7211cb284a5a6a63d",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-near-colors",
+      "agency": "synthetic",
+      "raster_sha256": "592a54edcfc68fb76100cda6354dde487978bdb89c60594acdf70a66e2b1a29a",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-tiny",
+      "agency": "synthetic",
+      "raster_sha256": "fef3a71489e9980c21462f4fd1081edb321f821bfdf25e55d32d9d3e675b2307",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-short-calibration",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-equal-calibration",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-malformed",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-log",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-stacked",
+      "agency": "synthetic",
+      "raster_sha256": "d2e6a89114359bbb8f441ac0a256106599a7a6a36573a5d0fa667811f2af9d0d",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-multipanel",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-3d",
+      "agency": "synthetic",
+      "raster_sha256": "1f730eb639c0982026c40c33bb54a2f2703d5db8dd164f1f1d328f35a6b3e6f8",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    },
+    {
+      "id": "syn-floating",
+      "agency": "synthetic",
+      "raster_sha256": "004ff4999cec17910d423b6ca70cc9a853cacfe24f44846abd379a47fcfb8469",
+      "width": 220,
+      "height": 200,
+      "render": "Pillow authored"
+    }
+  ],
+  "cases": [
+    {
+      "id": "cdc546-any",
+      "source": "cdc546",
+      "chart": "cdc546",
+      "axis": "y",
+      "plot": [
+        80,
+        90,
+        936,
+        523
+      ],
+      "ticks": [
+        [
+          521.5,
+          0
+        ],
+        [
+          91.5,
+          30
+        ]
+      ],
+      "band": [
+        150,
+        226
+      ],
+      "sample": [
+        185,
+        450
+      ],
+      "color": "#002b5c",
+      "value": 29.5,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 521.5
+    },
+    {
+      "id": "cdc546-seasonal",
+      "source": "cdc546",
+      "chart": "cdc546",
+      "axis": "y",
+      "plot": [
+        80,
+        90,
+        936,
+        523
+      ],
+      "ticks": [
+        [
+          521.5,
+          0
+        ],
+        [
+          91.5,
+          30
+        ]
+      ],
+      "band": [
+        365,
+        437
+      ],
+      "sample": [
+        400,
+        450
+      ],
+      "color": "#002b5c",
+      "value": 20.6,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 521.5
+    },
+    {
+      "id": "cdc546-eczema",
+      "source": "cdc546",
+      "chart": "cdc546",
+      "axis": "y",
+      "plot": [
+        80,
+        90,
+        936,
+        523
+      ],
+      "ticks": [
+        [
+          521.5,
+          0
+        ],
+        [
+          91.5,
+          30
+        ]
+      ],
+      "band": [
+        575,
+        651
+      ],
+      "sample": [
+        610,
+        450
+      ],
+      "color": "#002b5c",
+      "value": 12.7,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 521.5
+    },
+    {
+      "id": "cdc546-food",
+      "source": "cdc546",
+      "chart": "cdc546",
+      "axis": "y",
+      "plot": [
+        80,
+        90,
+        936,
+        523
+      ],
+      "ticks": [
+        [
+          521.5,
+          0
+        ],
+        [
+          91.5,
+          30
+        ]
+      ],
+      "band": [
+        790,
+        865
+      ],
+      "sample": [
+        825,
+        480
+      ],
+      "color": "#002b5c",
+      "value": 5.3,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 521.5
+    },
+    {
+      "id": "cdc537-0",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        111,
+        129
+      ],
+      "sample": [
+        350,
+        120
+      ],
+      "color": "#002b5c",
+      "value": 12.1,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc537-1",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        162,
+        180
+      ],
+      "sample": [
+        350,
+        171
+      ],
+      "color": "#002b5c",
+      "value": 26.5,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc537-2",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        214,
+        232
+      ],
+      "sample": [
+        350,
+        223
+      ],
+      "color": "#002b5c",
+      "value": 26.2,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc537-3",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        266,
+        284
+      ],
+      "sample": [
+        350,
+        275
+      ],
+      "color": "#002b5c",
+      "value": 31.3,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc537-4",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        355,
+        373
+      ],
+      "sample": [
+        350,
+        364
+      ],
+      "color": "#002b5c",
+      "value": 25.8,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc537-5",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        407,
+        425
+      ],
+      "sample": [
+        350,
+        416
+      ],
+      "color": "#002b5c",
+      "value": 24.2,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc537-6",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        458,
+        476
+      ],
+      "sample": [
+        350,
+        467
+      ],
+      "color": "#002b5c",
+      "value": 26.2,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc537-7",
+      "source": "cdc537",
+      "chart": "cdc537",
+      "axis": "x",
+      "plot": [
+        269,
+        85,
+        922,
+        553
+      ],
+      "ticks": [
+        [
+          270.5,
+          0
+        ],
+        [
+          920.5,
+          35
+        ]
+      ],
+      "band": [
+        510,
+        528
+      ],
+      "sample": [
+        350,
+        519
+      ],
+      "color": "#002b5c",
+      "value": 29.0,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 270.5
+    },
+    {
+      "id": "cdc559-0",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        106,
+        116
+      ],
+      "sample": [
+        350,
+        111
+      ],
+      "color": "#002b5c",
+      "value": 54.8,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-1",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        144,
+        154
+      ],
+      "sample": [
+        350,
+        149
+      ],
+      "color": "#406085",
+      "value": 58.2,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-2",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        174,
+        184
+      ],
+      "sample": [
+        350,
+        179
+      ],
+      "color": "#406085",
+      "value": 51.7,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-3",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        214,
+        224
+      ],
+      "sample": [
+        350,
+        219
+      ],
+      "color": "#6d9d31",
+      "value": 52.2,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-4",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        244,
+        254
+      ],
+      "sample": [
+        350,
+        249
+      ],
+      "color": "#6d9d31",
+      "value": 50.1,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-5",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        274,
+        284
+      ],
+      "sample": [
+        350,
+        279
+      ],
+      "color": "#6d9d31",
+      "value": 54.5,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-6",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        304,
+        314
+      ],
+      "sample": [
+        350,
+        309
+      ],
+      "color": "#6d9d31",
+      "value": 63.5,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-7",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        342,
+        352
+      ],
+      "sample": [
+        350,
+        347
+      ],
+      "color": "#b6ce98",
+      "value": 61.5,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-8",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        372,
+        382
+      ],
+      "sample": [
+        350,
+        377
+      ],
+      "color": "#b6ce98",
+      "value": 51.4,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-9",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        402,
+        412
+      ],
+      "sample": [
+        350,
+        407
+      ],
+      "color": "#b6ce98",
+      "value": 54.3,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "cdc559-10",
+      "source": "cdc559",
+      "chart": "cdc559",
+      "axis": "x",
+      "plot": [
+        184,
+        83,
+        927,
+        465
+      ],
+      "ticks": [
+        [
+          185.5,
+          0
+        ],
+        [
+          925.5,
+          70
+        ]
+      ],
+      "band": [
+        433,
+        443
+      ],
+      "sample": [
+        350,
+        438
+      ],
+      "color": "#b6ce98",
+      "value": 57.6,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 185.5
+    },
+    {
+      "id": "food-housing",
+      "source": "food",
+      "chart": "food",
+      "axis": "y",
+      "plot": [
+        85,
+        168,
+        995,
+        679
+      ],
+      "ticks": [
+        [
+          677.5,
+          0
+        ],
+        [
+          169.5,
+          4.5
+        ]
+      ],
+      "band": [
+        335,
+        375
+      ],
+      "sample": [
+        350,
+        600
+      ],
+      "color": "#0b7575",
+      "value": 4.1,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 677.5
+    },
+    {
+      "id": "food-medical",
+      "source": "food",
+      "chart": "food",
+      "axis": "y",
+      "plot": [
+        85,
+        168,
+        995,
+        679
+      ],
+      "ticks": [
+        [
+          677.5,
+          0
+        ],
+        [
+          169.5,
+          4.5
+        ]
+      ],
+      "band": [
+        520,
+        560
+      ],
+      "sample": [
+        540,
+        600
+      ],
+      "color": "#0b7575",
+      "value": 2.9,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 677.5
+    },
+    {
+      "id": "food-food",
+      "source": "food",
+      "chart": "food",
+      "axis": "y",
+      "plot": [
+        85,
+        168,
+        995,
+        679
+      ],
+      "ticks": [
+        [
+          677.5,
+          0
+        ],
+        [
+          169.5,
+          4.5
+        ]
+      ],
+      "band": [
+        705,
+        745
+      ],
+      "sample": [
+        725,
+        600
+      ],
+      "color": "#c02026",
+      "value": 2.6,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 677.5
+    },
+    {
+      "id": "food-transport",
+      "source": "food",
+      "chart": "food",
+      "axis": "y",
+      "plot": [
+        85,
+        168,
+        995,
+        679
+      ],
+      "ticks": [
+        [
+          677.5,
+          0
+        ],
+        [
+          169.5,
+          4.5
+        ]
+      ],
+      "band": [
+        890,
+        930
+      ],
+      "sample": [
+        910,
+        650
+      ],
+      "color": "#0b7575",
+      "value": 1.0,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 677.5
+    },
+    {
+      "id": "food-hatch",
+      "source": "food",
+      "chart": "food",
+      "axis": "y",
+      "plot": [
+        85,
+        168,
+        995,
+        679
+      ],
+      "ticks": [
+        [
+          677.5,
+          0
+        ],
+        [
+          169.5,
+          4.5
+        ]
+      ],
+      "band": [
+        150,
+        190
+      ],
+      "sample": [
+        160,
+        600
+      ],
+      "color": "#0f7878",
+      "value": 2.8,
+      "rounding": 0.1,
+      "declared": "hatched",
+      "expected": "abstain",
+      "baseline": 677.5
+    },
+    {
+      "id": "usda-0",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        103,
+        117
+      ],
+      "sample": [
+        105,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 11.1,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-1",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        185,
+        199
+      ],
+      "sample": [
+        187,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 23.3,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-2",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        280,
+        294
+      ],
+      "sample": [
+        282,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 21.7,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-3",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        375,
+        389
+      ],
+      "sample": [
+        377,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 21.0,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-4",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        471,
+        485
+      ],
+      "sample": [
+        473,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 18.4,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-5",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        567,
+        581
+      ],
+      "sample": [
+        569,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 18.0,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-6",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        662,
+        676
+      ],
+      "sample": [
+        664,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 16.9,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-7",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        757,
+        771
+      ],
+      "sample": [
+        759,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 15.6,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-8",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        852,
+        866
+      ],
+      "sample": [
+        854,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 8.0,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "usda-9",
+      "source": "usda",
+      "chart": "usda",
+      "axis": "y",
+      "plot": [
+        78,
+        193,
+        1006,
+        526
+      ],
+      "ticks": [
+        [
+          524.5,
+          0
+        ],
+        [
+          194,
+          30
+        ]
+      ],
+      "band": [
+        947,
+        961
+      ],
+      "sample": [
+        949,
+        510
+      ],
+      "color": "#c6e0b4",
+      "value": 5.4,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 524.5
+    },
+    {
+      "id": "uk5-no-ticks",
+      "source": "uk5",
+      "chart": "uk5",
+      "axis": "y",
+      "plot": [
+        30,
+        80,
+        1170,
+        562
+      ],
+      "ticks": [],
+      "band": [
+        110,
+        150
+      ],
+      "sample": [
+        130,
+        350
+      ],
+      "color": "#006853",
+      "value": 75,
+      "rounding": 1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": null
+    },
+    {
+      "id": "uk4-stacked",
+      "source": "uk4",
+      "chart": "uk4",
+      "axis": "x",
+      "plot": [
+        236,
+        91,
+        1125,
+        326
+      ],
+      "ticks": [],
+      "band": [
+        117,
+        143
+      ],
+      "sample": [
+        400,
+        130
+      ],
+      "color": "#006853",
+      "value": 72,
+      "rounding": 1,
+      "declared": "stacked",
+      "expected": "abstain",
+      "baseline": null
+    },
+    {
+      "id": "uk-line",
+      "source": "uk",
+      "chart": "uk",
+      "axis": "y",
+      "plot": [
+        120,
+        49,
+        938,
+        691
+      ],
+      "ticks": [
+        [
+          690.5,
+          0
+        ],
+        [
+          49,
+          300
+        ]
+      ],
+      "band": [
+        300,
+        320
+      ],
+      "sample": [
+        310,
+        229
+      ],
+      "color": "#ffffff",
+      "value": null,
+      "rounding": 1,
+      "declared": "line",
+      "expected": "abstain",
+      "baseline": 690.5
+    },
+    {
+      "id": "rail-blackpool",
+      "source": "rail",
+      "chart": "rail",
+      "axis": "x",
+      "plot": [
+        424,
+        144,
+        980,
+        705
+      ],
+      "ticks": [
+        [
+          425,
+          0
+        ],
+        [
+          925,
+          90
+        ]
+      ],
+      "band": [
+        652,
+        688
+      ],
+      "sample": [
+        439,
+        675
+      ],
+      "color": "#d10000",
+      "value": 4.7,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 425
+    },
+    {
+      "id": "rail-dlr-outside",
+      "source": "rail",
+      "chart": "rail",
+      "axis": "x",
+      "plot": [
+        424,
+        144,
+        980,
+        705
+      ],
+      "ticks": [
+        [
+          425,
+          0
+        ],
+        [
+          925,
+          90
+        ]
+      ],
+      "band": [
+        160,
+        195
+      ],
+      "sample": [
+        500,
+        175
+      ],
+      "color": "#d10000",
+      "value": 98.9,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 425
+    },
+    {
+      "id": "syn-linear",
+      "source": "syn-linear",
+      "chart": "syn-linear",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": 50,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 180
+    },
+    {
+      "id": "syn-truncated",
+      "source": "syn-truncated",
+      "chart": "syn-truncated",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          40
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": 65,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 180
+    },
+    {
+      "id": "syn-reversed",
+      "source": "syn-reversed",
+      "chart": "syn-reversed",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          20,
+          20
+        ],
+        [
+          180,
+          100
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": 60,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "measure",
+      "baseline": 20
+    },
+    {
+      "id": "syn-absent",
+      "source": "syn-absent",
+      "chart": "syn-absent",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-detached",
+      "source": "syn-detached",
+      "chart": "syn-detached",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-duplicate",
+      "source": "syn-duplicate",
+      "chart": "syn-duplicate",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-near-colors",
+      "source": "syn-near-colors",
+      "chart": "syn-near-colors",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-tiny",
+      "source": "syn-tiny",
+      "chart": "syn-tiny",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-short-calibration",
+      "source": "syn-short-calibration",
+      "chart": "syn-short-calibration",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          170,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-equal-calibration",
+      "source": "syn-equal-calibration",
+      "chart": "syn-equal-calibration",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          180,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-malformed",
+      "source": "syn-malformed",
+      "chart": "syn-malformed",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          "not-a-number"
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "linear-solid",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-log",
+      "source": "syn-log",
+      "chart": "syn-log",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "log",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-stacked",
+      "source": "syn-stacked",
+      "chart": "syn-stacked",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "stacked",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-multipanel",
+      "source": "syn-multipanel",
+      "chart": "syn-multipanel",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "multipanel",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-3d",
+      "source": "syn-3d",
+      "chart": "syn-3d",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "perspective",
+      "expected": "abstain",
+      "baseline": 180
+    },
+    {
+      "id": "syn-floating",
+      "source": "syn-floating",
+      "chart": "syn-floating",
+      "axis": "y",
+      "plot": [
+        20,
+        20,
+        200,
+        180
+      ],
+      "ticks": [
+        [
+          180,
+          0
+        ],
+        [
+          20,
+          80
+        ]
+      ],
+      "band": [
+        70,
+        100
+      ],
+      "sample": [
+        75,
+        170
+      ],
+      "color": "#2266aa",
+      "value": null,
+      "rounding": 0.1,
+      "declared": "floating",
+      "expected": "abstain",
+      "baseline": 180
+    }
+  ],
+  "versions": {
+    "pillow": "13.0.0",
+    "mupdf": "1.26.6"
+  }
+}

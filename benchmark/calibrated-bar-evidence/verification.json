@@ -1,0 +1,89 @@
+{
+  "base": "3f9ca73db1fe1c9aa8ae7982e664ae3556f91d63",
+  "version": "0.29.0",
+  "decision": "existing composition; reject projection",
+  "pre_measure_sha256": {
+    "PROTOCOL.md": "de2c4b4c9683acb9cf1aba7c1ecc3ba3f70c3a51432748da248760a8d597129f",
+    "freeze.py": "c5a0590bac14060438db9f15819718aebd21f7dd64e2f1d04c9df6181a9ee834",
+    "freeze.json": "3ba25f4a3cf12ef954bf43054ff73e9f81088e6484a0ec69e7a4ab8be20c02e8",
+    "measure.py": "562c8c5423493073fc796ab2097e6ddb3a12036d84e394a1569c3dcfdb9db809"
+  },
+  "freeze_reconstruction_exact": true,
+  "source_hash_check_all_actual": true,
+  "prior_tracked_benchmark_paths": 883,
+  "prior_exact_source_url_page_hash_hits": 0,
+  "results_sha256": "6593d277a55550843e248068dabb102a3fd016ae63062d4df72d8ee9b97166ec",
+  "results_gzip_sha256": "a62de0df61b31d56ba9fa52ca690d0a8e560b3c2edd7667e8a034975f338deb9",
+  "installed_measure_results_byte_exact": true,
+  "baseline_and_existing_results_exact": 59,
+  "tests": {
+    "passed": 1479,
+    "warnings": 14,
+    "elapsed_s": 133.03
+  },
+  "wheel": {
+    "identical_records": 47,
+    "archive_sha256": [
+      "2dc1d2d649bf2e73b76d15cd3a4c6ed8f853d2584fe23c41d1d7461c5c2e7d56",
+      "9cc6b11d941ee50f9d48f98f2c55dbcc09ded5329e7a0908d0f295a7bd00a1ae"
+    ]
+  },
+  "installed": {
+    "version": "0.29.0",
+    "unique_color_queries": 22,
+    "python_cli_exact": 22,
+    "normal_strict_mcp_exact": 44,
+    "strict_schema_validations": 22,
+    "archived_geometry_exact": 236,
+    "archived_descriptors_exact": 8
+  },
+  "historical_alpha_archive_receipts_equal_except_elapsed": 74,
+  "example_original_png": {
+    "box": [
+      113,
+      100,
+      263,
+      519
+    ],
+    "endpoint": 100,
+    "value": 29.406976744186046
+  },
+  "methods": {
+    "opencv-components": {
+      "real_eligible": 38,
+      "measured": 38,
+      "acceptable": 38,
+      "within_half_unit": 20,
+      "sensitivity_overlap": 38,
+      "median_normalized_error": 0.0010424710424710476,
+      "max_normalized_error": 0.004108527131782935,
+      "negatives": 18,
+      "correct_abstention": 18,
+      "synthetic_positive_acceptable": 3
+    },
+    "existing-color-regions": {
+      "real_eligible": 38,
+      "measured": 38,
+      "acceptable": 38,
+      "within_half_unit": 20,
+      "sensitivity_overlap": 38,
+      "median_normalized_error": 0.0010424710424710476,
+      "max_normalized_error": 0.004108527131782935,
+      "negatives": 18,
+      "correct_abstention": 18,
+      "synthetic_positive_acceptable": 3
+    },
+    "projection": {
+      "real_eligible": 38,
+      "measured": 35,
+      "acceptable": 28,
+      "within_half_unit": 14,
+      "sensitivity_overlap": 30,
+      "median_normalized_error": 0.001428571428571449,
+      "max_normalized_error": 0.1173978819969743,
+      "negatives": 18,
+      "correct_abstention": 18,
+      "synthetic_positive_acceptable": 3
+    }
+  }
+}
