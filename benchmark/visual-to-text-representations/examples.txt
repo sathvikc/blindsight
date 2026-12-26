@@ -1,0 +1,211 @@
+Example grids from the frozen pilot. Keep these out of blind sessions.
+
+r01, ascii
+---
+Grayscale ASCII 48x15; dark @ to light space; tall cells.
+|------------------------------------------------|
+|-------------------::--::::::::::---------------|
+|-------------::::::::::::::::::::-:-------------|
+|----------:::::::::::::::::::--======--+=-------|
+|---------::....::::::::::::-=--====+***=--------|
+|-------::..:::-----:--------:::++++**-:---------|
+|-----::::-==+=+++*+****+====*#####=-::----------|
+|----::-=+*##%##%%%###*+*%%#%%#*=-:::::----------|
+|---:=+*%%%%%%%%%%%%#%%%%#*+=-::::::::-----------|
+|---+#%%%%%%%%%%%%%#**+=-:::::::::::-------------|
+|:-*#%%%%#%%%%##*+++=++=+==++++++++++++++++*+****|
+|.=##%%#**++*++*++*****************####*#########|
+|.::--=--=+++++**++********************####*#####|
+|-----====+++++++++++++****************##########|
+|##########****************######*#*#############|
+---
+
+r01, edge
+---
+Edge grid 48x15; # edge, . no recorded edge; tall cells.
+................................................
+................................................
+................................#...............
+.......................####..###.########.......
+.......................#################........
+..............###.#.##############.###..........
+.........#####...####.####.###..####............
+.....#.#####.####.#..####.#.#####...............
+....###.................######..................
+...#.............#######........................
+.##..........#####.#############################
+.#....#######...................................
+..####..#....#..................................
+#######################....########.............
+.........................######.................
+---
+
+r01, palette
+---
+Indexed RGB 27x17; square cells. a=#1e1d1e/black b=#273b48/dark sky blue c=#22526c/sky blue d=#556268/cyan e=#376c86/cyan f=#71858f/cyan g=#a0a2a2/gray h=#8ea8bc/light sky blue i=#a0b1c2/light sky blue j=#afbbc9/light sky blue k=#c4bfc0/gray l=#d6cfce/light gray
+hhhhiiiiiiijjjjiiiiiiiihhhh
+hiihiiiijjjjjjjjjjjjiiiihhh
+iiiiijjjjjjjjjjjjjjjjiiihhh
+iiiijjjjkkkkkkkkkgggggfiihh
+iiiijjllllkkkkkgggfffffiihh
+hhiijlllkklllllgggfdbdjiihh
+hiijllkkggggffgkkfddfjjiihh
+hhillgfdfddbdffdabbgjjjiihh
+hikjfdbbaabbdbaabdijjjiiihh
+hjidaaaaaaaaaabfjjjjjjiiihh
+iidaaaaaaaabdhjjjjjjjiiihhh
+jdaaaaaabdfhhhhhhhhhhhhffff
+jbaaabbdeeeeeeeeeecccccccbb
+kdbdfffeeeeeeeeeecccccbcbbb
+llkiifffeeeeeeeeeeeeccccccc
+fffffeeeeeeeeeccccccccbbccb
+bcccbccccccceecccccccccbbbb
+---
+
+r06, ascii
+---
+Grayscale ASCII 39x19; dark @ to light space; tall cells.
+|#######################################|
+|#######################################|
+|******************************#########|
+|**************************************#|
+|***************************************|
+|+++++++++++++++++**********************|
+|+++++++++++++++++++++++++++++++********|
+|+++++**++++++++++******++++++**+++++++*|
+|++++++***++++**++++++***#**#++**+++++++|
+|======+##*=+**++***==***###*+++*#++++++|
+|=======###***++***=***+=*##*===*#==++++|
+|=======*####**+*#*+*****###+===#*======|
+|==========+**#**#++****####***++=======|
+|============+####**#######=--------====|
+|------=====++*###########*++=====------|
+|::::::------==++***##****++++====------|
+|::::::::::::::::::::------:::::::::----|
+|:::::::::::::::::::::::::::::::::::::::|
+|:::::::::::::::::::::::::::::::::::::::|
+---
+
+r06, edge
+---
+Edge grid 39x19; # edge, . no recorded edge; tall cells.
+.......................................
+.......................................
+.......................................
+.......................................
+.......................................
+.......................................
+..................###..................
+....#####.....#.########...#####.......
+.....##.##...#####.##....########......
+......#..#.##########......#...##......
+......##..#.#.##.###..###..#...##......
+.......##...####.###...#...#..###......
+.........###..##.##........#####.......
+............#....##......##............
+........######..........############...
+#####################....##############
+......................###..............
+.......................................
+.......................................
+---
+
+r06, palette
+---
+Indexed RGB 22x21; square cells. a=#413e3d/dark gray b=#672d40/pink c=#4b4948/dark gray d=#565252/dark gray e=#605e5d/dark gray f=#7e505a/red g=#6d6768/gray h=#7a7475/gray i=#8b8989/gray j=#9d9b9a/gray k=#b7b5b3/gray l=#c8c5c3/light gray
+aaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaa
+cccccccccccccccccaaaaa
+ddddddddddddcccccccccc
+eeeeeedddddddddddddccc
+eeeeeeeeeeeeeeeedddddd
+gggggggggggggeeeeeeeed
+hhhhhhhhhgegggggggeeee
+hhgfghhhfffbfghgfdgggg
+hhhebhhgfffffbfbhfgggg
+iiihbghffffhfbbfhgdhhh
+iiiibbbffbhdffbfihfhhh
+iiiibbbfffhfefbfigfiii
+iiiiigbbcbfdbbbfffiiii
+jjjjjjibbffbbbbhijjjjj
+jjjjjjjfbbcbbbgijjjjjj
+kkjjjigebbbbaadghhijjj
+lllllkkkjihghhijjjkkkk
+lllllllllllllllllkkkkk
+llllllllllllllllllllll
+llllllllllllllllllllll
+---
+
+r13, ascii
+---
+Grayscale ASCII 39x19; dark @ to light space; tall cells.
+|                                       |
+|                 .:::.                 |
+|           .-=+++=====+++=-.           |
+|         -++-:::::::::::::-++-         |
+|       =+-:::::::::::::::::::-+=       |
+|     :*=:::::::::::::::::::::::=*:     |
+|    :#-:::::=+=:::::::::-+=:::::-#:    |
+|    #-::::::*%*:::::::::+%#-:::::-#    |
+|   :*:::::::::::::::::::::::::::::*:   |
+|   -*:::::::::::::::::::::::::::::*-   |
+|   :*:::::::::::::::::::::::::::::*:   |
+|    #-:::::=-::::::::::::::=:::::-#    |
+|    :#-::::+#+-:::::::::-=#*::::-#:    |
+|     :*=:::::=***********=-::::=*:     |
+|       =+-::::::::---::::::::-+=       |
+|         -++-:::::::::::::-++-         |
+|           .-=+++=====+++=-.           |
+|                 .:::.                 |
+|                                       |
+---
+
+r13, edge
+---
+Edge grid 39x19; # edge, . no recorded edge; tall cells.
+.......................................
+................#######................
+...........#################...........
+........######...........######........
+......####...................####......
+.....###.......................###.....
+....###.....###.........###.....###....
+...###......###.........####.....###...
+...###...........................###...
+...##.............................##...
+...###...........................###...
+...###.....#...............#.....###...
+....###....####.........#####...###....
+.....###....###############....###.....
+......####.......#####.......####......
+........######...........######........
+...........#################...........
+................#######................
+.......................................
+---
+
+r13, palette
+---
+Indexed RGB 22x21; square cells. a=#5e4e30/orange b=#7e6836/orange c=#7e6f52/orange d=#817b75/gray e=#9f813c/orange f=#c09a40/orange g=#daaf44/orange h=#b4b3b5/gray i=#f0c048/orange j=#f4c348/orange k=#cccbcc/light gray l=#ffffff/white
+llllllllllllllllllllll
+llllllllllllllllllllll
+lllllllhdcbbcdhlllllll
+lllllkcfijjjjifcklllll
+llllhejjjjjjjjjjehllll
+lllkejjjjjjjjjjjjeklll
+lllcjjjjjjjjjjjjjjclll
+llhfjjgafjjjjgagjjfhll
+lldijjgafjjjjgagjjidll
+llcjjjjjjjjjjjjjjjjcll
+llcjjjjjjjjjjjjjjjjcll
+llcjjjjjjjjjjjjjjjjcll
+lldijjijjjjjjjjijjidll
+llhfjjafjjjjjjfajjfhll
+lllcjjiaaeffebagjjclll
+lllkejjjgebbegjjjeklll
+llllhejjjjjjjjjjehllll
+lllllkcfijjjjifcklllll
+lllllllhdcbbcdhlllllll
+llllllllllllllllllllll
+llllllllllllllllllllll
+---

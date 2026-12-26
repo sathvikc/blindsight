@@ -1,0 +1,394 @@
+{
+  "packet-1": {
+    "1": {
+      "case": "r14",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "synthetic_face"
+    },
+    "2": {
+      "case": "r11",
+      "arm": "json_palette",
+      "correct": "B",
+      "stratum": "color"
+    },
+    "3": {
+      "case": "r01",
+      "arm": "json_palette",
+      "correct": "D",
+      "stratum": "animal"
+    },
+    "4": {
+      "case": "r06",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "5": {
+      "case": "r03",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "6": {
+      "case": "r07",
+      "arm": "edge",
+      "correct": "A",
+      "stratum": "human_face"
+    },
+    "7": {
+      "case": "r05",
+      "arm": "edge",
+      "correct": "B",
+      "stratum": "object"
+    },
+    "8": {
+      "case": "r10",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "9": {
+      "case": "r13",
+      "arm": "edge",
+      "correct": "A",
+      "stratum": "synthetic_face"
+    },
+    "10": {
+      "case": "r08",
+      "arm": "json_palette",
+      "correct": "B",
+      "stratum": "human_pose"
+    },
+    "11": {
+      "case": "r12",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "diagram"
+    },
+    "12": {
+      "case": "r04",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "object"
+    },
+    "13": {
+      "case": "r16",
+      "arm": "edge",
+      "correct": "C",
+      "stratum": "control"
+    },
+    "14": {
+      "case": "r09",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "human_pose"
+    },
+    "15": {
+      "case": "r02",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "animal"
+    },
+    "16": {
+      "case": "r15",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "control"
+    }
+  },
+  "packet-2": {
+    "1": {
+      "case": "r06",
+      "arm": "edge",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "2": {
+      "case": "r05",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "3": {
+      "case": "r07",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "human_face"
+    },
+    "4": {
+      "case": "r13",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "synthetic_face"
+    },
+    "5": {
+      "case": "r10",
+      "arm": "json_palette",
+      "correct": "A",
+      "stratum": "diagram"
+    },
+    "6": {
+      "case": "r16",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "control"
+    },
+    "7": {
+      "case": "r08",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "human_pose"
+    },
+    "8": {
+      "case": "r04",
+      "arm": "json_palette",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "9": {
+      "case": "r15",
+      "arm": "edge",
+      "correct": "A",
+      "stratum": "control"
+    },
+    "10": {
+      "case": "r11",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "color"
+    },
+    "11": {
+      "case": "r03",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "animal"
+    },
+    "12": {
+      "case": "r14",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "synthetic_face"
+    },
+    "13": {
+      "case": "r01",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "animal"
+    },
+    "14": {
+      "case": "r12",
+      "arm": "edge",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "15": {
+      "case": "r09",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "human_pose"
+    },
+    "16": {
+      "case": "r02",
+      "arm": "edge",
+      "correct": "B",
+      "stratum": "animal"
+    }
+  },
+  "packet-3": {
+    "1": {
+      "case": "r05",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "2": {
+      "case": "r01",
+      "arm": "edge",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "3": {
+      "case": "r09",
+      "arm": "json_palette",
+      "correct": "B",
+      "stratum": "human_pose"
+    },
+    "4": {
+      "case": "r06",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "object"
+    },
+    "5": {
+      "case": "r12",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "diagram"
+    },
+    "6": {
+      "case": "r08",
+      "arm": "edge",
+      "correct": "D",
+      "stratum": "human_pose"
+    },
+    "7": {
+      "case": "r16",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "control"
+    },
+    "8": {
+      "case": "r04",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "9": {
+      "case": "r11",
+      "arm": "edge",
+      "correct": "D",
+      "stratum": "color"
+    },
+    "10": {
+      "case": "r07",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "human_face"
+    },
+    "11": {
+      "case": "r03",
+      "arm": "json_palette",
+      "correct": "A",
+      "stratum": "animal"
+    },
+    "12": {
+      "case": "r02",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "13": {
+      "case": "r15",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "control"
+    },
+    "14": {
+      "case": "r10",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "diagram"
+    },
+    "15": {
+      "case": "r14",
+      "arm": "json_palette",
+      "correct": "C",
+      "stratum": "synthetic_face"
+    },
+    "16": {
+      "case": "r13",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "synthetic_face"
+    }
+  },
+  "packet-4": {
+    "1": {
+      "case": "r14",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "synthetic_face"
+    },
+    "2": {
+      "case": "r13",
+      "arm": "json_palette",
+      "correct": "D",
+      "stratum": "synthetic_face"
+    },
+    "3": {
+      "case": "r03",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "4": {
+      "case": "r07",
+      "arm": "json_palette",
+      "correct": "D",
+      "stratum": "human_face"
+    },
+    "5": {
+      "case": "r05",
+      "arm": "json_palette",
+      "correct": "A",
+      "stratum": "object"
+    },
+    "6": {
+      "case": "r11",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "color"
+    },
+    "7": {
+      "case": "r12",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "diagram"
+    },
+    "8": {
+      "case": "r08",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "human_pose"
+    },
+    "9": {
+      "case": "r09",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "human_pose"
+    },
+    "10": {
+      "case": "r04",
+      "arm": "edge",
+      "correct": "A",
+      "stratum": "object"
+    },
+    "11": {
+      "case": "r16",
+      "arm": "json_palette",
+      "correct": "B",
+      "stratum": "control"
+    },
+    "12": {
+      "case": "r02",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "animal"
+    },
+    "13": {
+      "case": "r01",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "14": {
+      "case": "r10",
+      "arm": "edge",
+      "correct": "C",
+      "stratum": "diagram"
+    },
+    "15": {
+      "case": "r15",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "control"
+    },
+    "16": {
+      "case": "r06",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "object"
+    }
+  }
+}

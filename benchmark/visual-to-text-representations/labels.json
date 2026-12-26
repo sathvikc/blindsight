@@ -1,0 +1,162 @@
+{
+  "r01": {
+    "stratum": "animal",
+    "question": "Which animal is most prominent?",
+    "answer": "A whale",
+    "distractors": [
+      "A dolphin",
+      "A seal",
+      "A shark"
+    ]
+  },
+  "r02": {
+    "stratum": "animal",
+    "question": "Which animal is shown in flight?",
+    "answer": "An eagle",
+    "distractors": [
+      "A gull",
+      "A duck",
+      "A bat"
+    ]
+  },
+  "r03": {
+    "stratum": "animal",
+    "question": "Which animal is most prominent?",
+    "answer": "An alligator",
+    "distractors": [
+      "A turtle",
+      "A hippo",
+      "A walrus"
+    ]
+  },
+  "r04": {
+    "stratum": "object",
+    "question": "Which object is most prominent?",
+    "answer": "A bicycle",
+    "distractors": [
+      "A shopping cart",
+      "A wheelbarrow",
+      "A stroller"
+    ]
+  },
+  "r05": {
+    "stratum": "object",
+    "question": "What object is the hand holding?",
+    "answer": "A light bulb",
+    "distractors": [
+      "A glass bottle",
+      "A door knob",
+      "A drinking glass"
+    ]
+  },
+  "r06": {
+    "stratum": "object",
+    "question": "Which object is most prominent?",
+    "answer": "A teapot",
+    "distractors": [
+      "A vase",
+      "A gravy boat",
+      "A covered bowl"
+    ]
+  },
+  "r07": {
+    "stratum": "human_face",
+    "question": "Which visible description best fits the mouth?",
+    "answer": "An upturned mouth with teeth visible",
+    "distractors": [
+      "A closed mouth with a flat lip line",
+      "A round open mouth",
+      "A mouth fully covered by an object"
+    ]
+  },
+  "r08": {
+    "stratum": "human_pose",
+    "question": "What covers the head of the central figure?",
+    "answer": "A helmet with a full face visor",
+    "distractors": [
+      "A wide-brimmed hat",
+      "A close-fitting cloth cap",
+      "No visible head covering"
+    ]
+  },
+  "r09": {
+    "stratum": "human_pose",
+    "question": "Where is the visible hand of the central adult?",
+    "answer": "Against the cheek and chin",
+    "distractors": [
+      "Raised overhead",
+      "Resting across the forehead",
+      "Held across the chest"
+    ]
+  },
+  "r10": {
+    "stratum": "diagram",
+    "question": "Which mechanism is shown in the drawing?",
+    "answer": "A rope passing over a wheel",
+    "distractors": [
+      "Two toothed gears meshing",
+      "A beam balanced on a wedge",
+      "A spiral spring between plates"
+    ]
+  },
+  "r11": {
+    "stratum": "color",
+    "question": "What is the most prominent color of the large flower petals?",
+    "answer": "Red",
+    "distractors": [
+      "Yellow",
+      "Purple",
+      "White"
+    ]
+  },
+  "r12": {
+    "stratum": "diagram",
+    "question": "What does the hand tool in the drawing resemble?",
+    "answer": "Pliers",
+    "distractors": [
+      "A hammer",
+      "A saw",
+      "A screwdriver"
+    ]
+  },
+  "r13": {
+    "stratum": "synthetic_face",
+    "question": "Which shape best describes the mouth in this drawing?",
+    "answer": "A curved line with raised ends",
+    "distractors": [
+      "A curved line with lowered ends",
+      "A filled vertical oval",
+      "A flat horizontal line"
+    ]
+  },
+  "r14": {
+    "stratum": "synthetic_face",
+    "question": "Which shape best describes the mouth in this drawing?",
+    "answer": "A filled vertical oval",
+    "distractors": [
+      "A curved line with lowered ends",
+      "A curved line with raised ends",
+      "A flat horizontal line"
+    ]
+  },
+  "r15": {
+    "stratum": "control",
+    "question": "Which is the best description of the visible marks?",
+    "answer": "No visible foreground marks",
+    "distractors": [
+      "A single filled circle",
+      "Parallel stripes",
+      "A dotted cross"
+    ]
+  },
+  "r16": {
+    "stratum": "control",
+    "question": "Which is the best description of the visible pattern?",
+    "answer": "Scattered light and dark squares without a single outline",
+    "distractors": [
+      "An outline of one large square",
+      "Evenly spaced vertical bars",
+      "A solid unbroken field"
+    ]
+  }
+}

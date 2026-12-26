@@ -1,0 +1,441 @@
+Use only the evidence in each item. Grids are read top to bottom, left to right.
+In grayscale ASCII, the vertical bars delimit each row. Spaces inside the bars are image cells.
+For each item choose one letter.
+Return one JSON object mapping each item number (as a string) to A, B, C or D.
+
+Item 1
+Which shape best describes the mouth in this drawing?
+A. A filled vertical oval
+B. A curved line with lowered ends
+C. A flat horizontal line
+D. A curved line with raised ends
+---
+Indexed RGB 22x21; square cells. a=#252227/dark purple b=#54472f/dark orange c=#816a36/orange d=#7e6f52/orange e=#817b75/gray f=#9c7f3c/orange g=#bd983f/orange h=#daae44/orange i=#b4b3b5/gray j=#f4c348/orange k=#cccbcc/light gray l=#ffffff/white
+llllllllllllllllllllll
+llllllllllllllllllllll
+llllllliedccdeilllllll
+lllllkdgjjjjjjgdklllll
+llllifjjjjjjjjjjfillll
+lllkfjjjjjjjjjjjjfklll
+llldjjjjjjjjjjjjjjdlll
+lligjjhbgjjjjhbhjjgill
+llejjjhbgjjjjhbhjjjell
+lldjjjjjjjjjjjjjjjjdll
+lldjjjjjjjhhjjjjjjjdll
+lldjjjjjjfaacjjjjjjdll
+llejjjjjjaaaahjjjjjell
+lligjjjjhaaaahjjjjgill
+llldjjjjjbaabjjjjjdlll
+lllkfjjjjjffjjjjjfklll
+llllifjjjjjjjjjjfillll
+lllllkdgjjjjjjgdklllll
+llllllliedccdeilllllll
+llllllllllllllllllllll
+llllllllllllllllllllll
+---
+
+Item 2
+What is the most prominent color of the large flower petals?
+A. White
+B. Red
+C. Purple
+D. Yellow
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,172],"brightness":"mid","contrast":"low","gray":false,"color3x3":[["gray","gray","brown"],["brown","dark gray","dark gray"],["gray","brown","brown"]],"dominant":[["gray","#879244"],["dark gray","#5C6B31"],["brown","#627738"]],"accents":[],"edge_ratio":0.033,"lines":[],"shape_count":1,"shapes_kind_size_position":[["polygon(7)","medium","right"]],"region_count":10,"regions_color_xyxy_area_pct":[["dark gray",50,36,69,90,5],["maroon",66,53,87,85,4],["gray",33,13,47,54,2],["dark gray",82,40,94,62,2],["dark brown",70,25,82,55,2],["gray",3,70,16,99,2],["brown",43,12,56,38,2],["brown",58,3,65,38,1]]}
+Indexed RGB 30x15; square cells. a=#7e1f19/red b=#4f4420/dark gold c=#6b5728/orange d=#5c6d32/lime green e=#687a39/lime green f=#7f772f/gold g=#73823e/yellow h=#7e8b42/yellow i=#8a9448/yellow j=#9e9229/gold k=#a4a466/gold l=#bfaa1d/gold
+kikkhkkigiiigghheghgccdedddddd
+kihiikkkhkighggigegedddedddddd
+ihhiiikkhiihigghgegeegegddeedg
+hhhhhggeghiiihggeegegefkeegedh
+hhgggeghigkiihggeegegdbcffdeeh
+gghggeehhgiihiheddeeebbbcgdegh
+eehggedhhhiiikkedddeebbbcddddh
+egkgeedhkkghiihedddddbbbcdddgh
+hikgeeghhhehhiheedddbccaaccddh
+hiieedghhjjfiihdddddaaaaaaccdg
+hihhgeegjlljihhddeddaaaaaafdee
+eigiigggflllihiddeedcaabacgeee
+eiiiheeeefljighgdeefjjfcddeehe
+hiihieddgdgeggdgeegjlljjghighg
+hhghhdddgddghhdejjfffljfheighi
+---
+
+Item 3
+Which animal is most prominent?
+A. A seal
+B. A shark
+C. A dolphin
+D. A whale
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,208],"brightness":"mid","contrast":"medium","gray":false,"color3x3":[["light gray","light gray","light gray"],["black","black","light gray"],["black","teal","navy blue"]],"dominant":[["light gray","#AFBAC7"],["light gray","#95ACC0"],["teal","#306A85"]],"accents":[],"edge_ratio":0.122,"lines":["horizontal","diagonal"],"shape_count":2,"shapes_kind_size_position":[["rectangle","large","center"],["blob","small","bottom-left"]],"region_count":10,"regions_color_xyxy_area_pct":[["sky blue",82,0,100,69,7],["black",6,40,64,80,7],["light gray",18,0,78,26,6],["teal",29,69,77,94,6],["light gray",57,0,92,68,5],["light gray",42,41,76,68,3],["light gray",62,28,85,68,3],["light gray",25,14,63,27,2]]}
+Indexed RGB 27x17; square cells. a=#1e1d1e/black b=#273b48/dark sky blue c=#22526c/sky blue d=#556268/cyan e=#376c86/cyan f=#71858f/cyan g=#a0a2a2/gray h=#8ea8bc/light sky blue i=#a0b1c2/light sky blue j=#afbbc9/light sky blue k=#c4bfc0/gray l=#d6cfce/light gray
+hhhhiiiiiiijjjjiiiiiiiihhhh
+hiihiiiijjjjjjjjjjjjiiiihhh
+iiiiijjjjjjjjjjjjjjjjiiihhh
+iiiijjjjkkkkkkkkkgggggfiihh
+iiiijjllllkkkkkgggfffffiihh
+hhiijlllkklllllgggfdbdjiihh
+hiijllkkggggffgkkfddfjjiihh
+hhillgfdfddbdffdabbgjjjiihh
+hikjfdbbaabbdbaabdijjjiiihh
+hjidaaaaaaaaaabfjjjjjjiiihh
+iidaaaaaaaabdhjjjjjjjiiihhh
+jdaaaaaabdfhhhhhhhhhhhhffff
+jbaaabbdeeeeeeeeeecccccccbb
+kdbdfffeeeeeeeeeecccccbcbbb
+llkiifffeeeeeeeeeeeeccccccc
+fffffeeeeeeeeeccccccccbbccb
+bcccbccccccceecccccccccbbbb
+---
+
+Item 4
+Which object is most prominent?
+A. A gravy boat
+B. A vase
+C. A teapot
+D. A covered bowl
+---
+Grayscale ASCII 39x19; dark @ to light space; tall cells.
+|#######################################|
+|#######################################|
+|******************************#########|
+|**************************************#|
+|***************************************|
+|+++++++++++++++++**********************|
+|+++++++++++++++++++++++++++++++********|
+|+++++**++++++++++******++++++**+++++++*|
+|++++++***++++**++++++***#**#++**+++++++|
+|======+##*=+**++***==***###*+++*#++++++|
+|=======###***++***=***+=*##*===*#==++++|
+|=======*####**+*#*+*****###+===#*======|
+|==========+**#**#++****####***++=======|
+|============+####**#######=--------====|
+|------=====++*###########*++=====------|
+|::::::------==++***##****++++====------|
+|::::::::::::::::::::------:::::::::----|
+|:::::::::::::::::::::::::::::::::::::::|
+|:::::::::::::::::::::::::::::::::::::::|
+---
+
+Item 5
+Which animal is most prominent?
+A. A turtle
+B. A walrus
+C. An alligator
+D. A hippo
+---
+Indexed RGB 25x19; square cells. a=#1f1912/dark orange b=#37332c/dark orange c=#4c4c49/dark gray d=#595a5b/dark gray e=#65676a/gray f=#70757b/gray g=#80868c/gray h=#9b8a77/orange i=#90969e/gray j=#bfa78c/light orange k=#acb3be/gray l=#cdc8c1/light gray
+fggggikkkkkkklllllgecdggi
+ffgigfikkkkkkklllllkecccd
+ffffgfgkkkkkikkkkllllicbb
+fffgfgeggffedfiiikkkkllkg
+fffgddeddccddfggiiiikkkkk
+cceeddecbccdgggffgfgiiiii
+bcdcdeeccdffgffffdeggeiii
+ccdcccchieddffeffeegedgii
+dcccdcffilfdddedddfefiiii
+eeccdcccdgjjhhhhhhhgiiiii
+ecccdeccceijllllljjjiiiii
+eddcdeedccegjllljljlljiii
+deebcdeedccdefhlllljljiii
+eeedbbcccbbcdddhjhjjhgiii
+eeeedbbaaaaaaaabccdefgiig
+ddeeecbbaaaaaaaaaabeffggg
+eeeeedcbbbaaaaaaaaadeffgg
+eeeedeecbbbaaaaaaaabeeeff
+ceeeeeeecbbbaaaaaaaadeeee
+---
+
+Item 6
+Which visible description best fits the mouth?
+A. An upturned mouth with teeth visible
+B. A mouth fully covered by an object
+C. A closed mouth with a flat lip line
+D. A round open mouth
+---
+Edge grid 40x19; # edge, . no recorded edge; tall cells.
+........................................
+.................###....................
+.............#######.#####..............
+..........#.###.##..#####.###...........
+.......####.###.###########..#..........
+......#.#.##.######..########.#.........
+......########.#.########.##..#.........
+......#..#.#..##########.##....#........
+......#.#..#.###.#.#######.#..##........
+.......##.#.#####.#.######.#..#.........
+.........##...##...##....#..##..........
+............####..##.####.##............
+........###.#.###.####.#.#..............
+....####...#.#.#.#.#..#.#...............
+...#..##...#.####..###.#................
+#.#..###....####..##..####..............
+#.#####.........######....##............
+#.#.####....................##..........
+####.####................###.##.........
+---
+
+Item 7
+What object is the hand holding?
+A. A glass bottle
+B. A light bulb
+C. A door knob
+D. A drinking glass
+---
+Edge grid 45x16; # edge, . no recorded edge; tall cells.
+.............................................
+.............................................
+.............................................
+.......................#######...............
+......................#.......###............
+....................###........##............
+...................####.......##.............
+..................##.#.#.....####............
+.................#...#..######.##............
+.................#....#######..#.#...........
+..................#.....#####..##............
+...................#......##..#..............
+....................#.........#..............
+....................#........................
+....................#.......................#
+..................##...............##########
+---
+
+Item 8
+Which mechanism is shown in the drawing?
+A. Two toothed gears meshing
+B. A spiral spring between plates
+C. A beam balanced on a wedge
+D. A rope passing over a wheel
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[256,289],"brightness":"bright","contrast":"medium","gray":true,"color3x3":[["white","white","white"],["white","white","white"],["white","white","white"]],"dominant":[["white","#FFFFFF"],["dark gray","#444444"]],"accents":[],"edge_ratio":0.042,"lines":["horizontal","vertical"],"shape_count":0,"shapes_kind_size_position":[],"region_count":6,"regions_color_xyxy_area_pct":[["white",0,42,82,100,24],["white",12,39,81,70,16],["white",12,6,82,36,16],["white",53,0,100,80,13],["white",0,0,42,38,6],["white",87,91,100,100,1]]}
+---
+
+Item 9
+Which shape best describes the mouth in this drawing?
+A. A curved line with raised ends
+B. A curved line with lowered ends
+C. A flat horizontal line
+D. A filled vertical oval
+---
+Edge grid 39x19; # edge, . no recorded edge; tall cells.
+.......................................
+................#######................
+...........#################...........
+........######...........######........
+......####...................####......
+.....###.......................###.....
+....###.....###.........###.....###....
+...###......###.........####.....###...
+...###...........................###...
+...##.............................##...
+...###...........................###...
+...###.....#...............#.....###...
+....###....####.........#####...###....
+.....###....###############....###.....
+......####.......#####.......####......
+........######...........######........
+...........#################...........
+................#######................
+.......................................
+---
+
+Item 10
+What covers the head of the central figure?
+A. A close-fitting cloth cap
+B. A helmet with a full face visor
+C. A wide-brimmed hat
+D. No visible head covering
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[179,320],"brightness":"mid","contrast":"medium","gray":true,"color3x3":[["black","black","black"],["gray","gray","gray"],["gray","gray","gray"]],"dominant":[["gray","#8F8F89"],["black","#020202"],["dark gray","#575454"]],"accents":[],"edge_ratio":0.195,"lines":["vertical","diagonal"],"shape_count":4,"shapes_kind_size_position":[["polygon(5)","medium","top-center"],["rectangle","medium","center"]],"region_count":9,"regions_color_xyxy_area_pct":[["black",0,0,100,19,10],["light gray",66,51,100,75,2],["gray",72,39,97,54,2],["light gray",57,4,73,25,2],["light gray",52,63,73,81,1],["gray",62,58,80,72,1],["black",32,9,56,17,1],["black",2,93,31,100,1]]}
+Indexed RGB 16x29; square cells. a=#010101/black b=#2b2826/black c=#48423f/dark orange d=#565352/dark gray e=#646261/dark gray f=#71706c/gray g=#7a7873/gray h=#807f7b/gray i=#8a8a85/gray j=#959590/gray k=#a4a4a0/gray l=#b3b3b2/gray
+aaaaaaaaaaaaaaaa
+aaabdbbcejjbaaaa
+aaacfcccckldaaaa
+aaabdcaaabjfaaaa
+aaabdbbbbcgjbccc
+bbbcdcedccgldddd
+ccdeddcbcdklgeee
+eeeedddccgjhlgff
+eeeddeeeegigkkff
+eeeefeefgffhikii
+feefgfdfhhhghjkh
+eeeggeedefehjjkf
+deegfdeceddijjji
+hgegfddcfdekkjih
+ggfffedcfghlkiji
+ijfghecegijkljjj
+ijeejfffhikklkkj
+hhccjefgiijjlkik
+ffcchggikjijllkk
+ddccehhikkkiklll
+fffffghjiilijlkl
+hhghhghkhiliikhh
+eegihhhjeejjfkee
+fghfhgejhfejgjdd
+fihfggfjgeegfgee
+iiiieefghdcdccee
+jjhfcbdeffgfbbdh
+gfdbbcddfggdbdfg
+cbabcfedcbcdgghi
+---
+
+Item 11
+What does the hand tool in the drawing resemble?
+A. A saw
+B. A hammer
+C. Pliers
+D. A screwdriver
+---
+Grayscale ASCII 45x16; dark @ to light space; tall cells.
+|                     ... . .. . .  . . . . . |
+|                   .-........................|
+|.                  ..     .::::::-           |
+| ..........        ..   .:. ..:-*=-          |
+|           ....    :.  :.++.+=-- -.          |
+|           .:.::::::::-.  +*. :::.           |
+|            .-  :. ...:   :-..:              |
+|          .   .. ::.-: .:.                   |
+|                :.::..:                      |
+|             .   .:::                        |
+|    .   ..    ..   ::                        |
+|    ..   ....   ::..:                        |
+|....  .:.   .:...   :                        |
+|    ...  ....       :                        |
+|                    :                        |
+|                    :                        |
+---
+
+Item 12
+Which object is most prominent?
+A. A wheelbarrow
+B. A bicycle
+C. A shopping cart
+D. A stroller
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,240],"brightness":"mid","contrast":"low","gray":false,"color3x3":[["gray","gray","gray"],["gray","gray","gray"],["gray","gray","gray"]],"dominant":[["gray","#8B867F"],["gray","#817B75"],["gray","#87817B"]],"accents":[],"edge_ratio":0.126,"lines":["horizontal","diagonal"],"shape_count":0,"shapes_kind_size_position":[],"region_count":3,"regions_color_xyxy_area_pct":[["light gray",32,30,60,62,2],["gray",35,11,63,20,1],["dark brown",47,63,66,78,1]]}
+---
+
+Item 13
+Which is the best description of the visible pattern?
+A. A solid unbroken field
+B. Evenly spaced vertical bars
+C. Scattered light and dark squares without a single outline
+D. An outline of one large square
+---
+Edge grid 39x19; # edge, . no recorded edge; tall cells.
+.......#.#....#.#..#.#..#....#......#..
+........#########..#.#...##..#.#####...
+###....##########..#.#..###..######....
+########.#....######.#..######.####.###
+###......######.#...##.......#####..#..
+####....##################........#.#..
+....#..#......#..#.#......#.......#.#..
+#####...##....#..##...########.###..#..
+..######.#..###......#..########....#..
+###....#.####.######..###.#..#.########
+..###..###....###..########..#.#....#..
+..###....###...##.....##.....#.######..
+...........##.#.......#.#....#.........
+..###....###...#####..##.....#....###..
+##...###..###....##########..###..#.#..
+.......#.###..###..###....#....#..###..
+..###..#####..#....######.########..###
+###.###..####.#..########..#####..#.#..
+.......#......#.##.#.#....#.......#.#..
+---
+
+Item 14
+Where is the visible hand of the central adult?
+A. Held across the chest
+B. Resting across the forehead
+C. Raised overhead
+D. Against the cheek and chin
+---
+Indexed RGB 19x25; square cells. a=#222222/black b=#343434/dark gray c=#464646/dark gray d=#5b5b5b/dark gray e=#676767/gray f=#737373/gray g=#7d7d7d/gray h=#878787/gray i=#969696/gray j=#a6a6a6/gray k=#b7b7b7/gray l=#e3e3e3/light gray
+bbbbbbcdeeffgghhfef
+bbbbbcddcdeffgggfef
+bbbbbccaaaaegffedee
+bbbbbcbbbbbbfdcabce
+bbbbcbabdfcacbbbbbc
+babbbabjjjfaaccccbc
+baabcabegefaabdccbd
+caacbachjjidbbdcbad
+baaccachhifcaabccbf
+dabcbabfhheaacddfef
+gficbbighfecbcfcddd
+hiifcehdcefdgdibddg
+jihdhhehiedehhgeedf
+jjihihecggeeefffedg
+jjjiihfcfjeffeddcdg
+jjihigeeiidhedcccde
+iiihhgdfjhdgfdbacfg
+ihhiiigfkgeghfbdjgi
+efhggifikeeghhdigfi
+ieedejijjdefhkjkgfh
+ihgbcjjjjfijjkkigfi
+jjiddjjjikkkjjjkifi
+kigechjjikkkkkigdgi
+khebagikhkkkkjjjhgj
+khdfjklllllllkkkjik
+---
+
+Item 15
+Which animal is shown in flight?
+A. An eagle
+B. A gull
+C. A bat
+D. A duck
+---
+Grayscale ASCII 45x16; dark @ to light space; tall cells.
+|:::::::::::::::::::::::::::::::::::::::::::::|
+|::::::::::::::::::::::::::::::::::::---::::::|
+|::::::::::::--::::::::::::::::::::=+*+=-:::::|
+|:::::::::::#%%+=::::::::::::::::+#@%%*=::::::|
+|:::::::::::=*###*-:::::::::::=*%@@@@%=:::::::|
+|:::::::::::::=###%=:::::::-*%@@@@@@*-::::::::|
+|:::::::::::::::+%%#+:::=*%@@@@@@@#-::::::::::|
+|:::::::::::::::-**%%*#@@@@@@@@@#-::::::::::::|
+|::::::::::::::=+*#%@@@@@@@@%*=:::::::::::::::|
+|:::::::::::::::::-*#@@@@%=:::::::::::::::::::|
+|:::::::::::::::::::::-*##=-::::::::::::::::::|
+|:::::::::::::::::::::::::---:::::::::::::::::|
+|:::::::::::::::::::::::::::::::::::::::::::::|
+|:::::::::::::::::::::::::::::::::::::::::::::|
+|:::::::::::::::::::::::::::::::::::::::::::::|
+|:::::::::::::::::::::::::::::::::::::::::::::|
+---
+
+Item 16
+Which is the best description of the visible marks?
+A. A dotted cross
+B. Parallel stripes
+C. A single filled circle
+D. No visible foreground marks
+---
+Grayscale ASCII 39x19; dark @ to light space; tall cells.
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+---
