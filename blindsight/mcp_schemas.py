@@ -172,6 +172,26 @@ _COLOR = _object({
                   regions={"maxItems": 0})])
 
 
+_MAP_REGION = _object({
+    "status": _enum("mapped", "abstain"),
+    "direction": _enum("query_to_reference", "reference_to_query"),
+    "reason": _REASON, "location_reason": _TEXT,
+    "coordinate_frame": {"const": "encoded-image-normalized"},
+    "source_size": _SIZE, "target_size": _SIZE, "source_bbox": _BBOX,
+    "target_quad": _array(_array(_FRACTION, 2), 4), "target_bbox": _BBOX,
+    "target_box_pixels": _BOX,
+    "inspect_region": _object({"x0": _FRACTION, "y0": _FRACTION, "x1": _FRACTION, "y1": _FRACTION,
+                               "coordinate_frame": {"const": "native"}, "frame_index": {"const": 0}}),
+    "alignment_residual": _object({"median_residual_reference_working_px": _NUMBER,
+                                    "max_residual_reference_working_px": _NUMBER,
+                                    "reference_working_size": _SIZE}),
+}, ["status", "direction"], oneOf=[
+    _state("mapped", "coordinate_frame", "source_size", "target_size", "source_bbox",
+           "target_quad", "target_bbox", "target_box_pixels", "inspect_region", "alignment_residual"),
+    _state("abstain", "reason"),
+])
+
+
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "describe_image": _DESCRIPTOR,
     "inspect_region": _CROP,
@@ -180,4 +200,5 @@ OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "find_occurrences": _OCCURRENCES,
     "measure_viewport_overlap": _VIEWPORT,
     "measure_color_regions": _COLOR,
+    "map_region": _MAP_REGION,
 }

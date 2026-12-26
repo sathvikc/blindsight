@@ -15,6 +15,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Locate a transformed crop inside a reference](reference/image-location.md): explicit two-image comparison with measured geometry.
 - [Measure vertical viewport overlap](reference/viewport-overlap.md): signed raster displacement between two screenshots.
 - [Find repeated local raster patches](reference/image-occurrences.md): same-scale full-color appearance evidence.
+- [Map a previously measured region](reference/region-mapping.md): compose location, comparison and crop coordinates without image decoding.
 - [Compare visible local changes](reference/image-changes.md): independent residual comparison of two local images.
 - [Measure a photographed page outline](reference/page-outline.md): four estimated boundary corners and a perspective preview.
 - [Measure outlined interior marks](reference/control-marks.md): repeated squares and circles with local ink evidence.

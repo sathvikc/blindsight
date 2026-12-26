@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.26.0] — Unreleased
+
+### Added
+
+- Compose a supplied normalized measured rectangle through existing location or successful comparison JSON with `map_region` (Python, saved-JSON CLI and MCP). Supports forward/inverse encoded coordinates and explicit native crop metadata, returning the estimated polygon and safely enclosing native pixel edges for a follow-up crop. Refuses unsupported/outside geometry; no image decoding, new detector or accuracy claim. [Usage and limits](docs/reference/region-mapping.md).
+
 ## [0.25.0] — Unreleased
 
 ### Added

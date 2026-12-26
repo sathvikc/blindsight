@@ -89,7 +89,7 @@ def test_schema_and_native_evidence_roundtrip(monkeypatch, cases):
     _, tools, *results = _exchange(_initialize(), _LIST, *(_call(name, **args) for name, args in cases))
     schemas = {t["name"]: t["outputSchema"] for t in tools["tools"] if "outputSchema" in t}
     assert set(schemas) == {"describe_image", "inspect_region", "locate_image", "compare_images",
-                            "find_occurrences", "measure_viewport_overlap", "measure_color_regions"}
+                            "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "map_region"}
     for schema in schemas.values():
         jsonschema.Draft202012Validator.check_schema(schema)
     for (name, args), result in zip(cases, results):

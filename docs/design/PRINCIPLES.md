@@ -92,3 +92,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** programmatic clients can directly access the object. The versioned [MCP specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) requires structured results when an output schema is declared; the official Python client validates this on every successful call. Default compact text should not silently acquire all module data.
 - **Alternatives:** duplicate tool names for JSON and text; attach an additional full descriptor to every text result; or declare a permissive schema that text results cannot satisfy. These increase discovery overhead, context size or incompatibility.
 - **Trade-off:** explicit JSON duplicates its payload for compatibility; schema validation covers evidence structure, not visual correctness. Module data remains extensible. No extra image processing or runtime dependencies; older revisions retain their previous wire shape. [Transport verification](../../benchmark/mcp-structured-evidence/README.md).
+
+
+## Region composition (0.26.0)
+
+- **Decision:** expose a pure supplied-rectangle mapper for measured location/comparison JSON, with forward/inverse encoded-frame mapping, optional native crop metadata and outward-rounded enclosing pixel edges ready for inspect_region. Refuse unsupported frames, inconsistent measured geometry and target corners outside the image.
+- **Reason:** manual matrix multiplication works mathematically but callers must preserve axis dimensions, the source or crop coordinate frame, inverse direction, all four estimated corners and safe native crop edges. The helper makes that contract executable across Python, CLI and MCP.
+- **Alternatives:** re-run location for every selected subregion (extra decoding, different evidence, and may fail on untextured subregions), silently clip transformed corners (conceals missing coverage), or return only a bounding rectangle (loses rotation). None provides the same explicit composition.
+- **Trade-off:** pure mapping has input validation cost and preserves the original fit uncertainty; the pixel envelope may include pixels outside the estimated polygon. It does not establish provenance or verify the caller uses the same raster. No new detector or runtime dependency. [Frozen evidence](../../benchmark/region-composition/README.md).

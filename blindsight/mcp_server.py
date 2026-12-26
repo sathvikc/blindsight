@@ -35,6 +35,7 @@ from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import measure_color_regions, render_color_regions
+from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .modules import codes, load_registry
 from .modules.ocr import ORDER_NOTICE
 from .mcp_schemas import OUTPUT_SCHEMAS
@@ -314,6 +315,31 @@ _TOOLS: list[dict[str, Any]] = [
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "color"],
+            "additionalProperties": False,
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "map_region",
+        "description": (
+            "Map one supplied normalized rectangle using existing locate_image or successful "
+            "compare_images JSON, without reading an image. Optionally supply native inspect_region "
+            "crop metadata for crop-local input. Returns an estimated target polygon and enclosing "
+            "pixel crop arguments; add the same target file to inspect_region. Not an exact rotated "
+            "mask, unique placement or error bound. Abstains outside supported image coordinates."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "location": {"type": "object", "description": "Existing location or successful comparison JSON."},
+                "region": {"type": "array", "minItems": 4, "maxItems": 4,
+                           "items": {"type": "number", "minimum": 0, "maximum": 1},
+                           "description": "Normalized source edges [x0,y0,x1,y1], crop-local if crop supplied."},
+                "direction": {"type": "string", "enum": list(DIRECTIONS), "default": DIRECTIONS[0]},
+                "crop": {"type": "object", "description": "Optional native inspect_region JSON or its region metadata."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["location", "region"],
             "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
@@ -705,6 +731,20 @@ def _tool_measure_color_regions(args: dict[str, Any], *, native=False) -> str | 
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_regions(result)
 
 
+def _tool_map_region(args: dict[str, Any], *, native=False) -> str | dict:
+    if set(args) - {"location", "region", "direction", "crop", "format"}:
+        raise SourceError("map_region accepts only location, region, direction, crop and format")
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    try:
+        result = map_region(args["location"], args["region"],
+                            direction=args.get("direction", DIRECTIONS[0]), crop=args.get("crop"))
+    except ValueError as exc:
+        raise SourceError(str(exc)) from exc
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_region_mapping(result)
+
+
 _TOOL_HANDLERS = {
     "describe_image": _tool_describe_image,
     "read_text": _tool_read_text,
@@ -715,6 +755,7 @@ _TOOL_HANDLERS = {
     "find_occurrences": _tool_find_occurrences,
     "measure_viewport_overlap": _tool_measure_viewport_overlap,
     "measure_color_regions": _tool_measure_color_regions,
+    "map_region": _tool_map_region,
 }
 
 

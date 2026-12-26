@@ -1,0 +1,124 @@
+{
+  "old_result_parity": 70,
+  "old_actual_location_parity": 10,
+  "composed_installed_cases": 35,
+  "official_validated": 35,
+  "mapping_wire_bytes": {
+    "2024-11-05": {
+      "total": 30808,
+      "max": 1367
+    },
+    "2025-03-26": {
+      "total": 30808,
+      "max": 1367
+    },
+    "2025-06-18": {
+      "total": 50647,
+      "max": 2281
+    },
+    "2025-06-18-strict": {
+      "total": 50647,
+      "max": 2281
+    }
+  },
+  "pure_mapping_timing": {
+    "manual_us": 2.4381540000225264,
+    "guarded_us": 21.6449273333789
+  },
+  "sources": {
+    "bear-translation": {
+      "location": "mapped",
+      "mapped": "mapped",
+      "reason": null,
+      "oracle_error": 5.551115123125783e-17,
+      "truth_max_native_px": 0.0971007598285598
+    },
+    "lake-rotation": {
+      "location": "mapped",
+      "mapped": "mapped",
+      "reason": null,
+      "oracle_error": 1.1102230246251565e-16,
+      "truth_max_native_px": 0.0884834691168449
+    },
+    "temperature-scaled": {
+      "location": "mapped",
+      "mapped": "mapped",
+      "reason": null,
+      "oracle_error": 5.551115123125783e-17,
+      "truth_max_native_px": 0.10576377872180527
+    },
+    "campus-rotation": {
+      "location": "mapped",
+      "mapped": "mapped",
+      "reason": null,
+      "oracle_error": 1.1102230246251565e-16,
+      "truth_max_native_px": 0.06265263206181854
+    },
+    "unrelated": {
+      "location": "abstain",
+      "mapped": "abstain",
+      "reason": "location_not_mapped",
+      "oracle_error": null,
+      "truth_max_native_px": null
+    },
+    "blank": {
+      "location": "abstain",
+      "mapped": "abstain",
+      "reason": "location_not_mapped",
+      "oracle_error": null,
+      "truth_max_native_px": null
+    },
+    "duplicate": {
+      "location": "abstain",
+      "mapped": "abstain",
+      "reason": "location_not_mapped",
+      "oracle_error": null,
+      "truth_max_native_px": null
+    },
+    "animated": {
+      "location": "mapped",
+      "mapped": "abstain",
+      "reason": "unsupported_source_frame",
+      "oracle_error": null,
+      "truth_max_native_px": null
+    },
+    "oriented": {
+      "location": "mapped",
+      "mapped": "mapped",
+      "reason": null,
+      "oracle_error": 5.551115123125783e-17,
+      "truth_max_native_px": 0.09466556532487651
+    },
+    "alpha": {
+      "location": "mapped",
+      "mapped": "mapped",
+      "reason": null,
+      "oracle_error": 5.551115123125783e-17,
+      "truth_max_native_px": 0.0971007598285598
+    },
+    "comparison-region": {
+      "location": null,
+      "mapped": "mapped",
+      "reason": null,
+      "oracle_error": null,
+      "truth_max_native_px": null
+    }
+  },
+  "generated_sha256": {
+    "alpha.png": "1de412c78dd51f00e3b4d216859c32df2675317433bc6b0966b8c7ffb5f1f442",
+    "oriented.jpg": "fe73b21ed8679579054e11bf187a4cab2d64fe9fffa43ccab141c189da568697",
+    "animated.gif": "a3f8c12933db1d55f47ea240952002d1b347075fdbd2d860139a409686235885",
+    "blank.png": "6ebcdccd33f0456c2c1c046257c9218a015a89cbef71da06ac1a151975b49ad3",
+    "small.png": "1c42f8b72174b2140b977bdad871eaa9a6680efdef96f782701a00b2b1467976",
+    "edit.png": "f4efa4e92f2533e8eab9b49fd4006ab0c4cc0c7b6e3683c74c767677ac383cb0",
+    "duplicate.png": "5f1a53f0042405fe69b1fd7627deab752442d8c8b261dd4ec518b3e7001d0595",
+    "campus-rotation.png": "d614a7f3596a01db4aee4313ce536f4e2e4f178a9cf2c8e6b2ed49fdb7a3df89",
+    "temperature-scaled.png": "0c66bc719ff75c2109050a43291fd23e971004a5b42b8d098e26ce59f0ad5a49",
+    "lake-rotation.png": "615423f1348d301d6872b0200a85f5dc981f903b052fe7337aeec0a76d19a90c",
+    "bear-translation.png": "f6794fcb93a4ba75628a2217d19e7280f4892eba068cdd2af4a25e07ed4814aa",
+    "virtual-campus.png": "b45634965e909629a97f5518f3db8a96275235cbe2fdcddaa1e07353d2466b57",
+    "record-temperature.png": "39070508b1e5433aff98defc5b5fe7f02525a039986a5c8c14ff8cd9f58e1fc6",
+    "chasm-lake.png": "059bfcfda833a9443a8263c7125ed47af5840fc41692a9b9e44ecbeb901362d8",
+    "wildlife-bear.png": "dc010d0e791b9f1e908ed6b3249d3b23ba8bf5257a7861b6c5eaaf1b3328aa1d"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "sources": [
+    {
+      "id": "wildlife-bear",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/4e2b1d8e-2364-4060-8d89-0616336e610b",
+      "url": "https://npgallery.nps.gov/GetAsset/4e2b1d8e-2364-4060-8d89-0616336e610b/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "f31b54b566d58db0ef634260dac3b351b3bce4d94b574b5aad62f08092006307",
+      "source_size": [
+        1000,
+        711
+      ],
+      "decoded_source_size": [
+        1423,
+        1012
+      ]
+    },
+    {
+      "id": "chasm-lake",
+      "family": "NPS",
+      "page": "https://npgallery.nps.gov/AssetDetail/08bef08a-8ca2-461b-898e-c9527dc5bcfa",
+      "url": "https://npgallery.nps.gov/GetAsset/08bef08a-8ca2-461b-898e-c9527dc5bcfa/proxymdres.jpg",
+      "credit": "NPS public-domain photograph",
+      "kind": "photo",
+      "source_sha256": "7c83723325f535490366688465267db5067769668234de045d203bb13c4e9f5d",
+      "source_size": [
+        999,
+        574
+      ],
+      "decoded_source_size": [
+        999,
+        574
+      ]
+    },
+    {
+      "id": "record-temperature",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/5376/",
+      "credit": "NASA GSFC SVS scientific visualization; source and related credits on page",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005300/a005376/GISTEMP_Records_English_C-00001_print.jpg?w=1024&h=1024&fit=clip",
+      "source_sha256": "443baf3443b86284d3fd1b65899bad487ba4ac8202d4d5afd402ace3dbe76742",
+      "source_size": [
+        1000,
+        1000
+      ],
+      "decoded_source_size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": "virtual-campus",
+      "family": "CDC",
+      "page": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10004",
+      "url": "https://wwwn.cdc.gov/phil///PHIL_Images/10004/10004_lores.jpg",
+      "credit": "CDC Public Health Image Library, public domain; John Anderton designed the space",
+      "kind": "graphics",
+      "source_sha256": "cf82fca97048871b1865a51e80350a9b7787a38a78410eb81c65b4a816f892e4",
+      "source_size": [
+        700,
+        527
+      ],
+      "decoded_source_size": [
+        700,
+        527
+      ]
+    }
+  ],
+  "query_size": [
+    320,
+    240
+  ],
+  "transforms": [
+    {
+      "id": "bear-translation",
+      "source": "wildlife-bear",
+      "angle": 0,
+      "scale": 1,
+      "origin": [
+        180,
+        135
+      ]
+    },
+    {
+      "id": "lake-rotation",
+      "source": "chasm-lake",
+      "angle": 8,
+      "scale": 1.15,
+      "origin": [
+        235,
+        150
+      ]
+    },
+    {
+      "id": "temperature-scaled",
+      "source": "record-temperature",
+      "angle": -5,
+      "scale": 0.8,
+      "origin": [
+        315,
+        300
+      ]
+    },
+    {
+      "id": "campus-rotation",
+      "source": "virtual-campus",
+      "angle": 6,
+      "scale": 1,
+      "origin": [
+        175,
+        125
+      ]
+    }
+  ],
+  "query_region": [
+    0.2,
+    0.25,
+    0.65,
+    0.75
+  ],
+  "inverse_region": [
+    0.35,
+    0.35,
+    0.55,
+    0.55
+  ]
+}

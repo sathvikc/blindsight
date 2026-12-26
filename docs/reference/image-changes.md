@@ -19,6 +19,8 @@ blindsight query.jpg --compare-to reference.jpg --format json
 
 MCP tool `compare_images` accepts `{"query":"/local/query.jpg","reference":"/local/reference.jpg","format":"json"}`. Both files must exist locally. The text result lists checked and excluded area, region count, normalized query boxes and corresponding reference quadrilaterals. Use the JSON for exact residual data.
 
+A successful comparison and one of its emitted query boxes can be passed directly to [map_region](region-mapping.md) to prepare a conservative follow-up crop in the reference.
+
 ## Read the result
 
 - `status: compared` means the comparison found supported positioning and checked an interior portion of the query. It does not certify matching or changed content everywhere.

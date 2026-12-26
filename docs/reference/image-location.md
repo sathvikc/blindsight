@@ -18,6 +18,8 @@ blindsight crop.jpg --locate-in original.jpg --format json
 
 The MCP tool `locate_image` accepts `{"query": "/path/crop.jpg", "reference": "/path/original.jpg", "format": "json"}`. This pairwise tool only accepts existing local files, unlike the single-image MCP tools which also accept remote or inline sources. Default text shows the resulting quadrilateral and a compact evidence summary. JSON includes the full affine transform and bounded observed correspondences.
 
+After a supported location, [map a smaller measured rectangle](region-mapping.md) into the reference with ready-to-use enclosing native crop coordinates. No new image decoding is needed for that arithmetic; the estimated polygon is not the enclosing rectangle.
+
 ## What the result means
 
 - `status: mapped`: a single uniform-scale rotation and translation in working pixel space passed the feature, spatial-support and broad color-agreement checks. The query is almost entirely within the reference. Rotation and JPEG recompression are supported within the measured conditions.

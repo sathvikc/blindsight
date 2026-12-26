@@ -53,3 +53,5 @@ The [display-coordinate evaluation](../../benchmark/display-coordinates/README.m
 The [engine-order evaluation](../../benchmark/ocr-engine-order/README.md) compares actual winning OCR observations on five independent authored multi-column body scopes and separate controls. Explicit engine sequence recovered all graded cross-zone line pairs in the five scopes versus substantially interleaved default spatial block sorting. Text recognition itself is unchanged; complex layouts and missed words remain limitations.
 
 The [native MCP evidence verification](../../benchmark/mcp-structured-evidence/README.md) checks installed cross-transport parity, protocol negotiation, actual client schema validation and the wire cost of JSON duplication. It is not an accuracy benchmark.
+
+The [region-composition verification](../../benchmark/region-composition/README.md) compares independent arithmetic, actual mapped crop pixel edges and installed transport parity on measured public-source transforms. It does not improve or re-grade the underlying location detector.
