@@ -1,0 +1,216 @@
+{
+  "decision": "no automatic mask; keep existing 0.29.0 and caller-known crop",
+  "base": "01e2603e6a78a13e9f6bb9d05bc8c89723046506",
+  "version": "0.29.0",
+  "frozen_before_measurement_sha256": {
+    "PROTOCOL.md": "ae8f6637c9cc91007da3f014bb3294f3a4a3109be1559c2264aeda4623be39bc",
+    "sources.json": "126901e9e321bfba36b7786d498acc5d26b325ca7347c910eac0b3033c6af4c3",
+    "freeze.py": "fb67099d48959315e1ab2c31e920680baa341db34785392c2b465f3e33c2c1c3",
+    "freeze.json": "2861546995c1053a1d700627ffa3e85fee28e3a07e0ff518cddd1b9dae226a32",
+    "measure.py": "dc52b63147c6acf2e83f9a3f5b457b1196bb6cbda2e29d0f61c0a0a91919f30b"
+  },
+  "deterministic_fixture_reproduction": true,
+  "results_sha256": "af74a6ef6a215e01222c74a562e8757e01087e72e7103e0e6274628e11619285",
+  "supplemental_grid_sha256": "47ee099d15d1273e072800ca9d43948220fed49274dfbe3268fcd26c6ef47945",
+  "actual_sources": 16,
+  "actual_solid_composites": 28,
+  "all_cases": 44,
+  "accepted_actual": 27,
+  "accepted_actual_safe_precision_and_core_retention": 17,
+  "accepted_actual_no_opaque_core": 1,
+  "negative_cases": 10,
+  "accepted_negative_omitting_content": [
+    "same-color-touch",
+    "near-color-touch",
+    "near-color-detached",
+    "opaque-frame"
+  ],
+  "core_pixels_removed_actual": [
+    {
+      "id": "tw-bike-dense",
+      "core_removed": 8884,
+      "core_retention": 0.5659990229604299
+    },
+    {
+      "id": "diagram-pcb-sparse",
+      "core_removed": 2306,
+      "core_retention": 0.5551697530864197
+    }
+  ],
+  "palette_actual": {
+    "current_colors": {
+      "hits": 28,
+      "targets": 49
+    },
+    "current_combined": {
+      "hits": 30,
+      "targets": 49
+    },
+    "candidate": {
+      "hits": 43,
+      "targets": 49
+    },
+    "flood-known-0": {
+      "hits": 44,
+      "targets": 49
+    },
+    "flood-known-8": {
+      "hits": 44,
+      "targets": 49
+    },
+    "known-alpha-zero": {
+      "hits": 44,
+      "targets": 49
+    },
+    "known-outer-alpha": {
+      "hits": 44,
+      "targets": 49
+    },
+    "known-envelope-existing": {
+      "hits": 47,
+      "targets": 49
+    },
+    "global-estimated-key": {
+      "hits": 44,
+      "targets": 49
+    },
+    "flood-estimated-key": {
+      "hits": 44,
+      "targets": 49
+    },
+    "supplemental_existing_grid_union": {
+      "hits": 31,
+      "targets": 49
+    }
+  },
+  "palette_by_source_family": {
+    "commons-diagram-arrows": {
+      "current_combined": {
+        "hits": 0,
+        "targets": 2
+      },
+      "candidate": {
+        "hits": 1,
+        "targets": 2
+      },
+      "known-envelope-existing": {
+        "hits": 1,
+        "targets": 2
+      }
+    },
+    "commons-diagram-kirchhoff": {
+      "current_combined": {
+        "hits": 0,
+        "targets": 2
+      },
+      "candidate": {
+        "hits": 0,
+        "targets": 2
+      },
+      "known-envelope-existing": {
+        "hits": 1,
+        "targets": 2
+      }
+    },
+    "commons-diagram-pcb": {
+      "current_combined": {
+        "hits": 4,
+        "targets": 6
+      },
+      "candidate": {
+        "hits": 6,
+        "targets": 6
+      },
+      "known-envelope-existing": {
+        "hits": 6,
+        "targets": 6
+      }
+    },
+    "commons-photo-chicken": {
+      "current_combined": {
+        "hits": 1,
+        "targets": 2
+      },
+      "candidate": {
+        "hits": 2,
+        "targets": 2
+      },
+      "known-envelope-existing": {
+        "hits": 2,
+        "targets": 2
+      }
+    },
+    "commons-photo-flower": {
+      "current_combined": {
+        "hits": 1,
+        "targets": 2
+      },
+      "candidate": {
+        "hits": 2,
+        "targets": 2
+      },
+      "known-envelope-existing": {
+        "hits": 2,
+        "targets": 2
+      }
+    },
+    "commons-photo-recorder": {
+      "current_combined": {
+        "hits": 1,
+        "targets": 2
+      },
+      "candidate": {
+        "hits": 2,
+        "targets": 2
+      },
+      "known-envelope-existing": {
+        "hits": 2,
+        "targets": 2
+      }
+    },
+    "fluentui-emoji": {
+      "current_combined": {
+        "hits": 12,
+        "targets": 13
+      },
+      "candidate": {
+        "hits": 13,
+        "targets": 13
+      },
+      "known-envelope-existing": {
+        "hits": 13,
+        "targets": 13
+      }
+    },
+    "twemoji": {
+      "current_combined": {
+        "hits": 11,
+        "targets": 20
+      },
+      "candidate": {
+        "hits": 17,
+        "targets": 20
+      },
+      "known-envelope-existing": {
+        "hits": 20,
+        "targets": 20
+      }
+    }
+  },
+  "absolute_core_removal_real_total": 11190,
+  "mask_median_ms_all": 6.643104000033873,
+  "full_suite_passed": 1479,
+  "warnings": 14,
+  "identical_wheel_records": 47,
+  "historical_alpha_receipts_exact": 74,
+  "installed": {
+    "version": "0.29.0",
+    "python_cli_overview_exact": 44,
+    "known_envelope_crop_modules_exact": 30,
+    "actual_transparent_source_alpha_bounds_exact": 2,
+    "normal_and_strict_mcp_exact": 148,
+    "strict_schema_validations": 74,
+    "archived_geometry_exact": 236,
+    "archived_descriptors_exact": 8
+  }
+}

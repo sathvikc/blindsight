@@ -63,3 +63,5 @@ The [cross-theme edge geometry experiment](../../benchmark/theme-region-evidence
 The [embedded ICC sRGB evaluation](../../benchmark/icc-display/README.md) verified eight actual RGB/gray sources and controlled color/alpha/orientation cases against native Chrome and ImageMagick. All supported actual source samples agree within one browser channel code on this set; CMYK failed its independent gate and remains unsupported. Decoded defaults are unchanged.
 
 The [16-bit PNG keyed transparency study](../../benchmark/png16-key/README.md) verified original-key comparison and an optional trusted-file conversion. The runtime refusal is unchanged.
+
+The [canvas-color evidence study](../../benchmark/canvas-color-evidence/README.md) found that automatic border-color omission can delete marks. Caller-known bounds with the existing crop provided stronger palette evidence on the tested placements; no new runtime mask was introduced.

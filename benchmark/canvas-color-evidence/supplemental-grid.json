@@ -1,0 +1,384 @@
+{
+  "scope": "post-measurement stronger existing baseline; original thresholds and candidate results unchanged",
+  "rows": [
+    {
+      "id": "tw-sunflower-sparse",
+      "hits": 2,
+      "targets": 3,
+      "hit_flags": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "tw-sunflower-dense",
+      "hits": 3,
+      "targets": 3,
+      "hit_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "tw-ball-sparse",
+      "hits": 1,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "tw-ball-dense",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "tw-bike-sparse",
+      "hits": 0,
+      "targets": 2,
+      "hit_flags": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "tw-bike-dense",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "tw-memo-sparse",
+      "hits": 0,
+      "targets": 3,
+      "hit_flags": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "tw-memo-dense",
+      "hits": 2,
+      "targets": 3,
+      "hit_flags": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "tw-memo-transparent",
+      "hits": 0,
+      "targets": 3,
+      "hit_flags": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "fl-palette-sparse",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "fl-palette-dense",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "fl-butterfly-sparse",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "fl-butterfly-dense",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "fl-snowman-sparse",
+      "hits": 1,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "fl-snowman-dense",
+      "hits": 3,
+      "targets": 3,
+      "hit_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "fl-teacup-sparse",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "fl-teacup-dense",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "photo-recorder-sparse",
+      "hits": 0,
+      "targets": 1,
+      "hit_flags": [
+        false
+      ]
+    },
+    {
+      "id": "photo-recorder-dense",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "photo-flower-sparse",
+      "hits": 0,
+      "targets": 1,
+      "hit_flags": [
+        false
+      ]
+    },
+    {
+      "id": "photo-flower-dense",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "diagram-arrows-sparse",
+      "hits": 0,
+      "targets": 1,
+      "hit_flags": [
+        false
+      ]
+    },
+    {
+      "id": "diagram-arrows-dense",
+      "hits": 0,
+      "targets": 1,
+      "hit_flags": [
+        false
+      ]
+    },
+    {
+      "id": "photo-lake-full",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "diagram-pcb-sparse",
+      "hits": 1,
+      "targets": 3,
+      "hit_flags": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "diagram-pcb-dense",
+      "hits": 3,
+      "targets": 3,
+      "hit_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "diagram-kirchhoff-sparse",
+      "hits": 0,
+      "targets": 0,
+      "hit_flags": []
+    },
+    {
+      "id": "diagram-kirchhoff-dense",
+      "hits": 0,
+      "targets": 2,
+      "hit_flags": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "photo-bark-full",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "photo-chicken-sparse",
+      "hits": 0,
+      "targets": 1,
+      "hit_flags": [
+        false
+      ]
+    },
+    {
+      "id": "photo-chicken-dense",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "photo-chicken-transparent",
+      "hits": 0,
+      "targets": 1,
+      "hit_flags": [
+        false
+      ]
+    },
+    {
+      "id": "enclosed-white",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "transparent-hole",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "same-color-touch",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "near-color-touch",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "colored-edge-touch",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "near-color-detached",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "opaque-frame",
+      "hits": 2,
+      "targets": 2,
+      "hit_flags": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "opaque-blank",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "blank-canvas",
+      "hits": 0,
+      "targets": 0,
+      "hit_flags": []
+    },
+    {
+      "id": "gradient-strong",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "gradient-near",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    },
+    {
+      "id": "texture",
+      "hits": 1,
+      "targets": 1,
+      "hit_flags": [
+        true
+      ]
+    }
+  ]
+}
