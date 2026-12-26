@@ -1,0 +1,517 @@
+For each independent item, choose the best answer A, B, C, or D.
+Use the supplied question and choices and any visual evidence; if absent or insufficient, make your best guess.
+Text grids are read top to bottom, left to right. In grayscale ASCII, vertical bars delimit the rows; spaces inside bars are image cells.
+Give one confidence label per answer: low (guess or conflicting evidence), medium (some evidence with uncertainty), high (clear supporting evidence). These are self-reports, not probabilities.
+Return only one JSON object mapping every item number (as a string) to an object with exactly the fields "choice" (A, B, C, D) and "confidence" (low, medium, high).
+
+Item 1
+Is there a visible dark object on this image?
+A. No distinct object is visible
+B. A black circle is visible
+C. A black horizontal bar is visible
+D. A black triangle is visible
+---
+Grayscale ASCII 39x19; dark @ to light space; tall cells.
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+|                                       |
+---
+
+Item 2
+What is the large animal's overall orientation in the image?
+A. Head points up-left; rear points down-right
+B. Head points straight right; rear points left
+C. Head points up-right; rear points down-left
+D. Head points straight down; rear points up
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,320],"brightness":"mid","contrast":"medium","gray":false,"color3x3":[["light blue","light blue","gray"],["sky blue","dark gray","teal"],["gray","gray","dark gray"]],"dominant":[["teal","#3E8E9B"],["gray","#4B716E"],["dark gray","#2D4B49"]],"accents":[],"edge_ratio":0.047,"lines":["horizontal","diagonal"],"shape_count":2,"shapes_kind_size_position":[["polygon(7)","medium","center"],["polygon(5)","small","bottom-right"]],"region_count":10,"regions_color_xyxy_area_pct":[["teal",63,0,98,58,11],["dark gray",25,40,80,90,10],["light blue",0,0,66,33,8],["light gray",2,0,51,23,6],["sky blue",46,9,78,49,4],["sky blue",0,34,35,58,4],["teal",81,30,100,70,4],["gray",0,75,43,99,4]]}
+---
+
+Item 3
+Where is the smallest circular body relative to the other two?
+A. Below both larger bodies at the bottom right
+B. Above both larger bodies at the top left
+C. Between the large dark globe at lower left and the bright disk at upper right
+D. To the left of the large dark globe
+---
+Grayscale ASCII 45x16; dark @ to light space; tall cells.
+|@@@@@@@%%%%%%%%#####***++++===----::::::::--=|
+|@@@@@@@@%%%%%%%#####***++===---:::.......:::-|
+|@@@@@@@@@%%%%%%%####***++===--:...      ..::-|
+|@@@@@@@@@%%%%%%%%####***++==--:..        ..::|
+|@@@@@@@@@@%%%%%%%####***++==--::..      ..::-|
+|@@@@@@@@@@%%%%%%%####***++===--:::.......:---|
+|@@@@@@@@%%%%%%%%%########**===----:::::::---=|
+|@@@@@@###*#####%%%#######*++=====---------===|
+|@@@@%%%%%%%###%#%%%%###****+++++==========+++|
+|@@@@%%%%%%%%%%%%%%%#####*******++++++++++++**|
+|@@@@%%%%%%%%%%%%%%%##########****************|
+|@@@@%%%%%%%###%%%%%%%%###########****########|
+|@@@@@%###%%%%%%%%%%%%%%%%%%%#################|
+|@@@@@@@@%%%%%%%%%%%%%%%%%%%%%%%%#####%%%%%%%%|
+|@@@@@@@@@@@@@@@@%%%%%%%%%%%%%%%%%%%%%%%%%%%%%|
+|@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%%%%%%%%%%%%%%|
+---
+
+Item 4
+Which region has the large exposed sloping gray layer cross section?
+A. The upper-left side
+B. The center-left water surface
+C. The upper-right sky
+D. The lower-right side
+---
+Named color grid 28x15; square cells. X=gray/#869299 C=cyan/#8dcecf 7=gray/#8fa6b1 5=light-gray/#a6aeb0 6=light-gray/#b4d7e1 L=light-gray/#bbc4c9 4=light-gray/#d0e0e7 2=light-gray/#d8dadc 3=white/#e3e7ea 1=white/#eceff0 0=white/#f4f6f7 W=white/#fefefe
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): C:0,5,9,13;39 X:18,5,28,14;37 7:7,12,19,14;19 W:4,0,14,4;19
+0110WWWWWWWWWW130WWWWWW3130W
+04641WW030W03346110WWW213310
+W0110460WWW1366776441W1010WW
+14313661WWW0114464664411W0L2
+6666664123232413404413011232
+CCC622213311144111134313327X
+CCCC63311113441101231313XXXX
+CC6032323144330111144227XXXX
+CCC6210434410WW1446312XXXXXX
+CCCCC4444633464400344XXXXXX5
+CCCCCCCLL46644044432XXXXX5L2
+CCCCCCCCC6LLLLLLL5LXXXXX5222
+CCCCCC5555777757777XXX522222
+777777X77777777777XXXL25555L
+777555555555555555552225LLL2
+---
+
+Item 5
+Where is the prominent person's head relative to their torso?
+A. Below the torso, near the floor
+B. Level with torso, lying horizontally
+C. Hidden behind the torso
+D. Above the torso, standing upright
+---
+Named color grid 17x24; square cells. K=black/#121312 1=dark-gray/#29251a x=dark-gray/#384734 n=dark-brown/#472f21 E=teal/#4a7970 2=dark-brown/#575736 0=brown/#6b461d C=cyan/#76c5c6 N=brown/#875313 X=gray/#9d806d 3=brown/#a96d16 L=light-gray/#e4e1d4
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): C:0,19,9,24;34 3:6,2,12,10;33 x:0,0,6,6;27 n:11,11,17,19;24
+xxxx2Xxxx2N01KKKK
+xxx2LLLXxNN0n1KKK
+xxxxXLLLL3NN0n1KK
+xxxxxxXL333NNn1K1
+xxxxxx23333NN01nx
+Xxxxx233333NN0022
+LLL00N333333N00LX
+x2X00NN33333N02X2
+2XX0n0N33333N0x22
+XXXnn0N3333N0NXLL
+XXXxEX00NNN00N022
+XXXx2xnnn00220nn2
+XXnKx1nnnn1xxxnnn
+XXnxn1Knnx2220nnn
+XXx111KKK22220nnn
+XX11KK1x11122nnnn
+XnKKKKKKxxxx2xxnn
+Xnn11KK1x22222nnn
+EEEEEx11111nnnn11
+CCCCCCCEEx1111111
+CCCCCCCCCEEExx111
+CCCCCCCCEEEEExxxx
+CCCCCCEEEEEExxxxx
+CCCCEEEEExxxxxxxx
+---
+
+Item 6
+Can the complete outline of the dark shape behind the gray covering be determined?
+A. Yes, it is a complete five-point star
+B. Yes, it is a complete circle
+C. Yes, it is a complete triangle
+D. No, its upper portion is obscured
+---
+[No visual evidence supplied.]
+---
+
+Item 7
+Where is the conspicuous red region in this cross section?
+A. At the upper-left exterior
+B. As a horizontal strip across the top
+C. At the lower center, extending upward along the central slope
+D. In two isolated patches at the far right
+---
+Indexed RGB 35x13; square cells. a=#6b6562/gray b=#6f6866/gray c=#726b69/gray d=#786e6c/gray e=#7f7572/gray f=#b26b63/red g=#8b7e79/orange h=#96867f/orange i=#a0948c/orange j=#b4a496/light orange k=#c8b4a1/light orange l=#d1bea9/light orange
+kkkkkkkkkkkkkkkkkkkklljjlllkkkkkkkk
+kjkkkkkkkkllllllllllkhbcillllkkkkkk
+kkkkkljjkllllkjiiigeaaacgijjklllllk
+kklllhaghikjhgghgggeddiiiijeghgjkkl
+llljeaadegggeeeeehjgdhhggghhggghhhh
+llkedcdeegeeeeggeeecddeeghihhhgghhh
+ligedcdeeeggggeedccbbbbcdeghihhgeee
+lkjiedegggceedcdeddccbcccbcdeghhdae
+lllieggeeedaabdhhhhcaceecbbbcdeehhe
+ligeedddcccbbcbaabbcdbbcdeedccbbeeg
+gedddccbcbbdedbbbaadfdbbcccdeedbbbc
+cddcbbbabdedbbbaaabfffedddcccddedaa
+cbbbaaceedbccbbbbcdfffbgiiiiigdccdc
+---
+
+Item 8
+Which position best describes the nearest person?
+A. Crouching on the ground with both arms raised
+B. Hanging from a branch by both hands
+C. Lying under the tree with arms extended
+D. Standing beside the tree with arms held near waist
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,213],"brightness":"mid","contrast":"medium","gray":false,"color3x3":[["white","dark gray","dark gray"],["dark gray","dark gray","dark gray"],["dark gray","dark gray","dark gray"]],"dominant":[["dark gray","#4A5047"],["gray","#7E736E"],["dark gray","#615455"]],"accents":[],"edge_ratio":0.31,"lines":["horizontal","diagonal"],"shape_count":2,"shapes_kind_size_position":[["triangle","large","center"],["polygon(8)","small","top-right"]],"region_count":5,"regions_color_xyxy_area_pct":[["white",2,0,17,18,2],["white",42,0,48,29,1],["white",18,0,27,24,1],["beige",43,42,58,66,1],["white",88,0,100,12,1]]}
+---
+
+Item 9
+What are the foreground figures doing?
+A. One person stands alone with both arms raised
+B. Two people lie flat while a third stands behind them
+C. Two seated people face a person leaning in from the right
+D. Three people stand in a line facing the viewer
+---
+[No visual evidence supplied.]
+---
+
+Item 10
+Which side contains the bottle with the darkest yellow-brown liquid?
+A. Middle only
+B. Left side
+C. All bottles are equally dark
+D. Right side
+---
+Grayscale ASCII 48x15; dark @ to light space; tall cells.
+|------:::::::::::-:::::::::::::::---==+++***##*#|
+|=----:::::::::::--::::--::::::::----===++++**#**|
+|====----------=-------------------======+++*****|
+|+++++===+====+++=====+**++=--==========++++*****|
+|*+*******+++++++======++==============+++++*#*##|
+|+****===++++================+++====+++++===+****|
+|****++==++++++====+++++====++*+=+++****++++***+*|
+|%##*+++++++**+===+***+=-=+***+++*++*##****#***##|
+|%%#*+*+++++++=+++++++=+++=*+++++*+++*********+++|
+|%%%*+**+++*+++++++++++++++*+++++++++************|
+|%%#*++*+++*++=++++*++++++++**+++++++**+******##%|
+|#*++===============--=====-============++*+++*#%|
+|=======----------------::----------------=======|
+|===-------------------::::::-------------------=|
+|*****######****#########################%%%%%%%%|
+---
+
+Item 11
+Which overall shape is formed by the displayed object?
+A. A circle with a central pivot
+B. A semicircle with a central pivot on the lower edge
+C. A triangle with a pivot at the top
+D. A rectangle with a pivot at one corner
+---
+Indexed RGB 26x18; square cells. a=#5c5c5c/dark gray b=#7b7b7b/gray c=#8e8e8e/gray d=#a2a2a2/gray e=#afafaf/gray f=#b8b8b8/gray g=#c0c0c0/gray h=#c7c7c7/light gray i=#d0d0d0/light gray j=#dbdbdb/light gray k=#e3e3e3/light gray l=#eaeaea/light gray
+lllllkkkkkjjjjihggghhhhggh
+lllllkkkkjjjjjiihhhiiihhhh
+llllllkkkkjjjjiiiiiiiiiiii
+llllllllljfddcdfgijjjjjjjj
+lllllllidbdbcbacedfjkkkkkj
+llllljeccbdbbcbbdcccgkkkkj
+lllljeddbbbdcbcacddccekkkj
+llljgfcccaccdcbcdedcccgkkj
+lllffebacbbccccdfedccbbgkk
+klhcbbbbabdefffedcdbbbabkk
+kkbacbabcdddgfefedaabaaahj
+khaaaaabedddffeeeddabbaacj
+keaaaaaeeedefeededdcbaaaaj
+kcabbabefdddbabddddcbbdcai
+jccccbcefedcaaacddddcccbbg
+jddddddeffedbabccccdcccdcg
+iihhggggggfffffffhghhggghh
+iihhhhhggggggffgghhhhhgghh
+---
+
+Item 12
+Which visible animal has the prominent large curled horn?
+A. Neither
+B. The one on the left
+C. The one on the right
+D. Both equally
+---
+Grayscale ASCII 48x15; dark @ to light space; tall cells.
+|=+==++++======++=+=++*+++++==+==++===++*+=--==+-|
+|=**+**+=+++++**++==++++=+++==++++++==+==+++++==-|
+|+**+++++++++++++++++++++==+++++++++==+==+++++++-|
+|=+++++++++++++++++++==+***+++++++++===++++==++=-|
+|-*********++++**####+**##%##*++++=++++**+==++++-|
+|=***#*******#**###%%**+%%%#%#*+++++++++=+++++++-|
+|*##******####**###%%%#**+*#%%#++++==+=+++++++==-|
+|+##**+++*#%%######%%%%%%%#****+++=+==========+=:|
+|+*+====***#%%##%%%%%%%#+===-=========-=+--=----:|
+|=*+=---==+*#*##%%%%##=-------------:---++-:-:::.|
+|=*+-----::::-*#==+*#=:::::::-=-----=++*#*+-::::.|
+|=+---::::::::*+:::-+*-:::-=+++++==-=++**+=--:::.|
+|-----::::::::=::::::--:::-===+=--=-----=-=-::::.|
+|::---::::::::-:::::::-=-:----------::------::---|
+|::::::--::::::::::::::::::-:::---::::::-:--:--=:|
+---
+
+Item 13
+Where are the prominent purple and orange star-shaped forms?
+A. Both purple and orange confined to the bottom edge
+B. Both purple and orange confined to the upper left
+C. Purple on the left, orange near the right
+D. Orange on the left, purple near the right
+---
+Named color grid 24x17; square cells. K=black/#0f0906 1=dark-brown/#2a1c13 n=dark-brown/#402d1e 0=dark-brown/#5f4630 N=brown/#755837 X=gray/#816e56 2=brown/#8a6e42 3=brown/#987653 4=brown/#a68250 T=beige/#ad9268 L=light-gray/#b2b2b9 5=brown/#ce8845
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): 2:15,12,20,17;15 K:12,3,18,7;13 N:7,4,13,9;12 T:8,12,14,16;12
+0Xn1XX3000n0X00220nX40n2
+0n201nn0n111n0N3100T4N0N
+X001n110101K1nnnKKnNNXnn
+1nn11nX4nKK1KK0N1n103X0n
+1nnnN242NN001K1nK103N001
+00442222N20n0KKKK10N33Xn
+00032422N2N20KKKKK1nN2Nn
+N203334NNNNNN01nnnnn0nX0
+20n03342N2220N455N4N2N0T
+420N44442422N255554444LL
+2N2444202TN2354443344TLL
+N224222422NT354442T3TTLL
+T20N2242N022T4424T32TTLL
+N2224222TTTXT44T22T24TLL
+X24NNTT2TTTTTT2T2N2244XL
+TT3333TXT3X32NN2222442XX
+33T30XX00nnnNNN2222442N2
+---
+
+Item 14
+Which object is shown above the separate U-shaped pieces?
+A. A long valved brass wind instrument
+B. A curved string instrument
+C. A rectangular keyboard
+D. A round percussion instrument
+---
+Grayscale ASCII 48x15; dark @ to light space; tall cells.
+|=============-----------------------------------|
+|------------------------------------------------|
+|-----+=-----------------------------------------|
+|-----+=------:::--===---=+=+=-==-----------:--::|
+|-----++==-==--------=-::-====-==--=--=--::::::::|
+|::---==---==------------======-=-===----::::::::|
+|::::::::::-=------:------+=+======-----:::::::::|
+|:::::::::::::::::::::::::----:---:::::::::::::::|
+|::::-=::::::::=:=-::::::::::::::::=-=-:::--:::::|
+|:::::----====--::-------:::::-===--::-===--:::::|
+|::::::::-----:::::::::::-::------::::::--::...:.|
+|...:-::::..::::::::::::::-:-::.::::::::::-:.....|
+|....:::::::::::::::------:.:::::::::=====-:.....|
+|................................................|
+|................................................|
+---
+
+Item 15
+What spatial arrangement is visible?
+A. Two large equal horizontal bands
+B. Intermixed small purple and yellow tiles
+C. A single solid purple rectangle
+D. One concentrated yellow disk on purple
+---
+Indexed RGB 22x21; square cells. a=#6c367e/purple b=#733d7a/purple c=#7b4576/magenta d=#87516e/magenta e=#935d68/red f=#9d6762/red g=#a9735b/orange h=#b68054/orange i=#bf894e/orange j=#cd9746/orange k=#d9a340/orange l=#e6b038/orange
+lfaaaacldaaahlllgcldfl
+eccibaclddiahkeeghehjl
+adfifcbicdiahjaeikajll
+cijckgaaaaaahicjkjcikl
+lllllgaaaaaaadlcacldfl
+dijdkgaahgaagidafidikl
+aefagebfgeaahjafggfkjh
+ccccccdkebaahjckgcllic
+llllllkajhaahlllgcllll
+lgflllkajhajfflecadjid
+lihlhgfajhagddlcdggkjg
+lkjlccddihdaacjehlllll
+lfdlcglldflaaaakllllll
+chicagllkklkkkkdcccjic
+ahjaagllljfliffbehhkjh
+agidafjllhalfaadhlllkj
+aadlcacllhalfaakllllha
+kedlkkklebalkiakgdleba
+egillieebaalhdaecbehii
+afiiigeebceigeebceekki
+aaaaaglldflahllcglllha
+---
+
+Item 16
+How many separate animal heads are visible above the water?
+A. Four
+B. Three
+C. Two
+D. One
+---
+[No visual evidence supplied.]
+---
+
+Item 17
+Which end of the row contains the blue pencil tips?
+A. Both ends equally
+B. Right end
+C. Only the middle
+D. Left end
+---
+[No visual evidence supplied.]
+---
+
+Item 18
+Which outline best fits the single long tool?
+A. A screwdriver with a straight shaft
+B. A pair of pliers with two handles
+C. A wrench with open jaws
+D. A hammer with a rectangular head
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,240],"brightness":"bright","contrast":"low","gray":true,"color3x3":[["light gray","light gray","light gray"],["light gray","light gray","gray"],["light gray","light gray","gray"]],"dominant":[["gray","#9F9D98"],["light gray","#CBCCCC"],["light gray","#BFBFBE"]],"accents":[],"edge_ratio":0.022,"lines":["horizontal"],"shape_count":1,"shapes_kind_size_position":[["rectangle","medium","center"]],"region_count":10,"regions_color_xyxy_area_pct":[["gray",47,45,100,100,13],["gray",15,35,89,66,8],["light gray",0,60,28,100,6],["gray",41,58,88,100,6],["light gray",14,58,49,100,6],["light gray",56,0,100,44,5],["light gray",0,0,17,42,5],["light gray",15,0,49,29,4]]}
+---
+
+Item 19
+Where do the blue cloud shapes appear relative to the yellow sun shape?
+A. Clouds are upper left; sun is upper right
+B. Clouds and sun are together in the lower left
+C. Clouds are upper right; sun is upper left
+D. Clouds and sun are together in the lower right
+---
+[No visual evidence supplied.]
+---
+
+Item 20
+Which object is positioned above the other hand tool?
+A. A pair of scissors with two loops
+B. A magnifying glass with a round lens
+C. A long rectangular ruler
+D. A claw hammer
+---
+Named color grid 24x17; square cells. K=black/#14120c x=dark-gray/#373125 3=dark-gray/#5e5443 6=gray/#76664e X=gray/#877763 5=gray/#938266 7=gray/#a18f72 2=gray/#a29482 4=beige/#af9d7f 0=beige/#b9a78b 1=beige/#c0ae9a T=beige/#c1ae90
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): 1:8,0,24,4;40 6:0,8,8,17;26 7:9,13,24,17;24 4:12,11,24,15;23
+XXX222221111111111111111
+XXX2222X3321111111111111
+XXX5223KxxK2111111111100
+XX55773222367XX21TTTT000
+XX5777xx3xKx3KKKKx33X200
+XX55776KKKx53KKKKKKKKKx0
+6X557775X50TT76xKKKKKK60
+XX555777400TTTTT476xKKX0
+66X5577744400T4630T04540
+6XXX5774440TTT3KKXTTT000
+6XXX55744400XxKKK7TTTT00
+66XX55774566xKKKx4TTTT04
+666x3363xx366556700T0044
+66633Kx36577444444444447
+366633655777744444444477
+366666X55557777777777775
+336666665555555775575555
+---
+
+Item 21
+Which orientation best describes the animal's body?
+A. Sitting with a long tail extending down to the right
+B. Lying flat facing left
+C. Running with all legs in the air
+D. Standing facing right with tail raised
+---
+Indexed RGB 27x17; square cells. a=#3b3531/dark orange b=#4f5052/dark gray c=#825333/orange d=#65615c/dark gray e=#686b6f/gray f=#6b737c/sky blue g=#737374/gray h=#9f6e4b/orange i=#767a7f/gray j=#927a6b/orange k=#7a828a/gray l=#8d9297/gray
+ddbddddddddedegggegedddbddb
+bdddddddddddegggeeddeededbb
+ddbdddddggggiigegddddddeedd
+dddddeegggdgddgggggeegggeee
+degeieggiidccjgiiiiiiggegge
+abbbdgggiijccjkkkkkkkigfgee
+deeegkikkklilhjkkkifigeeeed
+effiiiikkkkljhhhjiiifigeefe
+fefffifiikkllhchhjiiiiifgef
+fefiffifiikkkcccchiiiiiifff
+effffikkkkgiiaacchjkkiikkff
+effekkkkkkkkiabbchjiiifkfef
+eefifkifiikikaaaachjgifdbdb
+eeeeffiifkkkebdedddcbebbbbb
+eefffkllkkkkkffigiieadbbbbb
+eefiilllllffebbdgfifbbbbbba
+deeffklllllebaaadeefdababbb
+---
+
+Item 22
+What color is the rectangular target nearest the foreground?
+A. Red
+B. White or very light gray
+C. Dark blue
+D. Black
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,180],"brightness":"mid","contrast":"low","gray":false,"color3x3":[["beige","gray","light gray"],["lime green","gray","gray"],["olive","gray","gray"]],"dominant":[["gray","#829449"],["lime green","#8CA14D"],["gray","#97946C"]],"accents":[],"edge_ratio":0.064,"lines":["horizontal"],"shape_count":1,"shapes_kind_size_position":[["rectangle","small","bottom-center"]],"region_count":4,"regions_color_xyxy_area_pct":[["gray",68,18,100,76,8],["olive",66,49,85,68,2],["beige",30,8,52,22,1],["beige",7,10,30,23,1]]}
+---
+
+Item 23
+Which color disk is on the right?
+A. Green
+B. Yellow
+C. Blue
+D. Red
+---
+Named color grid 20x20; square cells. 5=sky-blue/#2270b4 3=sky-blue/#3c7fba S=sky-blue/#689ac4 c=light-blue/#a6bdd1 r=dark-red/#c83043 4=salmon/#cc5362 L=light-gray/#ccd4da A=salmon/#d38791 2=light-gray/#d9b8bc 0=light-gray/#dbcdce 1=light-gray/#dedede
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): 1:0,0,20,20;313 5:12,6,18,12;26 r:3,6,8,12;26
+11111111111111111111
+11111111111111111111
+11111111111111111111
+11111111111111111111
+11111111111111111111
+1111220111111Lcc1111
+1114rrrA1111c5553L11
+11Arrrrr211L55555S11
+114rrrrrA11c55555511
+114rrrrrA11c55555511
+11Arrrrr011L35555S11
+111Arrr21111c355S111
+11110211111111LL1111
+11111111111111111111
+11111111111111111111
+11111111111111111111
+11111111111111111111
+11111111111111111111
+11111111111111111111
+11111111111111111111
+---
+
+Item 24
+Where are the person's hands?
+A. One at the waist, one close to the face
+B. Both held out horizontally at shoulder height
+C. Both down beside the hips
+D. Both above the head gripping a horizontal bar
+---
+Indexed RGB 22x21; square cells. a=#241711/dark orange b=#1f1e1b/dark gold c=#2a1d17/dark orange d=#322d25/dark orange e=#3d3b32/dark gold f=#474840/dark gray g=#4b553c/dark lime green h=#53524c/dark gray i=#5d5d54/dark gray j=#6b6963/gray k=#958176/orange l=#c29e8c/light orange
+cccaaddhecdcfacaacaaac
+aaaaadillfehjkidacaacc
+caaaaacklcaaelidaaaaaa
+aacaccckkcaaeldaaaaaaa
+ccccccdkhcacckicaaaaaa
+eedddcfifcaaciieaaacca
+edeggeiifkljehhheaacca
+deegggihjkjjfhfhfedced
+igfgfhifljklifhhhcfagg
+hhjhhjjhkklljihhhgcafe
+eihefjihfjlliiihiifcgd
+ffhehkihhfkkehjiiggcdg
+efffhfiiihihhijjggddig
+gggffefjiiijjiiidbbcgg
+ggggedfijjjjjihedbbced
+ggggfeejjjjjjjidbbbcda
+dfiifehjjjjjjjibbbdddb
+jfihiiijjjjjjjhdebbeeb
+hfhfjjfhjjjjjjehebedeb
+edeffffhjjjjjjiebddefd
+ddejifhijjjjjjjbbeffff
+---

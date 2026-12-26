@@ -1,0 +1,227 @@
+Actual held-out outputs. Never give this file to evaluators.
+
+h01, none
+---
+
+---
+
+h01, json
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,180],"brightness":"mid","contrast":"medium","gray":false,"color3x3":[["dark gray","dark gray","dark gray"],["dark gray","gray","dark gray"],["dark gray","dark gray","dark gray"]],"dominant":[["dark gray","#4A4530"],["dark gray","#656148"],["dark gray","#5D5640"]],"accents":[],"edge_ratio":0.279,"lines":["horizontal","diagonal"],"shape_count":8,"shapes_kind_size_position":[["blob","small","top-center"],["polygon(6)","small","bottom-left"]],"region_count":2,"regions_color_xyxy_area_pct":[["black",70,39,80,56,1],["light gray",54,28,68,38,1]]}
+---
+
+h01, ascii
+---
+Grayscale ASCII 52x14; dark @ to light space; tall cells.
+|##**#**###**********************+**+++==++****+*****|
+|##******+*+****++=++**+*******+****+++***++*******##|
+|*+++==+*+=+**++**+++*****+=---=++**++******+++--+**#|
+|#*********=--===+++++*++*+++++++++***+++=--::-=++***|
+|---===+==++*********++***+=--::..:-=++++***++++++++=|
+|+++++++=-=====+##**=---=------------+*%#**==++===+++|
+|+=-====+++++==*%@%#---:---==++===---#%@@%#====-=****|
+|====-----------====-==--#%*++---=+*+*#%##*+**+++==+*|
+|****+++=++=========-:--=#%%*+-=+*++++***+*********++|
+|++==+++++*+++++*++==++++++===++*****+*++++***=+***+*|
+|***++*****++++*++***++++++*+====++****+++********++*|
+|=+*****####***********+********+++++++++***++++*+***|
+|**#*#*************++****************************#*##|
+|###****+++*=-=+++****#**++++++=+++++***********#*+==|
+---
+
+h01, palette
+---
+Indexed RGB 29x16; square cells. a=#181316/dark magenta b=#4d4934/dark gold c=#584e59/dark purple d=#5b573f/gold e=#66624c/gold f=#6e6276/purple g=#706b58/gold h=#7c7767/gold i=#898478/orange j=#908d8d/gray k=#a29da4/gray l=#b6b3c1/gray
+bdbbbbdbddddbdddddeggihedgdbb
+bbeddeddghddedddeeeeghegdbbdb
+ehegeebeggjgeedgedehhddddhibb
+bdhdgjkgheedddikkigddhjkllkeb
+gghddehgggeegehjjjkhhhehigbdd
+jjijkkgeecgihiiklllkfccegikjj
+hiijjjjlcbfllkkkkkkkfabkhiieg
+jkjjfcfkaacllkkhijklbaahjkjdd
+jjklllkljjjjkfcfkkhgcabbddehe
+eehiiikkkkklkcacljghgbggeghee
+hiegedggedhjhggiheddgdedegbde
+deheegiihihgeehjkiheehigdgdgg
+dehddbbddedgihedeggggeebbbegd
+hdbbbbeedddbddddeddededdhigeb
+dbbegdddbdhebdddddeddddbdbbbb
+bbbbegijhgddbgiiiihhddbbbbbik
+---
+
+h01, named_grid
+---
+Named color grid 27x15; square cells. K=black/#201b1f x=dark-gray/#4a4531 5=dark-gray/#55513a 7=dark-gray/#5e5a3e 6=gray/#64604a 4=dark-gray/#655a68 3=gray/#726d57 X=gray/#767066 1=gray/#837e6f 2=gray/#878297 0=gray/#9a9590 L=light-gray/#b0adb8
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): L:6,4,19,9;22 7:7,11,19,14;18 2:0,6,6,8;10 5:19,13,24,15;9
+x5xxx5555575777767311X76655
+x56656561376755666336X6555x
+6X1XXX5X6136761136X655XX055
+x55x60011367711136761LLL16x
+000X36657773730LL0333631XXX
+XXX0L0X444000LLLLLL44X11111
+202222L4K4LLLL222LLKK40X055
+22222422K4LL244101XKKKX1166
+XX0L00LLLLLL4K4L03XxxXX6X13
+5X3133XXX100XxX133365553773
+11X6610111373X1167663673663
+566775573731363113773655666
+165xx5377777775733333731X35
+6xx6555573357777777555575xx
+xx5513013755311111355555xX0
+---
+
+h05, none
+---
+
+---
+
+h05, json
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,240],"brightness":"bright","contrast":"low","gray":true,"color3x3":[["light gray","light gray","light gray"],["light gray","light gray","gray"],["light gray","light gray","gray"]],"dominant":[["gray","#9F9D98"],["light gray","#CBCCCC"],["light gray","#BFBFBE"]],"accents":[],"edge_ratio":0.022,"lines":["horizontal"],"shape_count":1,"shapes_kind_size_position":[["rectangle","medium","center"]],"region_count":10,"regions_color_xyxy_area_pct":[["gray",47,45,100,100,13],["gray",15,35,89,66,8],["light gray",0,60,28,100,6],["gray",41,58,88,100,6],["light gray",14,58,49,100,6],["light gray",56,0,100,44,5],["light gray",0,0,17,42,5],["light gray",15,0,49,29,4]]}
+---
+
+h05, ascii
+---
+Grayscale ASCII 45x16; dark @ to light space; tall cells.
+|:::::::::::::::::::::::::::::::::::::::------|
+|::::::::::::::::::::::::::::::::::::---------|
+|::::::::::::::::::::::::::::::::-------------|
+|:::::::::::::::::::::::::::::----------------|
+|::::::::::::::::::::::::::::-----------------|
+|::::::::----:::::::::::::::------------------|
+|:::::-==+==+==--::::::::::-------------------|
+|::::-======****========++++++++++++++**+-----|
+|:::::::---++***++++++++++++++********+*+=----|
+|:::::-====+***+-----------------======-------|
+|:::::::-----==--:::--------------------------|
+|::::::::::::::::-----------------------------|
+|:::::::::::::::------------------------------|
+|:::::::::::::--------------------------------|
+|::::::::::::-------------------====-===------|
+|:::::::::-----------------===============----|
+---
+
+h05, palette
+---
+Indexed RGB 25x19; square cells. a=#6a6767/gray b=#7f7d7c/gray c=#959391/gray d=#a19f9a/gray e=#a9a7a2/gray f=#b0aeaa/gray g=#b7b5b2/gray h=#bbbbb9/gray i=#c0c0c0/gray j=#c6c6c5/gray k=#cacbcb/light gray l=#cbcdcc/light gray
+kkkkllllllllkkjjiihhhhhgg
+kkkkllllllllkjjiihhhggggg
+kkkkllllllkkjjiihhggggfff
+kkkkllllkkkkjjihhgggfffff
+kkklllllkkkjjiihggfffeeee
+kkklllllkkkjjihhgfffeeeee
+kkkkhfgjkkjjjihggffeeeedd
+kkjdccbdhjjjiihgffeeeeddd
+jjebbcaabcddcccbbbbbaaddd
+jjigidaaabbbbaaabbaaaacdd
+jjjgdbbaabcccbbaaaaaaacdd
+jjjecbaaegggffeeddddddddd
+jjiihfecghggffeeeeddddddd
+jjjiihhhhggfffeeeeddddddd
+jjiiiihhggfffeeeedddddddd
+jiiiihhhggffeeedddddddddd
+iiiiihhggffeedddddddddddd
+iiihhhggffeeddddddddddddd
+iiihhhggfeedddddccccccddd
+---
+
+h05, named_grid
+---
+Named color grid 24x17; square cells. 7=gray/#696767 X=gray/#7f7c7a 5=gray/#949291 8=gray/#a09e9a 9=light-gray/#a9a7a2 6=light-gray/#b1afab 4=light-gray/#b7b6b3 3=light-gray/#bcbbb9 2=light-gray/#bfbfbf L=light-gray/#c5c5c5 1=light-gray/#c9cbcc 0=light-gray/#cbcbcb
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): 8:11,6,24,17;72 0:3,0,12,7;37 1:0,0,8,8;32 9:9,10,18,17;26
+1111111100010LL222333344
+111111000000LL2233344444
+11110000000LLL2334446666
+11110000000LL23444666669
+11100000000LL33466669999
+1110L2L0000LL33466999999
+11185556L0LL334666999988
+1L8XX57758988555XXXXX888
+LL242577XXXX777777777588
+LL265X77X5855XXXX777X888
+LL295X7X6446699998888888
+LLL223664446699999888888
+LLL222334466699998888888
+LLL222344669999988888888
+222223346699988888888888
+222223446999888888888888
+222334466998888888558888
+---
+
+h20, none
+---
+
+---
+
+h20, json
+---
+Measured image JSON (regions are color, x0,y0,x1,y1,area in percent).
+{"size":[320,213],"brightness":"mid","contrast":"medium","gray":false,"color3x3":[["light gray","light gray","gray"],["gray","gray","gray"],["gray","light gray","light gray"]],"dominant":[["dark gray","#555547"],["gray","#858982"],["gray","#969A91"]],"accents":[],"edge_ratio":0.065,"lines":["horizontal"],"shape_count":8,"shapes_kind_size_position":[["polygon(6)","medium","left"],["polygon(6)","small","center"]],"region_count":10,"regions_color_xyxy_area_pct":[["dark gray",0,94,100,100,5],["dark brown",80,43,96,80,4],["light gray",24,0,72,18,3],["light gray",11,0,34,14,2],["dark gray",84,0,100,26,2],["light gray",47,79,76,94,2],["light gray",12,80,40,94,2],["gray",7,46,17,74,2]]}
+---
+
+h20, ascii
+---
+Grayscale ASCII 48x15; dark @ to light space; tall cells.
+|------:::::::::::-:::::::::::::::---==+++***##*#|
+|=----:::::::::::--::::--::::::::----===++++**#**|
+|====----------=-------------------======+++*****|
+|+++++===+====+++=====+**++=--==========++++*****|
+|*+*******+++++++======++==============+++++*#*##|
+|+****===++++================+++====+++++===+****|
+|****++==++++++====+++++====++*+=+++****++++***+*|
+|%##*+++++++**+===+***+=-=+***+++*++*##****#***##|
+|%%#*+*+++++++=+++++++=+++=*+++++*+++*********+++|
+|%%%*+**+++*+++++++++++++++*+++++++++************|
+|%%#*++*+++*++=++++*++++++++**+++++++**+******##%|
+|#*++===============--=====-============++*+++*#%|
+|=======----------------::----------------=======|
+|===-------------------::::::-------------------=|
+|*****######****#########################%%%%%%%%|
+---
+
+h20, palette
+---
+Indexed RGB 27x17; square cells. a=#30312c/dark gray b=#4d514c/dark gray c=#60542c/gold d=#626763/gray e=#75735a/gold f=#727773/gray g=#7f837d/gray h=#8a8e87/gray i=#999b92/gray j=#a6aaa2/gray k=#b2b6ae/gray l=#bec3b7/gray
+jjkkllllllllllllllkjigdbbab
+jjkllllllkllllllllkjihfdbbb
+hijkkkkkjjkkjkkkkjjiihfgdbb
+ffgghiiihhhhegijjiihhgffdbb
+fgffdfgedghgdehihhiihggdbbb
+bbdfdffffhihhhhgghhhfffhdbb
+dbdgffgghhhhghigdghfddggdbb
+bbfggfffhgfffhhfdfeebbecbdb
+abddffddhgddhidddedeabcccba
+aaddffdgggddggedeeeebbcccbb
+aaddffdfffddfffdfeeebbcccdd
+aaddffdfffdffffdfeeebbcccaa
+abffggfgggfhgfgfffeggecccaa
+fhhihijjjjkjjjjkjiiijieeehd
+iiiijjjkkkkkklkkkkkkjjjiiii
+iiijjjjkkkkkklkkkkkkjjjjiii
+bbbaaabbaaaaaaaaaaaaaaaaaaa
+---
+
+h20, named_grid
+---
+Named color grid 25x16; square cells. 1=dark-gray/#31312b x=dark-gray/#484e4b 4=gray/#626763 n=dark-brown/#65572c 6=gray/#6c6b57 0=gray/#717874 X=gray/#858983 7=gray/#8f8b71 3=gray/#979b95 5=light-gray/#aaaea1 2=light-gray/#aeb3ae L=light-gray/#bec2b5
+Largest connected patches (code,zero-based cell edges x0,y0,x1,y1; cells): 2:4,12,21,15;32 L:3,0,17,2;28 0:2,7,10,12;18 1:8,15,25,16;17
+522LLLLLLLLLLLLLL55X64xxx
+355LLLLLLLLLLLLLL553X44xx
+X355555355555555553XX04xx
+400XXX3XXXX66753333XX04xx
+004440660XX00X3XX33XX0xxx
+4x0X40XXX33XXX00X3040X0xx
+xx4X00XXXX00X304X7440764x
+1x00X04XX44X3044666x6nn6x
+1x40044XX44XX6466661nnn61
+1144000000400006666xnnn6X
+1144040004000046666xnnn11
+1x040400040X004667746nn11
+4XX333333255552577737nn6x
+3333322222222222252533333
+3333222222222222222223333
+xxx111xx11111111111111111
+---

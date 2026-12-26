@@ -1,0 +1,732 @@
+{
+  "packet-1": {
+    "1": {
+      "case": "h10",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "human"
+    },
+    "2": {
+      "case": "h02",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "3": {
+      "case": "h11",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "human"
+    },
+    "4": {
+      "case": "h13",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "5": {
+      "case": "c02",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "control"
+    },
+    "6": {
+      "case": "h05",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "7": {
+      "case": "h14",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "diagram"
+    },
+    "8": {
+      "case": "h08",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "9": {
+      "case": "h16",
+      "arm": "named_grid",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "10": {
+      "case": "h19",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "color_spatial"
+    },
+    "11": {
+      "case": "h15",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "diagram"
+    },
+    "12": {
+      "case": "h20",
+      "arm": "named_grid",
+      "correct": "A",
+      "stratum": "color_spatial"
+    },
+    "13": {
+      "case": "h01",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "14": {
+      "case": "h06",
+      "arm": "named_grid",
+      "correct": "B",
+      "stratum": "object"
+    },
+    "15": {
+      "case": "h04",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "16": {
+      "case": "h09",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "human"
+    },
+    "17": {
+      "case": "h07",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "18": {
+      "case": "c01",
+      "arm": "named_grid",
+      "correct": "B",
+      "stratum": "control"
+    },
+    "19": {
+      "case": "h03",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "20": {
+      "case": "h12",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "human"
+    },
+    "21": {
+      "case": "c03",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "control"
+    },
+    "22": {
+      "case": "h18",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "color_spatial"
+    },
+    "23": {
+      "case": "c04",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "control"
+    },
+    "24": {
+      "case": "h17",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "color_spatial"
+    }
+  },
+  "packet-2": {
+    "1": {
+      "case": "h03",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "2": {
+      "case": "h11",
+      "arm": "named_grid",
+      "correct": "B",
+      "stratum": "human"
+    },
+    "3": {
+      "case": "h12",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "human"
+    },
+    "4": {
+      "case": "h08",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "5": {
+      "case": "h13",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "diagram"
+    },
+    "6": {
+      "case": "h02",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "7": {
+      "case": "c02",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "control"
+    },
+    "8": {
+      "case": "h01",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "animal"
+    },
+    "9": {
+      "case": "h05",
+      "arm": "named_grid",
+      "correct": "A",
+      "stratum": "object"
+    },
+    "10": {
+      "case": "h14",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "diagram"
+    },
+    "11": {
+      "case": "h17",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "color_spatial"
+    },
+    "12": {
+      "case": "h06",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "13": {
+      "case": "c03",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "control"
+    },
+    "14": {
+      "case": "c01",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "control"
+    },
+    "15": {
+      "case": "h20",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "color_spatial"
+    },
+    "16": {
+      "case": "h16",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "diagram"
+    },
+    "17": {
+      "case": "h15",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "diagram"
+    },
+    "18": {
+      "case": "h07",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "19": {
+      "case": "h18",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "color_spatial"
+    },
+    "20": {
+      "case": "h10",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "human"
+    },
+    "21": {
+      "case": "c04",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "control"
+    },
+    "22": {
+      "case": "h09",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "human"
+    },
+    "23": {
+      "case": "h04",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "animal"
+    },
+    "24": {
+      "case": "h19",
+      "arm": "named_grid",
+      "correct": "D",
+      "stratum": "color_spatial"
+    }
+  },
+  "packet-3": {
+    "1": {
+      "case": "h09",
+      "arm": "named_grid",
+      "correct": "B",
+      "stratum": "human"
+    },
+    "2": {
+      "case": "h17",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "color_spatial"
+    },
+    "3": {
+      "case": "h19",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "color_spatial"
+    },
+    "4": {
+      "case": "h10",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "human"
+    },
+    "5": {
+      "case": "h16",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "diagram"
+    },
+    "6": {
+      "case": "c03",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "control"
+    },
+    "7": {
+      "case": "h04",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "animal"
+    },
+    "8": {
+      "case": "h06",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "9": {
+      "case": "h15",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "diagram"
+    },
+    "10": {
+      "case": "h01",
+      "arm": "named_grid",
+      "correct": "A",
+      "stratum": "animal"
+    },
+    "11": {
+      "case": "c01",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "control"
+    },
+    "12": {
+      "case": "h05",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "object"
+    },
+    "13": {
+      "case": "h11",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "human"
+    },
+    "14": {
+      "case": "h20",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "color_spatial"
+    },
+    "15": {
+      "case": "h02",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "animal"
+    },
+    "16": {
+      "case": "h14",
+      "arm": "named_grid",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "17": {
+      "case": "h18",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "color_spatial"
+    },
+    "18": {
+      "case": "h08",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "object"
+    },
+    "19": {
+      "case": "h13",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "diagram"
+    },
+    "20": {
+      "case": "h03",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "animal"
+    },
+    "21": {
+      "case": "c04",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "control"
+    },
+    "22": {
+      "case": "c02",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "control"
+    },
+    "23": {
+      "case": "h07",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "object"
+    },
+    "24": {
+      "case": "h12",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "human"
+    }
+  },
+  "packet-4": {
+    "1": {
+      "case": "c01",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "control"
+    },
+    "2": {
+      "case": "h03",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "animal"
+    },
+    "3": {
+      "case": "h16",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "diagram"
+    },
+    "4": {
+      "case": "h15",
+      "arm": "named_grid",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "5": {
+      "case": "h10",
+      "arm": "named_grid",
+      "correct": "A",
+      "stratum": "human"
+    },
+    "6": {
+      "case": "c03",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "control"
+    },
+    "7": {
+      "case": "h13",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "diagram"
+    },
+    "8": {
+      "case": "h11",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "human"
+    },
+    "9": {
+      "case": "h09",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "human"
+    },
+    "10": {
+      "case": "h20",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "color_spatial"
+    },
+    "11": {
+      "case": "h08",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "object"
+    },
+    "12": {
+      "case": "h04",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "13": {
+      "case": "h18",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "color_spatial"
+    },
+    "14": {
+      "case": "h06",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "object"
+    },
+    "15": {
+      "case": "c02",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "control"
+    },
+    "16": {
+      "case": "h01",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "17": {
+      "case": "h17",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "color_spatial"
+    },
+    "18": {
+      "case": "h05",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "19": {
+      "case": "h14",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "diagram"
+    },
+    "20": {
+      "case": "h07",
+      "arm": "named_grid",
+      "correct": "B",
+      "stratum": "object"
+    },
+    "21": {
+      "case": "h02",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "animal"
+    },
+    "22": {
+      "case": "h19",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "color_spatial"
+    },
+    "23": {
+      "case": "c04",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "control"
+    },
+    "24": {
+      "case": "h12",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "human"
+    }
+  },
+  "packet-5": {
+    "1": {
+      "case": "h16",
+      "arm": "palette",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "2": {
+      "case": "h20",
+      "arm": "palette",
+      "correct": "A",
+      "stratum": "color_spatial"
+    },
+    "3": {
+      "case": "h07",
+      "arm": "none",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "4": {
+      "case": "h02",
+      "arm": "named_grid",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "5": {
+      "case": "h18",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "color_spatial"
+    },
+    "6": {
+      "case": "h04",
+      "arm": "palette",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "7": {
+      "case": "h03",
+      "arm": "ascii",
+      "correct": "B",
+      "stratum": "animal"
+    },
+    "8": {
+      "case": "h14",
+      "arm": "json",
+      "correct": "B",
+      "stratum": "diagram"
+    },
+    "9": {
+      "case": "h01",
+      "arm": "json",
+      "correct": "C",
+      "stratum": "animal"
+    },
+    "10": {
+      "case": "h11",
+      "arm": "ascii",
+      "correct": "A",
+      "stratum": "human"
+    },
+    "11": {
+      "case": "h15",
+      "arm": "none",
+      "correct": "A",
+      "stratum": "diagram"
+    },
+    "12": {
+      "case": "c01",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "control"
+    },
+    "13": {
+      "case": "h09",
+      "arm": "json",
+      "correct": "D",
+      "stratum": "human"
+    },
+    "14": {
+      "case": "h12",
+      "arm": "named_grid",
+      "correct": "A",
+      "stratum": "human"
+    },
+    "15": {
+      "case": "c03",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "control"
+    },
+    "16": {
+      "case": "h10",
+      "arm": "none",
+      "correct": "B",
+      "stratum": "human"
+    },
+    "17": {
+      "case": "h05",
+      "arm": "ascii",
+      "correct": "D",
+      "stratum": "object"
+    },
+    "18": {
+      "case": "h17",
+      "arm": "json",
+      "correct": "A",
+      "stratum": "color_spatial"
+    },
+    "19": {
+      "case": "h06",
+      "arm": "palette",
+      "correct": "B",
+      "stratum": "object"
+    },
+    "20": {
+      "case": "c04",
+      "arm": "none",
+      "correct": "D",
+      "stratum": "control"
+    },
+    "21": {
+      "case": "h08",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "object"
+    },
+    "22": {
+      "case": "h13",
+      "arm": "named_grid",
+      "correct": "D",
+      "stratum": "diagram"
+    },
+    "23": {
+      "case": "c02",
+      "arm": "named_grid",
+      "correct": "C",
+      "stratum": "control"
+    },
+    "24": {
+      "case": "h19",
+      "arm": "ascii",
+      "correct": "C",
+      "stratum": "color_spatial"
+    }
+  }
+}

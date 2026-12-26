@@ -1,0 +1,266 @@
+{
+  "c01": {
+    "stratum": "control",
+    "question": "Is there a visible dark object on this image?",
+    "answer": "No distinct object is visible",
+    "distractors": [
+      "A black circle is visible",
+      "A black horizontal bar is visible",
+      "A black triangle is visible"
+    ],
+    "visual_basis": "Uniform white raster."
+  },
+  "c02": {
+    "stratum": "control",
+    "question": "What spatial arrangement is visible?",
+    "answer": "Intermixed small purple and yellow tiles",
+    "distractors": [
+      "A single solid purple rectangle",
+      "Two large equal horizontal bands",
+      "One concentrated yellow disk on purple"
+    ],
+    "visual_basis": "Deterministic mixed 16x16 tiles; no semantic object inference."
+  },
+  "c03": {
+    "stratum": "control",
+    "question": "Can the complete outline of the dark shape behind the gray covering be determined?",
+    "answer": "No, its upper portion is obscured",
+    "distractors": [
+      "Yes, it is a complete circle",
+      "Yes, it is a complete triangle",
+      "Yes, it is a complete five-point star"
+    ],
+    "visual_basis": "Visible lower piece is rectangular; occlusion hides upper portion; alternatives are not established."
+  },
+  "c04": {
+    "stratum": "control",
+    "question": "Which color disk is on the right?",
+    "answer": "Blue",
+    "distractors": [
+      "Red",
+      "Yellow",
+      "Green"
+    ],
+    "visual_basis": "Two distinct colored disks on gray; right disk blue."
+  },
+  "h01": {
+    "stratum": "animal",
+    "question": "How many separate animal heads are visible above the water?",
+    "answer": "Three",
+    "distractors": [
+      "One",
+      "Two",
+      "Four"
+    ],
+    "visual_basis": "Three isolated heads, the middle one lower and closer."
+  },
+  "h02": {
+    "stratum": "animal",
+    "question": "Which orientation best describes the animal's body?",
+    "answer": "Sitting with a long tail extending down to the right",
+    "distractors": [
+      "Standing facing right with tail raised",
+      "Lying flat facing left",
+      "Running with all legs in the air"
+    ],
+    "visual_basis": "Fox is seated on a rock; long tail descends along its right side."
+  },
+  "h03": {
+    "stratum": "animal",
+    "question": "What is the large animal's overall orientation in the image?",
+    "answer": "Head points up-left; rear points down-right",
+    "distractors": [
+      "Head points up-right; rear points down-left",
+      "Head points straight down; rear points up",
+      "Head points straight right; rear points left"
+    ],
+    "visual_basis": "Turtle head rises left and rear shell slopes right."
+  },
+  "h04": {
+    "stratum": "animal",
+    "question": "Which visible animal has the prominent large curled horn?",
+    "answer": "The one on the left",
+    "distractors": [
+      "The one on the right",
+      "Both equally",
+      "Neither"
+    ],
+    "visual_basis": "Left bighorn sheep has obvious curled horn; right head has no large horn."
+  },
+  "h05": {
+    "stratum": "object",
+    "question": "Which outline best fits the single long tool?",
+    "answer": "A wrench with open jaws",
+    "distractors": [
+      "A hammer with a rectangular head",
+      "A screwdriver with a straight shaft",
+      "A pair of pliers with two handles"
+    ],
+    "visual_basis": "Open adjustable jaws on left, screw under opening, solid single handle on right."
+  },
+  "h06": {
+    "stratum": "object",
+    "question": "Which object is shown above the separate U-shaped pieces?",
+    "answer": "A long valved brass wind instrument",
+    "distractors": [
+      "A curved string instrument",
+      "A round percussion instrument",
+      "A rectangular keyboard"
+    ],
+    "visual_basis": "Trumpet body has left-facing flared bell, straight tubes, valve assembly in center."
+  },
+  "h07": {
+    "stratum": "object",
+    "question": "Which object is positioned above the other hand tool?",
+    "answer": "A magnifying glass with a round lens",
+    "distractors": [
+      "A pair of scissors with two loops",
+      "A long rectangular ruler",
+      "A claw hammer"
+    ],
+    "visual_basis": "Round glass lens with a dark handle sits above pointed engraving tool."
+  },
+  "h08": {
+    "stratum": "object",
+    "question": "Which overall shape is formed by the displayed object?",
+    "answer": "A semicircle with a central pivot on the lower edge",
+    "distractors": [
+      "A circle with a central pivot",
+      "A triangle with a pivot at the top",
+      "A rectangle with a pivot at one corner"
+    ],
+    "visual_basis": "Spread fan ribs radiate from bottom center, curved outer edge."
+  },
+  "h09": {
+    "stratum": "human",
+    "question": "What are the foreground figures doing?",
+    "answer": "Two seated people face a person leaning in from the right",
+    "distractors": [
+      "Three people stand in a line facing the viewer",
+      "Two people lie flat while a third stands behind them",
+      "One person stands alone with both arms raised"
+    ],
+    "visual_basis": "Two orange-suited people seated in left/middle; third figure inclined from right."
+  },
+  "h10": {
+    "stratum": "human",
+    "question": "Where is the prominent person's head relative to their torso?",
+    "answer": "Below the torso, near the floor",
+    "distractors": [
+      "Above the torso, standing upright",
+      "Level with torso, lying horizontally",
+      "Hidden behind the torso"
+    ],
+    "visual_basis": "Inverted person in yellow shirt supports body on arms, visible head close to floor."
+  },
+  "h11": {
+    "stratum": "human",
+    "question": "Which position best describes the nearest person?",
+    "answer": "Standing beside the tree with arms held near waist",
+    "distractors": [
+      "Crouching on the ground with both arms raised",
+      "Lying under the tree with arms extended",
+      "Hanging from a branch by both hands"
+    ],
+    "visual_basis": "Foreground worker upright, gloved hands near waist near trunk."
+  },
+  "h12": {
+    "stratum": "human",
+    "question": "Where are the person's hands?",
+    "answer": "Both above the head gripping a horizontal bar",
+    "distractors": [
+      "Both down beside the hips",
+      "One at the waist, one close to the face",
+      "Both held out horizontally at shoulder height"
+    ],
+    "visual_basis": "Both arms extended upwards, fingers wrap overhead bar."
+  },
+  "h13": {
+    "stratum": "diagram",
+    "question": "Where is the conspicuous red region in this cross section?",
+    "answer": "At the lower center, extending upward along the central slope",
+    "distractors": [
+      "At the upper-left exterior",
+      "As a horizontal strip across the top",
+      "In two isolated patches at the far right"
+    ],
+    "visual_basis": "Red magma at bottom center and thin red central upward branch."
+  },
+  "h14": {
+    "stratum": "diagram",
+    "question": "Where do the blue cloud shapes appear relative to the yellow sun shape?",
+    "answer": "Clouds are upper left; sun is upper right",
+    "distractors": [
+      "Clouds are upper right; sun is upper left",
+      "Clouds and sun are together in the lower right",
+      "Clouds and sun are together in the lower left"
+    ],
+    "visual_basis": "Three blue clouds along top-left, one yellow sun upper-right."
+  },
+  "h15": {
+    "stratum": "diagram",
+    "question": "Which region has the large exposed sloping gray layer cross section?",
+    "answer": "The lower-right side",
+    "distractors": [
+      "The upper-left side",
+      "The upper-right sky",
+      "The center-left water surface"
+    ],
+    "visual_basis": "Large geological cross-section is right-front exposed side of diagram."
+  },
+  "h16": {
+    "stratum": "diagram",
+    "question": "Where is the smallest circular body relative to the other two?",
+    "answer": "Between the large dark globe at lower left and the bright disk at upper right",
+    "distractors": [
+      "Above both larger bodies at the top left",
+      "Below both larger bodies at the bottom right",
+      "To the left of the large dark globe"
+    ],
+    "visual_basis": "Central small blueish Moon lies on diagonal between large Earth lower left and Sun upper right."
+  },
+  "h17": {
+    "stratum": "color_spatial",
+    "question": "Which end of the row contains the blue pencil tips?",
+    "answer": "Left end",
+    "distractors": [
+      "Right end",
+      "Only the middle",
+      "Both ends equally"
+    ],
+    "visual_basis": "Dark blue and light blue first two tips at left; orange and pink at right."
+  },
+  "h18": {
+    "stratum": "color_spatial",
+    "question": "Where are the prominent purple and orange star-shaped forms?",
+    "answer": "Purple on the left, orange near the right",
+    "distractors": [
+      "Orange on the left, purple near the right",
+      "Both purple and orange confined to the upper left",
+      "Both purple and orange confined to the bottom edge"
+    ],
+    "visual_basis": "Purple star on left side; bright orange star near right, orange form beneath."
+  },
+  "h19": {
+    "stratum": "color_spatial",
+    "question": "What color is the rectangular target nearest the foreground?",
+    "answer": "White or very light gray",
+    "distractors": [
+      "Black",
+      "Red",
+      "Dark blue"
+    ],
+    "visual_basis": "Two nearest targets white; black and gray-blue farther down the grassy strip."
+  },
+  "h20": {
+    "stratum": "color_spatial",
+    "question": "Which side contains the bottle with the darkest yellow-brown liquid?",
+    "answer": "Right side",
+    "distractors": [
+      "Left side",
+      "Middle only",
+      "All bottles are equally dark"
+    ],
+    "visual_basis": "Rightmost bottle deepest amber; left bottles clear/light."
+  }
+}

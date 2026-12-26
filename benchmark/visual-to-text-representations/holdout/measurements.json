@@ -1,0 +1,651 @@
+{
+  "versions": {
+    "Pillow": "13.0.0",
+    "OpenCV": "4.14.0",
+    "NumPy": "2.5.5"
+  },
+  "packets": {
+    "packet-1": {
+      "bytes": 20150,
+      "sha256": "51a280b3b71ad9007859709d04992675cd07f5e24e1112e3d80da6e40bddc84d",
+      "core_arm_counts": {
+        "json": 4,
+        "none": 4,
+        "palette": 4,
+        "ascii": 4,
+        "named_grid": 4
+      },
+      "correct_letter_counts": {
+        "B": 6,
+        "A": 6,
+        "D": 6,
+        "C": 6
+      }
+    },
+    "packet-2": {
+      "bytes": 20323,
+      "sha256": "5ab5ad97770f4bd727d2def51d62ba6ec146b89e2cf8b030185d8c1c6b3dfbf2",
+      "core_arm_counts": {
+        "named_grid": 4,
+        "json": 4,
+        "palette": 4,
+        "none": 4,
+        "ascii": 4
+      },
+      "correct_letter_counts": {
+        "C": 6,
+        "B": 6,
+        "D": 6,
+        "A": 6
+      }
+    },
+    "packet-3": {
+      "bytes": 21180,
+      "sha256": "7e772cd202697c61df6e28aaba34d9b5002d7789746acb4e73caf375c2b4a6b1",
+      "core_arm_counts": {
+        "named_grid": 4,
+        "none": 4,
+        "palette": 4,
+        "json": 4,
+        "ascii": 4
+      },
+      "correct_letter_counts": {
+        "B": 6,
+        "C": 6,
+        "A": 6,
+        "D": 6
+      }
+    },
+    "packet-4": {
+      "bytes": 20429,
+      "sha256": "3ca54e1c8b2d03dc0f96ea10edb7e67f1cd0f9202a0e59b1b12ef71670b6d776",
+      "core_arm_counts": {
+        "json": 4,
+        "ascii": 4,
+        "named_grid": 4,
+        "palette": 4,
+        "none": 4
+      },
+      "correct_letter_counts": {
+        "A": 6,
+        "C": 6,
+        "D": 6,
+        "B": 6
+      }
+    },
+    "packet-5": {
+      "bytes": 19996,
+      "sha256": "e36e3d982c69aa90780635176deee934ad9cee4100bedeeb0e3cc5b560208d43",
+      "core_arm_counts": {
+        "palette": 4,
+        "none": 4,
+        "named_grid": 4,
+        "ascii": 4,
+        "json": 4
+      },
+      "correct_letter_counts": {
+        "D": 6,
+        "A": 6,
+        "C": 6,
+        "B": 6
+      }
+    }
+  },
+  "real_visual_payload_bytes": {
+    "none": {
+      "min": 0,
+      "median": 0.0,
+      "max": 0
+    },
+    "json": {
+      "min": 577,
+      "median": 726.0,
+      "max": 807
+    },
+    "ascii": {
+      "min": 822,
+      "median": 825.0,
+      "max": 874
+    },
+    "palette": {
+      "min": 698,
+      "median": 729.0,
+      "max": 762
+    },
+    "named_grid": {
+      "min": 770,
+      "median": 803.0,
+      "max": 827
+    }
+  },
+  "cases": {
+    "c01": {
+      "bytes": {
+        "none": 0,
+        "json": 426,
+        "ascii": 855,
+        "palette": 531,
+        "named_grid": 564
+      },
+      "native_json_bytes_without_source": 1373,
+      "ascii_luma_mae_vs_area_samples": 0.0,
+      "palette_rgb_mae_vs_area_samples": 0.0,
+      "named_grid": {
+        "grid_size": [
+          20,
+          20
+        ],
+        "colors": 1,
+        "components_emitted": 1,
+        "rgb_mae_vs_area_samples": 0.0,
+        "lab_delta_e76_vs_area_samples": 0.0
+      }
+    },
+    "c02": {
+      "bytes": {
+        "none": 0,
+        "json": 595,
+        "ascii": 855,
+        "palette": 715,
+        "named_grid": 789
+      },
+      "native_json_bytes_without_source": 2017,
+      "ascii_luma_mae_vs_area_samples": 7.090418353576248,
+      "palette_rgb_mae_vs_area_samples": 1.0952380952380953,
+      "named_grid": {
+        "grid_size": [
+          20,
+          20
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 0.4166666666666667,
+        "lab_delta_e76_vs_area_samples": 0.4581114649772644
+      }
+    },
+    "c03": {
+      "bytes": {
+        "none": 0,
+        "json": 581,
+        "ascii": 855,
+        "palette": 713,
+        "named_grid": 803
+      },
+      "native_json_bytes_without_source": 1816,
+      "ascii_luma_mae_vs_area_samples": 4.002699055330634,
+      "palette_rgb_mae_vs_area_samples": 0.14285714285714285,
+      "named_grid": {
+        "grid_size": [
+          20,
+          20
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 0.1,
+        "lab_delta_e76_vs_area_samples": 0.036667149513959885
+      }
+    },
+    "c04": {
+      "bytes": {
+        "none": 0,
+        "json": 616,
+        "ascii": 855,
+        "palette": 747,
+        "named_grid": 793
+      },
+      "native_json_bytes_without_source": 1952,
+      "ascii_luma_mae_vs_area_samples": 5.890688259109312,
+      "palette_rgb_mae_vs_area_samples": 0.49134199134199136,
+      "named_grid": {
+        "grid_size": [
+          20,
+          20
+        ],
+        "colors": 11,
+        "components_emitted": 3,
+        "rgb_mae_vs_area_samples": 0.6766666666666666,
+        "lab_delta_e76_vs_area_samples": 0.41563430428504944
+      }
+    },
+    "h01": {
+      "bytes": {
+        "none": 0,
+        "json": 628,
+        "ascii": 827,
+        "palette": 716,
+        "named_grid": 798
+      },
+      "native_json_bytes_without_source": 2431,
+      "ascii_luma_mae_vs_area_samples": 6.978021978021978,
+      "palette_rgb_mae_vs_area_samples": 4.595545977011494,
+      "named_grid": {
+        "grid_size": [
+          27,
+          15
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 5.466666666666667,
+        "lab_delta_e76_vs_area_samples": 3.4689929485321045
+      }
+    },
+    "h02": {
+      "bytes": {
+        "none": 0,
+        "json": 706,
+        "ascii": 822,
+        "palette": 715,
+        "named_grid": 789
+      },
+      "native_json_bytes_without_source": 3151,
+      "ascii_luma_mae_vs_area_samples": 6.884722222222222,
+      "palette_rgb_mae_vs_area_samples": 4.40958605664488,
+      "named_grid": {
+        "grid_size": [
+          25,
+          16
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 5.0841666666666665,
+        "lab_delta_e76_vs_area_samples": 3.1003973484039307
+      }
+    },
+    "h03": {
+      "bytes": {
+        "none": 0,
+        "json": 760,
+        "ascii": 855,
+        "palette": 723,
+        "named_grid": 790
+      },
+      "native_json_bytes_without_source": 3406,
+      "ascii_luma_mae_vs_area_samples": 7.300944669365722,
+      "palette_rgb_mae_vs_area_samples": 7.148629148629149,
+      "named_grid": {
+        "grid_size": [
+          20,
+          20
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 7.6675,
+        "lab_delta_e76_vs_area_samples": 4.714781761169434
+      }
+    },
+    "h04": {
+      "bytes": {
+        "none": 0,
+        "json": 663,
+        "ascii": 822,
+        "palette": 737,
+        "named_grid": 800
+      },
+      "native_json_bytes_without_source": 2397,
+      "ascii_luma_mae_vs_area_samples": 7.222222222222222,
+      "palette_rgb_mae_vs_area_samples": 4.1379811183732755,
+      "named_grid": {
+        "grid_size": [
+          25,
+          16
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 4.9525,
+        "lab_delta_e76_vs_area_samples": 2.9772255420684814
+      }
+    },
+    "h05": {
+      "bytes": {
+        "none": 0,
+        "json": 744,
+        "ascii": 825,
+        "palette": 718,
+        "named_grid": 824
+      },
+      "native_json_bytes_without_source": 3512,
+      "ascii_luma_mae_vs_area_samples": 7.001388888888889,
+      "palette_rgb_mae_vs_area_samples": 2.2526315789473683,
+      "named_grid": {
+        "grid_size": [
+          24,
+          17
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 2.3929738562091503,
+        "lab_delta_e76_vs_area_samples": 1.3891589641571045
+      }
+    },
+    "h06": {
+      "bytes": {
+        "none": 0,
+        "json": 807,
+        "ascii": 822,
+        "palette": 712,
+        "named_grid": 827
+      },
+      "native_json_bytes_without_source": 3369,
+      "ascii_luma_mae_vs_area_samples": 7.269444444444445,
+      "palette_rgb_mae_vs_area_samples": 2.5780682643427744,
+      "named_grid": {
+        "grid_size": [
+          25,
+          16
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 2.8408333333333333,
+        "lab_delta_e76_vs_area_samples": 1.579655408859253
+      }
+    },
+    "h07": {
+      "bytes": {
+        "none": 0,
+        "json": 724,
+        "ascii": 825,
+        "palette": 762,
+        "named_grid": 793
+      },
+      "native_json_bytes_without_source": 3042,
+      "ascii_luma_mae_vs_area_samples": 6.997222222222222,
+      "palette_rgb_mae_vs_area_samples": 4.393684210526316,
+      "named_grid": {
+        "grid_size": [
+          24,
+          17
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 4.726307189542483,
+        "lab_delta_e76_vs_area_samples": 2.8392467498779297
+      }
+    },
+    "h08": {
+      "bytes": {
+        "none": 0,
+        "json": 728,
+        "ascii": 857,
+        "palette": 733,
+        "named_grid": 826
+      },
+      "native_json_bytes_without_source": 2965,
+      "ascii_luma_mae_vs_area_samples": 6.589095744680851,
+      "palette_rgb_mae_vs_area_samples": 3.485042735042735,
+      "named_grid": {
+        "grid_size": [
+          24,
+          17
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 3.2892156862745097,
+        "lab_delta_e76_vs_area_samples": 1.2535405158996582
+      }
+    },
+    "h09": {
+      "bytes": {
+        "none": 0,
+        "json": 736,
+        "ascii": 822,
+        "palette": 719,
+        "named_grid": 799
+      },
+      "native_json_bytes_without_source": 3067,
+      "ascii_luma_mae_vs_area_samples": 7.279166666666667,
+      "palette_rgb_mae_vs_area_samples": 10.168482207697894,
+      "named_grid": {
+        "grid_size": [
+          25,
+          16
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 11.339166666666667,
+        "lab_delta_e76_vs_area_samples": 7.401830673217773
+      }
+    },
+    "h10": {
+      "bytes": {
+        "none": 0,
+        "json": 787,
+        "ascii": 862,
+        "palette": 743,
+        "named_grid": 816
+      },
+      "native_json_bytes_without_source": 3185,
+      "ascii_luma_mae_vs_area_samples": 7.063858695652174,
+      "palette_rgb_mae_vs_area_samples": 9.094729344729345,
+      "named_grid": {
+        "grid_size": [
+          17,
+          24
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 10.81781045751634,
+        "lab_delta_e76_vs_area_samples": 6.873370170593262
+      }
+    },
+    "h11": {
+      "bytes": {
+        "none": 0,
+        "json": 684,
+        "ascii": 822,
+        "palette": 732,
+        "named_grid": 802
+      },
+      "native_json_bytes_without_source": 2353,
+      "ascii_luma_mae_vs_area_samples": 6.965277777777778,
+      "palette_rgb_mae_vs_area_samples": 7.327523602033406,
+      "named_grid": {
+        "grid_size": [
+          25,
+          16
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 8.564166666666667,
+        "lab_delta_e76_vs_area_samples": 5.68058967590332
+      }
+    },
+    "h12": {
+      "bytes": {
+        "none": 0,
+        "json": 713,
+        "ascii": 874,
+        "palette": 762,
+        "named_grid": 827
+      },
+      "native_json_bytes_without_source": 2659,
+      "ascii_luma_mae_vs_area_samples": 6.222368421052631,
+      "palette_rgb_mae_vs_area_samples": 4.036075036075036,
+      "named_grid": {
+        "grid_size": [
+          21,
+          20
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 4.814285714285714,
+        "lab_delta_e76_vs_area_samples": 3.304452657699585
+      }
+    },
+    "h13": {
+      "bytes": {
+        "none": 0,
+        "json": 685,
+        "ascii": 837,
+        "palette": 709,
+        "named_grid": 770
+      },
+      "native_json_bytes_without_source": 2754,
+      "ascii_luma_mae_vs_area_samples": 7.185483870967742,
+      "palette_rgb_mae_vs_area_samples": 2.1252747252747253,
+      "named_grid": {
+        "grid_size": [
+          33,
+          12
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 2.313131313131313,
+        "lab_delta_e76_vs_area_samples": 1.4330272674560547
+      }
+    },
+    "h14": {
+      "bytes": {
+        "none": 0,
+        "json": 756,
+        "ascii": 841,
+        "palette": 740,
+        "named_grid": 805
+      },
+      "native_json_bytes_without_source": 3034,
+      "ascii_luma_mae_vs_area_samples": 8.039402173913043,
+      "palette_rgb_mae_vs_area_samples": 4.497863247863248,
+      "named_grid": {
+        "grid_size": [
+          24,
+          17
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 5.178921568627451,
+        "lab_delta_e76_vs_area_samples": 3.359433889389038
+      }
+    },
+    "h15": {
+      "bytes": {
+        "none": 0,
+        "json": 757,
+        "ascii": 855,
+        "palette": 726,
+        "named_grid": 821
+      },
+      "native_json_bytes_without_source": 3329,
+      "ascii_luma_mae_vs_area_samples": 6.522486772486772,
+      "palette_rgb_mae_vs_area_samples": 4.551851851851852,
+      "named_grid": {
+        "grid_size": [
+          28,
+          15
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 4.946031746031746,
+        "lab_delta_e76_vs_area_samples": 2.8549163341522217
+      }
+    },
+    "h16": {
+      "bytes": {
+        "none": 0,
+        "json": 744,
+        "ascii": 825,
+        "palette": 760,
+        "named_grid": 803
+      },
+      "native_json_bytes_without_source": 3132,
+      "ascii_luma_mae_vs_area_samples": 6.383333333333334,
+      "palette_rgb_mae_vs_area_samples": 4.715087719298245,
+      "named_grid": {
+        "grid_size": [
+          24,
+          17
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 4.888888888888889,
+        "lab_delta_e76_vs_area_samples": 3.0891664028167725
+      }
+    },
+    "h17": {
+      "bytes": {
+        "none": 0,
+        "json": 690,
+        "ascii": 825,
+        "palette": 745,
+        "named_grid": 805
+      },
+      "native_json_bytes_without_source": 3180,
+      "ascii_luma_mae_vs_area_samples": 8.055555555555555,
+      "palette_rgb_mae_vs_area_samples": 4.708070175438596,
+      "named_grid": {
+        "grid_size": [
+          24,
+          17
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 5.026143790849673,
+        "lab_delta_e76_vs_area_samples": 2.877570152282715
+      }
+    },
+    "h18": {
+      "bytes": {
+        "none": 0,
+        "json": 577,
+        "ascii": 825,
+        "palette": 743,
+        "named_grid": 810
+      },
+      "native_json_bytes_without_source": 1973,
+      "ascii_luma_mae_vs_area_samples": 6.876388888888889,
+      "palette_rgb_mae_vs_area_samples": 5.868771929824561,
+      "named_grid": {
+        "grid_size": [
+          24,
+          17
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 6.713235294117647,
+        "lab_delta_e76_vs_area_samples": 4.778207778930664
+      }
+    },
+    "h19": {
+      "bytes": {
+        "none": 0,
+        "json": 591,
+        "ascii": 827,
+        "palette": 712,
+        "named_grid": 788
+      },
+      "native_json_bytes_without_source": 2111,
+      "ascii_luma_mae_vs_area_samples": 7.142857142857143,
+      "palette_rgb_mae_vs_area_samples": 5.067528735632184,
+      "named_grid": {
+        "grid_size": [
+          27,
+          15
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 5.994238683127572,
+        "lab_delta_e76_vs_area_samples": 3.8104262351989746
+      }
+    },
+    "h20": {
+      "bytes": {
+        "none": 0,
+        "json": 757,
+        "ascii": 822,
+        "palette": 698,
+        "named_grid": 803
+      },
+      "native_json_bytes_without_source": 3576,
+      "ascii_luma_mae_vs_area_samples": 7.143055555555556,
+      "palette_rgb_mae_vs_area_samples": 4.82643427741467,
+      "named_grid": {
+        "grid_size": [
+          25,
+          16
+        ],
+        "colors": 12,
+        "components_emitted": 4,
+        "rgb_mae_vs_area_samples": 5.7508333333333335,
+        "lab_delta_e76_vs_area_samples": 3.385775089263916
+      }
+    }
+  }
+}
