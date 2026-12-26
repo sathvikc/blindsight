@@ -66,6 +66,8 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="decoder frame index (0 default); later GIF/WebP and strict APNG, 0–31")
     parser.add_argument("--coordinate-frame", choices=("native", "display"), default="native",
                         help="native decoder coordinates, or explicit display EXIF coordinates (still JPEG/PNG/single-page classic TIFF)")
+    parser.add_argument("--color-mode", choices=("decoded", "icc-srgb"), default="decoded",
+                        help="decoded colors (default), or convert embedded RGB/gray matrix ICC to 8-bit sRGB")
     parser.add_argument("--ocr-order", choices=("spatial", "engine"), default="spatial",
                         help="keep existing spatial OCR order or the native engine sequence (not verified human order)")
     parser.add_argument("--ocr-word-extents", action="store_true",
@@ -102,7 +104,7 @@ def main(argv: list[str] | None = None) -> int:
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
                 or args.frame_index != 0 or args.coordinate_frame != "native"
-                or args.ocr_order != "spatial"):
+                or args.ocr_order != "spatial" or args.color_mode != "decoded"):
             print("error: --measure-retention does not accept extraction options", file=sys.stderr)
             return 2
         try:
@@ -125,7 +127,7 @@ def main(argv: list[str] | None = None) -> int:
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
                 or args.frame_index != 0 or args.coordinate_frame != "native"
-                or args.ocr_order != "spatial"):
+                or args.ocr_order != "spatial" or args.color_mode != "decoded"):
             print("error: --map-region does not accept extraction options", file=sys.stderr)
             return 2
         try:
@@ -149,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
                 or args.frame_index != 0 or args.coordinate_frame != "native"
-                or args.ocr_order != "spatial"):
+                or args.ocr_order != "spatial" or args.color_mode != "decoded"):
             print("error: --measure-color does not accept extraction options", file=sys.stderr)
             return 2
         try:
@@ -180,7 +182,7 @@ def main(argv: list[str] | None = None) -> int:
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents or args.frame_index != 0
-                or args.coordinate_frame != "native" or args.ocr_order != "spatial"):
+                or args.coordinate_frame != "native" or args.ocr_order != "spatial" or args.color_mode != "decoded"):
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
@@ -205,7 +207,8 @@ def main(argv: list[str] | None = None) -> int:
         descriptor = extract(args.image, modules=modules, codes_backend=args.codes_backend,
                              enable_plugins=args.enable_plugins, ocr_word_limit=args.ocr_word_limit,
                              ocr_word_extents=args.ocr_word_extents, frame_index=args.frame_index,
-                             coordinate_frame=args.coordinate_frame, ocr_order=args.ocr_order)
+                             coordinate_frame=args.coordinate_frame, ocr_order=args.ocr_order,
+                             color_mode=args.color_mode)
     except SelectionError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

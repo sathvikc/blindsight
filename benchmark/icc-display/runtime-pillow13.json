@@ -1,0 +1,825 @@
+{
+  "version": "0.29.0",
+  "rows": [
+    {
+      "id": "p3-rose",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.012369791666666666,
+        "p95": 0.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.375,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "p3-buttercup",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.013346354166666666,
+        "p95": 0.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.4908854166666667,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "adobe-birds",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.044921875,
+        "p95": 1.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.3225911458333333,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 560
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "adobe-unb-exhibit",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.0205078125,
+        "p95": 1.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.3128255208333333,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 560
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "concert",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.025390625,
+        "p95": 0.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.46875,
+        "p95": 1.0,
+        "max": 2
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "GRAY",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 432
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "adobe-painting",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb does not accept ICC lookup-table transforms",
+        "icc-srgb does not accept ICC lookup-table transforms"
+      ]
+    },
+    {
+      "id": "p3-sports",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb requires an embedded ICC profile",
+        "icc-srgb requires an embedded ICC profile"
+      ]
+    },
+    {
+      "id": "adobe-crest",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.018880208333333332,
+        "p95": 0.849999999999909,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.2799479166666667,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 560
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "eci-switch",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.07486979166666667,
+        "p95": 1.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.3951822916666667,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 1992
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "wpt-swap",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "imagemagick": {
+        "mean": 0.3333333333333333,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 2992
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "wpt-srgb-reference",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb requires an embedded ICC profile",
+        "icc-srgb requires an embedded ICC profile"
+      ]
+    },
+    {
+      "id": "wpt-cicp-conflict",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb does not accept PNG sRGB or cICP chunks",
+        "icc-srgb does not accept PNG sRGB or cICP chunks"
+      ]
+    },
+    {
+      "id": "twelve-cmyk-multichunk",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "twelve-cmyk-untagged",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "control-p3-opaque",
+      "status": "converted",
+      "sample_count": 1048,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "imagemagick": {
+        "mean": 0.40108142493638677,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "control-srgb-tagged",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.013020833333333334,
+        "p95": 0.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.013020833333333334,
+        "p95": 0.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 6922
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "control-rgb-key",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "imagemagick": {
+        "mean": 0.3880208333333333,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "alpha_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 1024,
+        "alpha_partial_pixels": 0,
+        "alpha_opaque_pixels": 23552
+      }
+    },
+    {
+      "id": "control-p3-alpha",
+      "status": "converted",
+      "sample_count": 1144,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.028846153846153848,
+        "p95": 1.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.20250582750582752,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "alpha_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 12288,
+        "alpha_partial_pixels": 36864,
+        "alpha_opaque_pixels": 12288
+      }
+    },
+    {
+      "id": "control-srgb-alpha",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.006184895833333333,
+        "p95": 0.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.20638020833333334,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 6922
+      },
+      "alpha_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 12288,
+        "alpha_partial_pixels": 36864,
+        "alpha_opaque_pixels": 12288
+      }
+    },
+    {
+      "id": "control-p3-palette",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.026041666666666668,
+        "p95": 1.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.18229166666666666,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "alpha_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 5120,
+        "alpha_partial_pixels": 15360,
+        "alpha_opaque_pixels": 4096
+      }
+    },
+    {
+      "id": "control-gray-alpha",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.08203125,
+        "p95": 1.0,
+        "max": 1
+      },
+      "imagemagick": {
+        "mean": 0.2734375,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "GRAY",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 432
+      },
+      "alpha_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 3584,
+        "alpha_partial_pixels": 10752,
+        "alpha_opaque_pixels": 3584
+      }
+    },
+    {
+      "id": "control-gray-key",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "imagemagick": {
+        "mean": 0.25,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "GRAY",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 432
+      },
+      "alpha_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 2560,
+        "alpha_partial_pixels": 0,
+        "alpha_opaque_pixels": 15360
+      }
+    },
+    {
+      "id": "control-cmyk",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "control-p3-exif6",
+      "status": "converted",
+      "sample_count": 1024,
+      "prototype_difference": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "browser": {
+        "mean": 0.0,
+        "p95": 0.0,
+        "max": 0
+      },
+      "imagemagick": {
+        "mean": 0.4036458333333333,
+        "p95": 1.0,
+        "max": 1
+      },
+      "source_icc_preserved": true,
+      "color_view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "alpha_view": null
+    },
+    {
+      "id": "refuse-untagged-rgb",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb requires an embedded ICC profile",
+        "icc-srgb requires an embedded ICC profile"
+      ]
+    },
+    {
+      "id": "refuse-srgb-chunk-only",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb does not accept PNG sRGB or cICP chunks",
+        "icc-srgb does not accept PNG sRGB or cICP chunks"
+      ]
+    },
+    {
+      "id": "refuse-mismatched-gray-on-rgb",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "ICC profile color space does not match supported decoded samples",
+        "ICC profile color space does not match supported decoded samples"
+      ]
+    },
+    {
+      "id": "refuse-mismatched-cmyk-on-rgb",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "unsupported ICC version or profile class",
+        "unsupported ICC version or profile class"
+      ]
+    },
+    {
+      "id": "refuse-mismatched-rgb-on-gray",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "ICC profile color space does not match supported decoded samples",
+        "ICC profile color space does not match supported decoded samples"
+      ]
+    },
+    {
+      "id": "refuse-cmyk-untagged",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "refuse-16bit-gray",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "refuse-apng",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports still JPEG and 8-bit PNG only",
+        "icc-srgb supports still JPEG and 8-bit PNG only"
+      ]
+    },
+    {
+      "id": "refuse-icc-size",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "invalid embedded ICC profile header",
+        "invalid embedded ICC profile header"
+      ]
+    },
+    {
+      "id": "refuse-icc-signature",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "invalid embedded ICC profile header",
+        "invalid embedded ICC profile header"
+      ]
+    },
+    {
+      "id": "refuse-icc-version",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "unsupported ICC version or profile class",
+        "unsupported ICC version or profile class"
+      ]
+    },
+    {
+      "id": "refuse-icc-device-link",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "unsupported ICC version or profile class",
+        "unsupported ICC version or profile class"
+      ]
+    },
+    {
+      "id": "refuse-icc-invalid-tag-offset",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "invalid ICC tag bounds or duplicate tag",
+        "invalid ICC tag bounds or duplicate tag"
+      ]
+    },
+    {
+      "id": "refuse-icc-duplicate-tag",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "invalid ICC tag bounds or duplicate tag",
+        "invalid ICC tag bounds or duplicate tag"
+      ]
+    },
+    {
+      "id": "refuse-icc-tag-count",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "invalid ICC tag table",
+        "invalid ICC tag table"
+      ]
+    },
+    {
+      "id": "refuse-duplicate-iccp",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "late or duplicate PNG iCCP",
+        "late or duplicate PNG iCCP"
+      ]
+    },
+    {
+      "id": "refuse-conflicting-srgb",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb does not accept PNG sRGB or cICP chunks",
+        "icc-srgb does not accept PNG sRGB or cICP chunks"
+      ]
+    },
+    {
+      "id": "refuse-conflicting-cicp",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb does not accept PNG sRGB or cICP chunks",
+        "icc-srgb does not accept PNG sRGB or cICP chunks"
+      ]
+    },
+    {
+      "id": "refuse-late-iccp",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "late or duplicate PNG iCCP",
+        "late or duplicate PNG iCCP"
+      ]
+    },
+    {
+      "id": "refuse-iccp-truncated",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "truncated or trailing PNG iCCP compression",
+        "truncated or trailing PNG iCCP compression"
+      ]
+    },
+    {
+      "id": "refuse-iccp-trailing",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "truncated or trailing PNG iCCP compression",
+        "truncated or trailing PNG iCCP compression"
+      ]
+    },
+    {
+      "id": "refuse-iccp-oversize",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "Decompressed data too large for PngImagePlugin.MAX_TEXT_CHUNK",
+        "Decompressed data too large for PngImagePlugin.MAX_TEXT_CHUNK"
+      ]
+    },
+    {
+      "id": "refuse-pixel-cap",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb decoded pixel cap exceeded",
+        "icc-srgb decoded pixel cap exceeded"
+      ]
+    },
+    {
+      "id": "refuse-source-cap",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb source byte cap exceeded",
+        "icc-srgb source byte cap exceeded"
+      ]
+    },
+    {
+      "id": "refuse-jpeg-icc-missing",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "refuse-jpeg-icc-duplicate",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "refuse-jpeg-icc-sequence-zero",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    },
+    {
+      "id": "refuse-jpeg-icc-count-conflict",
+      "status": "refused",
+      "overview_crop_reasons": [
+        "icc-srgb supports embedded RGB/gray matrix profiles only",
+        "icc-srgb supports embedded RGB/gray matrix profiles only"
+      ]
+    }
+  ]
+}

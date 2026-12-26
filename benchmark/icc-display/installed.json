@@ -1,0 +1,457 @@
+{
+  "version": "0.29.0",
+  "python_cli_equal_overviews": 18,
+  "independently_composed_crop_modules_equal": 18,
+  "actual_mcp_successful_calls": 72,
+  "strict_mcp_schema_validated": 36,
+  "mcp_error_calls": 142,
+  "installed_negative_source_cases": 35,
+  "read_text_notice": true,
+  "receipts": [
+    {
+      "id": "p3-rose",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "1f59a109a3d1ac0501f9f97560cc749fd2b92674611c6299eb13a0f890bb33dd",
+      "crop_sha256": "40e175fb01b590752380292cb1df3f1c4cfdbaf17c8381987aecdccacdbbe9cb"
+    },
+    {
+      "id": "p3-buttercup",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "663b73299ec12b06bd7ad7e399391fb706376042645190d4c3cff56d3f702a6d",
+      "crop_sha256": "1bb9cd0dbff23ab974aafd6cca67ff8a75fcbd36b4b2e8d481eead01bf790829"
+    },
+    {
+      "id": "adobe-birds",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 560
+      },
+      "overview_sha256": "a1e002e2249a06c2de77f10bbf7ae371fcdad4974ba7a0f0c4c66b4a991c15bb",
+      "crop_sha256": "e2457c0f42ef696d1a7e4b836fc3f6984e268811612372d5675b010e7168b41a"
+    },
+    {
+      "id": "adobe-unb-exhibit",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 560
+      },
+      "overview_sha256": "d956fa1dce1b87fe317b9e9343345123d5cb4aa1dadf8f502d26d429222a402c",
+      "crop_sha256": "98538cc88208bc830bbbc48834cc122f72b6f6623db8c7e41384f42f4e54c64c"
+    },
+    {
+      "id": "concert",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "GRAY",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 432
+      },
+      "overview_sha256": "4b482f3d6055a371488ef69d2c797201b14ae94c549be4423aa6f45cda84c59d",
+      "crop_sha256": "78d78d60a45a3d7201e134b9562875bc7b86739e5a619b917720d16917c17712"
+    },
+    {
+      "id": "adobe-painting",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "p3-sports",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "adobe-crest",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 560
+      },
+      "overview_sha256": "d86cc9aebe11779b10f9deb4e33189fbaed6d6b97162d8ac660b92eb0aa79004",
+      "crop_sha256": "1d7b2f3258663b1d920cf4281fe25750f2ea9831f4897b704a686d2887008309"
+    },
+    {
+      "id": "eci-switch",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 1992
+      },
+      "overview_sha256": "e8a49f9dcc66f48db26a91dc2b5ce94b5162939cb77a135f0066daa7056ace7d",
+      "crop_sha256": "76c7571b6349071faf0e915b23526379b353ec5eab07b5f68c37f5009a213f13"
+    },
+    {
+      "id": "wpt-swap",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 2992
+      },
+      "overview_sha256": "70caf738efcf7ad25ecfdc882af2f195e8d25012ea074dbb2dcd0499c234e77a",
+      "crop_sha256": "6079da9d34eb3f9aab2ba541fd501b8e75acff717b000a27eaf0855c97ceaa56"
+    },
+    {
+      "id": "wpt-srgb-reference",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "wpt-cicp-conflict",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "twelve-cmyk-multichunk",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "twelve-cmyk-untagged",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "control-p3-opaque",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "680e7f776d7f9d36667a78f0df08b7a3884114c8d90bda636c4652e15b263933",
+      "crop_sha256": "7fffa37dc5b01cbe10c4922cddb0bd6e27ed60aecbd871c406c9f0640c64930d"
+    },
+    {
+      "id": "control-srgb-tagged",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 6922
+      },
+      "overview_sha256": "ca5ef29676de639acdd1b754c08bbc342b3c0139d69b03d97120c3db2fa6b32a",
+      "crop_sha256": "86974d7671a8e1495e291f29b516a747a6caa46f99921cd9c64837ba4a124183"
+    },
+    {
+      "id": "control-rgb-key",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "50393f1911b823e95a092ea30d5fdfb9bd152d221aaa1c56e2292bc6665520b1",
+      "crop_sha256": "5e1d168179b2627b6226cda50982a7742a95fdd22ce206f30381f2cf433237cc"
+    },
+    {
+      "id": "control-p3-alpha",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "b3e60f52e41391da4dd21c52ae253b6119f96246b699f2228cb5b789b04b3af7",
+      "crop_sha256": "679e7c98fd68eddfd114de2caab54148269e3e4f685d6661cc13c93f97d09654"
+    },
+    {
+      "id": "control-srgb-alpha",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 6922
+      },
+      "overview_sha256": "1386ae65427b642729c19176cc82e2f47ae099e1cad7afa2f11bd41ce1bb59de",
+      "crop_sha256": "a62b334a8c6068dcb7a6f83417590bc2994f22b40a6dd973da0f3e0809ee3502"
+    },
+    {
+      "id": "control-p3-palette",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "8968d6a0cd8044789cba2357feb694c9c7138726164152b8ac04a0eb02d326f7",
+      "crop_sha256": "7222c40e8cdff7067d22ccadb16e209059f31dc1e6be9d4e20cb9e16845d58a0"
+    },
+    {
+      "id": "control-gray-alpha",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "GRAY",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 432
+      },
+      "overview_sha256": "e4fe0cf9ecdac77e022175ee692ffe94b1f055bd80f02b069e0746f5891e3941",
+      "crop_sha256": "eff037aa9da886dfd050efa6b7e74f07e6059bad5c0b2f8abf6e9e105526cc78"
+    },
+    {
+      "id": "control-gray-key",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "GRAY",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 2,
+        "profile_bytes": 432
+      },
+      "overview_sha256": "9f52b909b97aced1c7f3d08c476a9f0dc5a5d87499e4d135a62b378cc0f00e32",
+      "crop_sha256": "c08f897a0f0e2d4a40327c5cf1c89bcbe21c439271dd933be0bf2a2e4c7d8c9e"
+    },
+    {
+      "id": "control-cmyk",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "control-p3-exif6",
+      "frame": "native",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "cb978988ef108d66d2bf6c07e3aba55a79975e21b49f10a2807c4fc151008e4e",
+      "crop_sha256": "5b36e7eed96501cb5e9fd5cacf55aa45c0bd19ffeb1a4c7a79d7305037a36cc3"
+    },
+    {
+      "id": "control-p3-exif6",
+      "frame": "display",
+      "status": "converted",
+      "view": {
+        "method": "embedded-icc-matrix-to-srgb",
+        "source_color_space": "RGB",
+        "output_color_space": "sRGB",
+        "rendering_intent": "relative-colorimetric",
+        "profile_version_major": 4,
+        "profile_bytes": 548
+      },
+      "overview_sha256": "bc2b740c3e1d63ba17aa702ea60f6075d7ae4584354642934e2ec01c80576758",
+      "crop_sha256": "288ed599db97291c520498dc2f126c772e454bff673ac374cd88591cf6eab59b"
+    },
+    {
+      "id": "refuse-untagged-rgb",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-srgb-chunk-only",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-mismatched-gray-on-rgb",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-mismatched-cmyk-on-rgb",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-mismatched-rgb-on-gray",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-cmyk-untagged",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-16bit-gray",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-apng",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-icc-size",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-icc-signature",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-icc-version",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-icc-device-link",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-icc-invalid-tag-offset",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-icc-duplicate-tag",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-icc-tag-count",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-duplicate-iccp",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-conflicting-srgb",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-conflicting-cicp",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-late-iccp",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-iccp-truncated",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-iccp-trailing",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-iccp-oversize",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-pixel-cap",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-source-cap",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-jpeg-icc-missing",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-jpeg-icc-duplicate",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-jpeg-icc-sequence-zero",
+      "status": "refused",
+      "cli_status": 1
+    },
+    {
+      "id": "refuse-jpeg-icc-count-conflict",
+      "status": "refused",
+      "cli_status": 1
+    }
+  ]
+}

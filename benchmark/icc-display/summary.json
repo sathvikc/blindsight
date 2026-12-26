@@ -1,0 +1,844 @@
+{
+  "records": [
+    {
+      "id": "p3-rose",
+      "kind": "rgb-matrix",
+      "source_family": "p3-camera-aristeas",
+      "size": [
+        3225,
+        3225
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 2.1149088541666665,
+        "p95_max_channel_error": 31.549999999999727,
+        "max_channel_error": 60,
+        "fraction_max_error_gt5": 0.140625
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.012369791666666666,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 2.2522786458333335,
+        "p95_max_channel_error": 31.699999999999818,
+        "max_channel_error": 60,
+        "fraction_max_error_gt5": 0.1435546875
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.375,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.3665364583333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 134.134243999938,
+      "icc_ms": 369.4488600000341,
+      "runtime_supported": true
+    },
+    {
+      "id": "p3-buttercup",
+      "kind": "rgb-matrix",
+      "source_family": "p3-camera-jules",
+      "size": [
+        4827,
+        3191
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 6.115234375,
+        "p95_max_channel_error": 37.0,
+        "max_channel_error": 69,
+        "fraction_max_error_gt5": 0.87109375
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.013346354166666666,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 6.1943359375,
+        "p95_max_channel_error": 37.84999999999991,
+        "max_channel_error": 69,
+        "fraction_max_error_gt5": 0.89453125
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.4908854166666667,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.4873046875,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 30.294527000023663,
+      "icc_ms": 285.8937959999821,
+      "runtime_supported": true
+    },
+    {
+      "id": "adobe-birds",
+      "kind": "rgb-matrix",
+      "source_family": "adobe-birds-faisal",
+      "size": [
+        4458,
+        2971
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 10.9677734375,
+        "p95_max_channel_error": 49.84999999999991,
+        "max_channel_error": 108,
+        "fraction_max_error_gt5": 0.9052734375
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.044921875,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 11.059244791666666,
+        "p95_max_channel_error": 50.0,
+        "max_channel_error": 108,
+        "fraction_max_error_gt5": 0.9111328125
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.3225911458333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.2802734375,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 7.5147290000359135,
+      "icc_ms": 248.1854210000165,
+      "runtime_supported": true
+    },
+    {
+      "id": "adobe-unb-exhibit",
+      "kind": "rgb-matrix",
+      "source_family": "unb-archive",
+      "size": [
+        1500,
+        967
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 2.0735677083333335,
+        "p95_max_channel_error": 8.0,
+        "max_channel_error": 11,
+        "fraction_max_error_gt5": 0.2802734375
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.0205078125,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 2.0455729166666665,
+        "p95_max_channel_error": 9.0,
+        "max_channel_error": 12,
+        "fraction_max_error_gt5": 0.21484375
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.3128255208333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.2955729166666667,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.934488999973837,
+      "icc_ms": 31.473186000084752,
+      "runtime_supported": true
+    },
+    {
+      "id": "concert",
+      "kind": "gray",
+      "source_family": "concert-bethsold",
+      "size": [
+        1772,
+        2396
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 4.8857421875,
+        "p95_max_channel_error": 8.0,
+        "max_channel_error": 9,
+        "fraction_max_error_gt5": 0.44921875
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.025390625,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 5.3017578125,
+        "p95_max_channel_error": 9.0,
+        "max_channel_error": 9,
+        "fraction_max_error_gt5": 0.55859375
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.46875,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 2,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.443359375,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 3.864033000013478,
+      "icc_ms": 90.7307940000237,
+      "runtime_supported": true
+    },
+    {
+      "id": "adobe-crest",
+      "kind": "rgb-matrix",
+      "source_family": "crest-artwork",
+      "size": [
+        1333,
+        1333
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 2.1617838541666665,
+        "p95_max_channel_error": 17.84999999999991,
+        "max_channel_error": 29,
+        "fraction_max_error_gt5": 0.30859375
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.018880208333333332,
+        "p95_max_channel_error": 0.849999999999909,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 2.2783203125,
+        "p95_max_channel_error": 18.0,
+        "max_channel_error": 29,
+        "fraction_max_error_gt5": 0.3115234375
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.2799479166666667,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.263671875,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 3.831636999962029,
+      "icc_ms": 29.515327000012803,
+      "runtime_supported": true
+    },
+    {
+      "id": "eci-switch",
+      "kind": "rgb-matrix",
+      "source_family": "switch-product-photo",
+      "size": [
+        567,
+        508
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 2.3294270833333335,
+        "p95_max_channel_error": 13.0,
+        "max_channel_error": 27,
+        "fraction_max_error_gt5": 0.2431640625
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.07486979166666667,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 2.6028645833333335,
+        "p95_max_channel_error": 13.0,
+        "max_channel_error": 26,
+        "fraction_max_error_gt5": 0.2490234375
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.3951822916666667,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.3893229166666667,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 2,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.18330300008528866,
+      "icc_ms": 6.768701000055444,
+      "runtime_supported": true
+    },
+    {
+      "id": "wpt-swap",
+      "kind": "rgb-matrix",
+      "source_family": "wpt-color-graphic",
+      "size": [
+        200,
+        200
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 102.0,
+        "p95_max_channel_error": 153.0,
+        "max_channel_error": 153,
+        "fraction_max_error_gt5": 1.0
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 101.66666666666667,
+        "p95_max_channel_error": 153.0,
+        "max_channel_error": 153,
+        "fraction_max_error_gt5": 1.0
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.3333333333333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.3333333333333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.03008900000622816,
+      "icc_ms": 3.686751000032018,
+      "wpt_literal_error": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "runtime_supported": true
+    },
+    {
+      "id": "twelve-cmyk-multichunk",
+      "kind": "cmyk",
+      "source_family": "twelve-jpeg-fixture",
+      "size": [
+        2707,
+        3804
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 9.197265625,
+        "p95_max_channel_error": 48.84999999999991,
+        "max_channel_error": 60,
+        "fraction_max_error_gt5": 0.515625
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 3.0670572916666665,
+        "p95_max_channel_error": 16.0,
+        "max_channel_error": 24,
+        "fraction_max_error_gt5": 0.1865234375
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 7.9169921875,
+        "p95_max_channel_error": 48.0,
+        "max_channel_error": 66,
+        "fraction_max_error_gt5": 0.5
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.5979817708333334,
+        "p95_max_channel_error": 2.0,
+        "max_channel_error": 3,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 2.5667317708333335,
+        "p95_max_channel_error": 16.0,
+        "max_channel_error": 23,
+        "fraction_max_error_gt5": 0.1767578125
+      },
+      "decoded_ms": 28.24047100000371,
+      "icc_ms": 318.20690699998977,
+      "runtime_supported": false
+    },
+    {
+      "id": "control-p3-opaque",
+      "kind": "rgb-matrix",
+      "source_family": null,
+      "size": [
+        192,
+        128
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 8.047709923664122,
+        "p95_max_channel_error": 57.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.5391221374045801
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 8.203880407124682,
+        "p95_max_channel_error": 57.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.5782442748091603
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.40108142493638677,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.40108142493638677,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.03635000007307099,
+      "icc_ms": 6.07668299994657,
+      "css_swatches_summary": {
+        "in_gamut_count": 11,
+        "in_gamut_max": 0,
+        "out_of_gamut_count": 13,
+        "out_of_gamut_max": 0
+      },
+      "runtime_supported": true
+    },
+    {
+      "id": "control-srgb-tagged",
+      "kind": "rgb-matrix",
+      "source_family": null,
+      "size": [
+        192,
+        128
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.013020833333333334,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.013020833333333334,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.02974799997446098,
+      "icc_ms": 2.9200110000147106,
+      "runtime_supported": true
+    },
+    {
+      "id": "control-rgb-key",
+      "kind": "alpha",
+      "source_family": null,
+      "size": [
+        192,
+        128
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 7.395833333333333,
+        "p95_max_channel_error": 57.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.5
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 7.5390625,
+        "p95_max_channel_error": 57.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.5390625
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.3880208333333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.3880208333333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.9114559999261473,
+      "icc_ms": 3.2470500000272295,
+      "wrong_matte_before_icc_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "runtime_supported": true
+    },
+    {
+      "id": "control-p3-alpha",
+      "kind": "alpha",
+      "source_family": null,
+      "size": [
+        160,
+        384
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 4.018648018648019,
+        "p95_max_channel_error": 30.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.34702797202797203
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.028846153846153848,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 4.046620046620046,
+        "p95_max_channel_error": 30.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.3531468531468531
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.20250582750582752,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.2097902097902098,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.2464100000452163,
+      "icc_ms": 4.879374999973152,
+      "wrong_matte_before_icc_vs_browser": {
+        "mean_channel_error": 2.1486013986013988,
+        "p95_max_channel_error": 28.0,
+        "max_channel_error": 75,
+        "fraction_max_error_gt5": 0.2062937062937063
+      },
+      "css_swatches_summary": {
+        "in_gamut_count": 55,
+        "in_gamut_max": 0,
+        "out_of_gamut_count": 65,
+        "out_of_gamut_max": 1
+      },
+      "runtime_supported": true
+    },
+    {
+      "id": "control-srgb-alpha",
+      "kind": "alpha",
+      "source_family": null,
+      "size": [
+        160,
+        384
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.006184895833333333,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 0.2001953125,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.20638020833333334,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.2001953125,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.22307699998691533,
+      "icc_ms": 3.4826730000077077,
+      "wrong_matte_before_icc_vs_browser": {
+        "mean_channel_error": 0.001953125,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "runtime_supported": true
+    },
+    {
+      "id": "control-p3-palette",
+      "kind": "alpha",
+      "source_family": null,
+      "size": [
+        192,
+        128
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 3.9244791666666665,
+        "p95_max_channel_error": 30.0,
+        "max_channel_error": 43,
+        "fraction_max_error_gt5": 0.375
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.026041666666666668,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 4.0234375,
+        "p95_max_channel_error": 30.0,
+        "max_channel_error": 43,
+        "fraction_max_error_gt5": 0.375
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.18229166666666666,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.18229166666666666,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.16533799998796894,
+      "icc_ms": 4.70784599997387,
+      "wrong_matte_before_icc_vs_browser": {
+        "mean_channel_error": 0.78125,
+        "p95_max_channel_error": 6.0,
+        "max_channel_error": 16,
+        "fraction_max_error_gt5": 0.125
+      },
+      "runtime_supported": true
+    },
+    {
+      "id": "control-gray-alpha",
+      "kind": "alpha",
+      "source_family": null,
+      "size": [
+        160,
+        112
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 1.25,
+        "p95_max_channel_error": 6.0,
+        "max_channel_error": 9,
+        "fraction_max_error_gt5": 0.080078125
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.08203125,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 1.34375,
+        "p95_max_channel_error": 6.849999999999909,
+        "max_channel_error": 9,
+        "fraction_max_error_gt5": 0.080078125
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.2734375,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.24609375,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.10694900004182273,
+      "icc_ms": 0.9840000000167493,
+      "runtime_supported": true
+    },
+    {
+      "id": "control-gray-key",
+      "kind": "alpha",
+      "source_family": null,
+      "size": [
+        160,
+        112
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 2.4375,
+        "p95_max_channel_error": 9.0,
+        "max_channel_error": 9,
+        "fraction_max_error_gt5": 0.28125
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 2.4375,
+        "p95_max_channel_error": 9.0,
+        "max_channel_error": 9,
+        "fraction_max_error_gt5": 0.28125
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.25,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.25,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.11177900000802765,
+      "icc_ms": 0.8530009999958565,
+      "runtime_supported": true
+    },
+    {
+      "id": "control-cmyk",
+      "kind": "cmyk",
+      "source_family": null,
+      "size": [
+        160,
+        96
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 26.201497395833332,
+        "p95_max_channel_error": 109.0,
+        "max_channel_error": 109,
+        "fraction_max_error_gt5": 0.935546875
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 6.237630208333333,
+        "p95_max_channel_error": 20.0,
+        "max_channel_error": 20,
+        "fraction_max_error_gt5": 0.6669921875
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 29.2978515625,
+        "p95_max_channel_error": 106.0,
+        "max_channel_error": 106,
+        "fraction_max_error_gt5": 0.935546875
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.537109375,
+        "p95_max_channel_error": 3.0,
+        "max_channel_error": 3,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 5.825520833333333,
+        "p95_max_channel_error": 20.0,
+        "max_channel_error": 20,
+        "fraction_max_error_gt5": 0.6669921875
+      },
+      "decoded_ms": 0.053062999995745486,
+      "icc_ms": 28.0028829999992,
+      "runtime_supported": false
+    },
+    {
+      "id": "control-p3-exif6",
+      "kind": "orientation",
+      "source_family": null,
+      "size": [
+        192,
+        128
+      ],
+      "decoded_vs_browser": {
+        "mean_channel_error": 8.119791666666666,
+        "p95_max_channel_error": 58.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.578125
+      },
+      "converted_vs_browser": {
+        "mean_channel_error": 0.0,
+        "p95_max_channel_error": 0.0,
+        "max_channel_error": 0,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_vs_imagemagick": {
+        "mean_channel_error": 8.247395833333334,
+        "p95_max_channel_error": 58.0,
+        "max_channel_error": 90,
+        "fraction_max_error_gt5": 0.6171875
+      },
+      "converted_vs_imagemagick": {
+        "mean_channel_error": 0.4036458333333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "browser_vs_imagemagick": {
+        "mean_channel_error": 0.4036458333333333,
+        "p95_max_channel_error": 1.0,
+        "max_channel_error": 1,
+        "fraction_max_error_gt5": 0.0
+      },
+      "decoded_ms": 0.023120000037124555,
+      "icc_ms": 2.636125999970318,
+      "runtime_supported": true
+    }
+  ]
+}

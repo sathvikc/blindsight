@@ -59,3 +59,5 @@ The [region-composition verification](../../benchmark/region-composition/README.
 The [known-size occurrence study](../../benchmark/explicit-scale-occurrences/README.md) found 30/30 complete controlled lossless browser placements using independently rendered templates at four known sizes and the existing same-scale finder. The independent SQDIFF baseline matched all results; 24/30 matched in the JPEG stress. No multiscale detector was added.
 
 The [cross-theme edge geometry experiment](../../benchmark/theme-region-evidence/README.md) tested 42 actual theme-altered region placements across seven sources. The candidate matched 25, versus 26 for a safe tested gray-polarity baseline, and accepted three partially changed diagram regions. No theme-independent locator was released.
+
+The [embedded ICC sRGB evaluation](../../benchmark/icc-display/README.md) verified eight actual RGB/gray sources and controlled color/alpha/orientation cases against native Chrome and ImageMagick. All supported actual source samples agree within one browser channel code on this set; CMYK failed its independent gate and remains unsupported. Decoded defaults are unchanged.

@@ -75,6 +75,12 @@ _DESCRIPTOR_PROPERTIES = {
     "source_frame": _FRAME, "source_orientation": _ORIENTATION,
     "image_view": _object({"alpha_composite": {"const": "#ffffff"}, "alpha_zero_pixels": _COUNT,
                            "alpha_partial_pixels": _COUNT, "alpha_opaque_pixels": _COUNT}),
+    "color_view": _object({"method": {"const": "embedded-icc-matrix-to-srgb"},
+                            "source_color_space": _enum("RGB", "GRAY"),
+                            "output_color_space": {"const": "sRGB"},
+                            "rendering_intent": {"const": "relative-colorimetric"},
+                            "profile_version_major": {"enum": [2, 4]},
+                            "profile_bytes": {"type": "integer", "minimum": 132, "maximum": 1048576}}),
     "modules": {"type": "object", "additionalProperties": _MODULE},
 }
 _DESCRIPTOR = _object(_DESCRIPTOR_PROPERTIES, ["source", "width", "height", "modules"])

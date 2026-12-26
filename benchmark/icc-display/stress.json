@@ -1,0 +1,234 @@
+{
+  "rows": [
+    {
+      "file": "p3-buttercup.jpg",
+      "mode": "decoded",
+      "repetition": 0,
+      "seconds": 0.803480115000184,
+      "peak_rss_kib": 202088,
+      "size": [
+        4827,
+        3191
+      ]
+    },
+    {
+      "file": "p3-buttercup.jpg",
+      "mode": "icc-srgb",
+      "repetition": 0,
+      "seconds": 1.055832220999946,
+      "peak_rss_kib": 252932,
+      "size": [
+        4827,
+        3191
+      ]
+    },
+    {
+      "file": "p3-buttercup.jpg",
+      "mode": "icc-srgb",
+      "repetition": 1,
+      "seconds": 0.9652304799999456,
+      "peak_rss_kib": 252776,
+      "size": [
+        4827,
+        3191
+      ]
+    },
+    {
+      "file": "p3-buttercup.jpg",
+      "mode": "decoded",
+      "repetition": 1,
+      "seconds": 0.52800021500002,
+      "peak_rss_kib": 202024,
+      "size": [
+        4827,
+        3191
+      ]
+    },
+    {
+      "file": "p3-buttercup.jpg",
+      "mode": "decoded",
+      "repetition": 2,
+      "seconds": 0.5187683420001576,
+      "peak_rss_kib": 202056,
+      "size": [
+        4827,
+        3191
+      ]
+    },
+    {
+      "file": "p3-buttercup.jpg",
+      "mode": "icc-srgb",
+      "repetition": 2,
+      "seconds": 0.7778612140000405,
+      "peak_rss_kib": 252884,
+      "size": [
+        4827,
+        3191
+      ]
+    },
+    {
+      "file": "adobe-birds.png",
+      "mode": "decoded",
+      "repetition": 0,
+      "seconds": 0.6707796210000652,
+      "peak_rss_kib": 183048,
+      "size": [
+        4458,
+        2971
+      ]
+    },
+    {
+      "file": "adobe-birds.png",
+      "mode": "icc-srgb",
+      "repetition": 0,
+      "seconds": 0.9328006319999531,
+      "peak_rss_kib": 228212,
+      "size": [
+        4458,
+        2971
+      ]
+    },
+    {
+      "file": "adobe-birds.png",
+      "mode": "icc-srgb",
+      "repetition": 1,
+      "seconds": 0.9302894120000929,
+      "peak_rss_kib": 228164,
+      "size": [
+        4458,
+        2971
+      ]
+    },
+    {
+      "file": "adobe-birds.png",
+      "mode": "decoded",
+      "repetition": 1,
+      "seconds": 0.6721988040001179,
+      "peak_rss_kib": 183048,
+      "size": [
+        4458,
+        2971
+      ]
+    },
+    {
+      "file": "adobe-birds.png",
+      "mode": "decoded",
+      "repetition": 2,
+      "seconds": 0.6784852179998779,
+      "peak_rss_kib": 183012,
+      "size": [
+        4458,
+        2971
+      ]
+    },
+    {
+      "file": "adobe-birds.png",
+      "mode": "icc-srgb",
+      "repetition": 2,
+      "seconds": 1.0803958010001224,
+      "peak_rss_kib": 228112,
+      "size": [
+        4458,
+        2971
+      ]
+    },
+    {
+      "file": "cmyk-switch.jpg",
+      "mode": "decoded",
+      "repetition": 0,
+      "seconds": 0.05326262199992016,
+      "peak_rss_kib": 67652,
+      "size": [
+        567,
+        508
+      ]
+    },
+    {
+      "file": "cmyk-switch.jpg",
+      "mode": "icc-srgb",
+      "repetition": 0,
+      "seconds": 0.05813757499981875,
+      "peak_rss_kib": 68304,
+      "size": [
+        567,
+        508
+      ]
+    },
+    {
+      "file": "cmyk-switch.jpg",
+      "mode": "icc-srgb",
+      "repetition": 1,
+      "seconds": 0.06981332400005158,
+      "peak_rss_kib": 68380,
+      "size": [
+        567,
+        508
+      ]
+    },
+    {
+      "file": "cmyk-switch.jpg",
+      "mode": "decoded",
+      "repetition": 1,
+      "seconds": 0.052576557999827855,
+      "peak_rss_kib": 67628,
+      "size": [
+        567,
+        508
+      ]
+    },
+    {
+      "file": "cmyk-switch.jpg",
+      "mode": "decoded",
+      "repetition": 2,
+      "seconds": 0.051062666000007084,
+      "peak_rss_kib": 67480,
+      "size": [
+        567,
+        508
+      ]
+    },
+    {
+      "file": "cmyk-switch.jpg",
+      "mode": "icc-srgb",
+      "repetition": 2,
+      "seconds": 0.05079411999986405,
+      "peak_rss_kib": 68380,
+      "size": [
+        567,
+        508
+      ]
+    }
+  ],
+  "summary": {
+    "p3-buttercup.jpg": {
+      "decoded": {
+        "median_seconds": 0.52800021500002,
+        "max_rss_kib": 202088
+      },
+      "icc-srgb": {
+        "median_seconds": 0.9652304799999456,
+        "max_rss_kib": 252932
+      }
+    },
+    "adobe-birds.png": {
+      "decoded": {
+        "median_seconds": 0.6721988040001179,
+        "max_rss_kib": 183048
+      },
+      "icc-srgb": {
+        "median_seconds": 0.9328006319999531,
+        "max_rss_kib": 228212
+      }
+    },
+    "cmyk-switch.jpg": {
+      "decoded": {
+        "median_seconds": 0.052576557999827855,
+        "max_rss_kib": 67652
+      },
+      "icc-srgb": {
+        "median_seconds": 0.05813757499981875,
+        "max_rss_kib": 68380
+      }
+    }
+  }
+}

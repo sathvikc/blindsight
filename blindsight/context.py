@@ -17,6 +17,8 @@ from PIL import Image
 
 from .animation import (MAX_SELECTED_SOURCE_BYTES, check_frame_request,
                         finish_frame, prepare_frame)
+from .color_management import (check_color_request, prepare_icc_source,
+                               convert_icc_srgb, validate_color_mode)
 
 
 DEFAULT_OCR_WORD_LIMIT = 80
@@ -55,6 +57,7 @@ class ImageContext:
     ocr_order: str = "spatial"
     # The geometry-link pass preserves its original spatial-line priority.
     ocr_spatial_line_boxes: list[dict] | None = None
+    color_view: dict | None = None
 
     @property
     def visual_pil(self) -> Image.Image:
@@ -401,7 +404,7 @@ def load_measured_image(image: Image.Image, frame_index: int = 0, *,
     return image, *load_measured_source(image, frame_index, coordinate_frame=coordinate_frame)
 
 
-def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native") -> ImageContext:
+def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native", color_mode: str = "decoded") -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
     Large images are downscaled so per-pixel operations stay fast; the reported
@@ -410,13 +413,18 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     extraction applies the source EXIF orientation to visual pixels only.
     """
     validate_coordinate_frame(coordinate_frame, frame_index)
+    validate_color_mode(color_mode, frame_index)
+    if color_mode != "decoded" and not composite_alpha:
+        raise ValueError("pairwise loading does not support ICC color conversion")
     if coordinate_frame == "display" and not composite_alpha:
         raise ValueError("pairwise loading does not support display coordinates")
     check_frame_request(path, frame_index)
     if frame_index and not composite_alpha:
         raise ValueError("pairwise loading does not support selected frames")
+    check_color_request(path, color_mode, frame_index)
     pil_original = Image.open(path)
     try:
+        profile = prepare_icc_source(pil_original) if color_mode == "icc-srgb" else None
         if composite_alpha:
             measured, gray_key, source_orientation, source_frame = load_measured_image(
                 pil_original, frame_index, coordinate_frame=coordinate_frame)
@@ -431,15 +439,25 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
             source_frame = finish_frame(pil_original, source_frame)
             gray_key = None
             source_orientation = None
+        visual_source = pil_original
+        color_view = None
+        if profile is not None:
+            # Convert unassociated source samples before alpha matte and any
+            # explicit orientation; retain the original image for metadata.
+            rgba = visual_rgba(pil_original, gray_key) if has_alpha_data(pil_original) else None
+            visual_source = convert_icc_srgb(pil_original, profile, rgba)
+            color_view = profile.view()
+            gray_key = None
+            del rgba
     except Exception:
         pil_original.close()
         raise
     orig_w, orig_h = pil_original.size
 
-    visual = None
+    visual = visual_source if profile is not None and not has_alpha_data(visual_source) else None
     view = None
-    if composite_alpha and has_alpha_data(pil_original):
-        rgba = visual_rgba(pil_original, gray_key)
+    if composite_alpha and has_alpha_data(visual_source):
+        rgba = visual_rgba(visual_source, gray_key)
         alpha = rgba.getchannel("A")
         histogram = alpha.histogram()
         zero, partial = histogram[0], sum(histogram[1:255])
@@ -452,7 +470,7 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
                 "alpha_partial_pixels": partial,
                 "alpha_opaque_pixels": histogram[255],
             }
-        elif pil_original.mode in ("La", "RGBa"):
+        elif profile is not None or pil_original.mode in ("La", "RGBa"):
             # Associated alpha modes need the supported unassociated RGB view
             # even when every decoded alpha sample is opaque.
             visual = rgba.convert("RGB")
@@ -493,4 +511,5 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
         image_view=view,
         source_orientation=source_orientation,
         source_frame=source_frame,
+        color_view=color_view,
     )

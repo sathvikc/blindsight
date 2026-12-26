@@ -52,6 +52,11 @@ def orientation_notice(view: dict[str, Any]) -> str:
     return f"source orientation: {display}; encoded {ew}x{eh}; analyzed {dw}x{dh}, {frame}"
 
 
+def color_notice(view: dict) -> str:
+    return (f"colors: embedded {view['source_color_space']} ICC v{view['profile_version_major']} "
+            "converted to 8-bit sRGB (relative colorimetric; no monitor profile)")
+
+
 def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str:
     """Return whole sections only. A budget affects presentation, not extraction."""
     validate_budget(max_chars)
@@ -66,6 +71,8 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
         lines.append(frame_notice(descriptor.source_frame))
     if descriptor.source_orientation is not None:
         lines.append(orientation_notice(descriptor.source_orientation))
+    if descriptor.color_view is not None:
+        lines.append(color_notice(descriptor.color_view))
     if descriptor.image_view is not None:
         lines.append(alpha_notice(descriptor.image_view))
     if descriptor.region is not None:
@@ -126,6 +133,7 @@ def to_json(descriptor: ImageDescriptor) -> dict[str, Any]:
         **({"source_frame": descriptor.source_frame} if descriptor.source_frame is not None else {}),
         **({"source_orientation": descriptor.source_orientation} if descriptor.source_orientation is not None else {}),
         **({"image_view": descriptor.image_view} if descriptor.image_view is not None else {}),
+        **({"color_view": descriptor.color_view} if descriptor.color_view is not None else {}),
         **({"region": descriptor.region} if descriptor.region is not None else {}),
         "modules": {
             result.name: {

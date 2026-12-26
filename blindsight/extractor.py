@@ -11,6 +11,7 @@ from collections.abc import Iterable, Mapping
 
 from . import layout
 from .animation import MAX_FRAME_INDEX
+from .color_management import validate_color_mode as _validate_color_mode
 from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context, validate_coordinate_frame as _validate_coordinate_frame
 from .descriptor import ImageDescriptor, ModuleResult
 from .modules import OPT_IN, codes, load_registry
@@ -20,7 +21,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
             enable_plugins: bool = False, *, codes_backend: str = "opencv",
             ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
             ocr_word_extents: bool = False, frame_index: int = 0,
-            coordinate_frame: str = "native", ocr_order: str = "spatial") -> ImageDescriptor:
+            coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded") -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -39,6 +40,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
         ocr_order: "spatial" (default), or preserve original winning Tesseract "engine" sequence.
         frame_index: Zero-based decoder index (default 0); bounded later-frame GIF/WebP selection.
         coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page classic TIFF).
+        color_mode: "decoded" (default) or "icc-srgb" (still JPEG/8-bit PNG with matching RGB/gray matrix ICC).
 
     Returns:
         An :class:`ImageDescriptor` with one result per requested module.
@@ -48,11 +50,12 @@ def extract(path: str, modules: Iterable[str] | None = None,
     validate_ocr_order(ocr_order)
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
+    validate_color_mode(color_mode, frame_index)
     registry = load_registry(enable_plugins=enable_plugins)
     selected = resolve_modules(registry, modules, codes_backend)
     return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
                             ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame,
-                            ocr_order=ocr_order)
+                            ocr_order=ocr_order, color_mode=color_mode)
 
 
 class SelectionError(ValueError):
@@ -86,6 +89,13 @@ def validate_coordinate_frame(value: str, frame_index: int = 0) -> None:
         raise SelectionError(str(exc)) from exc
 
 
+def validate_color_mode(value: str, frame_index: int = 0) -> None:
+    try:
+        _validate_color_mode(value, frame_index)
+    except ValueError as exc:
+        raise SelectionError(str(exc)) from exc
+
+
 def resolve_modules(registry: list, modules: Iterable[str] | None,
                     codes_backend: str) -> list:
     """Validate before any image I/O, including MCP source resolution."""
@@ -113,14 +123,16 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
 def extract_selected(path: str, selected: list, codes_backend: str, *,
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                      ocr_word_extents: bool = False, frame_index: int = 0,
-                     coordinate_frame: str = "native", ocr_order: str = "spatial") -> ImageDescriptor:
+                     coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded") -> ImageDescriptor:
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
     validate_ocr_order(ocr_order)
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
-    ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame)
+    validate_color_mode(color_mode, frame_index)
+    ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame,
+                       color_mode=color_mode)
     ctx.codes_backend = codes_backend
     ctx.ocr_word_limit = ocr_word_limit
     ctx.ocr_word_extents = ocr_word_extents
@@ -147,6 +159,7 @@ def extract_selected(path: str, selected: list, codes_backend: str, *,
         image_view=ctx.image_view,
         source_orientation=ctx.source_orientation,
         source_frame=ctx.source_frame,
+        color_view=ctx.color_view,
     )
 
 

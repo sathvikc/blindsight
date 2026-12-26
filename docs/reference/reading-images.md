@@ -113,9 +113,33 @@ Extraction describes the selected decoded frame (index zero by default) on a whi
 
 1-, 2-, 4- and 8-bit grayscale and palette PNG keys are supported, as are 8-bit RGB transparency keys. Associated grayscale TIFF alpha is unpremultiplied before compositing when the installed Pillow decoder supports it; Pillow 10.4.0 cannot open those files and raises a decoding error. A 16-bit PNG with a transparency key is rejected before extraction or cropping (even if that key is unused): the decoder can lose the precision needed to distinguish matching from nonmatching samples. Composite such an image with a decoder that preserves its original key first, then supply the opaque result. Ordinary 16-bit PNG without a key keeps the existing decoded-image behavior.
 
-JSON includes `image_view` with `alpha_composite` (#ffffff) and counts of zero, partial and fully opaque source pixels. Text includes the same rendering assumption even if you omit Stats. In a region request these counts describe the crop. Fully opaque images do not get this field or notice. EXIF still describes the original source, not the composite. The default keeps native decoder coordinates; opt in to display orientation below. No color-profile conversion is added.
+JSON includes `image_view` with `alpha_composite` (#ffffff) and counts of zero, partial and fully opaque source pixels. Text includes the same rendering assumption even if you omit Stats. In a region request these counts describe the crop. Fully opaque images do not get this field or notice. EXIF still describes the original source, not the composite. The default keeps native decoder coordinates; opt in to display orientation below. By default no color-profile conversion is applied.
 
 All built-in visual modules use the same rendering, including OCR, code detection and table cells. This is a rendering correction, not a promise of perfect recognition or a privacy/security tool. Optional plugins can access the raw source. The older explicit two-image locator/comparator keep their original loading behavior; occurrence and viewport overlap operations keep their existing input rules. Composite images yourself before a pairwise operation if that is the intended comparison.
+
+## Profile-managed colors
+
+A photo tagged Display P3 or Adobe RGB can look different in a color-managed viewer than its raw RGB numbers suggest. Blindsight normally measures decoded channel values. If you want the sRGB rendering of a supported embedded profile, opt in:
+
+```python
+from blindsight import extract
+
+d = extract("photo.jpg", modules=["colors"], color_mode="icc-srgb")
+print(d.color_view)
+print(d.get("colors").data["dominant"])
+```
+
+CLI: `blindsight photo.jpg -m colors --color-mode icc-srgb -f json`. MCP: set `"color_mode": "icc-srgb"` on describe_image, read_text and inspect_region. Use the same choice for overview and crop. The default is `decoded`. The independent `coordinate_frame` option still controls EXIF rotation.
+
+- Supported: still JPEG RGB or gray, and still 8-bit PNG RGB, RGBA, palette, gray and gray-alpha, with a complete matching embedded ICC v2/v4 RGB or gray matrix-shaper profile and a LittleCMS relative-colorimetric input transform. Pillow must include ImageCms/LittleCMS. No new dependency is required.
+- Refusals: no embedded profile (even if other metadata suggests sRGB), wrong sample color space, CMYK, lookup-table/device-link profiles, invalid or incomplete profile metadata, competing PNG sRGB/cICP chunks, 16-bit/low-bit-depth PNG, animation/later frame, TIFF, WebP and other formats. There is no silent fallback.
+- The color view converts unassociated samples to 8-bit sRGB with relative colorimetric intent, no black-point compensation, then composites alpha onto the same white matte. All built-in visual modules share that raster. Source EXIF and the native decoder image remain accessible through the original metadata/plugin contract. A crop is transformed once before extraction; its alpha counts describe the crop. Orientation and geometry are not inferred from ICC.
+- Extra source limits: 32 MiB file, 16 million decoded pixels, 8192 pixels per side, 1 MiB ICC payload, bounded PNG metadata chunks, JPEG pre-scan ICC segments, ICC header/tag table, bounds and matrix-profile checks. These limits are not a full file/profile validator or a guarantee of decoder or CMS security. Decoder errors may occur before a result is returned.
+- JSON `color_view` identifies the explicit method, source space, sRGB output, rendering intent, ICC major version and profile byte length. The text notice is present even if Colors is omitted. It never reports a monitor/device profile or an arbitrary embedded profile name. This is a defined sRGB rendering, not physical colorimetry, HDR gamut mapping, or a guarantee of exact agreement with every browser or monitor.
+
+In [the frozen evaluation](../../benchmark/icc-display/README.md), the explicit view reduced mean browser RGB-code error on a real Adobe RGB nature image from 10.97 to 0.045, and all eight actual supported RGB/gray sources had at most one code of sampled channel error against native Chrome. Tagged CMYK did not meet its separate browser gate and remains unsupported. [Run the small literal profile example](../../examples/icc-color/README.md).
+
+Pairwise location, comparison, occurrences, viewport overlap and exact pixel color queries keep their existing decoded-RGB contract. If you need those operations on profile-managed colors, explicitly convert both inputs to the intended opaque sRGB rasters first.
 
 ## Source orientation and coordinates
 

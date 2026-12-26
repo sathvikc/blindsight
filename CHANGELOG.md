@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.29.0] — Unreleased
+
+### Added
+
+- Opt into embedded RGB/gray matrix ICC conversion to 8-bit sRGB with `color_mode="icc-srgb"` (Python), `--color-mode icc-srgb` (CLI), or the same MCP argument for overview, text and crops. The source profile is validated; color channels are transformed before any white alpha matte. Unsupported, untagged, CMYK, LUT and malformed profiles refuse rather than silently falling back. The default decoded color view and all pairwise operations remain unchanged. [Usage and limits](docs/reference/reading-images.md#profile-managed-colors).
+
 ## [0.28.0] — Unreleased
 
 ### Added

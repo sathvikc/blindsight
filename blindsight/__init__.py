@@ -19,4 +19,4 @@ from .region_mapping import map_region
 from .region_retention import measure_region_retention
 
 __all__ = ["extract", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "map_region", "measure_region_retention", "ImageDescriptor", "ModuleResult"]
-__version__ = "0.28.0"
+__version__ = "0.29.0"

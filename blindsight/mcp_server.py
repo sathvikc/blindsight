@@ -28,8 +28,9 @@ from . import __version__
 from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
                       has_alpha_data, load_measured_image, visual_rgba, orient_visual)
-from .formatter import alpha_notice, orientation_notice, validate_budget
-from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order
+from .formatter import alpha_notice, color_notice, orientation_notice, validate_budget
+from .color_management import (check_color_request, prepare_icc_source, convert_icc_srgb)
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
@@ -71,6 +72,9 @@ _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "def
 
 _COORDINATE_PROP = {"type": "string", "enum": ["native", "display"], "default": "native",
                     "description": "Use decoder pixels (native), or apply EXIF for still JPEG/PNG/single-page classic TIFF. Use the same choice for overview and crop."}
+
+_COLOR_MODE_PROP = {"type": "string", "enum": ["decoded", "icc-srgb"], "default": "decoded",
+                    "description": "Decoded colors, or explicitly convert a supported embedded RGB/gray matrix ICC to 8-bit sRGB. Use the same choice for overview and crop."}
 
 _OCR_ORDER_PROP = {"type": "string", "enum": ["spatial", "engine"], "default": "spatial",
                    "description": "Existing spatial OCR order, or original Tesseract sequence and groups (not verified human order)."}
@@ -115,6 +119,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
+                "color_mode": _COLOR_MODE_PROP,
                 "ocr_order": _OCR_ORDER_PROP,
                 "codes_backend": {
                     "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
@@ -155,6 +160,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
+                "color_mode": _COLOR_MODE_PROP,
                 "ocr_order": _OCR_ORDER_PROP,
                 "include_positions": {
                     "type": "boolean",
@@ -183,6 +189,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
+                "color_mode": _COLOR_MODE_PROP,
                 "ocr_order": _OCR_ORDER_PROP,
                 **_REGION_PROPS,
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
@@ -434,7 +441,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          crop: tuple[float, float, float, float] | None = None, *,
                          ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                          ocr_word_extents: bool = False, frame_index: int = 0,
-                         coordinate_frame: str = "native", ocr_order: str = "spatial"):
+                         coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded"):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
@@ -444,6 +451,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     validate_ocr_order(ocr_order)
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
+    validate_color_mode(color_mode, frame_index)
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
     data, label = _source_bytes(source)
 
@@ -451,6 +459,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     region_info = None
     source_orientation = None
     source_frame = None
+    color_view = None
     try:
         path = source
         if data is not None:
@@ -465,19 +474,30 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
 
             x0, y0, x1, y1 = crop
             check_frame_request(path, frame_index)
+            check_color_request(path, color_mode, frame_index)
             with ExitStack() as images:
                 original = images.enter_context(Image.open(path))
+                profile = prepare_icc_source(original) if color_mode == "icc-srgb" else None
                 img, gray_key, source_orientation, source_frame = load_measured_image(
                     original, frame_index, coordinate_frame=coordinate_frame)
                 if img is not original:
                     images.callback(img.close)
                 display = coordinate_frame == "display"
-                if display:
-                    # Keep alpha/key samples until after transformation and crop.
-                    raster = visual_rgba(img, gray_key) if has_alpha_data(img) else img.convert("RGB")
-                    raster = orient_visual(raster, source_orientation)
+                if profile is not None or display:
+                    # Preserve alpha until after ICC conversion, orientation
+                    # and crop, so the same local pixels are composited as in
+                    # the full descriptor. The temporary raster is already RGB.
+                    if profile is not None:
+                        rgba = visual_rgba(img, gray_key) if has_alpha_data(img) else None
+                        raster = convert_icc_srgb(img, profile, rgba)
+                        color_view = profile.view()
+                        del rgba
+                    else:
+                        raster = visual_rgba(img, gray_key) if has_alpha_data(img) else img.convert("RGB")
+                    if display:
+                        raster = orient_visual(raster, source_orientation)
                     w, h = raster.size
-                    if [w, h] != source_orientation["analyzed_size"]:
+                    if display and [w, h] != source_orientation["analyzed_size"]:
                         raise ValueError("display transform dimensions do not match source orientation")
                 else:
                     w, h = img.size
@@ -487,7 +507,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                     raise SourceError(
                         f"region {crop} is smaller than 4x4 pixels of this "
                         f"{w}x{h} image — widen it")
-                if display:
+                if profile is not None or display:
                     region = raster.crop(box)
                     del raster
                     if region.mode == "RGBA" and region.getchannel("A").getextrema() == (255, 255):
@@ -526,12 +546,14 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                                       ocr_word_extents=ocr_word_extents,
                                       frame_index=0 if region_info is not None else frame_index,
                                       coordinate_frame="native" if region_info is not None else coordinate_frame,
-                                      ocr_order=ocr_order)
+                                      ocr_order=ocr_order,
+                                      color_mode="decoded" if region_info is not None else color_mode)
         descriptor.source = label
         descriptor.region = region_info
         if region_info is not None:
             descriptor.source_orientation = source_orientation
             descriptor.source_frame = source_frame
+            descriptor.color_view = color_view
         return descriptor
     finally:
         if tmp_path is not None and os.path.exists(tmp_path):
@@ -573,7 +595,8 @@ def _tool_describe_image(args: dict[str, Any], *, native=False) -> str | dict:
                                       ocr_word_extents=args.get("ocr_word_extents", False),
                                       frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
-                                      ocr_order=args.get("ocr_order", "spatial"))
+                                      ocr_order=args.get("ocr_order", "spatial"),
+                                      color_mode=args.get("color_mode", "decoded"))
     return _render_descriptor(descriptor, args, native=native)
 
 
@@ -581,7 +604,8 @@ def _tool_read_text(args: dict[str, Any]) -> str:
     descriptor = _extract_from_source(args["source"],
                                       modules=["ocr", "tables"], frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
-                                      ocr_order=args.get("ocr_order", "spatial"))
+                                      ocr_order=args.get("ocr_order", "spatial"),
+                                      color_mode=args.get("color_mode", "decoded"))
     ocr = descriptor.get("ocr")
     tables = descriptor.get("tables")
 
@@ -593,8 +617,10 @@ def _tool_read_text(args: dict[str, Any]) -> str:
         lines.insert(2, frame_notice(descriptor.source_frame))
         if descriptor.image_view is not None:
             lines.insert(3, alpha_notice(descriptor.image_view))
-    elif args.get("coordinate_frame") == "display" and descriptor.image_view is not None:
+    elif (args.get("coordinate_frame") == "display" or descriptor.color_view is not None) and descriptor.image_view is not None:
         lines.insert(3, alpha_notice(descriptor.image_view))
+    if descriptor.color_view is not None:
+        lines.insert(2, color_notice(descriptor.color_view))
 
     if ocr is not None and ocr.available and "reading_order" in ocr.data:
         lines.append(ORDER_NOTICE)
@@ -654,7 +680,8 @@ def _tool_inspect_region(args: dict[str, Any], *, native=False) -> str | dict:
                                       ocr_word_extents=args.get("ocr_word_extents", False),
                                       frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
-                                      ocr_order=args.get("ocr_order", "spatial"))
+                                      ocr_order=args.get("ocr_order", "spatial"),
+                                      color_mode=args.get("color_mode", "decoded"))
     return _render_descriptor(descriptor, args, native=native)
 
 
@@ -719,6 +746,8 @@ def _pair_tool(args: dict[str, Any], operation, render, names=("query", "referen
         raise SourceError("pairwise operations do not accept display coordinates")
     if args.get("ocr_order", "spatial") != "spatial":
         raise SourceError("pairwise operations do not accept OCR order selection")
+    if args.get("color_mode", "decoded") != "decoded":
+        raise SourceError("pairwise operations do not accept ICC color conversion")
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")

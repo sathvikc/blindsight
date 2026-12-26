@@ -81,3 +81,7 @@ Use `blindsight demo.webp --frame-index 3 -f json`, or `extract("demo.gif", fram
 ## Find pixels of a specified color
 
 Use `blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f json` or `measure_color_regions("chart.png", "#002b5c", min_pixels=16)`. Exact decoded RGB pixel counts and 8-connected component bounds, not chart values or object counts. [Contract and limits](../reference/color-regions.md).
+
+## Profile-managed colors
+
+Keep decoded colors by default, or use `extract("photo.jpg", color_mode="icc-srgb")` / `blindsight photo.jpg --color-mode icc-srgb -f json` for an explicit embedded RGB/gray matrix ICC conversion. It is independent of EXIF coordinate selection. For crops use the same MCP color_mode. [Supported profiles and refusals](../reference/reading-images.md#profile-managed-colors).
