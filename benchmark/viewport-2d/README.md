@@ -6,7 +6,7 @@ BlindSight measures vertical movement between same-size local rasters. Transposi
 
 ## Real captures
 
-83 actual sandboxed Chrome for Testing 159.0.8154.112 screenshots (640×480, DPR1) of six separately authored assets:
+82 original sandboxed Chrome for Testing 159.0.8154.112 captures (640×480, DPR1) of six separately authored assets, plus one controlled 620×460 crop (83 total rasters):
 
 - NOAA NCEI daily weather records and USGS Earthquake Catalog records, rendered as wide scrollable tables.
 - Requests v2.32.3 and jQuery v3.7.1 source files, rendered as scrollable unwrapped code with line numbers.
@@ -14,7 +14,7 @@ BlindSight measures vertical movement between same-size local rasters. Transposi
 
 These are actual browser renders of public-source content in a controlled local viewer, **not screenshots of the original websites or editors**. Tables and code display a bounded leading excerpt; images preserve aspect ratio. Exact URLs, rights, sizes and byte hashes are recorded in [sources.json](sources.json); none of those URLs or hashes overlap earlier committed benchmark files. Agencies and institutions overlap with older studies. This is a small lawful convenience sample, not a random population. No source bytes or screenshots are redistributed.
 
-The [freeze](freeze.json) records browser scroll coordinates, viewport dimensions, literal overlap boxes and PNG hashes before matching. The second full browser capture reproduced all 83 hashes. There are six moving pairs per source, six unchanged repeats, six no-overlap browser movements, three unrelated-source pairs, one controlled periodic repeat of a genuine raster fragment, one changed fixed toolbar without movement, and one incompatible crop size. The sticky table uses CSS sticky header/column; code and graphics use fixed toolbar and left panel.
+The [freeze](freeze.json) records browser scroll coordinates, viewport dimensions, literal overlap boxes and PNG hashes before matching. The second capture run reproduced all 82 browser captures and the controlled crop (83 raster hashes). The frozen protocol's shorthand count of 83 screenshots includes that crop; its original text and hash are preserved. There are six moving pairs per source, six unchanged repeats, six no-overlap browser movements, three unrelated-source pairs, one controlled periodic repeat of a genuine raster fragment, one changed fixed toolbar without movement, and one incompatible crop size. The sticky table uses CSS sticky header/column; code and graphics use fixed toolbar and left panel.
 
 No external request was permitted during capture, and no remote scripts or source code were executed. The [capture receipt](capture-receipt.json) pins browser and dependency versions and the actual official Chrome archive hash.
 
