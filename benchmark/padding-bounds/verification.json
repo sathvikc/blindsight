@@ -1,0 +1,37 @@
+{
+  "base_commit": "61846184fee9a4395465229e39716e5cd7efa086",
+  "version": "0.30.0",
+  "frozen_before_scoring_sha256": {
+    "PROTOCOL.md": "96e66279eec0167176cb02ae0592a960b58cfd5540ce02cb1706cf629ee631a9",
+    "freeze.py": "0903448543960ae0dbb66cb615ab0e9d056974794756908fab510861106a9f73",
+    "sources.json": "eee70e7acf2a8f0888f849bf23b39a45d4da16716dd020f54d531a58d23a9068",
+    "frozen.json": "4760f2259734ca154cf7fb0ff3d0f949a39ba559c98a94d63cea1f813eb88c9b"
+  },
+  "published_results_sha256": "c9f423fee73be2d08be2f62bdc09585ebe95b917747b3642267e51c116fd93e7",
+  "replay_exact_manifest_rows": 52,
+  "replay_exact_method_receipts_except_timing": 177,
+  "full_suite": {
+    "passed": 1503,
+    "skips": 0,
+    "warnings": 14,
+    "elapsed_seconds": 175.31
+  },
+  "installed": {
+    "installed_version": "0.30.0",
+    "exact_overview_python_cli_base_candidate": 10,
+    "caller_known_crop_static_module_exact": 35,
+    "normal_strict_mcp_base_candidate_exact": 90,
+    "strict_schema_validations": 45,
+    "normal_mcp_text_exact": 10,
+    "archived_geometry_exact": 236,
+    "archived_descriptors_exact": 8
+  },
+  "wheel": {
+    "wheel_entries_exact": 48,
+    "base_sha256": "a920de20b7431396c2fd3fc68600cb1f24cc898998a9ab5f73754150c7accb5f",
+    "final_sha256": "50887edd95c5bfdfdcafdb6aa4d7806cefb48849087d661958b1142ddc3cc767"
+  },
+  "historical_alpha_archive_comparator_exact_except_elapsed": 74,
+  "historical_alpha_redecode": false,
+  "dependency_or_runtime_change": false
+}

@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "fruit-source",
+    "file": "fruit-source.png",
+    "kind": "raw",
+    "source": "fruit",
+    "size": [
+      640,
+      400
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      400
+    ],
+    "color": null,
+    "sha256": "5c1c3cf1f8c4e992802656916bd4100862c2005f31b8bfc9eef97a6904b5df5e",
+    "pixel_sha256": "e17f0e2b33ba6605a0d6c1344e9299f71b11ff9a5d7c26ca99b977b8ad66860f"
+  },
+  {
+    "id": "fruit-black",
+    "file": "fruit-black.png",
+    "kind": "black",
+    "source": "fruit",
+    "size": [
+      640,
+      454
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      423
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "eb962a64f1e367a0c5bb2ea8517d0deb55dcf0ee26a36855e81e7d482333d12d",
+    "pixel_sha256": "bd13f509accfce2d10b27cfd34dbcf3f16ac471265ced9a2ab70016b71fe8a1e"
+  },
+  {
+    "id": "fruit-jpeg",
+    "file": "fruit-jpeg.jpg",
+    "kind": "jpeg",
+    "source": "fruit",
+    "size": [
+      640,
+      454
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      423
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "6bb1c0aae9093de12cdb22bd23619f2cf9f8dcad693fcf5378e5052b84dd7ac7",
+    "pixel_sha256": "4a8885b6abc6d1ca7a4585e2d015b22ad62096952c98890616503af17ccf5ee3"
+  },
+  {
+    "id": "control-identical-intent",
+    "file": "control-identical-intent.png",
+    "kind": "negative",
+    "source": "fruit",
+    "size": [
+      640,
+      454
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      454
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "eb962a64f1e367a0c5bb2ea8517d0deb55dcf0ee26a36855e81e7d482333d12d",
+    "pixel_sha256": "bd13f509accfce2d10b27cfd34dbcf3f16ac471265ced9a2ab70016b71fe8a1e"
+  },
+  {
+    "id": "fruit-white",
+    "file": "fruit-white.png",
+    "kind": "white",
+    "source": "fruit",
+    "size": [
+      692,
+      400
+    ],
+    "mode": "RGB",
+    "truth": [
+      24,
+      0,
+      664,
+      400
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "sha256": "1b08f30d1b16bc07b41f254116f11517737d2aab75149fe151fc14456231d1d2",
+    "pixel_sha256": "1af2a7aff3579785e45d3b24db2543c8cb363af1ceddb06e9ecd96135d260631"
+  },
+  {
+    "id": "fruit-blue",
+    "file": "fruit-blue.png",
+    "kind": "blue",
+    "source": "fruit",
+    "size": [
+      690,
+      442
+    ],
+    "mode": "RGB",
+    "truth": [
+      17,
+      29,
+      657,
+      429
+    ],
+    "color": [
+      42,
+      93,
+      150
+    ],
+    "sha256": "ee37a28048599866d7746318ca53612ea6021b8fd3b7867206b4a908adb295af",
+    "pixel_sha256": "19a7b9d1c6b4b419b02b961e633260f7c0ea7a8b9dbf7c6a81ea2542269f6828"
+  },
+  {
+    "id": "fruit-alpha",
+    "file": "fruit-alpha.png",
+    "kind": "alpha",
+    "source": "fruit",
+    "size": [
+      674,
+      443
+    ],
+    "mode": "RGBA",
+    "truth": [
+      21,
+      16,
+      661,
+      416
+    ],
+    "color": [
+      231,
+      3,
+      97,
+      0
+    ],
+    "sha256": "5d0232f26cf96dd7855e0681710c61e4ff24a302f5b691a5ff666fc0a2a39e9a",
+    "pixel_sha256": "3e318d85086cf57d27904f0c1376bd5f904a1dba159064f8dfd731b63fc2eea0"
+  },
+  {
+    "id": "control-blank-black",
+    "file": "control-blank-black.png",
+    "kind": "empty",
+    "source": "fruit",
+    "size": [
+      640,
+      400
+    ],
+    "mode": "RGB",
+    "truth": null,
+    "color": null,
+    "sha256": "3d924ebc0556fa8fa666923ab457e46527832572eca0ffc6b3895d5941cfff0b",
+    "pixel_sha256": "351a8054b23144894668c6a51d5dbba82f56523ef43cc45b6f4d7060a969c31a"
+  },
+  {
+    "id": "control-empty-alpha",
+    "file": "control-empty-alpha.png",
+    "kind": "empty",
+    "source": "fruit",
+    "size": [
+      640,
+      400
+    ],
+    "mode": "RGBA",
+    "truth": null,
+    "color": null,
+    "sha256": "6c403db3565ce5af9e65abc73a40fd78bb07945b8837ae888bdbb8e7212389cd",
+    "pixel_sha256": "439853f1b213c17d009427c9f349cd3699d185fa9661f6f462a5292d5933f26a"
+  },
+  {
+    "id": "control-alpha-point",
+    "file": "control-alpha-point.png",
+    "kind": "alpha-control",
+    "source": "fruit",
+    "size": [
+      640,
+      400
+    ],
+    "mode": "RGBA",
+    "truth": [
+      320,
+      200,
+      321,
+      201
+    ],
+    "color": null,
+    "sha256": "118cdcd610050d98f6e9e578efd288b2d9d822269a77bb22df040f9dcf8f8a7c",
+    "pixel_sha256": "20dccd9aed13399c7cf08ac267f74d795653b4a74d81574c72f2c5b611f4d598"
+  },
+  {
+    "id": "control-layout-band",
+    "file": "control-layout-band.png",
+    "kind": "negative",
+    "source": "fruit",
+    "size": [
+      640,
+      400
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      400
+    ],
+    "color": null,
+    "sha256": "2e6288f791f121b99281adcd0d20147127e6eaf18aeab3f899f4f1d469440127",
+    "pixel_sha256": "c1b667b161a3edae3ba9b1797661080c17252efa2ffda3c41fb6d618c3931cba"
+  },
+  {
+    "id": "control-edge-marker",
+    "file": "control-edge-marker.png",
+    "kind": "negative",
+    "source": "fruit",
+    "size": [
+      640,
+      454
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      454
+    ],
+    "color": null,
+    "sha256": "c17c87ae79e5acc637aaa1b8c9d6e7e48ba0ff5d906e55bfd1472134193c32ac",
+    "pixel_sha256": "c6347b0036687c4a8ea5b9d0d09b8c1a1e089e3ec4071ed54b898f052eff459f"
+  },
+  {
+    "id": "control-near-marker",
+    "file": "control-near-marker.png",
+    "kind": "negative",
+    "source": "fruit",
+    "size": [
+      640,
+      454
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      454
+    ],
+    "color": null,
+    "sha256": "de35641eb2c7b3926af0120d4b3207180a1ce994ea029081b997c2a448590846",
+    "pixel_sha256": "55d74b47c07fabdd8a8943aa2ba0c4c7969e6b242fea27a042411c11b08b83c7"
+  },
+  {
+    "id": "control-nested",
+    "file": "control-nested.png",
+    "kind": "nested",
+    "source": "fruit",
+    "size": [
+      640,
+      478
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      447
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "d972b112ecd54e0ab9c8425d178fa74691d2bafeaea06e81032fdd627988dde0",
+    "pixel_sha256": "02d30491d8b4fd58ecc3040e2dc6800a816a0211c040d2530be6079791fff628"
+  },
+  {
+    "id": "control-unlike-bars",
+    "file": "control-unlike-bars.png",
+    "kind": "heterogeneous",
+    "source": "fruit",
+    "size": [
+      640,
+      454
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      423
+    ],
+    "color": null,
+    "sha256": "1129c6440e5cb587a0ef5fc8d1270a46458b551122ca012b62dc8f5c88aaa7ff",
+    "pixel_sha256": "8442d9247c411fff1e6231d74621436a1829bb496dd94d3d372df36826916da3"
+  },
+  {
+    "id": "control-edge-touch",
+    "file": "control-edge-touch.png",
+    "kind": "negative",
+    "source": "fruit",
+    "size": [
+      640,
+      400
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      400
+    ],
+    "color": null,
+    "sha256": "f0aa390aecc31913c0d0f9e001f02000ab9137bddcd26ec897fba5a3a512b1ea",
+    "pixel_sha256": "887719e37668ae12f413bddef2a70a119edbbdeadc555c1f63a1cfccb7a6fcd9"
+  },
+  {
+    "id": "photo-bark-source",
+    "file": "photo-bark-source.png",
+    "kind": "raw",
+    "source": "photo-bark",
+    "size": [
+      480,
+      640
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      480,
+      640
+    ],
+    "color": null,
+    "sha256": "9211cd773db0a83e4e4546b30f85617b19cbe45d42742d7e0b9dfdd56d6bea64",
+    "pixel_sha256": "ca919a03396e6ed4825d566eac85795bbdf9942b5b4b5e1cd8880729ad66d5f6"
+  },
+  {
+    "id": "photo-bark-black",
+    "file": "photo-bark-black.png",
+    "kind": "black",
+    "source": "photo-bark",
+    "size": [
+      480,
+      694
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      480,
+      663
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "b3ceef504a5b7d0d552415d93216f8a8d1ccc7e78917666794729d74ef93b9a5",
+    "pixel_sha256": "2c8a6ca41711389a9e6c267cdf96475cc8633cf17ace68cda08fc6cbc32b5d00"
+  },
+  {
+    "id": "photo-bark-jpeg",
+    "file": "photo-bark-jpeg.jpg",
+    "kind": "jpeg",
+    "source": "photo-bark",
+    "size": [
+      480,
+      694
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      480,
+      663
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "6607702466230575b398cb9022458c0369524be585d4716c43f2956cf85c6a6f",
+    "pixel_sha256": "b22d96d3bf0d28e4a5fbeb269988b79f562a67f104638391bcb9594d66aa0e6a"
+  },
+  {
+    "id": "photo-bark-white",
+    "file": "photo-bark-white.png",
+    "kind": "white",
+    "source": "photo-bark",
+    "size": [
+      532,
+      640
+    ],
+    "mode": "RGB",
+    "truth": [
+      24,
+      0,
+      504,
+      640
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "sha256": "0e2dc3ede78eea7370534d60eaeb00f06f210ee1463b7f7451864d7cce2ec04a",
+    "pixel_sha256": "014e7b22bc5dce31fe527140c7c38d5f983c477a8a93e9952ebc7ac1ba74b855"
+  },
+  {
+    "id": "photo-bark-blue",
+    "file": "photo-bark-blue.png",
+    "kind": "blue",
+    "source": "photo-bark",
+    "size": [
+      530,
+      682
+    ],
+    "mode": "RGB",
+    "truth": [
+      17,
+      29,
+      497,
+      669
+    ],
+    "color": [
+      42,
+      93,
+      150
+    ],
+    "sha256": "988fa526f26f7f5a610ad84fc6b5063a82c99577e4bf2017ce68521d116c6a04",
+    "pixel_sha256": "7bb4245c0d0f562187369716d4d85b1ff619483ee291590823fb298023deedd8"
+  },
+  {
+    "id": "photo-bark-alpha",
+    "file": "photo-bark-alpha.png",
+    "kind": "alpha",
+    "source": "photo-bark",
+    "size": [
+      514,
+      683
+    ],
+    "mode": "RGBA",
+    "truth": [
+      21,
+      16,
+      501,
+      656
+    ],
+    "color": [
+      231,
+      3,
+      97,
+      0
+    ],
+    "sha256": "a75983bf6254fb3f21961e4b02b99832c9ce9f53348727c0a657570bbd31170b",
+    "pixel_sha256": "c440340d54a48edbe07945c06b1d14b176578e7dfee84df7a787e07b61dcc3b9"
+  },
+  {
+    "id": "photo-clouds-source",
+    "file": "photo-clouds-source.png",
+    "kind": "raw",
+    "source": "photo-clouds",
+    "size": [
+      640,
+      427
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      427
+    ],
+    "color": null,
+    "sha256": "f5b360265dd31770fe1d5781c192f34ee4f1fd1846bfd3d7d1e289c8cfa8f834",
+    "pixel_sha256": "aaff57e2eb87bc0de7ffecfbbe6dd5fbdecdc467a551025c4d0b82514e9d1256"
+  },
+  {
+    "id": "photo-clouds-black",
+    "file": "photo-clouds-black.png",
+    "kind": "black",
+    "source": "photo-clouds",
+    "size": [
+      640,
+      481
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      450
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "f6ca582f861893b0325aaca3e55aa0a62a3a70c5b2ee751f4e2b3c869120f33d",
+    "pixel_sha256": "64564278a74baa6e92a8b94e414bf39db3bd049bd6950c0d7a7ba18baedb2016"
+  },
+  {
+    "id": "photo-clouds-jpeg",
+    "file": "photo-clouds-jpeg.jpg",
+    "kind": "jpeg",
+    "source": "photo-clouds",
+    "size": [
+      640,
+      481
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      450
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "1e19aa00f645a219b1a2d1d5cb72ae5680218a7eecc62eb14280489ab3ddf618",
+    "pixel_sha256": "a13a899b567847a8d5415a90204f8c1bab75ab48bcb2e0eb9aa3fdb2599eaa4e"
+  },
+  {
+    "id": "photo-clouds-white",
+    "file": "photo-clouds-white.png",
+    "kind": "white",
+    "source": "photo-clouds",
+    "size": [
+      692,
+      427
+    ],
+    "mode": "RGB",
+    "truth": [
+      24,
+      0,
+      664,
+      427
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "sha256": "750ee6305785780a79108dbe07839257afd30dd87dc770244ee9ce4bd82f0f1d",
+    "pixel_sha256": "1da4516d9a8b47093ba6b0352ca20c77f5a8e62979d04da100dd1a709d2ccb95"
+  },
+  {
+    "id": "photo-clouds-blue",
+    "file": "photo-clouds-blue.png",
+    "kind": "blue",
+    "source": "photo-clouds",
+    "size": [
+      690,
+      469
+    ],
+    "mode": "RGB",
+    "truth": [
+      17,
+      29,
+      657,
+      456
+    ],
+    "color": [
+      42,
+      93,
+      150
+    ],
+    "sha256": "4f542a7426609ffcfe9aa7cabb249ef9b2fc88f18dd0d3f157679fd88810298a",
+    "pixel_sha256": "68188fb10545529dbe792ccc7d98e6c1ea826dc5376334b1f8d43f99b8855d36"
+  },
+  {
+    "id": "photo-clouds-alpha",
+    "file": "photo-clouds-alpha.png",
+    "kind": "alpha",
+    "source": "photo-clouds",
+    "size": [
+      674,
+      470
+    ],
+    "mode": "RGBA",
+    "truth": [
+      21,
+      16,
+      661,
+      443
+    ],
+    "color": [
+      231,
+      3,
+      97,
+      0
+    ],
+    "sha256": "85b539dd09878785971fca7270f9550d49a90cf3ac57b7bf7db656bf76f1501c",
+    "pixel_sha256": "d95ed93121e81aa81d411b1ea547eadab54e63b2730b81daa66a35be28643bc2"
+  },
+  {
+    "id": "radishes-source",
+    "file": "radishes-source.png",
+    "kind": "raw",
+    "source": "radishes",
+    "size": [
+      640,
+      512
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      512
+    ],
+    "color": null,
+    "sha256": "a90c2f16499f4a360444ddbd7530ab760160e8bf1a1c038f95dadee0401b2afa",
+    "pixel_sha256": "38ed688b651df20e5706cee1d503b9641c497cdd3e1567b4525079e5af296292"
+  },
+  {
+    "id": "radishes-black",
+    "file": "radishes-black.png",
+    "kind": "black",
+    "source": "radishes",
+    "size": [
+      640,
+      566
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      535
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "e01c696bc587bffa91f320092d9b23113b1e28f5a7af4514f6cf4cfac4a8df41",
+    "pixel_sha256": "400ebedc24c9f7a486b5f5e7d40f1a55cff4bb457cba6511bda18b837b51f239"
+  },
+  {
+    "id": "radishes-jpeg",
+    "file": "radishes-jpeg.jpg",
+    "kind": "jpeg",
+    "source": "radishes",
+    "size": [
+      640,
+      566
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      535
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "bb511bcfafeb0ea39431217ba51a23fbaca24538b250868fb7696544b6cfc8bb",
+    "pixel_sha256": "b3ab1ab8f93c94bbc202b033e8f4cca5f02357dac5c30a47f5191b575bb71a20"
+  },
+  {
+    "id": "radishes-white",
+    "file": "radishes-white.png",
+    "kind": "white",
+    "source": "radishes",
+    "size": [
+      692,
+      512
+    ],
+    "mode": "RGB",
+    "truth": [
+      24,
+      0,
+      664,
+      512
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "sha256": "4d4cda115d616cb9d7dbb2cb4d599c9c577dc47510209366785a3efbf4af9272",
+    "pixel_sha256": "6886a37b13199ebaadde123dd17e04d26c51c9a5624f07aba7d6409fed3b6d3a"
+  },
+  {
+    "id": "radishes-blue",
+    "file": "radishes-blue.png",
+    "kind": "blue",
+    "source": "radishes",
+    "size": [
+      690,
+      554
+    ],
+    "mode": "RGB",
+    "truth": [
+      17,
+      29,
+      657,
+      541
+    ],
+    "color": [
+      42,
+      93,
+      150
+    ],
+    "sha256": "ff38c410e24efd03f2b5b76b21bc3af684b3b4d839c42e9b75beed81ef1758e7",
+    "pixel_sha256": "17003ac78159932d3e1cf7cf9b7ed0564991cbf72c6667428b47cffbe1a6d0c8"
+  },
+  {
+    "id": "radishes-alpha",
+    "file": "radishes-alpha.png",
+    "kind": "alpha",
+    "source": "radishes",
+    "size": [
+      674,
+      555
+    ],
+    "mode": "RGBA",
+    "truth": [
+      21,
+      16,
+      661,
+      528
+    ],
+    "color": [
+      231,
+      3,
+      97,
+      0
+    ],
+    "sha256": "592447b288fd78d9338a10976283bb6ffd924f7f86f3dda67106fd114844b53a",
+    "pixel_sha256": "9b9249814acadfb454ad22a8612c6fdaf5c7c840bd5b53b971e22c3398daaf69"
+  },
+  {
+    "id": "rose-source",
+    "file": "rose-source.png",
+    "kind": "raw",
+    "source": "rose",
+    "size": [
+      640,
+      427
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      427
+    ],
+    "color": null,
+    "sha256": "08ec7b91214a5c9d8f2743706e109836304218e0bf025d49719e533707398112",
+    "pixel_sha256": "8a25d482ea94b7881cd738a565cb8f5c0c543301917058dded7f2e2dd86c5fee"
+  },
+  {
+    "id": "rose-black",
+    "file": "rose-black.png",
+    "kind": "black",
+    "source": "rose",
+    "size": [
+      640,
+      481
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      450
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "f4e9438b98ff30e18bba96068f7687ce8844dbb319f08e85f48ce260c495125f",
+    "pixel_sha256": "8d1f800a342812ac1f8c702cf2abea9e2a2725471703cbe31901857191ac50f9"
+  },
+  {
+    "id": "rose-jpeg",
+    "file": "rose-jpeg.jpg",
+    "kind": "jpeg",
+    "source": "rose",
+    "size": [
+      640,
+      481
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      450
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "3141a913a22a261e5d8d55de103fcad5a68248f1933c4bef468ca3d20b2c6e9a",
+    "pixel_sha256": "fb5d88fefed9cc876fdd822de05350e1aa60274f27e9926b2523457286ad29bc"
+  },
+  {
+    "id": "rose-white",
+    "file": "rose-white.png",
+    "kind": "white",
+    "source": "rose",
+    "size": [
+      692,
+      427
+    ],
+    "mode": "RGB",
+    "truth": [
+      24,
+      0,
+      664,
+      427
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "sha256": "e2a1b1346f5c80b5b45503f7ce2d8859955ab1b531965fef935c67b52df80dae",
+    "pixel_sha256": "034e7d370abd67ec87409a4408f303d9da5576138530ed238808c509dc4705c2"
+  },
+  {
+    "id": "rose-blue",
+    "file": "rose-blue.png",
+    "kind": "blue",
+    "source": "rose",
+    "size": [
+      690,
+      469
+    ],
+    "mode": "RGB",
+    "truth": [
+      17,
+      29,
+      657,
+      456
+    ],
+    "color": [
+      42,
+      93,
+      150
+    ],
+    "sha256": "9d38d9336cc31997228797bce601e8fbf28af199e1185e0ae2ccea5065666845",
+    "pixel_sha256": "f848366a86a87b715162c4c43e1848e3ccabcb62561b51bc938e6b8008d4070a"
+  },
+  {
+    "id": "rose-alpha",
+    "file": "rose-alpha.png",
+    "kind": "alpha",
+    "source": "rose",
+    "size": [
+      674,
+      470
+    ],
+    "mode": "RGBA",
+    "truth": [
+      21,
+      16,
+      661,
+      443
+    ],
+    "color": [
+      231,
+      3,
+      97,
+      0
+    ],
+    "sha256": "c2958737c1f304ef84a182ec5bf66e0aeada99b6f3cbc2eb683b6bf0d835336e",
+    "pixel_sha256": "24b039cc3b8106d4dfee0c2734895bd7df022d4df357234cd56103c38d16f418"
+  },
+  {
+    "id": "ui-fedora-source",
+    "file": "ui-fedora-source.png",
+    "kind": "raw",
+    "source": "ui-fedora",
+    "size": [
+      640,
+      360
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      360
+    ],
+    "color": null,
+    "sha256": "a51109c33230de0cea40ba00d6411daac1cb30db3cffab5e42f2003a3bcce909",
+    "pixel_sha256": "5162a2d5a1cbfb220e974dd0d979521230c132b825dfe4d07102ff75b6ecc98a"
+  },
+  {
+    "id": "ui-fedora-black",
+    "file": "ui-fedora-black.png",
+    "kind": "black",
+    "source": "ui-fedora",
+    "size": [
+      640,
+      414
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      383
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "2cea587fc4a970f3f223ce61fe207e8225197684ca83ca083650cc4e47c5b006",
+    "pixel_sha256": "4181a0e062c667341b5df8e65265808a35a9f16db0044dcff08480a8d3107ebb"
+  },
+  {
+    "id": "ui-fedora-jpeg",
+    "file": "ui-fedora-jpeg.jpg",
+    "kind": "jpeg",
+    "source": "ui-fedora",
+    "size": [
+      640,
+      414
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      383
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "d7f0fe262f61dbf8ee00d510abefc93c177b422afc32ff34af5086e0696249cf",
+    "pixel_sha256": "32a5fc6e55ed17116d8fca57ea413931c463c9923973a9a66021b5ba07821e1a"
+  },
+  {
+    "id": "ui-fedora-white",
+    "file": "ui-fedora-white.png",
+    "kind": "white",
+    "source": "ui-fedora",
+    "size": [
+      692,
+      360
+    ],
+    "mode": "RGB",
+    "truth": [
+      24,
+      0,
+      664,
+      360
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "sha256": "20ef34a05663a7f340e48eba6989a550827f6734901f5aa86cc7438621b5da9d",
+    "pixel_sha256": "43944ab6ce6ca29d385354df7db0ec8692d0bdbc936de92937dd49602717b4ad"
+  },
+  {
+    "id": "ui-fedora-blue",
+    "file": "ui-fedora-blue.png",
+    "kind": "blue",
+    "source": "ui-fedora",
+    "size": [
+      690,
+      402
+    ],
+    "mode": "RGB",
+    "truth": [
+      17,
+      29,
+      657,
+      389
+    ],
+    "color": [
+      42,
+      93,
+      150
+    ],
+    "sha256": "b95f2d7f0510db4e312522de120dfa5278cada4ded8e01c4c54c9d344e0fb88d",
+    "pixel_sha256": "a74e584d9da6e822b41557875547b3b54b7bb78bb12c27fe45e7a6653a8a7f3f"
+  },
+  {
+    "id": "ui-fedora-alpha",
+    "file": "ui-fedora-alpha.png",
+    "kind": "alpha",
+    "source": "ui-fedora",
+    "size": [
+      674,
+      403
+    ],
+    "mode": "RGBA",
+    "truth": [
+      21,
+      16,
+      661,
+      376
+    ],
+    "color": [
+      231,
+      3,
+      97,
+      0
+    ],
+    "sha256": "8356a4b82338ffb4896447c243b40f1a35a0844f24acde5927465f7c41eeba84",
+    "pixel_sha256": "624a48528c9e96f3af0103cb1b984d2a952b1053373944520acfdaee5e3ce606"
+  },
+  {
+    "id": "ui-ubuntu-source",
+    "file": "ui-ubuntu-source.png",
+    "kind": "raw",
+    "source": "ui-ubuntu",
+    "size": [
+      640,
+      360
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      0,
+      640,
+      360
+    ],
+    "color": null,
+    "sha256": "fdd31322e73fe0116fb013c5ba7617b82eb15666e1f2f680c937e50ce6ca3c36",
+    "pixel_sha256": "ed0b5ba5543ab2d0c3aad84bd29e88dcccc22ad444a9ab55ae9cab418a1bbc0c"
+  },
+  {
+    "id": "ui-ubuntu-black",
+    "file": "ui-ubuntu-black.png",
+    "kind": "black",
+    "source": "ui-ubuntu",
+    "size": [
+      640,
+      414
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      383
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "b8b86f6bf6790aa506c71619f4aacbbdf31a30856bdd637b2622e7d05d5579b3",
+    "pixel_sha256": "60901050404722e456836211c23f41eb024a4da9ed1beccb8b8279b609f3d31f"
+  },
+  {
+    "id": "ui-ubuntu-jpeg",
+    "file": "ui-ubuntu-jpeg.jpg",
+    "kind": "jpeg",
+    "source": "ui-ubuntu",
+    "size": [
+      640,
+      414
+    ],
+    "mode": "RGB",
+    "truth": [
+      0,
+      23,
+      640,
+      383
+    ],
+    "color": [
+      0,
+      0,
+      0
+    ],
+    "sha256": "512ab2cdcaff35069934de0ed51c714f6c1b5f8c04c8e52834fedbeaab7727bc",
+    "pixel_sha256": "63486d5b32d1313d9325de35d0379fe4970f588d00d3f1faeb0b887012d88df0"
+  },
+  {
+    "id": "ui-ubuntu-white",
+    "file": "ui-ubuntu-white.png",
+    "kind": "white",
+    "source": "ui-ubuntu",
+    "size": [
+      692,
+      360
+    ],
+    "mode": "RGB",
+    "truth": [
+      24,
+      0,
+      664,
+      360
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "sha256": "1b90cbe1d482b6fb7dc1bf98ef4c05a38fbaa445619cdda1442ce573a0e8a22b",
+    "pixel_sha256": "562aa2b33521620c781b0a7527f31e3e842d504939f7180be53083eb01514272"
+  },
+  {
+    "id": "ui-ubuntu-blue",
+    "file": "ui-ubuntu-blue.png",
+    "kind": "blue",
+    "source": "ui-ubuntu",
+    "size": [
+      690,
+      402
+    ],
+    "mode": "RGB",
+    "truth": [
+      17,
+      29,
+      657,
+      389
+    ],
+    "color": [
+      42,
+      93,
+      150
+    ],
+    "sha256": "de3adcd1009078763612be98bebaa43de8b6ecdf7bd38f417ae7cfaa02a65536",
+    "pixel_sha256": "ee5639f9b72d4aaa58842dedee1fb6ec45e599f9383dbdfb526b122607f1fb1d"
+  },
+  {
+    "id": "ui-ubuntu-alpha",
+    "file": "ui-ubuntu-alpha.png",
+    "kind": "alpha",
+    "source": "ui-ubuntu",
+    "size": [
+      674,
+      403
+    ],
+    "mode": "RGBA",
+    "truth": [
+      21,
+      16,
+      661,
+      376
+    ],
+    "color": [
+      231,
+      3,
+      97,
+      0
+    ],
+    "sha256": "f21b07938a19bfadf2e871411cac00da59b7cc3b5dd5973d0deb3162d508da62",
+    "pixel_sha256": "e43b64218a9bb9b92c8b5a30dd88142d1f548b30fb28b2d8900f91711251b821"
+  }
+]

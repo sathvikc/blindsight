@@ -1,0 +1,2783 @@
+[
+  {
+    "id": "fruit-source",
+    "kind": "raw",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.86689
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.68132
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 12.20104
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "returncode": 0,
+        "process_ms": 517.794
+      }
+    }
+  },
+  {
+    "id": "fruit-black",
+    "kind": "black",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.16281
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 1.33254
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 21.59269
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          422
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 261.223
+      }
+    }
+  },
+  {
+    "id": "fruit-jpeg",
+    "kind": "jpeg",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          15,
+          640,
+          433
+        ],
+        "exact": false,
+        "max_edge_error": 10,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.14297
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          16,
+          640,
+          428
+        ],
+        "exact": false,
+        "max_edge_error": 7,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.78601
+      },
+      "robust_line": {
+        "box": [
+          0,
+          16,
+          640,
+          425
+        ],
+        "exact": false,
+        "max_edge_error": 7,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 16.04566
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          422
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 126.844
+      }
+    }
+  },
+  {
+    "id": "control-identical-intent",
+    "kind": "negative",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 34560,
+        "proposed_nonfull": true,
+        "median_ms": 0.14933
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 34560,
+        "proposed_nonfull": true,
+        "median_ms": 0.61501
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 34560,
+        "proposed_nonfull": true,
+        "median_ms": 13.89878
+      }
+    }
+  },
+  {
+    "id": "fruit-white",
+    "kind": "white",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          24,
+          0,
+          664,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.15128
+      },
+      "opencv_tolerance": {
+        "box": [
+          24,
+          0,
+          664,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.61141
+      },
+      "robust_line": {
+        "box": [
+          24,
+          0,
+          664,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 12.60901
+      }
+    }
+  },
+  {
+    "id": "fruit-blue",
+    "kind": "blue",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          17,
+          29,
+          657,
+          429
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.15295
+      },
+      "opencv_tolerance": {
+        "box": [
+          17,
+          29,
+          657,
+          429
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.68448
+      },
+      "robust_line": {
+        "box": [
+          17,
+          29,
+          657,
+          429
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 13.84306
+      }
+    }
+  },
+  {
+    "id": "fruit-alpha",
+    "kind": "alpha",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          21,
+          16,
+          661,
+          416
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.11485
+      },
+      "opencv_tolerance": {
+        "box": [
+          21,
+          16,
+          661,
+          416
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.38187
+      },
+      "robust_line": {
+        "box": [
+          21,
+          16,
+          661,
+          416
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 3.51566
+      }
+    }
+  },
+  {
+    "id": "control-blank-black",
+    "kind": "empty",
+    "methods": {
+      "pillow_exact": {
+        "box": null,
+        "exact": true,
+        "max_edge_error": null,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": null,
+        "proposed_nonfull": false,
+        "median_ms": 0.18433
+      },
+      "opencv_tolerance": {
+        "box": null,
+        "exact": true,
+        "max_edge_error": null,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": null,
+        "proposed_nonfull": false,
+        "median_ms": 0.51895
+      },
+      "robust_line": {
+        "box": null,
+        "exact": true,
+        "max_edge_error": null,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": null,
+        "proposed_nonfull": false,
+        "median_ms": 9.72944
+      }
+    }
+  },
+  {
+    "id": "control-empty-alpha",
+    "kind": "empty",
+    "methods": {
+      "pillow_exact": {
+        "box": null,
+        "exact": true,
+        "max_edge_error": null,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": null,
+        "proposed_nonfull": false,
+        "median_ms": 0.11816
+      },
+      "opencv_tolerance": {
+        "box": null,
+        "exact": true,
+        "max_edge_error": null,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": null,
+        "proposed_nonfull": false,
+        "median_ms": 0.4331
+      },
+      "robust_line": {
+        "box": null,
+        "exact": true,
+        "max_edge_error": null,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": null,
+        "proposed_nonfull": false,
+        "median_ms": 1.55867
+      }
+    }
+  },
+  {
+    "id": "control-alpha-point",
+    "kind": "alpha-control",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          320,
+          200,
+          321,
+          201
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.14919
+      },
+      "opencv_tolerance": {
+        "box": [
+          320,
+          200,
+          321,
+          201
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.38201
+      },
+      "robust_line": {
+        "box": [
+          320,
+          200,
+          321,
+          201
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.90601
+      }
+    }
+  },
+  {
+    "id": "control-layout-band",
+    "kind": "negative",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          30,
+          640,
+          400
+        ],
+        "exact": false,
+        "max_edge_error": 30,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 19200,
+        "proposed_nonfull": true,
+        "median_ms": 0.13879
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.80064
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 10.87126
+      }
+    }
+  },
+  {
+    "id": "control-edge-marker",
+    "kind": "negative",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 19840,
+        "proposed_nonfull": true,
+        "median_ms": 0.15374
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 19840,
+        "proposed_nonfull": true,
+        "median_ms": 0.75859
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 34560,
+        "proposed_nonfull": true,
+        "median_ms": 13.53226
+      }
+    }
+  },
+  {
+    "id": "control-near-marker",
+    "kind": "negative",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 19840,
+        "proposed_nonfull": true,
+        "median_ms": 0.13081
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 34560,
+        "proposed_nonfull": true,
+        "median_ms": 0.6143
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          423
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 34560,
+        "proposed_nonfull": true,
+        "median_ms": 12.40093
+      }
+    }
+  },
+  {
+    "id": "control-nested",
+    "kind": "nested",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          34,
+          640,
+          434
+        ],
+        "exact": false,
+        "max_edge_error": 13,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 15360,
+        "proposed_nonfull": true,
+        "median_ms": 0.15936
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          34,
+          640,
+          434
+        ],
+        "exact": false,
+        "max_edge_error": 13,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 15360,
+        "proposed_nonfull": true,
+        "median_ms": 0.76549
+      },
+      "robust_line": {
+        "box": [
+          0,
+          34,
+          640,
+          434
+        ],
+        "exact": false,
+        "max_edge_error": 13,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 15360,
+        "proposed_nonfull": true,
+        "median_ms": 18.5571
+      }
+    }
+  },
+  {
+    "id": "control-unlike-bars",
+    "kind": "heterogeneous",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          454
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.13125
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          454
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.57335
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          454
+        ],
+        "exact": false,
+        "max_edge_error": 31,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 11.62825
+      }
+    }
+  },
+  {
+    "id": "control-edge-touch",
+    "kind": "negative",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          1,
+          640,
+          400
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 640,
+        "proposed_nonfull": true,
+        "median_ms": 0.14033
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.55447
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          400
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 10.46525
+      }
+    }
+  },
+  {
+    "id": "photo-bark-source",
+    "kind": "raw",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          480,
+          640
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.14611
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          480,
+          640
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.7574
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          480,
+          640
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 12.36199
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          0,
+          480,
+          640
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "returncode": 0,
+        "process_ms": 126.715
+      }
+    }
+  },
+  {
+    "id": "photo-bark-black",
+    "kind": "black",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          480,
+          663
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.13014
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          480,
+          663
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.59188
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          480,
+          663
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 17.32671
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          480,
+          662
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 960,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 229.407
+      }
+    }
+  },
+  {
+    "id": "photo-bark-jpeg",
+    "kind": "jpeg",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          15,
+          480,
+          673
+        ],
+        "exact": false,
+        "max_edge_error": 10,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.15326
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          17,
+          480,
+          665
+        ],
+        "exact": false,
+        "max_edge_error": 6,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.67317
+      },
+      "robust_line": {
+        "box": [
+          0,
+          17,
+          480,
+          665
+        ],
+        "exact": false,
+        "max_edge_error": 6,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 13.73305
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          480,
+          662
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 960,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 144.942
+      }
+    }
+  },
+  {
+    "id": "photo-bark-white",
+    "kind": "white",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          24,
+          0,
+          504,
+          640
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.15443
+      },
+      "opencv_tolerance": {
+        "box": [
+          24,
+          0,
+          504,
+          640
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.75738
+      },
+      "robust_line": {
+        "box": [
+          24,
+          0,
+          504,
+          640
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 13.61509
+      }
+    }
+  },
+  {
+    "id": "photo-bark-blue",
+    "kind": "blue",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          17,
+          29,
+          497,
+          669
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.15255
+      },
+      "opencv_tolerance": {
+        "box": [
+          17,
+          29,
+          497,
+          669
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.76386
+      },
+      "robust_line": {
+        "box": [
+          17,
+          29,
+          497,
+          669
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 14.64078
+      }
+    }
+  },
+  {
+    "id": "photo-bark-alpha",
+    "kind": "alpha",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          21,
+          16,
+          501,
+          656
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.08522
+      },
+      "opencv_tolerance": {
+        "box": [
+          21,
+          16,
+          501,
+          656
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.37833
+      },
+      "robust_line": {
+        "box": [
+          21,
+          16,
+          501,
+          656
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 3.7471
+      }
+    }
+  },
+  {
+    "id": "photo-clouds-source",
+    "kind": "raw",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.11811
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.56895
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 11.46053
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          0,
+          640,
+          350
+        ],
+        "exact": false,
+        "max_edge_error": 77,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 49280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 199.952
+      }
+    }
+  },
+  {
+    "id": "photo-clouds-black",
+    "kind": "black",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          450
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.17899
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          450
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.79991
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          450
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 14.87834
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          372
+        ],
+        "exact": false,
+        "max_edge_error": 78,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 50560,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 101.268
+      }
+    }
+  },
+  {
+    "id": "photo-clouds-jpeg",
+    "kind": "jpeg",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          16,
+          640,
+          456
+        ],
+        "exact": false,
+        "max_edge_error": 7,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.10086
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          455
+        ],
+        "exact": false,
+        "max_edge_error": 5,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.46996
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          450
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 12.09996
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          316
+        ],
+        "exact": false,
+        "max_edge_error": 134,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 86400,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 137.654
+      }
+    }
+  },
+  {
+    "id": "photo-clouds-white",
+    "kind": "white",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          24,
+          0,
+          664,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.09315
+      },
+      "opencv_tolerance": {
+        "box": [
+          24,
+          0,
+          664,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.74206
+      },
+      "robust_line": {
+        "box": [
+          24,
+          0,
+          664,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 15.39457
+      }
+    }
+  },
+  {
+    "id": "photo-clouds-blue",
+    "kind": "blue",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          17,
+          29,
+          657,
+          456
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.15523
+      },
+      "opencv_tolerance": {
+        "box": [
+          17,
+          29,
+          657,
+          456
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 1.14694
+      },
+      "robust_line": {
+        "box": [
+          17,
+          29,
+          657,
+          456
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 13.37869
+      }
+    }
+  },
+  {
+    "id": "photo-clouds-alpha",
+    "kind": "alpha",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          21,
+          16,
+          661,
+          443
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.12293
+      },
+      "opencv_tolerance": {
+        "box": [
+          21,
+          16,
+          661,
+          443
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.41225
+      },
+      "robust_line": {
+        "box": [
+          21,
+          16,
+          661,
+          443
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 2.95292
+      }
+    }
+  },
+  {
+    "id": "radishes-source",
+    "kind": "raw",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          512
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.1417
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          512
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.66812
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          512
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 12.66329
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          0,
+          640,
+          512
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "returncode": 0,
+        "process_ms": 109.856
+      }
+    }
+  },
+  {
+    "id": "radishes-black",
+    "kind": "black",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          535
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.14295
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          535
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.70216
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          535
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 14.70621
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          534
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 129.2
+      }
+    }
+  },
+  {
+    "id": "radishes-jpeg",
+    "kind": "jpeg",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          15,
+          640,
+          545
+        ],
+        "exact": false,
+        "max_edge_error": 10,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.1785
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          16,
+          640,
+          537
+        ],
+        "exact": false,
+        "max_edge_error": 7,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.74888
+      },
+      "robust_line": {
+        "box": [
+          0,
+          16,
+          640,
+          537
+        ],
+        "exact": false,
+        "max_edge_error": 7,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 18.8271
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          534
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 92.302
+      }
+    }
+  },
+  {
+    "id": "radishes-white",
+    "kind": "white",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          24,
+          0,
+          664,
+          512
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.10996
+      },
+      "opencv_tolerance": {
+        "box": [
+          24,
+          0,
+          664,
+          512
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.56115
+      },
+      "robust_line": {
+        "box": [
+          24,
+          0,
+          664,
+          512
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 14.17153
+      }
+    }
+  },
+  {
+    "id": "radishes-blue",
+    "kind": "blue",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          17,
+          29,
+          657,
+          541
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.18394
+      },
+      "opencv_tolerance": {
+        "box": [
+          17,
+          29,
+          657,
+          541
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.8204
+      },
+      "robust_line": {
+        "box": [
+          17,
+          29,
+          657,
+          541
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 15.88613
+      }
+    }
+  },
+  {
+    "id": "radishes-alpha",
+    "kind": "alpha",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          21,
+          16,
+          661,
+          528
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.14021
+      },
+      "opencv_tolerance": {
+        "box": [
+          21,
+          16,
+          661,
+          528
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.44996
+      },
+      "robust_line": {
+        "box": [
+          21,
+          16,
+          661,
+          528
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 4.02217
+      }
+    }
+  },
+  {
+    "id": "rose-source",
+    "kind": "raw",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.08216
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.49179
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 11.66501
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          0,
+          640,
+          426
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 640,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 112.539
+      }
+    }
+  },
+  {
+    "id": "rose-black",
+    "kind": "black",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          450
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.12049
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          450
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.60802
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          450
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 11.90527
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          450
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 640,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 112.055
+      }
+    }
+  },
+  {
+    "id": "rose-jpeg",
+    "kind": "jpeg",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          15,
+          640,
+          465
+        ],
+        "exact": false,
+        "max_edge_error": 15,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.17173
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          21,
+          640,
+          456
+        ],
+        "exact": false,
+        "max_edge_error": 6,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.58587
+      },
+      "robust_line": {
+        "box": [
+          0,
+          21,
+          640,
+          451
+        ],
+        "exact": false,
+        "max_edge_error": 2,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 12.20531
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          450
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 640,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 105.72
+      }
+    }
+  },
+  {
+    "id": "rose-white",
+    "kind": "white",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          24,
+          0,
+          664,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.10481
+      },
+      "opencv_tolerance": {
+        "box": [
+          24,
+          0,
+          664,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.67978
+      },
+      "robust_line": {
+        "box": [
+          24,
+          0,
+          664,
+          427
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 10.75651
+      }
+    }
+  },
+  {
+    "id": "rose-blue",
+    "kind": "blue",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          17,
+          29,
+          657,
+          456
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.12729
+      },
+      "opencv_tolerance": {
+        "box": [
+          17,
+          29,
+          657,
+          456
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.64016
+      },
+      "robust_line": {
+        "box": [
+          17,
+          29,
+          657,
+          456
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 12.68066
+      }
+    }
+  },
+  {
+    "id": "rose-alpha",
+    "kind": "alpha",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          21,
+          16,
+          661,
+          443
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.11979
+      },
+      "opencv_tolerance": {
+        "box": [
+          21,
+          16,
+          661,
+          443
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.35708
+      },
+      "robust_line": {
+        "box": [
+          21,
+          16,
+          661,
+          443
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 2.70027
+      }
+    }
+  },
+  {
+    "id": "ui-fedora-source",
+    "kind": "raw",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.09825
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.42469
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 8.66496
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "returncode": 0,
+        "process_ms": 129.823
+      }
+    }
+  },
+  {
+    "id": "ui-fedora-black",
+    "kind": "black",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          383
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.1383
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          383
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.62492
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          383
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 10.29075
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          382
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 101.898
+      }
+    }
+  },
+  {
+    "id": "ui-fedora-jpeg",
+    "kind": "jpeg",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          15,
+          640,
+          385
+        ],
+        "exact": false,
+        "max_edge_error": 8,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.07952
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          16,
+          640,
+          385
+        ],
+        "exact": false,
+        "max_edge_error": 7,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.49444
+      },
+      "robust_line": {
+        "box": [
+          0,
+          16,
+          640,
+          384
+        ],
+        "exact": false,
+        "max_edge_error": 7,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 10.76999
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          382
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 82.023
+      }
+    }
+  },
+  {
+    "id": "ui-fedora-white",
+    "kind": "white",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          24,
+          0,
+          664,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.11409
+      },
+      "opencv_tolerance": {
+        "box": [
+          24,
+          0,
+          664,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.52536
+      },
+      "robust_line": {
+        "box": [
+          24,
+          0,
+          664,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 10.23061
+      }
+    }
+  },
+  {
+    "id": "ui-fedora-blue",
+    "kind": "blue",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          17,
+          29,
+          657,
+          389
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.15698
+      },
+      "opencv_tolerance": {
+        "box": [
+          17,
+          29,
+          657,
+          389
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.63755
+      },
+      "robust_line": {
+        "box": [
+          17,
+          29,
+          657,
+          389
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 11.64243
+      }
+    }
+  },
+  {
+    "id": "ui-fedora-alpha",
+    "kind": "alpha",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          21,
+          16,
+          661,
+          376
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.11043
+      },
+      "opencv_tolerance": {
+        "box": [
+          21,
+          16,
+          661,
+          376
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.23452
+      },
+      "robust_line": {
+        "box": [
+          21,
+          16,
+          661,
+          376
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 1.94132
+      }
+    }
+  },
+  {
+    "id": "ui-ubuntu-source",
+    "kind": "raw",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 0.11047
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          2,
+          640,
+          360
+        ],
+        "exact": false,
+        "max_edge_error": 2,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "median_ms": 0.46311
+      },
+      "robust_line": {
+        "box": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "median_ms": 9.48227
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": false,
+        "returncode": 0,
+        "process_ms": 113.299
+      }
+    }
+  },
+  {
+    "id": "ui-ubuntu-black",
+    "kind": "black",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          23,
+          640,
+          383
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.12551
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          383
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.65602
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          383
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 11.58695
+      },
+      "ffmpeg_black": {
+        "box": [
+          0,
+          24,
+          640,
+          382
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 1280,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 103.082
+      }
+    }
+  },
+  {
+    "id": "ui-ubuntu-jpeg",
+    "kind": "jpeg",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          0,
+          18,
+          640,
+          385
+        ],
+        "exact": false,
+        "max_edge_error": 5,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.09661
+      },
+      "opencv_tolerance": {
+        "box": [
+          0,
+          23,
+          640,
+          384
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.45984
+      },
+      "robust_line": {
+        "box": [
+          0,
+          23,
+          640,
+          384
+        ],
+        "exact": false,
+        "max_edge_error": 1,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 9.39114
+      },
+      "ffmpeg_black": {
+        "box": [
+          4,
+          28,
+          640,
+          382
+        ],
+        "exact": false,
+        "max_edge_error": 5,
+        "within2": false,
+        "omitted_declared_rectangle_pixels": 5256,
+        "proposed_nonfull": true,
+        "returncode": 0,
+        "process_ms": 165.024
+      }
+    }
+  },
+  {
+    "id": "ui-ubuntu-white",
+    "kind": "white",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          24,
+          0,
+          664,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.07484
+      },
+      "opencv_tolerance": {
+        "box": [
+          24,
+          0,
+          664,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.41387
+      },
+      "robust_line": {
+        "box": [
+          24,
+          0,
+          664,
+          360
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 10.21923
+      }
+    }
+  },
+  {
+    "id": "ui-ubuntu-blue",
+    "kind": "blue",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          17,
+          29,
+          657,
+          389
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.12527
+      },
+      "opencv_tolerance": {
+        "box": [
+          17,
+          29,
+          657,
+          389
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.58101
+      },
+      "robust_line": {
+        "box": [
+          17,
+          29,
+          657,
+          389
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 10.37446
+      }
+    }
+  },
+  {
+    "id": "ui-ubuntu-alpha",
+    "kind": "alpha",
+    "methods": {
+      "pillow_exact": {
+        "box": [
+          21,
+          16,
+          661,
+          376
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.0936
+      },
+      "opencv_tolerance": {
+        "box": [
+          21,
+          16,
+          661,
+          376
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 0.30121
+      },
+      "robust_line": {
+        "box": [
+          21,
+          16,
+          661,
+          376
+        ],
+        "exact": true,
+        "max_edge_error": 0,
+        "within2": true,
+        "omitted_declared_rectangle_pixels": 0,
+        "proposed_nonfull": true,
+        "median_ms": 2.33494
+      }
+    }
+  }
+]
