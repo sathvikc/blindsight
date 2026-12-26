@@ -15,6 +15,7 @@ from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import measure_color_regions, render_color_regions
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
+from .region_retention import measure_region_retention, render_region_retention
 from .modules import REGISTRY, codes
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
@@ -25,7 +26,7 @@ def _build_parser() -> argparse.ArgumentParser:
         prog="blindsight",
         description="Turn an image into a structured text descriptor for LLMs.",
     )
-    parser.add_argument("image", help="path to the input image (saved location JSON for --map-region)")
+    parser.add_argument("image", help="path to the input image (saved location JSON for --map-region or --measure-retention)")
     pair = parser.add_mutually_exclusive_group()
     pair.add_argument("--locate-in", metavar="REFERENCE",
                       help="opt-in: locate a whole input query in a reference image")
@@ -39,6 +40,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: report native RGB pixel occupancy and connected regions")
     pair.add_argument("--map-region", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="map a normalized region using saved location/comparison JSON")
+    pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
+                      help="estimate reference-region geometry retained in a located query using saved JSON")
     parser.add_argument("--map-direction", choices=DIRECTIONS, default=None,
                         help="mapping direction (default query_to_reference)")
     parser.add_argument("--map-crop", metavar="CROP_JSON",
@@ -91,9 +94,32 @@ def main(argv: list[str] | None = None) -> int:
     if args.measure_color is None and (args.color_tolerance is not None or args.color_min_pixels is not None):
         print("error: color options require --measure-color", file=sys.stderr)
         return 2
-    if args.map_region is None and (args.map_direction is not None or args.map_crop is not None):
+    if args.map_region is None and (args.map_direction is not None or (args.map_crop is not None and args.measure_retention is None)):
         print("error: mapping options require --map-region", file=sys.stderr)
         return 2
+    if args.measure_retention is not None:
+        if (args.modules is not None or args.max_chars is not None
+                or args.codes_backend != "opencv" or args.enable_plugins
+                or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
+                or args.frame_index != 0 or args.coordinate_frame != "native"
+                or args.ocr_order != "spatial"):
+            print("error: --measure-retention does not accept extraction options", file=sys.stderr)
+            return 2
+        try:
+            result = measure_region_retention(_mapping_json(args.image), args.measure_retention,
+                crop=_mapping_json(args.map_crop) if args.map_crop is not None else None)
+            rendered = json.dumps(result, indent=2) if args.format == "json" else render_region_retention(result)
+            if args.output:
+                with open(args.output, "w", encoding="utf-8") as fh:
+                    fh.write(rendered + "\n")
+                print(f"wrote {args.format} region retention to {args.output}", file=sys.stderr)
+            else:
+                print(rendered)
+        except (OSError, ValueError) as exc:
+            print(f"error: could not measure retention: {exc}", file=sys.stderr)
+            return 1
+        return 0
+
     if args.map_region is not None:
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins

@@ -188,23 +188,10 @@ def _enclose(value: float, dimension: int, *, upper: bool) -> int:
     return -(-n//denominator) if upper else n//denominator
 
 
-def map_region(location: dict[str, Any], region: list[float] | tuple[float, ...], *,
-               direction: str = "query_to_reference", crop: dict[str, Any] | None = None) -> dict[str, Any]:
-    """Map one supplied rectangle using a measured location; perform no image I/O.
-
-    Accept locate_image JSON or a successful compare_images JSON. Coordinates
-    are normalized encoded-image edges (crop-local only when crop metadata is
-    supplied). The resulting rectangle encloses the estimated target polygon;
-    it is not a rotated crop or a guaranteed bound on alignment error.
-    """
-    if direction not in DIRECTIONS:
-        raise ValueError("direction must be query_to_reference or reference_to_query")
-    region = _box(region)
+def _validated_location(location, abstain):
+    """Shared supplied-evidence checks; preserve the original mapper refusals."""
     if not isinstance(location, dict):
         raise ValueError("location must be a measured location or comparison object")
-
-    def abstain(reason, **details):
-        return {"status": "abstain", "direction": direction, "reason": reason, **details}
 
     if "location" in location:
         if location.get("status") == "abstain":
@@ -227,7 +214,28 @@ def map_region(location: dict[str, Any], region: list[float] | tuple[float, ...]
         return abstain("unsupported_location_method")
     if any(key in location for key in ("query_source_frame", "reference_source_frame")):
         return abstain("unsupported_source_frame")
-    query, reference, matrix, det, residual = _geometry(location)
+    return _geometry(location)
+
+
+def map_region(location: dict[str, Any], region: list[float] | tuple[float, ...], *,
+               direction: str = "query_to_reference", crop: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Map one supplied rectangle using a measured location; perform no image I/O.
+
+    Accept locate_image JSON or a successful compare_images JSON. Coordinates
+    are normalized encoded-image edges (crop-local only when crop metadata is
+    supplied). The resulting rectangle encloses the estimated target polygon;
+    it is not a rotated crop or a guaranteed bound on alignment error.
+    """
+    if direction not in DIRECTIONS:
+        raise ValueError("direction must be query_to_reference or reference_to_query")
+    region = _box(region)
+    def abstain(reason, **details):
+        return {"status": "abstain", "direction": direction, "reason": reason, **details}
+
+    resolved = _validated_location(location, abstain)
+    if isinstance(resolved, dict):
+        return resolved
+    query, reference, matrix, det, residual = resolved
     source, target = (query, reference) if direction == DIRECTIONS[0] else (reference, query)
     if crop is not None:
         region = _box(_crop_source_region(crop, region, source))

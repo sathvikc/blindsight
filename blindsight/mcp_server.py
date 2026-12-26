@@ -36,6 +36,7 @@ from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import measure_color_regions, render_color_regions
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
+from .region_retention import measure_region_retention, render_region_retention
 from .modules import codes, load_registry
 from .modules.ocr import ORDER_NOTICE
 from .mcp_schemas import OUTPUT_SCHEMAS
@@ -337,6 +338,29 @@ _TOOLS: list[dict[str, Any]] = [
                            "description": "Normalized source edges [x0,y0,x1,y1], crop-local if crop supplied."},
                 "direction": {"type": "string", "enum": list(DIRECTIONS), "default": DIRECTIONS[0]},
                 "crop": {"type": "object", "description": "Optional native inspect_region JSON or its region metadata."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["location", "region"],
+            "additionalProperties": False,
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "measure_region_retention",
+        "description": (
+            "Estimate how much of a supplied reference (master) rectangle lies inside the located query "
+            "(derivative), using existing locate_image or successful compare_images JSON. No image I/O. "
+            "Reports full/partial/outside/indeterminate geometry and a boundary sensitivity guard, "
+            "not pixel agreement, provenance or an alignment error bound."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "location": {"type": "object", "description": "Existing location or successful comparison JSON."},
+                "region": {"type": "array", "minItems": 4, "maxItems": 4,
+                           "items": {"type": "number", "minimum": 0, "maximum": 1},
+                           "description": "Reference normalized edges [x0,y0,x1,y1], crop-local if crop supplied."},
+                "crop": {"type": "object", "description": "Optional native reference inspect_region JSON or region metadata."},
                 "format": _FORMAT_PROP,
             },
             "required": ["location", "region"],
@@ -745,6 +769,19 @@ def _tool_map_region(args: dict[str, Any], *, native=False) -> str | dict:
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_region_mapping(result)
 
 
+def _tool_measure_region_retention(args: dict[str, Any], *, native=False) -> str | dict:
+    if set(args) - {"location", "region", "crop", "format"}:
+        raise SourceError("measure_region_retention accepts only location, region, crop and format")
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    try:
+        result = measure_region_retention(args["location"], args["region"], crop=args.get("crop"))
+    except ValueError as exc:
+        raise SourceError(str(exc)) from exc
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_region_retention(result)
+
+
 _TOOL_HANDLERS = {
     "describe_image": _tool_describe_image,
     "read_text": _tool_read_text,
@@ -756,6 +793,7 @@ _TOOL_HANDLERS = {
     "measure_viewport_overlap": _tool_measure_viewport_overlap,
     "measure_color_regions": _tool_measure_color_regions,
     "map_region": _tool_map_region,
+    "measure_region_retention": _tool_measure_region_retention,
 }
 
 

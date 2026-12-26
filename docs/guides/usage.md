@@ -46,6 +46,10 @@ Use `blindsight crop.jpg --locate-in original.jpg -f json` or `locate_image("cro
 
 Use `blindsight query.jpg --compare-to reference.jpg -f json` or `compare_images("query.jpg", "reference.jpg")`. This is separate from the strict locator and returns supported local residual regions or abstains. See [the result contract and sensitivity limits](../reference/image-changes.md).
 
+## Check geometric crop retention
+
+After locating a derivative in its master, use [`measure_region_retention`](../reference/region-retention.md) on a caller-selected master rectangle to distinguish fully retained, partial, outside and indeterminate geometry. It reuses the saved measurement without image I/O and does not measure pixel agreement.
+
 ## Output budgets and crop coordinates
 
 Full text remains the default. To bound the text passed to a model, use `descriptor.to_text(max_chars=1200)`, `blindsight image.png --max-chars 1200`, or the MCP `describe_image` / `inspect_region` argument `max_chars: 1200`.

@@ -44,7 +44,7 @@ claude mcp add blindsight -- /absolute/path/to/blindsight/.venv/bin/python -m bl
 
 Either way, to also load [third-party plugin modules](../reference/plugins.md) in the server, set `BLINDSIGHT_ENABLE_PLUGINS=1` in the client's `env` block for this server.
 
-Ten tools: start with an overview and request details as needed; use explicit location or change comparison for two images.
+Eleven tools: start with an overview and request details as needed; use explicit location or change comparison for two images.
 
 | Tool | What it does |
 |---|---|
@@ -57,13 +57,14 @@ Ten tools: start with an overview and request details as needed; use explicit lo
 | `measure_viewport_overlap` | Measure witnessed vertical displacement between two same-size local screenshot rasters; no stitching ([contract](../reference/viewport-overlap.md)) |
 | `measure_color_regions` | Count pixels and list connected regions of an explicit RGB color in a local still raster ([contract](../reference/color-regions.md)) |
 | `map_region` | Map one supplied rectangle using an existing measured location; get an estimated polygon and enclosing native crop arguments without image decoding ([contract](../reference/region-mapping.md)) |
+| `measure_region_retention` | Estimate the fraction of a reference region inside a located query; distinguish partial/outside/indeterminate geometry from unmeasured pixel agreement ([contract](../reference/region-retention.md)) |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
 Use `inspect_region` when the overview cannot resolve small details. Set `ocr_order: "engine"` on describe, read or crop to preserve the actual Tesseract sequence instead of spatial block sorting; it is not verified human order. For photo-viewer coordinates, set `coordinate_frame: "display"` on both the initial request and crop (still JPEG/PNG/single-page classic TIFF only). Missing or uncertain output is not proof a feature is absent. The server accepts explicit file paths, URLs and inline images, so use it only with trusted clients and appropriate file/network permissions. Decoded URLs are never automatically opened. See [output budgets and coordinate conventions](usage.md#output-budgets-and-crop-coordinates).
 
 ## Machine-readable results
 
-Use `format: "json"` when your code needs exact measured fields. After negotiating MCP `2025-06-18`, the eight tools that support JSON also return the same object as native `result.structuredContent`. The original pretty-printed JSON remains in `result.content[0].text` for clients that render it. Text requests are unchanged; clients using `2025-03-26` or `2024-11-05` still receive only the old text block. Python `to_json()` and CLI `-f json` are unchanged.
+Use `format: "json"` when your code needs exact measured fields. After negotiating MCP `2025-06-18`, the nine tools that support JSON also return the same object as native `result.structuredContent`. The original pretty-printed JSON remains in `result.content[0].text` for clients that render it. Text requests are unchanged; clients using `2025-03-26` or `2024-11-05` still receive only the old text block. Python `to_json()` and CLI `-f json` are unchanged.
 
 For a client that discovers and validates tool output schemas, set this server's environment variable:
 
@@ -78,7 +79,7 @@ For a client that discovers and validates tool output schemas, set this server's
 }
 ```
 
-In this opt-in mode, a modern session advertises an `outputSchema` for each of the eight JSON tools and defaults them to JSON. Explicit text requests fail instead of returning an invalid schema result; `max_chars` is text-only. `read_text` and `capabilities` remain text tools. Older negotiated versions ignore the opt-in. For machine-readable OCR, request `describe_image` with `modules: ["ocr", "tables"]`. To use compact text and native JSON in the same session, omit the environment variable; the normal tool definitions do not advertise an output schema because an ordinary successful text call has no structured result.
+In this opt-in mode, a modern session advertises an `outputSchema` for each of the nine JSON tools and defaults them to JSON. Explicit text requests fail instead of returning an invalid schema result; `max_chars` is text-only. `read_text` and `capabilities` remain text tools. Older negotiated versions ignore the opt-in. For machine-readable OCR, request `describe_image` with `modules: ["ocr", "tables"]`. To use compact text and native JSON in the same session, omit the environment variable; the normal tool definitions do not advertise an output schema because an ordinary successful text call has no structured result.
 
 For example, after initialization, send:
 

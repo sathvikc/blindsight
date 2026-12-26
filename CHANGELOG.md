@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.27.0] — Unreleased
+
+### Added
+
+- Estimate whether a caller-selected master rectangle is geometrically fully retained, partly visible, outside or indeterminate in a located derivative with `measure_region_retention` (Python, saved-JSON CLI, and MCP). Returns a clipped estimated polygon and visible area fraction, with a boundary-sensitivity guard. Does not measure required-region pixel agreement, change the alignment detector, or alter existing mapping behavior. [Usage and limits](docs/reference/region-retention.md).
+
 ## [0.26.0] — Unreleased
 
 ### Added

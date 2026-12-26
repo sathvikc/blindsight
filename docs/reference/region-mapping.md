@@ -59,3 +59,5 @@ For older negotiated revisions, parse the JSON text result instead of reading `s
 - For comparison, pass a successful comparison object and one of its emitted `query_bbox` rectangles, or another explicitly supplied rectangle. A truncated region list does not establish missing regions. Viewport overlap and unrelated detector payloads are not accepted as location transforms. This utility does not infer semantic correspondences, identity or unique origin.
 
 See [real-source composition verification](../../benchmark/region-composition/README.md) for installed transport parity, independent arithmetic and observed limitations.
+
+For estimated *partial* coverage of a master rectangle, use the separate [region-retention query](region-retention.md). It clips its own geometry explicitly rather than changing this mapper's outside refusal.

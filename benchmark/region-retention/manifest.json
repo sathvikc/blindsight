@@ -1,0 +1,659 @@
+{
+  "sources": [
+    {
+      "id": "yellowstone",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/lower-yellowstone-falls",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/yellowstonefalls.jpg?itok=8ErxWdw9",
+      "source_sha256": "ef81d1f0c3a29ab768ca01f2710b4696276cf9a3fba04c29f7322ead298874b4",
+      "source_size": [
+        1000,
+        737
+      ],
+      "decoded_size": [
+        1336,
+        984
+      ]
+    },
+    {
+      "id": "appalachian",
+      "family": "USGS",
+      "page": "https://www.usgs.gov/media/images/waterfall-appalachian-forest",
+      "credit": "USGS public-domain photograph",
+      "kind": "photo",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/Austin-Water.jpg?itok=H7WJjpKI",
+      "source_sha256": "12d8b3a4d4e50fca863ff79a815ff0258ae56ec021e8d2aadf5bd930d5d86e7f",
+      "source_size": [
+        1000,
+        664
+      ],
+      "decoded_size": [
+        1336,
+        887
+      ]
+    },
+    {
+      "id": "blue-marble-map",
+      "family": "NASA",
+      "page": "https://svs.gsfc.nasa.gov/3525/",
+      "credit": "NASA GSFC SVS scientific visualization; source and related credits on page",
+      "kind": "graphic",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a003500/a003525/Sea_Ice_Poster_2009_12_08_lg-2736_print.jpg?w=1024&h=768&fit=clip",
+      "source_sha256": "4eab049f4a9c0a72c15fb501dead1b3b32904ec5d6d2b551e5ec15b054882560",
+      "source_size": [
+        1000,
+        750
+      ],
+      "decoded_size": [
+        1024,
+        768
+      ]
+    },
+    {
+      "id": "loc-window",
+      "family": "LOC",
+      "page": "https://blogs.loc.gov/thesignal/2018/05/iiif-at-the-library-of-congress/",
+      "item": "https://www.loc.gov/item/98688370/",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701p:rr000950/15800,4700,2200,1450/1100,/0/default.jpg",
+      "credit": "G.W. & C.B. Colton & Co., 1883 railroad map; Library of Congress Geography and Map Division. 1883 publication; no images redistributed. Item-level rights page could not be reopened in this run.",
+      "source_sha256": "59956e16734e2e135250aefa64e494d89d2bff7571b96728e2491a93e4c6068b",
+      "decoded_size": [
+        1100,
+        725
+      ]
+    },
+    {
+      "id": "loc-published-crop",
+      "family": "LOC",
+      "page": "https://blogs.loc.gov/thesignal/2018/05/iiif-at-the-library-of-congress/",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701p:rr000950/16374,5055,1342,732/532,/0/default.jpg",
+      "credit": "Same 1883 map, independently published crop in LOC article.",
+      "source_sha256": "8788c12aab1e125fd806596221ba5c798f6ad2cd4f126548cadd7eadc2db8b91",
+      "decoded_size": [
+        532,
+        290
+      ]
+    }
+  ],
+  "generation": {
+    "opencv": "4.14.0",
+    "interpolation": "INTER_LINEAR | WARP_INVERSE_MAP; known edge coordinates distinct from pixel center sampling",
+    "truth": "OpenCV intersection of literal transform and reference ROI, not an independently estimated registration. Edge-touch exact zero. Freeze before matching."
+  },
+  "pairs": [
+    {
+      "id": "pair-00",
+      "query": "q00.jpg",
+      "reference": "r00.jpg",
+      "query_hash": "8788c12aab1e125fd806596221ba5c798f6ad2cd4f126548cadd7eadc2db8b91",
+      "reference_hash": "59956e16734e2e135250aefa64e494d89d2bff7571b96728e2491a93e4c6068b",
+      "query_size": [
+        532,
+        290
+      ],
+      "reference_size": [
+        1100,
+        725
+      ],
+      "family": "LOC",
+      "kind": "published",
+      "operation": "locate",
+      "notes": "IIIF native bounds as published in LOC blog; decoded dimensions verified, exact independent box labels 1, .58, 0, 0.",
+      "literal_query_to_reference_pixel_edges": [
+        [
+          1.2612781954887218,
+          0.0,
+          287.0
+        ],
+        [
+          0.0,
+          1.2620689655172415,
+          177.5
+        ]
+      ],
+      "regions": [
+        {
+          "id": "full_interior",
+          "reference_box_pixels": [
+            400,
+            250,
+            550,
+            360
+          ],
+          "truth": "fully_retained",
+          "fraction": 1.0
+        },
+        {
+          "id": "partial_right",
+          "reference_box_pixels": [
+            900,
+            350,
+            1000,
+            450
+          ],
+          "truth": "partial",
+          "fraction": 0.58
+        },
+        {
+          "id": "outside_left",
+          "reference_box_pixels": [
+            25,
+            150,
+            125,
+            250
+          ],
+          "truth": "outside",
+          "fraction": 0.0
+        },
+        {
+          "id": "edge_contact",
+          "reference_box_pixels": [
+            958,
+            350,
+            1000,
+            450
+          ],
+          "truth": "outside",
+          "fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pair-01",
+      "query": "q01.png",
+      "reference": "r01.png",
+      "query_hash": "e865e6307acfbc782f568517901a17574092bd8697fbfbb061a3de93d43d25a4",
+      "reference_hash": "cf3bee8e8234363ce7d8d93432732d091dfff6dda7265c42ae0851e8840b41e6",
+      "query_size": [
+        410,
+        310
+      ],
+      "reference_size": [
+        1336,
+        984
+      ],
+      "family": "USGS",
+      "kind": "controlled",
+      "operation": "locate",
+      "notes": "",
+      "literal_query_to_reference_pixel_edges": [
+        [
+          1.0797899017924304,
+          0.2098898949141993,
+          299.8551601016467
+        ],
+        [
+          -0.2098898949141993,
+          1.0797899017924304,
+          155.06504999656087
+        ]
+      ],
+      "regions": [
+        {
+          "id": "full_interior",
+          "reference_box_pixels": [
+            518,
+            249,
+            588,
+            309
+          ],
+          "truth": "fully_retained",
+          "fraction": 1.0
+        },
+        {
+          "id": "partial_crossing",
+          "reference_box_pixels": [
+            715,
+            188,
+            835,
+            284
+          ],
+          "truth": "partial",
+          "fraction": 0.500238037109375
+        },
+        {
+          "id": "outside_corner",
+          "reference_box_pixels": [
+            5,
+            5,
+            65,
+            65
+          ],
+          "truth": "outside",
+          "fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pair-02",
+      "query": "q04.png",
+      "reference": "r01.png",
+      "query_hash": "0715cbd1bca53a79b36c7eccb0cd5da211f9ec8bf41abdd395e54ed63cdfa3e3",
+      "reference_hash": "cf3bee8e8234363ce7d8d93432732d091dfff6dda7265c42ae0851e8840b41e6",
+      "query_size": [
+        410,
+        310
+      ],
+      "reference_size": [
+        1336,
+        984
+      ],
+      "family": "USGS",
+      "kind": "edited",
+      "operation": "compare",
+      "notes": "Geometry known, opaque edit at center. Pixel agreement inside required region is not inferred.",
+      "literal_query_to_reference_pixel_edges": [
+        [
+          1.0797899017924304,
+          0.2098898949141993,
+          299.8551601016467
+        ],
+        [
+          -0.2098898949141993,
+          1.0797899017924304,
+          155.06504999656087
+        ]
+      ],
+      "regions": [
+        {
+          "id": "full_interior",
+          "reference_box_pixels": [
+            518,
+            249,
+            588,
+            309
+          ],
+          "truth": "fully_retained",
+          "fraction": 1.0
+        },
+        {
+          "id": "partial_crossing",
+          "reference_box_pixels": [
+            715,
+            188,
+            835,
+            284
+          ],
+          "truth": "partial",
+          "fraction": 0.500238037109375
+        },
+        {
+          "id": "outside_corner",
+          "reference_box_pixels": [
+            5,
+            5,
+            65,
+            65
+          ],
+          "truth": "outside",
+          "fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pair-03",
+      "query": "q05.jpg",
+      "reference": "r01.png",
+      "query_hash": "b7563d7a12ef0186c62a60613c73766612f9cb665833ab66bde51df70aa815f8",
+      "reference_hash": "cf3bee8e8234363ce7d8d93432732d091dfff6dda7265c42ae0851e8840b41e6",
+      "query_size": [
+        410,
+        310
+      ],
+      "reference_size": [
+        1336,
+        984
+      ],
+      "family": "USGS",
+      "kind": "tagged",
+      "operation": "locate",
+      "notes": "EXIF6 is not applied in native pairwise coordinates.",
+      "literal_query_to_reference_pixel_edges": [
+        [
+          1.0797899017924304,
+          0.2098898949141993,
+          299.8551601016467
+        ],
+        [
+          -0.2098898949141993,
+          1.0797899017924304,
+          155.06504999656087
+        ]
+      ],
+      "regions": [
+        {
+          "id": "full_interior",
+          "reference_box_pixels": [
+            518,
+            249,
+            588,
+            309
+          ],
+          "truth": "fully_retained",
+          "fraction": 1.0
+        },
+        {
+          "id": "partial_crossing",
+          "reference_box_pixels": [
+            715,
+            188,
+            835,
+            284
+          ],
+          "truth": "partial",
+          "fraction": 0.500238037109375
+        },
+        {
+          "id": "outside_corner",
+          "reference_box_pixels": [
+            5,
+            5,
+            65,
+            65
+          ],
+          "truth": "outside",
+          "fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pair-04",
+      "query": "q06.png",
+      "reference": "r01.png",
+      "query_hash": "56ef8ea61e12f1226d84b21a878441f62b3ed2f53a21f33fcfb172de33b86e5c",
+      "reference_hash": "cf3bee8e8234363ce7d8d93432732d091dfff6dda7265c42ae0851e8840b41e6",
+      "query_size": [
+        410,
+        310
+      ],
+      "reference_size": [
+        1336,
+        984
+      ],
+      "family": "USGS",
+      "kind": "unsupported",
+      "operation": "locate",
+      "notes": "Reflection is not a supported orientation-preserving similarity.",
+      "literal_query_to_reference_pixel_edges": null,
+      "regions": [
+        {
+          "id": "reflection_unsupported",
+          "reference_box_pixels": [
+            518,
+            249,
+            588,
+            309
+          ],
+          "truth": "indeterminate",
+          "fraction": null
+        }
+      ]
+    },
+    {
+      "id": "pair-05",
+      "query": "q01.png",
+      "reference": "r04.png",
+      "query_hash": "e865e6307acfbc782f568517901a17574092bd8697fbfbb061a3de93d43d25a4",
+      "reference_hash": "6d6f61d752cfda221339dbe86c9b1e61c767b16c434c91ecfc823a6f08df3f51",
+      "query_size": [
+        410,
+        310
+      ],
+      "reference_size": [
+        940,
+        650
+      ],
+      "family": "USGS",
+      "kind": "ambiguous",
+      "operation": "locate",
+      "notes": "Two witnessed exact translation placements.",
+      "literal_query_to_reference_pixel_edges": null,
+      "regions": [
+        {
+          "id": "ambiguous",
+          "reference_box_pixels": [
+            45,
+            45,
+            95,
+            95
+          ],
+          "truth": "indeterminate",
+          "fraction": null
+        }
+      ]
+    },
+    {
+      "id": "pair-06",
+      "query": "q02.png",
+      "reference": "r02.png",
+      "query_hash": "f6c743928bb0377d527963655709c0ad97eb59b23062c47f2fcc7e2ae5abb73d",
+      "reference_hash": "261c94debd210bf6e0056af4ded94c38a4d85e48df9f8e1ea17b4c8fc04a1d8c",
+      "query_size": [
+        260,
+        380
+      ],
+      "reference_size": [
+        1336,
+        887
+      ],
+      "family": "USGS",
+      "kind": "controlled",
+      "operation": "locate",
+      "notes": "",
+      "literal_query_to_reference_pixel_edges": [
+        [
+          0.95,
+          0.0,
+          410.025
+        ],
+        [
+          -0.0,
+          0.95,
+          170.025
+        ]
+      ],
+      "regions": [
+        {
+          "id": "full_interior",
+          "reference_box_pixels": [
+            498,
+            320,
+            568,
+            380
+          ],
+          "truth": "fully_retained",
+          "fraction": 1.0
+        },
+        {
+          "id": "partial_crossing",
+          "reference_box_pixels": [
+            597,
+            302,
+            717,
+            398
+          ],
+          "truth": "partial",
+          "fraction": 0.5002085367838541
+        },
+        {
+          "id": "outside_corner",
+          "reference_box_pixels": [
+            5,
+            5,
+            65,
+            65
+          ],
+          "truth": "outside",
+          "fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pair-07",
+      "query": "q03.png",
+      "reference": "r03.png",
+      "query_hash": "03b01ffe3ac1e0c8821d07f230452f36f3b1b3316cef9b1ddb392eda76d3c428",
+      "reference_hash": "102da63bf2e154d0fe6c8368c31a66855e090aa2a4a6e6805f1c61e43e215ab1",
+      "query_size": [
+        420,
+        290
+      ],
+      "reference_size": [
+        1024,
+        768
+      ],
+      "family": "NASA",
+      "kind": "controlled",
+      "operation": "locate",
+      "notes": "",
+      "literal_query_to_reference_pixel_edges": [
+        [
+          1.0370727576248946,
+          -0.16425618829224242,
+          300.0635917153337
+        ],
+        [
+          0.16425618829224242,
+          1.0370727576248946,
+          204.89933552704144
+        ]
+      ],
+      "regions": [
+        {
+          "id": "full_interior",
+          "reference_box_pixels": [
+            459,
+            359,
+            529,
+            419
+          ],
+          "truth": "fully_retained",
+          "fraction": 1.0
+        },
+        {
+          "id": "partial_crossing",
+          "reference_box_pixels": [
+            651,
+            376,
+            771,
+            472
+          ],
+          "truth": "partial",
+          "fraction": 0.5071551005045573
+        },
+        {
+          "id": "outside_corner",
+          "reference_box_pixels": [
+            5,
+            5,
+            65,
+            65
+          ],
+          "truth": "outside",
+          "fraction": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pair-08",
+      "query": "q01.png",
+      "reference": "r02.png",
+      "query_hash": "e865e6307acfbc782f568517901a17574092bd8697fbfbb061a3de93d43d25a4",
+      "reference_hash": "261c94debd210bf6e0056af4ded94c38a4d85e48df9f8e1ea17b4c8fc04a1d8c",
+      "query_size": [
+        410,
+        310
+      ],
+      "reference_size": [
+        1336,
+        887
+      ],
+      "family": "USGS",
+      "kind": "unrelated",
+      "operation": "locate",
+      "notes": "Independent waterfall photographs.",
+      "literal_query_to_reference_pixel_edges": null,
+      "regions": [
+        {
+          "id": "unrelated",
+          "reference_box_pixels": [
+            450,
+            230,
+            520,
+            280
+          ],
+          "truth": "indeterminate",
+          "fraction": null
+        }
+      ]
+    },
+    {
+      "id": "pair-09",
+      "query": "q00.jpg",
+      "reference": "r01.png",
+      "query_hash": "8788c12aab1e125fd806596221ba5c798f6ad2cd4f126548cadd7eadc2db8b91",
+      "reference_hash": "cf3bee8e8234363ce7d8d93432732d091dfff6dda7265c42ae0851e8840b41e6",
+      "query_size": [
+        532,
+        290
+      ],
+      "reference_size": [
+        1336,
+        984
+      ],
+      "family": "LOC/USGS",
+      "kind": "unrelated",
+      "operation": "locate",
+      "notes": "",
+      "literal_query_to_reference_pixel_edges": null,
+      "regions": [
+        {
+          "id": "unrelated",
+          "reference_box_pixels": [
+            450,
+            230,
+            520,
+            280
+          ],
+          "truth": "indeterminate",
+          "fraction": null
+        }
+      ]
+    },
+    {
+      "id": "pair-10",
+      "query": "q07.png",
+      "reference": "r03.png",
+      "query_hash": "3b747bb88c5dd1625894009e3b565b8444abaef6dcb5f873ab0989a35a67b2af",
+      "reference_hash": "102da63bf2e154d0fe6c8368c31a66855e090aa2a4a6e6805f1c61e43e215ab1",
+      "query_size": [
+        320,
+        240
+      ],
+      "reference_size": [
+        1024,
+        768
+      ],
+      "family": "NASA",
+      "kind": "blank",
+      "operation": "locate",
+      "notes": "",
+      "literal_query_to_reference_pixel_edges": null,
+      "regions": [
+        {
+          "id": "blank",
+          "reference_box_pixels": [
+            450,
+            230,
+            520,
+            280
+          ],
+          "truth": "indeterminate",
+          "fraction": null
+        }
+      ]
+    }
+  ]
+}

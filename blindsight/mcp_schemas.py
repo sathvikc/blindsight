@@ -192,6 +192,34 @@ _MAP_REGION = _object({
 ])
 
 
+_RETENTION_EVIDENCE = ["coordinate_frame", "reference_size", "query_size", "reference_bbox",
+                       "estimated_status", "estimated_visible_fraction", "visible_query_polygon",
+                       "guard_reference_working_px", "guarded_fraction_interval", "alignment_residual"]
+_RETENTION = _object({
+    "status": _enum("fully_retained", "partial", "outside", "indeterminate"),
+    "reason": _REASON, "location_reason": _TEXT,
+    "coordinate_frame": {"const": "encoded-image-normalized"},
+    "reference_size": _SIZE, "query_size": _SIZE, "reference_bbox": _BBOX,
+    "estimated_status": _enum("fully_retained", "partial", "outside"),
+    "estimated_visible_fraction": _FRACTION,
+    "visible_query_polygon": _array(_array(_FRACTION, 2), maxItems=8),
+    "guard_reference_working_px": {"type": "number", "minimum": 1},
+    "guarded_fraction_interval": _array(_FRACTION, 2),
+    "alignment_residual": _MAP_REGION["properties"]["alignment_residual"],
+    "region_pixel_agreement": {"const": "not_measured"},
+}, ["status", "region_pixel_agreement"], additionalProperties=False, oneOf=[
+    *(_state(status, *_RETENTION_EVIDENCE, estimated_status={"const": status},
+             **({"estimated_visible_fraction": {"const": 1}} if status == "fully_retained" else
+                {"estimated_visible_fraction": {"const": 0}, "visible_query_polygon": {"maxItems": 0}}
+                if status == "outside" else
+                {"estimated_visible_fraction": {"type":"number","exclusiveMinimum":0,"exclusiveMaximum":1}}))
+      for status in ("fully_retained", "partial", "outside")),
+    _state("indeterminate", "reason", *_RETENTION_EVIDENCE,
+           reason={"const": "near_alignment_boundary"}),
+    _state("indeterminate", "reason", reason={"not": {"const": "near_alignment_boundary"}}),
+])
+
+
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "describe_image": _DESCRIPTOR,
     "inspect_region": _CROP,
@@ -201,4 +229,5 @@ OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "measure_viewport_overlap": _VIEWPORT,
     "measure_color_regions": _COLOR,
     "map_region": _MAP_REGION,
+    "measure_region_retention": _RETENTION,
 }

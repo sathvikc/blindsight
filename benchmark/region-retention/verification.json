@@ -1,0 +1,1342 @@
+{
+  "counts": {
+    "candidate_correct": 20,
+    "correct_supported_geometry": 15,
+    "geometry_cases": 19,
+    "indeterminate_geometry": 4,
+    "negative_indeterminate": 5,
+    "map_region_mapped": 5,
+    "new_classified_old_abstained": 10,
+    "independent_opencv_correct": 22,
+    "duplicate_aware_opencv_correct": 23,
+    "independent_false_classified_negative": 1,
+    "duplicate_aware_false_classified_negative": 0,
+    "candidate_false_classified_negative": 0,
+    "candidate_wrong_nonabstain_geometry": 0
+  },
+  "pairs": 11,
+  "regions": 24,
+  "max_estimated_fraction_error_against_literal_truth": 0.00039913175071226714,
+  "independent_duplicate_witness": {
+    "pair-00": false,
+    "pair-01": false,
+    "pair-02": false,
+    "pair-03": false,
+    "pair-04": false,
+    "pair-05": true,
+    "pair-06": false,
+    "pair-07": false,
+    "pair-08": false,
+    "pair-09": false,
+    "pair-10": false
+  },
+  "known_edit_changed_query_pixels": 1584,
+  "installed": {
+    "all_case_cli_and_4_mcp_modes": 24,
+    "official_sdk_strict": 24,
+    "new_result_wire_bytes": {
+      "2024-11-05": {
+        "total": 19411,
+        "max": 1186
+      },
+      "2025-03-26": {
+        "total": 19411,
+        "max": 1186
+      },
+      "2025-06-18": {
+        "total": 32580,
+        "max": 1996
+      },
+      "2025-06-18-strict": {
+        "total": 32580,
+        "max": 1996
+      }
+    },
+    "text_bytes": 536,
+    "frozen_mapping_replay": 35,
+    "old_historical_payloads": 8,
+    "old_result_parity": 70,
+    "actual_alignment_parity": 11
+  },
+  "timing": {
+    "guarded_rational_us": 471.86668899985307,
+    "manual_opencv_clip_us": 24.059429999852
+  },
+  "registration_times": {
+    "existing_median_seconds": 0.537567036999917,
+    "independent_median_seconds": 0.531411111000125
+  },
+  "cases": [
+    {
+      "pair": "pair-00",
+      "region": "full_interior",
+      "truth": "fully_retained",
+      "truth_fraction": 1.0,
+      "result": {
+        "status": "fully_retained",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1100,
+          725
+        ],
+        "query_size": [
+          532,
+          290
+        ],
+        "reference_bbox": [
+          0.36363636363636365,
+          0.3448275862068966,
+          0.5,
+          0.496551724137931
+        ],
+        "estimated_status": "fully_retained",
+        "estimated_visible_fraction": 1.0,
+        "visible_query_polygon": [
+          [
+            0.16854513938736315,
+            0.19673836730543762
+          ],
+          [
+            0.3920638175148757,
+            0.1967442414502341
+          ],
+          [
+            0.3920614693201281,
+            0.49744109306652046
+          ],
+          [
+            0.16854279119261556,
+            0.49743521892172393
+          ]
+        ],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          1.0,
+          1.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09616,
+          "max_residual_reference_working_px": 0.48878,
+          "reference_working_size": [
+            1100,
+            725
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "mapped",
+      "same_fit_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.9999999566017927,
+        "guarded_interval": [
+          0.9999999566017927,
+          0.9999999566017927
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.9999999552272323,
+        "guarded_interval": [
+          0.9999999552272323,
+          0.9999999552272323
+        ]
+      },
+      "independent_duplicate_aware_status": "fully_retained"
+    },
+    {
+      "pair": "pair-00",
+      "region": "partial_right",
+      "truth": "partial",
+      "truth_fraction": 0.58,
+      "result": {
+        "status": "partial",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1100,
+          725
+        ],
+        "query_size": [
+          532,
+          290
+        ],
+        "reference_bbox": [
+          0.8181818181818182,
+          0.4827586206896552,
+          0.9090909090909091,
+          0.6206896551724138
+        ],
+        "estimated_status": "partial",
+        "estimated_visible_fraction": 0.5797891455544587,
+        "visible_query_polygon": [
+          [
+            0.9136052650899072,
+            0.47011872198471655
+          ],
+          [
+            1.0,
+            0.47012099246692757
+          ],
+          [
+            1.0,
+            0.7434817667196527
+          ],
+          [
+            0.9136031303674095,
+            0.7434794961813406
+          ]
+        ],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          0.5697891455534325,
+          0.5897891455554849
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09616,
+          "max_residual_reference_working_px": 0.48878,
+          "reference_working_size": [
+            1100,
+            725
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.579789110346262,
+        "guarded_interval": [
+          0.5697891946591381,
+          0.5897891174871072
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.5798569240739416,
+        "guarded_interval": [
+          0.5698571471924325,
+          0.5898567009554508
+        ]
+      },
+      "independent_duplicate_aware_status": "partial"
+    },
+    {
+      "pair": "pair-00",
+      "region": "outside_left",
+      "truth": "outside",
+      "truth_fraction": 0.0,
+      "result": {
+        "status": "outside",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1100,
+          725
+        ],
+        "query_size": [
+          532,
+          290
+        ],
+        "reference_bbox": [
+          0.022727272727272728,
+          0.20689655172413793,
+          0.11363636363636363,
+          0.3448275862068966
+        ],
+        "estimated_status": "outside",
+        "estimated_visible_fraction": 0.0,
+        "visible_query_polygon": [],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          0.0,
+          0.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09616,
+          "max_residual_reference_working_px": 0.48878,
+          "reference_working_size": [
+            1100,
+            725
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_duplicate_aware_status": "outside"
+    },
+    {
+      "pair": "pair-00",
+      "region": "edge_contact",
+      "truth": "outside",
+      "truth_fraction": 0.0,
+      "result": {
+        "status": "indeterminate",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1100,
+          725
+        ],
+        "query_size": [
+          532,
+          290
+        ],
+        "reference_bbox": [
+          0.8709090909090909,
+          0.4827586206896552,
+          0.9090909090909091,
+          0.6206896551724138
+        ],
+        "estimated_status": "outside",
+        "estimated_visible_fraction": 0.0,
+        "visible_query_polygon": [],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          0.0,
+          0.02330748941782259
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09616,
+          "max_residual_reference_working_px": 0.48878,
+          "reference_working_size": [
+            1100,
+            725
+          ]
+        },
+        "region_pixel_agreement": "not_measured",
+        "reason": "near_alignment_boundary"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "indeterminate",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.023306556372366713
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "indeterminate",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.023468123570358324
+        ]
+      },
+      "independent_duplicate_aware_status": "indeterminate"
+    },
+    {
+      "pair": "pair-01",
+      "region": "full_interior",
+      "truth": "fully_retained",
+      "truth_fraction": 1.0,
+      "result": {
+        "status": "fully_retained",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.38772455089820357,
+          0.2530487804878049,
+          0.44011976047904194,
+          0.31402439024390244
+        ],
+        "estimated_status": "fully_retained",
+        "estimated_visible_fraction": 1.0,
+        "visible_query_polygon": [
+          [
+            0.43517690746295995,
+            0.3923530903111371
+          ],
+          [
+            0.5875185499876883,
+            0.4315224315458378
+          ],
+          [
+            0.5621287257972055,
+            0.6042558570922799
+          ],
+          [
+            0.4097870832724772,
+            0.5650865158575792
+          ]
+        ],
+        "guard_reference_working_px": 2.32279,
+        "guarded_fraction_interval": [
+          1.0,
+          1.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.08726,
+          "max_residual_reference_working_px": 2.32279,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "mapped",
+      "same_fit_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 1.0,
+        "guarded_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 1.0,
+        "guarded_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "independent_duplicate_aware_status": "fully_retained"
+    },
+    {
+      "pair": "pair-01",
+      "region": "partial_crossing",
+      "truth": "partial",
+      "truth_fraction": 0.500238037109375,
+      "result": {
+        "status": "partial",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.5351796407185628,
+          0.1910569105691057,
+          0.625,
+          0.2886178861788618
+        ],
+        "estimated_status": "partial",
+        "estimated_visible_fraction": 0.5000402247487489,
+        "visible_query_polygon": [
+          [
+            0.8897228036381142,
+            0.32697449181372157
+          ],
+          [
+            1.0,
+            0.355328427501422
+          ],
+          [
+            1.0,
+            0.6421468810949348
+          ],
+          [
+            0.8490990849333419,
+            0.6033479726880289
+          ]
+        ],
+        "guard_reference_working_px": 2.32279,
+        "guarded_fraction_interval": [
+          0.47808644643461756,
+          0.5219940030628801
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.08726,
+          "max_residual_reference_working_px": 2.32279,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.5000402735658965,
+        "guarded_interval": [
+          0.47808654891587954,
+          0.5219939484821544
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.4997531660665288,
+        "guarded_interval": [
+          0.4755122179816953,
+          0.5239939151851575
+        ]
+      },
+      "independent_duplicate_aware_status": "partial"
+    },
+    {
+      "pair": "pair-01",
+      "region": "outside_corner",
+      "truth": "outside",
+      "truth_fraction": 0.0,
+      "result": {
+        "status": "outside",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.0037425149700598802,
+          0.00508130081300813,
+          0.048652694610778445,
+          0.06605691056910569
+        ],
+        "estimated_status": "outside",
+        "estimated_visible_fraction": 0.0,
+        "visible_query_polygon": [],
+        "guard_reference_working_px": 2.32279,
+        "guarded_fraction_interval": [
+          0.0,
+          0.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.08726,
+          "max_residual_reference_working_px": 2.32279,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_duplicate_aware_status": "outside"
+    },
+    {
+      "pair": "pair-02",
+      "region": "full_interior",
+      "truth": "fully_retained",
+      "truth_fraction": 1.0,
+      "result": {
+        "status": "fully_retained",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.38772455089820357,
+          0.2530487804878049,
+          0.44011976047904194,
+          0.31402439024390244
+        ],
+        "estimated_status": "fully_retained",
+        "estimated_visible_fraction": 1.0,
+        "visible_query_polygon": [
+          [
+            0.4351893644193715,
+            0.3923346970479782
+          ],
+          [
+            0.5875417707028624,
+            0.4315083363361145
+          ],
+          [
+            0.5621491605136414,
+            0.604253966450155
+          ],
+          [
+            0.40979675423015044,
+            0.5650803271620186
+          ]
+        ],
+        "guard_reference_working_px": 1.38091,
+        "guarded_fraction_interval": [
+          1.0,
+          1.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.08712,
+          "max_residual_reference_working_px": 1.38091,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "mapped",
+      "same_fit_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.9999999855564398,
+        "guarded_interval": [
+          0.9999999855564398,
+          0.9999999855564398
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.9999999853649725,
+        "guarded_interval": [
+          0.9999999853649725,
+          0.9999999853649725
+        ]
+      },
+      "independent_duplicate_aware_status": "fully_retained"
+    },
+    {
+      "pair": "pair-02",
+      "region": "partial_crossing",
+      "truth": "partial",
+      "truth_fraction": 0.500238037109375,
+      "result": {
+        "status": "partial",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.5351796407185628,
+          0.1910569105691057,
+          0.625,
+          0.2886178861788618
+        ],
+        "estimated_status": "partial",
+        "estimated_visible_fraction": 0.4998389053586627,
+        "visible_query_polygon": [
+          [
+            0.8897683853190941,
+            0.32695578652388735
+          ],
+          [
+            1.0,
+            0.3552991098556079
+          ],
+          [
+            1.0,
+            0.642138645022736
+          ],
+          [
+            0.8491402090163404,
+            0.603348794706352
+          ]
+        ],
+        "guard_reference_working_px": 1.38091,
+        "guarded_fraction_interval": [
+          0.48678725835341796,
+          0.5128905523639075
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.08712,
+          "max_residual_reference_working_px": 1.38091,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.4998388069563775,
+        "guarded_interval": [
+          0.4867871237090375,
+          0.512890539930288
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.49960418091776776,
+        "guarded_interval": [
+          0.48895268920957,
+          0.5102555731518279
+        ]
+      },
+      "independent_duplicate_aware_status": "partial"
+    },
+    {
+      "pair": "pair-02",
+      "region": "outside_corner",
+      "truth": "outside",
+      "truth_fraction": 0.0,
+      "result": {
+        "status": "outside",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.0037425149700598802,
+          0.00508130081300813,
+          0.048652694610778445,
+          0.06605691056910569
+        ],
+        "estimated_status": "outside",
+        "estimated_visible_fraction": 0.0,
+        "visible_query_polygon": [],
+        "guard_reference_working_px": 1.38091,
+        "guarded_fraction_interval": [
+          0.0,
+          0.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.08712,
+          "max_residual_reference_working_px": 1.38091,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_duplicate_aware_status": "outside"
+    },
+    {
+      "pair": "pair-03",
+      "region": "full_interior",
+      "truth": "fully_retained",
+      "truth_fraction": 1.0,
+      "result": {
+        "status": "fully_retained",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.38772455089820357,
+          0.2530487804878049,
+          0.44011976047904194,
+          0.31402439024390244
+        ],
+        "estimated_status": "fully_retained",
+        "estimated_visible_fraction": 1.0,
+        "visible_query_polygon": [
+          [
+            0.43518938850037525,
+            0.39236475282848493
+          ],
+          [
+            0.5875304962773803,
+            0.43152125310514483
+          ],
+          [
+            0.5621489956974813,
+            0.6042540722959752
+          ],
+          [
+            0.4098078879204763,
+            0.5650975720193153
+          ]
+        ],
+        "guard_reference_working_px": 2.31174,
+        "guarded_fraction_interval": [
+          1.0,
+          1.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09323,
+          "max_residual_reference_working_px": 2.31174,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "mapped",
+      "same_fit_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 1.0,
+        "guarded_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.9999999665715613,
+        "guarded_interval": [
+          0.9999999665715613,
+          0.9999999665715613
+        ]
+      },
+      "independent_duplicate_aware_status": "fully_retained"
+    },
+    {
+      "pair": "pair-03",
+      "region": "partial_crossing",
+      "truth": "partial",
+      "truth_fraction": 0.500238037109375,
+      "result": {
+        "status": "partial",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.5351796407185628,
+          0.1910569105691057,
+          0.625,
+          0.2886178861788618
+        ],
+        "estimated_status": "partial",
+        "estimated_visible_fraction": 0.5000068567336683,
+        "visible_query_polygon": [
+          [
+            0.8897253174052244,
+            0.3269506326678359
+          ],
+          [
+            1.0,
+            0.3552947264094379
+          ],
+          [
+            1.0,
+            0.6421053991996439
+          ],
+          [
+            0.8491149164773861,
+            0.6033231433731645
+          ]
+        ],
+        "guard_reference_working_px": 2.31174,
+        "guarded_fraction_interval": [
+          0.4781577751724585,
+          0.5218559382948782
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09323,
+          "max_residual_reference_working_px": 2.31174,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.5000068034285332,
+        "guarded_interval": [
+          0.4781578039206097,
+          0.5218561013480356
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.4997000506469874,
+        "guarded_interval": [
+          0.4753104339740147,
+          0.5240897667971427
+        ]
+      },
+      "independent_duplicate_aware_status": "partial"
+    },
+    {
+      "pair": "pair-03",
+      "region": "outside_corner",
+      "truth": "outside",
+      "truth_fraction": 0.0,
+      "result": {
+        "status": "outside",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.0037425149700598802,
+          0.00508130081300813,
+          0.048652694610778445,
+          0.06605691056910569
+        ],
+        "estimated_status": "outside",
+        "estimated_visible_fraction": 0.0,
+        "visible_query_polygon": [],
+        "guard_reference_working_px": 2.31174,
+        "guarded_fraction_interval": [
+          0.0,
+          0.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09323,
+          "max_residual_reference_working_px": 2.31174,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_duplicate_aware_status": "outside"
+    },
+    {
+      "pair": "pair-04",
+      "region": "reflection_unsupported",
+      "truth": "indeterminate",
+      "truth_fraction": null,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "insufficient_consistent_matches"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": null,
+      "independent_duplicate_aware_status": "indeterminate"
+    },
+    {
+      "pair": "pair-05",
+      "region": "ambiguous",
+      "truth": "indeterminate",
+      "truth_fraction": null,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "competing_placement"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.9999999656386092,
+        "guarded_interval": [
+          0.9999999656386092,
+          0.9999999656386092
+        ]
+      },
+      "independent_duplicate_aware_status": "indeterminate"
+    },
+    {
+      "pair": "pair-06",
+      "region": "full_interior",
+      "truth": "fully_retained",
+      "truth_fraction": 1.0,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "matches_too_concentrated"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 1.0,
+        "guarded_interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "independent_duplicate_aware_status": "fully_retained"
+    },
+    {
+      "pair": "pair-06",
+      "region": "partial_crossing",
+      "truth": "partial",
+      "truth_fraction": 0.5002085367838541,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "matches_too_concentrated"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.5003364081049654,
+        "guarded_interval": [
+          0.49200315593096283,
+          0.5086696602789679
+        ]
+      },
+      "independent_duplicate_aware_status": "partial"
+    },
+    {
+      "pair": "pair-06",
+      "region": "outside_corner",
+      "truth": "outside",
+      "truth_fraction": 0.0,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "matches_too_concentrated"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_duplicate_aware_status": "outside"
+    },
+    {
+      "pair": "pair-07",
+      "region": "full_interior",
+      "truth": "fully_retained",
+      "truth_fraction": 1.0,
+      "result": {
+        "status": "fully_retained",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1024,
+          768
+        ],
+        "query_size": [
+          420,
+          290
+        ],
+        "reference_bbox": [
+          0.4482421875,
+          0.4674479166666667,
+          0.5166015625,
+          0.5455729166666666
+        ],
+        "estimated_status": "fully_retained",
+        "estimated_visible_fraction": 1.0,
+        "visible_query_polygon": [
+          [
+            0.4105995309517657,
+            0.4183651580628181
+          ],
+          [
+            0.5673732904562678,
+            0.3824138169627814
+          ],
+          [
+            0.5886506147742434,
+            0.5770295183985031
+          ],
+          [
+            0.4318768552697412,
+            0.6129808594985398
+          ]
+        ],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          1.0,
+          1.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09927,
+          "max_residual_reference_working_px": 0.89661,
+          "reference_working_size": [
+            1024,
+            768
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "mapped",
+      "same_fit_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.9999999946732869,
+        "guarded_interval": [
+          0.9999999946732869,
+          0.9999999946732869
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "fully_retained",
+        "fraction": 0.99999994760632,
+        "guarded_interval": [
+          0.99999994760632,
+          0.99999994760632
+        ]
+      },
+      "independent_duplicate_aware_status": "fully_retained"
+    },
+    {
+      "pair": "pair-07",
+      "region": "partial_crossing",
+      "truth": "partial",
+      "truth_fraction": 0.5071551005045573,
+      "result": {
+        "status": "partial",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1024,
+          768
+        ],
+        "query_size": [
+          420,
+          290
+        ],
+        "reference_bbox": [
+          0.6357421875,
+          0.4895833333333333,
+          0.7529296875,
+          0.6145833333333334
+        ],
+        "estimated_status": "partial",
+        "estimated_visible_fraction": 0.5073096315793963,
+        "visible_query_polygon": [
+          [
+            0.8466361322446838,
+            0.3748968807380768
+          ],
+          [
+            1.0,
+            0.33972749563486415
+          ],
+          [
+            1.0,
+            0.6589195197673196
+          ],
+          [
+            0.8806798511534446,
+            0.6862820030352319
+          ]
+        ],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          0.4988724802233288,
+          0.5157467829354639
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09927,
+          "max_residual_reference_working_px": 0.89661,
+          "reference_working_size": [
+            1024,
+            768
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.50730961386786,
+        "guarded_interval": [
+          0.49887238791863175,
+          0.5157465792601051
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "partial",
+        "fraction": 0.5073174057456935,
+        "guarded_interval": [
+          0.4932059580951703,
+          0.5214286796970861
+        ]
+      },
+      "independent_duplicate_aware_status": "partial"
+    },
+    {
+      "pair": "pair-07",
+      "region": "outside_corner",
+      "truth": "outside",
+      "truth_fraction": 0.0,
+      "result": {
+        "status": "outside",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1024,
+          768
+        ],
+        "query_size": [
+          420,
+          290
+        ],
+        "reference_bbox": [
+          0.0048828125,
+          0.006510416666666667,
+          0.0634765625,
+          0.08463541666666667
+        ],
+        "estimated_status": "outside",
+        "estimated_visible_fraction": 0.0,
+        "visible_query_polygon": [],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          0.0,
+          0.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09927,
+          "max_residual_reference_working_px": 0.89661,
+          "reference_working_size": [
+            1024,
+            768
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_opencv_clip": {
+        "status": "outside",
+        "fraction": 0.0,
+        "guarded_interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "independent_duplicate_aware_status": "outside"
+    },
+    {
+      "pair": "pair-08",
+      "region": "unrelated",
+      "truth": "indeterminate",
+      "truth_fraction": null,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "insufficient_consistent_matches"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": null,
+      "independent_duplicate_aware_status": "indeterminate"
+    },
+    {
+      "pair": "pair-09",
+      "region": "unrelated",
+      "truth": "indeterminate",
+      "truth_fraction": null,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "insufficient_consistent_matches"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": null,
+      "independent_duplicate_aware_status": "indeterminate"
+    },
+    {
+      "pair": "pair-10",
+      "region": "blank",
+      "truth": "indeterminate",
+      "truth_fraction": null,
+      "result": {
+        "status": "indeterminate",
+        "reason": "location_not_mapped",
+        "region_pixel_agreement": "not_measured",
+        "location_reason": "insufficient_features"
+      },
+      "existing_reverse_mapper": "abstain",
+      "same_fit_opencv_clip": null,
+      "independent_opencv_clip": null,
+      "independent_duplicate_aware_status": "indeterminate"
+    }
+  ]
+}
