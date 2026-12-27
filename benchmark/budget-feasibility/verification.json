@@ -1,0 +1,472 @@
+{
+  "cli": [
+    {
+      "id": "mars",
+      "budget": 548,
+      "new": {
+        "characters": 548,
+        "bytes": 548,
+        "gzip_bytes": 333,
+        "sha256": "cd5926d8f4fa70f05e4f92636ec96dac683204a1ae95676a821ae041691155e0"
+      },
+      "old_refused": true,
+      "one_below_refused": true
+    },
+    {
+      "id": "cdc-chart",
+      "budget": 424,
+      "new": {
+        "characters": 424,
+        "bytes": 424,
+        "gzip_bytes": 260,
+        "sha256": "17f1254750877202f7c08938b38541fd8c1e71d21d63264547dc6246add90841"
+      },
+      "old_refused": true,
+      "one_below_refused": true
+    },
+    {
+      "id": "archive",
+      "budget": 649,
+      "new": {
+        "characters": 649,
+        "bytes": 649,
+        "gzip_bytes": 375,
+        "sha256": "4db9f1e75ed1d13a43fad7c6260e0556fd586da329f8e4c0ff4f75ae873b883f"
+      },
+      "old_refused": true,
+      "one_below_refused": true
+    },
+    {
+      "id": "animation",
+      "budget": 587,
+      "new": {
+        "characters": 587,
+        "bytes": 587,
+        "gzip_bytes": 345,
+        "sha256": "241598eda6b2dd6a8c1764f53561d59ba354ba81a75560fc122d08c93b06625a"
+      },
+      "old_refused": true,
+      "one_below_refused": true
+    }
+  ],
+  "normal_text_wire": [
+    {
+      "protocol": "2024-11-05",
+      "old_refusals_corrected": 5
+    },
+    {
+      "protocol": "2025-03-26",
+      "old_refusals_corrected": 5
+    },
+    {
+      "protocol": "2025-06-18",
+      "old_refusals_corrected": 5
+    }
+  ],
+  "strict_text_refused": 5,
+  "normal_strict_json_budget_refused": 10,
+  "json_wire_sizes": [
+    {
+      "id": "cdc-chart",
+      "modules": "default",
+      "protocol": "2025-03-26",
+      "strict": false,
+      "actual_wire": {
+        "characters": 30926,
+        "bytes": 30926,
+        "gzip_bytes": 3453,
+        "sha256": "ae202e59f8599911521efdff041b5cbf365f14a46073a8fcd57e5200baa08da3"
+      },
+      "text_payload": {
+        "characters": 27919,
+        "bytes": 27919,
+        "gzip_bytes": 3342,
+        "sha256": "954cc1e781c3c6b51d0fa5ef8489e430e5b7c361c80302072174c0cc876ed800"
+      },
+      "compact_object": {
+        "characters": 14268,
+        "bytes": 14268,
+        "gzip_bytes": 2979,
+        "sha256": "622cb4a5614919f3aa305d40132852fa99f067b688fe766528fc438461a45892"
+      },
+      "native_structured_present": false,
+      "projected_fields": {
+        "characters": 126,
+        "bytes": 126,
+        "gzip_bytes": 115,
+        "sha256": "403298bf7828b2d25210b2585e1655620b754229e4c166bf6d0d5184d5929ad7"
+      }
+    },
+    {
+      "id": "cdc-chart",
+      "modules": "default",
+      "protocol": "2025-06-18",
+      "strict": false,
+      "actual_wire": {
+        "characters": 46504,
+        "bytes": 46504,
+        "gzip_bytes": 5703,
+        "sha256": "208a5ab25f7a65549231e5d3374e9869ddcc122195daed3c1fa97c928616fc21"
+      },
+      "text_payload": {
+        "characters": 27919,
+        "bytes": 27919,
+        "gzip_bytes": 3342,
+        "sha256": "954cc1e781c3c6b51d0fa5ef8489e430e5b7c361c80302072174c0cc876ed800"
+      },
+      "compact_object": {
+        "characters": 14268,
+        "bytes": 14268,
+        "gzip_bytes": 2979,
+        "sha256": "622cb4a5614919f3aa305d40132852fa99f067b688fe766528fc438461a45892"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 126,
+        "bytes": 126,
+        "gzip_bytes": 115,
+        "sha256": "403298bf7828b2d25210b2585e1655620b754229e4c166bf6d0d5184d5929ad7"
+      }
+    },
+    {
+      "id": "cdc-chart",
+      "modules": "default",
+      "protocol": "2025-06-18",
+      "strict": true,
+      "actual_wire": {
+        "characters": 46504,
+        "bytes": 46504,
+        "gzip_bytes": 5703,
+        "sha256": "208a5ab25f7a65549231e5d3374e9869ddcc122195daed3c1fa97c928616fc21"
+      },
+      "text_payload": {
+        "characters": 27919,
+        "bytes": 27919,
+        "gzip_bytes": 3342,
+        "sha256": "954cc1e781c3c6b51d0fa5ef8489e430e5b7c361c80302072174c0cc876ed800"
+      },
+      "compact_object": {
+        "characters": 14268,
+        "bytes": 14268,
+        "gzip_bytes": 2979,
+        "sha256": "622cb4a5614919f3aa305d40132852fa99f067b688fe766528fc438461a45892"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 126,
+        "bytes": 126,
+        "gzip_bytes": 115,
+        "sha256": "403298bf7828b2d25210b2585e1655620b754229e4c166bf6d0d5184d5929ad7"
+      }
+    },
+    {
+      "id": "cdc-chart",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-03-26",
+      "strict": false,
+      "actual_wire": {
+        "characters": 828,
+        "bytes": 828,
+        "gzip_bytes": 347,
+        "sha256": "bb6ffb943aeecebf3a60bf48e42ee091cc851525afa632a2e626e066a724e888"
+      },
+      "text_payload": {
+        "characters": 633,
+        "bytes": 633,
+        "gzip_bytes": 274,
+        "sha256": "1c16888d17c1a21539aee8d660c1620a742a9c1c1bba1e1286e46f9ffb4df233"
+      },
+      "compact_object": {
+        "characters": 341,
+        "bytes": 341,
+        "gzip_bytes": 233,
+        "sha256": "76275694ca180b7c8f304aaf82ebb7033de0b13fbc7348bd51e5a4a95aeecb54"
+      },
+      "native_structured_present": false,
+      "projected_fields": {
+        "characters": 126,
+        "bytes": 126,
+        "gzip_bytes": 115,
+        "sha256": "403298bf7828b2d25210b2585e1655620b754229e4c166bf6d0d5184d5929ad7"
+      }
+    },
+    {
+      "id": "cdc-chart",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-06-18",
+      "strict": false,
+      "actual_wire": {
+        "characters": 1232,
+        "bytes": 1232,
+        "gzip_bytes": 479,
+        "sha256": "f75ac0ce4cbc9ee755dceb888859b3865b0cba100409e5161b6a1a965165493f"
+      },
+      "text_payload": {
+        "characters": 633,
+        "bytes": 633,
+        "gzip_bytes": 274,
+        "sha256": "1c16888d17c1a21539aee8d660c1620a742a9c1c1bba1e1286e46f9ffb4df233"
+      },
+      "compact_object": {
+        "characters": 341,
+        "bytes": 341,
+        "gzip_bytes": 233,
+        "sha256": "76275694ca180b7c8f304aaf82ebb7033de0b13fbc7348bd51e5a4a95aeecb54"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 126,
+        "bytes": 126,
+        "gzip_bytes": 115,
+        "sha256": "403298bf7828b2d25210b2585e1655620b754229e4c166bf6d0d5184d5929ad7"
+      }
+    },
+    {
+      "id": "cdc-chart",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-06-18",
+      "strict": true,
+      "actual_wire": {
+        "characters": 1232,
+        "bytes": 1232,
+        "gzip_bytes": 479,
+        "sha256": "f75ac0ce4cbc9ee755dceb888859b3865b0cba100409e5161b6a1a965165493f"
+      },
+      "text_payload": {
+        "characters": 633,
+        "bytes": 633,
+        "gzip_bytes": 274,
+        "sha256": "1c16888d17c1a21539aee8d660c1620a742a9c1c1bba1e1286e46f9ffb4df233"
+      },
+      "compact_object": {
+        "characters": 341,
+        "bytes": 341,
+        "gzip_bytes": 233,
+        "sha256": "76275694ca180b7c8f304aaf82ebb7033de0b13fbc7348bd51e5a4a95aeecb54"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 126,
+        "bytes": 126,
+        "gzip_bytes": 115,
+        "sha256": "403298bf7828b2d25210b2585e1655620b754229e4c166bf6d0d5184d5929ad7"
+      }
+    },
+    {
+      "id": "archive",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-03-26",
+      "strict": false,
+      "actual_wire": {
+        "characters": 1373,
+        "bytes": 1373,
+        "gzip_bytes": 507,
+        "sha256": "0d1ed66048d8967218ba065bece812e16556f423877e6ce56bd5ab339f11cb0d"
+      },
+      "text_payload": {
+        "characters": 1117,
+        "bytes": 1117,
+        "gzip_bytes": 431,
+        "sha256": "d0cd0d870e2fabe751ed256e4329663ca6830d2bb7490b7b31ce32bf1ce4e39a"
+      },
+      "compact_object": {
+        "characters": 682,
+        "bytes": 682,
+        "gzip_bytes": 373,
+        "sha256": "1cb5aad76c16e3f90158c60d4abb6242ef1d8dd28a67b2aa08d7f8b2ee22aabd"
+      },
+      "native_structured_present": false,
+      "projected_fields": {
+        "characters": 465,
+        "bytes": 465,
+        "gzip_bytes": 283,
+        "sha256": "b373544730db25cb3a6ceec4c632dae5e37d636691dc6706763af75454270975"
+      }
+    },
+    {
+      "id": "archive",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-06-18",
+      "strict": false,
+      "actual_wire": {
+        "characters": 2147,
+        "bytes": 2147,
+        "gzip_bytes": 715,
+        "sha256": "ebe0215d92730038c87daadfb0608c0a82b19d96e96774961e1f9ccd47fe6a08"
+      },
+      "text_payload": {
+        "characters": 1117,
+        "bytes": 1117,
+        "gzip_bytes": 431,
+        "sha256": "d0cd0d870e2fabe751ed256e4329663ca6830d2bb7490b7b31ce32bf1ce4e39a"
+      },
+      "compact_object": {
+        "characters": 682,
+        "bytes": 682,
+        "gzip_bytes": 373,
+        "sha256": "1cb5aad76c16e3f90158c60d4abb6242ef1d8dd28a67b2aa08d7f8b2ee22aabd"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 465,
+        "bytes": 465,
+        "gzip_bytes": 283,
+        "sha256": "b373544730db25cb3a6ceec4c632dae5e37d636691dc6706763af75454270975"
+      }
+    },
+    {
+      "id": "archive",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-06-18",
+      "strict": true,
+      "actual_wire": {
+        "characters": 2147,
+        "bytes": 2147,
+        "gzip_bytes": 715,
+        "sha256": "ebe0215d92730038c87daadfb0608c0a82b19d96e96774961e1f9ccd47fe6a08"
+      },
+      "text_payload": {
+        "characters": 1117,
+        "bytes": 1117,
+        "gzip_bytes": 431,
+        "sha256": "d0cd0d870e2fabe751ed256e4329663ca6830d2bb7490b7b31ce32bf1ce4e39a"
+      },
+      "compact_object": {
+        "characters": 682,
+        "bytes": 682,
+        "gzip_bytes": 373,
+        "sha256": "1cb5aad76c16e3f90158c60d4abb6242ef1d8dd28a67b2aa08d7f8b2ee22aabd"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 465,
+        "bytes": 465,
+        "gzip_bytes": 283,
+        "sha256": "b373544730db25cb3a6ceec4c632dae5e37d636691dc6706763af75454270975"
+      }
+    },
+    {
+      "id": "museum-crop",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-03-26",
+      "strict": false,
+      "actual_wire": {
+        "characters": 1486,
+        "bytes": 1486,
+        "gzip_bytes": 562,
+        "sha256": "77ee772c0a45599707707491bb6e746df9df26d43f980011e796791228ef2aa9"
+      },
+      "text_payload": {
+        "characters": 1224,
+        "bytes": 1224,
+        "gzip_bytes": 488,
+        "sha256": "9f830181936876b301938c48da2d65d024ce4453c9408869cde570ac3ef4b67f"
+      },
+      "compact_object": {
+        "characters": 750,
+        "bytes": 750,
+        "gzip_bytes": 425,
+        "sha256": "342ff0f4472d7796baab5160b3bbec433b92227d3c181b4635dd4be5c8dd418f"
+      },
+      "native_structured_present": false,
+      "projected_fields": {
+        "characters": 494,
+        "bytes": 494,
+        "gzip_bytes": 289,
+        "sha256": "c42dac380749afb3b91422527c006403243c9da3179ee97058ad52c74066c6e1"
+      }
+    },
+    {
+      "id": "museum-crop",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-06-18",
+      "strict": false,
+      "actual_wire": {
+        "characters": 2333,
+        "bytes": 2333,
+        "gzip_bytes": 787,
+        "sha256": "dfa1fa61c50e4f4f358dd793b07bfddf9cc1cc887eb3a6b928e9513f08545152"
+      },
+      "text_payload": {
+        "characters": 1224,
+        "bytes": 1224,
+        "gzip_bytes": 488,
+        "sha256": "9f830181936876b301938c48da2d65d024ce4453c9408869cde570ac3ef4b67f"
+      },
+      "compact_object": {
+        "characters": 750,
+        "bytes": 750,
+        "gzip_bytes": 425,
+        "sha256": "342ff0f4472d7796baab5160b3bbec433b92227d3c181b4635dd4be5c8dd418f"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 494,
+        "bytes": 494,
+        "gzip_bytes": 289,
+        "sha256": "c42dac380749afb3b91422527c006403243c9da3179ee97058ad52c74066c6e1"
+      }
+    },
+    {
+      "id": "museum-crop",
+      "modules": [
+        "stats"
+      ],
+      "protocol": "2025-06-18",
+      "strict": true,
+      "actual_wire": {
+        "characters": 2333,
+        "bytes": 2333,
+        "gzip_bytes": 787,
+        "sha256": "dfa1fa61c50e4f4f358dd793b07bfddf9cc1cc887eb3a6b928e9513f08545152"
+      },
+      "text_payload": {
+        "characters": 1224,
+        "bytes": 1224,
+        "gzip_bytes": 488,
+        "sha256": "9f830181936876b301938c48da2d65d024ce4453c9408869cde570ac3ef4b67f"
+      },
+      "compact_object": {
+        "characters": 750,
+        "bytes": 750,
+        "gzip_bytes": 425,
+        "sha256": "342ff0f4472d7796baab5160b3bbec433b92227d3c181b4635dd4be5c8dd418f"
+      },
+      "native_structured_present": true,
+      "projected_fields": {
+        "characters": 494,
+        "bytes": 494,
+        "gzip_bytes": 289,
+        "sha256": "c42dac380749afb3b91422527c006403243c9da3179ee97058ad52c74066c6e1"
+      }
+    }
+  ],
+  "default_cli_exact": 8,
+  "archived_geometry_exact": 236,
+  "archived_descriptors_exact": 8,
+  "wheel_entries": 49,
+  "changed_entries": [
+    "blindsight/__init__.py",
+    "blindsight/formatter.py",
+    "METADATA",
+    "RECORD"
+  ],
+  "base_wheel_bytes": 158457,
+  "candidate_wheel_bytes": 158706
+}

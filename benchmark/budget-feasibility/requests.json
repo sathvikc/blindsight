@@ -1,0 +1,7 @@
+[
+  {"id":"extranet-selected","source":"extranet","modules":["stats","colors","indexed_color"]},
+  {"id":"cdc-selected","source":"cdc-chart","modules":["ocr","tables","colors"]},
+  {"id":"museum-crop","source":"museum-tools","crop":[0.1,0.1,0.9,0.9]},
+  {"id":"oriented-crop","source":"oriented","crop":[0.2,0.2,0.8,0.8],"modules":["stats","colors","indexed_color"]},
+  {"id":"archive-crop","source":"archive","crop":[0.1,0.1,0.9,0.9],"modules":["stats","ocr","regions"]}
+]

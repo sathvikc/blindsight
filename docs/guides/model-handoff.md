@@ -22,6 +22,8 @@ if result.available:
     # Send only model_evidence to the model.
 ```
 
+For CLI use `blindsight original.jpg -m stats -f json` and select the needed JSON fields in your application. In MCP read one JSON representation, not both. Keep availability, truncation and relevant coordinate metadata when they matter to the question. [Actual byte and budget measurements](../../benchmark/budget-feasibility/README.md).
+
 This excludes the source label and EXIF output. It does not guarantee that any other selected field is safe to share; inspect what you send. If the model needs OCR or code values, check those separately. Replacing the source label alone does not remove EXIF or visible text.
 
 ## Use a neutral local image when appropriate

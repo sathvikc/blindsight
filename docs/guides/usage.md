@@ -58,9 +58,9 @@ Full text remains the default. To bound the text passed to a model, use `descrip
 
 The budget counts Python string characters (not tokens or UTF-8 bytes, and excludes the CLI's final newline). Extraction still runs all selected modules. Whole sections are preferred in the order codes, OCR, tables, then the remaining selected modules. No individual result is shortened.
 
-Each omitted module is named together with its availability; omission is not a negative finding. Request a specific module or full output when more evidence is needed. If even the header and omission notice cannot fit, the request fails explicitly.
+Each omitted module is named together with its availability; omission is not a negative finding. A short section can use fewer characters than its own omission entry, so the formatter considers it when fitting earlier-priority sections. The request fails only if no complete-section result with its required header and omission notice fits. Request a specific module or full output when more evidence is needed.
 
-JSON is always full for the selected modules; a text budget with JSON is rejected.
+JSON is always full for the selected modules; a text budget with JSON is rejected. For exact selected fields instead of a whole-section text budget, select modules first, then pick fields in your caller (and retain required coordinate scope or availability). [Measured examples and limits](../../benchmark/budget-feasibility/README.md).
 
 For MCP `inspect_region`, coordinates are fractions of the **analyzed source raster** (encoded JPEG/PNG or decoder-oriented TIFF by default). Set `coordinate_frame: "display"` consistently in overview and crop to follow EXIF display coordinates for supported still images. See [source orientation](../reference/reading-images.md#source-orientation-and-coordinates) before using coordinates from a photo viewer. Crop boundaries are rounded to integer source pixels. Text includes original size and actual crop bounds; `format: "json"` returns the same information in `region`, alongside the crop-local module output.
 

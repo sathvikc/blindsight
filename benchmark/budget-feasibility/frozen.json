@@ -1,0 +1,250 @@
+{
+  "sources": [
+    {
+      "id": "mars",
+      "file": "mars.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mars_transparent.png",
+      "sha256": "a346d20a525216e1b9cb846497a9fe06631e3977bd72cabddd4acdbe709ff95d",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_transparent.png",
+      "credit": "NASA/Hubble public domain; transparent edit PlanetUser",
+      "rights": "NASA/Hubble public domain; transparent edit PlanetUser",
+      "group": "alpha",
+      "options": {},
+      "encoded_size": [
+        500,
+        500
+      ],
+      "format": "PNG"
+    },
+    {
+      "id": "yellowstone",
+      "file": "yellowstone.jpg",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/yellowstonefalls.jpg?itok=8ErxWdw9",
+      "sha256": "ef81d1f0c3a29ab768ca01f2710b4696276cf9a3fba04c29f7322ead298874b4",
+      "page": "https://www.usgs.gov/media/images/lower-yellowstone-falls",
+      "credit": "USGS public-domain photograph",
+      "rights": "USGS public domain",
+      "group": "photo",
+      "options": {},
+      "encoded_size": [
+        1336,
+        984
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "umbrellas",
+      "file": "umbrellas.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Colorful_umbrellas_over_the_Szinva_Bridge_01.jpg",
+      "sha256": "f08a1d48acd20694cfbb52d496ab98006c4f5ceb7433ac31f8e09f3e52e0057e",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorful_umbrellas_over_the_Szinva_Bridge_01.jpg",
+      "credit": "Szalax",
+      "rights": "CC0",
+      "group": "photo",
+      "options": {},
+      "encoded_size": [
+        2297,
+        1292
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "extranet",
+      "file": "extranet.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Extranet_Diagram.png",
+      "sha256": "f718500888d60dd6517d9837d5b4db8016b16fb99acf820fb6266ea9005bd4ff",
+      "page": "https://commons.wikimedia.org/wiki/File:Extranet_Diagram.png",
+      "credit": "Slade74",
+      "rights": "CC0",
+      "group": "diagram",
+      "options": {},
+      "encoded_size": [
+        445,
+        445
+      ],
+      "format": "PNG"
+    },
+    {
+      "id": "museum-tools",
+      "file": "museum-tools.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Firefighting_tools_at_Yotsuya_museum_2.jpg",
+      "sha256": "1eeb3a94c8aede535277548f52eeecfd652764271dc9d5d1d9832afc73281d8f",
+      "page": "https://commons.wikimedia.org/wiki/File:Firefighting_tools_at_Yotsuya_museum_2.jpg",
+      "credit": "Syced",
+      "rights": "CC0",
+      "group": "object",
+      "options": {},
+      "encoded_size": [
+        4080,
+        3072
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "cdc-chart",
+      "file": "cdc-chart.png",
+      "url": "https://www.cdc.gov/nchs/images/databriefs/561-570/db562-fig2.png",
+      "sha256": "e7cf35cffaec5e6fb3c240499341a3bf86a2d5409c944282f32bf2094de1e7cc",
+      "page": "https://www.cdc.gov/nchs/products/databriefs/db562.htm",
+      "credit": "CDC",
+      "rights": "Official federal publication, government authored; evaluate only, no external rasters redistributed",
+      "group": "chart",
+      "options": {},
+      "encoded_size": [
+        975,
+        675
+      ],
+      "format": "PNG"
+    },
+    {
+      "id": "archive",
+      "file": "archive.tif",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ar%C3%A8ne_-_La_Ch%C3%A8vre_d%E2%80%99or.tif",
+      "sha256": "0ed5f9931eea399a98529187c89f7c200f59e9019b0d6de00630566df05c9896",
+      "page": "https://commons.wikimedia.org/wiki/File:Ar%C3%A8ne_-_La_Ch%C3%A8vre_d%E2%80%99or.tif",
+      "credit": "Paul Ar\u00e8ne (1888), Biblioth\u00e8que nationale de France scan",
+      "rights": "PD-scan, Public Domain Mark 1.0",
+      "group": "selected-page",
+      "options": {
+        "page_index": 50
+      },
+      "encoded_size": [
+        2592,
+        3508
+      ],
+      "format": "TIFF"
+    },
+    {
+      "id": "animation",
+      "file": "animation.gif",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Animexample.gif",
+      "sha256": "42392f2f86d2ff7f3ef112b7b5fcb70246c51ff745593b2c71137515af19dd1a",
+      "page": "https://commons.wikimedia.org/wiki/File:Animexample.gif",
+      "credit": "Branko",
+      "rights": "Public domain",
+      "group": "selected-frame",
+      "options": {
+        "frame_index": 2
+      },
+      "encoded_size": [
+        82,
+        82
+      ],
+      "format": "GIF"
+    },
+    {
+      "id": "dirt",
+      "file": "dirt.png",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/dirt/dirt_disp_1k.png",
+      "sha256": "5d2efddb7561e4686bef559348df0d4f28f6fbe7648a96ba8293fed05e5008dd",
+      "page": "https://polyhaven.com/a/dirt",
+      "credit": "Charlotte Baglioni, Poly Haven",
+      "rights": "CC0",
+      "group": "gray16",
+      "options": {},
+      "encoded_size": [
+        1024,
+        1024
+      ],
+      "format": "PNG"
+    },
+    {
+      "id": "oriented",
+      "file": "oriented.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%22_13_-_ITALY_-_pink_flower.jpg",
+      "sha256": "87e180fa342f2b36f0015e27eae4f465b08a12635dbc6776b59a029c53e836cd",
+      "page": "https://commons.wikimedia.org/wiki/File:%22_13_-_ITALY_-_pink_flower.jpg",
+      "credit": "Andrea Pavanello, Milano",
+      "rights": "CC BY-SA 3.0 Italy",
+      "group": "display",
+      "options": {
+        "coordinate_frame": "display"
+      },
+      "encoded_size": [
+        2592,
+        1456
+      ],
+      "format": "JPEG"
+    },
+    {
+      "id": "icc-rose",
+      "file": "icc-rose.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Heilbronn_-_Innenstadt_-_Hauptfriedhof_-_Rosenbl%C3%BCte_%28RQCE0743%29.jpg",
+      "sha256": "0690fa152fe53eb20ee7eb8c7700d0ab830dd29d68d648d9bd6a0125707c23cb",
+      "page": "https://commons.wikimedia.org/wiki/File:Heilbronn_-_Innenstadt_-_Hauptfriedhof_-_Rosenbl%C3%BCte_(RQCE0743).jpg",
+      "credit": "Roman Eisele",
+      "rights": "CC BY-SA 4.0",
+      "group": "icc",
+      "options": {
+        "color_mode": "icc-srgb"
+      },
+      "encoded_size": [
+        3225,
+        3225
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "controls": [
+    {
+      "id": "qr",
+      "file": "examples/images/qr_code.png",
+      "sha256": "84afd2fcdeb2aa0d38813bede76bda75914e6824e2b880a87ef8aef935d8ae87",
+      "group": "authored-control",
+      "options": {}
+    },
+    {
+      "id": "receipt",
+      "file": "examples/images/receipt.png",
+      "sha256": "8825a0215f7c0b45dba8fde14a7ab9159351f33952241aa1ec14a5b213176155",
+      "group": "authored-control",
+      "options": {}
+    },
+    {
+      "id": "table",
+      "file": "examples/images/price_table.png",
+      "sha256": "2d6e67265bab7b58e4c42679dac5c9a36781580adc8ddf21c0644622fcc1d8a1",
+      "group": "authored-control",
+      "options": {}
+    },
+    {
+      "id": "chart",
+      "file": "examples/images/bar_chart.png",
+      "sha256": "8b27715de5112a20d5b89eb83be5d310cf5e57f69549755dc22f6971a2274ddd",
+      "group": "authored-control",
+      "options": {}
+    },
+    {
+      "id": "ui",
+      "file": "examples/images/app_ui.png",
+      "sha256": "d380b913880fdad32e2bc0d006016fabe1e833f865dc20076913ed12c52a70e5",
+      "group": "authored-control",
+      "options": {}
+    },
+    {
+      "id": "blank",
+      "file": "blank.png",
+      "sha256": "d641e76c91c5280c664a4aa23a0d822d6952e89f6b07bef1c13d42468a65e6d5",
+      "group": "generated-control",
+      "options": {}
+    },
+    {
+      "id": "strip",
+      "file": "strip.png",
+      "sha256": "95b96c570365694685e9f7412ca52c3351b2e772c3dcb315e98a6e128bbdc25e",
+      "group": "generated-control",
+      "options": {}
+    }
+  ],
+  "budgets": [
+    256,
+    400,
+    600,
+    800,
+    1200,
+    1600,
+    2000,
+    2400
+  ],
+  "exhaustive_cap": 3200
+}

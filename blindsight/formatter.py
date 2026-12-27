@@ -124,9 +124,18 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
     # imply it was empty. Preserve normal output order.
     priority = {"codes": 0, "ocr": 1, "tables": 2}
     order = sorted(range(len(sections)), key=lambda i: priority.get(sections[i][0].name, 3))
+    # An omission entry itself uses characters. Including a short section
+    # can therefore make a proper subset *smaller*. For every proper subset
+    # the length changes independently by its section length minus the
+    # omitted name/status and separator. Including all remaining
+    # length-saving sections is the shortest possible completion of a trial.
+    # The full set (without an omission notice) was checked above.
+    empty_length = len(assemble(set()))
+    saving = {i for i in order if len(assemble({i})) < empty_length}
     for i in order:
+        saving.discard(i)
         trial = included | {i}
-        if len(assemble(trial)) <= max_chars:
+        if len(assemble(trial | saving)) <= max_chars:
             included = trial
     result = assemble(included)
     if len(result) > max_chars:

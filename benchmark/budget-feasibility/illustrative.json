@@ -1,0 +1,85 @@
+{
+  "note": "Post-measurement illustrations from the already frozen difference ranges; not independent holdout cases. Actual installed outputs.",
+  "cases": [
+    {
+      "id": "cdc-chart",
+      "budget": 1877,
+      "base": {
+        "modules": [
+          "stats",
+          "tables",
+          "colors",
+          "regions",
+          "layout",
+          "structure",
+          "shapes",
+          "faces",
+          "codes",
+          "exif"
+        ],
+        "characters": 1781,
+        "qr_payload": false
+      },
+      "candidate": {
+        "modules": [
+          "ocr",
+          "tables",
+          "codes",
+          "exif"
+        ],
+        "characters": 1877,
+        "qr_payload": false
+      }
+    },
+    {
+      "id": "qr",
+      "budget": 440,
+      "base": {
+        "modules": [
+          "ocr",
+          "tables",
+          "faces",
+          "exif"
+        ],
+        "characters": 423,
+        "qr_payload": false
+      },
+      "candidate": {
+        "modules": [
+          "tables",
+          "codes",
+          "exif"
+        ],
+        "characters": 440,
+        "qr_payload": true
+      }
+    },
+    {
+      "id": "receipt",
+      "budget": 757,
+      "base": {
+        "modules": [
+          "stats",
+          "tables",
+          "colors",
+          "regions",
+          "faces",
+          "codes",
+          "exif"
+        ],
+        "characters": 727,
+        "qr_payload": false
+      },
+      "candidate": {
+        "modules": [
+          "ocr",
+          "tables",
+          "codes",
+          "exif"
+        ],
+        "characters": 757,
+        "qr_payload": false
+      }
+    }
+  ]
+}
