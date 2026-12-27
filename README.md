@@ -4,6 +4,8 @@
 
 Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. Still opaque 16-bit grayscale PNG uses the full stored range reduced to 8 bits. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#transparent-images).
 
+[See eight image-to-data examples](https://github.com/sathvikc/blindsight/blob/d354defd32e5bc056c3e542b6098b191d60c18ac/examples/SHOWCASE.md#image-to-measured-data), with previews, actual results and runnable commands.
+
 Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF, WebP or supported APNG frame](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/examples/animation-frames/README.md) with `--frame-index`. APNG index zero may be a separate fallback; later selection uses a [strict 8-bit subset](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#animated-raster-frames) and refuses ambiguous partial-alpha blends.
 
 For a supported multi-page TIFF, use `--page-index 150` to measure one main directory (zero-based) and keep crops local to that page. [Usage and limits](https://github.com/sathvikc/blindsight/blob/844a5723a7cafb15536fbabb13beee11f1f62235/docs/reference/tiff-pages.md).
@@ -55,7 +57,7 @@ d = extract("examples/images/qr_code.png", modules=["codes"])
 print(d.to_text())
 ```
 
-The output includes `QR: https://sathvikc.github.io/lume-js/`. [Other actual image descriptors](https://github.com/sathvikc/blindsight/blob/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/examples/SHOWCASE.md) illustrate what transfers into text and what gets lost.
+The output includes `QR: https://sathvikc.github.io/lume-js/`. [Other actual image descriptors](https://github.com/sathvikc/blindsight/blob/d354defd32e5bc056c3e542b6098b191d60c18ac/examples/SHOWCASE.md#more-image-descriptors) illustrate what transfers into text and what gets lost.
 
 If adjacent columns interleave, use `--ocr-order engine` to preserve Tesseract sequence (not verified human order). [See the example](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/examples/ocr-engine-order/README.md).
 
