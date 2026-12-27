@@ -1,0 +1,14 @@
+# Internal version evidence
+
+This removable index records actual version increments, not tags or publications. Each record links to the original measured evidence; these files are not shipped in the package or embedded in public documentation.
+
+| Version | Change |
+| --- | --- |
+| [0.32.5](0.32.5.md) | White-matte notice for ordinary read_text |
+| [0.32.4](0.32.4.md) | Caller-configured pixel limit |
+| [0.32.3](0.32.3.md) | Python PathLike serialization |
+| [0.32.2](0.32.2.md) | Unsigned grayscale TIFF16 proxy |
+| [0.32.1](0.32.1.md) | Exact PNG16 color-region query |
+| [0.32.0](0.32.0.md) | Explicit later AVIF frames |
+
+Earlier records are backfilled from the existing verified receipts, not newly measured results. Evidence-only research commits do not receive another version.
