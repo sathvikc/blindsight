@@ -738,10 +738,12 @@ def _tool_read_text(args: dict[str, Any]) -> str:
     if (ocr is not None and ocr.available and ocr.data["word_count"]
             and args.get("include_positions")):
         lines.append("--- line positions (fractions of image) ---")
+        # line_boxes already contain three-decimal fractions. Preserve them
+        # so the text positions can be passed to inspect_region unchanged.
         for box in ocr.data["line_boxes"]:
             lines.append(
-                f'({box["x0"]:.2f},{box["y0"]:.2f})-'
-                f'({box["x1"]:.2f},{box["y1"]:.2f}) "{box["text"]}"')
+                f'({box["x0"]:.3f},{box["y0"]:.3f})-'
+                f'({box["x1"]:.3f},{box["y1"]:.3f}) "{box["text"]}"')
 
     while lines and not lines[-1]:
         lines.pop()

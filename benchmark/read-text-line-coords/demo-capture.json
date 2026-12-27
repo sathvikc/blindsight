@@ -1,0 +1,9 @@
+{
+  "command": "python line_demo.py",
+  "stdout": {
+    "before": "Blindsight 0.32.6\nread_text line 15 (zero-based)\nBounds: [0.12, 0.71, 0.31, 0.71]\ninspect_region:\nerror: region is empty: need x0 < x1 and y0 < y1\n",
+    "after": "Blindsight 0.32.7\nread_text line 15 (zero-based)\nBounds: [0.118, 0.708, 0.313, 0.715]\ninspect_region:\nCrop pixels: [201, 1558, 532, 1573]\n"
+  },
+  "png_bytes": 57419,
+  "png_sha256": "dbb5a063e0ff9c8f7dce6afc18be621d128217f34d13dd0a2f6fa51b2ad994be"
+}

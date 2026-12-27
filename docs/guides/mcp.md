@@ -83,6 +83,8 @@ For a client that discovers and validates tool output schemas, set this server's
 
 In this opt-in mode, a modern session advertises an `outputSchema` for each of the nine JSON tools and defaults them to JSON. Explicit text requests fail instead of returning an invalid schema result; `max_chars` is text-only. `read_text` and `capabilities` remain text tools. Older negotiated versions ignore the opt-in. For machine-readable OCR, request `describe_image` with `modules: ["ocr", "tables"]`. To use compact text and native JSON in the same session, omit the environment variable; the normal tool definitions do not advertise an output schema because an ordinary successful text call has no structured result.
 
+For text-only OCR, `read_text` with `include_positions: true` returns the same three-decimal line coordinates as the JSON descriptor. Use the same source, orientation and frame/page selection with `inspect_region`. These are approximate OCR line boxes, not exact glyph bounds; a very small or out-of-image box may still be refused.
+
 For example, after initialization, send:
 
 ```json

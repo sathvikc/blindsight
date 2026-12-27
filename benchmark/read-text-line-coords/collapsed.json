@@ -1,0 +1,87 @@
+{
+  "source_sha256": "d9a6aafd0fafc3337b1a7dc87121468e4352126540ffa0a39347c12bd3f20b0b",
+  "rows": [
+    {
+      "line_index": 15,
+      "oracle_pixels": [
+        201,
+        1558,
+        532,
+        1573
+      ],
+      "dark_pixels_lt128": 962,
+      "before": {
+        "coords": [
+          0.12,
+          0.71,
+          0.31,
+          0.71
+        ],
+        "isError": true,
+        "message": "error: region is empty: need x0 < x1 and y0 < y1"
+      },
+      "after": {
+        "coords": [
+          0.118,
+          0.708,
+          0.313,
+          0.715
+        ],
+        "isError": false,
+        "region": {
+          "original_width": 1700,
+          "original_height": 2200,
+          "box_pixels": [
+            201,
+            1558,
+            532,
+            1573
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        }
+      }
+    },
+    {
+      "line_index": 16,
+      "oracle_pixels": [
+        201,
+        1582,
+        1163,
+        1595
+      ],
+      "dark_pixels_lt128": 2807,
+      "before": {
+        "coords": [
+          0.12,
+          0.72,
+          0.68,
+          0.72
+        ],
+        "isError": true,
+        "message": "error: region is empty: need x0 < x1 and y0 < y1"
+      },
+      "after": {
+        "coords": [
+          0.118,
+          0.719,
+          0.684,
+          0.725
+        ],
+        "isError": false,
+        "region": {
+          "original_width": 1700,
+          "original_height": 2200,
+          "box_pixels": [
+            201,
+            1582,
+            1163,
+            1595
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        }
+      }
+    }
+  ]
+}

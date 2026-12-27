@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.7] — Unreleased
+
+### Fixed
+
+- MCP read_text with include_positions now preserves the existing three-decimal OCR line coordinates instead of rounding them a second time. This avoids unnecessary crop shifts or collapsed bounds when passing the positions to inspect_region. JSON, OCR measurements and text without positions are unchanged.
+
 ## [0.32.6] — Unreleased
 
 ### Fixed
