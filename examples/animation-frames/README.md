@@ -24,3 +24,5 @@ blindsight examples/animation-frames/poster-apng.png --frame-index 2 -m colors -
 ```
 
 Decoder indices 1 and 2 report animation indices 0 and 1. Pixels are measured on the usual white background; disposal clears the first rectangle before the second frame. The fallback and these later frames were checked against literal source pixels and Chrome WebCodecs. Partial-alpha OVER onto nontransparent pixels refuses the selected prefix rather than inventing a composite.
+
+For a decoder-supported AVIF sequence, use the same zero-based selector, for example `blindsight tests/fixtures/avif/colors-animated-8bpc.avif --frame-index 1 -m stats` from the checkout root. This measures the selected native decoded raster (blue in this control), not viewer/track display coordinates, HDR or the original bit depth. The reported delay/count come from the decoder; unavailable or corrupt selected frames fail. See [verified examples and limits](../../benchmark/avif-later-selection/README.md).

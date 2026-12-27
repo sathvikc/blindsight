@@ -63,7 +63,7 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--ocr-word-limit", type=int, default=DEFAULT_OCR_WORD_LIMIT,
                         help=f"maximum OCR word centers in JSON ({DEFAULT_OCR_WORD_LIMIT}–{MAX_OCR_WORD_LIMIT})")
     parser.add_argument("--frame-index", type=int, default=0,
-                        help="decoder frame index (0 default); later GIF/WebP and strict APNG, 0–31")
+                        help="decoder frame index (0 default); later GIF/WebP/AVIF and strict APNG, 0–31")
     parser.add_argument("--page-index", type=int, help="explicit zero-based classic TIFF main-directory index, 0–511")
     parser.add_argument("--coordinate-frame", choices=("native", "display"), default="native",
                         help="native decoder coordinates, or explicit display EXIF coordinates (still JPEG/PNG/single-page classic TIFF)")

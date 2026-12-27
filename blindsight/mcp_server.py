@@ -70,7 +70,7 @@ _SOURCE_DESC = (
 )
 
 _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "default": 0,
-               "description": "Decoder frame index; later GIF/WebP and strict APNG. APNG index 0 may be a fallback image."}
+               "description": "Decoder frame index; later GIF/WebP/AVIF and strict APNG. APNG index 0 may be a fallback image."}
 
 _PAGE_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_PAGE_INDEX,
               "description": "Explicit zero-based classic TIFF main-directory index; use same page for crop. Native decoded only."}

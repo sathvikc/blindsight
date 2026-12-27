@@ -58,8 +58,10 @@ def test_decoder_pixels_and_still_scope():
 
 
 def test_avif_refusals(tmp_path):
-    with pytest.raises(ValueError, match="later frame selection supports"):
-        extract(str(_SEQUENCE), modules=["stats"], frame_index=1)
+    with pytest.raises(ValueError, match="outside the available sequence"):
+        extract(str(_STILL), modules=["stats"], frame_index=1)
+    with pytest.raises(ValueError, match="outside the available sequence"):
+        extract(str(_SEQUENCE), modules=["stats"], frame_index=5)
     with pytest.raises(ValueError, match="display coordinates support still JPEG"):
         extract(str(_STILL), modules=["stats"], coordinate_frame="display")
     with pytest.raises(ValueError, match="JPEG.*PNG"):

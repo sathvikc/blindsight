@@ -1,0 +1,1321 @@
+{
+  "pillow": "13.0.0",
+  "libavif": "1.4.2",
+  "rows": [
+    {
+      "file": "star-8bpc.avifs",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGB",
+          "raw_sha": "623cfa38205ea13dd740f43185fcfec0c2accf69d78d2f76e6b87e6b12e06063",
+          "white_sha": "623cfa38205ea13dd740f43185fcfec0c2accf69d78d2f76e6b87e6b12e06063",
+          "duration": 100,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.341534485713909,
+          "white_mae": 0.341534485713909,
+          "white_p99": 8.0,
+          "white_max": 27,
+          "nearest_ffmpeg_frames": [
+            0,
+            4
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 1,
+          "mode": "RGB",
+          "raw_sha": "b0a2e9f57df7efdc2180f7048cf3ea199046d8988f554dcea551415f2f9c0b20",
+          "white_sha": "b0a2e9f57df7efdc2180f7048cf3ea199046d8988f554dcea551415f2f9c0b20",
+          "duration": 100,
+          "timestamp": 100,
+          "rgb_raw_mae": 0.33164563638041744,
+          "white_mae": 0.33164563638041744,
+          "white_p99": 7.0,
+          "white_max": 26,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 2,
+          "mode": "RGB",
+          "raw_sha": "41e1b8b223f76285523dfdf8adf632960ff0d62ab04309e1f2fbecad5ce4e250",
+          "white_sha": "41e1b8b223f76285523dfdf8adf632960ff0d62ab04309e1f2fbecad5ce4e250",
+          "duration": 100,
+          "timestamp": 200,
+          "rgb_raw_mae": 0.3287712775074826,
+          "white_mae": 0.3287712775074826,
+          "white_p99": 7.0,
+          "white_max": 25,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 3,
+          "mode": "RGB",
+          "raw_sha": "321eb0a123d7575b05990ad537244b6d74dd27e23f0f5d26924947148f4472ee",
+          "white_sha": "321eb0a123d7575b05990ad537244b6d74dd27e23f0f5d26924947148f4472ee",
+          "duration": 100,
+          "timestamp": 300,
+          "rgb_raw_mae": 0.3386996822383081,
+          "white_mae": 0.3386996822383081,
+          "white_p99": 8.0,
+          "white_max": 28,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 4,
+          "mode": "RGB",
+          "raw_sha": "623cfa38205ea13dd740f43185fcfec0c2accf69d78d2f76e6b87e6b12e06063",
+          "white_sha": "623cfa38205ea13dd740f43185fcfec0c2accf69d78d2f76e6b87e6b12e06063",
+          "duration": 100,
+          "timestamp": 400,
+          "rgb_raw_mae": 0.341534485713909,
+          "white_mae": 0.341534485713909,
+          "white_p99": 8.0,
+          "white_max": 27,
+          "nearest_ffmpeg_frames": [
+            0,
+            4
+          ],
+          "alpha_max": null
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "sample.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGB",
+          "raw_sha": "5e0f1a0a7713061b97bfcf057cc63642826ddc826e647957921fc4c032cd1d2f",
+          "white_sha": "5e0f1a0a7713061b97bfcf057cc63642826ddc826e647957921fc4c032cd1d2f",
+          "duration": 83,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.6836471193415637,
+          "white_mae": 0.6836471193415637,
+          "white_p99": 2.0,
+          "white_max": 24,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 1,
+          "mode": "RGB",
+          "raw_sha": "476b5f9e4845d1012d9563773ea5899546c94be2a2c2932ac367592f526e9a71",
+          "white_sha": "476b5f9e4845d1012d9563773ea5899546c94be2a2c2932ac367592f526e9a71",
+          "duration": 83,
+          "timestamp": 83,
+          "rgb_raw_mae": 0.6731378600823045,
+          "white_mae": 0.6731378600823045,
+          "white_p99": 2.0,
+          "white_max": 23,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 2,
+          "mode": "RGB",
+          "raw_sha": "1b40c55660d08f0a42e86c49410598f5928798bcdec14843911d25d7a675cecd",
+          "white_sha": "1b40c55660d08f0a42e86c49410598f5928798bcdec14843911d25d7a675cecd",
+          "duration": 83,
+          "timestamp": 167,
+          "rgb_raw_mae": 0.6825077160493828,
+          "white_mae": 0.6825077160493828,
+          "white_p99": 2.0,
+          "white_max": 24,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 3,
+          "mode": "RGB",
+          "raw_sha": "e741808acbb59a0caa1e1abee519e72e294dca9f2891be2087bb62db099d210a",
+          "white_sha": "e741808acbb59a0caa1e1abee519e72e294dca9f2891be2087bb62db099d210a",
+          "duration": 83,
+          "timestamp": 250,
+          "rgb_raw_mae": 0.6717258230452675,
+          "white_mae": 0.6717258230452675,
+          "white_p99": 2.0,
+          "white_max": 23,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 4,
+          "mode": "RGB",
+          "raw_sha": "d1af16fa261dae3e44f7d4f2a5b3c37497625e5e52ba72698d48a81665519870",
+          "white_sha": "d1af16fa261dae3e44f7d4f2a5b3c37497625e5e52ba72698d48a81665519870",
+          "duration": 83,
+          "timestamp": 333,
+          "rgb_raw_mae": 0.6774305555555555,
+          "white_mae": 0.6774305555555555,
+          "white_p99": 2.0,
+          "white_max": 24,
+          "nearest_ffmpeg_frames": [
+            4
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 5,
+          "mode": "RGB",
+          "raw_sha": "36aaa645337e0711bf076abf61ea62ff2fbd13d2a51c5d96383d47f0d6014dba",
+          "white_sha": "36aaa645337e0711bf076abf61ea62ff2fbd13d2a51c5d96383d47f0d6014dba",
+          "duration": 83,
+          "timestamp": 417,
+          "rgb_raw_mae": 0.6712782921810699,
+          "white_mae": 0.6712782921810699,
+          "white_p99": 2.0,
+          "white_max": 23,
+          "nearest_ffmpeg_frames": [
+            5
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 6,
+          "mode": "RGB",
+          "raw_sha": "a9d71af418d23d8c63e53fd8a67134a505a0ec8deb1489299f178d8b7f9e4b55",
+          "white_sha": "a9d71af418d23d8c63e53fd8a67134a505a0ec8deb1489299f178d8b7f9e4b55",
+          "duration": 83,
+          "timestamp": 500,
+          "rgb_raw_mae": 0.673258744855967,
+          "white_mae": 0.673258744855967,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            6
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 7,
+          "mode": "RGB",
+          "raw_sha": "5d83377b418056b30d44898ccc0e158476d7511e14814356bcfa8a16c90eab69",
+          "white_sha": "5d83377b418056b30d44898ccc0e158476d7511e14814356bcfa8a16c90eab69",
+          "duration": 83,
+          "timestamp": 583,
+          "rgb_raw_mae": 0.6758179012345679,
+          "white_mae": 0.6758179012345679,
+          "white_p99": 2.0,
+          "white_max": 21,
+          "nearest_ffmpeg_frames": [
+            7
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 8,
+          "mode": "RGB",
+          "raw_sha": "f7417527531de78c759179a367125655ed57eb365f9c9f63e297713e3def5c17",
+          "white_sha": "f7417527531de78c759179a367125655ed57eb365f9c9f63e297713e3def5c17",
+          "duration": 83,
+          "timestamp": 667,
+          "rgb_raw_mae": 0.6706635802469135,
+          "white_mae": 0.6706635802469135,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            8
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 9,
+          "mode": "RGB",
+          "raw_sha": "07e455fc39d6bd20e55872cc68f1b34f29444d4913e365549a347da4f4c05a32",
+          "white_sha": "07e455fc39d6bd20e55872cc68f1b34f29444d4913e365549a347da4f4c05a32",
+          "duration": 83,
+          "timestamp": 750,
+          "rgb_raw_mae": 0.67559670781893,
+          "white_mae": 0.67559670781893,
+          "white_p99": 2.0,
+          "white_max": 23,
+          "nearest_ffmpeg_frames": [
+            9
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 10,
+          "mode": "RGB",
+          "raw_sha": "15895475aedf694f693fb594c3121b93b18a11e65ca05d582e0401802c18fbe5",
+          "white_sha": "15895475aedf694f693fb594c3121b93b18a11e65ca05d582e0401802c18fbe5",
+          "duration": 83,
+          "timestamp": 833,
+          "rgb_raw_mae": 0.6811908436213991,
+          "white_mae": 0.6811908436213991,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            10
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 11,
+          "mode": "RGB",
+          "raw_sha": "9ebf4f9df03d3e09e82c35c5deab447a032f13858ff5607ce5e1897f8b3af257",
+          "white_sha": "9ebf4f9df03d3e09e82c35c5deab447a032f13858ff5607ce5e1897f8b3af257",
+          "duration": 83,
+          "timestamp": 917,
+          "rgb_raw_mae": 0.6718389917695473,
+          "white_mae": 0.6718389917695473,
+          "white_p99": 2.0,
+          "white_max": 23,
+          "nearest_ffmpeg_frames": [
+            11
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 12,
+          "mode": "RGB",
+          "raw_sha": "6acc69be6510caaa9dc504ea629819bacc25d329571ee43c56a4a77b480158cd",
+          "white_sha": "6acc69be6510caaa9dc504ea629819bacc25d329571ee43c56a4a77b480158cd",
+          "duration": 83,
+          "timestamp": 1000,
+          "rgb_raw_mae": 0.6729192386831275,
+          "white_mae": 0.6729192386831275,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            12
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 13,
+          "mode": "RGB",
+          "raw_sha": "9f77428e73cfde7eff959442c9c144920a798b96588ccc8ed64453978135dbc1",
+          "white_sha": "9f77428e73cfde7eff959442c9c144920a798b96588ccc8ed64453978135dbc1",
+          "duration": 83,
+          "timestamp": 1083,
+          "rgb_raw_mae": 0.6717463991769548,
+          "white_mae": 0.6717463991769548,
+          "white_p99": 2.0,
+          "white_max": 23,
+          "nearest_ffmpeg_frames": [
+            13
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 14,
+          "mode": "RGB",
+          "raw_sha": "64a2602f596761fa9fa094f9dc577a7715bf12cbd641a328331354599b39ffba",
+          "white_sha": "64a2602f596761fa9fa094f9dc577a7715bf12cbd641a328331354599b39ffba",
+          "duration": 83,
+          "timestamp": 1167,
+          "rgb_raw_mae": 0.6717489711934156,
+          "white_mae": 0.6717489711934156,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            14
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 15,
+          "mode": "RGB",
+          "raw_sha": "92e74727c6ee101be3ed3ec7b0cd8d82fe1eed9ad9dd49eac6566aa7537a3b2e",
+          "white_sha": "92e74727c6ee101be3ed3ec7b0cd8d82fe1eed9ad9dd49eac6566aa7537a3b2e",
+          "duration": 83,
+          "timestamp": 1250,
+          "rgb_raw_mae": 0.6722890946502058,
+          "white_mae": 0.6722890946502058,
+          "white_p99": 2.0,
+          "white_max": 21,
+          "nearest_ffmpeg_frames": [
+            15
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 16,
+          "mode": "RGB",
+          "raw_sha": "bda99f3357268bb57e94951ddd7e0cf8783353f1d9751e3fdf37d76ed41e2bd9",
+          "white_sha": "bda99f3357268bb57e94951ddd7e0cf8783353f1d9751e3fdf37d76ed41e2bd9",
+          "duration": 83,
+          "timestamp": 1333,
+          "rgb_raw_mae": 0.6689557613168724,
+          "white_mae": 0.6689557613168724,
+          "white_p99": 2.0,
+          "white_max": 23,
+          "nearest_ffmpeg_frames": [
+            16
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 17,
+          "mode": "RGB",
+          "raw_sha": "e446854115327356922387da9036253a809176fa6e2874a93c192529614426a8",
+          "white_sha": "e446854115327356922387da9036253a809176fa6e2874a93c192529614426a8",
+          "duration": 83,
+          "timestamp": 1417,
+          "rgb_raw_mae": 0.6699897119341564,
+          "white_mae": 0.6699897119341564,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            17
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 18,
+          "mode": "RGB",
+          "raw_sha": "304a852996c8f21d291e4ad03d1e7f3f01d350f269f1b061a00309300d3d7ca8",
+          "white_sha": "304a852996c8f21d291e4ad03d1e7f3f01d350f269f1b061a00309300d3d7ca8",
+          "duration": 83,
+          "timestamp": 1500,
+          "rgb_raw_mae": 0.6700874485596707,
+          "white_mae": 0.6700874485596707,
+          "white_p99": 2.0,
+          "white_max": 21,
+          "nearest_ffmpeg_frames": [
+            18
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 19,
+          "mode": "RGB",
+          "raw_sha": "5c6ef7a056e9c379e540c5a67a8d9c13acd8454709c81d5219a0b43c15c8a358",
+          "white_sha": "5c6ef7a056e9c379e540c5a67a8d9c13acd8454709c81d5219a0b43c15c8a358",
+          "duration": 83,
+          "timestamp": 1583,
+          "rgb_raw_mae": 0.6687860082304526,
+          "white_mae": 0.6687860082304526,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            19
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 20,
+          "mode": "RGB",
+          "raw_sha": "c84a089833d7b8396931dfc899c3f1d68180defa68362b67f5a1ada23dc920b0",
+          "white_sha": "c84a089833d7b8396931dfc899c3f1d68180defa68362b67f5a1ada23dc920b0",
+          "duration": 83,
+          "timestamp": 1667,
+          "rgb_raw_mae": 0.6718055555555555,
+          "white_mae": 0.6718055555555555,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            20
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 21,
+          "mode": "RGB",
+          "raw_sha": "2949bf3de02479cdcb8c7b5647e5918d09bef9cd7cd8a3b5a1f79fb5c5e1d53c",
+          "white_sha": "2949bf3de02479cdcb8c7b5647e5918d09bef9cd7cd8a3b5a1f79fb5c5e1d53c",
+          "duration": 83,
+          "timestamp": 1750,
+          "rgb_raw_mae": 0.6720190329218108,
+          "white_mae": 0.6720190329218108,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            21
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 22,
+          "mode": "RGB",
+          "raw_sha": "695ea9fdf570c9c0fef120ea228371f1a75c2972e790da322620c1a1eb4fe3b9",
+          "white_sha": "695ea9fdf570c9c0fef120ea228371f1a75c2972e790da322620c1a1eb4fe3b9",
+          "duration": 83,
+          "timestamp": 1833,
+          "rgb_raw_mae": 0.6676980452674897,
+          "white_mae": 0.6676980452674897,
+          "white_p99": 2.0,
+          "white_max": 26,
+          "nearest_ffmpeg_frames": [
+            22
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 23,
+          "mode": "RGB",
+          "raw_sha": "94487027e760a998d8753154c597454074f25d7a8bb05fe0f9e5b2d201b27bd6",
+          "white_sha": "94487027e760a998d8753154c597454074f25d7a8bb05fe0f9e5b2d201b27bd6",
+          "duration": 83,
+          "timestamp": 1917,
+          "rgb_raw_mae": 0.6685828189300411,
+          "white_mae": 0.6685828189300411,
+          "white_p99": 2.0,
+          "white_max": 22,
+          "nearest_ffmpeg_frames": [
+            23
+          ],
+          "alpha_max": null
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "cloth.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGB",
+          "raw_sha": "eb1b18423d50d1812fc89eed5b1cfd429358ff6813f07243b36b727d005a6b3e",
+          "white_sha": "eb1b18423d50d1812fc89eed5b1cfd429358ff6813f07243b36b727d005a6b3e",
+          "duration": 30,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.0938991970486111,
+          "white_mae": 0.0938991970486111,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 1,
+          "mode": "RGB",
+          "raw_sha": "e5145e37e7bbf0b4f8d4e47ad71d2c342764b29bd7a9624a308de097f743f8b9",
+          "white_sha": "e5145e37e7bbf0b4f8d4e47ad71d2c342764b29bd7a9624a308de097f743f8b9",
+          "duration": 30,
+          "timestamp": 30,
+          "rgb_raw_mae": 0.0907931857638889,
+          "white_mae": 0.0907931857638889,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 2,
+          "mode": "RGB",
+          "raw_sha": "06db36ce159b38920fb9ebf5767a53f2ce0b9548c7d96b7885e33ff604fd2d28",
+          "white_sha": "06db36ce159b38920fb9ebf5767a53f2ce0b9548c7d96b7885e33ff604fd2d28",
+          "duration": 30,
+          "timestamp": 60,
+          "rgb_raw_mae": 0.0914645724826389,
+          "white_mae": 0.0914645724826389,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 3,
+          "mode": "RGB",
+          "raw_sha": "395e928edf602fb29a0a953a7171a9abbaf1eca7f6b7ebf8ae726e542ccb5b33",
+          "white_sha": "395e928edf602fb29a0a953a7171a9abbaf1eca7f6b7ebf8ae726e542ccb5b33",
+          "duration": 30,
+          "timestamp": 90,
+          "rgb_raw_mae": 0.09332953559027778,
+          "white_mae": 0.09332953559027778,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 4,
+          "mode": "RGB",
+          "raw_sha": "2c09e838f090690e9c85d2c257b6c7212b2a67e3a7310f9e9cef24378e84031d",
+          "white_sha": "2c09e838f090690e9c85d2c257b6c7212b2a67e3a7310f9e9cef24378e84031d",
+          "duration": 30,
+          "timestamp": 120,
+          "rgb_raw_mae": 0.0929904513888889,
+          "white_mae": 0.0929904513888889,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            4
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 5,
+          "mode": "RGB",
+          "raw_sha": "d49ddf17d2fc01919ef7ce1676aeacb406ac94468e10c1fd390114dc6df05643",
+          "white_sha": "d49ddf17d2fc01919ef7ce1676aeacb406ac94468e10c1fd390114dc6df05643",
+          "duration": 30,
+          "timestamp": 150,
+          "rgb_raw_mae": 0.08916558159722222,
+          "white_mae": 0.08916558159722222,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            5
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 6,
+          "mode": "RGB",
+          "raw_sha": "fbc7a8c6433a926ba6b1063669edf0214d3b8784337c2519f0951edf46822120",
+          "white_sha": "fbc7a8c6433a926ba6b1063669edf0214d3b8784337c2519f0951edf46822120",
+          "duration": 30,
+          "timestamp": 180,
+          "rgb_raw_mae": 0.09218343098958333,
+          "white_mae": 0.09218343098958333,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            6
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 7,
+          "mode": "RGB",
+          "raw_sha": "c094f1ab34e69b74287db49d2ee2b368a972e1297b0c0e935f568195d36a8ca0",
+          "white_sha": "c094f1ab34e69b74287db49d2ee2b368a972e1297b0c0e935f568195d36a8ca0",
+          "duration": 30,
+          "timestamp": 210,
+          "rgb_raw_mae": 0.09413655598958333,
+          "white_mae": 0.09413655598958333,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            7
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 8,
+          "mode": "RGB",
+          "raw_sha": "4d7e04ac25cd141280ea7795330acce96ee5ce58f397c018b4aa2064a3c64e50",
+          "white_sha": "4d7e04ac25cd141280ea7795330acce96ee5ce58f397c018b4aa2064a3c64e50",
+          "duration": 30,
+          "timestamp": 240,
+          "rgb_raw_mae": 0.0951266818576389,
+          "white_mae": 0.0951266818576389,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            8
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 9,
+          "mode": "RGB",
+          "raw_sha": "51084758227d1d687e2fc54c1ee35a4b2cc8db76b50c6c5379bcbf29be352d25",
+          "white_sha": "51084758227d1d687e2fc54c1ee35a4b2cc8db76b50c6c5379bcbf29be352d25",
+          "duration": 30,
+          "timestamp": 270,
+          "rgb_raw_mae": 0.09657796223958333,
+          "white_mae": 0.09657796223958333,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            9
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 10,
+          "mode": "RGB",
+          "raw_sha": "ed5a97281ef52f4ad4bd475fbf5c55762e174aaafa79c63a0499c232a4a0e7aa",
+          "white_sha": "ed5a97281ef52f4ad4bd475fbf5c55762e174aaafa79c63a0499c232a4a0e7aa",
+          "duration": 30,
+          "timestamp": 300,
+          "rgb_raw_mae": 0.09678819444444445,
+          "white_mae": 0.09678819444444445,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            10
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 11,
+          "mode": "RGB",
+          "raw_sha": "4ef7088add9fc82bf1b8bc709750c58f8e919a04b8f6d93c91cbf30f6d5721d6",
+          "white_sha": "4ef7088add9fc82bf1b8bc709750c58f8e919a04b8f6d93c91cbf30f6d5721d6",
+          "duration": 30,
+          "timestamp": 330,
+          "rgb_raw_mae": 0.09724934895833333,
+          "white_mae": 0.09724934895833333,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            11
+          ],
+          "alpha_max": null
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "water.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGB",
+          "raw_sha": "cdaba539708910f875cd6e1d249ab59de2acdad95ae1193c4682444ac5c03f65",
+          "white_sha": "cdaba539708910f875cd6e1d249ab59de2acdad95ae1193c4682444ac5c03f65",
+          "duration": 100,
+          "timestamp": 0,
+          "rgb_raw_mae": 1.7425481481481482,
+          "white_mae": 1.7425481481481482,
+          "white_p99": 11.0,
+          "white_max": 46,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 1,
+          "mode": "RGB",
+          "raw_sha": "d8d783e94747839286caebf3a43bbf81bb0708c587ed16ef9e82343d5bc34a16",
+          "white_sha": "d8d783e94747839286caebf3a43bbf81bb0708c587ed16ef9e82343d5bc34a16",
+          "duration": 100,
+          "timestamp": 100,
+          "rgb_raw_mae": 1.7427555555555556,
+          "white_mae": 1.7427555555555556,
+          "white_p99": 11.0,
+          "white_max": 46,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 2,
+          "mode": "RGB",
+          "raw_sha": "ea3191a2e6414876c3d1dab32d5e9b5cfe0fa9f4b5889e9e8cf8ebaae7013620",
+          "white_sha": "ea3191a2e6414876c3d1dab32d5e9b5cfe0fa9f4b5889e9e8cf8ebaae7013620",
+          "duration": 100,
+          "timestamp": 200,
+          "rgb_raw_mae": 1.7523111111111112,
+          "white_mae": 1.7523111111111112,
+          "white_p99": 12.0,
+          "white_max": 46,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 3,
+          "mode": "RGB",
+          "raw_sha": "9a62986fbc4c89178e1c69bf847d5e358d688c2b015dd18344a865c6b170fbd6",
+          "white_sha": "9a62986fbc4c89178e1c69bf847d5e358d688c2b015dd18344a865c6b170fbd6",
+          "duration": 100,
+          "timestamp": 300,
+          "rgb_raw_mae": 1.7631407407407407,
+          "white_mae": 1.7631407407407407,
+          "white_p99": 12.0,
+          "white_max": 47,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 4,
+          "mode": "RGB",
+          "raw_sha": "a937e0dd684e5ab55c64e167686aa0e1a727d668167fdfcf889f32bd37228474",
+          "white_sha": "a937e0dd684e5ab55c64e167686aa0e1a727d668167fdfcf889f32bd37228474",
+          "duration": 100,
+          "timestamp": 400,
+          "rgb_raw_mae": 1.7841777777777779,
+          "white_mae": 1.7841777777777779,
+          "white_p99": 12.0,
+          "white_max": 54,
+          "nearest_ffmpeg_frames": [
+            4
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 5,
+          "mode": "RGB",
+          "raw_sha": "f9d16e2b9e42edb799545b58a62408bb58cea37bbcfcdecf913d082d13a97b92",
+          "white_sha": "f9d16e2b9e42edb799545b58a62408bb58cea37bbcfcdecf913d082d13a97b92",
+          "duration": 100,
+          "timestamp": 500,
+          "rgb_raw_mae": 1.8173777777777778,
+          "white_mae": 1.8173777777777778,
+          "white_p99": 12.0,
+          "white_max": 65,
+          "nearest_ffmpeg_frames": [
+            5
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 6,
+          "mode": "RGB",
+          "raw_sha": "6255e1e54fee1395bbbe2d8eb6e75ae69914a867f413185d094bdeabc57eca72",
+          "white_sha": "6255e1e54fee1395bbbe2d8eb6e75ae69914a867f413185d094bdeabc57eca72",
+          "duration": 100,
+          "timestamp": 600,
+          "rgb_raw_mae": 1.8553037037037037,
+          "white_mae": 1.8553037037037037,
+          "white_p99": 13.0,
+          "white_max": 59,
+          "nearest_ffmpeg_frames": [
+            6
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 7,
+          "mode": "RGB",
+          "raw_sha": "de270a2042aba1761ef8b6322a9e0fb8f99b506028c0e57eb6d92b8c84082e0d",
+          "white_sha": "de270a2042aba1761ef8b6322a9e0fb8f99b506028c0e57eb6d92b8c84082e0d",
+          "duration": 100,
+          "timestamp": 700,
+          "rgb_raw_mae": 1.9141925925925927,
+          "white_mae": 1.9141925925925927,
+          "white_p99": 14.0,
+          "white_max": 66,
+          "nearest_ffmpeg_frames": [
+            7
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 8,
+          "mode": "RGB",
+          "raw_sha": "846201a3bf9e08e5dbec1aaf97f801dd1d251f5c3cff47850590c0fd12f40c99",
+          "white_sha": "846201a3bf9e08e5dbec1aaf97f801dd1d251f5c3cff47850590c0fd12f40c99",
+          "duration": 100,
+          "timestamp": 800,
+          "rgb_raw_mae": 1.928,
+          "white_mae": 1.928,
+          "white_p99": 15.0,
+          "white_max": 57,
+          "nearest_ffmpeg_frames": [
+            8
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 9,
+          "mode": "RGB",
+          "raw_sha": "8dd07d41d80938f4a40cec09306163e9af76f34df7038f0a127f02f03fe07987",
+          "white_sha": "8dd07d41d80938f4a40cec09306163e9af76f34df7038f0a127f02f03fe07987",
+          "duration": 100,
+          "timestamp": 900,
+          "rgb_raw_mae": 1.8791259259259259,
+          "white_mae": 1.8791259259259259,
+          "white_p99": 13.0,
+          "white_max": 59,
+          "nearest_ffmpeg_frames": [
+            9
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 10,
+          "mode": "RGB",
+          "raw_sha": "bf1d2ed45ed12722ddf300a1c74397d5b54c09cebfc980657908246a1f3445f7",
+          "white_sha": "bf1d2ed45ed12722ddf300a1c74397d5b54c09cebfc980657908246a1f3445f7",
+          "duration": 100,
+          "timestamp": 1000,
+          "rgb_raw_mae": 1.8508296296296296,
+          "white_mae": 1.8508296296296296,
+          "white_p99": 13.0,
+          "white_max": 62,
+          "nearest_ffmpeg_frames": [
+            10
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 11,
+          "mode": "RGB",
+          "raw_sha": "5e8ad58a624417b7ab4a8ba37c0d33c8effd834ba66f0f94c5eab5d0b3dd924f",
+          "white_sha": "5e8ad58a624417b7ab4a8ba37c0d33c8effd834ba66f0f94c5eab5d0b3dd924f",
+          "duration": 100,
+          "timestamp": 1100,
+          "rgb_raw_mae": 1.8437925925925926,
+          "white_mae": 1.8437925925925926,
+          "white_p99": 13.0,
+          "white_max": 61,
+          "nearest_ffmpeg_frames": [
+            11
+          ],
+          "alpha_max": null
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "colors-animated-8bpc.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGB",
+          "raw_sha": "426020a90d0efab71b689d180a1b3c8c5e296619771fbbf7ed586e963702342e",
+          "white_sha": "426020a90d0efab71b689d180a1b3c8c5e296619771fbbf7ed586e963702342e",
+          "duration": 33,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.0,
+          "white_mae": 0.0,
+          "white_p99": 0.0,
+          "white_max": 0,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 1,
+          "mode": "RGB",
+          "raw_sha": "b713db5eaea775f35de7df5aef10d4f2cc4c25a3bccc215ccd13d9be528b43e7",
+          "white_sha": "b713db5eaea775f35de7df5aef10d4f2cc4c25a3bccc215ccd13d9be528b43e7",
+          "duration": 33,
+          "timestamp": 33,
+          "rgb_raw_mae": 0.6666666666666666,
+          "white_mae": 0.6666666666666666,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 2,
+          "mode": "RGB",
+          "raw_sha": "c6ae1de6153af976c7f680e5149065725a6ba88d81984ed061638f2b2cc42679",
+          "white_sha": "c6ae1de6153af976c7f680e5149065725a6ba88d81984ed061638f2b2cc42679",
+          "duration": 33,
+          "timestamp": 67,
+          "rgb_raw_mae": 0.6666666666666666,
+          "white_mae": 0.6666666666666666,
+          "white_p99": 2.0,
+          "white_max": 2,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 3,
+          "mode": "RGB",
+          "raw_sha": "bb83d486de48dc0b03563d6c3d3284e1af3ee4d30f35529617a29deeb92c5746",
+          "white_sha": "bb83d486de48dc0b03563d6c3d3284e1af3ee4d30f35529617a29deeb92c5746",
+          "duration": 33,
+          "timestamp": 100,
+          "rgb_raw_mae": 0.6666666666666666,
+          "white_mae": 0.6666666666666666,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 4,
+          "mode": "RGB",
+          "raw_sha": "7698b34acbf12356e47dc8e8eea3bb75df4537006bfc5fb120c475932329eb85",
+          "white_sha": "7698b34acbf12356e47dc8e8eea3bb75df4537006bfc5fb120c475932329eb85",
+          "duration": 33,
+          "timestamp": 133,
+          "rgb_raw_mae": 1.0,
+          "white_mae": 1.0,
+          "white_p99": 2.0,
+          "white_max": 2,
+          "nearest_ffmpeg_frames": [
+            4
+          ],
+          "alpha_max": null
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "colors-animated-8bpc-alpha-exif-xmp.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGBA",
+          "raw_sha": "c87fd8f3ac6aed6d680f138fc41fccde73a75a0a0b2c8bc9bca4fbc5d935b84a",
+          "white_sha": "e172c87a11c9826525443d827de4c20ecaaabe997afd3338a8b336e91a42192b",
+          "duration": 167,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.0,
+          "white_mae": 0.0,
+          "white_p99": 0.0,
+          "white_max": 0,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": 0
+        },
+        {
+          "index": 1,
+          "mode": "RGBA",
+          "raw_sha": "17e711a0ed9228fd1318578ae47b733a8a6d7843b5c43a257ccef6927a695491",
+          "white_sha": "d5e5bdc96a500af01af82bbbaf98b4704c6d5526a6d45827b6be15c28f212fb4",
+          "duration": 167,
+          "timestamp": 167,
+          "rgb_raw_mae": 0.6666666666666666,
+          "white_mae": 0.3333333333333333,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": 0
+        },
+        {
+          "index": 2,
+          "mode": "RGBA",
+          "raw_sha": "1ca413378148341f61dbe44da8c3690f9d54d2e984215064a5aadd9eb5f1bea8",
+          "white_sha": "663b3635bfbb386660da9fbff99e0393010f0ecd1ea480f94d82e26d5a0539f6",
+          "duration": 167,
+          "timestamp": 333,
+          "rgb_raw_mae": 0.6630518518518519,
+          "white_mae": 0.3297185185185185,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": 0
+        },
+        {
+          "index": 3,
+          "mode": "RGBA",
+          "raw_sha": "99bd7dd7b18f47fdb426d6d6a4bb4ac43ff156d947bd2d6765cd543f0a7c9044",
+          "white_sha": "92205188c0265f18ea64394309d8374ff5f4eb853fedebd70871f5e595129568",
+          "duration": 167,
+          "timestamp": 500,
+          "rgb_raw_mae": 0.6666666666666666,
+          "white_mae": 0.3333333333333333,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": 0
+        },
+        {
+          "index": 4,
+          "mode": "RGBA",
+          "raw_sha": "1618ab8a3ba068d4e409a36a25bd38892d0e353edbe8837b8b85b004933a1076",
+          "white_sha": "d322ec4d79993527dfe6792e23ce093eed616347af88c76d0f787b852fdcdb08",
+          "duration": 167,
+          "timestamp": 667,
+          "rgb_raw_mae": 1.0,
+          "white_mae": 0.6666666666666666,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            4
+          ],
+          "alpha_max": 0
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "colors-animated-12bpc-keyframes-0-2-3.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGBA",
+          "raw_sha": "cef05e2501d6fe214a10be9acd4aeef15db8263529bcfb0111bf2cdc98285b57",
+          "white_sha": "9011475b12226ffeabf1990c7d6b0dbc5e31860b2509a101758a3f15b6205a3a",
+          "duration": 1000,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.3333333333333333,
+          "white_mae": 0.3125,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": 1
+        },
+        {
+          "index": 1,
+          "mode": "RGBA",
+          "raw_sha": "a526b8f55554f37e72a092738c1ea964ea3b6d529a0fc24f036fabed3c8cb51f",
+          "white_sha": "0bd8fda56aa59dc97f8a115f73cf9a82cc4c4ee9860d30ac4f00f833d1ccd57c",
+          "duration": 1000,
+          "timestamp": 1000,
+          "rgb_raw_mae": 1.0006510416666667,
+          "white_mae": 0.9798177083333334,
+          "white_p99": 3.0,
+          "white_max": 4,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": 1
+        },
+        {
+          "index": 2,
+          "mode": "RGBA",
+          "raw_sha": "e5adf69a2e6c5e5912b0083b87dc2b12b9113c36653483da3461bfb64db51061",
+          "white_sha": "57a04b6909574c905ee46e4f430ec23dcc612285c92761b4a3c5d81ef10e0889",
+          "duration": 1000,
+          "timestamp": 2000,
+          "rgb_raw_mae": 0.5104166666666666,
+          "white_mae": 0.34375,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": 1
+        },
+        {
+          "index": 3,
+          "mode": "RGBA",
+          "raw_sha": "2de187c245387de0486104c8e51653d6277268dacf32ee0e3f7f888d521b2e55",
+          "white_sha": "ccc3d3af647c561ecf532704ecdb1a97590a0de944e0d239c44db10d86550052",
+          "duration": 1000,
+          "timestamp": 3000,
+          "rgb_raw_mae": 0.9881998697916666,
+          "white_mae": 0.6075846354166666,
+          "white_p99": 2.0,
+          "white_max": 4,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": 1
+        },
+        {
+          "index": 4,
+          "mode": "RGBA",
+          "raw_sha": "97baa972654b05a76b3e53bf221106a6cd7f85394b8e4f918066466b08b4b89f",
+          "white_sha": "bc28fe4bf9cd6227f92475452febc83aa5d1cb696d44bd6447d5d9fb20c6cdf7",
+          "duration": 1000,
+          "timestamp": 4000,
+          "rgb_raw_mae": 0.9745279947916666,
+          "white_mae": 0.6258138020833334,
+          "white_p99": 3.0,
+          "white_max": 4,
+          "nearest_ffmpeg_frames": [
+            4
+          ],
+          "alpha_max": 1
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "variable-alpha.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGBA",
+          "raw_sha": "48c040933ba8286a7268cb7edeca40004641f732476f261d5a938f252cdb8ba3",
+          "white_sha": "c01716336850a01ecc28dffaec4b558c87b5d3555c2264706d1a67a83c5049a4",
+          "duration": 41,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.3203125,
+          "white_mae": 0.1501736111111111,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": 0
+        },
+        {
+          "index": 1,
+          "mode": "RGBA",
+          "raw_sha": "e5d2cc4ead12941ace54450d4cd7582165dc9c76c12720dc5cbe42e81d179f96",
+          "white_sha": "35b084c6aa8300175564c7471a5aaab71f4aaf296556f84303f829a7b698e6b0",
+          "duration": 83,
+          "timestamp": 41,
+          "rgb_raw_mae": 0.1501736111111111,
+          "white_mae": 0.06510416666666667,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": 0
+        },
+        {
+          "index": 2,
+          "mode": "RGBA",
+          "raw_sha": "503fc7d855e735a4998020f2f9600fd4269cad557165cccc8d96b1d7385196e4",
+          "white_sha": "71c9802566629d9a0a4b1a28e095368dfdf6213d1661f8f2363450208737b749",
+          "duration": 127,
+          "timestamp": 124,
+          "rgb_raw_mae": 0.0,
+          "white_mae": 0.0,
+          "white_p99": 0.0,
+          "white_max": 0,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": 0
+        },
+        {
+          "index": 3,
+          "mode": "RGBA",
+          "raw_sha": "dafbd0af3b0c57c64bc8c4f78c10f0cb066a76a8610b8e9fdb3aaa9649b6bfc1",
+          "white_sha": "6d7d552b93696e600d975c0d7f6888b10b7aa74e4237ee2e8ceb10cb9ed63771",
+          "duration": 249,
+          "timestamp": 251,
+          "rgb_raw_mae": 0.08506944444444445,
+          "white_mae": 0.08506944444444445,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": 0
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "rotation-track.avif",
+      "frames": [
+        {
+          "index": 0,
+          "mode": "RGB",
+          "raw_sha": "d62201f6be96fcc4ec5e3cba6964b7652f366305ef42deef141410430d128b21",
+          "white_sha": "d62201f6be96fcc4ec5e3cba6964b7652f366305ef42deef141410430d128b21",
+          "duration": 30,
+          "timestamp": 0,
+          "rgb_raw_mae": 0.09247504340277778,
+          "white_mae": 0.09247504340277778,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            0
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 1,
+          "mode": "RGB",
+          "raw_sha": "7ca053c5db2a33c3111dead7d3b4169fa29ce447bae7d342b36a09975e3535b3",
+          "white_sha": "7ca053c5db2a33c3111dead7d3b4169fa29ce447bae7d342b36a09975e3535b3",
+          "duration": 30,
+          "timestamp": 30,
+          "rgb_raw_mae": 0.09067789713541667,
+          "white_mae": 0.09067789713541667,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            1
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 2,
+          "mode": "RGB",
+          "raw_sha": "f45a9a9d282f9b1ecc44e485c5750c9a684f918c5cf31b648545c2512358b95e",
+          "white_sha": "f45a9a9d282f9b1ecc44e485c5750c9a684f918c5cf31b648545c2512358b95e",
+          "duration": 30,
+          "timestamp": 60,
+          "rgb_raw_mae": 0.0917087131076389,
+          "white_mae": 0.0917087131076389,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            2
+          ],
+          "alpha_max": null
+        },
+        {
+          "index": 3,
+          "mode": "RGB",
+          "raw_sha": "d679580fb4fe281babdc3cb94cd10b1af08e7ea1d6fc9a95d625c5517b727dce",
+          "white_sha": "d679580fb4fe281babdc3cb94cd10b1af08e7ea1d6fc9a95d625c5517b727dce",
+          "duration": 30,
+          "timestamp": 90,
+          "rgb_raw_mae": 0.09149848090277778,
+          "white_mae": 0.09149848090277778,
+          "white_p99": 1.0,
+          "white_max": 1,
+          "nearest_ffmpeg_frames": [
+            3
+          ],
+          "alpha_max": null
+        }
+      ],
+      "refused": false
+    },
+    {
+      "file": "star-8bpc-with-alpha.avifs",
+      "frames": [],
+      "refused": true,
+      "error_type": "UnidentifiedImageError",
+      "error": "cannot identify image file 'star-8bpc-with-alpha.avifs'"
+    },
+    {
+      "file": "star-12bpc-with-alpha.avifs",
+      "frames": [],
+      "refused": true,
+      "error_type": "UnidentifiedImageError",
+      "error": "cannot identify image file 'star-12bpc-with-alpha.avifs'"
+    }
+  ],
+  "negative": [
+    {
+      "file": "corrupt-selected.avif",
+      "index": 0,
+      "decoded": true,
+      "sha": "623cfa38205ea13dd740f43185fcfec0c2accf69d78d2f76e6b87e6b12e06063"
+    },
+    {
+      "file": "corrupt-selected.avif",
+      "index": 3,
+      "decoded": false,
+      "error_type": "RuntimeError",
+      "error": "Failed to decode frame 3: Decoding of color planes failed"
+    },
+    {
+      "file": "truncated.avif",
+      "index": 1,
+      "decoded": false,
+      "error_type": "UnidentifiedImageError",
+      "error": "cannot identify image file 'truncated.avif'"
+    },
+    {
+      "file": "white_1x1.avif",
+      "index": 1,
+      "decoded": false,
+      "error_type": "EOFError",
+      "error": "attempt to seek outside sequence"
+    }
+  ]
+}

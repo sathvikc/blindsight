@@ -102,11 +102,11 @@ def animation_abstention_reason(image: Image.Image) -> str | None:
 def prepare_frame(image: Image.Image, index: int = 0) -> dict[str, Any] | None:
     """Bound and select the measured decoder frame; do not scan all frames."""
     fmt = image.format
-    if index and fmt not in ("GIF", "WEBP"):
+    if index and fmt not in ("GIF", "WEBP", "AVIF"):
         if fmt == "PNG" and (getattr(image, "is_animated", False)
                              or getattr(image, "custom_mimetype", None) == "image/apng"):
             raise ValueError("later APNG frames require the strict selected-frame loader")
-        raise ValueError("later frame selection supports GIF, WebP and strict APNG only")
+        raise ValueError("later frame selection supports GIF, WebP, AVIF and strict APNG only")
     if index:
         w, h = image.size
         if w * h * (index + 1) > MAX_FRAME_WORK_PIXELS:
@@ -130,6 +130,8 @@ def prepare_frame(image: Image.Image, index: int = 0) -> dict[str, Any] | None:
     elif fmt == "AVIF":
         # Pillow sets the count when opening the file, before loading frame zero.
         count = image.n_frames
+        if index and (type(count) is not int or index >= count):
+            raise ValueError(f"frame_index {index} is outside the available sequence")
         if count <= 1:
             return None
         status = "animated"

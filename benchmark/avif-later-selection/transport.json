@@ -1,0 +1,401 @@
+{
+  "cli_positive": 12,
+  "cli_negatives": 8,
+  "mcp": [
+    {
+      "protocol": "2024-11-05",
+      "strict": false,
+      "json_exact": 12,
+      "negative_refused": 8,
+      "text_exact": 6,
+      "strict_text_refused": 0,
+      "read_text_exact": 1,
+      "wire_sizes": [
+        2713,
+        3126,
+        2843,
+        3119,
+        3131,
+        3391,
+        3347,
+        3630,
+        3044,
+        3325,
+        3140,
+        3400,
+        180,
+        181,
+        190,
+        176,
+        188,
+        189,
+        177,
+        184,
+        673,
+        694,
+        764,
+        960,
+        870,
+        772,
+        303
+      ]
+    },
+    {
+      "protocol": "2025-03-26",
+      "strict": false,
+      "json_exact": 12,
+      "negative_refused": 8,
+      "text_exact": 6,
+      "strict_text_refused": 0,
+      "read_text_exact": 1,
+      "wire_sizes": [
+        2713,
+        3126,
+        2843,
+        3119,
+        3131,
+        3391,
+        3347,
+        3630,
+        3044,
+        3325,
+        3140,
+        3400,
+        180,
+        181,
+        190,
+        176,
+        188,
+        189,
+        177,
+        184,
+        673,
+        694,
+        764,
+        960,
+        870,
+        772,
+        303
+      ]
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": false,
+      "json_exact": 12,
+      "negative_refused": 8,
+      "text_exact": 6,
+      "strict_text_refused": 0,
+      "read_text_exact": 1,
+      "wire_sizes": [
+        3975,
+        4646,
+        4162,
+        4632,
+        4592,
+        5030,
+        4984,
+        5467,
+        4523,
+        5003,
+        4609,
+        5047,
+        180,
+        181,
+        190,
+        176,
+        188,
+        189,
+        177,
+        184,
+        673,
+        694,
+        764,
+        960,
+        870,
+        772,
+        303
+      ]
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": true,
+      "json_exact": 12,
+      "negative_refused": 8,
+      "text_exact": 0,
+      "strict_text_refused": 6,
+      "read_text_exact": 1,
+      "wire_sizes": [
+        3975,
+        4646,
+        4162,
+        4632,
+        4592,
+        5030,
+        4984,
+        5467,
+        4523,
+        5003,
+        4609,
+        5047,
+        180,
+        181,
+        190,
+        176,
+        188,
+        189,
+        177,
+        184,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147,
+        303
+      ]
+    }
+  ],
+  "default_cli_exact": [
+    {
+      "file": "bar_chart.png",
+      "format": "json",
+      "sha256": "9aaf64b08dae4d801d3627d53a305ff14c1737dc76a92352e4fcdca319a3546e"
+    },
+    {
+      "file": "bar_chart.png",
+      "format": "text",
+      "sha256": "6720c38ec09aa5b1fb8cac6475315a252cc420b1c29cdcb7ed3021e503823aee"
+    },
+    {
+      "file": "logo.png",
+      "format": "json",
+      "sha256": "535972ecd6a7ced1b13cae0fc1a5eb2bdd413730237f87ff793aedb844526c4d"
+    },
+    {
+      "file": "logo.png",
+      "format": "text",
+      "sha256": "98d4a858a3dac2270fe291d12bca88f32df7f63ff6b5ae9f98cb3d004e8de657"
+    },
+    {
+      "file": "barcode.png",
+      "format": "json",
+      "sha256": "dbfce19b83ddb03aa0700f4e18148f44b80038b2aabf455f77f707e826c80a6f"
+    },
+    {
+      "file": "barcode.png",
+      "format": "text",
+      "sha256": "0b2b5f95153848f694967ef979ec3ffb1f2e6aac775de13f249b670750081ea5"
+    },
+    {
+      "file": "landscape.jpg",
+      "format": "json",
+      "sha256": "2d577c7f1ff6875a0f2e4449d22499ade19f23afb01ca6e1ea4ac7fcb502f012"
+    },
+    {
+      "file": "landscape.jpg",
+      "format": "text",
+      "sha256": "cbaebe6a0bfc582f3818429a570c65fddd86d464146227149439a014c5578cb9"
+    },
+    {
+      "file": "portrait_face.jpg",
+      "format": "json",
+      "sha256": "ff8b39dacf89175bf3494214ed9f7f07ffc1e8d50d1f752e7d1a168dc770bb28"
+    },
+    {
+      "file": "portrait_face.jpg",
+      "format": "text",
+      "sha256": "00ca166fbc217bd8f3b28a67d1e94347e1c51c71bc1c14248dc3a4e748058768"
+    },
+    {
+      "file": "receipt.png",
+      "format": "json",
+      "sha256": "7c3e0a04564875423472c4c45d127f768c60448a1899545fe2eefc57583f6cc5"
+    },
+    {
+      "file": "receipt.png",
+      "format": "text",
+      "sha256": "91939d17ce44719f38aae079e0269f6bae9fa6ac7cfd76eba040750e9fed9f0a"
+    },
+    {
+      "file": "qr_code.png",
+      "format": "json",
+      "sha256": "2ee75b3a68a9d86381a794d25f237fb555622014ae77788ca7dd93e1441f069e"
+    },
+    {
+      "file": "qr_code.png",
+      "format": "text",
+      "sha256": "894403a032125ce3023eafe5bb185b6902c383946024fb34408fdfe74e641b66"
+    },
+    {
+      "file": "street_scene.jpg",
+      "format": "json",
+      "sha256": "b6aa33b12bb4dde41912cb4bd2ff70f3adbdb288a68e938e1d2401794d9048f9"
+    },
+    {
+      "file": "street_scene.jpg",
+      "format": "text",
+      "sha256": "141314462ab9c2d9b3255ffc59b2806b9cb1159ce08d7c6d8d187fef62b3ee87"
+    },
+    {
+      "file": "app_ui.png",
+      "format": "json",
+      "sha256": "7fd67fa23ac781544b3bbff0d29d44a41346b75b2e36d3f1535772e7f701783c"
+    },
+    {
+      "file": "app_ui.png",
+      "format": "text",
+      "sha256": "5727ba61d59a27b2151dd13d4e639a8f0dfdcb2c0055ebbe2a02219d534a8670"
+    },
+    {
+      "file": "photo_square.jpg",
+      "format": "json",
+      "sha256": "6a35e346c4c7a4a04aa7f74bf052fda38c9674d5905c2b6e1fd3d4876d97f005"
+    },
+    {
+      "file": "photo_square.jpg",
+      "format": "text",
+      "sha256": "2e71829cfb65f64dd9bd63950a4d3a03d23cae81d79eda06a3805e6d32d3ac36"
+    },
+    {
+      "file": "blindsight_logo.png",
+      "format": "json",
+      "sha256": "ba2b1555eeabb9f0684e6e9380f6dbb8241357a74d8a0a09b1b2c35bb75243cb"
+    },
+    {
+      "file": "blindsight_logo.png",
+      "format": "text",
+      "sha256": "65c07da02a9b668d005d40590dadf61cab60e1cdd76f3ab9bcd8324e5e8c71f6"
+    },
+    {
+      "file": "price_table.png",
+      "format": "json",
+      "sha256": "5c05e5ecd55530d3c4ddeb76c89733122b24597f1b1813f3d89a83360b3762e6"
+    },
+    {
+      "file": "price_table.png",
+      "format": "text",
+      "sha256": "bfb1a49355dfea38e98e446a70b31ff6d5a0f7c4400be821821b438201d5dc76"
+    },
+    {
+      "file": "star-8bpc.avifs",
+      "format": "json",
+      "sha256": "f1cdf9c921cd1089ebe8c01bb76fd2f12140717b81f7b9a24ef7cae5d3392a07"
+    },
+    {
+      "file": "star-8bpc.avifs",
+      "format": "text",
+      "sha256": "962ded44079f581d5b18c4b123b23339f8261281922be464afcc48bcea0566f6"
+    },
+    {
+      "file": "sample.avif",
+      "format": "json",
+      "sha256": "cafea07232f4ed4c2aa2291dcc285bada1b463ab8a34611af2fac719fc6e43e3"
+    },
+    {
+      "file": "sample.avif",
+      "format": "text",
+      "sha256": "a15e6ed21c3d9bf0ad54625bc480c186ee8d35548647a0a468630cf38e1c4865"
+    },
+    {
+      "file": "cloth.avif",
+      "format": "json",
+      "sha256": "e226b81d92381d76173366fc34d3ae9471d5f9d6dceb10bbeb03ac593ca204bf"
+    },
+    {
+      "file": "cloth.avif",
+      "format": "text",
+      "sha256": "2599c23409a26e4d8447f41cb47b61272d6a50dc1eeeafdd1db8c6473ecc4a8e"
+    },
+    {
+      "file": "water.avif",
+      "format": "json",
+      "sha256": "89ea2ce90768f93446fa6e871155566ab3dc998525a6749041805bb31f39f71c"
+    },
+    {
+      "file": "water.avif",
+      "format": "text",
+      "sha256": "0ead04bba196515e0faa10ff3cb0785fd2a9b96389f3b8f3077f61b00d238b95"
+    },
+    {
+      "file": "colors-animated-8bpc.avif",
+      "format": "json",
+      "sha256": "2edfa8f31b42bd7b947cfec45e6e9127ad8042797122b4963215a82144b3d94a"
+    },
+    {
+      "file": "colors-animated-8bpc.avif",
+      "format": "text",
+      "sha256": "93d67152ec003a86d7af520ddd74d13d8408c844a82c63c9d464880694248478"
+    },
+    {
+      "file": "colors-animated-8bpc-alpha-exif-xmp.avif",
+      "format": "json",
+      "sha256": "b0dae2853120bf76893d3939616096fb33e33dce7617291a5902675ff89458ed"
+    },
+    {
+      "file": "colors-animated-8bpc-alpha-exif-xmp.avif",
+      "format": "text",
+      "sha256": "e356dc874a966128b9e4211ea94d94c015510ead6101c5a684f2d087879895fd"
+    },
+    {
+      "file": "colors-animated-12bpc-keyframes-0-2-3.avif",
+      "format": "json",
+      "sha256": "dc6d8d1c36eadda6afa38bf0575b75d17d64e98a56a88b813117c94c31fe8779"
+    },
+    {
+      "file": "colors-animated-12bpc-keyframes-0-2-3.avif",
+      "format": "text",
+      "sha256": "40081f5239e904c185658bbcaf5530606ae035cb2e4ddb5a563cfb6251532c13"
+    },
+    {
+      "file": "variable-alpha.avif",
+      "format": "json",
+      "sha256": "dcb8f3c9e13a0e3acb9483bc75c588027152764b2bab55eb5d67b83c3fedc216"
+    },
+    {
+      "file": "variable-alpha.avif",
+      "format": "text",
+      "sha256": "e28e2ce9dd0b07c154f3fd243e424c597c7dca0ef728eff1bbabbd2a6a504a87"
+    },
+    {
+      "file": "rotation-track.avif",
+      "format": "json",
+      "sha256": "b012e65a1349ec4674ae46eab85fa8bde91502fabb4f672eed0eafd6a2498d37"
+    },
+    {
+      "file": "rotation-track.avif",
+      "format": "text",
+      "sha256": "c4a97eff1e7ba46eb2ec1453a0af682959eb080911b340dda84f8a39d5256bca"
+    },
+    {
+      "file": "white_1x1.avif",
+      "format": "json",
+      "sha256": "840b2a4c6317a141f0529199fb1c5322dfeb30ae2433a65ad96f756ac1835743"
+    },
+    {
+      "file": "white_1x1.avif",
+      "format": "text",
+      "sha256": "e7c811082206194bcf29f81935f535284bda595b7343d1436540a1203d1e42cc"
+    },
+    {
+      "file": "corrupt-selected.avif",
+      "format": "json",
+      "sha256": "ed9c1c56f27c153204c6340d61cf8102f4800e59bf7d055a9e624b2a3e69be4f"
+    },
+    {
+      "file": "corrupt-selected.avif",
+      "format": "text",
+      "sha256": "81c3f02bf32b4c62de5729032abdb122bb094dcc14f03cbdc07c52600aba228b"
+    }
+  ],
+  "pairwise_exact": [
+    "locate_image",
+    "compare_images"
+  ],
+  "archived_geometry_exact": 236,
+  "archived_descriptor_exact": 8,
+  "old_pillow11_cli": 1,
+  "old_pillow11_mcp": 2,
+  "old_pillow10_python_refusal": 1,
+  "old_pillow10_cli_refusal": 2,
+  "old_pillow10_mcp_refusal": 2
+}

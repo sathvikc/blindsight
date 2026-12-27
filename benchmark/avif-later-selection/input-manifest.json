@@ -1,0 +1,141 @@
+{
+  "sources": [
+    {
+      "name": "star-8bpc.avifs",
+      "url": "https://raw.githubusercontent.com/link-u/avif-sample-images/c666a368b73006246694919b5dbcc078317af6cc/star-8bpc.avifs",
+      "rights": "Ryo Hirafuji; CC BY 4.0; https://github.com/link-u/avif-sample-images/blob/c666a368b73006246694919b5dbcc078317af6cc/README.md",
+      "kind": "published",
+      "bytes": 15679,
+      "sha256": "ae35b161de67a5afeb195ee401f369c34990f0ff8662f70ab4065bc6931f0a66"
+    },
+    {
+      "name": "star-8bpc-with-alpha.avifs",
+      "url": "https://raw.githubusercontent.com/link-u/avif-sample-images/c666a368b73006246694919b5dbcc078317af6cc/star-8bpc-with-alpha.avifs",
+      "rights": "Ryo Hirafuji; CC BY 4.0; same pinned README",
+      "kind": "limited-alpha",
+      "bytes": 29724,
+      "sha256": "13a12908cb162a855cccc9221a5f9f736e8ea07902ffbdcf007f8fde5ed255f2"
+    },
+    {
+      "name": "star-12bpc-with-alpha.avifs",
+      "url": "https://raw.githubusercontent.com/link-u/avif-sample-images/c666a368b73006246694919b5dbcc078317af6cc/star-12bpc-with-alpha.avifs",
+      "rights": "Ryo Hirafuji; CC BY 4.0; same pinned README",
+      "kind": "limited-alpha",
+      "bytes": 76383,
+      "sha256": "88a350c3550ce36c1777fe7eb1e906c6829d3ed8b241aa1e0e46f1a4e2567c4b"
+    },
+    {
+      "name": "sample.avif",
+      "url": "https://samplefiles-cdn.com/image/avif/sample-animated-480x270.avif",
+      "rights": "CC0; https://samplefiles.com/image/avif/",
+      "kind": "published",
+      "bytes": 5521,
+      "sha256": "99e51d67d0f9cad1c4f921b87f9a1d19b899f22b8f9a4dd9bb34f08c89f473e8"
+    },
+    {
+      "name": "cloth.gif",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rigid_soft_cloth_physics.gif",
+      "rights": "Drummyfish; CC0; https://commons.wikimedia.org/wiki/File:Rigid_soft_cloth_physics.gif",
+      "kind": "source-derivative",
+      "bytes": 1782629,
+      "sha256": "3cfcb5bc21817b46da3b0ba7b4e0f01fcd392b6718b7dc2817a429947c9b0f05"
+    },
+    {
+      "name": "water.gif",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Water_molecule_simple_gif_animation.gif",
+      "rights": "Ingvald Straume; CC0; https://commons.wikimedia.org/wiki/File:Water_molecule_simple_gif_animation.gif",
+      "kind": "source-derivative",
+      "bytes": 193745,
+      "sha256": "5c74c6772b0a43407afcdcf6b497312b177fc19af6a4c1cf9391fb990cafbe32"
+    }
+  ],
+  "files": [
+    {
+      "file": "cloth.avif",
+      "bytes": 329522,
+      "sha256": "d18c86bec4cea62f6321bd61bf112268ec4ac14994bf9d99c997730294c34f60"
+    },
+    {
+      "file": "colors-animated-12bpc-keyframes-0-2-3.avif",
+      "bytes": 2267,
+      "sha256": "3bf9f91da471749e7df639ba7945d4d94c1c3e3968c26f3619fbbcfc92790576"
+    },
+    {
+      "file": "colors-animated-8bpc-alpha-exif-xmp.avif",
+      "bytes": 7506,
+      "sha256": "c2e38681057c15009c4b76ea08cea68cdde80806abd41d42a646f697bf5aabb2"
+    },
+    {
+      "file": "colors-animated-8bpc.avif",
+      "bytes": 1235,
+      "sha256": "2f8683d21725261f37f86e115f0c212cc52d0fefd3a2ddfcc4fa648c1859906d"
+    },
+    {
+      "file": "corrupt-selected.avif",
+      "bytes": 15679,
+      "sha256": "35f01d36d7826a41ccbdb6d352fd2d1e234884c1336e36e690fdf98a25777923"
+    },
+    {
+      "file": "rotation-track.avif",
+      "bytes": 113485,
+      "sha256": "a0cbdfa84ac24669acbdfaf91054427baa0745b5277470e48b34a71e72294692"
+    },
+    {
+      "file": "sample.avif",
+      "bytes": 5521,
+      "sha256": "99e51d67d0f9cad1c4f921b87f9a1d19b899f22b8f9a4dd9bb34f08c89f473e8"
+    },
+    {
+      "file": "star-12bpc-with-alpha.avifs",
+      "bytes": 76383,
+      "sha256": "88a350c3550ce36c1777fe7eb1e906c6829d3ed8b241aa1e0e46f1a4e2567c4b"
+    },
+    {
+      "file": "star-8bpc-with-alpha.avifs",
+      "bytes": 29724,
+      "sha256": "13a12908cb162a855cccc9221a5f9f736e8ea07902ffbdcf007f8fde5ed255f2"
+    },
+    {
+      "file": "star-8bpc.avifs",
+      "bytes": 15679,
+      "sha256": "ae35b161de67a5afeb195ee401f369c34990f0ff8662f70ab4065bc6931f0a66"
+    },
+    {
+      "file": "too-many-bytes.avif",
+      "bytes": 16777217,
+      "sha256": "f16de37e0a1dd40d066b80a1bf1b5dc7eae12799088ba79a22f31d4a054bcba3"
+    },
+    {
+      "file": "truncated.avif",
+      "bytes": 64,
+      "sha256": "e4f8b1afcf48a59d03f44d36c206f1822505fbc74b58a7fa439d6e02c8bc1d11"
+    },
+    {
+      "file": "variable-alpha.avif",
+      "bytes": 5004,
+      "sha256": "52aaa3e73230562b2de17c8472a05634018371f2c5f216f11432dbf294d601f3"
+    },
+    {
+      "file": "water.avif",
+      "bytes": 9621,
+      "sha256": "7112ffb49804c158f2a675d8190db9b11a745c914587abedd367275753f97979"
+    },
+    {
+      "file": "white_1x1.avif",
+      "bytes": 305,
+      "sha256": "ea4e43d1f07e4c00de16c13afa32376111bb306e51f08212cf4c1b6064df3667"
+    },
+    {
+      "file": "work-cap.avif",
+      "bytes": 1269,
+      "sha256": "c4888a344166245f5dc823a537d14c0f31d7d07374a4d0aa41c1200f6f2a5881"
+    }
+  ],
+  "corruption": {
+    "source": "star-8bpc.avifs",
+    "stream": 1,
+    "frame": 3,
+    "packet_position": 13492,
+    "packet_size": 2099
+  }
+}

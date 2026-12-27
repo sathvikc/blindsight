@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.0] — Unreleased
+
+### Added
+
+- Inspect a later AVIF decoder frame using the existing bounded `frame_index` option on compatible Pillow builds. The native decoded 8-bit raster, selected index, reported count and delay are measured; no display transform, ICC conversion, original sample precision or playback guarantee. Invalid or corrupt selected frames fail. Default frame zero and pairwise behavior remain unchanged. [Evidence and limitations](benchmark/avif-later-selection/README.md).
+
 ## [0.31.5] — Unreleased
 
 ### Fixed
