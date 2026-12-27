@@ -1,0 +1,9 @@
+{
+  "command": "python selector_demo.py",
+  "stdout": {
+    "before": "Blindsight 0.32.5\nlocate_image(frame_index=1)\nisError: false\nstatus: mapped\ndecoder_frame_index: 0\n",
+    "after": "Blindsight 0.32.6\nlocate_image(frame_index=1)\nisError: true\nerror: pairwise operations do not accept later frame selection\n"
+  },
+  "png_bytes": 51297,
+  "png_sha256": "fb484ecf6c4783d257b925c23d70cdd2184275c331db009b44a0929738dbcf55"
+}

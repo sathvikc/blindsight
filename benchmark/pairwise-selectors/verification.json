@@ -1,0 +1,99 @@
+{
+  "base_sha256": "0c48c851de999c40d12eac0a0b0d88f07e64e02363b0d1591d392d8f396f81e2",
+  "candidate_sha256": "a5ad09efdde812de342b27faac806e2ea1390e1ffe1c0dfdc7fcb07f1066be9e",
+  "fixtures": {
+    "first.png": "b27a397469f945af0a61366ed7f5369828a94f3cf9189f96d701a7b74e951da3",
+    "frames.gif": "e319e41d3f89079a87d36abe9cf17d2a9d050ff65badffcc6497ffdc2f0779fd",
+    "gif-zero.png": "fcc55e83c6d50496129d2f6ac12483bfe11446848bf461535283e27f1a3af61b",
+    "pages.tif": "274645eef7bae7989f02a4f71cfc5beafacb75b589e0ec99705e99589d48db05",
+    "patch.png": "e95bf86fb0f8d1e853b8b5f61e46f90e03741def2e6e0d8e29d292406e3fa3dc",
+    "second.png": "3ce153b7c29e6a5d17d75f85e4953ad6e955bcb8e12ac2b94192ead98faad6df",
+    "status.gif": "c2a661025a1f67d411eac47e33c339609770a709037c42436bc93baf6baf2453"
+  },
+  "decoded_truth": {
+    "frames.gif": [
+      {
+        "index": 0,
+        "size": [
+          1024,
+          720
+        ],
+        "rgb_sha256": "0fc3a1046738dfaaa3e751b1f4f5ed3d940aa295901f7503aeb8fc1fe374c9fc"
+      },
+      {
+        "index": 1,
+        "size": [
+          1024,
+          720
+        ],
+        "rgb_sha256": "cae722348e3a6fd6025458c7672179f224f151a54bd07cc8eb8d4d0026551a6e"
+      }
+    ],
+    "pages.tif": [
+      {
+        "index": 0,
+        "size": [
+          1024,
+          720
+        ],
+        "rgb_sha256": "c4672de0fdf307ad2440ab5118a4196981f4b7bf15eabd3492275024891319a6"
+      },
+      {
+        "index": 1,
+        "size": [
+          1024,
+          720
+        ],
+        "rgb_sha256": "4c1dd6f33dc8d0ec416c65bb9ccee38cfba9e87d1ec73c028e8061347b10c922"
+      }
+    ],
+    "status.gif": [
+      {
+        "index": 0,
+        "size": [
+          320,
+          240
+        ],
+        "rgb_sha256": "fc63b58d485ae361ec7d2033dcbad67b81474fd97cd99973997a091fe5926d73"
+      },
+      {
+        "index": 2,
+        "size": [
+          320,
+          240
+        ],
+        "rgb_sha256": "6d6978c14f62432b1e827e990eb65c8990d6c06d36bb8b6e9ccbb968f113ee63"
+      }
+    ]
+  },
+  "modes": [
+    {
+      "protocol": "2024-11-05",
+      "strict": false,
+      "corrected": 20,
+      "unchanged": 16
+    },
+    {
+      "protocol": "2025-03-26",
+      "strict": false,
+      "corrected": 20,
+      "unchanged": 16
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": false,
+      "corrected": 20,
+      "unchanged": 16
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": true,
+      "corrected": 12,
+      "unchanged": 24
+    }
+  ],
+  "invalid_corrected": 32,
+  "other_controls_exact": 6,
+  "corrected": 104,
+  "unchanged": 78
+}

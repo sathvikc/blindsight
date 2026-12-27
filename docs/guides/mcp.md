@@ -100,3 +100,5 @@ For an optional lossy color grid, select `modules: ["indexed_color"]` in `descri
 ### TIFF page selection
 
 Pass `page_index` in describe_image, read_text or inspect_region. Use the same zero-based main-directory index for overview and crop; a TIFF page is not an animation frame. [Example and supported subset](../reference/tiff-pages.md).
+
+Pairwise tools do not select later animation frames or TIFF pages. Supplying a nonzero or invalid `frame_index`, or any explicit `page_index`, is a tool error; omit both. An explicit integer `frame_index: 0` keeps the normal default behavior. For pairwise evidence from a selected frame or page, supply an explicit local decoded raster for that selection.

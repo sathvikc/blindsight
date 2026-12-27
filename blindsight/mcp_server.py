@@ -837,6 +837,14 @@ def _pair_tool(args: dict[str, Any], operation, render, names=("query", "referen
         raise SourceError("pairwise operations do not accept OCR order selection")
     if args.get("color_mode", "decoded") != "decoded":
         raise SourceError("pairwise operations do not accept ICC color conversion")
+    # These tools cannot select a later decoder frame or TIFF page. An
+    # explicit integer zero is the existing default, not a new selector.
+    frame_index = args.get("frame_index", 0)
+    validate_frame_index(frame_index)
+    if frame_index != 0:
+        raise SourceError("pairwise operations do not accept later frame selection")
+    if "page_index" in args:
+        raise SourceError("pairwise operations do not accept TIFF page selection")
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")
