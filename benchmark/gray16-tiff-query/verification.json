@@ -1,0 +1,27 @@
+{
+  "version": "0.32.7",
+  "full_suite": {
+    "passed": 1736,
+    "warnings": 13,
+    "seconds": 70.27
+  },
+  "frozen_rebuild_exact": true,
+  "installed_transport_per_build": {
+    "python": 18,
+    "cli": 18,
+    "mcp": 72
+  },
+  "pillow": [
+    "13.0.0",
+    "10.4.0"
+  ],
+  "transport_receipts_exact": true,
+  "package": {
+    "members_exact": 49,
+    "base_bytes": 159996,
+    "final_bytes": 159996,
+    "base_sha256": "5a73bf3adf0603336cffc60f1102b71c29f3bea664f0b6bbfbc36a41b3b92f85",
+    "final_sha256": "8d734f7781cc959943d091e7bf73970995e56d280a02075cddecc63ba445320e",
+    "zip_container_timestamps_differ": true
+  }
+}
