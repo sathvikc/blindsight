@@ -2,11 +2,13 @@
 
 <img src="https://raw.githubusercontent.com/sathvikc/blindsight/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/examples/images/blindsight_logo.png" alt="Blindsight logo" width="150">
 
-Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/reading-images.md#transparent-images).
+Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md#transparent-images).
 
-Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF, WebP or supported APNG frame](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/examples/animation-frames/README.md) with `--frame-index`. APNG index zero may be a separate fallback; later selection uses a [strict 8-bit subset](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/docs/reference/reading-images.md#animated-raster-frames) and refuses ambiguous partial-alpha blends.
+Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF, WebP or supported APNG frame](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/examples/animation-frames/README.md) with `--frame-index`. APNG index zero may be a separate fallback; later selection uses a [strict 8-bit subset](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md#animated-raster-frames) and refuses ambiguous partial-alpha blends.
 
-For supported embedded RGB/gray color profiles, `--color-mode icc-srgb` measures the sRGB rendering; [scope and limits](https://github.com/sathvikc/blindsight/blob/28c87a67653b9aabc348de604d2517c17daaa3c0/docs/reference/reading-images.md#profile-managed-colors).
+For a supported multi-page TIFF, use `--page-index 150` to measure one main directory (zero-based) and keep crops local to that page. [Usage and limits](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/tiff-pages.md).
+
+For supported embedded RGB/gray color profiles, `--color-mode icc-srgb` measures the sRGB rendering; [scope and limits](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md#profile-managed-colors).
 
 ## Example
 
@@ -160,17 +162,17 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/docs/guides/mcp.md)
+- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/guides/mcp.md)
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
@@ -180,7 +182,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="read-a-code"></a>
 <a name="locate-words-in-dense-documents"></a>
 <a name="ordinary-photographs-and-diagrams"></a>
-- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/c1221b516394ad615b829637391d4cec71f7b9e9/docs/reference/reading-images.md)
+- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md)
 
 <a name="plugins"></a>
 - [Plugins](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/docs/reference/plugins.md)
@@ -205,7 +207,7 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/12676e45b2bd89f6173beaf4f835b61f0c0e573b/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/CHANGELOG.md) for changes.
 
 ## License
 
