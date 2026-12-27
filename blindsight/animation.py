@@ -127,6 +127,14 @@ def prepare_frame(image: Image.Image, index: int = 0) -> dict[str, Any] | None:
         status = "animated" if count > 1 else "still"
         label = "WebP"
         loop_kind = "webp-loop-count"
+    elif fmt == "AVIF":
+        # Pillow sets the count when opening the file, before loading frame zero.
+        count = image.n_frames
+        if count <= 1:
+            return None
+        status = "animated"
+        label = "AVIF"
+        loop_kind = "unavailable"
     elif fmt == "PNG" and (getattr(image, "is_animated", False)
                             or getattr(image, "custom_mimetype", None) == "image/apng"):
         count = image.n_frames
@@ -181,7 +189,7 @@ def finish_frame(image: Image.Image, scope: dict[str, Any] | None) -> dict[str, 
             and 0 <= delay <= 2**31 and math.isfinite(delay)):
         scope["duration_ms"] = delay
     loops = image.info.get("loop")
-    if type(loops) is int and 0 <= loops <= 2**32 - 1:
+    if scope["loop_field_kind"] != "unavailable" and type(loops) is int and 0 <= loops <= 2**32 - 1:
         scope["loop_field"] = loops
     return scope
 

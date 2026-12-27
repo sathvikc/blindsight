@@ -40,4 +40,4 @@ In a source-disjoint confirmation split of controlled transformations of publicl
 
 Nonidentity EXIF-oriented TIFF is rejected before pairwise encoded-coordinate measurement, because the decoder applies its transform. Supply an explicit raster with the intended orientation first; ordinary TIFF and the former JPEG/PNG encoded-coordinate behavior are unchanged.
 
-For animated GIF, APNG and WebP, this legacy pairwise operation continues to use decoder frame zero only. JSON and text identify the selected source frame (or uncertain GIF animation status); no whole-animation comparison is implied. For later frames, explicitly extract or provide a still raster.
+For animated GIF, APNG, WebP and AVIF that the installed Pillow can decode, this legacy pairwise operation uses decoder frame zero only. JSON and text identify the selected source frame (or uncertain GIF animation status). For later frames, provide a still raster.

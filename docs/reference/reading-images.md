@@ -167,7 +167,9 @@ CLI: `blindsight phone.jpg --coordinate-frame display -f json`. MCP: set `"coord
 
 ## Animated raster frames
 
-The default descriptor measures **decoder index 0 only**. JSON `source_frame` and the text notice state the measured index, role, and animation status for GIF, APNG and WebP when known or uncertain. No whole-animation conclusion follows from one frame. APNG can supply a fallback/poster at index 0, separate from its actual animation. Explicit later APNG selection uses a separate strict subframe decoder; it never trusts the existing dependency's animation compositor for that path.
+The default descriptor measures **decoder index 0 only**. JSON `source_frame` and the text notice state the measured index, role, and animation status for GIF, APNG, WebP and animated AVIF when known or uncertain. No whole-animation conclusion follows from one frame. APNG can supply a fallback/poster at index 0, separate from its actual animation. Explicit later APNG selection uses a separate strict subframe decoder; it never trusts the existing dependency's animation compositor for that path.
+
+Animated AVIF requires a Pillow build with an AVIF decoder. When Pillow reports multiple frames, BlindSight reports index zero, the decoder's frame count and its delay if available. AVIF loop metadata is unavailable (`loop_field` is `null` and `loop_field_kind` is `"unavailable"`). Pillow supplies 8-bit RGB or RGBA even for higher-bit-depth sources. Use the default native, decoded view for AVIF. [Verified builds, sample files and reproduction](../../benchmark/avif-frame-scope/README.md).
 
 To inspect one later GIF, WebP or supported APNG frame:
 
