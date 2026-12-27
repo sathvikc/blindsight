@@ -46,6 +46,6 @@ Analyze `image.png` with only the required modules. The new PNG does not carry t
 
 A local path or URL is echoed as the source label. In successful extraction, a data URI or bare base64 image gets a neutral label instead; however, the client's tool arguments may expose the original path, URL or entire inline image. Do not pass secret-bearing URLs or any original material to a client or model that should not see it. Prefer local preprocessing and share only inspected evidence fields, not both JSON representations. Use trusted clients with appropriate file/network permissions and leave arbitrary plugins disabled unless you trust their code.
 
-For malformed inline images, Blindsight replaces known server-generated temp filenames in image-processing errors with `<temporary image>`. Caller-supplied paths, URLs and other error details are not generally redacted. Client logs and other transports may have their own behavior.
+For malformed inline images, Blindsight replaces known server-generated temp filenames in image-processing errors with `<temporary image>`, including ordinary Python quoting of filenames. This does not cover every nested or custom exception representation. Caller-supplied paths, URLs and other error details are not generally redacted. Client logs and other transports may have their own behavior.
 
 These are practical boundaries, not a general redaction or security guarantee. [Synthetic canary audit and exact evidence](../../benchmark/model-handoff-metadata/README.md).

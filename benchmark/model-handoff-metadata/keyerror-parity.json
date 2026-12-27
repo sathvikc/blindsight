@@ -1,0 +1,58 @@
+{
+  "base_wheel_bytes": 157871,
+  "candidate_wheel_bytes": 158459,
+  "wheel_entries": 49,
+  "changed_entries": [
+    "blindsight/__init__.py",
+    "blindsight/mcp_server.py",
+    "METADATA",
+    "RECORD"
+  ],
+  "base_wheel_sha256": "74894d9822915f99aa4dbb4c0fdbfb956d1238890bfc06d1f1da5bc575e1febe",
+  "candidate_wheel_sha256": "4ff30cced1c16c1e7c932b816b730412f8382f383ab696c7c2b1a7d89e52aab9",
+  "default_cli_text_json_exact": 18,
+  "archived_geometry_replies_exact": 236,
+  "archived_descriptors_exact": 8,
+  "session_cost_includes_process_setup_and_10_calls": {
+    "valid_stats": [
+      {
+        "phase": "base",
+        "seconds": [
+          0.49586384199983513,
+          0.5520311769996624,
+          0.6233185470000535
+        ],
+        "median_seconds": 0.5520311769996624
+      },
+      {
+        "phase": "candidate",
+        "seconds": [
+          0.5042886719998023,
+          0.46288093300017863,
+          0.49626969700011614
+        ],
+        "median_seconds": 0.49626969700011614
+      }
+    ],
+    "malformed_inline": [
+      {
+        "phase": "base",
+        "seconds": [
+          0.38944138299984843,
+          0.37772187400014445,
+          0.3842849070001648
+        ],
+        "median_seconds": 0.3842849070001648
+      },
+      {
+        "phase": "candidate",
+        "seconds": [
+          0.38739878900014446,
+          0.37490906699986226,
+          0.3553811469996617
+        ],
+        "median_seconds": 0.37490906699986226
+      }
+    ]
+  }
+}

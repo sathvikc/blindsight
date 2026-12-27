@@ -108,3 +108,43 @@ def test_only_exact_generated_paths_are_replaced():
     assert str(result) == "could not process image: cannot read '<temporary image>'; caller named /tmp/TEMP_CANARY/other.img"
     unchanged = ValueError("caller file name and URL query remain")
     assert mcp_server._generated_path_error(unchanged, [path]) is None
+
+
+@pytest.mark.parametrize("path", [
+    "/tmp/CANARY_'quoted\\dir/file.img",
+    '/tmp/CANARY_"quoted\\dir/file.img',
+    "/tmp/CANARY_'both\"\\dir/file.img",
+    "/tmp/CANARY_\nnewline/file.img",
+])
+def test_single_string_keyerror_preserves_standard_repr(path):
+    unrelated = "/user/keep-this.img"
+    original = KeyError(f"read {path!r}; caller {unrelated!r}")
+    expected = KeyError(f"read {'<temporary image>'!r}; caller {unrelated!r}")
+    result = mcp_server._generated_path_error(original, [path])
+    assert result is not None
+    assert str(result) == f"missing required argument {expected}"
+    assert mcp_server._generated_path_error(KeyError(f"read {unrelated!r}"), [path]) is None
+
+
+@pytest.mark.parametrize("tool", ["describe_image", "inspect_region"])
+def test_generated_keyerror_with_quoted_path_through_mcp(tmp_path, monkeypatch, tool):
+    scratch = tmp_path / "TEMP_DIR_CANARY_'quote\\slash"
+    scratch.mkdir(parents=True)
+    monkeypatch.setattr(tempfile, "tempdir", str(scratch))
+    image = io.BytesIO()
+    Image.new("RGB", (20, 20), "white").save(image, "PNG")
+    source = "data:image/png;base64," + base64.b64encode(image.getvalue()).decode()
+    unrelated = "USER_PATH_CANARY/keep.png"
+
+    def fail(path, *args, **kwargs):
+        raise KeyError(f"read {path!r}; caller {unrelated!r}")
+
+    monkeypatch.setattr(mcp_server, "extract_selected", fail)
+    args = {"source": source, "modules": ["stats"], "format": "json"}
+    if tool == "inspect_region":
+        args.update(x0=0, y0=0, x1=.5, y1=.5)
+    r = run_tool(tool, args, "2025-06-18", True, monkeypatch)
+    assert r["isError"] and "structuredContent" not in r
+    expected = KeyError(f"read {'<temporary image>'!r}; caller {unrelated!r}")
+    assert r["content"][0]["text"] == f"error: missing required argument {expected}"
+    assert not list(scratch.iterdir())

@@ -394,6 +394,14 @@ class SourceError(Exception):
     """The image argument could not be turned into a readable local file."""
 
 
+def _mask_generated_paths(message: str, paths: list[str]) -> str:
+    for path in paths:
+        message = message.replace(repr(path), repr("<temporary image>"))
+        message = message.replace(repr(path)[1:-1], "<temporary image>")
+        message = message.replace(path, "<temporary image>")
+    return message
+
+
 def _generated_path_error(exc: Exception, paths: list[str]) -> SourceError | None:
     """Keep the error detail but hide exact server-created image filenames.
 
@@ -401,11 +409,16 @@ def _generated_path_error(exc: Exception, paths: list[str]) -> SourceError | Non
     arbitrary messages retain their existing behavior. Decoder errors may quote
     a filename with repr, including escapes for unusual directory names.
     """
-    message = clean = str(exc)
-    for path in paths:
-        clean = clean.replace(repr(path), repr("<temporary image>"))
-        clean = clean.replace(repr(path)[1:-1], "<temporary image>")
-        clean = clean.replace(path, "<temporary image>")
+    # A built-in single-string KeyError adds repr around its argument. If that
+    # argument already quotes a filename, str(exc) escapes it a second time.
+    # Substitute in the argument first, then use Python's normal rendering.
+    if type(exc) is KeyError and len(exc.args) == 1 and isinstance(exc.args[0], str):
+        argument = exc.args[0]
+        clean = _mask_generated_paths(argument, paths)
+        if clean != argument:
+            return SourceError(f"missing required argument {KeyError(clean)}")
+    message = str(exc)
+    clean = _mask_generated_paths(message, paths)
     if clean == message:
         return None
     if isinstance(exc, (SourceError, SelectionError)):
