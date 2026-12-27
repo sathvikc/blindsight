@@ -83,7 +83,7 @@ result = measure_viewport_overlap("first.png", "second.png")
 print(result["status"], result.get("offset"))
 ```
 
-Find witnessed vertical pixel displacement between equal-size viewports, not actual page identity. [Run an actual browser screenshot pair](https://github.com/sathvikc/blindsight/blob/6c5c57a685cf4c8336d70c449c657fbcb3b048df/examples/viewport-overlap/README.md) and read [the measured limits](https://github.com/sathvikc/blindsight/blob/6c5c57a685cf4c8336d70c449c657fbcb3b048df/docs/reference/viewport-overlap.md): 34/36 real browser offsets exact, two abstentions and no wrong displacements on this frozen set.
+Find witnessed vertical pixel displacement between equal-size viewports, not actual page identity. [Run an actual browser screenshot pair](https://github.com/sathvikc/blindsight/blob/6c5c57a685cf4c8336d70c449c657fbcb3b048df/examples/viewport-overlap/README.md) and read [the measured limits](https://github.com/sathvikc/blindsight/blob/7839fe3cc02ed2cb237012bbafb489219451baa9/docs/reference/viewport-overlap.md): 34/36 real browser offsets exact, two abstentions and no wrong displacements on this frozen set.
 
 ## Find repeated local patches
 
@@ -94,7 +94,7 @@ result = find_occurrences("icon.png", "window.png")
 print([m["box_pixels"] for m in result["matches"]])
 ```
 
-Find distinct same-scale raster appearances, not objects. [Usage](https://github.com/sathvikc/blindsight/blob/d4e5ae8cad4e4bacdfc5619a32612a3f0bff8693/docs/reference/image-occurrences.md) and [frozen results](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/benchmark/local-occurrences/README.md): 46/54 non-anchor real patches versus 43/54 for exact pixel equality; eight patches missed and no false matches on these particular images.
+Find distinct same-scale raster appearances, not objects. [Usage](https://github.com/sathvikc/blindsight/blob/7839fe3cc02ed2cb237012bbafb489219451baa9/docs/reference/image-occurrences.md) and [frozen results](https://github.com/sathvikc/blindsight/blob/282ecb5d218364154d0cc0b7e15a3d645771cb72/benchmark/local-occurrences/README.md): 46/54 non-anchor real patches versus 43/54 for exact pixel equality; eight patches missed and no false matches on these particular images.
 
 ## Locate pixels of a color
 
