@@ -1,0 +1,288 @@
+{
+  "cli_exact": 24,
+  "cli_refusals": 6,
+  "mcp": [
+    {
+      "protocol": "2024-11-05",
+      "strict": false,
+      "json_exact": 12,
+      "negative_refused": 6,
+      "text_exact": 12,
+      "strict_text_refused": 0,
+      "wire_bytes": [
+        591,
+        672,
+        672,
+        670,
+        825,
+        3200,
+        3200,
+        3201,
+        592,
+        3175,
+        633,
+        632,
+        242,
+        242,
+        182,
+        178,
+        190,
+        190,
+        394,
+        473,
+        473,
+        472,
+        442,
+        861,
+        861,
+        861,
+        394,
+        867,
+        315,
+        310
+      ]
+    },
+    {
+      "protocol": "2025-03-26",
+      "strict": false,
+      "json_exact": 12,
+      "negative_refused": 6,
+      "text_exact": 12,
+      "strict_text_refused": 0,
+      "wire_bytes": [
+        591,
+        672,
+        672,
+        670,
+        825,
+        3200,
+        3200,
+        3201,
+        592,
+        3175,
+        633,
+        632,
+        242,
+        242,
+        182,
+        178,
+        190,
+        190,
+        394,
+        473,
+        473,
+        472,
+        442,
+        861,
+        861,
+        861,
+        394,
+        867,
+        315,
+        310
+      ]
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": false,
+      "json_exact": 12,
+      "negative_refused": 6,
+      "text_exact": 12,
+      "strict_text_refused": 0,
+      "wire_bytes": [
+        996,
+        1151,
+        1151,
+        1147,
+        1330,
+        4790,
+        4790,
+        4791,
+        997,
+        4739,
+        1072,
+        1070,
+        242,
+        242,
+        182,
+        178,
+        190,
+        190,
+        394,
+        473,
+        473,
+        472,
+        442,
+        861,
+        861,
+        861,
+        394,
+        867,
+        315,
+        310
+      ]
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": true,
+      "json_exact": 12,
+      "negative_refused": 6,
+      "text_exact": 0,
+      "strict_text_refused": 12,
+      "wire_bytes": [
+        996,
+        1151,
+        1151,
+        1147,
+        1330,
+        4790,
+        4790,
+        4791,
+        997,
+        4739,
+        1072,
+        1070,
+        242,
+        242,
+        182,
+        178,
+        190,
+        190,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147,
+        147
+      ]
+    }
+  ],
+  "old_color_corpus_exact": [
+    "bar-navy",
+    "bar-green",
+    "bar-absent",
+    "map-navy",
+    "map-grayblue",
+    "line-green",
+    "regions-west",
+    "regions-midwest",
+    "ui-red-arrow",
+    "hail-pink",
+    "hail-yellow",
+    "fleet-turquoise",
+    "fleet-purple",
+    "org-green",
+    "org-gray",
+    "photo-dust",
+    "diagonal-hole-exact",
+    "diagonal-hole-tolerance",
+    "diagonal-hole-filtered",
+    "diagonal-hole-absent",
+    "alpha-red",
+    "alpha-white",
+    "alpha-half",
+    "alpha-hidden",
+    "palette-white",
+    "palette-hidden",
+    "many-cap",
+    "many-filtered",
+    "thin-all",
+    "thin-max-tolerance"
+  ],
+  "excluded": [
+    "poverty-recession",
+    "poverty-orange"
+  ],
+  "source_hash_changes": [
+    {
+      "source": "census.png",
+      "old_sha256": "8cd7d0bee8ca2bc8763a946de3e9f4d1b4a7795059e3bb0e60ede388b92e2cbd",
+      "new_sha256": "3df3e863dc566cf4e6d255a417d7984472592800c283f2a97f7c74407602b4e5"
+    }
+  ],
+  "default_cli_exact": [
+    {
+      "file": "worn_brick_wall.png",
+      "format": "json",
+      "sha256": "10846e21625f3deb4d1e96ce822e4d4fec5a40d96bfa0a111a4661c4834d11aa"
+    },
+    {
+      "file": "worn_brick_wall.png",
+      "format": "text",
+      "sha256": "205f31527f16245501a95bf7c091bd0c2801900df7a88940c94980b0c8fe940f"
+    },
+    {
+      "file": "dirt.png",
+      "format": "json",
+      "sha256": "dd488e3c5e5f68c9c50a1913dc6bd559328200fe6a62bff704209dabeb9d033c"
+    },
+    {
+      "file": "dirt.png",
+      "format": "text",
+      "sha256": "709d26356f2fd31c75292331507f3c6afeee35fad140969ddd2b733e39c65e86"
+    },
+    {
+      "file": "rock_path.png",
+      "format": "json",
+      "sha256": "d1dc5c050ef20b5a0d349037eb2d3a8637b3dc6feb342f17889004f42b92185c"
+    },
+    {
+      "file": "rock_path.png",
+      "format": "text",
+      "sha256": "a9b201f740f0e3bf70300b7e46e5c0ba10a07c1c689855b58f10b73c5eb7522d"
+    },
+    {
+      "file": "linotype-regression.png",
+      "format": "json",
+      "sha256": "f553a618be875388a2f01513e1950c5864c505344948fcb61da6b67dc922c662"
+    },
+    {
+      "file": "linotype-regression.png",
+      "format": "text",
+      "sha256": "8731be843489c47ff0e79045e00e2d7c62d00e228752b8fe992582ed70ab2c15"
+    },
+    {
+      "file": "gray-icc.png",
+      "format": "json",
+      "sha256": "f6c70174c03b108c7b53ad3c9ab544fc4c272ce225e1902a4c47d2805e04cd0a"
+    },
+    {
+      "file": "gray-icc.png",
+      "format": "text",
+      "sha256": "f36c8dd71e8d35654040d902a323dd2e212c32aea222f08c2e927ee47ed5d174"
+    },
+    {
+      "file": "brick_wall_001.png",
+      "format": "json",
+      "sha256": "daf3988da8b201dd560e8247e8b1bf4c91965ffc8f2a4d9cf265f40682431dda"
+    },
+    {
+      "file": "brick_wall_001.png",
+      "format": "text",
+      "sha256": "602238e3b181c11a409034122cb76a86777e597f6c15f1142594014bef836e4d"
+    },
+    {
+      "file": "linotype-distributor.png",
+      "format": "json",
+      "sha256": "0ff711e6b4ab8416ee695fd380ebd04003bd9a1c6318f87b6b00c2a0f8ba2a94"
+    },
+    {
+      "file": "linotype-distributor.png",
+      "format": "text",
+      "sha256": "93440a845db4e78d6fea2073bc323aea87b5921c20150efd6b40c696c8e82ce5"
+    }
+  ],
+  "default_crop_exact": 4,
+  "pairwise_exact": [
+    "locate_image",
+    "compare_images"
+  ],
+  "archived_geometry_exact": 236,
+  "archived_descriptors_exact": 8
+}

@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.1] — Unreleased
+
+### Fixed
+
+- Exact native color-region queries no longer clip ordinary opaque still grayscale PNG16 to white. They use the same full-range 8-bit sample mapping as overviews and crops. Other formats, keyed PNG refusals, native coordinate and pairwise behavior are unchanged. [Evidence](benchmark/gray16-color-query/README.md).
+
 ## [0.32.0] — Unreleased
 
 ### Added

@@ -196,3 +196,42 @@ def test_actual_cli_mcp_formats_and_errors(tmp_path,capsys):
         r=call({**args,**bad});assert r["isError"]
     # New operation is not an extraction module or automatic query.
     assert extract(str(p),modules=["stats"]).get("measure_color_regions") is None
+
+
+def test_opaque_gray16_query_uses_full_range_not_integer_clipping(tmp_path):
+    # Every unsigned sample occurs exactly once in a native 256-by-256 image.
+    samples = np.arange(65536,dtype=np.uint16).reshape(256,256)
+    p = save(tmp_path,Image.fromarray(samples))
+    expected = ((samples.astype(np.uint32)+128)//257).astype(np.uint8)
+    for code in (0,1,64,127,128,129,254,255):
+        d = measure_color_regions(p,"#%02x%02x%02x"%(code,code,code))
+        y,x = np.nonzero(expected==code)
+        assert d["matched_pixels"]==len(x)
+        assert d["components"]==1 and d["eligible_components"]==1
+        assert d["regions"][0]["box_pixels"]==[int(x.min()),int(y.min()),int(x.max()+1),int(y.max()+1)]
+    # Native geometry and tolerance are unchanged; no color management.
+    d=measure_color_regions(p,"#807f82",tolerance=2)
+    assert d["matched_pixels"]==int(((expected>=128)&(expected<=129)).sum())
+
+
+def test_gray16_query_native_edges_with_nonidentity_exif(tmp_path):
+    samples=np.array([[0,32768,65535],[128,32769,65407]],dtype=np.uint16)
+    exif=Image.Exif();exif[274]=6
+    p=save(tmp_path,Image.fromarray(samples),exif=exif)
+    result=measure_color_regions(p,"#808080")
+    assert result["image_size"]==[3,2] and result["exif_applied"] is False
+    assert result["matched_pixels"]==2
+    assert result["regions"][0]["box_pixels"]==[1,0,2,2]
+
+
+def test_gray16_query_trns_still_refused(tmp_path):
+    import struct,zlib
+    def chunk(name,data):
+        return struct.pack(">I",len(data))+name+data+struct.pack(">I",zlib.crc32(name+data)&0xffffffff)
+    p=tmp_path/"gray-key.png"
+    p.write_bytes(b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",2,1,16,0,0,0,0))
+                  +chunk(b"tRNS",struct.pack(">H",32768))
+                  +chunk(b"IDAT",zlib.compress(b"\0"+struct.pack(">2H",32768,32769)))
+                  +chunk(b"IEND",b""))
+    with pytest.raises(ValueError,match="16-bit PNG transparency"):
+        measure_color_regions(p,"#ffffff")

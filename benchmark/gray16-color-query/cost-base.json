@@ -1,0 +1,102 @@
+{
+  "version": "0.32.0",
+  "rows": [
+    {
+      "file": "worn_brick_wall.png",
+      "color": "#ffffff",
+      "matched_pixels": 1048576,
+      "components": 1,
+      "elapsed_ms": [
+        395.806073000017,
+        383.5917829999289,
+        406.73287300000993,
+        366.9450559999632,
+        394.11493099999007
+      ],
+      "median_ms": 394.11493099999007,
+      "json_bytes": 428,
+      "gzip_bytes": 261
+    },
+    {
+      "file": "worn_brick_wall.png",
+      "color": "#808080",
+      "matched_pixels": 0,
+      "components": 0,
+      "elapsed_ms": [
+        54.252614999995785,
+        46.44858000006025,
+        49.893543999928625,
+        51.46695199994156,
+        52.06651100002091
+      ],
+      "median_ms": 51.46695199994156,
+      "json_bytes": 350,
+      "gzip_bytes": 231
+    },
+    {
+      "file": "rock_path.png",
+      "color": "#ffffff",
+      "matched_pixels": 1048576,
+      "components": 1,
+      "elapsed_ms": [
+        375.7145589999027,
+        384.14892900004816,
+        396.69860699996207,
+        357.45382999994035,
+        340.17016500001773
+      ],
+      "median_ms": 375.7145589999027,
+      "json_bytes": 428,
+      "gzip_bytes": 261
+    },
+    {
+      "file": "rock_path.png",
+      "color": "#808080",
+      "matched_pixels": 0,
+      "components": 0,
+      "elapsed_ms": [
+        42.651340000020355,
+        41.76834700001564,
+        45.44060399996397,
+        42.430529000057504,
+        43.509308000011515
+      ],
+      "median_ms": 42.651340000020355,
+      "json_bytes": 350,
+      "gzip_bytes": 231
+    },
+    {
+      "file": "linotype-regression.png",
+      "color": "#ffffff",
+      "matched_pixels": 574501,
+      "components": 1,
+      "elapsed_ms": [
+        184.81696599997122,
+        180.81074400004127,
+        192.7744839999832,
+        192.56769200001145,
+        211.04225900000984
+      ],
+      "median_ms": 192.56769200001145,
+      "json_bytes": 437,
+      "gzip_bytes": 273
+    },
+    {
+      "file": "linotype-regression.png",
+      "color": "#808080",
+      "matched_pixels": 0,
+      "components": 0,
+      "elapsed_ms": [
+        26.850604999935967,
+        22.564481000017622,
+        22.395904000063638,
+        21.70832199999495,
+        21.951204000060898
+      ],
+      "median_ms": 22.395904000063638,
+      "json_bytes": 348,
+      "gzip_bytes": 230
+    }
+  ],
+  "peak_rss_kib": 159432
+}

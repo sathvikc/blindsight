@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image
 
 from .animation import animation_abstention_reason
-from .context import has_alpha_data, load_measured_source, visual_rgba
+from .context import gray16_png_rgb, has_alpha_data, load_measured_source, visual_rgba
 
 try:
     import cv2
@@ -133,7 +133,11 @@ def measure_color_regions(source: str | PathLike[str], color: str, *,
             visual = Image.new("RGB", im.size, "white")
             visual.paste(rgba, mask=rgba.getchannel("A"))
         else:
-            visual = im.convert("RGB")
+            # Match the established native opaque grayscale PNG16 proxy.
+            # The size, transparency-key and still-frame checks ran above.
+            visual = gray16_png_rgb(im)
+            if visual is None:
+                visual = im.convert("RGB")
         result = _measure(np.asarray(visual), channels, tolerance, min_pixels)
     return {**base, **result}
 
