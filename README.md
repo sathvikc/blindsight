@@ -6,7 +6,7 @@ Turn an image into checkable facts as text or JSON, on your own CPU. Use it from
 
 Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF, WebP or supported APNG frame](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/examples/animation-frames/README.md) with `--frame-index`. APNG index zero may be a separate fallback; later selection uses a [strict 8-bit subset](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md#animated-raster-frames) and refuses ambiguous partial-alpha blends.
 
-For a supported multi-page TIFF, use `--page-index 150` to measure one main directory (zero-based) and keep crops local to that page. [Usage and limits](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/tiff-pages.md).
+For a supported multi-page TIFF, use `--page-index 150` to measure one main directory (zero-based) and keep crops local to that page. [Usage and limits](https://github.com/sathvikc/blindsight/blob/844a5723a7cafb15536fbabb13beee11f1f62235/docs/reference/tiff-pages.md).
 
 For supported embedded RGB/gray color profiles, `--color-mode icc-srgb` measures the sRGB rendering; [scope and limits](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/docs/reference/reading-images.md#profile-managed-colors).
 
@@ -207,7 +207,7 @@ pip install ".[dev]"
 python -m pytest tests/
 ```
 
-See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/0dcdf11ed1e522abd6653627b7d299e108aa6844/CHANGELOG.md) for changes.
+See [AGENTS.md](https://github.com/sathvikc/blindsight/blob/844a5723a7cafb15536fbabb13beee11f1f62235/AGENTS.md) for contribution rules and [CHANGELOG.md](https://github.com/sathvikc/blindsight/blob/844a5723a7cafb15536fbabb13beee11f1f62235/CHANGELOG.md) for changes.
 
 ## License
 
