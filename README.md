@@ -166,18 +166,18 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 ## Documentation
 
 <a name="start-with-the-question"></a>
-- [Start here](https://github.com/sathvikc/blindsight/blob/5297531f9e77689bd0dfce0cd7c71176109a0bad/docs/README.md)
+- [Start here](https://github.com/sathvikc/blindsight/blob/48fded13a317d13eb7c231387aa0858df3e2478c/docs/README.md)
 
 <a name="usage"></a>
 <a name="command-line"></a>
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/5297531f9e77689bd0dfce0cd7c71176109a0bad/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/48fded13a317d13eb7c231387aa0858df3e2478c/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/5297531f9e77689bd0dfce0cd7c71176109a0bad/docs/guides/mcp.md)
-- [Share only the evidence your model needs](https://github.com/sathvikc/blindsight/blob/5297531f9e77689bd0dfce0cd7c71176109a0bad/docs/guides/model-handoff.md).
+- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/48fded13a317d13eb7c231387aa0858df3e2478c/docs/guides/mcp.md)
+- [Share only the evidence your model needs](https://github.com/sathvikc/blindsight/blob/48fded13a317d13eb7c231387aa0858df3e2478c/docs/guides/model-handoff.md).
 
 <a name="follow-a-route-through-a-diagram"></a>
 <a name="find-nested-rectangular-enclosures"></a>
