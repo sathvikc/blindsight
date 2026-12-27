@@ -1,0 +1,386 @@
+{
+  "runtime": "0.31.3",
+  "versions": {
+    "Pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "OpenCV": "4.14.0"
+  },
+  "cases": {
+    "simple": {
+      "source_sha256": "82e7e0f83f4980a0e16e79b9455e84b37689dad714d0e6ecf4c360b33d853b02",
+      "size": [
+        31,
+        15
+      ],
+      "module": {
+        "experimental": true,
+        "width": 31,
+        "height": 15,
+        "sample_size": [
+          31,
+          15
+        ],
+        "palette": [
+          {
+            "code": "a",
+            "hex": "#002b5c",
+            "name": "sky blue"
+          },
+          {
+            "code": "b",
+            "hex": "#ff9933",
+            "name": "orange"
+          },
+          {
+            "code": "c",
+            "hex": "#ffffff",
+            "name": "white"
+          }
+        ],
+        "grid": [
+          "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb",
+          "aaaaaaaaaaaaaaacccccccccccccccc",
+          "aaaaaaaaaaaaaaacccccccccccccccc",
+          "aaaaaaaaaaaaaaacccccccccccccccc",
+          "aaaaaaaaaaaaaaacccccccccccccccc",
+          "aaaaaaaaaaaaaaacccccccccccccccc",
+          "aaaaaaaaaaaaaaacccccccccccccccc",
+          "aaaaaaaaaaaaaaacccccccccccccccc",
+          "aaaaaaaaaaaaaaacccccccccccccccc"
+        ]
+      },
+      "body": "Indexed RGB 31x15; square cells. a=#002b5c/sky blue b=#ff9933/orange c=#ffffff/white\naaaaaaaaaaaaaaabbbbbbbbbbbbbbbb\naaaaaaaaaaaaaaabbbbbbbbbbbbbbbb\naaaaaaaaaaaaaaabbbbbbbbbbbbbbbb\naaaaaaaaaaaaaaabbbbbbbbbbbbbbbb\naaaaaaaaaaaaaaabbbbbbbbbbbbbbbb\naaaaaaaaaaaaaaabbbbbbbbbbbbbbbb\naaaaaaaaaaaaaaabbbbbbbbbbbbbbbb\naaaaaaaaaaaaaaacccccccccccccccc\naaaaaaaaaaaaaaacccccccccccccccc\naaaaaaaaaaaaaaacccccccccccccccc\naaaaaaaaaaaaaaacccccccccccccccc\naaaaaaaaaaaaaaacccccccccccccccc\naaaaaaaaaaaaaaacccccccccccccccc\naaaaaaaaaaaaaaacccccccccccccccc\naaaaaaaaaaaaaaacccccccccccccccc"
+    },
+    "umbrellas": {
+      "source_sha256": "f08a1d48acd20694cfbb52d496ab98006c4f5ceb7433ac31f8e09f3e52e0057e",
+      "size": [
+        2297,
+        1292
+      ],
+      "module": {
+        "experimental": true,
+        "width": 29,
+        "height": 16,
+        "sample_size": [
+          320,
+          180
+        ],
+        "palette": [
+          {
+            "code": "a",
+            "hex": "#100f0c",
+            "name": "dark gold"
+          },
+          {
+            "code": "b",
+            "hex": "#291e1a",
+            "name": "dark orange"
+          },
+          {
+            "code": "c",
+            "hex": "#362d29",
+            "name": "dark orange"
+          },
+          {
+            "code": "d",
+            "hex": "#504336",
+            "name": "dark orange"
+          },
+          {
+            "code": "e",
+            "hex": "#3e5068",
+            "name": "sky blue"
+          },
+          {
+            "code": "f",
+            "hex": "#816961",
+            "name": "orange"
+          },
+          {
+            "code": "g",
+            "hex": "#62789b",
+            "name": "sky blue"
+          },
+          {
+            "code": "h",
+            "hex": "#c44db8",
+            "name": "magenta"
+          },
+          {
+            "code": "i",
+            "hex": "#a6ab9b",
+            "name": "gray"
+          },
+          {
+            "code": "j",
+            "hex": "#8ab7eb",
+            "name": "light sky blue"
+          },
+          {
+            "code": "k",
+            "hex": "#e1aa53",
+            "name": "orange"
+          },
+          {
+            "code": "l",
+            "hex": "#cfe8de",
+            "name": "light gray"
+          }
+        ],
+        "grid": [
+          "aaaegllllgdfggecabecabeefbdbc",
+          "ecacaabdfdigecceeaeegccbcabcc",
+          "jbeeifecgajjjjhhfaeggbbbdbaac",
+          "ecelllljjejjjhhhhhjjjbafdadba",
+          "cflllllljjjjjhhhhjjifdbhhccaa",
+          "ejlliljjjjjegjjjjkkkkfdfffbaa",
+          "jjjefijllggeegliikkkifdffddaa",
+          "jjdcdfillllggililijjgeeecbaaa",
+          "lfffhkkkfffhhhfgllllhggeaaaaa",
+          "lfdddggiilljhhgegikhhdccbaaaa",
+          "lfcbegiihkllihiikliggcabaaaaa",
+          "ifbbbehiikfiiiigffdccbcbabaaa",
+          "fdccdbcdffgffgfdcbccccfeadcaa",
+          "dccdcbcbbbbbbbbbbbccccfccffad",
+          "fccbbbcacbaabccbbbbbbbddbiiff",
+          "fbbbbbbbbbbabdbccbcbcbffcfiff"
+        ]
+      },
+      "body": "Indexed RGB 29x16; square cells. a=#100f0c/dark gold b=#291e1a/dark orange c=#362d29/dark orange d=#504336/dark orange e=#3e5068/sky blue f=#816961/orange g=#62789b/sky blue h=#c44db8/magenta i=#a6ab9b/gray j=#8ab7eb/light sky blue k=#e1aa53/orange l=#cfe8de/light gray\naaaegllllgdfggecabecabeefbdbc\necacaabdfdigecceeaeegccbcabcc\njbeeifecgajjjjhhfaeggbbbdbaac\necelllljjejjjhhhhhjjjbafdadba\ncflllllljjjjjhhhhjjifdbhhccaa\nejlliljjjjjegjjjjkkkkfdfffbaa\njjjefijllggeegliikkkifdffddaa\njjdcdfillllggililijjgeeecbaaa\nlfffhkkkfffhhhfgllllhggeaaaaa\nlfdddggiilljhhgegikhhdccbaaaa\nlfcbegiihkllihiikliggcabaaaaa\nifbbbehiikfiiiigffdccbcbabaaa\nfdccdbcdffgffgfdcbccccfeadcaa\ndccdcbcbbbbbbbbbbbccccfccffad\nfccbbbcacbaabccbbbbbbbddbiiff\nfbbbbbbbbbbabdbccbcbcbffcfiff"
+    },
+    "dirt": {
+      "source_sha256": "5d2efddb7561e4686bef559348df0d4f28f6fbe7648a96ba8293fed05e5008dd",
+      "proxy_rgb_sha256": "09e48791c98c1d7cb9d29238fcb5951f75930fd1a265c5d6591fa8e9f6d40430",
+      "stats": {
+        "resolution": "1024x1024",
+        "orientation": "square",
+        "aspect_ratio": "1:1",
+        "brightness": "mid",
+        "contrast": "low",
+        "channels": {
+          "r": {
+            "mean": 104.8,
+            "std": 21.4
+          },
+          "g": {
+            "mean": 104.8,
+            "std": 21.4
+          },
+          "b": {
+            "mean": 104.8,
+            "std": 21.4
+          }
+        }
+      }
+    },
+    "rock_path": {
+      "source_sha256": "c27cb5a8296e95ab3bc5c1e19fe7164ea4bf36e544a9b55f1cf7a05903e8e1d6",
+      "proxy_rgb_sha256": "3571edf9a48151d35f99db3366604e845b1e06f95b565e36be71a28d15c3c1dd",
+      "stats": {
+        "resolution": "1024x1024",
+        "orientation": "square",
+        "aspect_ratio": "1:1",
+        "brightness": "mid",
+        "contrast": "low",
+        "channels": {
+          "r": {
+            "mean": 114.2,
+            "std": 30.1
+          },
+          "g": {
+            "mean": 114.2,
+            "std": 30.1
+          },
+          "b": {
+            "mean": 114.2,
+            "std": 30.1
+          }
+        }
+      }
+    },
+    "arene": {
+      "source_sha256": "0ed5f9931eea399a98529187c89f7c200f59e9019b0d6de00630566df05c9896",
+      "page_rgb_sha256": "c2fced99e569f558e4b8d468976563c53342aa6a7799a4622419536b35dd1a30",
+      "size": [
+        2592,
+        3508
+      ],
+      "source_page": {
+        "format": "TIFF",
+        "ifd_index": 50,
+        "next_ifd_present": true,
+        "coordinate_frame": "page-local-decoder-normalized"
+      },
+      "ocr": {
+        "word_count": 78,
+        "confidence": 84.4,
+        "word_boxes_count": 78,
+        "word_boxes_truncated": false
+      }
+    },
+    "chevalier": {
+      "source_sha256": "6ccdaff57e4e108e214dfacf8c295d67bb1c4e420f21cab8be2f8d84a7f29159",
+      "page_rgb_sha256": "6cd64edab2d5537deb32d44ed3a8944b9d9049793054d4bb6f882ff279e9d894",
+      "size": [
+        2592,
+        3508
+      ],
+      "source_page": {
+        "format": "TIFF",
+        "ifd_index": 40,
+        "next_ifd_present": true,
+        "coordinate_frame": "page-local-decoder-normalized"
+      },
+      "ocr": {
+        "word_count": 258,
+        "confidence": 83.8,
+        "word_boxes_count": 80,
+        "word_boxes_truncated": true
+      }
+    },
+    "pair-00": {
+      "reference_sha256": "59956e16734e2e135250aefa64e494d89d2bff7571b96728e2491a93e4c6068b",
+      "derivative_sha256": "8788c12aab1e125fd806596221ba5c798f6ad2cd4f126548cadd7eadc2db8b91",
+      "box_pixels": [
+        900,
+        350,
+        1000,
+        450
+      ],
+      "reference_bbox": [
+        0.8181818181818182,
+        0.4827586206896552,
+        0.9090909090909091,
+        0.6206896551724138
+      ],
+      "alignment_status": "mapped",
+      "retention": {
+        "status": "partial",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1100,
+          725
+        ],
+        "query_size": [
+          532,
+          290
+        ],
+        "reference_bbox": [
+          0.8181818181818182,
+          0.4827586206896552,
+          0.9090909090909091,
+          0.6206896551724138
+        ],
+        "estimated_status": "partial",
+        "estimated_visible_fraction": 0.5797891455544587,
+        "visible_query_polygon": [
+          [
+            0.9136052650899072,
+            0.47011872198471655
+          ],
+          [
+            1.0,
+            0.47012099246692757
+          ],
+          [
+            1.0,
+            0.7434817667196527
+          ],
+          [
+            0.9136031303674095,
+            0.7434794961813406
+          ]
+        ],
+        "guard_reference_working_px": 1.0,
+        "guarded_fraction_interval": [
+          0.5697891455534325,
+          0.5897891455554849
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.09616,
+          "max_residual_reference_working_px": 0.48878,
+          "reference_working_size": [
+            1100,
+            725
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      }
+    },
+    "pair-02": {
+      "reference_sha256": "cf3bee8e8234363ce7d8d93432732d091dfff6dda7265c42ae0851e8840b41e6",
+      "derivative_sha256": "0715cbd1bca53a79b36c7eccb0cd5da211f9ec8bf41abdd395e54ed63cdfa3e3",
+      "box_pixels": [
+        518,
+        249,
+        588,
+        309
+      ],
+      "reference_bbox": [
+        0.38772455089820357,
+        0.2530487804878049,
+        0.44011976047904194,
+        0.31402439024390244
+      ],
+      "alignment_status": "compared",
+      "retention": {
+        "status": "fully_retained",
+        "coordinate_frame": "encoded-image-normalized",
+        "reference_size": [
+          1336,
+          984
+        ],
+        "query_size": [
+          410,
+          310
+        ],
+        "reference_bbox": [
+          0.38772455089820357,
+          0.2530487804878049,
+          0.44011976047904194,
+          0.31402439024390244
+        ],
+        "estimated_status": "fully_retained",
+        "estimated_visible_fraction": 1.0,
+        "visible_query_polygon": [
+          [
+            0.4351893644193715,
+            0.3923346970479782
+          ],
+          [
+            0.5875417707028624,
+            0.4315083363361145
+          ],
+          [
+            0.5621491605136414,
+            0.604253966450155
+          ],
+          [
+            0.40979675423015044,
+            0.5650803271620186
+          ]
+        ],
+        "guard_reference_working_px": 1.38091,
+        "guarded_fraction_interval": [
+          1.0,
+          1.0
+        ],
+        "alignment_residual": {
+          "median_residual_reference_working_px": 0.08712,
+          "max_residual_reference_working_px": 1.38091,
+          "reference_working_size": [
+            1200,
+            884
+          ]
+        },
+        "region_pixel_agreement": "not_measured"
+      }
+    }
+  }
+}

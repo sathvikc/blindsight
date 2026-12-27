@@ -2,6 +2,70 @@
 
 <a name="showcase"></a>
 
+## Image to measured data
+
+Here are eight examples of what Blindsight 0.31.3 actually returns. The previews are small illustrations; the commands measure the verified original images. Results below are selected fields or lines, not full descriptors. [Get the exact inputs and reproduce every example](showcase/SOURCES.md). [Actual output excerpts](showcase/receipts.json).
+
+### See coarse color placement
+
+| Input | Returned data |
+|---|---|
+| <img src="indexed-color/simple.png" alt="Authored blue, orange and white rectangles" width="180"><br>**Three-color diagram** (synthetic) | `Indexed RGB 31x15`<br>`a=#002b5c/sky blue b=#ff9933/orange c=#ffffff/white`<br>`aaaaaaaaaaaaaaabbbbbbbbbbbbbbbb`<br>`aaaaaaaaaaaaaaacccccccccccccccc` |
+| <img src="showcase/umbrellas.jpg" alt="Colorful umbrellas suspended over a bridge" width="200"><br><img src="showcase/umbrellas-grid.png" alt="Returned palette and grid rendered as colored square cells" width="200"><br>**Umbrellas** ([CC0 source, Szalax](https://commons.wikimedia.org/wiki/File:Colorful_umbrellas_over_the_Szinva_Bridge_01.jpg)) | `Indexed RGB 29x16`<br>`h=#c44db8/magenta j=#8ab7eb/light sky blue`<br>`ecelllljjejjjhhhhhjjjbafdadba`<br>The second picture is drawn from the actual returned grid, not a separate image model. |
+
+```sh
+blindsight examples/indexed-color/simple.png -m indexed_color
+blindsight umbrellas.jpg -m indexed_color --coordinate-frame display
+```
+
+Each letter points to a quantized RGB color. This experimental grid shows approximate spatial color, not object identity, exact boundaries or complete scene understanding. Color names are approximate; use hex for numeric evidence. [Module and limits](../docs/reference/indexed-color.md).
+
+### Read high-depth grayscale samples
+
+| Input (8-bit sample proxy preview) | Returned JSON fields |
+|---|---|
+| <img src="showcase/dirt-proxy.jpg" alt="Gray numeric proxy of a dirt displacement texture" width="180"><br>**Dirt** ([Poly Haven, CC0](https://polyhaven.com/a/dirt)) | `resolution: "1024x1024"`<br>`brightness: "mid"`<br>`channels.r.mean: 104.8`, `channels.r.std: 21.4` |
+| <img src="showcase/rock_path-proxy.jpg" alt="Gray numeric proxy of a rocky path displacement texture" width="180"><br>**Rock Path** ([Poly Haven, CC0](https://polyhaven.com/a/rock_path)) | `resolution: "1024x1024"`<br>`brightness: "mid"`<br>`channels.r.mean: 114.2`, `channels.r.std: 30.1` |
+
+```sh
+blindsight dirt.png -m stats -f json
+blindsight rock_path.png -m stats -f json
+```
+
+The opaque grayscale PNG16 samples map from 0–65,535 to 0–255. Earlier releases incorrectly clipped both examples to white. These are numeric proxy measurements, **not** physical height, light intensity or a color-managed display. Keyed 16-bit transparency remains unsupported. [Exact original sample comparison](../benchmark/gray16-samples/README.md).
+
+### Select one page from a scanned book
+
+| Input (selected-page preview) | Returned JSON fields |
+|---|---|
+| <img src="showcase/arene-page.jpg" alt="One selected page of La Chèvre d'or" width="170"><br>**La Chèvre d'or** ([1888 public-domain BnF scan](https://commons.wikimedia.org/wiki/File:Ar%C3%A8ne_-_La_Ch%C3%A8vre_d%E2%80%99or.tif)) | `source_page.ifd_index: 50`<br>`width: 2592`, `height: 3508`<br>`ocr.word_count: 78`, `confidence: 84.4` |
+| <img src="showcase/chevalier-page.jpg" alt="One selected densely printed page of Cartulaire de Paray-le-Monial" width="170"><br>**Cartulaire de Paray-le-Monial** ([1891 public-domain BnF scan](https://commons.wikimedia.org/wiki/File:Chevalier_-_Cartulaire_de_Paray-le-Monial.tif)) | `source_page.ifd_index: 40`<br>`width: 2592`, `height: 3508`<br>`ocr.word_count: 258`, `confidence: 83.8`<br>`word_boxes_count: 80`, `word_boxes_truncated: true` |
+
+```sh
+blindsight arene.tif --page-index 50 -m stats,ocr -f json
+blindsight chevalier.tif --page-index 40 -m stats,ocr -f json
+```
+
+The index is zero-based TIFF directory order, not the printed page number. Coordinates refer to that selected page only; OCR confidence is a model/engine hint, not measured character accuracy. The second output caps word centers at 80 without truncating its line text. [Supported subset and limits](../docs/reference/tiff-pages.md).
+
+### Check whether a required region survives a crop
+
+| Input pair | Returned JSON fields |
+|---|---|
+| **1883 map, published crop**<br>[Master window (1100×725)](https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701p:rr000950/15800,4700,2200,1450/1100,/0/default.jpg) · [Derivative (532×290)](https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701p:rr000950/16374,5055,1342,732/532,/0/default.jpg)<br>Library of Congress, G.W. & C.B. Colton & Co.; source links only. | Master rectangle `[900,350,1000,450]` in pixel edges<br>`status: "partial"`<br>`estimated_visible_fraction: 0.5797891455544587`<br>`region_pixel_agreement: "not_measured"`<br>About 58% of the selected rectangle is visible. |
+| <img src="showcase/waterfall-master.jpg" alt="USGS grayscale Yellowstone waterfall master" width="180"><br><img src="showcase/waterfall-edited.jpg" alt="Controlled crop of the waterfall with deliberately added magenta patch" width="180"><br>**USGS waterfall + controlled edited derivative** ([public-domain original](https://www.usgs.gov/media/images/lower-yellowstone-falls)) | Master rectangle `[518,249,588,309]` in pixel edges<br>`status: "fully_retained"`<br>`estimated_visible_fraction: 1.0`<br>`region_pixel_agreement: "not_measured"`<br>The region is in frame even though the derivative was visibly edited. |
+
+```python
+from blindsight import locate_image, measure_region_retention
+
+location = locate_image("loc-published-crop.jpg", "loc-window.jpg")
+print(measure_region_retention(location, [900/1100, 350/725, 1000/1100, 450/725]))
+```
+
+The input rectangle uses normalized master pixel edges (divide x by width, y by height). The [replay script](showcase/replay.py) also reconstructs the exact edited waterfall crop and measures its region using `compare_images`. Neither coverage result proves that the subject or pixels are unchanged. Failed or ambiguous alignment is indeterminate, not evidence of absence. [Geometry contract and limits](../docs/reference/region-retention.md).
+
+## More image descriptors
+
 Start with the [nested diagram demo](scoped-diagram/README.md) for a runnable before/after example. The other examples are the original showcase inputs and committed descriptor snapshots. They are not fresh 0.10.1 evaluations: OCR and face results can vary by environment.
 
 | Input | Descriptor snapshot |
