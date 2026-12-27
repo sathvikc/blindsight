@@ -1,0 +1,181 @@
+{
+  "source_sha256": "e6668bec27fc9b8fbb02d198c7ddfb08eedeeb790167b494f95e6b34201da05e",
+  "sample_sha256": "82e7e0f83f4980a0e16e79b9455e84b37689dad714d0e6ecf4c360b33d853b02",
+  "captures": {
+    "tiff-before": {
+      "command": "python tiff_demo.py",
+      "stdout": "Blindsight 0.32.1\nGray levels: 1\nWhite pixels: 1,036,800\nBrightness: bright\n",
+      "stderr": "",
+      "version": "0.32.1",
+      "descriptor": {
+        "source": "ldem_4_uint.tif",
+        "width": 1440,
+        "height": 720,
+        "source_orientation": {
+          "code": 1,
+          "valid": true,
+          "transform": "identity",
+          "encoded_size": [
+            1440,
+            720
+          ],
+          "display_size": [
+            1440,
+            720
+          ],
+          "decoded_size": [
+            1440,
+            720
+          ],
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false
+        },
+        "modules": {
+          "stats": {
+            "title": "Stats",
+            "available": true,
+            "note": null,
+            "data": {
+              "resolution": "1440x720",
+              "orientation": "landscape",
+              "aspect_ratio": "2:1",
+              "brightness": "bright",
+              "contrast": "low",
+              "channels": {
+                "r": {
+                  "mean": 255.0,
+                  "std": 0.0
+                },
+                "g": {
+                  "mean": 255.0,
+                  "std": 0.0
+                },
+                "b": {
+                  "mean": 255.0,
+                  "std": 0.0
+                }
+              }
+            }
+          }
+        }
+      },
+      "rgb_sha256": "28f91e132843ba2f714e634f8103d5c9acb57b662f3b648efe540c3a1ddecf50",
+      "preview_rgb_sha256": "903d0723af7b1907341911fc6adacb4bca3f81df42acf71d94238086522c0ada"
+    },
+    "tiff-after": {
+      "command": "python tiff_demo.py",
+      "stdout": "Blindsight 0.32.4\nGray levels: 150\nWhite pixels: 0\nBrightness: dark\n",
+      "stderr": "",
+      "version": "0.32.4",
+      "descriptor": {
+        "source": "ldem_4_uint.tif",
+        "width": 1440,
+        "height": 720,
+        "source_orientation": {
+          "code": 1,
+          "valid": true,
+          "transform": "identity",
+          "encoded_size": [
+            1440,
+            720
+          ],
+          "display_size": [
+            1440,
+            720
+          ],
+          "decoded_size": [
+            1440,
+            720
+          ],
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false
+        },
+        "modules": {
+          "stats": {
+            "title": "Stats",
+            "available": true,
+            "note": null,
+            "data": {
+              "resolution": "1440x720",
+              "orientation": "landscape",
+              "aspect_ratio": "2:1",
+              "brightness": "dark",
+              "contrast": "low",
+              "channels": {
+                "r": {
+                  "mean": 73.8,
+                  "std": 17.1
+                },
+                "g": {
+                  "mean": 73.8,
+                  "std": 17.1
+                },
+                "b": {
+                  "mean": 73.8,
+                  "std": 17.1
+                }
+              }
+            }
+          }
+        }
+      },
+      "rgb_sha256": "dcf6a41b1cf4e65d2ca93fb3432295de40625fad20e5e6b5939f0eaac168c917",
+      "preview_rgb_sha256": "f48db14e9b0b8e603dfb9a0b5e1085b3fef2a640e7469c1bcf94caada2c5f2c2"
+    },
+    "path-before": {
+      "command": "python path_demo.py",
+      "stdout": "Blindsight 0.32.2\nextract(Path(\"sample.png\"))\nTypeError: Object of type PosixPath is not JSON serializable\nextract(path, page_index=1)\nSelected page: 1\nPath lookups: 2\n",
+      "stderr": "",
+      "version": "0.32.2"
+    },
+    "path-after": {
+      "command": "python path_demo.py",
+      "stdout": "Blindsight 0.32.4\nextract(Path(\"sample.png\"))\n{\"source\": \"sample.png\"}\nJSON serialization: OK\nextract(path, page_index=1)\nSelected page: 1\nPath lookups: 1\n",
+      "stderr": "",
+      "version": "0.32.4",
+      "descriptor": {
+        "source": "sample.png",
+        "width": 31,
+        "height": 15,
+        "modules": {
+          "stats": {
+            "title": "Stats",
+            "available": true,
+            "note": null,
+            "data": {
+              "resolution": "31x15",
+              "orientation": "landscape",
+              "aspect_ratio": "31:15",
+              "brightness": "mid",
+              "contrast": "high",
+              "channels": {
+                "r": {
+                  "mean": 131.6,
+                  "std": 127.4
+                },
+                "g": {
+                  "mean": 127.9,
+                  "std": 89.9
+                },
+                "b": {
+                  "mean": 127.0,
+                  "std": 80.6
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "png": {
+    "tiff-before-after.png": {
+      "sha256": "ee4c3b8fdea14e2b59454e2ade314b52d806457b571de0d9a353658042a12b83",
+      "bytes": 109542
+    },
+    "path-before-after.png": {
+      "sha256": "3ce10a594179af7216bfe812c74a3c76e1e6e04bade3a58eb2761c292ba3e5ed",
+      "bytes": 75528
+    }
+  }
+}
