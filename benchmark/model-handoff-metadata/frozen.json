@@ -1,0 +1,66 @@
+{
+  "Pillow": "13.0.0",
+  "font": "DejaVuSans.ttf",
+  "path_markers": [
+    "LOCAL_PATH_CANARY_81932",
+    "FILE_NAME_CANARY_51617"
+  ],
+  "metadata_markers": [
+    "MAKE_CANARY_73419",
+    "MODEL_CANARY_20279",
+    "2041-02-03",
+    "04:05:06",
+    "SERIAL_CANARY_66721",
+    "DESCRIPTION_CANARY_31017",
+    "ARTIST_CANARY_51937",
+    "COPYRIGHT_CANARY_31867",
+    "COMMENT_CANARY_82811",
+    "GPS_METHOD_CANARY_88723",
+    "JPEG_COMMENT_CANARY_65411",
+    "PNG_TEXT_CANARY_32561",
+    "PNG_ZTXT_CANARY_34191",
+    "PNG_ITXT_CANARY_75431",
+    "15555/1000",
+    "24444/1000"
+  ],
+  "visible_marker": "VISIBLE 4827",
+  "temp_marker": "TEMP_DIR_CANARY_93817",
+  "url_marker": "URL_QUERY_CANARY_38129",
+  "paths": {
+    "jpeg-tagged": {
+      "file": "LOCAL_PATH_CANARY_81932/FILE_NAME_CANARY_51617.jpg",
+      "sha256": "7781b737a8f4a151155b209c9c24318aa239396d51705e61fbb4c80ca927049a",
+      "bytes": 15439,
+      "decoded_rgb_sha256": "b2e0672d699b352eebb0d5e7c49f2a829e388dea57da219a81864dfbb12b9648"
+    },
+    "jpeg-untagged": {
+      "file": "LOCAL_PATH_CANARY_81932/untagged.jpg",
+      "sha256": "7cb2f67a6d7a269e04c48ae5204e850b61889d660bbaca08be5bdb204fd12d55",
+      "bytes": 14944,
+      "decoded_rgb_sha256": "b2e0672d699b352eebb0d5e7c49f2a829e388dea57da219a81864dfbb12b9648"
+    },
+    "png-tagged": {
+      "file": "LOCAL_PATH_CANARY_81932/FILE_NAME_CANARY_51617.png",
+      "sha256": "e288df66b5bc1a05c3999f578a9a5ceb0c617c205ca38f1be0659da90fe5c39c",
+      "bytes": 8641,
+      "decoded_rgb_sha256": "cd620a355332a9f21e97770ccd99343cc866d6978fbfbdbe718f501e593243d9"
+    },
+    "png-untagged": {
+      "file": "LOCAL_PATH_CANARY_81932/untagged.png",
+      "sha256": "db2a57bb504c4c83f261a01aa8a60cbf49e6f089c96e2d02f2ddc1f790b4cab6",
+      "bytes": 8035,
+      "decoded_rgb_sha256": "cd620a355332a9f21e97770ccd99343cc866d6978fbfbdbe718f501e593243d9"
+    },
+    "qr-tagged": {
+      "file": "LOCAL_PATH_CANARY_81932/qr-tagged.png",
+      "sha256": "ad8741f73c4f1f5791439c8b43b4761d1b56a4091ba72bde2f2376e56696102a",
+      "bytes": 2007,
+      "decoded_rgb_sha256": "fb8e0ea650896e26f7e713952fb260c324c01ada9046f673c5fbd0c6b342eabe"
+    },
+    "invalid": {
+      "file": "LOCAL_PATH_CANARY_81932/invalid.bin",
+      "sha256": "93dbb23afbc829b275a6f8caf61ca9462be70e4d10853f934d05d510274e8fa9",
+      "bytes": 25
+    }
+  }
+}

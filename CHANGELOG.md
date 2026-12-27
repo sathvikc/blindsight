@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.31.4] — Unreleased
+
+### Fixed
+
+- MCP image-processing errors no longer echo a known server-generated temporary image filename when an inline image cannot be decoded. Caller-supplied labels, existing error details and successful descriptors are unchanged; this is not general error redaction. [Model handoff guide and limits](docs/guides/model-handoff.md).
+
 ## [0.31.3] — Unreleased
 
 ### Fixed

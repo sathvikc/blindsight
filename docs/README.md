@@ -7,6 +7,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Installation](guides/installation.md): install for Python, CLI or MCP.
 - [Python and command line](guides/usage.md): select modules, read output, set a text budget.
 - [MCP](guides/mcp.md): configure the server, request a crop and inspect its result.
+- [Share only the evidence your model needs](guides/model-handoff.md): choose fields, understand metadata and source labels.
 
 ## Examples
 
@@ -24,7 +25,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Measure outlined interior marks](reference/control-marks.md): repeated squares and circles with local ink evidence.
 - [Experimental indexed color grid](reference/indexed-color.md): compact spatial color approximation, explicit opt-in.
 - [Codes, word positions and photos](reference/reading-images.md): choose the right evidence.
-- [Historical showcase](../examples/SHOWCASE.md): original images and descriptor results; not a current accuracy claim.
+- [Image-to-data showcase](../examples/SHOWCASE.md#image-to-measured-data): actual measured examples and historical descriptor snapshots; not a universal accuracy claim.
 
 ## Reference
 

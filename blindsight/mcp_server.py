@@ -394,6 +394,27 @@ class SourceError(Exception):
     """The image argument could not be turned into a readable local file."""
 
 
+def _generated_path_error(exc: Exception, paths: list[str]) -> SourceError | None:
+    """Keep the error detail but hide exact server-created image filenames.
+
+    This is not general error-message redaction: caller-supplied paths, URLs and
+    arbitrary messages retain their existing behavior. Decoder errors may quote
+    a filename with repr, including escapes for unusual directory names.
+    """
+    message = clean = str(exc)
+    for path in paths:
+        clean = clean.replace(repr(path), repr("<temporary image>"))
+        clean = clean.replace(repr(path)[1:-1], "<temporary image>")
+        clean = clean.replace(path, "<temporary image>")
+    if clean == message:
+        return None
+    if isinstance(exc, (SourceError, SelectionError)):
+        return SourceError(clean)
+    if isinstance(exc, KeyError):
+        return SourceError(f"missing required argument {clean}")
+    return SourceError(f"could not process image: {clean}")
+
+
 def _fetch_url(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "blindsight-mcp"})
     with urllib.request.urlopen(request, timeout=_FETCH_TIMEOUT) as resp:
@@ -452,7 +473,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None):
     """Load a source, optionally crop it, and run extraction.
 
-    Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
+    Returns the descriptor with ``source`` rewritten to the display label instead of the server-created temporary filename.
     """
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
@@ -465,6 +486,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     data, label = _source_bytes(source)
 
     tmp_path: str | None = None
+    generated_paths: list[str] = []
     region_info = None
     source_orientation = None
     source_frame = None
@@ -474,6 +496,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
         path = source
         if data is not None:
             fd, tmp_path = tempfile.mkstemp(prefix="blindsight-", suffix=".img")
+            generated_paths.append(tmp_path)
             with os.fdopen(fd, "wb") as fh:
                 fh.write(data)
             path = tmp_path
@@ -551,6 +574,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                     region_info["requested_frame"] = "display"
             fd, crop_path = tempfile.mkstemp(prefix="blindsight-crop-",
                                              suffix=".png")
+            generated_paths.append(crop_path)
             os.close(fd)
             try:
                 region.save(crop_path)
@@ -578,9 +602,20 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
             descriptor.source_page = source_page
             descriptor.color_view = color_view
         return descriptor
+    except Exception as exc:
+        clean = _generated_path_error(exc, generated_paths)
+        if clean is not None:
+            raise clean from None
+        raise
     finally:
-        if tmp_path is not None and os.path.exists(tmp_path):
-            os.unlink(tmp_path)
+        try:
+            if tmp_path is not None and os.path.exists(tmp_path):
+                os.unlink(tmp_path)
+        except Exception as exc:
+            clean = _generated_path_error(exc, generated_paths)
+            if clean is not None:
+                raise clean from None
+            raise
 
 
 # ---------------------------------------------------------------------------

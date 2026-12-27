@@ -34,6 +34,8 @@ if ocr is not None and ocr.available:
     print(ocr.data["text"])
 ```
 
+Before sending a descriptor to a model, [choose and review the fields you share](model-handoff.md). The default includes EXIF and the source label.
+
 The committed [full QR-code descriptor](../../examples/results/qr_code.descriptor.txt) shows all default sections on the original example. It is a historical snapshot; output can differ by environment.
 
 For a multi-column document, try `extract("report.png", ocr_order="engine")` or `blindsight report.png --ocr-order engine` to preserve the original Tesseract sequence rather than the default spatial block order. [Engine groups and limits](../reference/reading-images.md#preserve-ocr-engine-order).
