@@ -1,0 +1,2184 @@
+{
+  "capture": {
+    "browser": "156.0.8078.4",
+    "playwright": "1.62.1",
+    "sites": [
+      {
+        "id": "gov",
+        "url": "https://design-system.service.gov.uk/components/tag/multiple-tags/index.html",
+        "rights": "https://design-system.service.gov.uk/components/",
+        "css": [
+          "https://design-system.service.gov.uk/stylesheets/govuk-frontend-19425e5e83713c223caeea2a404a39b8.min.css",
+          "https://design-system.service.gov.uk/stylesheets/example-fefc95eb8efde8ae6167db60e417e88d.css"
+        ],
+        "target": [
+          1,
+          3
+        ],
+        "files": [
+          {
+            "file": "gov-example.html",
+            "url": "https://design-system.service.gov.uk/components/tag/multiple-tags/index.html",
+            "sha256": "1f5ae4e3a17601f8c5699fb4c3e4ff6ae33be11bda89bec9e997c834778a8843"
+          },
+          {
+            "file": "gov-frontend.css",
+            "url": "https://design-system.service.gov.uk/stylesheets/govuk-frontend-19425e5e83713c223caeea2a404a39b8.min.css",
+            "sha256": "0f06a04719c0c0118bf62196adf3c8e59df933697fc1f810eacb151352a9b7d8"
+          },
+          {
+            "file": "gov-preview.css",
+            "url": "https://design-system.service.gov.uk/stylesheets/example-fefc95eb8efde8ae6167db60e417e88d.css",
+            "sha256": "afcbc2b9c6e9d6ecc5f22424577c8b8f37a58539f11088d16a74aab54efcdba5"
+          }
+        ]
+      },
+      {
+        "id": "nhs",
+        "url": "https://service-manual.nhs.uk/design-example/components/tag/multiple",
+        "rights": "https://service-manual.nhs.uk/terms-and-conditions",
+        "css": [
+          "https://service-manual.nhs.uk/stylesheets/nhsuk-frontend.9b8b6de.min.css",
+          "https://service-manual.nhs.uk/stylesheets/preview.e659bda.min.css"
+        ],
+        "target": [
+          1,
+          4
+        ],
+        "files": [
+          {
+            "file": "nhs-example.html",
+            "url": "https://service-manual.nhs.uk/design-example/components/tag/multiple",
+            "sha256": "283105b930fbaf10c98d836ab6adb6e11c7e5aa3814dcb3a9075a832d0e8ff53"
+          },
+          {
+            "file": "nhs-frontend.css",
+            "url": "https://service-manual.nhs.uk/stylesheets/nhsuk-frontend.9b8b6de.min.css",
+            "sha256": "dc8bb796d9d29f14aaa642bba885cc8729cb0659de218f037fbd2196627de4a0"
+          },
+          {
+            "file": "nhs-preview.css",
+            "url": "https://service-manual.nhs.uk/stylesheets/preview.e659bda.min.css",
+            "sha256": "4f38484bda51f2e166cdeeb40b9377973c50db7c33b14df73dded16e348147f2"
+          }
+        ]
+      }
+    ],
+    "captures": [
+      {
+        "site": "gov",
+        "variant": "master",
+        "file": "gov-master.png",
+        "sha256": "66368bb24321a5ea3deb28936eef8077246e63f01d68dd6cc618da42a33f96a3",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              552,
+              84,
+              635,
+              114
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              130,
+              635,
+              160
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              176,
+              621,
+              206
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              222,
+              621,
+              252
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              268,
+              635,
+              298
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              314,
+              621,
+              344
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              360,
+              635,
+              390
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "gov",
+        "variant": "recolor-1",
+        "file": "gov-recolor-1.png",
+        "sha256": "b6b8a5fed7a9800eaa34acf41bde0a4005973c7c63b4dd4bdec999c942e3c9f6",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              552,
+              84,
+              635,
+              114
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              130,
+              635,
+              160
+            ],
+            "background": "rgb(222, 71, 113)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              176,
+              621,
+              206
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              222,
+              621,
+              252
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              268,
+              635,
+              298
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              314,
+              621,
+              344
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              360,
+              635,
+              390
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "gov",
+        "variant": "hide-1",
+        "file": "gov-hide-1.png",
+        "sha256": "df582f6f116a4bc3ec916cc45fc832360a7a61fea14400aab958b54dc0696937",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              552,
+              84,
+              635,
+              114
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              130,
+              635,
+              160
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "hidden"
+          },
+          {
+            "box": [
+              552,
+              176,
+              621,
+              206
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              222,
+              621,
+              252
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              268,
+              635,
+              298
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              314,
+              621,
+              344
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              360,
+              635,
+              390
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "gov",
+        "variant": "recolor-2",
+        "file": "gov-recolor-2.png",
+        "sha256": "18d7a26e78307a7d0be3e97da6e643ff08e0173c0585064398e51aabe5fbdff0",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              552,
+              84,
+              635,
+              114
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              130,
+              635,
+              160
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              176,
+              621,
+              206
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              222,
+              621,
+              252
+            ],
+            "background": "rgb(222, 71, 113)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              268,
+              635,
+              298
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              314,
+              621,
+              344
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              360,
+              635,
+              390
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "gov",
+        "variant": "hide-2",
+        "file": "gov-hide-2.png",
+        "sha256": "41b50e139ef504271aaf7fdfed472f66a94c97a77953f379d68ef21dca560e44",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              552,
+              84,
+              635,
+              114
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              130,
+              635,
+              160
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              176,
+              621,
+              206
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              222,
+              621,
+              252
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "hidden"
+          },
+          {
+            "box": [
+              552,
+              268,
+              635,
+              298
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              314,
+              621,
+              344
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              552,
+              360,
+              635,
+              390
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "gov",
+        "variant": "reflow",
+        "file": "gov-reflow.png",
+        "sha256": "64a7cc01972ed0ae5f8e8b0046396c17befd3a4c8a41f2bc70934f5cf71ca7c0",
+        "size": [
+          540,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              388,
+              84,
+              471,
+              114
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              388,
+              130,
+              471,
+              160
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              388,
+              176,
+              457,
+              206
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              388,
+              222,
+              457,
+              252
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              388,
+              268,
+              471,
+              298
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              388,
+              314,
+              457,
+              344
+            ],
+            "background": "rgb(210, 226, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              388,
+              360,
+              471,
+              390
+            ],
+            "background": "rgb(206, 206, 206)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "nhs",
+        "variant": "master",
+        "file": "nhs-master.png",
+        "sha256": "caf3e4ef6078b4d57e14fca6878ba5e9b9f9e5216a7e17b3e2528fb254744f36",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              524,
+              112,
+              594,
+              138
+            ],
+            "background": "rgb(247, 212, 209)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              173,
+              576,
+              199
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              234,
+              576,
+              260
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              295,
+              576,
+              321
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              356,
+              576,
+              382
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              417,
+              609,
+              443
+            ],
+            "background": "rgb(204, 229, 216)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              478,
+              624,
+              504
+            ],
+            "background": "rgb(255, 249, 196)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "nhs",
+        "variant": "recolor-1",
+        "file": "nhs-recolor-1.png",
+        "sha256": "41898390c23fd6b0594c75783704f653da4efc88bb0cf427e2a73e66a47dc21b",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              524,
+              112,
+              594,
+              138
+            ],
+            "background": "rgb(247, 212, 209)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              173,
+              576,
+              199
+            ],
+            "background": "rgb(222, 71, 113)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              234,
+              576,
+              260
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              295,
+              576,
+              321
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              356,
+              576,
+              382
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              417,
+              609,
+              443
+            ],
+            "background": "rgb(204, 229, 216)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              478,
+              624,
+              504
+            ],
+            "background": "rgb(255, 249, 196)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "nhs",
+        "variant": "hide-1",
+        "file": "nhs-hide-1.png",
+        "sha256": "9e0f9ccbbddcb883e30a6c2c5f1233505798f44ee80d0a43b2df955a7d05d5ba",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              524,
+              112,
+              594,
+              138
+            ],
+            "background": "rgb(247, 212, 209)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              173,
+              576,
+              199
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "hidden"
+          },
+          {
+            "box": [
+              524,
+              234,
+              576,
+              260
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              295,
+              576,
+              321
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              356,
+              576,
+              382
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              417,
+              609,
+              443
+            ],
+            "background": "rgb(204, 229, 216)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              478,
+              624,
+              504
+            ],
+            "background": "rgb(255, 249, 196)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "nhs",
+        "variant": "recolor-2",
+        "file": "nhs-recolor-2.png",
+        "sha256": "35c1df38a307c4ed7b1374ff6fd2ad9c00e7c346819d410d62cb7af86344f306",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              524,
+              112,
+              594,
+              138
+            ],
+            "background": "rgb(247, 212, 209)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              173,
+              576,
+              199
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              234,
+              576,
+              260
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              295,
+              576,
+              321
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              356,
+              576,
+              382
+            ],
+            "background": "rgb(222, 71, 113)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              417,
+              609,
+              443
+            ],
+            "background": "rgb(204, 229, 216)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              478,
+              624,
+              504
+            ],
+            "background": "rgb(255, 249, 196)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "nhs",
+        "variant": "hide-2",
+        "file": "nhs-hide-2.png",
+        "sha256": "bd06dbb57be65981da632c520a3e3c7ff76e7383cbcab76db36b1f8329520e6a",
+        "size": [
+          760,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              524,
+              112,
+              594,
+              138
+            ],
+            "background": "rgb(247, 212, 209)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              173,
+              576,
+              199
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              234,
+              576,
+              260
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              295,
+              576,
+              321
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              356,
+              576,
+              382
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "hidden"
+          },
+          {
+            "box": [
+              524,
+              417,
+              609,
+              443
+            ],
+            "background": "rgb(204, 229, 216)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              524,
+              478,
+              624,
+              504
+            ],
+            "background": "rgb(255, 249, 196)",
+            "visibility": "visible"
+          }
+        ]
+      },
+      {
+        "site": "nhs",
+        "variant": "reflow",
+        "file": "nhs-reflow.png",
+        "sha256": "554316af0b4ad942e86d0ee244bb6ae069524ba212da63c5b34aa8fe40a794a8",
+        "size": [
+          540,
+          580
+        ],
+        "tags": [
+          {
+            "box": [
+              363,
+              74,
+              427,
+              98
+            ],
+            "background": "rgb(247, 212, 209)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              363,
+              115,
+              411,
+              139
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              363,
+              156,
+              411,
+              180
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              363,
+              197,
+              411,
+              221
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              363,
+              238,
+              411,
+              262
+            ],
+            "background": "rgb(204, 223, 241)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              363,
+              279,
+              440,
+              303
+            ],
+            "background": "rgb(204, 229, 216)",
+            "visibility": "visible"
+          },
+          {
+            "box": [
+              363,
+              320,
+              453,
+              344
+            ],
+            "background": "rgb(255, 249, 196)",
+            "visibility": "visible"
+          }
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "gov-1-exact",
+      "site": "gov",
+      "target": 1,
+      "kind": "exact",
+      "query": "gov-1-exact.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "9bcadb2d50221ee4fbe905450f864d009023197acb1ac204853785b1408ab62b",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": 1991,
+      "literal_query_box": [
+        542,
+        120,
+        625,
+        150
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "gov-1-recolor",
+      "site": "gov",
+      "target": 1,
+      "kind": "recolor",
+      "query": "gov-1-recolor.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "53a1f33713150a77e8ad632a67e4a2fd40907e1172c76ef8bd6012bd3e4e5f91",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": 0,
+      "literal_query_box": [
+        542,
+        120,
+        625,
+        150
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "gov-1-hide",
+      "site": "gov",
+      "target": 1,
+      "kind": "hide",
+      "query": "gov-1-hide.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "f70212364ed0bbb927b6155702cb92d2b0d91964f7307f738175f3a89cf047a6",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": 0,
+      "literal_query_box": [
+        542,
+        120,
+        625,
+        150
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "gov-1-other-recolor",
+      "site": "gov",
+      "target": 1,
+      "kind": "other-recolor",
+      "query": "gov-1-other-recolor.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "dc6b3cc45efe5060bde82cb98e5498c39def98ab1c78c0fb38632c5cf8ed3b12",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": 1991,
+      "literal_query_box": [
+        542,
+        120,
+        625,
+        150
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "gov-1-partial",
+      "site": "gov",
+      "target": 1,
+      "kind": "partial",
+      "query": "gov-1-partial.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "c6191d3962ad0fef656f7117b04ede61d94ff5d61714898e9659e1ee4d5acbf9",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-1-outside",
+      "site": "gov",
+      "target": 1,
+      "kind": "outside",
+      "query": "gov-1-outside.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "ece82c1348a7c98b63a0751e577ec71ce63ad470af8b102060df2ad4dd980780",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-1-rescale",
+      "site": "gov",
+      "target": 1,
+      "kind": "rescale",
+      "query": "gov-1-rescale.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "ba827393e23962bc5f71affd8e01695274133a0bb16e86f03e40f9d02ea7823a",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-1-reflow",
+      "site": "gov",
+      "target": 1,
+      "kind": "reflow",
+      "query": "gov-1-reflow.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "a57168af312253c3140119393d2e1cbcd2c7c421f122547b88b6c1de205f165a",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-1-duplicate",
+      "site": "gov",
+      "target": 1,
+      "kind": "duplicate",
+      "query": "gov-1-duplicate.png",
+      "reference": "gov-duplicate-ref.png",
+      "query_sha256": "9bcadb2d50221ee4fbe905450f864d009023197acb1ac204853785b1408ab62b",
+      "reference_sha256": "79024d17d4a755267346e81d34b5f524f3ebd478aa56c9b2074e02b6907223ab",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-1-unrelated",
+      "site": "gov",
+      "target": 1,
+      "kind": "unrelated",
+      "query": "gov-1-unrelated.png",
+      "reference": "gov-other-ref.png",
+      "query_sha256": "9bcadb2d50221ee4fbe905450f864d009023197acb1ac204853785b1408ab62b",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-1-equal-count-shuffle",
+      "site": "gov",
+      "target": 1,
+      "kind": "equal-count-shuffle",
+      "query": "gov-1-equal-count-shuffle.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "69c4d066dd10a33631a1a64de2f88c77e88597adb7576c25b6cfe1272776752c",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        130,
+        635,
+        160
+      ],
+      "color": "#cecece",
+      "master_count": 1991,
+      "expected_count": 1991,
+      "literal_query_box": [
+        542,
+        120,
+        625,
+        150
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "gov-2-exact",
+      "site": "gov",
+      "target": 2,
+      "kind": "exact",
+      "query": "gov-2-exact.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "9bcadb2d50221ee4fbe905450f864d009023197acb1ac204853785b1408ab62b",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": 1696,
+      "literal_query_box": [
+        542,
+        212,
+        611,
+        242
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "gov-2-recolor",
+      "site": "gov",
+      "target": 2,
+      "kind": "recolor",
+      "query": "gov-2-recolor.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "dc6b3cc45efe5060bde82cb98e5498c39def98ab1c78c0fb38632c5cf8ed3b12",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": 0,
+      "literal_query_box": [
+        542,
+        212,
+        611,
+        242
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "gov-2-hide",
+      "site": "gov",
+      "target": 2,
+      "kind": "hide",
+      "query": "gov-2-hide.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "c9be9747858022c49d83aabf528e8e12ce64856a67126ee9d467b45ff92b21f2",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": 0,
+      "literal_query_box": [
+        542,
+        212,
+        611,
+        242
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "gov-2-other-recolor",
+      "site": "gov",
+      "target": 2,
+      "kind": "other-recolor",
+      "query": "gov-2-other-recolor.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "53a1f33713150a77e8ad632a67e4a2fd40907e1172c76ef8bd6012bd3e4e5f91",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": 1696,
+      "literal_query_box": [
+        542,
+        212,
+        611,
+        242
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "gov-2-partial",
+      "site": "gov",
+      "target": 2,
+      "kind": "partial",
+      "query": "gov-2-partial.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "053da2fdf2371afb27e245b20ad01058a892944c0c01fbe9c5d5f3f381992cb5",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-2-outside",
+      "site": "gov",
+      "target": 2,
+      "kind": "outside",
+      "query": "gov-2-outside.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "ece82c1348a7c98b63a0751e577ec71ce63ad470af8b102060df2ad4dd980780",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-2-rescale",
+      "site": "gov",
+      "target": 2,
+      "kind": "rescale",
+      "query": "gov-2-rescale.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "ba827393e23962bc5f71affd8e01695274133a0bb16e86f03e40f9d02ea7823a",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-2-reflow",
+      "site": "gov",
+      "target": 2,
+      "kind": "reflow",
+      "query": "gov-2-reflow.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "a57168af312253c3140119393d2e1cbcd2c7c421f122547b88b6c1de205f165a",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-2-duplicate",
+      "site": "gov",
+      "target": 2,
+      "kind": "duplicate",
+      "query": "gov-2-duplicate.png",
+      "reference": "gov-duplicate-ref.png",
+      "query_sha256": "9bcadb2d50221ee4fbe905450f864d009023197acb1ac204853785b1408ab62b",
+      "reference_sha256": "79024d17d4a755267346e81d34b5f524f3ebd478aa56c9b2074e02b6907223ab",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-2-unrelated",
+      "site": "gov",
+      "target": 2,
+      "kind": "unrelated",
+      "query": "gov-2-unrelated.png",
+      "reference": "gov-other-ref.png",
+      "query_sha256": "9bcadb2d50221ee4fbe905450f864d009023197acb1ac204853785b1408ab62b",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "gov-2-equal-count-shuffle",
+      "site": "gov",
+      "target": 2,
+      "kind": "equal-count-shuffle",
+      "query": "gov-2-equal-count-shuffle.png",
+      "reference": "gov-ref.png",
+      "query_sha256": "eacfc910c21a39fe4fb8d137e51eb8841ac943f80d977ae3d2c468d5d5df9440",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        552,
+        222,
+        621,
+        252
+      ],
+      "color": "#d2e2f1",
+      "master_count": 1696,
+      "expected_count": 1696,
+      "literal_query_box": [
+        542,
+        212,
+        611,
+        242
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "nhs-1-exact",
+      "site": "nhs",
+      "target": 1,
+      "kind": "exact",
+      "query": "nhs-1-exact.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "42cfe95722f04c4edfea52b802ac5f279d4a3554192cbb8cbc82d0b9ba50cc87",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 922,
+      "literal_query_box": [
+        514,
+        163,
+        566,
+        189
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "nhs-1-recolor",
+      "site": "nhs",
+      "target": 1,
+      "kind": "recolor",
+      "query": "nhs-1-recolor.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "773ecaab70284c94d0489f04d6d5fe1268ae08fbf3bbceceb296e96f85207fe9",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 0,
+      "literal_query_box": [
+        514,
+        163,
+        566,
+        189
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "nhs-1-hide",
+      "site": "nhs",
+      "target": 1,
+      "kind": "hide",
+      "query": "nhs-1-hide.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "ee56807821c19cbee4c4a754aa405361bda6f996d3f2be1f88b78d0eff8ca974",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 0,
+      "literal_query_box": [
+        514,
+        163,
+        566,
+        189
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "nhs-1-other-recolor",
+      "site": "nhs",
+      "target": 1,
+      "kind": "other-recolor",
+      "query": "nhs-1-other-recolor.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "596ceaa170bad4d3568a61bf7804068e7b7e1b72c43e5edbbd9edeb5f48be38c",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 922,
+      "literal_query_box": [
+        514,
+        163,
+        566,
+        189
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "nhs-1-partial",
+      "site": "nhs",
+      "target": 1,
+      "kind": "partial",
+      "query": "nhs-1-partial.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "dedf66b571f3a79f0b78e46f1aeec0bec53f129822d1d781edabd4af3f7fe2fd",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-1-outside",
+      "site": "nhs",
+      "target": 1,
+      "kind": "outside",
+      "query": "nhs-1-outside.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "d811d602253a22a32956fa2ec77d6e84a0aad2d2b72ab176cbf5511c14a23fbc",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-1-rescale",
+      "site": "nhs",
+      "target": 1,
+      "kind": "rescale",
+      "query": "nhs-1-rescale.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "e3a3b33cfa09e618fc18444449480e3645b9b651c6ca950f7ed33113968e3ea6",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-1-reflow",
+      "site": "nhs",
+      "target": 1,
+      "kind": "reflow",
+      "query": "nhs-1-reflow.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "b7d4363f5102efcbdde9f08723d4f43394d6c146043d60dab3ebb67916438c59",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-1-duplicate",
+      "site": "nhs",
+      "target": 1,
+      "kind": "duplicate",
+      "query": "nhs-1-duplicate.png",
+      "reference": "nhs-duplicate-ref.png",
+      "query_sha256": "42cfe95722f04c4edfea52b802ac5f279d4a3554192cbb8cbc82d0b9ba50cc87",
+      "reference_sha256": "c827e3e52682bc0f8d2c87041fcaeab315d95b3bb4c2729b8ac0e08770358e86",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-1-unrelated",
+      "site": "nhs",
+      "target": 1,
+      "kind": "unrelated",
+      "query": "nhs-1-unrelated.png",
+      "reference": "nhs-other-ref.png",
+      "query_sha256": "42cfe95722f04c4edfea52b802ac5f279d4a3554192cbb8cbc82d0b9ba50cc87",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-1-equal-count-shuffle",
+      "site": "nhs",
+      "target": 1,
+      "kind": "equal-count-shuffle",
+      "query": "nhs-1-equal-count-shuffle.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "2d365d1aac4bc120a48f4683d959f3cc165c245e80cf6d38b86f81369830570c",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        173,
+        576,
+        199
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 922,
+      "literal_query_box": [
+        514,
+        163,
+        566,
+        189
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "nhs-2-exact",
+      "site": "nhs",
+      "target": 2,
+      "kind": "exact",
+      "query": "nhs-2-exact.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "42cfe95722f04c4edfea52b802ac5f279d4a3554192cbb8cbc82d0b9ba50cc87",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 922,
+      "literal_query_box": [
+        514,
+        346,
+        566,
+        372
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "nhs-2-recolor",
+      "site": "nhs",
+      "target": 2,
+      "kind": "recolor",
+      "query": "nhs-2-recolor.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "596ceaa170bad4d3568a61bf7804068e7b7e1b72c43e5edbbd9edeb5f48be38c",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 0,
+      "literal_query_box": [
+        514,
+        346,
+        566,
+        372
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "nhs-2-hide",
+      "site": "nhs",
+      "target": 2,
+      "kind": "hide",
+      "query": "nhs-2-hide.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "14b9b7e004923425aae0ddffe9b15315be1f3cbfcf8ab033b8c14cc4a0d9ddd3",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 0,
+      "literal_query_box": [
+        514,
+        346,
+        566,
+        372
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    },
+    {
+      "id": "nhs-2-other-recolor",
+      "site": "nhs",
+      "target": 2,
+      "kind": "other-recolor",
+      "query": "nhs-2-other-recolor.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "773ecaab70284c94d0489f04d6d5fe1268ae08fbf3bbceceb296e96f85207fe9",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 922,
+      "literal_query_box": [
+        514,
+        346,
+        566,
+        372
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": true
+    },
+    {
+      "id": "nhs-2-partial",
+      "site": "nhs",
+      "target": 2,
+      "kind": "partial",
+      "query": "nhs-2-partial.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "dedf66b571f3a79f0b78e46f1aeec0bec53f129822d1d781edabd4af3f7fe2fd",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-2-outside",
+      "site": "nhs",
+      "target": 2,
+      "kind": "outside",
+      "query": "nhs-2-outside.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "d811d602253a22a32956fa2ec77d6e84a0aad2d2b72ab176cbf5511c14a23fbc",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-2-rescale",
+      "site": "nhs",
+      "target": 2,
+      "kind": "rescale",
+      "query": "nhs-2-rescale.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "e3a3b33cfa09e618fc18444449480e3645b9b651c6ca950f7ed33113968e3ea6",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-2-reflow",
+      "site": "nhs",
+      "target": 2,
+      "kind": "reflow",
+      "query": "nhs-2-reflow.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "b7d4363f5102efcbdde9f08723d4f43394d6c146043d60dab3ebb67916438c59",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-2-duplicate",
+      "site": "nhs",
+      "target": 2,
+      "kind": "duplicate",
+      "query": "nhs-2-duplicate.png",
+      "reference": "nhs-duplicate-ref.png",
+      "query_sha256": "42cfe95722f04c4edfea52b802ac5f279d4a3554192cbb8cbc82d0b9ba50cc87",
+      "reference_sha256": "c827e3e52682bc0f8d2c87041fcaeab315d95b3bb4c2729b8ac0e08770358e86",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-2-unrelated",
+      "site": "nhs",
+      "target": 2,
+      "kind": "unrelated",
+      "query": "nhs-2-unrelated.png",
+      "reference": "nhs-other-ref.png",
+      "query_sha256": "42cfe95722f04c4edfea52b802ac5f279d4a3554192cbb8cbc82d0b9ba50cc87",
+      "reference_sha256": "a8ce75ebeb6a1b2bd1465ac90f3f4e6c7cbd9022a93583f11c0db3c3c4c7b2de",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": null,
+      "literal_query_box": null,
+      "offset": null,
+      "mask_equal": null
+    },
+    {
+      "id": "nhs-2-equal-count-shuffle",
+      "site": "nhs",
+      "target": 2,
+      "kind": "equal-count-shuffle",
+      "query": "nhs-2-equal-count-shuffle.png",
+      "reference": "nhs-ref.png",
+      "query_sha256": "1c246bc2bdf71f5fbcb322d806975bfaccecfa1ca7f23a9fe854e891083301cb",
+      "reference_sha256": "c6a8b1455de00dd8fa3858e8cf65121ba112fa8ec44ac65f737e429009566222",
+      "master_box": [
+        524,
+        356,
+        576,
+        382
+      ],
+      "color": "#ccdff1",
+      "master_count": 922,
+      "expected_count": 922,
+      "literal_query_box": [
+        514,
+        346,
+        566,
+        372
+      ],
+      "offset": [
+        10,
+        10
+      ],
+      "mask_equal": false
+    }
+  ]
+}
