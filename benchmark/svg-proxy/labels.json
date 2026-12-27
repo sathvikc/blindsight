@@ -1,0 +1,6 @@
+{
+  "mesh.svg":{"present":["9 V","1 kΩ","2 kΩ","3 kΩ"],"absent":[],"truth":"Visually checked both widths on both engines after export; distinct phrases, not occurrence counts or electrical meaning."},
+  "bar.svg":{"present":["Data","Group","12000","10000","2000","A","B","C","D","E"],"absent":["9750","0.1"],"truth":"Visually checked both widths on both engines; 9750 and fractional 0.1 are present as source text but not visible in the bar plot."},
+  "literal.svg":{"present":["VISIBLE"],"absent":["HIDDEN","GHOST TITLE"],"truth":"Authored literal control: hidden CSS text and descriptive title do not paint."},
+  "gradient.svg":{"present":[],"absent":["SVG Gradient Test"],"truth":"Title metadata is not painted as a label."}
+}
