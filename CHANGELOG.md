@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Select one bounded classic TIFF main directory with `page_index` (Python/MCP) or `--page-index` (CLI). Page-specific metadata and crops remain local to the selected decoded page; unsupported input refuses. The existing default first-page and animation behavior stay unchanged. [Usage and limits](docs/reference/tiff-pages.md).
 
+### Fixed
+
+- In the unpublished TIFF page option, reject overlapping directory, out-of-line tag and strip byte ranges throughout the checked prefix before decoding or pointer redirection. No change to first-page/default extraction or version.
+
 ## [0.30.0] — Unreleased
 
 ### Added

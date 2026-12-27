@@ -52,7 +52,10 @@ def _main_directory(raw: bytearray, index: int):
     if magic != 42:
         raise ValueError("page selection requires classic TIFF, not BigTIFF")
     seen=set()
-    directories=[]
+    # Every checked main IFD table, out-of-line value and strip must be
+    # disjoint, even across pages. Inline values stay inside their IFD.
+    # The supported subset does not permit shared data ranges.
+    checked_ranges=[(0,8)]
     count_total=data_total=strip_total=0
     for step in range(index+1):
         if offset == 0:
@@ -66,9 +69,7 @@ def _main_directory(raw: bytearray, index: int):
         if not 1 <= n <= MAX_IFD_ENTRIES or count_total > MAX_TOTAL_ENTRIES or end+4 > size:
             raise ValueError("TIFF main directory exceeds table bounds")
         directory=(offset,end+4)
-        if any(_overlap(directory,p) for p in directories):
-            raise ValueError("overlapping TIFF main directories")
-        directories.append(directory)
+        checked_ranges.append(directory)
         tags={}
         payloads=[]
         previous=-1
@@ -88,6 +89,7 @@ def _main_directory(raw: bytearray, index: int):
                 if at<8 or at%2 or at+length>size or _overlap((at,at+length),(offset,end+4)):
                     raise ValueError("TIFF tag payload outside supported bounds")
                 payloads.append((at,at+length))
+                checked_ranges.append((at,at+length))
             tags[tag]=(kind,count,at)
 
         def values(tag, default=None, cap=MAX_STRIPS):
@@ -144,7 +146,6 @@ def _main_directory(raw: bytearray, index: int):
             span=(at,at+length)
             if (at<8 or length<1 or span[1]>size
                     or _overlap(span,(offset,end+4))
-                    or any(_overlap(span,p) for p in payloads)
                     or (compression==1 and length!=row_bytes*min(rows,h-j*rows))):
                 raise ValueError("TIFF strip outside supported bounds")
             # TIFF 6.0 section 11 requires the 24-bit T.6 EOFB marker
@@ -157,16 +158,22 @@ def _main_directory(raw: bytearray, index: int):
                            tail&((1<<(24+pad))-1)==0x001001<<pad for pad in range(8)):
                     raise ValueError("selected TIFF Group 4 strip lacks EOFB terminator")
             spans.append(span)
-        spans.sort()
-        if any(_overlap(a,b) for a,b in zip(spans,spans[1:])):
-            raise ValueError("overlapping TIFF strips")
+            checked_ranges.append(span)
         following=struct.unpack_from(endian+"I",raw,end)[0]
         if following and (following in seen or following<8 or following%2 or following+2>size
-                          or any(a<=following<b for a,b in directories+payloads+spans)):
+                          or any(_overlap((following,following+2),p) for p in [directory,*payloads,*spans])):
             raise ValueError("invalid or cyclic TIFF next-directory offset")
         if step==index:
-            # Redirect only these pointers after all selected payload and
-            # strip ranges are known not to overlap them.
+            # A single bounded sort covers all checked pages (rather than
+            # comparing every strip with every other interval). Adjacent
+            # nonoverlapping half-open ranges imply global disjointness.
+            checked_ranges.sort()
+            if any(_overlap(a,b) for a,b in zip(checked_ranges,checked_ranges[1:])):
+                raise ValueError("overlapping TIFF checked-prefix directory, tag payload or strip ranges")
+            if following and any(_overlap((following,following+2),p) for p in checked_ranges):
+                raise ValueError("TIFF next-directory pointer overlaps a checked-prefix range")
+            # Redirect only these pointers after all checked payloads,
+            # directory tables and strips are known not to overlap them.
             struct.pack_into(endian+"I",raw,4,offset)
             struct.pack_into(endian+"I",raw,end,0)
             return (w,h),orientation,274 in tags, bool(following), ("RGBA" if samples==4 else "RGB" if samples==3 else "1" if bits==(1,) else "L")

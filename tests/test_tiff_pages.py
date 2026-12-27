@@ -177,3 +177,78 @@ def test_text_metadata_cap(tmp_path):
     Image.new("RGB",(16,16)).save(p,tiffinfo=metadata)
     with pytest.raises(ValueError,match="ASCII metadata"):
         extract(p,page_index=0)
+
+
+def _alias_source(tmp_path, mutation):
+    """Construct valid raw pages, then change one offset without decoding."""
+    p=tmp_path/(mutation+".tif")
+    a=Image.new("L",(8,8),55)
+    b=Image.new("L",(4,4),99)
+    # A third large strip gives each deliberately moved short region enough
+    # file bytes; the offset, not truncation, is the failure.
+    c=Image.new("L",(64,64),123)
+    a.save(p,save_all=True,append_images=[b,c],compression="raw",dpi=(300,300))
+    raw=bytearray(p.read_bytes())
+    e="<" if raw[:2]==b"II" else ">"
+    def directory(offset):
+        n=struct.unpack_from(e+"H",raw,offset)[0]
+        entries={struct.unpack_from(e+"H",raw,offset+2+12*i)[0]:offset+2+12*i for i in range(n)}
+        return entries,offset+2+12*n
+    def pointer(entries,tag):
+        return struct.unpack_from(e+"I",raw,entries[tag]+8)[0]
+    def set_pointer(entries,tag,value):
+        struct.pack_into(e+"I",raw,entries[tag]+8,value)
+    first=struct.unpack_from(e+"I",raw,4)[0]
+    tags0,next0=directory(first)
+    second=struct.unpack_from(e+"I",raw,next0)[0]
+    tags1,next1=directory(second)
+    if mutation=="selected-strip-earlier-ifd":
+        set_pointer(tags1,273,first)
+    elif mutation=="selected-payload-earlier-ifd":
+        set_pointer(tags1,282,first)
+    elif mutation=="earlier-strip-later-ifd":
+        # The next pointer's two-byte count is adjacent to (not inside)
+        # the corrupted earlier strip. The later IFD table overlaps it.
+        set_pointer(tags0,273,second+2)
+    elif mutation=="earlier-payload-later-ifd":
+        set_pointer(tags0,282,second+2)
+    elif mutation=="selected-strip-earlier-strip":
+        set_pointer(tags1,273,pointer(tags0,273))
+    elif mutation=="selected-payload-earlier-payload":
+        set_pointer(tags1,282,pointer(tags0,282))
+    elif mutation=="selected-strip-earlier-payload":
+        set_pointer(tags1,273,pointer(tags0,282))
+    elif mutation=="selected-payload-earlier-strip":
+        set_pointer(tags1,282,pointer(tags0,273))
+    elif mutation=="selected-payload-same-page-payload":
+        set_pointer(tags1,282,pointer(tags1,283))
+    elif mutation=="selected-strip-same-page-payload":
+        set_pointer(tags1,273,pointer(tags1,282))
+    elif mutation=="selected-next-earlier-strip":
+        struct.pack_into(e+"I",raw,next1,pointer(tags0,273))
+    else:raise AssertionError(mutation)
+    p.write_bytes(raw)
+    return p
+
+
+@pytest.mark.parametrize("mutation", [
+    "selected-strip-earlier-ifd", "selected-payload-earlier-ifd",
+    "earlier-strip-later-ifd", "earlier-payload-later-ifd",
+    "selected-strip-earlier-strip", "selected-payload-earlier-payload",
+    "selected-strip-earlier-payload", "selected-payload-earlier-strip",
+    "selected-payload-same-page-payload", "selected-strip-same-page-payload",
+    "selected-next-earlier-strip",
+])
+def test_checked_prefix_aliases_refuse(tmp_path, mutation):
+    path=_alias_source(tmp_path,mutation)
+    before=hashlib.sha256(path.read_bytes()).digest()
+    with pytest.raises(ValueError,match="overlap"):
+        extract(path,page_index=1,modules=["colors"])
+    with pytest.raises(ValueError,match="overlap"):
+        _extract_from_source(str(path),page_index=1,modules=["colors"],crop=(0,0,1,1))
+    assert hashlib.sha256(path.read_bytes()).digest()==before
+    # Only the checked prefix is verified; a bad later directory is not
+    # decoded or implicitly followed when explicitly selecting page zero.
+    # The earlier-data mutations end just after the next IFD count field.
+    d=extract(path,page_index=0,modules=["colors"])
+    assert d.source_page["ifd_index"]==0

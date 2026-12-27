@@ -1,0 +1,65 @@
+{
+  "base_commit": "6bf22ddd52320a3b728f5f73c58319cba26df3e6",
+  "runtime_version": "0.31.0",
+  "frozen_sha256_unchanged": {
+    "PROTOCOL.md": "bdb8eaf67805877cdce0e98f513ca30990ee342899fc1bf89537d94cff3fb84b",
+    "sources.json": "b0f79d52a3e4ac13d74136be29b0c84ad313b55b24ce71a69ee20deec34bbbba",
+    "real-frozen.json": "92e20fd28875c47d93084912fee434f7ec9f52e4cea1d91d270d44a7667a5b1c",
+    "controls-frozen.json": "206301fdcc130bcd55134bb8dc614d80f79424549f4ee758c0a0a17d70fa2022",
+    "results.json": "b48106a20f7a7d01287559ee54c5b8b1d1c79c1b4ff817713aa15a59c769b68c",
+    "cost.json": "b40d5f2865652d30ae6d2b679ec9dd3d52a383fddf3eacef3133197837bbce41",
+    "verification.json": "80e7d531705397d8bd153be499d3bd96b93572ee46525f014022ea8ba47bed44",
+    "compressed-controls.json": "886101f20e3dec045a73f72f8cd320b7492d6fd3e05a1bf482d610dcc25fd619"
+  },
+  "frozen_measurement_rows_exact_except_timing_and_process_rss": 45,
+  "supplementary_aliases": {
+    "cases": 11,
+    "prior_accepted": 10,
+    "corrected_python_overview_and_crop_refusals": 22,
+    "corrected_cli_refusals": 11,
+    "corrected_normal_strict_mcp_refusals": 66
+  },
+  "full_suite": {
+    "passed": 1535,
+    "warnings": 14,
+    "skip": 0,
+    "elapsed_seconds": 165.44
+  },
+  "focused_tests_pillow_13": 32,
+  "focused_tests_pillow_10_4": 32,
+  "pillow_10_4": {
+    "pillow": "10.4.0",
+    "corrected_frozen_positive_pixel_hashes_exact": 29,
+    "corrected_frozen_and_supplementary_negative_refusals": 18
+  },
+  "installed_corrected_pixels": {
+    "installed_corrected_exact_pixel_hashes": 29,
+    "installed_corrected_negative_refusals": 18
+  },
+  "installed_transport": {
+    "version": "0.31.0",
+    "installed_python_cli_text_json_exact": 29,
+    "installed_cli_explicit_refusals": 18,
+    "normal_strict_mcp_json_exact": 116,
+    "strict_schema_validations": 58,
+    "normal_mcp_text_exact": 58,
+    "older_negotiated_json_text_exact": 4,
+    "normal_strict_mcp_negative_refusals": 108,
+    "archival_read_text_page_notice": 1,
+    "unchanged_default_python_cli_mcp_exact": 10,
+    "archived_geometry_exact": 236,
+    "archived_descriptors_exact": 8
+  },
+  "wheel_before_root_pin": {
+    "same_entries": 47,
+    "total_entries": 49,
+    "changed_entries": [
+      "blindsight/tiff_pages.py",
+      "blindsight-0.31.0.dist-info/RECORD"
+    ],
+    "prior_wheel_sha256": "1529334a947ef4b02c3b3dae036754b0167ed62dd05d27d69c5ec3486946af78",
+    "corrected_wheel_sha256": "108dfe0eadca6f5a9e171a7d6e87141cda27b99f0714600794216d9b14795121"
+  },
+  "historical_alpha_archive_comparator_exact_except_elapsed": 74,
+  "historical_alpha_redecode": false
+}
