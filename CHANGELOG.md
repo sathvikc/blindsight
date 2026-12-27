@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.31.0] — Unreleased
+
+### Added
+
+- Select one bounded classic TIFF main directory with `page_index` (Python/MCP) or `--page-index` (CLI). Page-specific metadata and crops remain local to the selected decoded page; unsupported input refuses. The existing default first-page and animation behavior stay unchanged. [Usage and limits](docs/reference/tiff-pages.md).
+
 ## [0.30.0] — Unreleased
 
 ### Added

@@ -89,3 +89,7 @@ Keep decoded colors by default, or use `extract("photo.jpg", color_mode="icc-srg
 ## Experimental indexed color
 
 Select `indexed_color` to get a bounded letter grid with a quantized RGB legend: `blindsight image.png -m indexed_color` or `extract("image.png", modules=["indexed_color"])`. It is not part of the default descriptor. [Example and limits](../reference/indexed-color.md).
+
+### Select one TIFF page
+
+`blindsight book.tif --page-index 150 -m ocr,regions` (Python: `extract("book.tif", page_index=150)`). Requires supported classic TIFF and native decoded coordinates. [Page-local evidence and limits](../reference/tiff-pages.md).

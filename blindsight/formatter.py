@@ -57,6 +57,11 @@ def color_notice(view: dict) -> str:
             "converted to 8-bit sRGB (relative colorimetric; no monitor profile)")
 
 
+def page_notice(scope: dict) -> str:
+    return (f"source page: TIFF main-directory index {scope['ifd_index']} (zero-based); "
+            "only this page analyzed; total page count not measured")
+
+
 def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str:
     """Return whole sections only. A budget affects presentation, not extraction."""
     validate_budget(max_chars)
@@ -69,6 +74,8 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
     ]
     if descriptor.source_frame is not None:
         lines.append(frame_notice(descriptor.source_frame))
+    if descriptor.source_page is not None:
+        lines.append(page_notice(descriptor.source_page))
     if descriptor.source_orientation is not None:
         lines.append(orientation_notice(descriptor.source_orientation))
     if descriptor.color_view is not None:
@@ -78,7 +85,9 @@ def to_text(descriptor: ImageDescriptor, *, max_chars: int | None = None) -> str
     if descriptor.region is not None:
         region = descriptor.region
         lines += [
-            ("coordinates: crop-local fractions of display pixels"
+            ("coordinates: crop-local fractions of selected TIFF decoder page"
+             if region.get("page_index") is not None else
+             "coordinates: crop-local fractions of display pixels"
              if region.get("requested_frame") == "display" else
              "coordinates: crop-local fractions of display pixels (orientation applied by TIFF decoder)"
              if region["exif_applied"] else "coordinates: crop-local fractions of encoded (not EXIF-rotated) pixels"),
@@ -131,6 +140,7 @@ def to_json(descriptor: ImageDescriptor) -> dict[str, Any]:
         "width": descriptor.width,
         "height": descriptor.height,
         **({"source_frame": descriptor.source_frame} if descriptor.source_frame is not None else {}),
+        **({"source_page": descriptor.source_page} if descriptor.source_page is not None else {}),
         **({"source_orientation": descriptor.source_orientation} if descriptor.source_orientation is not None else {}),
         **({"image_view": descriptor.image_view} if descriptor.image_view is not None else {}),
         **({"color_view": descriptor.color_view} if descriptor.color_view is not None else {}),

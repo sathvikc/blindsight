@@ -190,3 +190,7 @@ Strict APNG accepts local non-interlaced 8-bit grayscale, RGB, indexed, grayscal
 - The existing white matte and native coordinate rules apply; no color management, playback timing guarantee, or whole-animation claim. See the [frozen evaluation](../../benchmark/apng-selected-frames/README.md).
 
 Legacy locate/compare operations remain frame-zero-only; still-only occurrence and viewport searches abstain on animated or uncertain GIF inputs.
+
+## Multi-page TIFF
+
+Select a supported classic TIFF main-directory index with `page_index` or `--page-index`; [examples, scope and page-local coordinates](tiff-pages.md). This is separate from animation frame selection. The default first TIFF image and single-page display option remain unchanged.

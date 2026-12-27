@@ -11,6 +11,7 @@ from collections.abc import Iterable, Mapping
 
 from . import layout
 from .animation import MAX_FRAME_INDEX
+from .tiff_pages import validate_page_index as _validate_page_index
 from .color_management import validate_color_mode as _validate_color_mode
 from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context, validate_coordinate_frame as _validate_coordinate_frame
 from .descriptor import ImageDescriptor, ModuleResult
@@ -21,7 +22,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
             enable_plugins: bool = False, *, codes_backend: str = "opencv",
             ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
             ocr_word_extents: bool = False, frame_index: int = 0,
-            coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded") -> ImageDescriptor:
+            coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None) -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -39,6 +40,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
         ocr_word_extents: Include measured word quadrilaterals and native confidence.
         ocr_order: "spatial" (default), or preserve original winning Tesseract "engine" sequence.
         frame_index: Zero-based decoder index (default 0); bounded later-frame GIF/WebP selection.
+        page_index: Explicit classic TIFF main-directory index (0–511); None keeps default behavior.
         coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page classic TIFF).
         color_mode: "decoded" (default) or "icc-srgb" (still JPEG/8-bit PNG with matching RGB/gray matrix ICC).
 
@@ -51,11 +53,12 @@ def extract(path: str, modules: Iterable[str] | None = None,
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
+    validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
     registry = load_registry(enable_plugins=enable_plugins)
     selected = resolve_modules(registry, modules, codes_backend)
     return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
                             ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame,
-                            ocr_order=ocr_order, color_mode=color_mode)
+                            ocr_order=ocr_order, color_mode=color_mode, page_index=page_index)
 
 
 class SelectionError(ValueError):
@@ -96,6 +99,13 @@ def validate_color_mode(value: str, frame_index: int = 0) -> None:
         raise SelectionError(str(exc)) from exc
 
 
+def validate_page_index(value, frame_index=0, coordinate_frame="native", color_mode="decoded") -> None:
+    try:
+        _validate_page_index(value, frame_index, coordinate_frame, color_mode)
+    except ValueError as exc:
+        raise SelectionError(str(exc)) from exc
+
+
 def resolve_modules(registry: list, modules: Iterable[str] | None,
                     codes_backend: str) -> list:
     """Validate before any image I/O, including MCP source resolution."""
@@ -123,7 +133,7 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
 def extract_selected(path: str, selected: list, codes_backend: str, *,
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                      ocr_word_extents: bool = False, frame_index: int = 0,
-                     coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded") -> ImageDescriptor:
+                     coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None) -> ImageDescriptor:
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
@@ -131,8 +141,9 @@ def extract_selected(path: str, selected: list, codes_backend: str, *,
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
+    validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
     ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame,
-                       color_mode=color_mode)
+                       color_mode=color_mode, page_index=page_index)
     ctx.codes_backend = codes_backend
     ctx.ocr_word_limit = ocr_word_limit
     ctx.ocr_word_extents = ocr_word_extents
@@ -159,6 +170,7 @@ def extract_selected(path: str, selected: list, codes_backend: str, *,
         image_view=ctx.image_view,
         source_orientation=ctx.source_orientation,
         source_frame=ctx.source_frame,
+        source_page=ctx.source_page,
         color_view=ctx.color_view,
     )
 

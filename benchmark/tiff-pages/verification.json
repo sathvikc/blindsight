@@ -1,0 +1,71 @@
+{
+  "base_commit": "ded6050a0fa70edb2a29b581b31a1003ad51ff3e",
+  "candidate_version": "0.31.0",
+  "frozen_sha256": {
+    "PROTOCOL.md": "bdb8eaf67805877cdce0e98f513ca30990ee342899fc1bf89537d94cff3fb84b",
+    "sources.json": "b0f79d52a3e4ac13d74136be29b0c84ad313b55b24ce71a69ee20deec34bbbba",
+    "real-frozen.json": "92e20fd28875c47d93084912fee434f7ec9f52e4cea1d91d270d44a7667a5b1c",
+    "controls-frozen.json": "206301fdcc130bcd55134bb8dc614d80f79424549f4ee758c0a0a17d70fa2022",
+    "freeze_controls.py": "cbaed3868c644cf7fcfcee795f16743998bee0e9ea92fe0aa2b294b993079a38",
+    "freeze_real.py": "1021fcb5426e933632b49db453cc266e4f793a7494cac9983f866911ffa4462b"
+  },
+  "full_suite": {
+    "passed": 1524,
+    "warnings": 14,
+    "skips": 0,
+    "elapsed_seconds": 162.18
+  },
+  "focused_tests_pillow_13": 21,
+  "focused_tests_pillow_10_4": 21,
+  "pillow_10_4": {
+    "pillow": "10.4.0",
+    "final_frozen_positive_pixel_hashes_exact": 29,
+    "final_frozen_and_supplementary_negative_refusals": 18
+  },
+  "final_installed_pixels": {
+    "final_installed_exact_pixel_hashes": 29,
+    "final_installed_negative_refusals": 18
+  },
+  "installed_transport": {
+    "version": "0.31.0",
+    "installed_python_cli_text_json_exact": 29,
+    "installed_cli_explicit_refusals": 18,
+    "normal_strict_mcp_json_exact": 116,
+    "strict_schema_validations": 58,
+    "normal_mcp_text_exact": 58,
+    "older_negotiated_json_text_exact": 4,
+    "normal_strict_mcp_negative_refusals": 108,
+    "archival_read_text_page_notice": 1,
+    "unchanged_default_python_cli_mcp_exact": 10,
+    "archived_geometry_exact": 236,
+    "archived_descriptors_exact": 8
+  },
+  "wheel_before_root_readme": {
+    "base_entries": 48,
+    "candidate_entries": 49,
+    "unchanged_entry_contents": 37,
+    "changed_paths": [
+      "blindsight/__init__.py",
+      "blindsight/cli.py",
+      "blindsight/context.py",
+      "blindsight/descriptor.py",
+      "blindsight/extractor.py",
+      "blindsight/formatter.py",
+      "blindsight/mcp_schemas.py",
+      "blindsight/mcp_server.py",
+      "blindsight/region_mapping.py",
+      "dist-info/METADATA",
+      "dist-info/RECORD"
+    ],
+    "added_paths": [
+      "blindsight/tiff_pages.py"
+    ],
+    "removed_paths": [],
+    "requires_dist_exact": true,
+    "base_sha256": "8c515cd61c1343a80f6ec5836a1d89c1dd06bd44e70a3f1306fe58c51822461b",
+    "candidate_sha256": "ef074d17a4ca704b4d76a43eebd69408dc9fab3c9a7953f67eea43498fc63240"
+  },
+  "frozen_measurement_rows_replay_identical_except_elapsed_and_rss": 45,
+  "historical_alpha_archive_comparator_exact_except_elapsed": 74,
+  "historical_alpha_redecode": false
+}

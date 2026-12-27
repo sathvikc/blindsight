@@ -186,6 +186,7 @@ class ImageDescriptor:
     source_orientation: dict[str, Any] | None = None
     source_frame: dict[str, Any] | None = None
     color_view: dict[str, Any] | None = None
+    source_page: dict[str, Any] | None = None
 
     def get(self, name: str) -> ModuleResult | None:
         """Return the result for a module by machine name, if present."""

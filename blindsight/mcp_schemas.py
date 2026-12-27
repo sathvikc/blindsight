@@ -58,11 +58,14 @@ _ORIENTATION = _object({
     "analyzed_size": _SIZE,
 }, ["code", "valid", "transform", "encoded_size", "display_size", "decoded_size",
     "coordinate_frame", "exif_applied"])
+_PAGE = _object({"format": {"const": "TIFF"}, "ifd_index": {"type": "integer", "minimum": 0, "maximum": 511},
+                 "next_ifd_present": _BOOL, "coordinate_frame": {"const": "page-local-decoder-normalized"}})
 _REGION = _object({
     "original_width": {"type": "integer", "minimum": 1},
     "original_height": {"type": "integer", "minimum": 1},
     "box_pixels": _BOX,
-    "coordinate_frame": _enum("crop-local-encoded", "crop-local-display"),
+    "coordinate_frame": _enum("crop-local-encoded", "crop-local-display", "crop-local-tiff-page"),
+    "page_index": {"type": "integer", "minimum": 0, "maximum": 511},
     "exif_applied": _BOOL, "requested_frame": _enum("display"),
 }, ["original_width", "original_height", "box_pixels", "coordinate_frame", "exif_applied"])
 _MODULE = _object({
@@ -72,7 +75,7 @@ _MODULE = _object({
 _DESCRIPTOR_PROPERTIES = {
     "source": _TEXT, "width": {"type": "integer", "minimum": 1},
     "height": {"type": "integer", "minimum": 1},
-    "source_frame": _FRAME, "source_orientation": _ORIENTATION,
+    "source_frame": _FRAME, "source_page": _PAGE, "source_orientation": _ORIENTATION,
     "image_view": _object({"alpha_composite": {"const": "#ffffff"}, "alpha_zero_pixels": _COUNT,
                            "alpha_partial_pixels": _COUNT, "alpha_opaque_pixels": _COUNT}),
     "color_view": _object({"method": {"const": "embedded-icc-matrix-to-srgb"},

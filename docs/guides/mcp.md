@@ -94,3 +94,7 @@ Schemas describe the descriptor envelope (including crop mapping, alpha, frame a
 Native JSON carries two representations on the wire for compatibility. This increases response bytes and serialization work for explicit JSON requests but does not rerun image extraction. Use default text for a compact model context, select only needed modules for JSON, and read the native object rather than feeding both copies to a model. No client-side SDK or new runtime dependency is required by Blindsight. See the [MCP 2025-06-18 tool specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) and [transport evidence](../../benchmark/mcp-structured-evidence/README.md).
 
 For an optional lossy color grid, select `modules: ["indexed_color"]` in `describe_image` or `inspect_region`. The default descriptor is unchanged; use JSON for the palette and grid fields or text for the complete legended grid. [Experimental scope](../reference/indexed-color.md).
+
+### TIFF page selection
+
+Pass `page_index` in describe_image, read_text or inspect_region. Use the same zero-based main-directory index for overview and crop; a TIFF page is not an animation frame. [Example and supported subset](../reference/tiff-pages.md).

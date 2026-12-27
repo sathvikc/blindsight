@@ -17,6 +17,7 @@ from PIL import Image
 
 from .animation import (MAX_SELECTED_SOURCE_BYTES, check_frame_request,
                         finish_frame, prepare_frame)
+from .tiff_pages import open_tiff_page, validate_page_index
 from .color_management import (check_color_request, prepare_icc_source,
                                convert_icc_srgb, validate_color_mode)
 
@@ -58,6 +59,7 @@ class ImageContext:
     # The geometry-link pass preserves its original spatial-line priority.
     ocr_spatial_line_boxes: list[dict] | None = None
     color_view: dict | None = None
+    source_page: dict | None = None
 
     @property
     def visual_pil(self) -> Image.Image:
@@ -404,7 +406,27 @@ def load_measured_image(image: Image.Image, frame_index: int = 0, *,
     return image, *load_measured_source(image, frame_index, coordinate_frame=coordinate_frame)
 
 
-def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native", color_mode: str = "decoded") -> ImageContext:
+def load_tiff_page(path, page_index):
+    """Open exactly one preflighted IFD, then reuse native TIFF decoding."""
+    image, scope, encoded, code, mode = open_tiff_page(path, page_index)
+    try:
+        with warnings.catch_warnings(record=True) as recorded:
+            warnings.simplefilter("always")
+            gray_key, orientation, frame = load_measured_source(image)
+            expected = encoded[::-1] if code in (5, 6, 7, 8) else encoded
+            if (frame is not None or image.size != expected or image.mode != mode
+                    or (orientation is None) != (code is None)
+                    or (orientation is not None and orientation["code"] != code)):
+                raise ValueError("selected TIFF page orientation disagrees with decoder")
+        if recorded:
+            raise ValueError("selected TIFF decoder reported a warning")
+        return image, gray_key, orientation, scope
+    except Exception:
+        image.close()
+        raise
+
+
+def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native", color_mode: str = "decoded", page_index: int | None = None) -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
     Large images are downscaled so per-pixel operations stay fast; the reported
@@ -414,6 +436,9 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     """
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
+    validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
+    if page_index is not None and not composite_alpha:
+        raise ValueError("pairwise loading does not support selected TIFF pages")
     if color_mode != "decoded" and not composite_alpha:
         raise ValueError("pairwise loading does not support ICC color conversion")
     if coordinate_frame == "display" and not composite_alpha:
@@ -422,16 +447,21 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     if frame_index and not composite_alpha:
         raise ValueError("pairwise loading does not support selected frames")
     check_color_request(path, color_mode, frame_index)
-    pil_original = Image.open(path)
+    source_page = None
+    if page_index is not None:
+        pil_original, gray_key, source_orientation, source_page = load_tiff_page(path, page_index)
+        source_frame = None
+    else:
+        pil_original = Image.open(path)
     try:
         profile = prepare_icc_source(pil_original) if color_mode == "icc-srgb" else None
-        if composite_alpha:
+        if composite_alpha and page_index is None:
             measured, gray_key, source_orientation, source_frame = load_measured_image(
                 pil_original, frame_index, coordinate_frame=coordinate_frame)
             if measured is not pil_original:
                 pil_original.close()
                 pil_original = measured
-        else:
+        elif not composite_alpha:
             check_image_size(pil_original)
             reject_decoder_oriented_tiff(pil_original)
             source_frame = prepare_frame(pil_original)
@@ -475,7 +505,7 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
             # even when every decoded alpha sample is opaque.
             visual = rgba.convert("RGB")
         del rgba, alpha
-    if (frame_index or coordinate_frame == "display") and visual is None:
+    if (frame_index or page_index is not None or coordinate_frame == "display") and visual is None:
         # Explicit display or later-frame extraction uses a static RGB raster.
         # In particular, pytesseract may otherwise resave the decoder's GIF
         # or WebP format (lossy or unsupported), or re-encode JPEG pixels. Keep raw frame in pil
@@ -511,5 +541,6 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
         image_view=view,
         source_orientation=source_orientation,
         source_frame=source_frame,
+        source_page=source_page,
         color_view=color_view,
     )

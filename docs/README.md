@@ -10,6 +10,8 @@ Blindsight gives a caller measured image evidence without sending the image to a
 
 ## Examples
 
+- [Select a specific TIFF page](reference/tiff-pages.md): inspect a page of a multi-page scan without exporting the whole file.
+
 - [Trace arrows inside nested frames](../examples/scoped-diagram/README.md): observe how a cut changes a measured path.
 - [Follow box connections, measure containment and query a local graph](reference/geometry.md): runnable Python, CLI and MCP examples.
 - [Locate a transformed crop inside a reference](reference/image-location.md): explicit two-image comparison with measured geometry.

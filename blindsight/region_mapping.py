@@ -151,13 +151,15 @@ def _crop_source_region(crop, region, size):
         raise ValueError("crop must be native inspect_region JSON or its region metadata")
     descriptor = crop if "region" in crop else None
     if descriptor is not None:
+        if "source_page" in descriptor:
+            raise ValueError("selected TIFF page crop is unsupported by pairwise mapping")
         if "source_frame" in descriptor:
             raise ValueError("animated or uncertain frame crop is unsupported")
         _native_crop_orientation(descriptor.get("source_orientation"), size)
         crop = descriptor["region"]
     if not isinstance(crop, dict):
         raise ValueError("crop region metadata is missing")
-    if (crop.get("coordinate_frame") != "crop-local-encoded"
+    if ("page_index" in crop or crop.get("coordinate_frame") != "crop-local-encoded"
             or crop.get("exif_applied") is not False
             or crop.get("requested_frame") not in (None, "native")):
         raise ValueError("crop must use native encoded coordinates")

@@ -122,3 +122,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** some diagram and spatial questions benefit from spatial evidence beyond a measured summary; the lower-model studies were mixed, so neither a default nor a general vision claim is justified.
 - **Alternative:** a separate standalone format or a more elaborate named grid would introduce extra presentation plumbing or change the studied representation. The existing module/whole-section budget contract already handles text and JSON.
 - **Trade-off:** samples average and quantize colors; the normal 1600px working cap makes some large original-file bodies differ from direct research normalization. Exact canonical body parity, differences and limits are recorded in [integration evidence](../../benchmark/indexed-color/README.md).
+
+## Explicit TIFF main-directory selection (0.31.0)
+
+- **Decision:** add a separate zero-based page option, with a bounded classic main-directory prefix and one selected Pillow decoder image. Keep page-local metadata/crop identity and default first-image behavior.
+- **Reason:** real archived Group 4 books contain hundreds of pages; selecting a known page should require neither unpacking a full volume nor conflating it with animation.
+- **Alternatives:** a caller can select and save a static page via Pillow or ImageMagick. Those methods supply the same pixel evidence; this change adds a consistent guarded Python/CLI/MCP contract, not a more accurate decoder.
+- **Trade-off:** strict supported subset and bounded extra copy cost; unknown/pyramidal/private layouts refuse. No whole-file validation or scientific-axis inference. [Evidence](../../benchmark/tiff-pages/README.md).

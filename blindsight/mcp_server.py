@@ -25,12 +25,13 @@ import urllib.request
 from typing import Any
 
 from . import __version__
+from .tiff_pages import MAX_PAGE_INDEX
 from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
-                      has_alpha_data, load_measured_image, visual_rgba, orient_visual)
-from .formatter import alpha_notice, color_notice, orientation_notice, validate_budget
+                      has_alpha_data, load_measured_image, load_tiff_page, visual_rgba, orient_visual)
+from .formatter import alpha_notice, color_notice, orientation_notice, page_notice, validate_budget
 from .color_management import (check_color_request, prepare_icc_source, convert_icc_srgb)
-from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
@@ -69,6 +70,9 @@ _SOURCE_DESC = (
 
 _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "default": 0,
                "description": "Decoder frame index; later GIF/WebP and strict APNG. APNG index 0 may be a fallback image."}
+
+_PAGE_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_PAGE_INDEX,
+              "description": "Explicit zero-based classic TIFF main-directory index; use same page for crop. Native decoded only."}
 
 _COORDINATE_PROP = {"type": "string", "enum": ["native", "display"], "default": "native",
                     "description": "Use decoder pixels (native), or apply EXIF for still JPEG/PNG/single-page classic TIFF. Use the same choice for overview and crop."}
@@ -118,6 +122,7 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
+                "page_index": _PAGE_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
                 "color_mode": _COLOR_MODE_PROP,
                 "ocr_order": _OCR_ORDER_PROP,
@@ -159,6 +164,7 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
+                "page_index": _PAGE_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
                 "color_mode": _COLOR_MODE_PROP,
                 "ocr_order": _OCR_ORDER_PROP,
@@ -188,6 +194,7 @@ _TOOLS: list[dict[str, Any]] = [
             "properties": {
                 "source": {"type": "string", "description": _SOURCE_DESC},
                 "frame_index": _FRAME_PROP,
+                "page_index": _PAGE_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
                 "color_mode": _COLOR_MODE_PROP,
                 "ocr_order": _OCR_ORDER_PROP,
@@ -441,7 +448,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          crop: tuple[float, float, float, float] | None = None, *,
                          ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                          ocr_word_extents: bool = False, frame_index: int = 0,
-                         coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded"):
+                         coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label so temp-file paths never leak into the output the model reads.
@@ -452,6 +459,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     validate_frame_index(frame_index)
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
+    validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
     data, label = _source_bytes(source)
 
@@ -459,6 +467,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     region_info = None
     source_orientation = None
     source_frame = None
+    source_page = None
     color_view = None
     try:
         path = source
@@ -476,12 +485,17 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
             check_frame_request(path, frame_index)
             check_color_request(path, color_mode, frame_index)
             with ExitStack() as images:
-                original = images.enter_context(Image.open(path))
-                profile = prepare_icc_source(original) if color_mode == "icc-srgb" else None
-                img, gray_key, source_orientation, source_frame = load_measured_image(
-                    original, frame_index, coordinate_frame=coordinate_frame)
-                if img is not original:
+                if page_index is not None:
+                    img, gray_key, source_orientation, source_page = load_tiff_page(path, page_index)
                     images.callback(img.close)
+                    profile = None
+                else:
+                    original = images.enter_context(Image.open(path))
+                    profile = prepare_icc_source(original) if color_mode == "icc-srgb" else None
+                    img, gray_key, source_orientation, source_frame = load_measured_image(
+                        original, frame_index, coordinate_frame=coordinate_frame)
+                    if img is not original:
+                        images.callback(img.close)
                 display = coordinate_frame == "display"
                 if profile is not None or display:
                     # Preserve alpha until after ICC conversion, orientation
@@ -526,6 +540,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                                "box_pixels": list(box),
                                "coordinate_frame": "crop-local-display" if applied or display else "crop-local-encoded",
                                "exif_applied": applied}
+                if page_index is not None:
+                    region_info.update(coordinate_frame="crop-local-tiff-page", page_index=page_index)
                 if display:
                     region_info["requested_frame"] = "display"
             fd, crop_path = tempfile.mkstemp(prefix="blindsight-crop-",
@@ -547,12 +563,14 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                                       frame_index=0 if region_info is not None else frame_index,
                                       coordinate_frame="native" if region_info is not None else coordinate_frame,
                                       ocr_order=ocr_order,
-                                      color_mode="decoded" if region_info is not None else color_mode)
+                                      color_mode="decoded" if region_info is not None else color_mode,
+                                      page_index=None if region_info is not None else page_index)
         descriptor.source = label
         descriptor.region = region_info
         if region_info is not None:
             descriptor.source_orientation = source_orientation
             descriptor.source_frame = source_frame
+            descriptor.source_page = source_page
             descriptor.color_view = color_view
         return descriptor
     finally:
@@ -587,6 +605,12 @@ def _render_descriptor(descriptor, args, *, native=False):
         raise SourceError(str(exc)) from exc
 
 
+def _page_option(args):
+    if "page_index" in args and args["page_index"] is None:
+        raise SelectionError("page_index must be an integer")
+    return args.get("page_index")
+
+
 def _tool_describe_image(args: dict[str, Any], *, native=False) -> str | dict:
     _output_options(args)
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
@@ -596,7 +620,8 @@ def _tool_describe_image(args: dict[str, Any], *, native=False) -> str | dict:
                                       frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
                                       ocr_order=args.get("ocr_order", "spatial"),
-                                      color_mode=args.get("color_mode", "decoded"))
+                                      color_mode=args.get("color_mode", "decoded"),
+                                      page_index=_page_option(args))
     return _render_descriptor(descriptor, args, native=native)
 
 
@@ -605,7 +630,8 @@ def _tool_read_text(args: dict[str, Any]) -> str:
                                       modules=["ocr", "tables"], frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
                                       ocr_order=args.get("ocr_order", "spatial"),
-                                      color_mode=args.get("color_mode", "decoded"))
+                                      color_mode=args.get("color_mode", "decoded"),
+                                      page_index=_page_option(args))
     ocr = descriptor.get("ocr")
     tables = descriptor.get("tables")
 
@@ -613,6 +639,10 @@ def _tool_read_text(args: dict[str, Any]) -> str:
                         f"size: {descriptor.width}x{descriptor.height}", ""]
     if descriptor.source_orientation is not None:
         lines.insert(2, orientation_notice(descriptor.source_orientation))
+    if descriptor.source_page is not None:
+        lines.insert(2, page_notice(descriptor.source_page))
+        if descriptor.image_view is not None:
+            lines.insert(3, alpha_notice(descriptor.image_view))
     if descriptor.source_frame is not None:
         lines.insert(2, frame_notice(descriptor.source_frame))
         if descriptor.image_view is not None:
@@ -681,7 +711,8 @@ def _tool_inspect_region(args: dict[str, Any], *, native=False) -> str | dict:
                                       frame_index=args.get("frame_index", 0),
                                       coordinate_frame=args.get("coordinate_frame", "native"),
                                       ocr_order=args.get("ocr_order", "spatial"),
-                                      color_mode=args.get("color_mode", "decoded"))
+                                      color_mode=args.get("color_mode", "decoded"),
+                                      page_index=_page_option(args))
     return _render_descriptor(descriptor, args, native=native)
 
 

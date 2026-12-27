@@ -1,0 +1,20 @@
+[
+  {
+    "compression": "g4",
+    "source_sha256": "0ed5f9931eea399a98529187c89f7c200f59e9019b0d6de00630566df05c9896",
+    "mutant_sha256": "3b6ddb414438a2b8aaab902f5d50451efffda1aa230405d1c9c9b6ca86335a22",
+    "page_index": 1,
+    "first_strip_declared_bytes": 1,
+    "refused": true,
+    "reason": "selected TIFF Group 4 strip lacks EOFB terminator"
+  },
+  {
+    "compression": "deflate",
+    "source_sha256": "97754851265c1a739d1f794fc5b6ad053637d5bc8bab67335cbeac6d1985731f",
+    "mutant_sha256": "cf24438d19295c244e580fe825629a1c694bda02793a806dfe242c2e52d691eb",
+    "page_index": 1,
+    "first_strip_declared_bytes": 1,
+    "refused": true,
+    "reason": "decoder error -2"
+  }
+]
