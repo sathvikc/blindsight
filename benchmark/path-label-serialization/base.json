@@ -1,0 +1,223 @@
+{
+  "version": "0.32.2",
+  "fixtures": {
+    "examples/images/qr_code.png": "84afd2fcdeb2aa0d38813bede76bda75914e6824e2b880a87ef8aef935d8ae87",
+    "examples/images/receipt.png": "8825a0215f7c0b45dba8fde14a7ab9159351f33952241aa1ec14a5b213176155",
+    "examples/animation-frames/status.gif": "c2a661025a1f67d411eac47e33c339609770a709037c42436bc93baf6baf2453",
+    "examples/display-coordinates/order-encoded.jpg": "416e0e8ca9354a242c15ce5c25cb8d41ad6269a2c27526f99c27ecbd49527846",
+    "authored/pages.tif": "0c6bd3292d6777da9fcd0ed82eefdde8b43651a06838111dfcabc3719b89a537"
+  },
+  "cases": [
+    {
+      "case": "str-lexical",
+      "expected_label": "./assets//qr_code.png",
+      "opts": {},
+      "source_type": "str",
+      "label_exact": true,
+      "non_source_exact": true,
+      "non_source_sha256": "e93767dda1431f216b9cd9a8ee5570193a154f365ac9c2bb307bb6e6ae97b1cb",
+      "expected_json_sha256": "766cc40b07b793dd4c828ee0ec793813b9217a6a6a006b9b4ce09e706fd5712b",
+      "text_exact": true,
+      "json_serializable": true,
+      "json_exact": true
+    },
+    {
+      "case": "pathlib",
+      "expected_label": "assets/qr_code.png",
+      "opts": {},
+      "source_type": "PosixPath",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "e93767dda1431f216b9cd9a8ee5570193a154f365ac9c2bb307bb6e6ae97b1cb",
+      "expected_json_sha256": "bf03d8af9a3f8cea7498231fa2616388f1fc3f993386c31cc67f99143461b004",
+      "text_exact": true,
+      "json_serializable": false,
+      "json_error": "Object of type PosixPath is not JSON serializable"
+    },
+    {
+      "case": "unicode",
+      "expected_label": "assets/é 雪 [quote'].png",
+      "opts": {},
+      "source_type": "PosixPath",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "e93767dda1431f216b9cd9a8ee5570193a154f365ac9c2bb307bb6e6ae97b1cb",
+      "expected_json_sha256": "b06db104a6cc49db34866db80f12336bbbc319d525029b3bb29f91589709ec54",
+      "text_exact": true,
+      "json_serializable": false,
+      "json_error": "Object of type PosixPath is not JSON serializable"
+    },
+    {
+      "case": "absolute",
+      "expected_label": "<tmp>/assets/qr_code.png",
+      "opts": {},
+      "source_type": "PosixPath",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "e93767dda1431f216b9cd9a8ee5570193a154f365ac9c2bb307bb6e6ae97b1cb",
+      "expected_json_sha256": "755c13ce798515aa4ac81307c991a8c6d47e4023c1f413b96dd251a456656d98",
+      "text_exact": true,
+      "json_serializable": false,
+      "json_error": "Object of type PosixPath is not JSON serializable"
+    },
+    {
+      "case": "symlink",
+      "expected_label": "assets/alias.png",
+      "opts": {},
+      "source_type": "PosixPath",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "e93767dda1431f216b9cd9a8ee5570193a154f365ac9c2bb307bb6e6ae97b1cb",
+      "expected_json_sha256": "fee973312cc8bbe835775ff7ce27071fb40bc19a6f20dfd412119544d628e738",
+      "text_exact": true,
+      "json_serializable": false,
+      "json_error": "Object of type PosixPath is not JSON serializable"
+    },
+    {
+      "case": "custom",
+      "expected_label": "./assets//qr_code.png",
+      "opts": {},
+      "source_type": "Custom",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "e93767dda1431f216b9cd9a8ee5570193a154f365ac9c2bb307bb6e6ae97b1cb",
+      "expected_json_sha256": "766cc40b07b793dd4c828ee0ec793813b9217a6a6a006b9b4ce09e706fd5712b",
+      "text_exact": false,
+      "json_serializable": false,
+      "json_error": "Object of type Custom is not JSON serializable",
+      "fspath_calls": 1
+    },
+    {
+      "case": "stateful",
+      "expected_label": "./assets//qr_code.png",
+      "opts": {},
+      "source_type": "Custom",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "e93767dda1431f216b9cd9a8ee5570193a154f365ac9c2bb307bb6e6ae97b1cb",
+      "expected_json_sha256": "766cc40b07b793dd4c828ee0ec793813b9217a6a6a006b9b4ce09e706fd5712b",
+      "text_exact": false,
+      "json_serializable": false,
+      "json_error": "Object of type Custom is not JSON serializable",
+      "fspath_calls": 1
+    },
+    {
+      "case": "receipt",
+      "expected_label": "assets/receipt.png",
+      "opts": {},
+      "source_type": "PosixPath",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "b0ee5551345cd3f98b0314e78173bb1421512d5d8dd81f39571d0169184eddda",
+      "expected_json_sha256": "ec77608ec9bc9ee7eca384493702f65b8185713baf26a6992aa54a08988381a1",
+      "text_exact": true,
+      "json_serializable": false,
+      "json_error": "Object of type PosixPath is not JSON serializable"
+    },
+    {
+      "case": "later-gif",
+      "expected_label": "assets/status.gif",
+      "opts": {
+        "frame_index": 2
+      },
+      "source_type": "PosixPath",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "36e94a763e624ed7165ffe078e64b9bb6403c869e8565b2c01baed655b82d39f",
+      "expected_json_sha256": "0561978883c5eb6cbb6d8cdfd057c9739ca9084f037de330698b71b3e8844ed3",
+      "text_exact": true,
+      "json_serializable": false,
+      "json_error": "Object of type PosixPath is not JSON serializable"
+    },
+    {
+      "case": "display-jpeg",
+      "expected_label": "assets/order-encoded.jpg",
+      "opts": {
+        "coordinate_frame": "display"
+      },
+      "source_type": "Custom",
+      "label_exact": false,
+      "non_source_exact": true,
+      "non_source_sha256": "02226464ead7ac10c58e34b792a1604c232f93ecd5f65edc5a07c0c975ba6773",
+      "expected_json_sha256": "b3e01589f81650f04561d471a266363b8dc5cdf0555b0659a28d99d8de2ad35e",
+      "text_exact": false,
+      "json_serializable": false,
+      "json_error": "Object of type Custom is not JSON serializable",
+      "fspath_calls": 1
+    },
+    {
+      "case": "page",
+      "expected_label": "assets/pages.tif",
+      "opts": {
+        "page_index": 1
+      },
+      "error": {
+        "type": "ValueError",
+        "message": "page selection requires a classic TIFF header"
+      },
+      "fspath_calls": 2
+    }
+  ],
+  "invalid": [
+    {
+      "case": "bytes",
+      "accepted": true,
+      "source_type": "bytes"
+    },
+    {
+      "case": "bytes-pathlike",
+      "accepted": true,
+      "source_type": "Custom",
+      "fspath_calls": 1
+    },
+    {
+      "case": "filelike",
+      "accepted": true,
+      "source_type": "BytesIO"
+    },
+    {
+      "case": "invalid-pathlike",
+      "accepted": false,
+      "error": "TypeError",
+      "message": "expected Custom.__fspath__() to return str or bytes, not int",
+      "fspath_calls": 1
+    },
+    {
+      "case": "broken-pathlike",
+      "accepted": false,
+      "error": "RuntimeError",
+      "message": "intentional path conversion failure",
+      "fspath_calls": 1
+    },
+    {
+      "case": "arbitrary-int",
+      "accepted": false,
+      "error": "AttributeError",
+      "message": "'int' object has no attribute 'read'"
+    },
+    {
+      "case": "missing",
+      "accepted": false,
+      "error": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: 'assets/absent.png'"
+    }
+  ],
+  "mcp_crop": {
+    "source": "./assets//qr_code.png [region x=0.10-0.90, y=0.10-0.90]",
+    "region": {
+      "original_width": 360,
+      "original_height": 360,
+      "box_pixels": [
+        36,
+        36,
+        324,
+        324
+      ],
+      "coordinate_frame": "crop-local-encoded",
+      "exif_applied": false
+    },
+    "json_sha256": "49b70c962ff26364e32f8da46c79ae53107b86925851ab9abbb062cf974081c2",
+    "text_sha256": "e8efac01d6fe28765264e4228c73b14f2314edeaaf7d35b6777da48bb95b007c",
+    "nonstring_error": "SourceError"
+  }
+}

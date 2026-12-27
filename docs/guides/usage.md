@@ -34,6 +34,8 @@ if ocr is not None and ocr.available:
     print(ocr.data["text"])
 ```
 
+The Python path can be a string or a string-backed `pathlib.Path` (or other `os.PathLike`). The returned `source` is the exact filesystem path string, so `json.dumps(descriptor.to_json())` works without a custom path serializer. It is not resolved to an absolute path or expanded. Byte paths and file-like objects are not part of this filesystem API; use a string path. MCP has a separate source transport for URLs and inline images.
+
 Before sending a descriptor to a model, [choose and review the fields you share](model-handoff.md). The default includes EXIF and the source label.
 
 The committed [full QR-code descriptor](../../examples/results/qr_code.descriptor.txt) shows all default sections on the original example. It is a historical snapshot; output can differ by environment.

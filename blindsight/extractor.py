@@ -8,6 +8,7 @@ module's failure never aborts the descriptor.
 from __future__ import annotations
 
 from collections.abc import Iterable, Mapping
+from os import PathLike, fspath
 
 from . import layout
 from .animation import MAX_FRAME_INDEX
@@ -18,7 +19,7 @@ from .descriptor import ImageDescriptor, ModuleResult
 from .modules import OPT_IN, codes, load_registry
 
 
-def extract(path: str, modules: Iterable[str] | None = None,
+def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
             enable_plugins: bool = False, *, codes_backend: str = "opencv",
             ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
             ocr_word_extents: bool = False, frame_index: int = 0,
@@ -26,7 +27,7 @@ def extract(path: str, modules: Iterable[str] | None = None,
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
-        path: Filesystem path to the image.
+        path: Filesystem path to the image (str or str-backed PathLike).
         modules: Optional subset of module names to run (e.g. ``["ocr",
             "colors"]``). ``None`` runs the default modules. Select "diagram", "containment", "scoped_diagram", "page_outline", "control_marks" or "indexed_color" explicitly.
         enable_plugins: Also discover and run third-party modules registered
@@ -130,7 +131,7 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
     return [m for m in registry if m.NAME in selected]
 
 
-def extract_selected(path: str, selected: list, codes_backend: str, *,
+def extract_selected(path: str | PathLike[str], selected: list, codes_backend: str, *,
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                      ocr_word_extents: bool = False, frame_index: int = 0,
                      coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None) -> ImageDescriptor:
@@ -142,6 +143,15 @@ def extract_selected(path: str, selected: list, codes_backend: str, *,
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
     validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
+    # Resolve the path protocol once before I/O, not the filesystem path:
+    # selected frames/pages may open or stat it more than once. The same
+    # lexical string must identify the decoded file and serialize as source.
+    path = fspath(path)
+    if not isinstance(path, str):
+        raise TypeError("path must be a string or a str-backed PathLike")
+    # Avoid a str subclass's overridden __str__ in text rendering; retain
+    # the underlying string without expanding or resolving any path.
+    path = str.__str__(path)
     ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame,
                        color_mode=color_mode, page_index=page_index)
     ctx.codes_backend = codes_backend

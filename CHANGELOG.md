@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.3] — Unreleased
+
+### Fixed
+
+- Python filesystem extraction now serializes string-backed `PathLike` inputs as their exact path strings, including selected frame/page requests. The path protocol is evaluated once, before file I/O; ordinary string labels, CLI/MCP and pairwise behavior are unchanged. Unsupported byte paths and file-like objects now raise TypeError rather than returning a descriptor with a non-serializable source. Pass a string or `pathlib.Path`. [Evidence](benchmark/path-label-serialization/README.md).
+
 ## [0.32.2] — Unreleased
 
 ### Fixed
