@@ -176,7 +176,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 - [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/a484542d1fef7a71e8b5fbc01612d75b07b472a9/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
-- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/604bba5d0265a11216f1e43f94108c9acfbd4b03/docs/guides/mcp.md)
+- [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/7691ffa7acb96591ce13e51bb15422dacccc59ff/docs/guides/mcp.md)
 - [Share only the evidence your model needs](https://github.com/sathvikc/blindsight/blob/81f73a938b94d848f8c6335e1c97f7709776cc7c/docs/guides/model-handoff.md).
 
 <a name="follow-a-route-through-a-diagram"></a>

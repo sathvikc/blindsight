@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.32.7](0.32.7.md) | Preserve measured OCR line positions for crop handoff |
 | [0.32.6](0.32.6.md) | Refuse unsupported pairwise frame/page selectors |
 | [0.32.5](0.32.5.md) | White-matte notice for ordinary read_text |
 | [0.32.4](0.32.4.md) | Caller-configured pixel limit |
