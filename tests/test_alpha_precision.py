@@ -133,13 +133,21 @@ def test_16bit_png_key_rejects_before_visual_extraction_and_crop(color, key, tmp
 
 
 @pytest.mark.parametrize("color", [0, 2])
-def test_opaque_16bit_png_keeps_legacy_visual_data(color, tmp_path):
+def test_opaque_16bit_png_preserves_alpha_scope_and_measures_gray_range(color, tmp_path):
     row = _packed([0, 1000, 65535, 3001] * 8, 16) if color == 0 else struct.pack("!96H", *([1000, 2000, 3000] * 32))
     path = _png(tmp_path / "opaque16.png", 16, color, [row] * 16)
     old = load_context(str(path))
     new = load_context(str(path), composite_alpha=True)
     assert new.image_view is None
-    np.testing.assert_array_equal(old.rgb, new.rgb)
+    if color == 0:
+        # 0.31.1 corrects only still opaque gray16 extraction. Pairwise
+        # retains the historical clipping; opaque RGB16 is unchanged.
+        expected = np.tile(np.array([0, 4, 255, 12], dtype=np.uint8), (16, 8))
+        np.testing.assert_array_equal(new.rgb, np.repeat(expected[..., None], 3, axis=-1))
+        clipped = np.tile(np.array([0, 255, 255, 255], dtype=np.uint8), (16, 8))
+        np.testing.assert_array_equal(old.rgb, np.repeat(clipped[..., None], 3, axis=-1))
+    else:
+        np.testing.assert_array_equal(old.rgb, new.rgb)
     assert _crop(path, (0, 0, 1, 1)).image_view is None
 
 

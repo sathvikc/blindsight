@@ -151,6 +151,33 @@ def visual_rgba(image: Image.Image, gray_key: int | None = None) -> Image.Image:
     return image if image.mode == "RGBA" else image.convert("RGBA")
 
 
+def gray16_png_rgb(image: Image.Image, box: tuple[int, int, int, int] | None = None) -> Image.Image | None:
+    """Reduce a decoded opaque still grayscale PNG's unsigned samples to RGB8.
+
+    Pillow's generic I/I;16 to RGB conversion clips values above 255. The
+    PNG decoder has retained all samples in this mode, so use a full-range
+    nearest-code lookup instead. This does not apply a transfer function,
+    normalize observed min/max, or recover lost high-depth color/alpha.
+    Call only after the existing key/size/load checks, for a still image.
+    """
+    if (image.format != "PNG" or image.mode not in ("I", "I;16", "I;16L", "I;16B", "I;16N")
+            or has_alpha_data(image)):
+        return None
+    # A native crop can reduce just its decoded source rectangle because
+    # sample mapping is pointwise. Display orientation still uses the full view.
+    samples = np.asarray(image if box is None else image.crop(box))
+    # Pillow historically exposed PNG16 through signed I (int32), whereas
+    # current versions use unsigned I;16. Never wrap unexpected samples.
+    if samples.ndim != 2 or samples.dtype.kind not in ("i", "u") or samples.dtype.itemsize < 2:
+        raise ValueError("invalid decoded unsigned PNG16 grayscale samples")
+    if (samples.dtype.kind, samples.dtype.itemsize) != ("u", 2):
+        if samples.min() < 0 or samples.max() > 65535:
+            raise ValueError("invalid decoded unsigned PNG16 grayscale samples")
+    # 65535 / 255 == 257; no half-integer ties, and uint32 avoids overflow.
+    lookup = ((np.arange(65536, dtype=np.uint32) + 128) // 257).astype(np.uint8)
+    return Image.fromarray(lookup[samples]).convert("RGB")
+
+
 _EXIF_TRANSFORMS = {
     1: "identity", 2: "mirror-horizontal", 3: "rotate-180", 4: "mirror-vertical",
     5: "transpose", 6: "rotate-90-clockwise", 7: "transverse", 8: "rotate-90-counterclockwise",
@@ -505,6 +532,10 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
             # even when every decoded alpha sample is opaque.
             visual = rgba.convert("RGB")
         del rgba, alpha
+    if composite_alpha and profile is None and source_frame is None and visual is None:
+        # Still PNG16 gray preserves its samples; correct only the measured
+        # raster, not the original decoder image or legacy pairwise loading.
+        visual = gray16_png_rgb(pil_original)
     if (frame_index or page_index is not None or coordinate_frame == "display") and visual is None:
         # Explicit display or later-frame extraction uses a static RGB raster.
         # In particular, pytesseract may otherwise resave the decoder's GIF

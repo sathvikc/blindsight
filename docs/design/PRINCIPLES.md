@@ -129,3 +129,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** real archived Group 4 books contain hundreds of pages; selecting a known page should require neither unpacking a full volume nor conflating it with animation.
 - **Alternatives:** a caller can select and save a static page via Pillow or ImageMagick. Those methods supply the same pixel evidence; this change adds a consistent guarded Python/CLI/MCP contract, not a more accurate decoder.
 - **Trade-off:** strict supported subset and bounded extra copy cost; unknown/pyramidal/private layouts and all checked-prefix data aliases refuse. No whole-file validation or scientific-axis inference. [Evidence](../../benchmark/tiff-pages/README.md).
+
+
+## 2026-12-27: Reduce opaque still grayscale PNG16 samples before measurement
+
+- **Problem:** Pillow's generic integer-to-RGB conversion clips values above 255. Three independently authored photographed surface displacement maps and a film scan became almost completely white.
+- **Decision:** the existing decoded-image mode maps retained unsigned grayscale PNG16 samples from the full 0–65535 range to the nearest 8-bit value, before the shared raster is resized or explicitly oriented. Preserve the original decoder image and make crop and overview agree.
+- **Alternatives:** requiring a caller-owned 8-bit copy adds accidental fidelity failure and extra file work; per-image min/max normalization changes relative meaning. A second PNG decoder or profile-management expansion would add complexity unrelated to this bug.
+- **Limits:** current modules still measure an 8-bit proxy, not scientific sample values or color-managed appearance. Keyed PNG16 remains refused; RGB/alpha PNG, APNG, TIFF, explicit ICC and legacy pairwise decoding keep their prior behavior. See the frozen [benchmark](../../benchmark/gray16-samples/README.md).

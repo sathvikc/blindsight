@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.31.1] — Unreleased
+
+### Fixed
+
+- Still 16-bit opaque grayscale PNG overviews and crops now scale the full stored sample range to 8-bit values instead of clipping almost every nonzero sample to white. The default decoded sample view changes for this narrow format; no color-management, alpha, TIFF, animation or pairwise support is added. [Scope and evidence](benchmark/gray16-samples/README.md).
+
 ## [0.31.0] — Unreleased
 
 ### Added
