@@ -141,6 +141,12 @@ In [the frozen evaluation](../../benchmark/icc-display/README.md), the explicit 
 
 Pairwise location, comparison, occurrences, viewport overlap and exact pixel color queries keep their existing decoded-RGB contract. If you need those operations on profile-managed colors, explicitly convert both inputs to the intended opaque sRGB rasters first.
 
+## HEIF and HEIC camera images
+
+Direct HEIF/HEIC (including a caller-registered Pillow decoder) is unsupported. A HEIF decoder may already have transformed a selected primary item, so its pixels are not necessarily stored-frame coordinates. It can also expose a single cover image without exposing the sequence.
+
+If you need to inspect a trusted local camera image, explicitly install a decoder of your choice and convert a chosen primary to a local PNG first. The [tested optional pillow-heif recipe](../../benchmark/heif-primary/README.md) records which decoder-selected primary it converted and retains decoded RGB or RGBA samples. It omits source metadata and profiles, does not preserve original bit depth, HDR, depth maps or all container items, and does not establish stored-frame geometry. Analyze and crop the proxy, not the original HEIF. No decoder is installed or registered automatically by BlindSight.
+
 ## Source orientation and coordinates
 
 By default, JPEG and PNG extraction retain the stored raster. Pillow can orient TIFF during decoding. Positions refer to the actual analyzed raster, which may differ from what a photo viewer displays.

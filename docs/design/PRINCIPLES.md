@@ -137,3 +137,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Decision:** the existing decoded-image mode maps retained unsigned grayscale PNG16 samples from the full 0–65535 range to the nearest 8-bit value, before the shared raster is resized or explicitly oriented. Preserve the original decoder image and make crop and overview agree.
 - **Alternatives:** requiring a caller-owned 8-bit copy adds accidental fidelity failure and extra file work; per-image min/max normalization changes relative meaning. A second PNG decoder or profile-management expansion would add complexity unrelated to this bug.
 - **Limits:** current modules still measure an 8-bit proxy, not scientific sample values or color-managed appearance. Keyed PNG16 remains refused; RGB/alpha PNG, APNG, TIFF, explicit ICC and legacy pairwise decoding keep their prior behavior. See the frozen [benchmark](../../benchmark/gray16-samples/README.md).
+
+
+## 2026-12-27: Keep HEIF primary conversion explicit
+
+- **Problem:** third-party Pillow HEIF decoders may transform pixels and select a nonzero primary before BlindSight sees them. The old generic path described seven transformed controls as encoded-coordinate identity and omitted the selected primary for collections.
+- **Decision:** refuse recognized HEIF/HEIC direct inputs at measured and encoded-pairwise boundaries; retain prior unsupported-format color queries. No filename test, mandatory decoder, container parser or new source schema. Ordinary installations already cannot open HEIF.
+- **Alternative:** a supported direct HEIF view would need explicitly different primary/geometry contracts, not another EXIF rotation or calling the primary index zero. A verified caller-owned PNG proxy preserves this decoder's 8-bit pixels and makes its coordinate frame explicit.
+- **Limits:** proxy conversion does not preserve HDR, profiles, original sample depth, auxiliary images or whole-container meaning. Direct callers who manually registered a decoder now get an actionable refusal. [Benchmark and recipe](../../benchmark/heif-primary/README.md).

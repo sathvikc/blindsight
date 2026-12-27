@@ -9,7 +9,7 @@ from typing import Any
 import numpy as np
 from PIL import Image
 
-from .context import reject_decoder_oriented_tiff
+from .context import reject_unverified_encoded_source
 from .animation import animation_abstention_reason
 from .image_occurrences import _local_file, _opaque
 
@@ -204,8 +204,8 @@ def measure_viewport_overlap(first: str | PathLike[str],
         raise RuntimeError("viewport overlap requires OpenCV")
     a_path, b_path = _local_file(first), _local_file(second)
     with Image.open(a_path) as a, Image.open(b_path) as b:
-        reject_decoder_oriented_tiff(a)
-        reject_decoder_oriented_tiff(b)
+        reject_unverified_encoded_source(a)
+        reject_unverified_encoded_source(b)
         w, h = a.size
         result = {"first_size": list(a.size), "second_size": list(b.size),
                   "method": "vertical_moving_tile_witness",

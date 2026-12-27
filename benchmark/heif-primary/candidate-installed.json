@@ -1,0 +1,30 @@
+{
+  "installed_version": "0.31.3",
+  "wheel_entries": 49,
+  "changed_wheel_entries": [
+    "blindsight/__init__.py",
+    "blindsight/context.py",
+    "blindsight/image_occurrences.py",
+    "blindsight/viewport_overlap.py",
+    "METADATA",
+    "RECORD"
+  ],
+  "proxy_rgba_hash_exact": 26,
+  "registered_python_overview_crop_refusals": 52,
+  "registered_predecode_refusals": 52,
+  "registered_pairwise_refusals": 16,
+  "malformed_or_mislabeled_proxy_refusals": 3,
+  "ordinary_cli_base_candidate_refusals": 20,
+  "registered_cli_refusals": 10,
+  "proxy_cli_base_candidate_exact": 10,
+  "proxy_native_crops": 10,
+  "normal_strict_mcp_proxy_successes": 40,
+  "normal_strict_mcp_ordinary_errors_exact": 40,
+  "normal_strict_registered_mcp_refusals": 92,
+  "normal_strict_registered_mcp_proxy_successes": 4,
+  "strict_schema_validations": 20,
+  "mcp_proxy_text_exact": 3,
+  "legacy_default_json_text_exact": 4,
+  "archived_geometry_exact": 236,
+  "archived_descriptors_exact": 8
+}

@@ -280,8 +280,18 @@ def _valid_orientation(value) -> bool:
     return type(value) is int and value in _EXIF_TRANSFORMS
 
 
-def reject_decoder_oriented_tiff(image: Image.Image) -> None:
-    """Pairwise operations promise encoded coordinates; do not mislabel TIFF."""
+def reject_heif_source(image: Image.Image) -> None:
+    """HEIF plugins may select and transform a primary without stored-frame evidence."""
+    if image.format in ("HEIF", "HEIC"):
+        raise ValueError(
+            "direct HEIF/HEIC decoding is unsupported; supply an explicitly selected primary "
+            "as a local decoded PNG proxy"
+        )
+
+
+def reject_unverified_encoded_source(image: Image.Image) -> None:
+    """Pairwise operations promise encoded coordinates; refuse unverified frames."""
+    reject_heif_source(image)
     if image.format == "TIFF":
         code = _orientation_tag(image)
         if _valid_orientation(code) and code != 1:
@@ -340,6 +350,7 @@ def load_measured_source(image: Image.Image, frame_index: int = 0, *,
                     or getattr(image, "is_animated", False)):
         raise ValueError("display coordinates support still JPEG, PNG and single-page TIFF only")
     frame_scope = prepare_frame(image, frame_index)
+    reject_heif_source(image)
     if display and frame_scope is not None:
         raise ValueError("display coordinates do not support animation")
 
@@ -490,7 +501,7 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
                 pil_original = measured
         elif not composite_alpha:
             check_image_size(pil_original)
-            reject_decoder_oriented_tiff(pil_original)
+            reject_unverified_encoded_source(pil_original)
             source_frame = prepare_frame(pil_original)
             pil_original.load()
             source_frame = finish_frame(pil_original, source_frame)
