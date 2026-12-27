@@ -700,8 +700,11 @@ def _tool_read_text(args: dict[str, Any]) -> str:
         lines.insert(2, frame_notice(descriptor.source_frame))
         if descriptor.image_view is not None:
             lines.insert(3, alpha_notice(descriptor.image_view))
-    elif (args.get("coordinate_frame") == "display" or descriptor.color_view is not None) and descriptor.image_view is not None:
-        lines.insert(3, alpha_notice(descriptor.image_view))
+    elif descriptor.source_page is None and descriptor.image_view is not None:
+        # Ordinary native stills use the same white matte as selected views.
+        # Keep existing orientation/ICC notice ordering and avoid page duplicates.
+        position = 3 if descriptor.source_orientation is not None or descriptor.color_view is not None else 2
+        lines.insert(position, alpha_notice(descriptor.image_view))
     if descriptor.color_view is not None:
         lines.insert(2, color_notice(descriptor.color_view))
 

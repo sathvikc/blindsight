@@ -1,0 +1,7 @@
+# Read-text white matte notice
+
+Freeze before altering runtime. The text-only read_text MCP tool shares the existing measured white-composite view, but 0.32.4 omits its image_view notice on ordinary native nonopaque stills. The reading reference promises the same rendering assumption in text even without Stats.
+
+Use prior hash-verified real public GNOME Text Editor screenshot and NASA/Hubble Mars transparent edit (no external raster redistribution), and authored transparent PNG text, hidden/zero-alpha white, partial alpha, grayscale alpha, palette key, opaque RGBA/RGB, TIFF page, GIF/WebP/APNG frame, EXIF display and ICC still. For native stills independently count decoded alpha samples; for selected frames/pages/profile paths use the existing describe_image envelope and compare the same OCR/tables evidence. Keep all prior scope notices and read_text word/line/paragraph/table output exactly, except one added alpha_notice where previously missing. Source labels and old/new negotiated tool modes unchanged; read_text remains text-only including strict JSON-only sessions. No new OCR, format, budget, module, schema or recognition claim.
+
+Reject duplicate notices; opaque and already-noticed paths stay byte-identical, invalid requests remain refusals. Verify empty OCR and a missing OCR backend still disclose the matte. Replay exact ordinary Python/CLI/structured JSON and prior archived geometry/descriptor output. If observed issue not reproducible, no runtime change.

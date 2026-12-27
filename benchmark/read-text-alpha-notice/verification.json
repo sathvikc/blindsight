@@ -1,0 +1,883 @@
+{
+  "raw_sha256": {
+    "base": "6c4e809b95d5150679bac5819b2d2a397217ba71054c6236d2655defa46e3d0c",
+    "candidate": "110c2a87d43a76f41a80f0d1f719323409cf9e7d45bb15d16d905f7d786cc631"
+  },
+  "fixtures": {
+    "display.png": "6dcd24b7e3767e362f7b06d93c0d3f324dc26a104e92abf224c3582d53d692c4",
+    "frames.gif": "dceed9a89ffa78037178a2164d6240e846fda6c4b0575c82a428b19a2b54668f",
+    "frames.png": "06b3d68147c1c1759023d6c9ec80f4a87374512077b15ca9ab3f3ce69cd88366",
+    "frames.webp": "401dd990deb91a4af44bce8291902708db973982528e311258b22e7920eb98e8",
+    "icc.png": "f40a56c5c0727871cd7cac9e67129ebe5ab9a3569f52a62602d6222825893c1b",
+    "keyed.png": "575fbd6987d8695051a88fd527b447aa289148433983e275beb9606b2a13a64b",
+    "la.png": "cd679faced6312e934ceb568f81476c9beb94bd3cf731f27655dd58bae616857",
+    "mars.png": "a346d20a525216e1b9cb846497a9fe06631e3977bd72cabddd4acdbe709ff95d",
+    "opaque-alpha.png": "1edc74abf4e20efb429e3803046b52ff62218e35708c9f947ccddac7c1e418c0",
+    "pages.tif": "d0b8f78195970053ff3e5f42f0893c3cf32e8947c1f48b09c9b04bbe4baea53a",
+    "partial.png": "927d672ae60365bbe5419063ebb12b9041600657c0441105a8213eb0991f47a5",
+    "rgb.png": "9a1238da959d070c911b3333173b795887550d817ea2f4887deeeb64a5c273de",
+    "rgba.png": "087c4a110487110ebd62f5a80d2d4bbd33ec932eaaa031fd1f43cb2e8be224ce",
+    "texteditor0.png": "77c4bbf8c4f7fa36198d833c2a318cc9c4626fbf19cf1d49a68b0a27c3af5801",
+    "zero.png": "68db9974c27b4bc7a9b76c0c34301d8602065404352bc069235fd476a3df2442"
+  },
+  "rows": [
+    {
+      "id": "real-text",
+      "args": {
+        "source": "texteditor0.png",
+        "include_positions": true
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 81108,
+        "alpha_partial_pixels": 135716,
+        "alpha_opaque_pixels": 668152
+      },
+      "describe_sha256": "096c3aa236a2760f18e5ec9384db0ac6b6055f3af788ab745068c3e08b861202",
+      "word_count": 132,
+      "changed": true,
+      "prior": {
+        "sha256": "cc7c55ae5688eb92d73c2c2df8c105c11282deed21fb3d078280e7c5893a7ba2",
+        "isError": false,
+        "text_bytes": 2784,
+        "header": [
+          "source: texteditor0.png",
+          "size: 1074x824",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "5345eab31fca016ca29c1c12bd8dc90071d7060f0c279cdd2cc5beb68173629f",
+        "isError": false,
+        "text_bytes": 2935,
+        "header": [
+          "source: texteditor0.png",
+          "size: 1074x824",
+          "image view: transparency composited on white (#ffffff); 81108 fully transparent and 135716 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "real-empty",
+      "args": {
+        "source": "mars.png"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 90375,
+        "alpha_partial_pixels": 2632,
+        "alpha_opaque_pixels": 156993
+      },
+      "describe_sha256": "ab2f8a83f10771d7a46b3ad6b5d48e70ac3748650f2e9725ad0c2e34c4676bb6",
+      "word_count": 0,
+      "changed": true,
+      "prior": {
+        "sha256": "176eee2cbccddfdf4613f82a87285178578f8aaec520c9ca30be54299223689b",
+        "isError": false,
+        "text_bytes": 49,
+        "header": [
+          "source: mars.png",
+          "size: 500x500",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "35384c94151506c42953f331964ff8e9e27e72aeef6bf91880c8677ae6dbe00f",
+        "isError": false,
+        "text_bytes": 198,
+        "header": [
+          "source: mars.png",
+          "size: 500x500",
+          "image view: transparency composited on white (#ffffff); 90375 fully transparent and 2632 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "rgba",
+      "args": {
+        "source": "rgba.png",
+        "include_positions": true
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "dacc48523442ad428a146f789f9526e3d5a2644193f6aa6acd052fb0505bd9ab",
+      "word_count": 2,
+      "changed": true,
+      "prior": {
+        "sha256": "a72a93e256d41ea655f9766022c398cca2092f1b8c148882330dde9f52f52fbc",
+        "isError": false,
+        "text_bytes": 158,
+        "header": [
+          "source: rgba.png",
+          "size: 400x160",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "d6dffd71cd586fe3e1bd545cea2ce0ef3d905283f3e2434b7716aa56a6ba9e37",
+        "isError": false,
+        "text_bytes": 307,
+        "header": [
+          "source: rgba.png",
+          "size: 400x160",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "zero",
+      "args": {
+        "source": "zero.png"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 4000,
+        "alpha_partial_pixels": 0,
+        "alpha_opaque_pixels": 0
+      },
+      "describe_sha256": "0dd9295945a9256b2aa19c5615138366f40c219073a9e10d26fc221cb8d0a13f",
+      "word_count": 0,
+      "changed": true,
+      "prior": {
+        "sha256": "179975ce6f1d37f7869f5dc0f8064fbb79ec3c9c3f270146376156bbf3a17f46",
+        "isError": false,
+        "text_bytes": 47,
+        "header": [
+          "source: zero.png",
+          "size: 80x50",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "d06e7247d83cd618f83d60d755605f37973c6a450d4e60b468bf258acc97f069",
+        "isError": false,
+        "text_bytes": 192,
+        "header": [
+          "source: zero.png",
+          "size: 80x50",
+          "image view: transparency composited on white (#ffffff); 4000 fully transparent and 0 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "partial",
+      "args": {
+        "source": "partial.png"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 0,
+        "alpha_partial_pixels": 4000,
+        "alpha_opaque_pixels": 0
+      },
+      "describe_sha256": "c98c3a62057a07cea120937313e46fe7500ab1acc2f7ed258983d8c299a4cd88",
+      "word_count": 0,
+      "changed": true,
+      "prior": {
+        "sha256": "0aa67bb7c20d1d7ed7ddc47d352c1287d66fc19493da52cdf6ec3ea0eefe7b4a",
+        "isError": false,
+        "text_bytes": 50,
+        "header": [
+          "source: partial.png",
+          "size: 80x50",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "ea561bc59e4d5438b169d60af1410290ec862a3bc58bce4b478452f92187fc6c",
+        "isError": false,
+        "text_bytes": 195,
+        "header": [
+          "source: partial.png",
+          "size: 80x50",
+          "image view: transparency composited on white (#ffffff); 0 fully transparent and 4000 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "la",
+      "args": {
+        "source": "la.png"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "e4ddec9da165081469e34880752ffd164d3bfc3b48ef340607007a9dbd7216cc",
+      "word_count": 2,
+      "changed": true,
+      "prior": {
+        "sha256": "9f9f1c0b9336ad45c40510d3dc8dd7be0fd2219de6bd6921c81a60bafcd62ce4",
+        "isError": false,
+        "text_bytes": 72,
+        "header": [
+          "source: la.png",
+          "size: 400x160",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "5d669d6a181efc9f46c0fa6706db44c229bbfb1dd6469295f2e728e1fc8dd42e",
+        "isError": false,
+        "text_bytes": 221,
+        "header": [
+          "source: la.png",
+          "size: 400x160",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "keyed",
+      "args": {
+        "source": "keyed.png"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 3400,
+        "alpha_partial_pixels": 0,
+        "alpha_opaque_pixels": 600
+      },
+      "describe_sha256": "b82680ca7b9d2a17fcfdbdd26d88d47b5461996afb302c72624a22d15d4ea9f6",
+      "word_count": 0,
+      "changed": true,
+      "prior": {
+        "sha256": "2f94f727eb635c9d3792648a33f5ca5a1630edc9690528d20deabb49c1585354",
+        "isError": false,
+        "text_bytes": 48,
+        "header": [
+          "source: keyed.png",
+          "size: 80x50",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "8015088a86fc5cc07e90d4b5485701e857ded4d0a6303e63d92e72a3c64f4dbf",
+        "isError": false,
+        "text_bytes": 193,
+        "header": [
+          "source: keyed.png",
+          "size: 80x50",
+          "image view: transparency composited on white (#ffffff); 3400 fully transparent and 0 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "rgb",
+      "args": {
+        "source": "rgb.png"
+      },
+      "image_view": null,
+      "describe_sha256": "b2a7cb4786760b03a972bcf98fcaefc35923ea36d03f79d662b191f513d2e200",
+      "word_count": 4,
+      "changed": false,
+      "prior": {
+        "sha256": "e09fe9e7fb6be0c6d08cd1df9d16e3c6711b40d24c235c22a1afe1cf61f4e3d6",
+        "isError": false,
+        "text_bytes": 85,
+        "header": [
+          "source: rgb.png",
+          "size: 400x160",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "e09fe9e7fb6be0c6d08cd1df9d16e3c6711b40d24c235c22a1afe1cf61f4e3d6",
+        "isError": false,
+        "text_bytes": 85,
+        "header": [
+          "source: rgb.png",
+          "size: 400x160",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "opaque-alpha",
+      "args": {
+        "source": "opaque-alpha.png"
+      },
+      "image_view": null,
+      "describe_sha256": "7f356ebd760bae7495311b12e913364c3b852fa96e5894933d5620b01ce38a06",
+      "word_count": 4,
+      "changed": false,
+      "prior": {
+        "sha256": "10c2517ab382203e2b4cabce7f50d8dc76346ee6ecb0f9ec7d9e2bc0e4839616",
+        "isError": false,
+        "text_bytes": 94,
+        "header": [
+          "source: opaque-alpha.png",
+          "size: 400x160",
+          ""
+        ]
+      },
+      "corrected": {
+        "sha256": "10c2517ab382203e2b4cabce7f50d8dc76346ee6ecb0f9ec7d9e2bc0e4839616",
+        "isError": false,
+        "text_bytes": 94,
+        "header": [
+          "source: opaque-alpha.png",
+          "size: 400x160",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "native-oriented",
+      "args": {
+        "source": "display.png"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "e3a2fb28e29e8e33119e1adbb4d578e1edec45d88176338b3e0b9a01925e9c5f",
+      "word_count": 2,
+      "changed": true,
+      "prior": {
+        "sha256": "a37a052303df1ecac5f5cb3175e31e4a15b39139a39a2e98ca3a25422a0b9563",
+        "isError": false,
+        "text_bytes": 213,
+        "header": [
+          "source: display.png",
+          "size: 400x160",
+          "source orientation: EXIF 6 (rotate-90-clockwise); display 160x400; encoded 400x160; analyzed 400x160, encoded pixels (no EXIF rotation)"
+        ]
+      },
+      "corrected": {
+        "sha256": "22159500ac022863aac6e853209460035498c4951438cb7ea6c94ca733440cd9",
+        "isError": false,
+        "text_bytes": 362,
+        "header": [
+          "source: display.png",
+          "size: 400x160",
+          "source orientation: EXIF 6 (rotate-90-clockwise); display 160x400; encoded 400x160; analyzed 400x160, encoded pixels (no EXIF rotation)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "display",
+      "args": {
+        "source": "display.png",
+        "coordinate_frame": "display"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "506e57f211ca0822c73fe70baa40a0f3158366c1b2f83fd6210e285058142209",
+      "word_count": 2,
+      "changed": false,
+      "prior": {
+        "sha256": "9a5d3bcbceb7c09fce1aa6dc445b13eecf67c4b5fe312087965cc1b4c79520a9",
+        "isError": false,
+        "text_bytes": 350,
+        "header": [
+          "source: display.png",
+          "size: 160x400",
+          "source orientation: EXIF 6 (rotate-90-clockwise); encoded 400x160; analyzed 160x400, display pixels (applied by Blindsight)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      },
+      "corrected": {
+        "sha256": "9a5d3bcbceb7c09fce1aa6dc445b13eecf67c4b5fe312087965cc1b4c79520a9",
+        "isError": false,
+        "text_bytes": 350,
+        "header": [
+          "source: display.png",
+          "size: 160x400",
+          "source orientation: EXIF 6 (rotate-90-clockwise); encoded 400x160; analyzed 160x400, display pixels (applied by Blindsight)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "icc",
+      "args": {
+        "source": "icc.png",
+        "color_mode": "icc-srgb"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "7ba5fbf01922649348a1dc65df962744d7a818f6a065d5f73ebc35aab2cd1e53",
+      "word_count": 2,
+      "changed": false,
+      "prior": {
+        "sha256": "92139bc113b67528dd128bde6d2f3f9e84dd8e3dbc948df1e66b3536ad9d8ded",
+        "isError": false,
+        "text_bytes": 318,
+        "header": [
+          "source: icc.png",
+          "size: 400x160",
+          "colors: embedded RGB ICC v4 converted to 8-bit sRGB (relative colorimetric; no monitor profile)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      },
+      "corrected": {
+        "sha256": "92139bc113b67528dd128bde6d2f3f9e84dd8e3dbc948df1e66b3536ad9d8ded",
+        "isError": false,
+        "text_bytes": 318,
+        "header": [
+          "source: icc.png",
+          "size: 400x160",
+          "colors: embedded RGB ICC v4 converted to 8-bit sRGB (relative colorimetric; no monitor profile)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "selected-page",
+      "args": {
+        "source": "pages.tif",
+        "page_index": 1
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "bd0bc55579e878330e583fb25fc8082aec35c30983753bf617175efea1cd4df2",
+      "word_count": 2,
+      "changed": false,
+      "prior": {
+        "sha256": "93ec57586e1df08a5ed38d1a130048a73ad980635d02b86e6a9f9bff82a45fca",
+        "isError": false,
+        "text_bytes": 334,
+        "header": [
+          "source: pages.tif",
+          "size: 400x160",
+          "source page: TIFF main-directory index 1 (zero-based); only this page analyzed; total page count not measured",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      },
+      "corrected": {
+        "sha256": "93ec57586e1df08a5ed38d1a130048a73ad980635d02b86e6a9f9bff82a45fca",
+        "isError": false,
+        "text_bytes": 334,
+        "header": [
+          "source: pages.tif",
+          "size: 400x160",
+          "source page: TIFF main-directory index 1 (zero-based); only this page analyzed; total page count not measured",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "selected-webp",
+      "args": {
+        "source": "frames.webp",
+        "frame_index": 1
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "7ec5865f7062368182fc5851dba5d879aee4df29ea2180fc5966929c22e20a44",
+      "word_count": 2,
+      "changed": false,
+      "prior": {
+        "sha256": "7a02ff59ee3b65dd8ba9a42d52b01ad6b174bca6d410c3615f9e060b7134b6fa",
+        "isError": false,
+        "text_bytes": 403,
+        "header": [
+          "source: frames.webp",
+          "size: 400x160",
+          "source frame: WebP decoder index 1 (animation frame 1); only this decoded frame was analyzed; decoder-reported count 2; decoder delay 100 ms; raw loop field 1 (webp-loop-count)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      },
+      "corrected": {
+        "sha256": "7a02ff59ee3b65dd8ba9a42d52b01ad6b174bca6d410c3615f9e060b7134b6fa",
+        "isError": false,
+        "text_bytes": 403,
+        "header": [
+          "source: frames.webp",
+          "size: 400x160",
+          "source frame: WebP decoder index 1 (animation frame 1); only this decoded frame was analyzed; decoder-reported count 2; decoder delay 100 ms; raw loop field 1 (webp-loop-count)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "default-gif",
+      "args": {
+        "source": "frames.gif"
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 0,
+        "alpha_opaque_pixels": 4949
+      },
+      "describe_sha256": "afcc4e915228ad634c8a7021cf009f7c32f23c6e7dd5cac1a15d8098e82fe658",
+      "word_count": 2,
+      "changed": false,
+      "prior": {
+        "sha256": "019faa53ffd9d529170511fc91abb4bea6fd2251323e7437e75269a462784f94",
+        "isError": false,
+        "text_bytes": 407,
+        "header": [
+          "source: frames.gif",
+          "size: 400x160",
+          "source frame: GIF decoder index 0 (animation frame 0); only this decoded frame was analyzed; total frame count unknown; decoder delay 100 ms; raw loop field 1 (gif-netscape-loop-field)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 0 partially transparent pixels. Other backgrounds may differ."
+        ]
+      },
+      "corrected": {
+        "sha256": "019faa53ffd9d529170511fc91abb4bea6fd2251323e7437e75269a462784f94",
+        "isError": false,
+        "text_bytes": 407,
+        "header": [
+          "source: frames.gif",
+          "size: 400x160",
+          "source frame: GIF decoder index 0 (animation frame 0); only this decoded frame was analyzed; total frame count unknown; decoder delay 100 ms; raw loop field 1 (gif-netscape-loop-field)",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 0 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "selected-apng",
+      "args": {
+        "source": "frames.png",
+        "frame_index": 1
+      },
+      "image_view": {
+        "alpha_composite": "#ffffff",
+        "alpha_zero_pixels": 59051,
+        "alpha_partial_pixels": 2071,
+        "alpha_opaque_pixels": 2878
+      },
+      "describe_sha256": "7352571670f528d6a9cfe641e5d9aabb0190cd3533ae59c9f09d0bd87c9e26f8",
+      "word_count": 2,
+      "changed": false,
+      "prior": {
+        "sha256": "1842debd223bb1a920e30056367bc191cac5a854822ad1a58a355df13e191084",
+        "isError": false,
+        "text_bytes": 473,
+        "header": [
+          "source: frames.png",
+          "size: 400x160",
+          "source frame: APNG decoder index 1 (animation frame 1); only this decoded frame was analyzed; validated frame-control count 2; frame-control delay 100.0 ms; raw loop field 1 (apng-num-plays); strict APNG composition; partial-alpha overlaps refused",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      },
+      "corrected": {
+        "sha256": "1842debd223bb1a920e30056367bc191cac5a854822ad1a58a355df13e191084",
+        "isError": false,
+        "text_bytes": 473,
+        "header": [
+          "source: frames.png",
+          "size: 400x160",
+          "source frame: APNG decoder index 1 (animation frame 1); only this decoded frame was analyzed; validated frame-control count 2; frame-control delay 100.0 ms; raw loop field 1 (apng-num-plays); strict APNG composition; partial-alpha overlaps refused",
+          "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+        ]
+      }
+    },
+    {
+      "id": "invalid-frame",
+      "args": {
+        "source": "rgba.png",
+        "frame_index": 1
+      },
+      "image_view": null,
+      "describe_sha256": "7039b43b9c13c176d15468aad8978e1115cdc06f451ab26973e4641bfcc985e1",
+      "word_count": null,
+      "changed": false,
+      "prior": {
+        "sha256": "7039b43b9c13c176d15468aad8978e1115cdc06f451ab26973e4641bfcc985e1",
+        "isError": true,
+        "text_bytes": 99,
+        "header": [
+          "error: could not process image: later frame selection supports GIF, WebP, AVIF and strict APNG only"
+        ]
+      },
+      "corrected": {
+        "sha256": "7039b43b9c13c176d15468aad8978e1115cdc06f451ab26973e4641bfcc985e1",
+        "isError": true,
+        "text_bytes": 99,
+        "header": [
+          "error: could not process image: later frame selection supports GIF, WebP, AVIF and strict APNG only"
+        ]
+      }
+    },
+    {
+      "id": "invalid-page",
+      "args": {
+        "source": "pages.tif",
+        "page_index": 4
+      },
+      "image_view": null,
+      "describe_sha256": "eb831e6bf7cb19cbfa7f9b743da660ac0b7988e35cd2922a86a1ee29acf13c76",
+      "word_count": null,
+      "changed": false,
+      "prior": {
+        "sha256": "eb831e6bf7cb19cbfa7f9b743da660ac0b7988e35cd2922a86a1ee29acf13c76",
+        "isError": true,
+        "text_bytes": 83,
+        "header": [
+          "error: could not process image: page_index is outside the main TIFF directory chain"
+        ]
+      },
+      "corrected": {
+        "sha256": "eb831e6bf7cb19cbfa7f9b743da660ac0b7988e35cd2922a86a1ee29acf13c76",
+        "isError": true,
+        "text_bytes": 83,
+        "header": [
+          "error: could not process image: page_index is outside the main TIFF directory chain"
+        ]
+      }
+    }
+  ],
+  "protocol_modes": [
+    {
+      "protocol": "2024-11-05",
+      "strict": false,
+      "cases": [
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "cc7c55ae5688eb92d73c2c2df8c105c11282deed21fb3d078280e7c5893a7ba2",
+            "isError": false,
+            "text_bytes": 2784,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "5345eab31fca016ca29c1c12bd8dc90071d7060f0c279cdd2cc5beb68173629f",
+            "isError": false,
+            "text_bytes": 2935,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              "image view: transparency composited on white (#ffffff); 81108 fully transparent and 135716 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        },
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "176eee2cbccddfdf4613f82a87285178578f8aaec520c9ca30be54299223689b",
+            "isError": false,
+            "text_bytes": 49,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "35384c94151506c42953f331964ff8e9e27e72aeef6bf91880c8677ae6dbe00f",
+            "isError": false,
+            "text_bytes": 198,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              "image view: transparency composited on white (#ffffff); 90375 fully transparent and 2632 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "protocol": "2025-03-26",
+      "strict": false,
+      "cases": [
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "cc7c55ae5688eb92d73c2c2df8c105c11282deed21fb3d078280e7c5893a7ba2",
+            "isError": false,
+            "text_bytes": 2784,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "5345eab31fca016ca29c1c12bd8dc90071d7060f0c279cdd2cc5beb68173629f",
+            "isError": false,
+            "text_bytes": 2935,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              "image view: transparency composited on white (#ffffff); 81108 fully transparent and 135716 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        },
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "176eee2cbccddfdf4613f82a87285178578f8aaec520c9ca30be54299223689b",
+            "isError": false,
+            "text_bytes": 49,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "35384c94151506c42953f331964ff8e9e27e72aeef6bf91880c8677ae6dbe00f",
+            "isError": false,
+            "text_bytes": 198,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              "image view: transparency composited on white (#ffffff); 90375 fully transparent and 2632 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": false,
+      "cases": [
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "cc7c55ae5688eb92d73c2c2df8c105c11282deed21fb3d078280e7c5893a7ba2",
+            "isError": false,
+            "text_bytes": 2784,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "5345eab31fca016ca29c1c12bd8dc90071d7060f0c279cdd2cc5beb68173629f",
+            "isError": false,
+            "text_bytes": 2935,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              "image view: transparency composited on white (#ffffff); 81108 fully transparent and 135716 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        },
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "176eee2cbccddfdf4613f82a87285178578f8aaec520c9ca30be54299223689b",
+            "isError": false,
+            "text_bytes": 49,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "35384c94151506c42953f331964ff8e9e27e72aeef6bf91880c8677ae6dbe00f",
+            "isError": false,
+            "text_bytes": 198,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              "image view: transparency composited on white (#ffffff); 90375 fully transparent and 2632 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": true,
+      "cases": [
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "cc7c55ae5688eb92d73c2c2df8c105c11282deed21fb3d078280e7c5893a7ba2",
+            "isError": false,
+            "text_bytes": 2784,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "5345eab31fca016ca29c1c12bd8dc90071d7060f0c279cdd2cc5beb68173629f",
+            "isError": false,
+            "text_bytes": 2935,
+            "header": [
+              "source: texteditor0.png",
+              "size: 1074x824",
+              "image view: transparency composited on white (#ffffff); 81108 fully transparent and 135716 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        },
+        {
+          "changed": true,
+          "prior": {
+            "sha256": "176eee2cbccddfdf4613f82a87285178578f8aaec520c9ca30be54299223689b",
+            "isError": false,
+            "text_bytes": 49,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              ""
+            ]
+          },
+          "corrected": {
+            "sha256": "35384c94151506c42953f331964ff8e9e27e72aeef6bf91880c8677ae6dbe00f",
+            "isError": false,
+            "text_bytes": 198,
+            "header": [
+              "source: mars.png",
+              "size: 500x500",
+              "image view: transparency composited on white (#ffffff); 90375 fully transparent and 2632 partially transparent pixels. Other backgrounds may differ."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "unavailable": {
+    "changed": true,
+    "prior": {
+      "sha256": "268dbe536ee19ed4d8b1c8b146aed6e252593a93c415765969c1b7de619d49ac",
+      "isError": false,
+      "text_bytes": 171,
+      "header": [
+        "source: rgba.png",
+        "size: 400x160",
+        ""
+      ]
+    },
+    "corrected": {
+      "sha256": "13337d347ac6648bdbee1da9ed35edf84014d9a45b6c7d9968260f5beb60b61f",
+      "isError": false,
+      "text_bytes": 320,
+      "header": [
+        "source: rgba.png",
+        "size: 400x160",
+        "image view: transparency composited on white (#ffffff); 59051 fully transparent and 2071 partially transparent pixels. Other backgrounds may differ."
+      ]
+    }
+  },
+  "unavailable_descriptor_sha256": "a9a7c37b78ca405bf21a598ed746ba9443be6c84f32fc393fbf08b08097d7aae"
+}

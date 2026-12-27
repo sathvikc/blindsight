@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.5] — Unreleased
+
+### Fixed
+
+- The MCP read_text tool now describes the white transparency composite on ordinary native still images as well as selected frame/page, display and ICC views. OCR measurements, JSON, opaque results and existing scope notices are unchanged.
+
 ## [0.32.4] — Unreleased
 
 ### Fixed
