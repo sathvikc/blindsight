@@ -9,7 +9,7 @@ from typing import Any
 import numpy as np
 from PIL import Image
 
-from .context import reject_unverified_encoded_source
+from .context import check_image_size, reject_unverified_encoded_source
 from .animation import animation_abstention_reason
 
 try:
@@ -159,6 +159,10 @@ def find_occurrences(query: str | PathLike[str], reference: str | PathLike[str])
                 or max(rw, rh) > _MAX_REFERENCE_SIDE
                 or rw*rh > _MAX_REFERENCE_PIXELS):
             return {**result, **_abstain("input_cap")}
+        # Respect a caller's stricter Pillow pixel limit before pixel loading,
+        # while preserving the operation's own input-cap abstention.
+        check_image_size(q)
+        check_image_size(r)
         reason = animation_abstention_reason(q) or animation_abstention_reason(r)
         if reason:
             return {**result, **_abstain(reason)}

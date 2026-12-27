@@ -9,7 +9,7 @@ from typing import Any
 import numpy as np
 from PIL import Image
 
-from .context import reject_unverified_encoded_source
+from .context import check_image_size, reject_unverified_encoded_source
 from .animation import animation_abstention_reason
 from .image_occurrences import _local_file, _opaque
 
@@ -215,6 +215,10 @@ def measure_viewport_overlap(first: str | PathLike[str],
             return {**result, **_abstain("different_dimensions")}
         if w < 160 or h < 200 or max(w, h) > _MAX_SIDE or w*h > _MAX_PIXELS:
             return {**result, **_abstain("input_cap")}
+        # Respect a caller's stricter Pillow pixel limit before pixel loading,
+        # while preserving the operation's own input-cap abstention.
+        check_image_size(a)
+        check_image_size(b)
         reason = animation_abstention_reason(a) or animation_abstention_reason(b)
         if reason:
             return {**result, **_abstain(reason)}

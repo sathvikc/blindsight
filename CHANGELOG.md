@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.4] — Unreleased
+
+### Fixed
+
+- Viewport overlap and exact image-occurrence searches now honor a caller's stricter Pillow pixel-count warning limit before loading raster pixels, like the other local extraction paths. Existing operation caps, ordinary default outputs and decoder caveats remain unchanged. [Evidence](benchmark/caller-pixel-limit/README.md).
+
 ## [0.32.3] — Unreleased
 
 ### Fixed

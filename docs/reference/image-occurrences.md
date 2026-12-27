@@ -55,6 +55,11 @@ In the [frozen evaluation](../../benchmark/local-occurrences/README.md),
 those particular images; exact pixel equality alone recovered 43/54.
 Eight missed patches remain, especially on an old scanned questionnaire.
 
+After the operation's own size gate, a stricter Python caller-configured
+Pillow `Image.MAX_IMAGE_PIXELS` also rejects the warning range with
+ValueError before BlindSight requests raster decoding. It does not change
+the operation's own caps or bound work already performed by the decoder.
+
 Nonidentity EXIF-oriented TIFF is rejected before pairwise encoded-coordinate measurement, because the decoder applies its transform. Supply an explicit raster with the intended orientation first; ordinary TIFF and the former JPEG/PNG encoded-coordinate behavior are unchanged.
 
 GIF is checked using a bounded header-prefix probe instead of enumerating all frames. A source that cannot be established as single-frame raises an `animation_status_unknown` abstention; actual multiple-frame headers produce the existing `animated_image` abstention.
