@@ -173,7 +173,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/a484542d1fef7a71e8b5fbc01612d75b07b472a9/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
 - [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/81f73a938b94d848f8c6335e1c97f7709776cc7c/docs/guides/mcp.md)
