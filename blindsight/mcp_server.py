@@ -29,7 +29,7 @@ from .tiff_pages import MAX_PAGE_INDEX
 from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
 from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
                       has_alpha_data, load_measured_image, load_tiff_page, visual_rgba, orient_visual,
-                      gray16_png_rgb)
+                      gray16_visual_rgb)
 from .formatter import alpha_notice, color_notice, orientation_notice, page_notice, validate_budget
 from .color_management import (check_color_request, prepare_icc_source, convert_icc_srgb)
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index
@@ -544,7 +544,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                         color_view = profile.view()
                         del rgba
                     else:
-                        raster = gray16_png_rgb(img) if source_frame is None else None
+                        raster = gray16_visual_rgb(img) if source_frame is None and source_page is None else None
                         if raster is None:
                             raster = visual_rgba(img, gray_key) if has_alpha_data(img) else img.convert("RGB")
                     if display:
@@ -571,7 +571,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                     if region.getchannel("A").getextrema() == (255, 255):
                         region = region.convert("RGB")
                 else:
-                    region = gray16_png_rgb(img, box) if source_frame is None else None
+                    region = gray16_visual_rgb(img, box) if source_frame is None and source_page is None else None
                     if region is None:
                         region = img.convert("RGB").crop(box)
                 # Do not mistake copied source metadata for crop metadata.

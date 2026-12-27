@@ -163,16 +163,43 @@ def gray16_png_rgb(image: Image.Image, box: tuple[int, int, int, int] | None = N
     if (image.format != "PNG" or image.mode not in ("I", "I;16", "I;16L", "I;16B", "I;16N")
             or has_alpha_data(image)):
         return None
+    return _gray16_rgb(image, box)
+
+
+def gray16_visual_rgb(image: Image.Image, box: tuple[int, int, int, int] | None = None) -> Image.Image | None:
+    """Native opaque unsigned grayscale PNG16 or verified MINISBLACK TIFF16.
+
+    A TIFF decoder may already have applied orientation. Use its retained
+    samples in that same coordinate frame; neither infer scientific intensity
+    nor invert white-is-zero, expand signed data or interpret an ICC profile.
+    Other TIFF layouts keep their previous behavior. Do not enumerate pages.
+    """
+    if image.format != "TIFF":
+        return gray16_png_rgb(image, box)
+    if (image.mode not in ("I;16", "I;16L", "I;16B", "I;16N")
+            or has_alpha_data(image) or getattr(image, "is_animated", None) is not False
+            or image.tell() != 0):
+        return None
+    tags = image.tag_v2
+    if (tags.get(258) != (16,) or tags.get(262) != 1
+            or tags.get(277, 1) != 1 or tags.get(339, (1,)) != (1,)
+            or 338 in tags):
+        return None
+    return _gray16_rgb(image, box)
+
+
+def _gray16_rgb(image: Image.Image, box: tuple[int, int, int, int] | None) -> Image.Image:
     # A native crop can reduce just its decoded source rectangle because
     # sample mapping is pointwise. Display orientation still uses the full view.
     samples = np.asarray(image if box is None else image.crop(box))
+    error = f"invalid decoded unsigned {image.format}16 grayscale samples"
     # Pillow historically exposed PNG16 through signed I (int32), whereas
     # current versions use unsigned I;16. Never wrap unexpected samples.
     if samples.ndim != 2 or samples.dtype.kind not in ("i", "u") or samples.dtype.itemsize < 2:
-        raise ValueError("invalid decoded unsigned PNG16 grayscale samples")
+        raise ValueError(error)
     if (samples.dtype.kind, samples.dtype.itemsize) != ("u", 2):
         if samples.min() < 0 or samples.max() > 65535:
-            raise ValueError("invalid decoded unsigned PNG16 grayscale samples")
+            raise ValueError(error)
     # 65535 / 255 == 257; no half-integer ties, and uint32 avoids overflow.
     lookup = ((np.arange(65536, dtype=np.uint32) + 128) // 257).astype(np.uint8)
     return Image.fromarray(lookup[samples]).convert("RGB")
@@ -543,10 +570,10 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
             # even when every decoded alpha sample is opaque.
             visual = rgba.convert("RGB")
         del rgba, alpha
-    if composite_alpha and profile is None and source_frame is None and visual is None:
-        # Still PNG16 gray preserves its samples; correct only the measured
-        # raster, not the original decoder image or legacy pairwise loading.
-        visual = gray16_png_rgb(pil_original)
+    if composite_alpha and profile is None and source_frame is None and source_page is None and visual is None:
+        # Supported opaque grayscale16 sources retain decoded samples;
+        # map the measured raster, not source metadata or pairwise loading.
+        visual = gray16_visual_rgb(pil_original)
     if (frame_index or page_index is not None or coordinate_frame == "display") and visual is None:
         # Explicit display or later-frame extraction uses a static RGB raster.
         # In particular, pytesseract may otherwise resave the decoder's GIF

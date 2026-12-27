@@ -123,7 +123,7 @@ def test_gray16_keys_still_refused(tmp_path, key, late):
         _extract_from_source(str(p), crop=(0, 0, 1, 1), modules=["stats"])
 
 
-@pytest.mark.parametrize("ext,mode", [("png", "L"), ("tif", "I;16"), ("tif", "I;16B")])
+@pytest.mark.parametrize("ext,mode", [("png", "L")])
 def test_other_gray_formats_unchanged(tmp_path, ext, mode):
     p = tmp_path / f"image.{ext}"
     arr = np.arange(64).reshape((8, 8)) * 1000

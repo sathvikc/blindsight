@@ -145,3 +145,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Decision:** refuse recognized HEIF/HEIC direct inputs at measured and encoded-pairwise boundaries; retain prior unsupported-format color queries. No filename test, mandatory decoder, container parser or new source schema. Ordinary installations already cannot open HEIF.
 - **Alternative:** a supported direct HEIF view would need explicitly different primary/geometry contracts, not another EXIF rotation or calling the primary index zero. A verified caller-owned PNG proxy preserves this decoder's 8-bit pixels and makes its coordinate frame explicit.
 - **Limits:** proxy conversion does not preserve HDR, profiles, original sample depth, auxiliary images or whole-container meaning. Direct callers who manually registered a decoder now get an actionable refusal. [Benchmark and recipe](../../benchmark/heif-primary/README.md).
+
+
+## Opaque still grayscale TIFF16 (0.32.2)
+
+- **Decision:** share the existing full-range grayscale sample proxy with decoder-supported single-image opaque unsigned MINISBLACK TIFF16, checking the retained unsigned mode and declared sample layout. Leave the strict selected-page adapter and TIFF color-query refusal alone.
+- **Reason:** an actual NASA unsigned TIFF displacement map was described entirely white even though the decoder retained varied 16-bit data. Generic integer-to-RGB conversion clips those samples, so use the same explicit nearest-code rule as PNG16.
+- **Trade-off:** a decoded RGB8 proxy, not scientific sample interpretation or color-managed appearance. Preserve the existing coordinate frame, format limits and all other sample layouts. No new decoder or dependency. [Frozen evidence](../../benchmark/gray16-tiff/README.md).

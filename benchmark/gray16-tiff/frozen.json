@@ -1,0 +1,828 @@
+{
+  "writer": "2026.12.12",
+  "numpy": "2.5.5",
+  "cases": [
+    {
+      "name": "lunar-dem-u16",
+      "file": "moon.tif",
+      "positive": true,
+      "sha256": "e6668bec27fc9b8fbb02d198c7ddfb08eedeeb790167b494f95e6b34201da05e",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/ldem_4_uint.tif",
+      "source": "https://science.nasa.gov/svs/cgi-moon-kit/",
+      "rights": "NASA SVS Ernie Wright / LRO LOLA; public domain unless otherwise noted: https://science.nasa.gov/svs/svs-faq/",
+      "root": "original",
+      "shape": [
+        720,
+        1440
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "d1f607e938a4a38ca06fe4b81be98ba9cda410f1598b1a1177bf096a163a6a1b",
+      "expected_native_sha256": "dcf6a41b1cf4e65d2ca93fb3432295de40625fad20e5e6b5939f0eaac168c917",
+      "expected_gray_codes": 150,
+      "expected_white_pixels": 0,
+      "expected_size": [
+        1440,
+        720
+      ]
+    },
+    {
+      "name": "lunar-dem-float",
+      "file": "moon-float.tif",
+      "positive": false,
+      "sha256": "330afa2556a86fd05ac6ba2f912f246600fdade35de2a0d90593d50d07b01b65",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/ldem_4.tif",
+      "source": "https://science.nasa.gov/svs/cgi-moon-kit/",
+      "rights": "Same NASA SVS source, float negative, not independent scene",
+      "root": "original",
+      "shape": [
+        720,
+        1440
+      ],
+      "dtype": "float32",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 32,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "bc227ac683cb32ea7aa3da98af289089204ea41e469fad67aeb443b00d78939e"
+    },
+    {
+      "name": "loc-monument-u8",
+      "file": "loc-monument.tif",
+      "positive": false,
+      "sha256": "1fbdd1d3dbc1a3f008d03616d0fb57865d3d24272ab41ee86f1f8644de291cc1",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/cwpbh/03200/03248u.tif",
+      "source": "https://www.loc.gov/pictures/item/2017897822/",
+      "rights": "LOC Brady-Handy Collection, public-domain historical works rights guidance: https://wwws.loc.gov/rr/print/res/389_bhan.html",
+      "root": "original",
+      "shape": [
+        7500,
+        6168
+      ],
+      "dtype": "uint8",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 8,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "6d6decf296529f0d2c673798fbee5f0dd85720fed59114a4fb1e6c28a8651461"
+    },
+    {
+      "name": "chlamy-gray8",
+      "file": "chlamy.tif",
+      "positive": false,
+      "sha256": "41a48acb77edb01a547a78a4d9d2c7b671473c5e0dcf81eb2dc439d77a8234d7",
+      "url": "https://zenodo.org/api/records/16966021/files/AntiACT_Chlamy_WB.tif/content",
+      "source": "https://zenodo.org/records/16966021",
+      "rights": "Ivan Radin and Kirk Czymmek, PCA Imaging Workshop Webinar Series, CC BY 4.0",
+      "root": "original",
+      "shape": [
+        2104,
+        5000
+      ],
+      "dtype": "uint8",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 8,
+      "orientation": 1,
+      "compression": 5,
+      "page_count": 1,
+      "sample_sha256": "e69c77454bb391e6e9075475699b84272428297d51cf5799a83872eb5da9e919"
+    },
+    {
+      "name": "moss-rgb8",
+      "file": "moss.tif",
+      "positive": false,
+      "sha256": "18e18a50b9328371bd73f23bdc6990a46fa0c9d44822383aa3e373e9f09715b7",
+      "url": "https://zenodo.org/api/records/16966021/files/Moss%20image.tif/content",
+      "source": "https://zenodo.org/records/16966021",
+      "rights": "Same PCA workshop, CC BY 4.0",
+      "root": "original",
+      "shape": [
+        1536,
+        2040,
+        3
+      ],
+      "dtype": "uint8",
+      "byteorder": ">",
+      "photometric": 2,
+      "bits": 8,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "882032a6f4a3c6fa7d4a86794a6f045807f94022bbc49e0c67f981cdc1b1288b"
+    },
+    {
+      "name": "pollen-float-stack",
+      "file": "pollen.tif",
+      "positive": false,
+      "sha256": "5adcd9a996ed31b43a8a602b6f4e5f1748b7f614899e0cb87f87f2b886aff317",
+      "url": "https://zenodo.org/api/records/16966021/files/Arabidopsis%20pollen%20tube%20FRET.tif/content",
+      "source": "https://zenodo.org/records/16966021",
+      "rights": "Same PCA workshop, CC BY 4.0",
+      "root": "original",
+      "shape": [
+        45,
+        131
+      ],
+      "dtype": "float32",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 32,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 150,
+      "sample_sha256": "f4e9dff318b9d6ba49f0e9d1fde82a1d1924a0eff4ad94ac1a05395feaf7589d"
+    },
+    {
+      "name": "orientation1",
+      "file": "orientation1.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "3fe3c651a3b7592f298a31823cb86c582cef6312d5c2ab48ab8ccf245d61d9cc",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "6f44748be97405b8ba7059aad3737fd9728918b49282b2f68b2961e62668be50",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        32,
+        24
+      ]
+    },
+    {
+      "name": "orientation2",
+      "file": "orientation2.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "38a5d59c420f6705571721a3f1a5247604eabc51310867006640ee96bc7e1e33",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 2,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "143a318c6b5b9213f4894f0cb1154984565a7c377c55f3a48a91699dbc9509d3",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        32,
+        24
+      ]
+    },
+    {
+      "name": "orientation3",
+      "file": "orientation3.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "e93346a0f62d00451794f07e850d65499ffef7fda6ba3c09a134e3fe6811a5d9",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 3,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "948abda32d9a9770b0a0067d4f9bcf82fad6a665bc0aabc79d0eefa30ba6e656",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        32,
+        24
+      ]
+    },
+    {
+      "name": "orientation4",
+      "file": "orientation4.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "e46ee33cc91c2fc073b9d47691fae884e345e29ab256ef93591b8028e1910aa7",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 4,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "eaaca2b6ce459da24252cc397116d9d61511b833681c64e1bfa88fac2e7d28df",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        32,
+        24
+      ]
+    },
+    {
+      "name": "orientation5",
+      "file": "orientation5.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "050beadd342fe142206e35afc30d684d4f9c62ad99dc938e8b45616ae33a1e0b",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 5,
+      "compression": 32946,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "902618b5288663aea9751b2e6edc0b518f0119857b6608a09fc9bfd444bc32f8",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        24,
+        32
+      ]
+    },
+    {
+      "name": "orientation6",
+      "file": "orientation6.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "04bf3e3b5902bd9e1ff12aeb7d290a41a8f1a3ec5c9c9d4b4291f8aa71ef4573",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 6,
+      "compression": 32946,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "f11562aaad33c213728037d99232f70ffcf71d5857dce40d00ce4e8961573fe8",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        24,
+        32
+      ]
+    },
+    {
+      "name": "orientation7",
+      "file": "orientation7.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "eda1ce84dd1ffbbfca544c35ad410b6b7f9c3708ede62a14dd0ddb46635f6b0c",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 7,
+      "compression": 32946,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "2544166896b990f4a7863432b2f49ee4a2527e72fae8fa5fe9cc65ddd25b0e7a",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        24,
+        32
+      ]
+    },
+    {
+      "name": "orientation8",
+      "file": "orientation8.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "736797b49357ca8be6805436a9c22daab336c923ca9f0c2e609e99346448f913",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 8,
+      "compression": 32946,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "846fbacb9962299856e36f569c0f0f1df0b1d61342554afd3ca2e0127cfb2221",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        24,
+        32
+      ]
+    },
+    {
+      "name": "le-raw",
+      "file": "le-raw.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "5c894dc7091e81702642ca4fa171d4d850149f0ae30cd567b9aa3cb5b5c9bf0c",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "le-deflate",
+      "file": "le-deflate.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "2069c4fb1f870e8244506629cb327bd54811f1940d87cdf438c8f110f674536b",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 32946,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "le-lzw",
+      "file": "le-lzw.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "64299df7d865daaef99bd3c7a400acf10d631171240b67871e824c83d586122a",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 5,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "le-packbits",
+      "file": "le-packbits.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "ddf6153e7ddffe41e525721b66c120e09c598c0ff92ff84c72c116b28cbe6246",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 32773,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "be-raw",
+      "file": "be-raw.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "99e5b48d2afb9e1dc0b554ebbf0e5db8c0e4404756ad463f062a468396e8eadf",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "be-deflate",
+      "file": "be-deflate.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "94918e0f330c3bd68d08e1da8157e7ab6c49b8a756e7aae040868e8577b3a73e",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 32946,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "be-lzw",
+      "file": "be-lzw.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "7303dc55390ad698a86034750244cdb541ddbcfc480f5575ad673efb80dc9dd0",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 5,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "be-packbits",
+      "file": "be-packbits.tif",
+      "positive": true,
+      "literal_sample_hash": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "root": "controls",
+      "sha256": "49e2f54e4baff627f6d880dc12ad92fb4364e757c58b59ff841dbfad610ab577",
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "uint16",
+      "byteorder": ">",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 32773,
+      "page_count": 1,
+      "sample_sha256": "68e419472d25e0b85e9917ccf692fd58245c5e95e9a46f07d1df81d2e9da246b",
+      "expected_native_sha256": "ff972ca078809fc54fb6af18b581bc19a7744814ad32ab29fefad1c55c4637d6",
+      "expected_gray_codes": 256,
+      "expected_white_pixels": 129,
+      "expected_size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "icc-gray",
+      "file": "icc-gray.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "c03b2002c88be778e642315547b79ee6c3626afa7646e364490821d7f657840a",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "6f44748be97405b8ba7059aad3737fd9728918b49282b2f68b2961e62668be50",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        32,
+        24
+      ]
+    },
+    {
+      "name": "one",
+      "file": "one.tif",
+      "positive": true,
+      "literal_sample_hash": "085edad400785fca7e7e90b1fac4beb776fc2beee5aa24352d5f39b5d57efcad",
+      "root": "controls",
+      "sha256": "fb232c7b6ff7df0462d87438431658871f3439bb74d6fb419e7b1a67bee0dc68",
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "085edad400785fca7e7e90b1fac4beb776fc2beee5aa24352d5f39b5d57efcad",
+      "expected_native_sha256": "8ae40a3583aef6697d2c2eff57eb915ed0bda54aaa92812ad97982743ac06f37",
+      "expected_gray_codes": 1,
+      "expected_white_pixels": 0,
+      "expected_size": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "white-zero",
+      "file": "white-zero.tif",
+      "positive": false,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "750943b7421ee39b7467204820d3894a68de1e98c811d325577984a6bb4b6fe7",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 0,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0"
+    },
+    {
+      "name": "white-zero-deflate",
+      "file": "white-zero-deflate.tif",
+      "positive": false,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "1d56059a772d74cd9fecd01c6b7e1271ddbb4982484e2dbe3928e85e6d5d2d42",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 0,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 32946,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0"
+    },
+    {
+      "name": "signed",
+      "file": "signed.tif",
+      "positive": false,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "ddb78b1ddbd8759537b0d81dcc2abb10d4634b019e2c369438f42787f8bbc349",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "int16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0"
+    },
+    {
+      "name": "float",
+      "file": "float.tif",
+      "positive": false,
+      "literal_sample_hash": "8485f05cf0c8bcf09f75e6681127948ae7343aaa01c5d56810da66f894135eeb",
+      "root": "controls",
+      "sha256": "e66d3c7976fdc085bab7d7f8e299961349757ba1581d34cca4a56d61ccbe503f",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "float32",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 32,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "8485f05cf0c8bcf09f75e6681127948ae7343aaa01c5d56810da66f894135eeb"
+    },
+    {
+      "name": "rgb16",
+      "file": "rgb16.tif",
+      "positive": false,
+      "literal_sample_hash": "ac7504e0d81f6ab34590da68d47d8ac51960cdd3cd118ae36bcf6e1ee40faebb",
+      "root": "controls",
+      "sha256": "018238f6c7b94a46c56e741011ec865a2ecf38ccbdf8970ed3022972c13e82a7",
+      "shape": [
+        24,
+        32,
+        3
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 2,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "ac7504e0d81f6ab34590da68d47d8ac51960cdd3cd118ae36bcf6e1ee40faebb"
+    },
+    {
+      "name": "alpha16",
+      "file": "alpha16.tif",
+      "positive": false,
+      "literal_sample_hash": "941fa2d3cf346a616b58f5c2bca247a8ae4a18859ecb09528c76b90333462311",
+      "root": "controls",
+      "sha256": "ac399087edc1e35e7376fa3cd2d6aced23959e8a1bd57eade883476d4f23c736",
+      "shape": [
+        24,
+        32,
+        2
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "941fa2d3cf346a616b58f5c2bca247a8ae4a18859ecb09528c76b90333462311"
+    },
+    {
+      "name": "gray8",
+      "file": "gray8.tif",
+      "positive": false,
+      "literal_sample_hash": "4ce525097d7f4941b5487b0426ab8dc1dbbc1854b18566bf70fc04d3d02ae313",
+      "root": "controls",
+      "sha256": "49b9c1127421e748f155ffe0efe8a8b95f474089695c7c8f47d3a0e378b8b00e",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint8",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 8,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "4ce525097d7f4941b5487b0426ab8dc1dbbc1854b18566bf70fc04d3d02ae313"
+    },
+    {
+      "name": "bigtiff",
+      "file": "bigtiff.tif",
+      "positive": true,
+      "literal_sample_hash": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "root": "controls",
+      "sha256": "8d28ddaea1b27d14a0f52623a77e4d2f59b861ba46a88cc9adb31c8b326316e0",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 1,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0",
+      "expected_native_sha256": "6f44748be97405b8ba7059aad3737fd9728918b49282b2f68b2961e62668be50",
+      "expected_gray_codes": 249,
+      "expected_white_pixels": 2,
+      "expected_size": [
+        32,
+        24
+      ]
+    },
+    {
+      "name": "multi",
+      "file": "multi.tif",
+      "positive": false,
+      "root": "controls",
+      "sha256": "fd59bc65a25f49e7e1672b97e32d0aba544cdfd9c98d1b78c04efc20338cbe85",
+      "shape": [
+        24,
+        32
+      ],
+      "dtype": "uint16",
+      "byteorder": "<",
+      "photometric": 1,
+      "bits": 16,
+      "orientation": 1,
+      "compression": 1,
+      "page_count": 2,
+      "sample_sha256": "c560ece35f9937ece60d86e12b2884673d95530b2cefe191e7daef42fd2e9af0"
+    },
+    {
+      "name": "truncated",
+      "file": "truncated.tif",
+      "positive": false,
+      "malformed": true,
+      "root": "controls",
+      "sha256": "9b38e21b93e1a371efb0e3f1ece0c4a07643670e309a17d4c59af0e8a234cd9e"
+    }
+  ]
+}
