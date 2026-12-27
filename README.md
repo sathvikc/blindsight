@@ -2,17 +2,17 @@
 
 <img src="https://raw.githubusercontent.com/sathvikc/blindsight/fbc718adb2be5a2543bb621acf6fddd4ecc67a93/examples/images/blindsight_logo.png" alt="Blindsight logo" width="150">
 
-Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. Still opaque 16-bit grayscale PNG uses the full stored range reduced to 8 bits. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#transparent-images).
+Turn an image into checkable facts as text or JSON, on your own CPU. Use it from Python, the command line or an MCP client. No hosted inference, automatic model downloads or GPU; the face detector and optional OCR use trained components. Transparent images are measured on a declared white canvas. Still opaque 16-bit grayscale PNG uses the full stored range reduced to 8 bits. 16-bit PNG transparency keys are unsupported; see [how transparency is handled](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/reference/reading-images.md#transparent-images).
 
 [See eight image-to-data examples](https://github.com/sathvikc/blindsight/blob/d354defd32e5bc056c3e542b6098b191d60c18ac/examples/SHOWCASE.md#image-to-measured-data), with previews, actual results and runnable commands.
 
-Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF, WebP or supported APNG frame](https://github.com/sathvikc/blindsight/blob/5aa0e39ea95c73aa860a4c1f35547f156c50088d/examples/animation-frames/README.md) with `--frame-index`. APNG index zero may be a separate fallback; later selection uses a [strict 8-bit subset](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#animated-raster-frames) and refuses ambiguous partial-alpha blends.
+Native extraction reports the [actual coordinate frame](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/reference/reading-images.md#source-orientation-and-coordinates). Need photo-viewer coordinates? Use `--coordinate-frame display` for supported still JPEG, PNG and single-page classic TIFF; [run the document example](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/examples/display-coordinates/README.md). [Inspect a later GIF, WebP, supported AVIF or APNG frame](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/examples/animation-frames/README.md) with `--frame-index`. AVIF measures the native decoded 8-bit raster only, not track display transforms. APNG index zero may be a separate fallback; later selection uses a [strict 8-bit subset](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/reference/reading-images.md#animated-raster-frames) and refuses ambiguous partial-alpha blends.
 
 For a supported multi-page TIFF, use `--page-index 150` to measure one main directory (zero-based) and keep crops local to that page. [Usage and limits](https://github.com/sathvikc/blindsight/blob/844a5723a7cafb15536fbabb13beee11f1f62235/docs/reference/tiff-pages.md).
 
-For HEIF/HEIC camera images, convert an explicitly selected primary to a decoded PNG first; [optional local recipe](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#heif-and-heic-camera-images). Direct registered HEIF decoders are not supported.
+For HEIF/HEIC camera images, convert an explicitly selected primary to a decoded PNG first; [optional local recipe](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/reference/reading-images.md#heif-and-heic-camera-images). Direct registered HEIF decoders are not supported.
 
-For supported embedded RGB/gray color profiles, `--color-mode icc-srgb` measures the sRGB rendering; [scope and limits](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md#profile-managed-colors).
+For supported embedded RGB/gray color profiles, `--color-mode icc-srgb` measures the sRGB rendering; [scope and limits](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/reference/reading-images.md#profile-managed-colors).
 
 ## Example
 
@@ -173,7 +173,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="library"></a>
 <a name="output-budgets-and-crop-coordinates"></a>
 <a name="full-descriptor-example"></a>
-- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/81f73a938b94d848f8c6335e1c97f7709776cc7c/docs/guides/usage.md)
+- [Python and CLI: output formats, budgets and crop coordinates](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/guides/usage.md)
 
 <a name="mcp-server--give-any-text-only-model-sight"></a>
 - [MCP setup and native JSON evidence](https://github.com/sathvikc/blindsight/blob/81f73a938b94d848f8c6335e1c97f7709776cc7c/docs/guides/mcp.md)
@@ -187,7 +187,7 @@ Omit the module selector for defaults; `layout` is derived from OCR and regions.
 <a name="read-a-code"></a>
 <a name="locate-words-in-dense-documents"></a>
 <a name="ordinary-photographs-and-diagrams"></a>
-- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/5621e52e2491dc254cd21d8a91d9b479de3b749d/docs/reference/reading-images.md)
+- [Codes, OCR and photographs](https://github.com/sathvikc/blindsight/blob/5f74630f39727cc221c7622eda662fe2aefffdce/docs/reference/reading-images.md)
 
 <a name="plugins"></a>
 - [Plugins](https://github.com/sathvikc/blindsight/blob/2995449c07c89644d387126f4163022e2c27cb07/docs/reference/plugins.md)
