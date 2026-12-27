@@ -1,0 +1,385 @@
+{
+  "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+  "prejudge_tree": "df75febc2220a4536504f39141e55f6a74ecbb50",
+  "seal_sha256": "cfab44d55fbf8e7c730dbd91816d9fcb554905bbe7a12b675455bc8b2747fcef",
+  "evaluation": "Eight sequential fresh native model override sessions; raw collaboration finals retained without modification. Only one designated packet delivery tool invocation allowed; administrator readback verified complete identical bytes, but no independent judge tool-history attestation exposed.",
+  "runs": [
+    {
+      "agent": "combined_l01",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-1.txt",
+      "packet_sha256": "93ede3a299df618048ba70ddbd268a22bfbb04f7e8ddc056d6279b1e37fa3a71",
+      "packet_git_blob": "4a86539e1915976dbcea6212a437c6ea492e95df",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          146
+        ],
+        [
+          147,
+          298
+        ],
+        [
+          299,
+          416
+        ]
+      ],
+      "readback_fragment_bytes": [
+        14166,
+        15983,
+        15282,
+        13507
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-1.txt\"; const parts=[];for(const [start_line,end_line] of [[1,62],[63,146],[147,298],[299,416]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "luna-low/packet-1.txt",
+      "raw_response_sha256": "4dcf9c3e54e1345fdba336d33af57cf933b8105ad9c849a30bc2c3d447d9eeed",
+      "response_bytes": 809,
+      "retries": 0,
+      "response_format_valid": true
+    },
+    {
+      "agent": "combined_l02",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-2.txt",
+      "packet_sha256": "3afb2e624186909a680f2903a26fe08d629b6898a3ad03340baa6c5cdb87c56e",
+      "packet_git_blob": "425939efb21d9be7b86dbab5c79f3fac52cf8139",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          39
+        ],
+        [
+          40,
+          125
+        ],
+        [
+          126,
+          217
+        ],
+        [
+          218,
+          385
+        ],
+        [
+          386,
+          412
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12483,
+        15511,
+        15983,
+        15990,
+        6063
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-2.txt\"; const parts=[];for(const [start_line,end_line] of [[1,39],[40,125],[126,217],[218,385],[386,412]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "luna-low/packet-2.txt",
+      "raw_response_sha256": "b6a73ceeea7d88f58b3ef43285f40cf3f3f2367bd75b7d14594041f998ff8a92",
+      "response_bytes": 814,
+      "retries": 0,
+      "response_format_valid": true
+    },
+    {
+      "agent": "combined_l03",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-3.txt",
+      "packet_sha256": "7c201e99594977a4aa1516a1f52970adabd148d447ff4d3d79c8115acebe8c96",
+      "packet_git_blob": "114a5d4781400381d544cd0c133700abef5b7eaf",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          205
+        ],
+        [
+          206,
+          269
+        ],
+        [
+          270,
+          376
+        ],
+        [
+          377,
+          408
+        ],
+        [
+          409,
+          427
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12389,
+        13275,
+        13877,
+        15114,
+        4277
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-3.txt\"; const parts=[];for(const [start_line,end_line] of [[1,205],[206,269],[270,376],[377,408],[409,427]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "luna-low/packet-3.txt",
+      "raw_response_sha256": "ca5d07c1bce43df2b40542f025331a025741a55b9e8a5330cd11c9c9ff02c797",
+      "response_bytes": 815,
+      "retries": 0,
+      "response_format_valid": true
+    },
+    {
+      "agent": "combined_l04",
+      "model_requested": "gpt-6-luna",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-4.txt",
+      "packet_sha256": "c1f22b35602322e60ac4c54fb9f02bca6bf7461a6b5c3cf1e3b55218fb98b1ef",
+      "packet_git_blob": "2c6ae5a04df56e9cb96058150e129e5e03121a58",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          18
+        ],
+        [
+          19,
+          40
+        ],
+        [
+          41,
+          267
+        ],
+        [
+          268,
+          304
+        ],
+        [
+          305,
+          431
+        ]
+      ],
+      "readback_fragment_bytes": [
+        9385,
+        14016,
+        12877,
+        15989,
+        13930
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-4.txt\"; const parts=[];for(const [start_line,end_line] of [[1,18],[19,40],[41,267],[268,304],[305,431]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "luna-low/packet-4.txt",
+      "raw_response_sha256": "dc5cd4343e0fefa8b2ab2e51cb8ab1a6436f1952cb8305e843689a322e682db0",
+      "response_bytes": 811,
+      "retries": 0,
+      "response_format_valid": true
+    },
+    {
+      "agent": "combined_t01",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-1.txt",
+      "packet_sha256": "93ede3a299df618048ba70ddbd268a22bfbb04f7e8ddc056d6279b1e37fa3a71",
+      "packet_git_blob": "4a86539e1915976dbcea6212a437c6ea492e95df",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          62
+        ],
+        [
+          63,
+          146
+        ],
+        [
+          147,
+          298
+        ],
+        [
+          299,
+          416
+        ]
+      ],
+      "readback_fragment_bytes": [
+        14166,
+        15983,
+        15282,
+        13507
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-1.txt\"; const parts=[];for(const [start_line,end_line] of [[1,62],[63,146],[147,298],[299,416]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "terra-low/packet-1.txt",
+      "raw_response_sha256": "e7478501f3e83536bc30d80f202531014eda3c09d024b1d209475fcf9cdc2f2e",
+      "response_bytes": 812,
+      "retries": 0,
+      "response_format_valid": true
+    },
+    {
+      "agent": "combined_t02",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-2.txt",
+      "packet_sha256": "3afb2e624186909a680f2903a26fe08d629b6898a3ad03340baa6c5cdb87c56e",
+      "packet_git_blob": "425939efb21d9be7b86dbab5c79f3fac52cf8139",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          39
+        ],
+        [
+          40,
+          125
+        ],
+        [
+          126,
+          217
+        ],
+        [
+          218,
+          385
+        ],
+        [
+          386,
+          412
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12483,
+        15511,
+        15983,
+        15990,
+        6063
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-2.txt\"; const parts=[];for(const [start_line,end_line] of [[1,39],[40,125],[126,217],[218,385],[386,412]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "terra-low/packet-2.txt",
+      "raw_response_sha256": "6222f7ed792091b88897bac2db78abb03e081ca6a8c73a064560f666ec87493c",
+      "response_bytes": 807,
+      "retries": 0,
+      "response_format_valid": true
+    },
+    {
+      "agent": "combined_t03",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-3.txt",
+      "packet_sha256": "7c201e99594977a4aa1516a1f52970adabd148d447ff4d3d79c8115acebe8c96",
+      "packet_git_blob": "114a5d4781400381d544cd0c133700abef5b7eaf",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          205
+        ],
+        [
+          206,
+          269
+        ],
+        [
+          270,
+          376
+        ],
+        [
+          377,
+          408
+        ],
+        [
+          409,
+          427
+        ]
+      ],
+      "readback_fragment_bytes": [
+        12389,
+        13275,
+        13877,
+        15114,
+        4277
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-3.txt\"; const parts=[];for(const [start_line,end_line] of [[1,205],[206,269],[270,376],[377,408],[409,427]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "terra-low/packet-3.txt",
+      "raw_response_sha256": "f6da6ec61d265afd8a8a442086c5cea19e43e62b20620d3ae5f3533f427616c0",
+      "response_bytes": 815,
+      "retries": 0,
+      "response_format_valid": true
+    },
+    {
+      "agent": "combined_t04",
+      "model_requested": "gpt-6.1-terra",
+      "model_available_in_native_registry": true,
+      "reasoning_effort": "low",
+      "fork_turns": "none",
+      "packet": "packet-4.txt",
+      "packet_sha256": "c1f22b35602322e60ac4c54fb9f02bca6bf7461a6b5c3cf1e3b55218fb98b1ef",
+      "packet_git_blob": "2c6ae5a04df56e9cb96058150e129e5e03121a58",
+      "prejudge_commit": "570ccdcf1134289ca106ca63b77f94775ed33447",
+      "administrator_exact_packet_readback": true,
+      "read_ranges": [
+        [
+          1,
+          18
+        ],
+        [
+          19,
+          40
+        ],
+        [
+          41,
+          267
+        ],
+        [
+          268,
+          304
+        ],
+        [
+          305,
+          431
+        ]
+      ],
+      "readback_fragment_bytes": [
+        9385,
+        14016,
+        12877,
+        15989,
+        13930
+      ],
+      "join": "LF between fragments and after final line",
+      "configured_delivery_prompt": "Independent text-only task. Retrieve exactly your designated anonymous packet with this ONE functions.exec call, which is solely input delivery. Do not use other tools, shell, images, network research, directory/branch listing, file reads, previous context, source labels, metadata lookup, or other evidence. Use:\n// @exec: {\"max_output_tokens\": 32000}\nconst repository_full_name=\"sathvikc/blindsight\", ref=\"570ccdcf1134289ca106ca63b77f94775ed33447\",path=\"benchmark/visual-to-text-representations/combined-holdout/packets/packet-4.txt\"; const parts=[];for(const [start_line,end_line] of [[1,18],[19,40],[41,267],[268,304],[305,431]]){const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name,ref,path,start_line,end_line,encoding:\"utf-8\"});parts.push(r.structuredContent.content)}text(parts.join(\"\\n\")+\"\\n\");\nAnswer each of 20 independent items solely from that supplied text. The measured JSON and lossy letter grid (legend + rows) are evidence when supplied; use '?' when the visible evidence does not support any specific alternative. Do not guess from question wording or assume facts not supported. Provide low/medium/high self-reported confidence. Return ONLY raw valid JSON mapping x01..x20 to {\"answer\":\"A|B|C|D|?\",\"confidence\":\"low|medium|high\"}, no markdown or prose. No retries; if transport fails return actual failure. Do not inspect any other files or call any other tools.",
+      "raw_response_file": "terra-low/packet-4.txt",
+      "raw_response_sha256": "4cc5b99e6d02f365487d9329c2f74074362d5960553d42ca3a7517c1c5e86c58",
+      "response_bytes": 69,
+      "retries": 0,
+      "response_format_valid": false,
+      "reported_failure": "Transport output was truncated, so the full packet was not available."
+    }
+  ],
+  "all_sealed_files_verified_before_scoring": true,
+  "fresh_packet_replay_byte_exact": true
+}
