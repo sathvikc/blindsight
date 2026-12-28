@@ -1,0 +1,5 @@
+# Keep these previously self-contained regression tests usable from the sdist.
+# The full fixture collection and research evidence stay in the Git checkout.
+include tests/conftest.py
+include tests/fixtures/apng-palettes/palette-2.png
+include tests/fixtures/apng-palettes/palette-4.png

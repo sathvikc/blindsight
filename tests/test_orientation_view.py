@@ -55,9 +55,11 @@ def _source(tmp_path, fmt, code, *, compression=None, square=False):
 
 @pytest.mark.parametrize("fmt", ["JPEG", "PNG", "TIFF"])
 @pytest.mark.parametrize("code",range(1,9))
-def test_all_eight_orientation_metadata_frames_and_crop(tmp_path, fmt, code):
+def test_all_eight_orientation_metadata_frames_and_crop(tmp_path, fmt, code, retained_tiff_tag):
     p,stored = _source(tmp_path,fmt,code)
     display = _transform(stored,code)
+    if retained_tiff_tag(p, code, display):
+        return
     applied = fmt=="TIFF" and code!=1
     expected = display if applied else stored
     ctx = load_context(str(p), composite_alpha=True)
@@ -88,8 +90,10 @@ def test_all_eight_orientation_metadata_frames_and_crop(tmp_path, fmt, code):
 
 
 @pytest.mark.parametrize("code",[2,3,4,5,6,7,8])
-def test_compressed_tiff_decoder_orientation_matches_known_pixels(tmp_path,code):
+def test_compressed_tiff_decoder_orientation_matches_known_pixels(tmp_path,code,retained_tiff_tag):
     p,a=_source(tmp_path,"TIFF",code,compression="tiff_lzw")
+    if retained_tiff_tag(p, code, _transform(a,code)):
+        return
     ctx=load_context(str(p),composite_alpha=True)
     np.testing.assert_array_equal(np.asarray(ctx.visual_pil.convert("RGB")),_transform(a,code))
     assert ctx.source_orientation["encoded_size"]==[64,48]
@@ -131,19 +135,34 @@ def test_pairwise_refuses_decoder_transformed_tiff_on_either_side(tmp_path,code)
     assert load_context(str(normal)).source_orientation is None
 
 
-def test_actual_cli_mcp_read_and_inline_crop_orientation_contract(tmp_path):
-    p,_=_source(tmp_path,"TIFF",6)
-    api=extract(str(p),modules=["stats","colors"]).to_json()
-    cli=subprocess.run([sys.executable,"-m","blindsight",str(p),"-m","stats,colors","-f","json"],capture_output=True,text=True,check=True)
-    assert json.loads(cli.stdout)==api
+def test_actual_cli_mcp_read_and_inline_crop_orientation_contract(tmp_path, retained_tiff_tag):
+    p,stored=_source(tmp_path,"TIFF",6)
+    refused=retained_tiff_tag(p,6,_transform(stored,6))
+    reason="cannot verify decoder-applied TIFF orientation coordinate frame"
+    cli=subprocess.run([sys.executable,"-m","blindsight",str(p),"-m","stats,colors","-f","json"],capture_output=True,text=True)
+    if refused:
+        assert cli.returncode == 1 and not cli.stdout
+        assert reason in cli.stderr and "Traceback" not in cli.stderr
+    else:
+        assert cli.returncode == 0
+        api=extract(str(p),modules=["stats","colors"]).to_json()
+        assert json.loads(cli.stdout)==api
     def call(name,source,**extra):
         req=dict(jsonrpc="2.0",id=1,method="tools/call",params=dict(name=name,arguments=dict(source=source,**extra)))
         c=subprocess.run([sys.executable,"-m","blindsight.mcp_server"],input=json.dumps(req)+"\n",capture_output=True,text=True,check=True)
-        result=json.loads(c.stdout)["result"];assert not result["isError"]
+        result=json.loads(c.stdout)["result"]
+        assert result["isError"] is refused
+        if refused:
+            assert reason in result["content"][0]["text"] and "structuredContent" not in result
         return result["content"][0]["text"]
-    assert json.loads(call("describe_image",str(p),modules=["stats","colors"],format="json"))==api
+    description=call("describe_image",str(p),modules=["stats","colors"],format="json")
     inline="data:image/tiff;base64,"+base64.b64encode(p.read_bytes()).decode("ascii")
-    crop=json.loads(call("inspect_region",inline,x0=0,y0=0,x1=.5,y1=.5,modules=["colors"],format="json"))
+    crop_reply=call("inspect_region",inline,x0=0,y0=0,x1=.5,y1=.5,modules=["colors"],format="json")
+    text=call("read_text",str(p),include_positions=True)
+    if refused:
+        return
+    assert json.loads(description)==api
+    crop=json.loads(crop_reply)
     assert crop["region"]["coordinate_frame"]=="crop-local-display"
     assert crop["source_orientation"]==api["source_orientation"]
-    assert "source orientation:" in call("read_text",str(p),include_positions=True)
+    assert "source orientation:" in text

@@ -39,3 +39,20 @@ Generate once with Pillow 13.0.0; do not regenerate the dataset between readers.
 **Whole-suite limits:** A separate Python 3.10.22 / Pillow 10.0 run with OCR and ZXing installed (before adding the four square cases) had 1,754 passes, 27 failures and 20 skips. All 27 were existing tests that expected measurements where this host returned the explicit TIFF-orientation refusal: 7 in `test_display_coordinates.py`, 5 in `test_display_ifd0.py`, and 15 in `test_orientation_view.py`. The 20 skips needed an AVIF decoder unavailable in that wheel. These results are not a green minimum-dependency matrix.
 
 The pinned Python 3.12 / Pillow 13.0 run passed all 1,805 tests without skips. With no exclusions it covered 5,312/5,742 statements and 2,077/2,420 branch exits, unchanged. The wheel matched the previous 0.32.9 wheel byte for byte at a fixed build timestamp; the source archive changed because it includes test code. Use a Git checkout for the fixture images, not the installed wheel.
+
+### Follow-up: test the refusal instead of expecting pixels
+
+The earlier 27 failures were test expectations, not missing rotations to implement. For these asymmetric RGB fixtures the test now compares Pillow’s pixels with the independently rotated source *before* checking its post-load tag. If the original nonidentity tag remains, both overview and crop must refuse the measurement. With the tag cleared, the original pixel, metadata and crop assertions still run. A real CLI call and MCP overview, inline crop and text request check the same boundary. No errors count as successful measurements.
+
+| Full run | Passed | Failed | Skipped |
+| --- | ---: | ---: | ---: |
+| Python 3.10.22, Pillow 10.0.0 | 1,786 | 0 | 20 |
+| Python 3.12.16, Pillow 13.0.0 | 1,806 | 0 | 0 |
+
+Both used Tesseract 5.5.0, pytesseract 0.3.13 and zxing-cpp 3.2.2. The older host used pytest 8.4.2 and jsonschema 4.25.1. The reference used the [pinned toolchain](../../../../tools/coverage-py312.txt) and kept the same strict coverage. The 150 affected tests passed on all four Pillow builds. [Compare individual outcomes](host-expectations.csv), including the 27 corrections, all 20 unchanged skips and five new tests since the first old-host run.
+
+The old wheel has no AVIF reader. Its 20 AVIF success cases still skip; a separate test **runs on both hosts** using a real five-frame file. Without the reader, Python reports an unidentified image, the CLI exits 1 without writing a descriptor, and MCP returns a tool error without structured results. With the reader, the Python/CLI/MCP descriptors agree on frame 0 of 5. Nothing was installed automatically. This verifies these two Linux configurations, not every dependency combination.
+
+To repeat, run `python -m pytest tests -q -ra --junitxml=junit.xml` in each environment. To isolate the changed behavior, run `python -m pytest tests/test_display_coordinates.py tests/test_display_ifd0.py tests/test_orientation_view.py tests/test_avif_host.py -q`.
+
+**What ships:** The wheel remained exactly 156,735 bytes. The source archive grew from 248,693 to 250,567 bytes at the same build timestamp: it now includes the shared pytest helper and the two tiny synthetic palette files needed by the previously self-contained tests. From a fresh unpacked archive, all 155 tests in `test_display_coordinates`, `test_display_ifd0`, `test_orientation_view` and `test_apng_sample_modes` passed on both the 10.0 and 13.0 hosts. The wheel built from this sdist passed installed Python, CLI and MCP checks. Use the checkout for the full suite: licensed AVIF inputs, generated example images/results, and benchmark inputs used by other suites (for example `test_avif_later`, `test_example_fixtures` and `test_viewport_overlap`) are not in the archive.

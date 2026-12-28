@@ -97,9 +97,11 @@ def test_malformed_classic_tiff_tag_not_identity(tmp_path,endian,orientation):
 
 @pytest.mark.parametrize("endian", ["<", ">"])
 @pytest.mark.parametrize("code", [None,1,6,8])
-def test_classic_tiff_valid_or_absent_matches_known_pixels(tmp_path,endian,code):
+def test_classic_tiff_valid_or_absent_matches_known_pixels(tmp_path,endian,code,retained_tiff_tag):
     p,raw=raw_tiff(tmp_path,endian,[] if code is None else [(3,1,code)])
     expected={None:raw,1:raw,6:np.rot90(raw,-1),8:np.rot90(raw,1)}[code]
+    if retained_tiff_tag(p, code, expected):
+        return
     ctx=load_context(str(p),composite_alpha=True,coordinate_frame="display")
     np.testing.assert_array_equal(np.asarray(ctx.visual_pil),expected)
     assert ctx.source_orientation["code"]==code
@@ -193,10 +195,12 @@ def test_actual_installed_cli_and_mcp_both_refuse(tmp_path,malformed):
         assert r["isError"] and "cannot read source EXIF orientation" in r["content"][0]["text"]
 
 
-def test_valid_classic_compressed_tiff_display(tmp_path):
+def test_valid_classic_compressed_tiff_display(tmp_path,retained_tiff_tag):
     data=np.zeros((24,40,3),np.uint8);data[:12,:18]=(120,10,240)
     e=Image.Exif();e[274]=6
     p=tmp_path/"compressed.tiff";Image.fromarray(data).save(p,exif=e,compression="tiff_lzw")
+    if retained_tiff_tag(p, 6, np.rot90(data, -1)):
+        return
     ctx=load_context(str(p),composite_alpha=True,coordinate_frame="display")
     np.testing.assert_array_equal(np.asarray(ctx.visual_pil),np.rot90(data,-1))
     assert ctx.source_orientation["applied_by"]=="tiff-decoder"

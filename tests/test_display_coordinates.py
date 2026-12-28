@@ -42,8 +42,10 @@ def source(tmp_path, fmt, code):
 
 @pytest.mark.parametrize("fmt",["JPEG","PNG","TIFF"])
 @pytest.mark.parametrize("code",range(1,9))
-def test_all_display_transforms_and_actual_crop(tmp_path,fmt,code):
+def test_all_display_transforms_and_actual_crop(tmp_path,fmt,code,retained_tiff_tag):
     p,raw=source(tmp_path,fmt,code);ref=transform(raw,code)
+    if retained_tiff_tag(p, code, ref):
+        return
     native=load_context(str(p),composite_alpha=True)
     ctx=load_context(str(p),composite_alpha=True,coordinate_frame="display")
     np.testing.assert_array_equal(np.asarray(ctx.visual_pil),ref)

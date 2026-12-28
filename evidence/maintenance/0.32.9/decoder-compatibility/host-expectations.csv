@@ -1,0 +1,53 @@
+test,pillow10_before,pillow10_after,pillow13_after
+tests.test_avif_host::test_installed_avif_reader_or_explicit_refusal,not present,passed,passed
+tests.test_avif_later::test_avif_selection_keeps_existing_caps_and_other_views,skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[1-colors-animated-12bpc-keyframes-0-2-3.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[1-colors-animated-8bpc-alpha-exif-xmp.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[1-colors-animated-8bpc.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[2-colors-animated-12bpc-keyframes-0-2-3.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[2-colors-animated-8bpc-alpha-exif-xmp.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[2-colors-animated-8bpc.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[3-colors-animated-12bpc-keyframes-0-2-3.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[3-colors-animated-8bpc-alpha-exif-xmp.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[3-colors-animated-8bpc.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[4-colors-animated-12bpc-keyframes-0-2-3.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[4-colors-animated-8bpc-alpha-exif-xmp.avif],skipped,skipped,passed
+tests.test_avif_later::test_selected_avif_matches_loaded_frame[4-colors-animated-8bpc.avif],skipped,skipped,passed
+tests.test_avif_scope::test_animated_avif_reports_only_decoder_frame_zero[source0-33],skipped,skipped,passed
+tests.test_avif_scope::test_animated_avif_reports_only_decoder_frame_zero[source1-167],skipped,skipped,passed
+tests.test_avif_scope::test_animated_avif_reports_only_decoder_frame_zero[source2-1000],skipped,skipped,passed
+tests.test_avif_scope::test_avif_cli_and_mcp_inline_crop,skipped,skipped,passed
+tests.test_avif_scope::test_avif_refusals,skipped,skipped,passed
+tests.test_avif_scope::test_decoder_pixels_and_still_scope,skipped,skipped,passed
+tests.test_avif_scope::test_pairwise_frame_scope_and_still_only_refusals,skipped,skipped,passed
+tests.test_display_coordinates::test_all_display_transforms_and_actual_crop[2-TIFF],failure,passed,passed
+tests.test_display_coordinates::test_all_display_transforms_and_actual_crop[3-TIFF],failure,passed,passed
+tests.test_display_coordinates::test_all_display_transforms_and_actual_crop[4-TIFF],failure,passed,passed
+tests.test_display_coordinates::test_all_display_transforms_and_actual_crop[5-TIFF],failure,passed,passed
+tests.test_display_coordinates::test_all_display_transforms_and_actual_crop[6-TIFF],failure,passed,passed
+tests.test_display_coordinates::test_all_display_transforms_and_actual_crop[7-TIFF],failure,passed,passed
+tests.test_display_coordinates::test_all_display_transforms_and_actual_crop[8-TIFF],failure,passed,passed
+tests.test_display_ifd0::test_classic_tiff_valid_or_absent_matches_known_pixels[6-<],failure,passed,passed
+tests.test_display_ifd0::test_classic_tiff_valid_or_absent_matches_known_pixels[6->],failure,passed,passed
+tests.test_display_ifd0::test_classic_tiff_valid_or_absent_matches_known_pixels[8-<],failure,passed,passed
+tests.test_display_ifd0::test_classic_tiff_valid_or_absent_matches_known_pixels[8->],failure,passed,passed
+tests.test_display_ifd0::test_valid_classic_compressed_tiff_display,failure,passed,passed
+tests.test_gray16_tiff::test_square_gray16_transpose_checks_pixels_not_just_dimensions[5],not present,passed,passed
+tests.test_gray16_tiff::test_square_gray16_transpose_checks_pixels_not_just_dimensions[6],not present,passed,passed
+tests.test_gray16_tiff::test_square_gray16_transpose_checks_pixels_not_just_dimensions[7],not present,passed,passed
+tests.test_gray16_tiff::test_square_gray16_transpose_checks_pixels_not_just_dimensions[8],not present,passed,passed
+tests.test_orientation_view::test_actual_cli_mcp_read_and_inline_crop_orientation_contract,failure,passed,passed
+tests.test_orientation_view::test_all_eight_orientation_metadata_frames_and_crop[2-TIFF],failure,passed,passed
+tests.test_orientation_view::test_all_eight_orientation_metadata_frames_and_crop[3-TIFF],failure,passed,passed
+tests.test_orientation_view::test_all_eight_orientation_metadata_frames_and_crop[4-TIFF],failure,passed,passed
+tests.test_orientation_view::test_all_eight_orientation_metadata_frames_and_crop[5-TIFF],failure,passed,passed
+tests.test_orientation_view::test_all_eight_orientation_metadata_frames_and_crop[6-TIFF],failure,passed,passed
+tests.test_orientation_view::test_all_eight_orientation_metadata_frames_and_crop[7-TIFF],failure,passed,passed
+tests.test_orientation_view::test_all_eight_orientation_metadata_frames_and_crop[8-TIFF],failure,passed,passed
+tests.test_orientation_view::test_compressed_tiff_decoder_orientation_matches_known_pixels[2],failure,passed,passed
+tests.test_orientation_view::test_compressed_tiff_decoder_orientation_matches_known_pixels[3],failure,passed,passed
+tests.test_orientation_view::test_compressed_tiff_decoder_orientation_matches_known_pixels[4],failure,passed,passed
+tests.test_orientation_view::test_compressed_tiff_decoder_orientation_matches_known_pixels[5],failure,passed,passed
+tests.test_orientation_view::test_compressed_tiff_decoder_orientation_matches_known_pixels[6],failure,passed,passed
+tests.test_orientation_view::test_compressed_tiff_decoder_orientation_matches_known_pixels[7],failure,passed,passed
+tests.test_orientation_view::test_compressed_tiff_decoder_orientation_matches_known_pixels[8],failure,passed,passed
