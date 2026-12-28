@@ -2,9 +2,9 @@
   "source_version": "0.32.9",
   "scope": "Linux Python 3.12.16, full extras; maximum missed statements and branch exits by shipped file. New files default to zero.",
   "totals": {
-    "covered_statements": 5309,
+    "covered_statements": 5312,
     "statements": 5742,
-    "covered_branch_exits": 2074,
+    "covered_branch_exits": 2077,
     "branch_exits": 2420
   },
   "files": {
@@ -173,8 +173,8 @@
       4
     ],
     "blindsight/tiff_pages.py": [
-      20,
-      19
+      17,
+      16
     ],
     "blindsight/viewport_overlap.py": [
       9,

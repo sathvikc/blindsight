@@ -29,13 +29,52 @@ MCP `describe_image`, `read_text` and `inspect_region` accept the same `page_ind
 {"source":"book.tif","page_index":150,"x0":0.2,"y0":0.2,"x1":0.8,"y1":0.8,"modules":["ocr"]}
 ```
 
-The JSON result has a `source_page` object containing the format, `ifd_index`, whether a next-directory pointer is present, and `coordinate_frame: "page-local-decoder-normalized"`. A nonzero next pointer is not proof another page can be decoded. Crop edges and fractions refer to the selected decoded page, including any orientation that Pillow applies; orientation and the selected page dimensions are reported as usual. Crops also carry `region.page_index` and `coordinate_frame: "crop-local-tiff-page"`. Do not pass those crops to the pairwise mapper. Use the same index for every question about that page.
+## What the answer means
 
-## Supported subset
+`source_page.ifd_index` identifies the directory you selected. Its coordinates
+refer to that decoded page, after any orientation adjustment Pillow applied.
+Crops identify the same page in `region.page_index` and use crop-local
+coordinates. Use the same index for follow-up questions. The pairwise mapper
+does not accept page-local crops.
 
-- Classic little- or big-endian, strip-based TIFF main directories; 1-bit monochrome or 8-bit gray/RGB/unassociated RGBA. Tested uncompressed, Group 4 fax with the required EOFB strip terminator, LZW, Deflate and PackBits. Only most-significant-bit-first FillOrder is supported. Native decoder orientation 1–8; nonopaque pixels use the normal white matte.
-- Explicit index 0–511, at most 32 MiB source bytes, 16 million pixels per visited directory, 512 entries per directory, 32,768 aggregate entries, 8 MiB aggregate tag payload sizes (4 KiB per ASCII field), up to 4,096 strips per directory and 65,536 in the prefix. Only the requested page is decoded. Earlier main-directory headers are inspected for bounded selection; later directories are not followed. All checked directory tables, out-of-line tag payloads and strip byte ranges must be mutually disjoint, including between pages. Shared/aliased ranges are unsupported even if a decoder permits them. The next pointer is checked only against the visited ranges; it does not validate the next directory.
-- Unsupported or out-of-range input fails instead of falling back to another page. BigTIFF, SubIFD pyramids, tiled and planar data, nonstandard/private tags, nested metadata, other sample types or compression, scientific axes, independent display/ICC options and later animation frames are out of scope. `coordinate_frame="native"` and `color_mode="decoded"` are required. `frame_index` remains the animation option. Defaults and pairwise operations are unchanged.
-- This is a bounded format adapter, not a TIFF validator or a guarantee that an untrusted compressed stream is safe or that unselected pages are valid. It does not certify OCR accuracy or original physical colors. A private in-memory copy redirects only directory pointers for Pillow, so the original file and pixel bytes are not changed. Source-copy memory overhead is additional to image decoding.
+`next_ifd_present: true` means a pointer follows this directory. It does **not**
+mean Blindsight counted the remaining pages or can read the next one.
 
-[Measured pixel parity, failure cases and performance](../../benchmark/tiff-pages/README.md).
+## Can I select this page?
+
+| Page in a classic TIFF | Explicit page selection |
+| --- | --- |
+| 1-bit monochrome, 8-bit gray or RGB, or 8-bit RGB with unassociated alpha | Supported with the strip layouts below. Partially transparent RGB is measured on white. |
+| A normal document page using the TIFF page flag | Supported; the flag does not change its pixels. |
+| Group 3 fax, gray + alpha, floating-point samples, or a reduced-resolution image flagged as such | Not supported, even if your image viewer opens it. |
+
+Blindsight checks directory headers from the first page through the one you
+request. Only the requested page is decoded. For example, you can select a
+supported first page followed by a Group 3 fax. Reverse the order and
+selecting the second page fails: the first directory is outside the supported
+subset. Blindsight never silently gives you a different page. If you need an
+unsupported page, export it explicitly with a trusted TIFF reader first;
+measurements then describe the exported file.
+
+## Format and size limits
+
+- Classic little- or big-endian TIFF with strips, most-significant-bit-first
+  fill order, and orientations 1–8. Supported compression: none, Group 4 fax
+  with the required EOFB strip terminator, LZW, Deflate and PackBits.
+- Index 0–511; file up to 32 MiB; up to 16 million pixels in each visited
+  directory. Limits on the visited prefix: 512 entries per directory, 32,768
+  entries total, 8 MiB of tag values, 4 KiB per ASCII field, 4,096 strips per
+  directory and 65,536 strips total.
+- Directory tables, external tag values and strips in that prefix must not
+  overlap. Unvisited directories are not validated. BigTIFF, SubIFD pyramids,
+  tiles, planar samples, nested metadata and nonstandard/private tags are not
+  supported.
+- Keep `coordinate_frame="native"` and `color_mode="decoded"`. Animation
+  frame selection and pairwise operations are separate.
+
+Blindsight redirects directory pointers in an in-memory copy; it does not
+modify your file. Budget for that copy as well as image decoding. These checks
+are not a full TIFF validator, a safety guarantee for compressed inputs, or
+proof of OCR accuracy or original physical colors.
+
+[Pixel checks and performance on published scans](../../benchmark/tiff-pages/README.md).

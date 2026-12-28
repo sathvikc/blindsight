@@ -1,0 +1,72 @@
+[
+  {
+    "mode": "RGBA",
+    "compression": "raw",
+    "subfile_type": null,
+    "imagemagick_selected_dimensions": "18x13",
+    "pillow_source_pixel": [
+      100,
+      50,
+      40,
+      128
+    ],
+    "cli_exit_code": 0,
+    "cli_and_mcp_result": [
+      177,
+      152,
+      147
+    ]
+  },
+  {
+    "mode": "L",
+    "compression": "raw",
+    "subfile_type": 2,
+    "imagemagick_selected_dimensions": "18x13",
+    "pillow_source_pixel": 120,
+    "cli_exit_code": 0,
+    "cli_and_mcp_result": [
+      120,
+      120,
+      120
+    ]
+  },
+  {
+    "mode": "1",
+    "compression": "group3",
+    "subfile_type": null,
+    "imagemagick_selected_dimensions": "18x13",
+    "pillow_source_pixel": 255,
+    "cli_exit_code": 1,
+    "cli_and_mcp_result": "unsupported TIFF page compression"
+  },
+  {
+    "mode": "LA",
+    "compression": "raw",
+    "subfile_type": null,
+    "imagemagick_selected_dimensions": "18x13",
+    "pillow_source_pixel": [
+      136,
+      128
+    ],
+    "cli_exit_code": 1,
+    "cli_and_mcp_result": "unsupported TIFF samples per pixel"
+  },
+  {
+    "mode": "F",
+    "compression": "raw",
+    "subfile_type": null,
+    "imagemagick_selected_dimensions": "18x13",
+    "pillow_source_pixel": 0.25,
+    "cli_exit_code": 1,
+    "cli_and_mcp_result": "unsupported TIFF sample layout"
+  },
+  {
+    "mode": "L",
+    "compression": "raw",
+    "subfile_type": 1,
+    "imagemagick_selected_dimensions": "18x13",
+    "pillow_source_pixel": 120,
+    "cli_exit_code": 1,
+    "cli_and_mcp_result": "unsupported TIFF page layout or orientation"
+  }
+]
