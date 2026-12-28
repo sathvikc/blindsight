@@ -1035,14 +1035,23 @@ def _handle_tools_call(params: dict[str, Any], *, structured=False, json_only=Fa
 
 
 def handle_message(message: Any, *, protocol_version: str | None = None) -> dict[str, Any] | None:
-    """Handle one decoded JSON-RPC message; ``None`` means nothing to send."""
-    if not isinstance(message, dict):
+    """Handle one decoded JSON-RPC message; None means nothing to send."""
+    if (not isinstance(message, dict) or message.get("jsonrpc") != "2.0"
+            or not isinstance(message.get("method"), str)):
         return _error(None, -32600, "invalid request")
 
-    method = message.get("method")
-    msg_id = message.get("id")
-    is_notification = "id" not in message
-    params = message.get("params") or {}
+    # Notifications are one-way. In particular, a missing initialize ID
+    # must not renegotiate an existing session, or invoke image tools.
+    if "id" not in message:
+        return None
+    method = message["method"]
+    msg_id = message["id"]
+    # MCP requires an integer or string ID (not null, bool or a fraction).
+    if type(msg_id) not in (int, str):
+        return _error(None, -32600, "request ID must be a string or integer")
+    params = message.get("params", {})
+    if not isinstance(params, dict):
+        return _error(msg_id, -32602, "params must be an object")
 
     structured = protocol_version == _STRUCTURED_PROTOCOL
     json_only = structured and _JSON_ONLY
@@ -1054,47 +1063,55 @@ def handle_message(message: Any, *, protocol_version: str | None = None) -> dict
         if method == "tools/list":
             return _result(msg_id, {"tools": _list_tools(json_only)})
         if method == "tools/call":
+            if not isinstance(params.get("name"), str):
+                return _error(msg_id, -32602, "tool name must be a string")
             try:
                 return _result(msg_id, _handle_tools_call(params, structured=structured, json_only=json_only))
             except KeyError as exc:
                 return _error(msg_id, -32602, f"unknown tool: {exc}")
-        if method and method.startswith("notifications/"):
-            return None
-        if is_notification:
-            return None
         return _error(msg_id, -32601, f"method not found: {method}")
-    except Exception as exc:  # pragma: no cover - last-resort guard
-        if is_notification:
-            return None
-        return _error(msg_id, -32603, f"internal error: {exc}")
+    except Exception:  # last-resort guard, not a tool processing error
+        return _error(msg_id, -32603, "internal server error")
+
+
+def _reject_json_constant(value: str) -> None:
+    raise ValueError(f"invalid JSON constant: {value}")
 
 
 def serve(stdin=None, stdout=None) -> int:
     """Run the newline-delimited JSON-RPC loop until stdin closes."""
-    stdin = stdin if stdin is not None else sys.stdin
+    # Read bytes on real stdio rather than letting a text wrapper replace,
+    # surrogate-escape or abort on malformed UTF-8 before frame recovery.
+    stdin = stdin if stdin is not None else getattr(sys.stdin, "buffer", sys.stdin)
     stdout = stdout if stdout is not None else sys.stdout
 
     def send(payload: dict[str, Any]) -> None:
-        stdout.write(json.dumps(payload, ensure_ascii=True) + "\n")
+        stdout.write(json.dumps(payload, ensure_ascii=True, allow_nan=False) + "\n")
         stdout.flush()
 
     protocol_version = None
     while raw := stdin.readline(_MAX_FRAME + 1):
         if len(raw) > _MAX_FRAME:
-            while raw and not raw.endswith("\n"):
+            newline = b"\n" if isinstance(raw, bytes) else "\n"
+            while raw and not raw.endswith(newline):
                 raw = stdin.readline(65536)
             send(_error(None, -32600, "request exceeds frame limit"))
             continue
-        raw = raw.strip()
-        if not raw:
-            continue
         try:
-            message = json.loads(raw)
-        except (ValueError, RecursionError) as exc:
-            send(_error(None, -32700, f"parse error: {exc}"))
+            if isinstance(raw, bytes):
+                raw = raw.decode("utf-8")
+            raw = raw.strip()
+            if not raw:
+                continue
+            message = json.loads(raw, parse_constant=_reject_json_constant)
+        except (ValueError, RecursionError):
+            send(_error(None, -32700, "parse error: invalid JSON or UTF-8"))
             continue
-        # A JSON-RPC batch is a list; MCP clients don't usually send them,
-        # but answering each entry is cheap and correct for the ones that do.
+        # Keep the server's existing line-per-response batch compatibility;
+        # an empty batch, however, is an invalid request.
+        if isinstance(message, list) and not message:
+            send(_error(None, -32600, "invalid request"))
+            continue
         for msg in message if isinstance(message, list) else [message]:
             response = handle_message(msg, protocol_version=protocol_version)
             if response is not None:

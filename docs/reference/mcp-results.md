@@ -45,6 +45,12 @@ Module-specific `data` is intentionally open because its optional fields depend 
 
 Coordinates retain their [operation-specific conventions](../guides/usage.md#output-budgets-and-crop-coordinates).
 
+## Request and transport errors
+
+Send one UTF-8 JSON-RPC 2.0 object per line. Use a string or integer request ID and object parameters; a one-way message without an ID gets no reply and does not invoke a tool or negotiate a session.
+
+Malformed JSON or UTF-8 returns a JSON-RPC parse error (-32700). An invalid request envelope or ID returns -32600; invalid method parameters return -32602. These protocol errors are separate from a successful tool response with isError set to true. The next valid request can still be served.
+
 ## Response size
 
 Native JSON carries two representations on the wire for compatibility. This increases response bytes and serialization work for explicit JSON requests but does not rerun image extraction.

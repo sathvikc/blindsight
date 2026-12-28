@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.10] — Unreleased
+
+### Fixed
+
+- The MCP stdio server now ignores one-way messages without invoking tools or changing negotiation. It rejects malformed request envelopes, IDs and parameters, and recovers after invalid JSON or UTF-8 without emitting invalid wire JSON. Valid requests and measurement results are unchanged.
+
 ## [0.32.9] — Unreleased
 
 ### Fixed
