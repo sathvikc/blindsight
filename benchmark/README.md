@@ -1,59 +1,38 @@
 # Benchmark
 
-This folder measures the project's two claims with no model API key required:
+Compare answers from a text descriptor with answers from the original image, and estimate input token counts separately. These scripts do not call a model.
 
-1. **Cost** — the text descriptor is much cheaper than sending the image.
-2. **Accuracy** — on *factual* questions, the descriptor answers about as well as
-   the real image; on *perceptual* questions it honestly cannot, and says so.
+## Reproduce the historical score
 
-The cost number is fully automated. The accuracy number needs a human in the
-loop (you paste prompts into whatever models you're comparing and grade the
-answers), because that is the only honest way to score open-ended answers.
+```sh
+python benchmark/score.py --scorecard benchmark/scorecard.csv
+```
 
-## Files
+The checked-in scorecard covers one graded pass on 11 images and 36 questions. The factual subset scored 25/27 for descriptors and 25.5/27 for images; these are historical results, not a general accuracy claim. Keep the original scorecard, ground truth and test sheet intact.
 
-| File | Role |
-|---|---|
-| `ground_truth.json` | The questions and correct answers, each tagged `factual` or `perceptual`. |
-| `run_benchmark.py`  | Generates `<name>.descriptor.txt` + `<name>.packet.txt` per image. |
-| `token_savings.py`  | **Cost.** Descriptor tokens (tiktoken) vs image tokens (OpenAI / Anthropic formulas). Run it directly. |
-| `make_test_sheet.py`| Builds `test_sheet.md` (readable worksheet) + `scorecard.csv` (blank grades) from the ground truth. |
-| `score.py`          | **Accuracy.** Tallies a filled-in `scorecard.csv` into the headline factual-vs-perceptual table. |
+## Run a new evaluation
 
-## Cost — run it now
+Choose a fresh output directory so prior grades are never overwritten:
 
-```bash
+```sh
+python benchmark/run_benchmark.py --images examples/images \
+    --out benchmark/out/run-1 --questions examples/questions.json
+python benchmark/make_test_sheet.py --ground-truth benchmark/ground_truth.json \
+    --results benchmark/out/run-1 --out benchmark/out/run-1
+# Grade each row in benchmark/out/run-1/scorecard.csv.
+python benchmark/score.py --scorecard benchmark/out/run-1/scorecard.csv
+```
+
+Use the same questions in both conditions. Record the models, settings and actual answers. Grade each answer as 1 (correct), 0.5 (partial) or 0 (wrong). Leave unanswered cells blank; the scorer shows separate counts and rejects invalid grades or question types. Incomplete counts do not establish a paired comparison.
+
+`make_test_sheet.py` defaults to `benchmark/out` and refuses to overwrite either grading artifact, even with an explicit output directory. Choose a new directory for every run.
+
+## Estimate input tokens
+
+```sh
 python benchmark/token_savings.py --images examples/images --results examples/results
 ```
 
-Prints a per-image table and a total. Over the 11 showcase images the descriptor
-path is 32% cheaper than the cheaper of the two image options — and small codes
-(QR, barcode) are deliberately shown as *negative* savings, because a tiny image
-is cheap to send and the honest comparison says so.
+The script retains the historical image-token formulas and counts descriptor text with o200k_base when tiktoken is installed (otherwise a rough character-count estimate). These are model-specific assumptions for reproducibility, not current pricing, billed token counts or a guarantee of savings. Some small images can use fewer tokens than their descriptors. Use matching image and descriptor files; cached descriptors may reflect an older extractor.
 
-## Accuracy — the graded loop
-
-```bash
-# 1. generate descriptors + packets (if not already in examples/results)
-python benchmark/run_benchmark.py --images examples/images \
-    --out examples/results --questions examples/questions.json
-
-# 2. build the worksheet and the blank scorecard
-python benchmark/make_test_sheet.py
-
-# 3. for each question, answer it twice and grade it in scorecard.csv:
-#    - descriptor_grade : answer from the descriptor text alone (text model)
-#    - image_grade      : answer from the real image (multimodal control)
-#    grade each 1 (correct) / 0.5 (partial) / 0 (wrong)
-
-# 4. tally
-python benchmark/score.py
-```
-
-One multimodal subscription covers both conditions: paste the packet for the
-text condition, attach the image for the control. No API credits required.
-
-The headline you care about is the **factual** row of `score.py`: if the
-descriptor scores high there while `token_savings.py` shows a large discount, the
-project's premise holds. The perceptual row is expected to be low — that is the
-tool being honest about when to fall back to real vision.
+See [benchmark evidence](../docs/reference/benchmarks.md) for the reported measurements and their limits.

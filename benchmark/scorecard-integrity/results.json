@@ -1,0 +1,14 @@
+{
+  "history_sha256": {
+    "scorecard.csv": "b008957631754d2829626bfe8dd312b55785ba64f6c134fbfcd1de8f685399d5",
+    "ground_truth.json": "b9e03c278aa99b3c72978ec89e90e31fa48c0fcee1fd68c639ba0631f95f27d0",
+    "test_sheet.md": "a055ea975500410774eb85e9dc904d9f7a9abdfa5ec98feaea3bb5271474d27f"
+  },
+  "historical_score": "factual        perceptual           overall\n--------------------------------------------------------------------------\ndescriptor (text)             93% (27)           11% (9)          72% (36)\nimage (control)               94% (27)          100% (9)          96% (36)\n--------------------------------------------------------------------------\ncells show mean score (n graded). 1=correct, 0.5=partial, 0=wrong.\nCounts are per condition, not necessarily paired. Token estimates are separate (token_savings.py).",
+  "fresh_blank_rows": 36,
+  "overwrite_refusals": 5,
+  "bad_grade_cells": 20,
+  "bad_types": 3,
+  "malformed_csv": 4,
+  "partial_grades": "pass"
+}

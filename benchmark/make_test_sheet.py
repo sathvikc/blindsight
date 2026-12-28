@@ -24,7 +24,7 @@ Usage:
     python benchmark/make_test_sheet.py \
         --ground-truth benchmark/ground_truth.json \
         --results examples/results \
-        --out benchmark
+        --out benchmark/out
 """
 
 from __future__ import annotations
@@ -32,6 +32,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import shlex
 import sys
 from pathlib import Path
 
@@ -92,12 +93,13 @@ def _write_test_sheet(out: Path, ground_truth: dict, results_dir: Path) -> None:
             lines.append(f"| {i} | {q['type']} | {qt} | {at} |")
         lines.append("")
 
-    (out / "test_sheet.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    with (out / "test_sheet.md").open("x", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
 
 
 def _write_scorecard(out: Path, ground_truth: dict) -> None:
     path = out / "scorecard.csv"
-    with path.open("w", newline="", encoding="utf-8") as fh:
+    with path.open("x", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
         writer.writerow([
             "image", "q_index", "type", "question", "correct_answer",
@@ -117,7 +119,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--ground-truth", default="benchmark/ground_truth.json")
     parser.add_argument("--results", default="examples/results")
-    parser.add_argument("--out", default="benchmark")
+    parser.add_argument("--out", default="benchmark/out", help="fresh output directory; existing artifacts are never overwritten")
     args = parser.parse_args(argv)
 
     gt_path = Path(args.ground_truth)
@@ -127,17 +129,27 @@ def main(argv: list[str] | None = None) -> int:
     ground_truth = _load_ground_truth(gt_path)
     results_dir = Path(args.results)
     out = Path(args.out)
-    out.mkdir(parents=True, exist_ok=True)
-
-    _write_test_sheet(out, ground_truth, results_dir)
-    _write_scorecard(out, ground_truth)
+    # Check both names before writing either. Exclusive creation also refuses
+    # a file created by a competing run after this check.
+    for name in ("test_sheet.md", "scorecard.csv"):
+        target = out / name
+        if target.exists() or target.is_symlink():
+            print(f"error: {target} already exists; choose a fresh --out directory", file=sys.stderr)
+            return 1
+    try:
+        out.mkdir(parents=True, exist_ok=True)
+        _write_test_sheet(out, ground_truth, results_dir)
+        _write_scorecard(out, ground_truth)
+    except OSError as exc:
+        print(f"error: could not create fresh grading files: {exc}", file=sys.stderr)
+        return 1
 
     n_images = len(ground_truth)
     n_q = sum(len(v) for v in ground_truth.values())
     print(f"Wrote {out / 'test_sheet.md'} and {out / 'scorecard.csv'} "
           f"({n_images} images, {n_q} questions).")
     print("Fill descriptor_grade and image_grade in scorecard.csv (1 / 0 / 0.5), "
-          "then run: python benchmark/score.py")
+          f"then run: python benchmark/score.py --scorecard {shlex.quote(str(out / 'scorecard.csv'))}")
     return 0
 
 

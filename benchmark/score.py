@@ -2,17 +2,12 @@
 """Tally a filled-in scorecard into the benchmark's headline numbers.
 
 Reads ``scorecard.csv`` (produced by make_test_sheet.py and graded by you) and
-prints the result the project actually claims: how the descriptor-only path
-compares to the real-image control, split by whether the question was *factual*
-or *perceptual*.
+reports the measured scores separately for factual and perceptual questions.
+The counts are per condition: a missing grade is not a wrong answer and does
+not establish a paired comparison. Costs are a separate measurement.
 
-The thesis is **not** "text beats vision". It is "on the factual subset, text is
-~as good as vision for a fraction of the cost". So the factual-row accuracy is
-the number that matters; the perceptual row is expected to be low and is there to
-prove the tool is honest about its ceiling.
-
-Grades per cell: 1 (correct), 0 (wrong), 0.5 (partial). Blank cells are treated
-as ungraded and skipped (and reported), so a partially graded sheet still tallies.
+Grades per cell: 1 (correct), 0 (wrong), 0.5 (partial). Blank cells are ungraded.
+Unknown categories and invalid nonblank grades cause the entire tally to fail.
 
 Usage:
     python benchmark/score.py                       # reads benchmark/scorecard.csv
@@ -25,17 +20,20 @@ import argparse
 import csv
 import sys
 from pathlib import Path
+from decimal import Decimal, InvalidOperation
 
 
 def _parse_grade(raw: str):
-    raw = (raw or "").strip()
+    raw = raw.strip()
     if raw == "":
         return None
     try:
-        val = float(raw)
-    except ValueError:
-        return None
-    return val
+        val = Decimal(raw)
+    except InvalidOperation:
+        raise ValueError("expected 0, 0.5, 1 or a blank cell") from None
+    if not val.is_finite() or val not in (Decimal(0), Decimal("0.5"), Decimal(1)):
+        raise ValueError("expected 0, 0.5, 1 or a blank cell")
+    return float(val)
 
 
 def _pct(num: float, den: float) -> str:
@@ -64,20 +62,34 @@ def main(argv: list[str] | None = None) -> int:
     ungraded = {"descriptor": 0, "image": 0}
     total_rows = 0
 
-    with path.open(newline="", encoding="utf-8") as fh:
-        for row in csv.DictReader(fh):
-            total_rows += 1
-            qtype = (row.get("type") or "").strip()
-            if qtype not in buckets:
-                qtype = "factual"
-            for cond, col in (("descriptor", "descriptor_grade"),
-                              ("image", "image_grade")):
-                grade = _parse_grade(row.get(col, ""))
-                if grade is None:
-                    ungraded[cond] += 1
-                    continue
-                buckets[qtype][cond][0] += 1
-                buckets[qtype][cond][1] += grade
+    try:
+        with path.open(newline="", encoding="utf-8") as fh:
+            reader = csv.DictReader(fh, strict=True)
+            required = {"type", "descriptor_grade", "image_grade"}
+            fields = reader.fieldnames or []
+            if not required.issubset(fields) or len(set(fields)) != len(fields):
+                raise ValueError("missing or duplicate scorecard columns")
+            for row in reader:
+                total_rows += 1
+                if None in row or any(value is None for value in row.values()):
+                    raise ValueError(f"CSV line {reader.line_num}: wrong number of cells")
+                qtype = row["type"].strip()
+                if qtype not in buckets:
+                    raise ValueError(f"CSV line {reader.line_num}: unknown question type {qtype!r}")
+                for cond, col in (("descriptor", "descriptor_grade"),
+                                  ("image", "image_grade")):
+                    try:
+                        grade = _parse_grade(row[col])
+                    except ValueError as exc:
+                        raise ValueError(f"CSV line {reader.line_num}, {col}: {exc}") from None
+                    if grade is None:
+                        ungraded[cond] += 1
+                        continue
+                    buckets[qtype][cond][0] += 1
+                    buckets[qtype][cond][1] += grade
+    except (OSError, csv.Error, ValueError) as exc:
+        print(f"error: {path}: {exc}", file=sys.stderr)
+        return 1
 
     def line(label: str, cond: str) -> str:
         cells = []
@@ -104,14 +116,8 @@ def main(argv: list[str] | None = None) -> int:
               f"image: {ungraded['image']} (of {total_rows} questions each). "
               f"Fill them in scorecard.csv for a complete tally.")
 
-    # The headline sentence.
-    f = buckets["factual"]["descriptor"]
-    if f[0]:
-        print()
-        print(f"Headline: on the {int(f[0])} graded factual questions, the "
-              f"descriptor-only path scored {_pct(f[1], f[0])} — "
-              "at roughly half the token cost of sending the image "
-              "(see token_savings.py).")
+    print("Counts are per condition, not necessarily paired. "
+          "Token estimates are separate (token_savings.py).")
     return 0
 
 

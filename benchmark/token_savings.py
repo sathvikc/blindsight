@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Measure the token cost of the descriptor versus sending the raw image.
+"""Compare token-count estimates under the original benchmark assumptions.
 
 This is the *cost* half of the benchmark and it needs no model API. It compares,
 per image:
 
   * descriptor tokens  — the actual text Blindsight produces, counted locally
-                         with tiktoken (the o200k_base encoding used by current
-                         GPT-4o / 4.1 class models).
-  * image tokens       — what a multimodal model would charge to ingest the same
-                         image, using each vendor's published formula:
+                         with tiktoken (the historical o200k_base encoding; falls back to
+                         a rough four-characters-per-token estimate).
+  * image tokens       — the historical image token formulas retained here
+                         for reproducibility (not current billing):
                            - OpenAI  : 85 base + 170 per 512px tile, after the
                                        documented resize (fit 2048, then shortest
                                        side to 768).
                            - Anthropic: ~ (width * height) / 750.
 
 The descriptor's *accuracy* is scored separately (score.py). This script only
-answers "how much cheaper is the text path", which is the project's premise.
+compares estimated input token counts, not prices or accuracy.
 
 Usage:
     python benchmark/token_savings.py --images examples/images
@@ -98,6 +98,12 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     results_dir = Path(args.results) if args.results else None
 
+    try:
+        import tiktoken  # noqa: F401
+        text_method = "o200k_base"
+    except ImportError:
+        text_method = "rough estimate (4 characters/token)"
+
     rows = []
     tot_desc = tot_oai = tot_anthropic = 0
     for image_path in sorted(images_dir.iterdir()):
@@ -120,6 +126,7 @@ def main(argv: list[str] | None = None) -> int:
     name_w = max(len(r[0]) for r in rows + [("image", "", 0, 0, 0)])
     header = (f"{'image':<{name_w}}  {'size':>9}  {'descriptor':>10}  "
               f"{'OpenAI img':>10}  {'Anthr img':>9}  {'savings':>8}")
+    print(f"Descriptor count: {text_method}; image counts: historical formulas (not billing).")
     print(header)
     print("-" * len(header))
     for name, size, d, o, a in rows:
@@ -137,9 +144,8 @@ def main(argv: list[str] | None = None) -> int:
     print()
     print(f"Across {n} images, the descriptor path uses {tot_desc} tokens versus "
           f"{tot_oai} (OpenAI) / {tot_anthropic} (Anthropic) for the raw images.")
-    print(f"That is a {tot_savings:.0%} reduction against the cheaper image option "
-          f"— before counting that text-only endpoints are cheaper per token too.")
-    print("Note: this is input-context cost only; accuracy is scored separately "
+    print(f"Estimated token-count difference: {tot_savings:.0%} reduction against the lower image-token total (negative means more tokens).")
+    print("Note: this estimates only input tokens, not price or accuracy; scores are separate "
           "(see score.py).")
     return 0
 
