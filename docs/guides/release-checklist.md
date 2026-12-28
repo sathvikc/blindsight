@@ -42,3 +42,5 @@ Build into a clean `dist/` containing one wheel and one source archive. On Ubunt
 - A changed line or branch exit is missed when compared to the previous Git commit. On a first push with no predecessor, only the package and file rules apply.
 
 Investigate an unexpected gap before adjusting the checked-in baseline. Nothing in the package is excluded, including optional-reader guards. Coverage measures the pytest interpreter; the additional installed-binary checks do not inflate its count. These are regression checks, not proof of release readiness.
+
+Floating Python versions do not check the oldest declared dependencies. When changing image loading, use the [same-file decoder comparison](../../evidence/maintenance/0.32.9/decoder-compatibility/README.md) or test the relevant older decoder directly. Report precise refusals and incorrect outputs separately.

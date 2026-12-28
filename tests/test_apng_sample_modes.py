@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import io
 import json
+from pathlib import Path
 import struct
 
 import numpy as np
@@ -94,10 +95,9 @@ def test_case_pixels_frame_and_local_crop(tmp_path, mode, color_type, key, sampl
     assert absent["isError"] and "structuredContent" not in absent
 
 @pytest.mark.parametrize("bits", [2, 4])
-def test_valid_lower_depth_palette_animation_is_refused_not_approximated(tmp_path, bits):
-    src = tmp_path / "low-depth.png"
-    _, _, key, samples, _ = CASES[2]
-    encode(src, "P", key, samples, palette_bits=bits)
+def test_valid_lower_depth_palette_animation_is_refused_not_approximated(bits):
+    # Use fixed inputs: Pillow 10.0 reads them but cannot encode them.
+    src = Path(__file__).parent / "fixtures" / "apng-palettes" / f"palette-{bits}.png"
     assert dict(chunks(src))[b"IHDR"][8:10] == bytes([bits, 3])
     # The file is a real readable APNG, not a truncated or broken-file fixture.
     with Image.open(src) as animation:

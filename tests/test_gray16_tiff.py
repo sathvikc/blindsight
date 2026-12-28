@@ -56,21 +56,37 @@ def test_tiff16_native_and_display_crop(tmp_path,code):
                   b"".join(struct.pack("<HHI",tag,kind,1)+
                            (struct.pack("<H",v)+b"\0\0" if kind==3 else struct.pack("<I",v))
                            for tag,kind,v in entries)+b"\0"*4+s.astype("<u2").tobytes())
-    if code in (5,6,7,8):
-        # The raw rectangular TIFF path on some Pillow builds cannot
-        # establish orientation. Preserve refusal; compressed TIFF uses the
-        # separately verified libtiff path for these orientations.
+    expected_samples = oriented(s, code)
+    expected_size = (expected_samples.shape[1], expected_samples.shape[0])
+    if code in (5, 6, 7, 8):
+        # Some raw TIFF decoders cannot transpose rectangular gray16 samples.
+        # Check their observable post-load state, never skip a refusal.
         with Image.open(p) as raw:
             raw.load()
-            decoder_verified = raw.size == (h,w) and raw.getexif().get(274) is None
-        if not decoder_verified:
-            with pytest.raises(ValueError,match="orientation"):
-                extract(p,modules=MODULES)
-        else:
-            ctx=load_context(p,composite_alpha=True)
+            raw_closed_scope = raw.size == expected_size and raw.getexif().get(274) is None
+        if raw_closed_scope:
+            ctx = load_context(p, composite_alpha=True)
             with ctx.pil:
-                np.testing.assert_array_equal(ctx.rgb,expected(oriented(s,code)))
-        Image.fromarray(s).save(p,tiffinfo={274:code},compression="tiff_adobe_deflate")
+                np.testing.assert_array_equal(ctx.rgb, expected(expected_samples))
+        else:
+            with pytest.raises(ValueError, match="cannot verify decoder-applied TIFF orientation"):
+                extract(p, modules=MODULES)
+        Image.fromarray(s).save(p, tiffinfo={274: code}, compression="tiff_adobe_deflate")
+
+    # Pillow 10.0 keeps the nonidentity tag after transforming real pixels.
+    # Dimensions alone cannot prove whether a mirror was applied. Exercise the
+    # public safe refusal for overview and crop, rather than weakening the guard.
+    with Image.open(p) as selected:
+        selected.load()
+        retained_tag = selected.getexif().get(274)
+    if code != 1 and retained_tag is not None:
+        assert retained_tag == code
+        for frame in ("native", "display"):
+            with pytest.raises(ValueError, match="cannot verify decoder-applied TIFF orientation"):
+                extract(p, modules=MODULES, coordinate_frame=frame)
+            with pytest.raises(ValueError, match="cannot verify decoder-applied TIFF orientation"):
+                _extract_from_source(str(p), modules=MODULES, crop=(.125, .2, .875, .8), coordinate_frame=frame)
+        return
     ref=Image.fromarray(expected(oriented(s,code)))
     q=tmp_path/"proxy.png"
     ref.save(q)
@@ -96,3 +112,37 @@ def test_multi_page_legacy_unchanged(tmp_path):
         np.testing.assert_array_equal(c.rgb,np.asarray(c.pil.convert("RGB")))
     with pytest.raises(ValueError,match="sample layout"):
         extract(p,modules=["stats"],page_index=1)
+
+
+@pytest.mark.parametrize("code", [5, 6, 7, 8])
+def test_square_gray16_transpose_checks_pixels_not_just_dimensions(tmp_path, code):
+    # A missing transform can never be detected by comparing a square's size.
+    # Distinct row/column values expose a mirror, transpose or double rotation.
+    side = 11
+    stored = (np.arange(side * side, dtype=np.uint16).reshape(side, side) * 341)
+    target = expected(oriented(stored, code))
+    assert not np.array_equal(target, expected(stored))
+    path = tmp_path / "square.tif"
+    Image.fromarray(stored).save(path, compression="raw", tiffinfo={274: code})
+    with Image.open(path) as decoder:
+        decoder.load()
+        assert decoder.size == (side, side)
+        retained_tag = decoder.getexif().get(274)
+    if retained_tag is not None:
+        assert retained_tag == code
+        with pytest.raises(ValueError, match="cannot verify decoder-applied TIFF orientation"):
+            extract(path, modules=["stats"])
+        return
+
+    measured = load_context(path, composite_alpha=True)
+    with measured.pil:
+        np.testing.assert_array_equal(measured.rgb, target)
+    # Whole-image color counts cannot distinguish these rotations either.
+    # Use a supported off-diagonal 4×4 crop to expose a swapped axis.
+    result = _extract_from_source(
+        str(path), modules=["stats"], crop=(4 / side, 0, 8 / side, 4 / side),
+    ).to_json()
+    assert result["region"]["box_pixels"] == [4, 0, 8, 4]
+    channels = result["modules"]["stats"]["data"]["channels"]
+    np.testing.assert_allclose([channels[c]["mean"] for c in "rgb"],
+                               target[:4, 4:8].mean(axis=(0, 1)), atol=0.051)

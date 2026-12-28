@@ -1,0 +1,30 @@
+{
+  "pillow_versions": [
+    "10.0.0",
+    "10.4.0",
+    "11.3.0",
+    "13.0.0"
+  ],
+  "identical_results": {
+    "2": {
+      "sha256": "9cc3e94f2cf97f6c2d9447fa024e8421ca1537eb0c9e50baff1aed626cb48276",
+      "seed_pixel": [
+        70,
+        80,
+        90,
+        255
+      ],
+      "result": "unsupported selected APNG: canvas, sample depth, color type or interlace outside supported scope"
+    },
+    "4": {
+      "sha256": "f4169ea08cf52c0965c349d518eba439a648ba8485f3b0b97d3352e7ee38837f",
+      "seed_pixel": [
+        70,
+        80,
+        90,
+        255
+      ],
+      "result": "unsupported selected APNG: canvas, sample depth, color type or interlace outside supported scope"
+    }
+  }
+}

@@ -8,6 +8,8 @@ blindsight ldem_4_uint.tif -m stats,colors -f json
 
 On NASA's actual unsigned TIFF lunar displacement map, 1,036,800 white pixels became zero white pixels; the measured proxy has 150 distinct gray values instead of one. Original unsigned samples 2,243–41,008 map to codes 9–160. This is a description of the numeric **RGB8 proxy**, not the Moon's appearance, physical elevation, lighting, calibrated scientific intensity, gamma or ICC rendering. For a specific tone curve or scientific visualization, provide your own RGB8 proxy.
 
+**What if an oriented TIFF is refused?** Some Pillow builds keep the original orientation tag after rotating the pixels; others return an unexpected raster for specific rectangular raw files. BlindSight refuses when it cannot establish the coordinate frame. The [same-file comparison on four decoder builds](../../evidence/maintenance/0.32.9/decoder-compatibility/README.md) shows both outcomes and the limits of a simple version recommendation.
+
 ## Scope
 
 The existing Pillow decoder must retain an unsigned 16-bit mode, with matching one-sample, 16-bit MINISBLACK metadata (unsigned SampleFormat or its standard default), no extra samples/alpha or transparency, and no reported second image. This is not TIFF validation or a new decoder. Existing decoder orientation is retained exactly; no second rotation. Native BigTIFF decoding that already works may use this sample mapping, but the explicit display mode still refuses BigTIFF.
