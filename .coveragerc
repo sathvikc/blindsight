@@ -1,0 +1,10 @@
+[run]
+branch = True
+source = blindsight
+
+[report]
+# Keep defensive branches and optional-dependency guards in the denominator.
+# Coverage.py's built-in structural handling of constant branches still applies.
+exclude_lines =
+partial_branches =
+precision = 2

@@ -1,0 +1,394 @@
+{
+  "source": "f7c2113ecd1b70df1c857b9a4dd444d8300f907e",
+  "python": "3.12.16",
+  "coverage_py": "7.18.1",
+  "suite": {
+    "passed": 1736,
+    "skipped": 0,
+    "warnings": 13
+  },
+  "default": {
+    "covered_lines": 5258,
+    "num_statements": 5703,
+    "percent_covered": 90.01846153846154,
+    "percent_covered_display": "90",
+    "missing_lines": 445,
+    "excluded_lines": 36,
+    "percent_statements_covered": 92.19708925127127,
+    "percent_statements_covered_display": "92",
+    "num_branches": 2422,
+    "num_partial_branches": 320,
+    "covered_branches": 2056,
+    "missing_branches": 366,
+    "percent_branches_covered": 84.88852188274154,
+    "percent_branches_covered_display": "85"
+  },
+  "all_source": {
+    "covered_lines": 5258,
+    "num_statements": 5739,
+    "percent_covered": 89.59941198088939,
+    "percent_covered_display": "89.60",
+    "missing_lines": 481,
+    "excluded_lines": 0,
+    "percent_statements_covered": 91.6187489109601,
+    "percent_statements_covered_display": "91.62",
+    "num_branches": 2424,
+    "num_partial_branches": 320,
+    "covered_branches": 2056,
+    "missing_branches": 368,
+    "percent_branches_covered": 84.81848184818482,
+    "percent_branches_covered_display": "84.82"
+  },
+  "by_file": {
+    "blindsight/__init__.py": {
+      "covered_statements": 11,
+      "statements": 11,
+      "covered_branches": 0,
+      "branches": 0,
+      "historically_excluded": []
+    },
+    "blindsight/__main__.py": {
+      "covered_statements": 0,
+      "statements": 3,
+      "covered_branches": 0,
+      "branches": 2,
+      "historically_excluded": []
+    },
+    "blindsight/animation.py": {
+      "covered_statements": 148,
+      "statements": 164,
+      "covered_branches": 76,
+      "branches": 90,
+      "historically_excluded": []
+    },
+    "blindsight/apng.py": {
+      "covered_statements": 149,
+      "statements": 182,
+      "covered_branches": 67,
+      "branches": 100,
+      "historically_excluded": []
+    },
+    "blindsight/cli.py": {
+      "covered_statements": 121,
+      "statements": 156,
+      "covered_branches": 27,
+      "branches": 36,
+      "historically_excluded": []
+    },
+    "blindsight/color_management.py": {
+      "covered_statements": 174,
+      "statements": 206,
+      "covered_branches": 84,
+      "branches": 108,
+      "historically_excluded": []
+    },
+    "blindsight/color_regions.py": {
+      "covered_statements": 100,
+      "statements": 110,
+      "covered_branches": 34,
+      "branches": 42,
+      "historically_excluded": []
+    },
+    "blindsight/colornames.py": {
+      "covered_statements": 48,
+      "statements": 49,
+      "covered_branches": 27,
+      "branches": 28,
+      "historically_excluded": []
+    },
+    "blindsight/context.py": {
+      "covered_statements": 339,
+      "statements": 372,
+      "covered_branches": 126,
+      "branches": 154,
+      "historically_excluded": []
+    },
+    "blindsight/descriptor.py": {
+      "covered_statements": 229,
+      "statements": 233,
+      "covered_branches": 114,
+      "branches": 118,
+      "historically_excluded": []
+    },
+    "blindsight/diagram_words.py": {
+      "covered_statements": 100,
+      "statements": 107,
+      "covered_branches": 49,
+      "branches": 56,
+      "historically_excluded": []
+    },
+    "blindsight/extractor.py": {
+      "covered_statements": 101,
+      "statements": 102,
+      "covered_branches": 27,
+      "branches": 28,
+      "historically_excluded": []
+    },
+    "blindsight/formatter.py": {
+      "covered_statements": 82,
+      "statements": 82,
+      "covered_branches": 36,
+      "branches": 36,
+      "historically_excluded": []
+    },
+    "blindsight/geometry.py": {
+      "covered_statements": 19,
+      "statements": 20,
+      "covered_branches": 9,
+      "branches": 10,
+      "historically_excluded": []
+    },
+    "blindsight/image_changes.py": {
+      "covered_statements": 130,
+      "statements": 139,
+      "covered_branches": 38,
+      "branches": 48,
+      "historically_excluded": []
+    },
+    "blindsight/image_occurrences.py": {
+      "covered_statements": 110,
+      "statements": 118,
+      "covered_branches": 38,
+      "branches": 44,
+      "historically_excluded": [
+        17,
+        18
+      ]
+    },
+    "blindsight/image_relation.py": {
+      "covered_statements": 240,
+      "statements": 262,
+      "covered_branches": 91,
+      "branches": 108,
+      "historically_excluded": []
+    },
+    "blindsight/layout.py": {
+      "covered_statements": 77,
+      "statements": 80,
+      "covered_branches": 27,
+      "branches": 30,
+      "historically_excluded": []
+    },
+    "blindsight/mcp_schemas.py": {
+      "covered_statements": 44,
+      "statements": 44,
+      "covered_branches": 0,
+      "branches": 0,
+      "historically_excluded": []
+    },
+    "blindsight/mcp_server.py": {
+      "covered_statements": 471,
+      "statements": 529,
+      "covered_branches": 195,
+      "branches": 226,
+      "historically_excluded": [
+        1058,
+        1059,
+        1060,
+        1061,
+        1103,
+        1104
+      ]
+    },
+    "blindsight/modules/__init__.py": {
+      "covered_statements": 10,
+      "statements": 10,
+      "covered_branches": 2,
+      "branches": 2,
+      "historically_excluded": []
+    },
+    "blindsight/modules/codes.py": {
+      "covered_statements": 216,
+      "statements": 232,
+      "covered_branches": 104,
+      "branches": 120,
+      "historically_excluded": [
+        23,
+        24
+      ]
+    },
+    "blindsight/modules/colors.py": {
+      "covered_statements": 100,
+      "statements": 101,
+      "covered_branches": 26,
+      "branches": 28,
+      "historically_excluded": []
+    },
+    "blindsight/modules/containment.py": {
+      "covered_statements": 116,
+      "statements": 138,
+      "covered_branches": 45,
+      "branches": 62,
+      "historically_excluded": [
+        19,
+        20
+      ]
+    },
+    "blindsight/modules/control_marks.py": {
+      "covered_statements": 292,
+      "statements": 296,
+      "covered_branches": 145,
+      "branches": 160,
+      "historically_excluded": [
+        19,
+        20
+      ]
+    },
+    "blindsight/modules/diagram.py": {
+      "covered_statements": 193,
+      "statements": 206,
+      "covered_branches": 72,
+      "branches": 84,
+      "historically_excluded": [
+        20,
+        21
+      ]
+    },
+    "blindsight/modules/exif.py": {
+      "covered_statements": 35,
+      "statements": 35,
+      "covered_branches": 10,
+      "branches": 10,
+      "historically_excluded": []
+    },
+    "blindsight/modules/faces.py": {
+      "covered_statements": 31,
+      "statements": 47,
+      "covered_branches": 7,
+      "branches": 14,
+      "historically_excluded": [
+        20,
+        21
+      ]
+    },
+    "blindsight/modules/indexed_color.py": {
+      "covered_statements": 45,
+      "statements": 46,
+      "covered_branches": 3,
+      "branches": 4,
+      "historically_excluded": []
+    },
+    "blindsight/modules/ocr.py": {
+      "covered_statements": 240,
+      "statements": 252,
+      "covered_branches": 89,
+      "branches": 96,
+      "historically_excluded": [
+        57,
+        58,
+        59,
+        370,
+        371
+      ]
+    },
+    "blindsight/modules/page_outline.py": {
+      "covered_statements": 140,
+      "statements": 151,
+      "covered_branches": 51,
+      "branches": 62,
+      "historically_excluded": []
+    },
+    "blindsight/modules/regions.py": {
+      "covered_statements": 91,
+      "statements": 103,
+      "covered_branches": 25,
+      "branches": 34,
+      "historically_excluded": [
+        40,
+        41
+      ]
+    },
+    "blindsight/modules/scoped_diagram.py": {
+      "covered_statements": 71,
+      "statements": 79,
+      "covered_branches": 27,
+      "branches": 32,
+      "historically_excluded": []
+    },
+    "blindsight/modules/shapes.py": {
+      "covered_statements": 63,
+      "statements": 68,
+      "covered_branches": 20,
+      "branches": 24,
+      "historically_excluded": [
+        22,
+        23
+      ]
+    },
+    "blindsight/modules/stats.py": {
+      "covered_statements": 28,
+      "statements": 28,
+      "covered_branches": 4,
+      "branches": 4,
+      "historically_excluded": []
+    },
+    "blindsight/modules/structure.py": {
+      "covered_statements": 43,
+      "statements": 47,
+      "covered_branches": 12,
+      "branches": 14,
+      "historically_excluded": [
+        21,
+        22
+      ]
+    },
+    "blindsight/modules/tables.py": {
+      "covered_statements": 141,
+      "statements": 155,
+      "covered_branches": 44,
+      "branches": 52,
+      "historically_excluded": [
+        23,
+        24,
+        29,
+        30,
+        31
+      ]
+    },
+    "blindsight/plugins.py": {
+      "covered_statements": 34,
+      "statements": 37,
+      "covered_branches": 11,
+      "branches": 14,
+      "historically_excluded": []
+    },
+    "blindsight/region_mapping.py": {
+      "covered_statements": 168,
+      "statements": 190,
+      "covered_branches": 86,
+      "branches": 98,
+      "historically_excluded": []
+    },
+    "blindsight/region_retention.py": {
+      "covered_statements": 95,
+      "statements": 102,
+      "covered_branches": 42,
+      "branches": 50,
+      "historically_excluded": []
+    },
+    "blindsight/relations.py": {
+      "covered_statements": 115,
+      "statements": 119,
+      "covered_branches": 52,
+      "branches": 56,
+      "historically_excluded": []
+    },
+    "blindsight/tiff_pages.py": {
+      "covered_statements": 145,
+      "statements": 165,
+      "covered_branches": 59,
+      "branches": 78,
+      "historically_excluded": []
+    },
+    "blindsight/viewport_overlap.py": {
+      "covered_statements": 153,
+      "statements": 163,
+      "covered_branches": 55,
+      "branches": 62,
+      "historically_excluded": [
+        18,
+        19
+      ]
+    }
+  }
+}

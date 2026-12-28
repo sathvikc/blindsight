@@ -33,6 +33,6 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Plugins](reference/plugins.md): explicit opt-in for trusted third-party code.
 - [Benchmarks](reference/benchmarks.md): results and limitations, with reproducible methods.
 - [Design principles](design/PRINCIPLES.md) and [architecture](ARCHITECTURE.md): developer reference.
-- [Changelog](../CHANGELOG.md).
+- [Changelog](../CHANGELOG.md) and [release checklist](guides/release-checklist.md).
 
 If an answer depends on perception or an exact fact that the extractor did not measure, inspect the source image instead. A result being unavailable, omitted or empty is not proof that something does not exist.

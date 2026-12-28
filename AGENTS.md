@@ -10,14 +10,14 @@ Blindsight extracts measured facts from images on a local CPU. It never infers i
 
 ```bash
 python3.12 -m venv .venv && source .venv/bin/activate
-pip install -e ".[ocr,dev]"
+pip install -e ".[ocr,codes,dev]"
 python -m pytest tests/ -q
 python -m blindsight examples/images/qr_code.png
 python -m blindsight.mcp_server
 python examples/regenerate.py  # only after an intentional output change
 ```
 
-For OCR, install the separate Tesseract binary. Optional ZXing-C++ needs `.[codes]` and explicit selection. CI checks Python 3.10 and 3.12 and uses headless OpenCV. Do not rely on GUI calls. No virtual environment is committed.
+For OCR, install the separate Tesseract binary. Optional ZXing-C++ needs `.[codes]` and explicit selection. CI checks Python 3.10 and 3.12 with the declared OpenCV dependency. The wheel check installs the base package without extras. Do not rely on GUI calls. No virtual environment is committed.
 
 ## Hard constraints
 
@@ -75,6 +75,8 @@ Built-ins register in `modules/__init__.py`. External packages use the `blindsig
 Do not edit graded `benchmark/scorecard.csv` or overwrite historical data. Freeze new cases, maintain attribution and separate tests from exposed tuning examples. Do not hand-edit `examples/results/*.txt`; regenerate deliberately with `examples/regenerate.py` only when output changes and explain it. Report which tests ran and which checks could not be verified.
 
 ## Quality gates
+
+Follow the [release checklist](docs/guides/release-checklist.md) for the coverage and installed-package commands. When fixing a bug, test what failed and related inputs where the fix must not change behavior. Keep proof and release decisions in `evidence/releases/`, outside the package.
 
 Run the full pytest suite before committing. Use real MCP frames for protocol changes and actual installed-package entry points for CLI/API changes. Seed randomized image families to cover scale, geometry and negatives. Tesseract-dependent tests may skip when missing; do not count skips as passes. Compare deterministic sections against checked-in fixtures; OCR and face detection vary by environment.
 

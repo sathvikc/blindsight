@@ -1,8 +1,7 @@
 name: CI
-
-on:
-  push:
-  pull_request:
+on: [push, pull_request]
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -12,23 +11,39 @@ jobs:
         python-version: ["3.10", "3.12"]
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-
-      - name: Install tesseract (optional OCR dependency) and test fonts
-        # fonts-dejavu-core: the OCR/table tests draw their synthetic text
-        # with DejaVu so Tesseract has a real font to read.
-        run: sudo apt-get update && sudo apt-get install -y tesseract-ocr fonts-dejavu-core
-
-      - name: Install dependencies
-        # opencv-python-headless: CI runners have no display libraries, and
-        # the headless wheel provides the same cv2 API. Pinned <5 to match
-        # requirements.txt — OpenCV 5.0 removes APIs the modules rely on.
+      - name: Install OCR, test fonts and declared dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install numpy Pillow "opencv-python-headless>=4.8,<5" pytesseract pytest jsonschema
+          sudo apt-get update
+          sudo apt-get install -y libgl1 tesseract-ocr fonts-dejavu-core
+          python -m pip install '.[dev,ocr,codes]' coverage
+      - name: Test all package modules with branch coverage
+        run: |
+          python -m coverage run --branch --source=blindsight -m pytest tests -q -ra
+          python -m coverage report
+          python -m coverage json -o coverage.json
+      - name: Check separate statement and branch floors on the baseline interpreter
+        if: matrix.python-version == '3.12'
+        run: python tools/check_coverage.py coverage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage-python-${{ matrix.python-version }}
+          path: coverage.json
 
-      - name: Run tests (includes randomized property suite)
-        run: python -m pytest tests/ -q
+  distribution:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build wheel from sdist and test installed entry points
+        run: |
+          python -m pip install build
+          python -m build
+          python -m venv "$RUNNER_TEMP/wheel"
+          "$RUNNER_TEMP/wheel/bin/python" -m pip install dist/*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/wheel/bin/python" -I "$GITHUB_WORKSPACE/tools/check_distribution.py" "$GITHUB_WORKSPACE/dist"
