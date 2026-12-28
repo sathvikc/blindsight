@@ -1,0 +1,2252 @@
+{
+  "13": [
+    {
+      "case": "early-1",
+      "expected": "measure",
+      "expected_code": 1,
+      "old": {
+        "display": {
+          "code": 1,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "cli": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "mcp": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "crop": "c7901caa5f94d7dd22a8afcd716bc18a938258d16027641a2dc61c3bacf56a14"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 1,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "cli": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "mcp": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "crop": "c7901caa5f94d7dd22a8afcd716bc18a938258d16027641a2dc61c3bacf56a14"
+        }
+      }
+    },
+    {
+      "case": "early-2",
+      "expected": "measure",
+      "expected_code": 2,
+      "old": {
+        "display": {
+          "code": 2,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "cli": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "mcp": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "crop": "158a770e2ef8c3399a5c7a82b720bcc19baf6bb7c90b73cc6f8732791ca9b51b"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 2,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "cli": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "mcp": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "crop": "158a770e2ef8c3399a5c7a82b720bcc19baf6bb7c90b73cc6f8732791ca9b51b"
+        }
+      }
+    },
+    {
+      "case": "early-3",
+      "expected": "measure",
+      "expected_code": 3,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      }
+    },
+    {
+      "case": "early-4",
+      "expected": "measure",
+      "expected_code": 4,
+      "old": {
+        "display": {
+          "code": 4,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "cli": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "mcp": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "crop": "3e01bda6b9e8010a7a10c65027527dae44ef734d1b0da613e78aee023d45caac"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 4,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "cli": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "mcp": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "crop": "3e01bda6b9e8010a7a10c65027527dae44ef734d1b0da613e78aee023d45caac"
+        }
+      }
+    },
+    {
+      "case": "early-5",
+      "expected": "measure",
+      "expected_code": 5,
+      "old": {
+        "display": {
+          "code": 5,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "cli": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "mcp": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "crop": "48958d7579fbac45854546f0f5e79a7d3824bc117d92bff55dd2ccd9bdc9b322"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 5,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "cli": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "mcp": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "crop": "48958d7579fbac45854546f0f5e79a7d3824bc117d92bff55dd2ccd9bdc9b322"
+        }
+      }
+    },
+    {
+      "case": "early-6",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      }
+    },
+    {
+      "case": "early-7",
+      "expected": "measure",
+      "expected_code": 7,
+      "old": {
+        "display": {
+          "code": 7,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "cli": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "mcp": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "crop": "88f55f3df80cfea0dca2f72dfe221380a8fb2c5e435a364fd470a861d34ede1b"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 7,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "cli": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "mcp": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "crop": "88f55f3df80cfea0dca2f72dfe221380a8fb2c5e435a364fd470a861d34ede1b"
+        }
+      }
+    },
+    {
+      "case": "early-8",
+      "expected": "measure",
+      "expected_code": 8,
+      "old": {
+        "display": {
+          "code": 8,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "cli": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "mcp": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "crop": "1d42f9d5886b31c5031fafd6a6c7407fbd4bf526618a2c77aa2fbfdf39d52aed"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 8,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "cli": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "mcp": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "crop": "1d42f9d5886b31c5031fafd6a6c7407fbd4bf526618a2c77aa2fbfdf39d52aed"
+        }
+      }
+    },
+    {
+      "case": "no-exif",
+      "expected": "measure",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8",
+          "native": "5c3054e7030822e140811830c82a43208b332f23bf06c3761a712579c49b8a84",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8",
+          "native": "5c3054e7030822e140811830c82a43208b332f23bf06c3761a712579c49b8a84",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      }
+    },
+    {
+      "case": "exif-no-orientation",
+      "expected": "measure",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8"
+        }
+      },
+      "new": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8"
+        }
+      }
+    },
+    {
+      "case": "legacy-late-6",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      }
+    },
+    {
+      "case": "legacy-late-3",
+      "expected": "measure",
+      "expected_code": 3,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      }
+    },
+    {
+      "case": "legacy-late-two-idats",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      }
+    },
+    {
+      "case": "legacy-text-only",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      }
+    },
+    {
+      "case": "text-before-exif",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      }
+    },
+    {
+      "case": "early-duplicate",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc",
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "response_hashes": {
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        },
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "early-same",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "late-duplicate",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc",
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "response_hashes": {
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        },
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "late-same",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "between-idat",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: PNG eXIf chunk between image data chunks",
+          "cli": "error: could not process image: PNG eXIf chunk between image data chunks",
+          "mcp": "error: could not process image: PNG eXIf chunk between image data chunks",
+          "crop": "error: could not process image: PNG eXIf chunk between image data chunks"
+        }
+      }
+    },
+    {
+      "case": "bad-crc-early",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "response_hashes": {
+          "relaxed_python": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b"
+        },
+        "errors": {
+          "api": "UnidentifiedImageError: cannot identify image file '<image>'",
+          "cli": "error: could not process image: cannot identify image file '<image>'",
+          "mcp": "error: could not process image: cannot identify image file '<image>'",
+          "crop": "error: could not process image: cannot identify image file '<image>'"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "UnidentifiedImageError: cannot identify image file '<image>'",
+          "cli": "error: could not process image: cannot identify image file '<image>'",
+          "mcp": "error: could not process image: cannot identify image file '<image>'",
+          "crop": "error: could not process image: cannot identify image file '<image>'",
+          "relaxed_python": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "bad-crc-late",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "relaxed_python": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "relaxed_python": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "text-overrides-early",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "text-overrides-late",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc",
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "response_hashes": {
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        },
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "text-not-exif",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: cannot read source EXIF orientation: unrecognized TIFF/EXIF header",
+          "cli": "error: could not process image: cannot read source EXIF orientation: unrecognized TIFF/EXIF header",
+          "mcp": "error: could not process image: cannot read source EXIF orientation: unrecognized TIFF/EXIF header",
+          "crop": "error: could not process image: cannot read source EXIF orientation: unrecognized TIFF/EXIF header"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf"
+        }
+      }
+    }
+  ],
+  "104": [
+    {
+      "case": "early-1",
+      "expected": "measure",
+      "expected_code": 1,
+      "old": {
+        "display": {
+          "code": 1,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "cli": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "mcp": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "crop": "c7901caa5f94d7dd22a8afcd716bc18a938258d16027641a2dc61c3bacf56a14"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 1,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "cli": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "mcp": "b5e4e6b26d60947b39c51be4e0259f54e0301a527e3a37b779ea54e22722f86a",
+          "crop": "c7901caa5f94d7dd22a8afcd716bc18a938258d16027641a2dc61c3bacf56a14"
+        }
+      }
+    },
+    {
+      "case": "early-2",
+      "expected": "measure",
+      "expected_code": 2,
+      "old": {
+        "display": {
+          "code": 2,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "cli": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "mcp": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "crop": "158a770e2ef8c3399a5c7a82b720bcc19baf6bb7c90b73cc6f8732791ca9b51b"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 2,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "cli": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "mcp": "8660ebd66ed05358b0d39da952ea1aebf40addf83ddaefa75476f4ede85d55ac",
+          "crop": "158a770e2ef8c3399a5c7a82b720bcc19baf6bb7c90b73cc6f8732791ca9b51b"
+        }
+      }
+    },
+    {
+      "case": "early-3",
+      "expected": "measure",
+      "expected_code": 3,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      }
+    },
+    {
+      "case": "early-4",
+      "expected": "measure",
+      "expected_code": 4,
+      "old": {
+        "display": {
+          "code": 4,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "cli": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "mcp": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "crop": "3e01bda6b9e8010a7a10c65027527dae44ef734d1b0da613e78aee023d45caac"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 4,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "cli": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "mcp": "f3ec0379f723195b32ce677b176ddee717ca7317232bd4524aa5c1e06afdeff8",
+          "crop": "3e01bda6b9e8010a7a10c65027527dae44ef734d1b0da613e78aee023d45caac"
+        }
+      }
+    },
+    {
+      "case": "early-5",
+      "expected": "measure",
+      "expected_code": 5,
+      "old": {
+        "display": {
+          "code": 5,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "cli": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "mcp": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "crop": "48958d7579fbac45854546f0f5e79a7d3824bc117d92bff55dd2ccd9bdc9b322"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 5,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "cli": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "mcp": "bd51da2969a463e078321ed74d43bddd905b8dd832337f3f95fafe99ad8bfd08",
+          "crop": "48958d7579fbac45854546f0f5e79a7d3824bc117d92bff55dd2ccd9bdc9b322"
+        }
+      }
+    },
+    {
+      "case": "early-6",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      }
+    },
+    {
+      "case": "early-7",
+      "expected": "measure",
+      "expected_code": 7,
+      "old": {
+        "display": {
+          "code": 7,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "cli": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "mcp": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "crop": "88f55f3df80cfea0dca2f72dfe221380a8fb2c5e435a364fd470a861d34ede1b"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 7,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "cli": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "mcp": "5da15b5b00211f2aad1cc0d36799a10adcbb9f36005b882654a49785041f6720",
+          "crop": "88f55f3df80cfea0dca2f72dfe221380a8fb2c5e435a364fd470a861d34ede1b"
+        }
+      }
+    },
+    {
+      "case": "early-8",
+      "expected": "measure",
+      "expected_code": 8,
+      "old": {
+        "display": {
+          "code": 8,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "cli": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "mcp": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "crop": "1d42f9d5886b31c5031fafd6a6c7407fbd4bf526618a2c77aa2fbfdf39d52aed"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 8,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "cli": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "mcp": "47aedcab254e2175369b774ccf62ee66cb9100f79b964821c840673dbb89a4d6",
+          "crop": "1d42f9d5886b31c5031fafd6a6c7407fbd4bf526618a2c77aa2fbfdf39d52aed"
+        }
+      }
+    },
+    {
+      "case": "no-exif",
+      "expected": "measure",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8",
+          "native": "5c3054e7030822e140811830c82a43208b332f23bf06c3761a712579c49b8a84",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8",
+          "native": "5c3054e7030822e140811830c82a43208b332f23bf06c3761a712579c49b8a84",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      }
+    },
+    {
+      "case": "exif-no-orientation",
+      "expected": "measure",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8"
+        }
+      },
+      "new": {
+        "display": {
+          "code": null,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "cli": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "mcp": "ffa4623c0d91ccac139e4bb3657708dac993adf67633532dbed07538d1373cea",
+          "crop": "22d6621cf9ff063afaf3fe1c379801eabf5a56f26d0c9fdce4d102bbd1b404c8"
+        }
+      }
+    },
+    {
+      "case": "legacy-late-6",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "native": "471b85ff73d34d12bd38f4bf75d7d6a76a074588e9851b7a7ed7457158c1c4a8",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      }
+    },
+    {
+      "case": "legacy-late-3",
+      "expected": "measure",
+      "expected_code": 3,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      }
+    },
+    {
+      "case": "legacy-late-two-idats",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      }
+    },
+    {
+      "case": "legacy-text-only",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      }
+    },
+    {
+      "case": "text-before-exif",
+      "expected": "measure",
+      "expected_code": 6,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "literal_crop_matches": true,
+        "literal_pixels_exact": true,
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      }
+    },
+    {
+      "case": "early-duplicate",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc",
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "response_hashes": {
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        },
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "early-same",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "late-duplicate",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc",
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "response_hashes": {
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        },
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "late-same",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: duplicate PNG eXIf chunk",
+          "cli": "error: could not process image: duplicate PNG eXIf chunk",
+          "mcp": "error: could not process image: duplicate PNG eXIf chunk",
+          "crop": "error: could not process image: duplicate PNG eXIf chunk"
+        }
+      }
+    },
+    {
+      "case": "between-idat",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: PNG eXIf chunk between image data chunks",
+          "cli": "error: could not process image: PNG eXIf chunk between image data chunks",
+          "mcp": "error: could not process image: PNG eXIf chunk between image data chunks",
+          "crop": "error: could not process image: PNG eXIf chunk between image data chunks"
+        }
+      }
+    },
+    {
+      "case": "bad-crc-early",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "response_hashes": {
+          "relaxed_python": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b"
+        },
+        "errors": {
+          "api": "UnidentifiedImageError: cannot identify image file '<image>'",
+          "cli": "error: could not process image: cannot identify image file '<image>'",
+          "mcp": "error: could not process image: cannot identify image file '<image>'",
+          "crop": "error: could not process image: cannot identify image file '<image>'"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "UnidentifiedImageError: cannot identify image file '<image>'",
+          "cli": "error: could not process image: cannot identify image file '<image>'",
+          "mcp": "error: could not process image: cannot identify image file '<image>'",
+          "crop": "error: could not process image: cannot identify image file '<image>'",
+          "relaxed_python": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "bad-crc-late",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 6,
+          "size": [
+            64,
+            96
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          32,
+          48
+        ],
+        "response_hashes": {
+          "api": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "cli": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "mcp": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b",
+          "crop": "3c0f7f85dcf5b13bf85c6fc4dd27b6c90f84cf65488c4f0274a0854caef93658",
+          "relaxed_python": "01529451fa65ea3a20b544c618181c0838c8494f4a1558b260eea909f73afb8b"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "relaxed_python": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "text-overrides-early",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "text-overrides-late",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "display": {
+          "code": 3,
+          "size": [
+            96,
+            64
+          ]
+        },
+        "crop_box": [
+          0,
+          0,
+          48,
+          32
+        ],
+        "response_hashes": {
+          "api": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "cli": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "mcp": "7310c58934f0e0085e810b0b7b2bb3d51dcbe9330f87f0c311872938ade06c92",
+          "crop": "fe37b526a40ac939b790d442be7b8a6edf016897f35d17fcc2951299896284dc",
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        }
+      },
+      "new": {
+        "response_hashes": {
+          "native": "f327c9d08989e770c7bcfa9219d3cede4613af05de3cc4a86f080520fa7a64cb",
+          "pairwise": "35540b60726839f0bae8551aa742c359e3444b6063ea1a47b45d22cc0af83ad3"
+        },
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf length or checksum",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf length or checksum"
+        }
+      }
+    },
+    {
+      "case": "text-not-exif",
+      "expected": "refuse",
+      "expected_code": null,
+      "old": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: cannot read source EXIF orientation: unrecognized TIFF/EXIF header",
+          "cli": "error: could not process image: cannot read source EXIF orientation: unrecognized TIFF/EXIF header",
+          "mcp": "error: could not process image: cannot read source EXIF orientation: unrecognized TIFF/EXIF header",
+          "crop": "error: could not process image: cannot read source EXIF orientation: unrecognized TIFF/EXIF header"
+        }
+      },
+      "new": {
+        "response_hashes": {},
+        "errors": {
+          "api": "ValueError: decoder EXIF does not match source PNG eXIf",
+          "cli": "error: could not process image: decoder EXIF does not match source PNG eXIf",
+          "mcp": "error: could not process image: decoder EXIF does not match source PNG eXIf",
+          "crop": "error: could not process image: decoder EXIF does not match source PNG eXIf"
+        }
+      }
+    }
+  ]
+}
