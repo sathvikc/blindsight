@@ -7,11 +7,11 @@ import sys
 import zlib
 
 import numpy as np
-from PIL import Image, UnidentifiedImageError
+from PIL import Image, ImageFile, UnidentifiedImageError
 import pytest
 
 from blindsight import extract
-from blindsight.context import load_context
+from blindsight.context import load_context, decoded_png_gray_key
 from blindsight.mcp_server import _extract_from_source
 
 
@@ -84,13 +84,16 @@ def _check(source, expected, alpha, tmp_path):
         assert left.image_view is None
 
 
-@pytest.mark.parametrize("depth,key", [(1, 0), (1, 1), (2, 2), (4, 2), (8, 2)])
+@pytest.mark.parametrize("depth,key", [(1, 0), (1, 1), (2, 2), (4, 2), (8, 2),
+                                         (1, 2), (1, 256), (1, 65535), (2, 7), (2, 256),
+                                         (4, 16), (4, 255), (4, 65535)])
 @pytest.mark.parametrize("used", [True, False])
 def test_gray_key_precision(depth, key, used, tmp_path):
     maximum = (1 << depth) - 1
+    encoded_key, key = key, key & maximum
     opaque = maximum if key != maximum else 0
     samples = ([key] * 16 if used else [opaque] * 16) + [opaque] * 16
-    path = _png(tmp_path / "gray.png", depth, 0, [_packed(samples, depth)] * 16, trns=struct.pack("!H", key))
+    path = _png(tmp_path / "gray.png", depth, 0, [_packed(samples, depth)] * 16, trns=struct.pack("!H", encoded_key))
     raw = np.tile(np.array(samples, dtype="uint8"), (16, 1))
     alpha = np.where(raw == key, 0, 255).astype("uint8")
     expanded = raw * (255 // maximum)
@@ -202,8 +205,12 @@ def test_file_backed_associated_grayscale_alpha(associated, alpha, tmp_path):
 
 def test_malformed_or_truncated_keyed_png_never_yields_descriptor(tmp_path):
     path = _png(tmp_path / "bad.png", 2, 0, [_packed([0, 1, 2, 3] * 8, 2)] * 16, trns=struct.pack("!H", 7))
-    with pytest.raises(ValueError, match="invalid grayscale PNG transparency key"):
-        extract(str(path), modules=["stats"])
+    raw = path.read_bytes()
+    path.write_bytes(raw[:33] + _chunk(b"tRNS", struct.pack("!H", 1)) + raw[33:])
+    for call in (lambda: extract(str(path), modules=["stats"]),
+                 lambda: _crop(path, (0, 0, 1, 1))):
+        with pytest.raises(ValueError, match="invalid or duplicate grayscale PNG transparency chunk"):
+            call()
     valid = _png(tmp_path / "short.png", 16, 2, [struct.pack("!96H", *([1000, 2000, 3000] * 32))] * 16, trns=struct.pack("!3H", 1000, 2000, 3000))
     valid.write_bytes(valid.read_bytes()[:45])
     with pytest.raises((OSError, SyntaxError, ValueError)):
@@ -258,20 +265,23 @@ def test_16bit_unused_key_is_also_rejected(tmp_path):
         _crop(p, (.5, 0, 1, 1))
 
 
-def test_gray2_key_apng_first_frame_not_second(tmp_path):
+@pytest.mark.parametrize("key", [2, 6])
+def test_gray2_key_apng_first_frame_not_second(tmp_path, key):
     p = tmp_path / "animated.png"
     header = _chunk(b"IHDR", struct.pack("!2I5B", 32, 16, 2, 0, 0, 0, 0))
     frame = lambda sequence: _chunk(b"fcTL", struct.pack("!5I2H2B", sequence, 32, 16, 0, 0, 1, 10, 0, 0))
     first = [2] * 16 + [1] * 16
     second = [3] * 32
     compress = lambda samples: zlib.compress((b"\0" + _packed(samples, 2)) * 16)
-    p.write_bytes(b"\x89PNG\r\n\x1a\n" + header + _chunk(b"tRNS", struct.pack("!H", 2)) +
+    p.write_bytes(b"\x89PNG\r\n\x1a\n" + header + _chunk(b"tRNS", struct.pack("!H", key)) +
                   _chunk(b"acTL", struct.pack("!2I", 2, 0)) + frame(0) +
                   _chunk(b"IDAT", compress(first)) + frame(1) +
                   _chunk(b"fdAT", struct.pack("!I", 2) + compress(second)) + _chunk(b"IEND", b""))
     expected = np.repeat(np.tile(np.array([255] * 16 + [85] * 16, dtype=np.uint8), (16, 1))[:, :, None], 3, axis=2)
     alpha = np.tile(np.array([0] * 16 + [255] * 16, dtype=np.uint8), (16, 1))
     _check(p, expected, alpha, tmp_path)
+    with pytest.raises(ValueError):
+        extract(str(p), modules=["stats"], frame_index=1)
 
 
 @pytest.mark.parametrize("depth,color", [(2, 0), (8, 2), (16, 2)])
@@ -395,3 +405,50 @@ def test_display_refuses_high_precision_key_before_transform(tmp_path):
         extract(str(p),modules=["stats"],coordinate_frame="display")
     with pytest.raises(ValueError,match="16-bit PNG transparency keys are unsupported"):
         _extract_from_source(str(p),modules=["stats"],crop=(0,0,1,1),coordinate_frame="display")
+
+
+@pytest.mark.parametrize("kind", ["long-key", "bad-crc", "cap"])
+def test_raw_gray_key_rejects_incomplete_metadata(tmp_path, monkeypatch, kind):
+    p = _png(tmp_path / "key.png", 2, 0, [_packed([2] * 32, 2)] * 16,
+             trns=struct.pack("!H", 2))
+    raw = p.read_bytes()
+    if kind == "long-key":
+        p.write_bytes(raw[:33] + _chunk(b"tRNS", b"\0\2\0") + raw[47:])
+        match = "invalid or duplicate"
+    elif kind == "bad-crc":
+        p.write_bytes(raw[:46] + bytes([raw[46] ^ 1]) + raw[47:])
+        # Some applications relax Pillow's checksum handling. Our sample
+        # comparison still requires a verified key.
+        monkeypatch.setattr(ImageFile, "LOAD_TRUNCATED_IMAGES", True)
+        match = "checksum"
+    else:
+        monkeypatch.setattr("blindsight.context._MAX_PNG_KEY_CHUNKS", 1)
+        match = "chunk cap"
+    for call in (lambda: extract(str(p), modules=["stats"]),
+                 lambda: _crop(p, (0, 0, 1, 1))):
+        with pytest.raises(ValueError, match=match):
+            call()
+
+
+@pytest.mark.parametrize("kind", ["missing-key", "truncated-header", "truncated-key", "truncated-crc"])
+def test_open_png_source_changed_before_key_validation(tmp_path, kind):
+    from io import BytesIO
+
+    p = _png(tmp_path / "key.png", 2, 0, [_packed([2] * 32, 2)] * 16,
+             trns=struct.pack("!H", 2))
+    raw = p.read_bytes()
+    # The open decoder retains metadata, but its underlying seekable
+    # source may no longer contain the bytes it originally inspected.
+    with BytesIO(raw) as source, Image.open(source) as image:
+        position = source.tell()
+        source.seek(0)
+        altered = {"missing-key": raw[:33] + raw[47:],
+                   "truncated-header": raw[:37],
+                   "truncated-key": raw[:42],
+                   "truncated-crc": raw[:45]}[kind]
+        source.write(altered)
+        source.truncate()
+        source.seek(position)
+        with pytest.raises(ValueError, match="unavailable|truncated|checksum"):
+            decoded_png_gray_key(image)
+        assert source.tell() == position

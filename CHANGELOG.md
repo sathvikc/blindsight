@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.11] — Unreleased
+
+### Fixed
+
+- Low-bit-depth grayscale PNGs now use the original transparency key, masking unused high bits as required by PNG. This prevents incorrect measurements and unnecessary refusals caused by decoder metadata. The key must be a single valid pre-IDAT chunk.
+
 ## [0.32.10] — Unreleased
 
 ### Fixed

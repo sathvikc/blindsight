@@ -11,6 +11,7 @@ from dataclasses import dataclass
 from io import BytesIO
 import struct
 import warnings
+import zlib
 
 import numpy as np
 from PIL import Image
@@ -24,6 +25,7 @@ from .color_management import (check_color_request, prepare_icc_source,
 
 DEFAULT_OCR_WORD_LIMIT = 80
 MAX_OCR_WORD_LIMIT = 2000
+_MAX_PNG_KEY_CHUNKS = 16_384
 
 
 class ModuleUnavailable(Exception):
@@ -86,13 +88,38 @@ def has_alpha_data(image: Image.Image) -> bool:
     return any(band in ("A", "a") for band in image.getbands()) or "transparency" in image.info
 
 
+def _raw_png_gray_key(fp) -> int:
+    """Read one grayscale tRNS key before IDAT, without reading raster bytes."""
+    fp.seek(33)
+    key = None
+    for _ in range(_MAX_PNG_KEY_CHUNKS):
+        header = fp.read(8)
+        if len(header) != 8:
+            raise ValueError("truncated PNG transparency metadata")
+        length, tag = struct.unpack(">I4s", header)
+        if tag == b"IDAT":
+            if key is None:
+                raise ValueError("PNG transparency key unavailable before image data")
+            return key
+        if tag == b"tRNS":
+            if key is not None or length != 2:
+                raise ValueError("invalid or duplicate grayscale PNG transparency chunk")
+            raw, crc = fp.read(2), fp.read(4)
+            if len(raw) != 2 or len(crc) != 4 or zlib.crc32(tag + raw) != int.from_bytes(crc, "big"):
+                raise ValueError("invalid grayscale PNG transparency checksum")
+            key = int.from_bytes(raw, "big")
+        else:
+            fp.seek(length + 4, 1)
+    raise ValueError("PNG transparency metadata chunk cap exceeded")
+
+
 def decoded_png_gray_key(image: Image.Image) -> int | None:
     """Validate PNG transparency before a decoder loses sample precision.
 
-    Pillow expands 1/2/4-bit grayscale samples to eight bits, but versions
-    differ in how they report a 1-bit white key and may leave keys at source
-    precision. Its 16-bit keyed conversions can
-    lose information irreversibly. Reject those before any visual extraction.
+    Pillow expands 1/2/4-bit grayscale samples to eight bits. Read the raw
+    key because decoded metadata can lose its original value. PNG requires
+    masking unused high bits. Reject 16-bit keys before visual extraction
+    because the decoded raster may have lost sample precision.
     The opened source is seekable; restore the decoder's file position.
     """
     if image.format != "PNG" or "transparency" not in image.info:
@@ -112,14 +139,11 @@ def decoded_png_gray_key(image: Image.Image) -> int | None:
     if color_type in (0, 2) and depth == 16:
         raise ValueError("16-bit PNG transparency keys are unsupported; composite using a decoder that preserves the original key first")
     if color_type == 0 and depth in (1, 2, 4):
-        key = image.info["transparency"]
         maximum = (1 << depth) - 1
-        # Newer Pillow expands a 1-bit white key to 255 itself; older
-        # supported builds return the encoded sample 1. Normalize both.
-        if depth == 1 and key == 255:
-            key = 1
-        if type(key) is not int or not 0 <= key <= maximum:
-            raise ValueError("invalid grayscale PNG transparency key")
+        try:
+            key = _raw_png_gray_key(fp) & maximum
+        finally:
+            fp.seek(position)
         return key * (255 // maximum)
     return None
 
