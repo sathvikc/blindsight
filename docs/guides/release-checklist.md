@@ -44,3 +44,5 @@ Build into a clean `dist/` containing one wheel and one source archive. On Ubunt
 Investigate an unexpected gap before adjusting the checked-in baseline. Nothing in the package is excluded, including optional-reader guards. Coverage measures the pytest interpreter; the additional installed-binary checks do not inflate its count. These are regression checks, not proof of release readiness.
 
 Floating Python versions do not check the oldest declared dependencies. When changing image loading, use the [same-file decoder comparison](../../evidence/maintenance/0.32.9/decoder-compatibility/README.md) or test the relevant older decoder directly. Report precise refusals and incorrect outputs separately.
+
+**License metadata:** The wheel and source archive must identify the project as MIT with `License-Expression: MIT` and `License-File: LICENSE`. Check that both contain the exact repository license text. Building from source requires setuptools 77.0.3 or newer; supply it yourself for offline builds without isolation. The runtime still supports Python 3.10 and does not depend on setuptools.

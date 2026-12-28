@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,8 @@ version = "0.32.9"
 description = "Measure image colors and regions, compare screenshots, and read printed text locally with optional OCR."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Sathvik Cheela" }]
 keywords = ["image", "ocr", "descriptor", "llm", "computer-vision"]
 

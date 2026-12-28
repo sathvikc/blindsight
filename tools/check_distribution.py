@@ -7,6 +7,7 @@ import sys
 import tarfile
 import tempfile
 import zipfile
+from email.parser import BytesParser
 from importlib import metadata
 from importlib.util import find_spec
 from pathlib import Path, PurePosixPath
@@ -21,6 +22,14 @@ def require(condition, message):
         raise SystemExit(message)
 
 
+
+def check_license(headers, contents, expected, artifact):
+    require(headers.get_all("License-Expression") == ["MIT"], f"{artifact}: expected one MIT license expression.")
+    require(headers.get_all("License-File") == ["LICENSE"], f"{artifact}: expected one LICENSE file.")
+    require(headers.get_all("License") is None, f"{artifact}: unexpected legacy License field.")
+    require(contents == expected, f"{artifact}: license text differs from the repository.")
+
+
 def main():
     dist = Path(sys.argv[1]).resolve()
     (wheel,) = dist.glob("*.whl")
@@ -29,9 +38,16 @@ def main():
     require(not Path(blindsight.__file__).resolve().is_relative_to(repo),
             "Expected an installed wheel, not the source checkout.")
     version = metadata.version("blindsight")
+    license_text = (repo / "LICENSE").read_bytes()
+    info = f"blindsight-{version}.dist-info"
+    installed = metadata.distribution("blindsight")
+    check_license(installed.metadata, installed.locate_file(f"{info}/licenses/LICENSE").read_bytes(),
+                  license_text, "installation")
     require(blindsight.__version__ == version, "Installed runtime and metadata versions differ.")
     source_files = {p.relative_to(repo).as_posix() for p in (repo / "blindsight").rglob("*.py")}
     with zipfile.ZipFile(wheel) as archive:
+        check_license(BytesParser().parsebytes(archive.read(f"{info}/METADATA")),
+                      archive.read(f"{info}/licenses/LICENSE"), license_text, "wheel")
         payload = set()
         for member in archive.namelist():
             if member.startswith(f"blindsight-{version}.dist-info/"):
@@ -43,6 +59,8 @@ def main():
     with tarfile.open(sdist) as archive:
         names = {PurePosixPath(m.name) for m in archive}
         root = f"blindsight-{version}"
+        check_license(BytesParser().parsebytes(archive.extractfile(f"{root}/PKG-INFO").read()),
+                      archive.extractfile(f"{root}/LICENSE").read(), license_text, "source archive")
         require(all(p.parts[0] == root for p in names), "Unexpected sdist root.")
         require(all(not (len(p.parts) > 1 and p.parts[1] in {"evidence", "benchmark", "examples", ".github", "graphify-out"}) for p in names),
                 "Internal evidence or checkout-only files entered the sdist.")
