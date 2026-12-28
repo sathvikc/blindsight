@@ -1,19 +1,17 @@
 # MCP server
 
+Blindsight runs locally over [MCP](https://modelcontextprotocol.io) stdio. It reports measurements, not a general description of everything in a picture. The server adds no SDK dependency. Give it only to trusted clients: it accepts image paths, explicit URLs and inline data.
+
 ## Configure the MCP server
 
-Blindsight ships an [MCP](https://modelcontextprotocol.io) stdio server for supplying measured image evidence to text-only clients. It adds no server SDK dependency. It does not give a text model the ability to see or answer every question about the image.
-
-**Install the package first.** MCP clients launch the server command directly from their *own* working directory, not this repo, so a bare `python -m blindsight.mcp_server` only resolves if `blindsight` is actually installed somewhere that interpreter can import from — not just present in a checkout you happen to be `cd`'d into.
-
-The simplest fix is the `pipx` install from [Install](installation.md) above — it puts `blindsight-mcp` on `PATH` with no venv for the client to worry about. For Claude Code:
+From a checkout, install with `pipx` to put `blindsight-mcp` on your PATH. For Claude Code:
 
 ```bash
 pipx install .                # or pipx install ".[ocr]"
 claude mcp add blindsight -- blindsight-mcp
 ```
 
-or any client that takes the standard `mcpServers` JSON (Cline, Roo, Continue, LibreChat, custom agents running DeepSeek/Qwen/Llama…):
+For clients that use an `mcpServers` config:
 
 ```json
 {
@@ -25,7 +23,7 @@ or any client that takes the standard `mcpServers` JSON (Cline, Roo, Continue, L
 }
 ```
 
-If you used the editable `.venv` install instead, point the client at the **venv's interpreter by absolute path** — the client does not activate your virtualenv for you, so a bare `python` on `PATH` is a common way this silently breaks:
+If you used a virtual environment instead, give the client the absolute path to its Python interpreter. The client starts in its own directory and does not activate your shell's environment:
 
 ```bash
 claude mcp add blindsight -- /absolute/path/to/blindsight/.venv/bin/python -m blindsight.mcp_server
@@ -42,15 +40,25 @@ claude mcp add blindsight -- /absolute/path/to/blindsight/.venv/bin/python -m bl
 }
 ```
 
-Either way, to also load [third-party plugin modules](../reference/plugins.md) in the server, set `BLINDSIGHT_ENABLE_PLUGINS=1` in the client's `env` block for this server.
+For other install options, see [installation](installation.md). [Third-party plugins](../reference/plugins.md) are off unless you set `BLINDSIGHT_ENABLE_PLUGINS=1` in the client's server environment.
 
-Eleven tools: start with an overview and request details as needed; use explicit location or change comparison for two images.
+## Try one image
+
+Start with `describe_image`. For example, call it with these arguments and replace the path with an image on the server:
+
+```json
+{"source":"/absolute/path/qr.png","modules":["codes"],"format":"json"}
+```
+
+Read `modules.codes` from the returned descriptor. A missed code is not proof that no code exists. Use `inspect_region` for a closer look. The server never opens a URL just because a barcode contained one.
+
+## Pick a tool
 
 | Tool | What it does |
 |---|---|
-| `describe_image` | Full descriptor for a path, URL, data URI, or base64 image — the first call for any image |
-| `read_text` | Document-shaped deep read: OCR in reading order with paragraph breaks, plus ruled tables cell by cell |
-| `inspect_region` | Re-runs extraction on one region *from original pixels (subject to the usual analysis-size cap)* — the model's way to "zoom in" on low-confidence text or small detail |
+| `describe_image` | Measure the selected modules for an image path, URL, data URI or base64 input |
+| `read_text` | Read OCR text and paragraphs, plus cells in supported ruled tables |
+| `inspect_region` | Measure a region of the original pixels, within the usual analysis-size cap |
 | `locate_image` | Compare two local image files; locate a whole query or abstain, with measured image-space evidence ([contract](../reference/image-location.md)) |
 | `compare_images` | Report supported salient local differences after bounded alignment; never a proof of equality ([contract](../reference/image-changes.md)) |
 | `find_occurrences` | Find distinct same-scale raster patches using full RGB pixel checks; not an object count ([contract](../reference/image-occurrences.md)) |
@@ -60,49 +68,23 @@ Eleven tools: start with an overview and request details as needed; use explicit
 | `measure_region_retention` | Estimate the fraction of a reference region inside a located query; distinguish partial/outside/indeterminate geometry from unmeasured pixel agreement ([contract](../reference/region-retention.md)) |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
-If `capabilities` reports that Python OCR support is unavailable, install the `ocr` extra in the environment that runs the server. If it cannot run Tesseract, check that executable and the server's PATH. A version check is not a test of every language pack. Without OCR, a ruled table can still have measured rows and columns; its cell text is unavailable, not blank.
+If OCR is unavailable, call `capabilities`. Install the `ocr` extra in the server's environment if its Python wrapper is missing. If the executable check fails, check Tesseract and the server's PATH. A successful version check does not verify language packs. Without OCR, measured table rows and columns can still be available; their text is unavailable, not blank.
 
-Use `inspect_region` when the overview cannot resolve small details. Set `ocr_order: "engine"` on describe, read or crop to preserve the actual Tesseract sequence instead of spatial block sorting; it is not verified human order. For photo-viewer coordinates, set `coordinate_frame: "display"` on both the initial request and crop (still JPEG/PNG/single-page classic TIFF only). Set `color_mode: "icc-srgb"` on describe, read or crop to convert a supported embedded RGB/gray matrix ICC to 8-bit sRGB; keep the same choice for both overview and crop. [Profile limits](../reference/reading-images.md#profile-managed-colors). Pairwise and exact pixel color tools keep their decoded-RGB contract. Missing or uncertain output is not proof a feature is absent. The server accepts explicit file paths, URLs and inline images, so use it only with trusted clients and appropriate file/network permissions. Decoded URLs are never automatically opened. See [output budgets and coordinate conventions](usage.md#output-budgets-and-crop-coordinates).
+For overview, text and crop requests, keep these choices consistent:
 
-Before sharing MCP output or tool arguments with a model, read the [model handoff guide](model-handoff.md). Source labels, selected metadata and visible image evidence are not automatically anonymized.
+- `ocr_order: "engine"` keeps Tesseract's order instead of spatial sorting. Neither option verifies human reading order.
+- `coordinate_frame: "display"` follows the supported still image's EXIF orientation. [Formats and crop coordinates](../reference/image-inputs.md#source-orientation-and-coordinates).
+- `color_mode: "icc-srgb"` converts a supported embedded RGB/gray matrix profile. [Formats and profile limits](../reference/image-inputs.md#profile-managed-colors). Pairwise and exact pixel color tools still use decoded RGB.
+- `read_text` with `include_positions: true` gives approximate three-decimal OCR line boxes, not glyph bounds. Keep the same frame/page when cropping. Very small or out-of-image boxes can be refused.
+
+[Output budgets and coordinates](usage.md#output-budgets-and-crop-coordinates) apply to every client. Before sending results to a model, read [what the output reveals](model-handoff.md): source labels, selected metadata and visible details are not automatically anonymized.
 
 ## Machine-readable results
 
-Use `format: "json"` when your code needs exact measured fields. After negotiating MCP `2025-06-18`, the nine tools that support JSON also return the same object as native `result.structuredContent`. The original pretty-printed JSON remains in `result.content[0].text` for clients that render it. Text requests are unchanged; clients using `2025-03-26` or `2024-11-05` still receive only the old text block. Python `to_json()` and CLI `-f json` are unchanged.
-
-For a client that discovers and validates tool output schemas, set this server's environment variable:
-
-```json
-{
-  "mcpServers": {
-    "blindsight": {
-      "command": "blindsight-mcp",
-      "env": { "BLINDSIGHT_MCP_JSON_ONLY": "1" }
-    }
-  }
-}
-```
-
-In this opt-in mode, a modern session advertises an `outputSchema` for each of the nine JSON tools and defaults them to JSON. Explicit text requests fail instead of returning an invalid schema result; `max_chars` is text-only. `read_text` and `capabilities` remain text tools. Older negotiated versions ignore the opt-in. For machine-readable OCR, request `describe_image` with `modules: ["ocr", "tables"]`. To use compact text and native JSON in the same session, omit the environment variable; the normal tool definitions do not advertise an output schema because an ordinary successful text call has no structured result.
-
-For text-only OCR, `read_text` with `include_positions: true` returns the same three-decimal line coordinates as the JSON descriptor. Use the same source, orientation and frame/page selection with `inspect_region`. These are approximate OCR line boxes, not exact glyph bounds; a very small or out-of-image box may still be refused.
-
-For example, after initialization, send:
-
-```json
-{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"describe_image","arguments":{"source":"/absolute/path/qr.png","modules":["codes"],"format":"json"}}}
-```
-
-In a modern session read `result.structuredContent.modules.codes` directly; if unavailable in an older client, parse the JSON text. Check `isError` first. A successful measured abstention, unavailable module, omitted module, empty match list or capped/truncated evidence is not a transport error and does not prove absence. An actual call error has `isError: true` and no structured evidence. Native JSON also refuses malformed non-object module data or nonfinite numbers from a faulty plugin rather than returning invalid structured evidence; the plugin module contract already requires a serializable dictionary. The server version comes from the negotiated `initialize` result; no new version or confidence field is added to the measurement JSON.
-
-Schemas describe the descriptor envelope (including crop mapping, alpha, frame and orientation metadata), module availability and pairwise/color result shapes and status-specific required fields. Module-specific `data` is intentionally open because its optional fields depend on selected modules, OCR evidence and explicitly enabled plugins. They do not validate the truth or completeness of image measurements, cross-field geometry invariants or a universal confidence score. Coordinates retain their [operation-specific conventions](usage.md#output-budgets-and-crop-coordinates).
-
-Native JSON carries two representations on the wire for compatibility. This increases response bytes and serialization work for explicit JSON requests but does not rerun image extraction. Use default text for a compact model context, select only needed modules for JSON, and read the native object rather than feeding both copies to a model. No client-side SDK or new runtime dependency is required by Blindsight. See the [MCP 2025-06-18 tool specification](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) and [transport evidence](../../benchmark/mcp-structured-evidence/README.md).
-
-For an optional lossy color grid, select `modules: ["indexed_color"]` in `describe_image` or `inspect_region`. The default descriptor is unchanged; use JSON for the palette and grid fields or text for the complete legended grid. [Experimental scope](../reference/indexed-color.md).
+Request `format: "json"` when you need exact fields. Check `isError` first. On MCP 2025-06-18, supported tools also return native `structuredContent`. Older clients can parse the JSON text. For protocol versions, optional schemas, response costs and error examples, see [read an MCP result](../reference/mcp-results.md).
 
 ### TIFF page selection
 
-Pass `page_index` in describe_image, read_text or inspect_region. Use the same zero-based main-directory index for overview and crop; a TIFF page is not an animation frame. [Example and supported subset](../reference/tiff-pages.md).
+Pass `page_index` to `describe_image`, `read_text` or `inspect_region`. Use the same zero-based main-directory index for overview and crop; a TIFF page is not an animation frame. [Example and supported subset](../reference/tiff-pages.md).
 
 Pairwise tools do not select later animation frames or TIFF pages. Supplying a nonzero or invalid `frame_index`, or any explicit `page_index`, is a tool error; omit both. An explicit integer `frame_index: 0` keeps the normal default behavior. For pairwise evidence from a selected frame or page, supply an explicit local decoded raster for that selection.
