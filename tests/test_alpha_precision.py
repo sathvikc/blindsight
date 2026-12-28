@@ -209,7 +209,7 @@ def test_malformed_or_truncated_keyed_png_never_yields_descriptor(tmp_path):
     path.write_bytes(raw[:33] + _chunk(b"tRNS", struct.pack("!H", 1)) + raw[33:])
     for call in (lambda: extract(str(path), modules=["stats"]),
                  lambda: _crop(path, (0, 0, 1, 1))):
-        with pytest.raises(ValueError, match="invalid or duplicate grayscale PNG transparency chunk"):
+        with pytest.raises(ValueError, match="invalid, late or duplicate grayscale PNG transparency chunk"):
             call()
     valid = _png(tmp_path / "short.png", 16, 2, [struct.pack("!96H", *([1000, 2000, 3000] * 32))] * 16, trns=struct.pack("!3H", 1000, 2000, 3000))
     valid.write_bytes(valid.read_bytes()[:45])
@@ -414,7 +414,7 @@ def test_raw_gray_key_rejects_incomplete_metadata(tmp_path, monkeypatch, kind):
     raw = p.read_bytes()
     if kind == "long-key":
         p.write_bytes(raw[:33] + _chunk(b"tRNS", b"\0\2\0") + raw[47:])
-        match = "invalid or duplicate"
+        match = "invalid, late or duplicate"
     elif kind == "bad-crc":
         p.write_bytes(raw[:46] + bytes([raw[46] ^ 1]) + raw[47:])
         # Some applications relax Pillow's checksum handling. Our sample
@@ -430,7 +430,7 @@ def test_raw_gray_key_rejects_incomplete_metadata(tmp_path, monkeypatch, kind):
             call()
 
 
-@pytest.mark.parametrize("kind", ["missing-key", "truncated-header", "truncated-key", "truncated-crc"])
+@pytest.mark.parametrize("kind", ["missing-key", "truncated-header", "truncated-key", "truncated-crc", "missing-idat"])
 def test_open_png_source_changed_before_key_validation(tmp_path, kind):
     from io import BytesIO
 
@@ -445,10 +445,23 @@ def test_open_png_source_changed_before_key_validation(tmp_path, kind):
         altered = {"missing-key": raw[:33] + raw[47:],
                    "truncated-header": raw[:37],
                    "truncated-key": raw[:42],
-                   "truncated-crc": raw[:45]}[kind]
+                   "truncated-crc": raw[:45],
+                   "missing-idat": raw[:47] + raw[-12:]}[kind]
         source.write(altered)
         source.truncate()
         source.seek(position)
         with pytest.raises(ValueError, match="unavailable|truncated|checksum"):
             decoded_png_gray_key(image)
         assert source.tell() == position
+
+
+@pytest.mark.parametrize("late_key", [1, 6])
+def test_late_duplicate_grayscale_key_refused(tmp_path, late_key):
+    p = _png(tmp_path / "duplicate.png", 2, 0,
+             [_packed([2] * 16 + [1] * 16, 2)] * 16, trns=struct.pack("!H", 6))
+    raw = p.read_bytes()
+    p.write_bytes(raw[:-12] + _chunk(b"tRNS", struct.pack("!H", late_key)) + raw[-12:])
+    for call in (lambda: extract(str(p), modules=["stats"]),
+                 lambda: _crop(p, (0, 0, 1, 1))):
+        with pytest.raises(ValueError, match="late or duplicate"):
+            call()

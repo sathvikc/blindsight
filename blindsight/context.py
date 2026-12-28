@@ -89,27 +89,36 @@ def has_alpha_data(image: Image.Image) -> bool:
 
 
 def _raw_png_gray_key(fp) -> int:
-    """Read one grayscale tRNS key before IDAT, without reading raster bytes."""
+    """Read one pre-IDAT grayscale key; reject duplicates without reading raster bytes."""
+    fp.seek(0, 2)
+    end = fp.tell()
     fp.seek(33)
     key = None
+    seen_data = False
     for _ in range(_MAX_PNG_KEY_CHUNKS):
         header = fp.read(8)
         if len(header) != 8:
             raise ValueError("truncated PNG transparency metadata")
         length, tag = struct.unpack(">I4s", header)
+        if length + 4 > end - fp.tell():
+            raise ValueError("truncated PNG transparency metadata")
         if tag == b"IDAT":
             if key is None:
                 raise ValueError("PNG transparency key unavailable before image data")
-            return key
+            seen_data = True
         if tag == b"tRNS":
-            if key is not None or length != 2:
-                raise ValueError("invalid or duplicate grayscale PNG transparency chunk")
+            if seen_data or key is not None or length != 2:
+                raise ValueError("invalid, late or duplicate grayscale PNG transparency chunk")
             raw, crc = fp.read(2), fp.read(4)
             if len(raw) != 2 or len(crc) != 4 or zlib.crc32(tag + raw) != int.from_bytes(crc, "big"):
                 raise ValueError("invalid grayscale PNG transparency checksum")
             key = int.from_bytes(raw, "big")
         else:
             fp.seek(length + 4, 1)
+        if tag == b"IEND":
+            if not seen_data:
+                raise ValueError("PNG transparency key unavailable before image data")
+            return key
     raise ValueError("PNG transparency metadata chunk cap exceeded")
 
 
