@@ -1057,6 +1057,9 @@ def handle_message(message: Any, *, protocol_version: str | None = None) -> dict
     json_only = structured and _JSON_ONLY
     try:
         if method == "initialize":
+            requested = params.get("protocolVersion")
+            if not isinstance(requested, str) or not requested:
+                return _error(msg_id, -32602, "protocolVersion must be a nonempty string")
             return _result(msg_id, _handle_initialize(params))
         if method == "ping":
             return _result(msg_id, {})
@@ -1083,10 +1086,12 @@ def serve(stdin=None, stdout=None) -> int:
     # Read bytes on real stdio rather than letting a text wrapper replace,
     # surrogate-escape or abort on malformed UTF-8 before frame recovery.
     stdin = stdin if stdin is not None else getattr(sys.stdin, "buffer", sys.stdin)
-    stdout = stdout if stdout is not None else sys.stdout
+    binary_stdout = stdout is None and hasattr(sys.stdout, "buffer")
+    stdout = stdout if stdout is not None else getattr(sys.stdout, "buffer", sys.stdout)
 
     def send(payload: dict[str, Any]) -> None:
-        stdout.write(json.dumps(payload, ensure_ascii=True, allow_nan=False) + "\n")
+        line = json.dumps(payload, ensure_ascii=True, allow_nan=False) + "\n"
+        stdout.write(line.encode("ascii") if binary_stdout else line)
         stdout.flush()
 
     protocol_version = None
@@ -1100,7 +1105,7 @@ def serve(stdin=None, stdout=None) -> int:
         try:
             if isinstance(raw, bytes):
                 raw = raw.decode("utf-8")
-            raw = raw.strip()
+            raw = raw.strip(" \t\r\n")
             if not raw:
                 continue
             message = json.loads(raw, parse_constant=_reject_json_constant)

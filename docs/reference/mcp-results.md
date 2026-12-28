@@ -47,9 +47,9 @@ Coordinates retain their [operation-specific conventions](../guides/usage.md#out
 
 ## Request and transport errors
 
-Send one UTF-8 JSON-RPC 2.0 object per line. Use a string or integer request ID and object parameters; a one-way message without an ID gets no reply and does not invoke a tool or negotiate a session.
+Send one UTF-8 JSON-RPC 2.0 object per line. Use a string or integer request ID and object parameters; a one-way message without an ID gets no reply and does not invoke a tool or negotiate a session. An initialize request needs a nonempty string protocolVersion; an unsupported version string still negotiates the newest supported revision.
 
-Malformed JSON or UTF-8 returns a JSON-RPC parse error (-32700). An invalid request envelope or ID returns -32600; invalid method parameters return -32602. These protocol errors are separate from a successful tool response with isError set to true. The next valid request can still be served.
+Malformed JSON or UTF-8 returns a JSON-RPC parse error (-32700). An invalid request envelope or ID returns -32600; invalid method parameters return -32602. These protocol errors are separate from a successful tool response with isError set to true. The next valid request can still be served. For older callers that send a nonempty JSON array on one line, the server retains its compatibility behavior of sending each reply on a separate line; modern MCP clients send individual messages. The stdio wire uses UTF-8 independently of the server environment's Python console encoding.
 
 ## Response size
 

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import subprocess
 import sys
 
@@ -139,40 +140,44 @@ def invalid_frames():
         b'{"jsonrpc":"2.0","id":1,"method":"ping","params":{"x":Infinity}}\n',
         b'{"jsonrpc":"2.0","id":-Infinity,"method":"ping"}\n',
         b'{"jsonrpc":"2.0","id":"unfinished"\n',
+        b'\x0b{"jsonrpc":"2.0","id":"illegal whitespace","method":"ping"}\n',
     ]
 
 
-def test_invalid_encoding_and_json_recover_in_real_stdio():
+@pytest.mark.parametrize("encoding", ["utf-8", "cp500", "utf-16"])
+def test_invalid_encoding_and_json_recover_in_real_stdio(encoding):
     # Use the entrypoint as a subprocess and verify stdout using strict JSON.
     raw = b"".join(invalid_frames()) + b" \n" + frame(request("é-図"))
     completed = subprocess.run([sys.executable, "-m", "blindsight.mcp_server"],
-                               input=raw, capture_output=True, timeout=30)
+                               input=raw, capture_output=True, timeout=30,
+                               env={**os.environ, "PYTHONIOENCODING": encoding})
     assert completed.returncode == 0, completed.stderr
     assert completed.stderr == b""
     replies = strict_replies(completed.stdout)
-    assert len(replies) == 6
+    assert len(replies) == len(invalid_frames()) + 1
     for bad in replies[:-1]:
         error(bad, None, -32700)
     assert replies[-1] == {"jsonrpc": "2.0", "id": "é-図", "result": {}}
 
 
-def test_default_binary_stdio_rejects_invalid_bytes_and_drains_oversize(monkeypatch):
+@pytest.mark.parametrize("encoding", [None, "cp500"])
+def test_default_binary_stdio_rejects_invalid_bytes_and_drains_oversize(monkeypatch, encoding):
     monkeypatch.setattr(mcp_server, "_MAX_FRAME", 128)
     raw = (b"\xff" * 300 + b"\r\n" + b"".join(invalid_frames())
            + frame(request("é-図")) + b"\n" + b"x" * 300)
     stdin = io.TextIOWrapper(io.BytesIO(raw), errors="replace")
-    stdout = io.StringIO()
+    stdout = io.TextIOWrapper(io.BytesIO(), encoding=encoding) if encoding else io.StringIO()
     with monkeypatch.context() as patch:
         patch.setattr(sys, "stdin", stdin)
         patch.setattr(sys, "stdout", stdout)
         assert mcp_server.serve() == 0
-    replies = strict_replies(stdout.getvalue())
-    assert len(replies) == 8
+    replies = strict_replies(stdout.buffer.getvalue() if encoding else stdout.getvalue())
+    assert len(replies) == len(invalid_frames()) + 3
     error(replies[0], None, -32600)
-    for bad in replies[1:6]:
+    for bad in replies[1:-2]:
         error(bad, None, -32700)
-    assert replies[6]["id"] == "é-図"
-    error(replies[7], None, -32600)
+    assert replies[-2]["id"] == "é-図"
+    error(replies[-1], None, -32600)
 
 
 def test_internal_failure_has_no_exception_details_and_next_request_survives(monkeypatch):
@@ -184,3 +189,22 @@ def test_internal_failure_has_no_exception_details_and_next_request_survives(mon
     error(bad, "list", -32603)
     assert bad["error"]["message"] == "internal server error"
     assert good["result"] == {}
+
+
+@pytest.mark.parametrize("protocol", ["2025-06-18", "2024-11-05"])
+@pytest.mark.parametrize("params", [{}, {"protocolVersion": None}, {"protocolVersion": False},
+    {"protocolVersion": 0}, {"protocolVersion": []}, {"protocolVersion": {}},
+    {"protocolVersion": ""}])
+def test_invalid_initialize_version_preserves_prior_measurement_mode(tmp_path, protocol, params):
+    path = tmp_path / "sample.png"
+    Image.new("RGB", (12, 12), "navy").save(path)
+    initial, bad, good = exchange(
+        request(1, "initialize", params={"protocolVersion": protocol}),
+        request(2, "initialize", params=params),
+        request(3, "tools/call", params={"name": "describe_image", "arguments": {
+            "source": str(path), "modules": ["stats"], "format": "json"}}),
+    )
+    assert initial["result"]["protocolVersion"] == protocol
+    error(bad, 2, -32602)
+    assert good["result"]["isError"] is False
+    assert ("structuredContent" in good["result"]) == (protocol == "2025-06-18")
