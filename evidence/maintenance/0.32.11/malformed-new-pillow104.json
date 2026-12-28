@@ -1,0 +1,183 @@
+{
+  "pillow": "10.4.0",
+  "blindsight": "0.32.11",
+  "cases": [
+    {
+      "case": "ordinary-key",
+      "api": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "cli": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "mcp": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "crop": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      }
+    },
+    {
+      "case": "masked-key",
+      "api": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "cli": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "mcp": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "crop": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      }
+    },
+    {
+      "case": "masked-old-regression-key7",
+      "api": {
+        "mean": 127.5,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "cli": {
+        "mean": 127.5,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "mcp": {
+        "mean": 127.5,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "crop": {
+        "mean": 127.5,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      }
+    },
+    {
+      "case": "late-same-key",
+      "api": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "cli": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "mcp": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "crop": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      }
+    },
+    {
+      "case": "late-other-key",
+      "api": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "cli": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "mcp": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "crop": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      }
+    },
+    {
+      "case": "early-duplicate",
+      "api": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "cli": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "mcp": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      },
+      "crop": {
+        "error": "invalid, late or duplicate grayscale PNG transparency chunk"
+      }
+    },
+    {
+      "case": "late-only",
+      "api": {
+        "error": "PNG transparency key encountered after image data"
+      },
+      "cli": {
+        "error": "PNG transparency key encountered after image data"
+      },
+      "mcp": {
+        "error": "PNG transparency key encountered after image data"
+      },
+      "crop": {
+        "error": "PNG transparency key encountered after image data"
+      }
+    }
+  ]
+}

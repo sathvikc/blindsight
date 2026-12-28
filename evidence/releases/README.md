@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.32.11](0.32.11.md) | Measure low-bit grayscale PNG transparency correctly |
 | [0.32.10](0.32.10.md) | Recover from malformed MCP requests and UTF-8 frames |
 | [0.32.9](0.32.9.md) | Identify which OCR dependency an MCP client needs |
 | [0.32.8](0.32.8.md) | Report CLI output-file failures consistently |

@@ -1,0 +1,134 @@
+{
+  "scope": "Development review only; no tag, release or publication.",
+  "baseline": "20464a0c7f92b5e41d26c7d7c88cfa058b6be9ed",
+  "reviewed_source": "900faa7c995775b1adb68bd9f44a93e96a68f0e6",
+  "reviewed_source_tree": "0ef98f5d8807d5236428451732239ddc10190083",
+  "independent_source_review": "GO; 24 literal sample cases per Pillow version, duplicate and late key, truncation, checksum, oversized metadata, read bound and cursor, APNG first/later and pairwise scope.",
+  "local_reference": {
+    "python": "3.12.16",
+    "tesseract": "5.5.0",
+    "requirements": "tools/coverage-py312.txt",
+    "passed": 1884,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 13,
+    "seconds": 141.19,
+    "focused_alpha_passed": 636,
+    "full_package": {
+      "statement_hits": 5363,
+      "statements": 5786,
+      "branch_exit_hits": 2106,
+      "branch_exits": 2444,
+      "excluded": 0
+    },
+    "context": {
+      "statement_hits": 369,
+      "statements": 402,
+      "branch_exit_hits": 142,
+      "branch_exits": 170,
+      "excluded": 0
+    },
+    "strict_coverage_gate": "PASS against exact original source and refreshed totals; all per-file missed counts unchanged.",
+    "tooling_tests_passed": 11
+  },
+  "hosted_source_ci": {
+    "run": 52382325372,
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 162025732940,
+        "name": "distribution",
+        "conclusion": "success"
+      },
+      {
+        "id": 162025733222,
+        "name": "compatibility (Python 3.10)",
+        "conclusion": "success"
+      },
+      {
+        "id": 162025733448,
+        "name": "reference (Python 3.12.16)",
+        "conclusion": "success"
+      },
+      {
+        "id": 162025733473,
+        "name": "compatibility (Python 3.12)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "installed_comparison": {
+    "old_wheel": {
+      "filename": "blindsight-0.32.10-py3-none-any.whl",
+      "bytes": 157342,
+      "sha256": "868aa753d8ee2a897c86911d9da3b99791718853789f04d4d92fcda9a635743d"
+    },
+    "new_wheel": {
+      "filename": "blindsight-0.32.11-py3-none-any.whl",
+      "bytes": 157636,
+      "sha256": "3f7f761e9b862d8d148f02be5472b39eb2ac52b0d35202d598952757af527af7"
+    },
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "opencv": "4.14.0.94",
+    "pillow": [
+      "13.0.0",
+      "10.4.0"
+    ],
+    "literal_file_cases_per_decoder": 21,
+    "before": {
+      "exact": 16,
+      "wrong": 2,
+      "refused": 24
+    },
+    "after": {
+      "exact": 42,
+      "wrong": 0,
+      "refused": 0
+    },
+    "actual_entrypoint_probe_cases_per_decoder": 5,
+    "entrypoints": [
+      "Python API",
+      "CLI",
+      "MCP describe_image",
+      "MCP inspect_region full crop"
+    ],
+    "extra_malformed_probe_cases_per_decoder": 7,
+    "new_duplicate_and_late_refusal_calls": 32,
+    "alternative_decoder": "ImageMagick confirms all six canonical keys; disagrees with literal PNG low-bit masking for all 15 unusual encodings. No independent-decoder parity claim for unusual keys."
+  },
+  "matched_distribution_build": {
+    "old_wheel": {
+      "filename": "blindsight-0.32.10-py3-none-any.whl",
+      "bytes": 157375,
+      "sha256": "750a3e102c6649571e10874867a79dcfe54223020d38f1c8dfe9fa1703d9b9c1"
+    },
+    "old_sdist": {
+      "filename": "blindsight-0.32.10.tar.gz",
+      "bytes": 254873,
+      "sha256": "d7d3d9ad3557b48f3936bd795bb35c2a5f10a0f4b788d72a19e46b10b098b113"
+    },
+    "new_wheel": {
+      "filename": "blindsight-0.32.11-py3-none-any.whl",
+      "bytes": 157636,
+      "sha256": "3f7f761e9b862d8d148f02be5472b39eb2ac52b0d35202d598952757af527af7"
+    },
+    "new_sdist": {
+      "filename": "blindsight-0.32.11.tar.gz",
+      "bytes": 255946,
+      "sha256": "eb87780627ce298563e9d26fee3cfde9f949bc95805781f2c984e05997e80030"
+    },
+    "wheel_delta_bytes": 261,
+    "sdist_delta_bytes": 1073,
+    "package_files": 43,
+    "runtime_files_changed": [
+      "blindsight/__init__.py",
+      "blindsight/context.py"
+    ],
+    "requires_dist_identical": true,
+    "evidence_excluded": true,
+    "twine_check": "PASS both archives, both versions",
+    "fresh_base_only_install_check": "Blindsight 0.32.11: 43 package files; wheel, sdist, Python, CLI and MCP checks passed."
+  },
+  "limitations": "Only low-bit grayscale keyed visual loading. Source mutation is unsupported; no full conformance validation, no general decoder benchmark, no APNG later or pairwise expansion."
+}

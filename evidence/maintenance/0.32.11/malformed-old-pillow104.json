@@ -1,0 +1,135 @@
+{
+  "pillow": "10.4.0",
+  "blindsight": "0.32.10",
+  "cases": [
+    {
+      "case": "ordinary-key",
+      "api": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "cli": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "mcp": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      },
+      "crop": {
+        "mean": 148.8,
+        "alpha": {
+          "alpha_composite": "#ffffff",
+          "alpha_zero_pixels": 128,
+          "alpha_partial_pixels": 0,
+          "alpha_opaque_pixels": 384
+        }
+      }
+    },
+    {
+      "case": "masked-key",
+      "api": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "cli": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "mcp": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "crop": {
+        "error": "invalid grayscale PNG transparency key"
+      }
+    },
+    {
+      "case": "masked-old-regression-key7",
+      "api": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "cli": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "mcp": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "crop": {
+        "error": "invalid grayscale PNG transparency key"
+      }
+    },
+    {
+      "case": "late-same-key",
+      "api": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "cli": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "mcp": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "crop": {
+        "error": "invalid grayscale PNG transparency key"
+      }
+    },
+    {
+      "case": "late-other-key",
+      "api": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "cli": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "mcp": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "crop": {
+        "error": "invalid grayscale PNG transparency key"
+      }
+    },
+    {
+      "case": "early-duplicate",
+      "api": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "cli": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "mcp": {
+        "error": "invalid grayscale PNG transparency key"
+      },
+      "crop": {
+        "error": "invalid grayscale PNG transparency key"
+      }
+    },
+    {
+      "case": "late-only",
+      "api": {
+        "error": "PNG transparency key encountered after image data"
+      },
+      "cli": {
+        "error": "PNG transparency key encountered after image data"
+      },
+      "mcp": {
+        "error": "PNG transparency key encountered after image data"
+      },
+      "crop": {
+        "error": "PNG transparency key encountered after image data"
+      }
+    }
+  ]
+}
