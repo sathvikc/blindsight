@@ -1,0 +1,53 @@
+{
+  "littlecms": true,
+  "outcomes": [
+    {
+      "profile": "tagged",
+      "mode": "decoded",
+      "operation": "overview",
+      "result": "exact"
+    },
+    {
+      "profile": "tagged",
+      "mode": "decoded",
+      "operation": "crop",
+      "result": "exact"
+    },
+    {
+      "profile": "tagged",
+      "mode": "icc-srgb",
+      "operation": "overview",
+      "result": "exact"
+    },
+    {
+      "profile": "tagged",
+      "mode": "icc-srgb",
+      "operation": "crop",
+      "result": "exact"
+    },
+    {
+      "profile": "untagged",
+      "mode": "decoded",
+      "operation": "overview",
+      "result": "exact"
+    },
+    {
+      "profile": "untagged",
+      "mode": "decoded",
+      "operation": "crop",
+      "result": "exact"
+    },
+    {
+      "profile": "untagged",
+      "mode": "icc-srgb",
+      "operation": "overview",
+      "result": "icc-srgb requires an embedded ICC profile"
+    },
+    {
+      "profile": "untagged",
+      "mode": "icc-srgb",
+      "operation": "crop",
+      "result": "icc-srgb requires an embedded ICC profile"
+    }
+  ]
+}
