@@ -85,9 +85,9 @@ A missing result is not proof that nothing is there. For example, the diagram me
 ## Documentation
 
 - [Python and CLI](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/guides/usage.md): choose modules, set a text budget and inspect crops.
-- [MCP](https://github.com/sathvikc/blindsight/blob/f982e6184782328de34f089cc6dc7fd2aca6b9a1/docs/guides/mcp.md): connect a client and request structured measurements.
+- [MCP](https://github.com/sathvikc/blindsight/blob/4192026aa5e74286235e3a7b63bbffa0153afd29/docs/guides/mcp.md): connect a client and request structured measurements.
 - [What leaves your machine](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/model-handoff.md): review text, file names and metadata before sharing a descriptor.
-- [All modules](https://github.com/sathvikc/blindsight/blob/95f9c009cd515126dfed4afd34a5888f2db3cdb8/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/README.md).
-- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/3858231a74ca79b1706734b2d6e3347853550c92/AGENTS.md).
+- [All modules](https://github.com/sathvikc/blindsight/blob/95f9c009cd515126dfed4afd34a5888f2db3cdb8/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/4192026aa5e74286235e3a7b63bbffa0153afd29/docs/README.md).
+- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/4192026aa5e74286235e3a7b63bbffa0153afd29/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/3858231a74ca79b1706734b2d6e3347853550c92/AGENTS.md).
 
 [MIT license](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/LICENSE).

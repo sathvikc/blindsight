@@ -1,0 +1,269 @@
+{
+  "fixture_sha256": "ba9fcd55283f84cdc46c2a203f548e18ca593e064f75be7f8f8c6cb93a4fac06",
+  "valid_sessions": [
+    {
+      "protocol": "2024-11-05",
+      "json_only": false,
+      "responses_identical_except_version": 7,
+      "old_version": "0.32.9",
+      "new_version": "0.32.10"
+    },
+    {
+      "protocol": "2024-11-05",
+      "json_only": true,
+      "responses_identical_except_version": 7,
+      "old_version": "0.32.9",
+      "new_version": "0.32.10"
+    },
+    {
+      "protocol": "2025-03-26",
+      "json_only": false,
+      "responses_identical_except_version": 7,
+      "old_version": "0.32.9",
+      "new_version": "0.32.10"
+    },
+    {
+      "protocol": "2025-03-26",
+      "json_only": true,
+      "responses_identical_except_version": 7,
+      "old_version": "0.32.9",
+      "new_version": "0.32.10"
+    },
+    {
+      "protocol": "2025-06-18",
+      "json_only": false,
+      "responses_identical_except_version": 7,
+      "old_version": "0.32.9",
+      "new_version": "0.32.10"
+    },
+    {
+      "protocol": "2025-06-18",
+      "json_only": true,
+      "responses_identical_except_version": 7,
+      "old_version": "0.32.9",
+      "new_version": "0.32.10"
+    }
+  ],
+  "one_way_session": {
+    "old": [
+      {
+        "id": "init",
+        "negotiated": "2025-06-18"
+      },
+      {
+        "id": null,
+        "ok": true
+      },
+      {
+        "id": null,
+        "negotiated": "2024-11-05"
+      },
+      {
+        "id": null,
+        "isError": false,
+        "structured": false
+      },
+      {
+        "id": "after",
+        "isError": false,
+        "structured": false
+      }
+    ],
+    "new": [
+      {
+        "id": "init",
+        "negotiated": "2025-06-18"
+      },
+      {
+        "id": "after",
+        "isError": false,
+        "structured": true
+      }
+    ]
+  },
+  "malformed_negotiation": {
+    "old": [
+      {
+        "id": "init",
+        "negotiated": "2024-11-05"
+      },
+      {
+        "id": "bad",
+        "negotiated": "2025-06-18"
+      },
+      {
+        "id": "after",
+        "isError": false,
+        "structured": true
+      }
+    ],
+    "new": [
+      {
+        "id": "init",
+        "negotiated": "2024-11-05"
+      },
+      {
+        "id": "bad",
+        "error": -32602
+      },
+      {
+        "id": "after",
+        "isError": false,
+        "structured": false
+      }
+    ]
+  },
+  "malformed_stream": {
+    "old": [
+      {
+        "id": "bad-params",
+        "tools": 11
+      },
+      {
+        "id": "bad-name",
+        "error": -32603
+      },
+      {
+        "id": true,
+        "ok": true
+      },
+      {
+        "id": null,
+        "ok": true
+      },
+      {
+        "id": "bad-version",
+        "ok": true
+      },
+      {
+        "id": null,
+        "ok": true
+      },
+      {
+        "id": "batch-ok",
+        "ok": true
+      },
+      {
+        "id": null,
+        "error": -32600
+      },
+      {
+        "invalid_json": "{\"jsonrpc\": \"2.0\", \"id\": NaN, \"result\": {}}"
+      },
+      {
+        "id": "bad-space",
+        "ok": true
+      },
+      {
+        "id": null,
+        "error": -32700
+      },
+      {
+        "id": "recovered-\u00e9-\u56f3",
+        "ok": true
+      }
+    ],
+    "new": [
+      {
+        "id": "bad-params",
+        "error": -32602
+      },
+      {
+        "id": "bad-name",
+        "error": -32602
+      },
+      {
+        "id": null,
+        "error": -32600
+      },
+      {
+        "id": null,
+        "error": -32600
+      },
+      {
+        "id": null,
+        "error": -32600
+      },
+      {
+        "id": null,
+        "error": -32600
+      },
+      {
+        "id": "batch-ok",
+        "ok": true
+      },
+      {
+        "id": null,
+        "error": -32600
+      },
+      {
+        "id": null,
+        "error": -32700
+      },
+      {
+        "id": null,
+        "error": -32700
+      },
+      {
+        "id": null,
+        "error": -32700
+      },
+      {
+        "id": "recovered-\u00e9-\u56f3",
+        "ok": true
+      }
+    ]
+  },
+  "invalid_utf8_and_recovery": {
+    "old": {
+      "returncode": 1,
+      "had_unicode_decode_error": true,
+      "responses": []
+    },
+    "new": {
+      "returncode": 0,
+      "had_unicode_decode_error": false,
+      "responses": [
+        {
+          "id": null,
+          "error": -32700
+        },
+        {
+          "id": "after-utf8",
+          "ok": true
+        }
+      ]
+    }
+  },
+  "console_encodings": [
+    {
+      "inherited_encoding": "utf-8",
+      "old_wire_valid_utf8_json": true,
+      "new_wire_valid_utf8_json": true,
+      "output_prefix_hex": [
+        "7b226a736f6e727063223a20",
+        "7b226a736f6e727063223a20"
+      ]
+    },
+    {
+      "inherited_encoding": "cp500",
+      "old_wire_valid_utf8_json": false,
+      "new_wire_valid_utf8_json": true,
+      "output_prefix_hex": [
+        "c07f91a296959997837f7a40",
+        "7b226a736f6e727063223a20"
+      ]
+    },
+    {
+      "inherited_encoding": "utf-16",
+      "old_wire_valid_utf8_json": false,
+      "new_wire_valid_utf8_json": true,
+      "output_prefix_hex": [
+        "",
+        "7b226a736f6e727063223a20"
+      ]
+    }
+  ],
+  "ordinary_cli_identical_bytes": 1946,
+  "ordinary_python_identical_bytes": 932
+}

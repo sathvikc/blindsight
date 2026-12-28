@@ -1,0 +1,115 @@
+{
+  "scope": "Development review, not tag, release or publication.",
+  "baseline": "8c2bc11802da70d5b5cf26b615008f975e9df357",
+  "reviewed_source": "4192026aa5e74286235e3a7b63bbffa0153afd29",
+  "reviewed_source_tree": "25f4c945593bd2e9e404b2cc588a5d4e1b6fe5df",
+  "independent_source_review": "GO for exact source; 56 valid response comparisons (shared import version), 14 malformed prior-mode negotiation probes, real UTF-8/CP500/UTF-16 subprocess and mixed batch recovery.",
+  "local_reference": {
+    "python": "3.12.16",
+    "tesseract": "5.5.0",
+    "requirements": "tools/coverage-py312.txt",
+    "passed": 1857,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 13,
+    "seconds": 149.51,
+    "focused_mcp_passed": 100,
+    "full_package": {
+      "statement_hits": 5333,
+      "statements": 5756,
+      "branch_exit_hits": 2090,
+      "branch_exits": 2428,
+      "excluded": 0
+    },
+    "mcp_server": {
+      "statement_hits": 503,
+      "statements": 549,
+      "branch_exit_hits": 213,
+      "branch_exits": 238,
+      "excluded": 0
+    },
+    "strict_coverage_gate": "PASS, exact pre-change comparison and tightened current baseline",
+    "tooling_tests_passed": 11
+  },
+  "hosted_source_ci": {
+    "run": 52379041631,
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 162014490968,
+        "name": "reference (Python 3.12.16)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 162014491368,
+        "name": "compatibility (Python 3.10)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 162014491618,
+        "name": "distribution",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 162014491826,
+        "name": "compatibility (Python 3.12)",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "two_installed_wheel_comparison": {
+    "old": {
+      "filename": "blindsight-0.32.9-py3-none-any.whl",
+      "bytes": 156913,
+      "sha256": "6ab52c13045ed642c44684c659241e94fa995a98700e4cd79a346d0fd821f3d5"
+    },
+    "new": {
+      "filename": "blindsight-0.32.10-py3-none-any.whl",
+      "bytes": 157342,
+      "sha256": "868aa753d8ee2a897c86911d9da3b99791718853789f04d4d92fcda9a635743d"
+    },
+    "note": "Installed source-checkpoint wheels compared with same pinned Python dependencies; final distribution below changes only README pins and evidence, not runtime.",
+    "valid_mcp_responses_identical_except_version": 42,
+    "ordinary_cli_bytes_identical": 1946,
+    "ordinary_python_bytes_identical": 932,
+    "results": "results.json"
+  },
+  "matched_distribution_build": {
+    "old_wheel": {
+      "filename": "blindsight-0.32.9-py3-none-any.whl",
+      "bytes": 156913,
+      "sha256": "f550b3da305a521934d11be7b9d55e2e2409c3f8a3e73d1b1207ccf2c78b08b8"
+    },
+    "old_sdist": {
+      "filename": "blindsight-0.32.9.tar.gz",
+      "bytes": 252193,
+      "sha256": "16ee9ec2e08027032ca58044738ddba801f11338455482b638fe34253d917c78"
+    },
+    "new_wheel": {
+      "filename": "blindsight-0.32.10-py3-none-any.whl",
+      "bytes": 157375,
+      "sha256": "8adf498dabdcc15d24dde0a85cbe893e4a216b952746d8df99b4ae4ba3a18917"
+    },
+    "new_sdist": {
+      "filename": "blindsight-0.32.10.tar.gz",
+      "bytes": 254880,
+      "sha256": "33936476b94bece51b2a214dcce1cbaf1e340a618206e3667cfe1619d164a642"
+    },
+    "wheel_delta_bytes": 462,
+    "sdist_delta_bytes": 2687,
+    "package_files": 43,
+    "runtime_files_changed": [
+      "blindsight/__init__.py",
+      "blindsight/mcp_server.py"
+    ],
+    "requires_dist_identical": true,
+    "evidence_excluded": true,
+    "README_pins_current": 27,
+    "fresh_base_only_install_check": "Blindsight 0.32.10: 43 package files; wheel, sdist, Python, CLI and MCP checks passed."
+  },
+  "graphify": "Executable unavailable; no graph update."
+}
