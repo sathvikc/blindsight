@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "blindsight"
 version = "0.32.9"
-description = "Convert any image into a structured text descriptor using classical image processing, so text-first LLMs can answer factual questions about it without paying for full vision."
+description = "Measure image colors and regions, compare screenshots, and read printed text locally with optional OCR."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

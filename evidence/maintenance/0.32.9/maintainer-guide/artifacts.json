@@ -1,0 +1,29 @@
+{
+  "version": "0.32.9",
+  "wheel_bytes": [
+    156698,
+    156735
+  ],
+  "wheel_members": 49,
+  "wheel_changed_members": [
+    "blindsight-0.32.9.dist-info/METADATA",
+    "blindsight-0.32.9.dist-info/RECORD"
+  ],
+  "runtime_files_with_identical_bytes": 43,
+  "requires_python_and_dependencies_unchanged": true,
+  "summary": [
+    "Convert any image into a structured text descriptor using classical image processing, so text-first LLMs can answer factual questions about it without paying for full vision.",
+    "Measure image colors and regions, compare screenshots, and read printed text locally with optional OCR."
+  ],
+  "long_description_changed": true,
+  "sdist_bytes": [
+    247895,
+    248070
+  ],
+  "sdist_changed_member_contents": [
+    "blindsight-0.32.9/PKG-INFO",
+    "blindsight-0.32.9/README.md",
+    "blindsight-0.32.9/blindsight.egg-info/PKG-INFO",
+    "blindsight-0.32.9/pyproject.toml"
+  ]
+}
