@@ -40,12 +40,12 @@ The example images live in the repository, not the wheel. The base package uses 
 
 | Question | Start here |
 |---|---|
-| What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/reading-images.md) |
+| What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/f982e6184782328de34f089cc6dc7fd2aca6b9a1/docs/reference/reading-images.md) |
 | Which color appears in this region? | [Measure local color](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/color-regions.md); [experimental coarse color grid](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/indexed-color.md) |
 | Does this screenshot contain a patch? Where do two screenshots overlap or differ? | [Locate an image](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/image-location.md), [find repeated patches](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/image-occurrences.md), [measure overlap](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/viewport-overlap.md) or [compare changes](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/image-changes.md) |
 | Where are the page corners or the marks inside small outlines? | [Page outline](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/page-outline.md) and [outline marks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/control-marks.md) |
 | Which shapes touch or connect? | [Diagram geometry](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/geometry.md) |
-| Which pixels were actually measured? | [Orientation, animation, transparency and color profiles](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/reading-images.md); [select a TIFF page](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/reference/tiff-pages.md) |
+| Which pixels were actually measured? | [Orientation, animation, transparency and color profiles](https://github.com/sathvikc/blindsight/blob/f982e6184782328de34f089cc6dc7fd2aca6b9a1/docs/reference/reading-images.md); [select a TIFF page](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/reference/tiff-pages.md) |
 
 A missing result is not proof that nothing is there. For example, the diagram method recovered 14 of 15 synthetic positive routes, but it did not improve the positive results on the public-image set. [Measurements and misses](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/benchmark/scoped_diagrams/README.md).
 
@@ -83,7 +83,7 @@ A missing result is not proof that nothing is there. For example, the diagram me
 ## Documentation
 
 - [Python and CLI](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/guides/usage.md): choose modules, set a text budget and inspect crops.
-- [MCP](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/guides/mcp.md): connect a client and request structured measurements.
+- [MCP](https://github.com/sathvikc/blindsight/blob/f982e6184782328de34f089cc6dc7fd2aca6b9a1/docs/guides/mcp.md): connect a client and request structured measurements.
 - [What leaves your machine](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/model-handoff.md): review text, file names and metadata before sharing a descriptor.
 - [All modules](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/README.md).
 - [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/3858231a74ca79b1706734b2d6e3347853550c92/AGENTS.md).
