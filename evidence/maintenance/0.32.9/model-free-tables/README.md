@@ -42,3 +42,5 @@ Use the existing clean base-only setup when rough grid geometry is the job. Ther
   --frozen ../../../../benchmark/table-cell-evidence/freeze.json \
   --out my-results.json
 ```
+
+**Package check.** This study is outside the distribution. With the same Python 3.12 and setuptools 84.2.1 build, updating the packaged README's guide link changed the wheel from 156,877 to 156,913 bytes (METADATA and RECORD only). All 43 runtime files matched. The source archive went from 252,151 to 252,186 bytes in this run; its only changed file contents were the README and its two metadata copies. Fresh base-only wheel Python/CLI/MCP checks passed. The full pinned suite still passes all 1,810 cases; its separate tooling suite passes all 11 tests.
