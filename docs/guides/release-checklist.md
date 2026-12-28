@@ -5,20 +5,21 @@ A passing suite is not a release. Use this list to review a candidate on its dev
 1. Read the user-facing change in the changelog. Check that the runtime version in `blindsight/__init__.py` agrees with `pyproject.toml`. Docs, tests and CI alone do not need a new version.
 2. Run source tests on the supported CI versions. For the optional paths, install Tesseract, DejaVu fonts and the OCR and codes extras. Record skips separately; a skipped decoder is not a tested decoder.
 3. Measure the whole Python package, including modules not imported by tests. Report covered and total statements and branch exits separately. A line hit by a test is not proof of correct output. Inspect missing behavior rather than excluding it to raise the score.
-4. Build the artifacts and check a freshly installed wheel from outside the source directory. The check below compares Python, CLI and real MCP stdio against each other and against known pixel values. The checkout contains examples, test fixtures and evidence; the wheel does not.
+4. Build the artifacts and check a freshly installed wheel from outside the source directory. The check below compares Python, CLI and real MCP stdio against each other and against known pixel values. It also checks that missing OCR and ZXing readers report unavailable, not an empty successful detection. The checkout contains examples, test fixtures and evidence; the wheel does not.
 5. Read the [version evidence](../../evidence/releases/README.md). For behavior changes, link the before/after result, an independent expected answer, a negative or ambiguous case, costs and remaining limits. Test the affected interfaces, not just the one that found the bug. Get an independent review.
 6. Check the source branch and commit again. A review does not authorize a merge, tag, upload or release.
 
 ## Reproduce the checks
 
-From the checkout, in a clean virtual environment with Python 3.10 or 3.12:
+For the reference run, use a clean Python 3.12.16 environment on Linux with the OCR system dependencies below. The compatibility jobs test Python 3.10 and 3.12 with current dependencies instead:
 
 ```sh
-python -m pip install '.[dev,ocr,codes]' build coverage
-python -m coverage run --branch --source=blindsight -m pytest tests -q -ra
+python -m pip install -c tools/coverage-py312.txt '.[dev,ocr,codes]' coverage
+python -m pip install build
+python -m coverage run -m pytest tests -q -ra --junitxml=junit.xml
 python -m coverage report
 python -m coverage json -o coverage.json
-python tools/check_coverage.py coverage.json  # Python 3.12 baseline
+python tools/check_coverage.py coverage.json --junit junit.xml  # add --base <previous commit>
 python -m build
 ```
 
@@ -31,4 +32,13 @@ python -m venv /tmp/blindsight-wheel-check
 (cd /tmp && /tmp/blindsight-wheel-check/bin/python -I "$repo/tools/check_distribution.py" "$repo/dist")
 ```
 
-Build into a clean `dist/` so there is exactly one wheel and one source archive. On Python 3.12, each coverage ratio must stay at or above its recorded 0.32.7 baseline: 5,258/5,739 statements and 2,056/2,424 branch exits. The check uses exact fractions, not rounded percentages. A passing comparison is not release approval. Nothing in the package is excluded, including optional-dependency guards. The coverage command measures the pytest interpreter, not separately launched subprocesses. Keep coverage reports and generated artifacts outside the distributed package. On Ubuntu install `tesseract-ocr` and `fonts-dejavu-core` before the full suite.
+Build into a clean `dist/` containing one wheel and one source archive. On Ubuntu install `tesseract-ocr` and `fonts-dejavu-core` before the full suite.
+
+## What blocks the reference job?
+
+- A test fails, errors, or skips. The floating-version jobs report skips separately.
+- Statement or branch coverage falls below its exact reference ratio. On 0.32.8 the reference run covered 5,288/5,736 statements and 2,062/2,416 branch exits.
+- A module exceeds its missed-statement or missed-branch cap, even if another module improved. New files start with no allowed gaps.
+- A changed line or branch exit is missed when compared to the previous Git commit. On a first push with no predecessor, only the package and file rules apply.
+
+Investigate an unexpected gap before adjusting the checked-in baseline. Nothing in the package is excluded, including optional-reader guards. Coverage measures the pytest interpreter; the additional installed-binary checks do not inflate its count. These are regression checks, not proof of release readiness.

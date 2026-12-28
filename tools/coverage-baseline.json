@@ -1,0 +1,184 @@
+{
+  "source_version": "0.32.8",
+  "scope": "Linux Python 3.12.16, full extras; maximum missed statements and branch exits by shipped file. New files default to zero.",
+  "totals": {
+    "covered_statements": 5288,
+    "statements": 5736,
+    "covered_branch_exits": 2062,
+    "branch_exits": 2416
+  },
+  "files": {
+    "blindsight/__init__.py": [
+      0,
+      0
+    ],
+    "blindsight/__main__.py": [
+      3,
+      2
+    ],
+    "blindsight/animation.py": [
+      16,
+      14
+    ],
+    "blindsight/apng.py": [
+      33,
+      33
+    ],
+    "blindsight/cli.py": [
+      12,
+      2
+    ],
+    "blindsight/color_management.py": [
+      32,
+      24
+    ],
+    "blindsight/color_regions.py": [
+      10,
+      8
+    ],
+    "blindsight/colornames.py": [
+      1,
+      1
+    ],
+    "blindsight/context.py": [
+      33,
+      28
+    ],
+    "blindsight/descriptor.py": [
+      4,
+      4
+    ],
+    "blindsight/diagram_words.py": [
+      7,
+      7
+    ],
+    "blindsight/extractor.py": [
+      1,
+      1
+    ],
+    "blindsight/formatter.py": [
+      0,
+      0
+    ],
+    "blindsight/geometry.py": [
+      1,
+      1
+    ],
+    "blindsight/image_changes.py": [
+      9,
+      10
+    ],
+    "blindsight/image_occurrences.py": [
+      7,
+      5
+    ],
+    "blindsight/image_relation.py": [
+      22,
+      17
+    ],
+    "blindsight/layout.py": [
+      3,
+      3
+    ],
+    "blindsight/mcp_schemas.py": [
+      0,
+      0
+    ],
+    "blindsight/mcp_server.py": [
+      58,
+      31
+    ],
+    "blindsight/modules/__init__.py": [
+      0,
+      0
+    ],
+    "blindsight/modules/codes.py": [
+      16,
+      16
+    ],
+    "blindsight/modules/colors.py": [
+      1,
+      2
+    ],
+    "blindsight/modules/containment.py": [
+      22,
+      17
+    ],
+    "blindsight/modules/control_marks.py": [
+      4,
+      15
+    ],
+    "blindsight/modules/diagram.py": [
+      13,
+      12
+    ],
+    "blindsight/modules/exif.py": [
+      0,
+      0
+    ],
+    "blindsight/modules/faces.py": [
+      16,
+      7
+    ],
+    "blindsight/modules/indexed_color.py": [
+      1,
+      1
+    ],
+    "blindsight/modules/ocr.py": [
+      12,
+      7
+    ],
+    "blindsight/modules/page_outline.py": [
+      11,
+      11
+    ],
+    "blindsight/modules/regions.py": [
+      12,
+      9
+    ],
+    "blindsight/modules/scoped_diagram.py": [
+      8,
+      5
+    ],
+    "blindsight/modules/shapes.py": [
+      5,
+      4
+    ],
+    "blindsight/modules/stats.py": [
+      0,
+      0
+    ],
+    "blindsight/modules/structure.py": [
+      4,
+      2
+    ],
+    "blindsight/modules/tables.py": [
+      14,
+      8
+    ],
+    "blindsight/plugins.py": [
+      3,
+      3
+    ],
+    "blindsight/region_mapping.py": [
+      16,
+      10
+    ],
+    "blindsight/region_retention.py": [
+      5,
+      5
+    ],
+    "blindsight/relations.py": [
+      4,
+      4
+    ],
+    "blindsight/tiff_pages.py": [
+      20,
+      19
+    ],
+    "blindsight/viewport_overlap.py": [
+      9,
+      6
+    ]
+  }
+}

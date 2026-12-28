@@ -158,3 +158,19 @@ def test_utf8_file_rejects_unpaired_surrogate_without_echoing_input(tmp_path, ca
     # The JSON output is escaped and still round-trips without changing the data.
     assert main([*opts, "-f", "json"]) == 0
     assert json.loads(dest.read_text())["location_reason"] == "private-" + chr(0xD800)
+
+
+def test_ascii_stdout_failure_keeps_the_callers_buffer_usable(tmp_path, monkeypatch, capsys):
+    source = tmp_path / "location.json"
+    source.write_text(json.dumps({"status": "abstain", "reason": "café"}))
+    opts = [str(source), "--map-region", "0", "0", "1", "1"]
+    raw = io.BytesIO()
+    with io.TextIOWrapper(raw, encoding="ascii", write_through=True) as stream:
+        with monkeypatch.context() as scoped:
+            scoped.setattr(sys, "stdout", stream)
+            assert main(opts) == 1
+            assert not raw.getvalue()
+            assert main([*opts, "-f", "json"]) == 0
+        assert json.loads(raw.getvalue())["location_reason"] == "café"
+        assert not stream.closed
+    assert capsys.readouterr().err.startswith("error: could not write stdout:")
