@@ -422,7 +422,7 @@ def test_raw_gray_key_rejects_incomplete_metadata(tmp_path, monkeypatch, kind):
         monkeypatch.setattr(ImageFile, "LOAD_TRUNCATED_IMAGES", True)
         match = "checksum"
     else:
-        monkeypatch.setattr("blindsight.context._MAX_PNG_KEY_CHUNKS", 1)
+        monkeypatch.setattr("blindsight.context._MAX_PNG_METADATA_CHUNKS", 1)
         match = "chunk cap"
     for call in (lambda: extract(str(p), modules=["stats"]),
                  lambda: _crop(p, (0, 0, 1, 1))):
@@ -565,7 +565,7 @@ def test_key_scan_restores_decoder_cursor_and_bounds(depth, color, tmp_path, mon
         pos = image.fp.tell()
         assert decoded_png_gray_key(image) is None
         assert image.fp.tell() == pos
-        monkeypatch.setattr("blindsight.context._MAX_PNG_KEY_CHUNKS", 1)
+        monkeypatch.setattr("blindsight.context._MAX_PNG_METADATA_CHUNKS", 1)
         with pytest.raises(ValueError, match="chunk cap"):
             decoded_png_gray_key(image)
         assert image.fp.tell() == pos

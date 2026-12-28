@@ -25,7 +25,7 @@ from .color_management import (check_color_request, prepare_icc_source,
 
 DEFAULT_OCR_WORD_LIMIT = 80
 MAX_OCR_WORD_LIMIT = 2000
-_MAX_PNG_KEY_CHUNKS = 16_384
+_MAX_PNG_METADATA_CHUNKS = 16_384
 
 
 class ModuleUnavailable(Exception):
@@ -88,22 +88,33 @@ def has_alpha_data(image: Image.Image) -> bool:
     return any(band in ("A", "a") for band in image.getbands()) or "transparency" in image.info
 
 
-def _raw_png_key(fp, depth: int, color_type: int) -> bytes:
-    """Validate one pre-IDAT transparency chunk without reading raster bytes."""
+def _png_chunk_headers(fp, metadata: str):
+    """Walk bounded chunk headers; callers may inspect bytes at the current offset."""
     fp.seek(0, 2)
     end = fp.tell()
     fp.seek(33)
+    for _ in range(_MAX_PNG_METADATA_CHUNKS):
+        header = fp.read(8)
+        if len(header) != 8:
+            raise ValueError(f"truncated PNG {metadata} metadata")
+        length, tag = struct.unpack(">I4s", header)
+        next_offset = fp.tell() + length + 4
+        if next_offset > end:
+            raise ValueError(f"truncated PNG {metadata} metadata")
+        yield length, tag
+        fp.seek(next_offset)
+        if tag == b"IEND":
+            return
+    raise ValueError(f"PNG {metadata} metadata chunk cap exceeded")
+
+
+def _raw_png_key(fp, depth: int, color_type: int) -> bytes:
+    """Validate one pre-IDAT transparency chunk without reading raster bytes."""
     key = None
     palette_entries = None
     seen_data = False
     label = {0: "grayscale", 2: "RGB", 3: "palette"}.get(color_type, "unsupported")
-    for _ in range(_MAX_PNG_KEY_CHUNKS):
-        header = fp.read(8)
-        if len(header) != 8:
-            raise ValueError("truncated PNG transparency metadata")
-        length, tag = struct.unpack(">I4s", header)
-        if length + 4 > end - fp.tell():
-            raise ValueError("truncated PNG transparency metadata")
+    for length, tag in _png_chunk_headers(fp, "transparency"):
         if tag == b"IDAT":
             if key is None:
                 raise ValueError("PNG transparency key unavailable before image data")
@@ -126,13 +137,51 @@ def _raw_png_key(fp, depth: int, color_type: int) -> bytes:
             if len(raw) != length or len(crc) != 4 or zlib.crc32(tag + raw) != int.from_bytes(crc, "big"):
                 raise ValueError(f"invalid {label} PNG transparency checksum")
             key = raw
-        else:
-            fp.seek(length + 4, 1)
-        if tag == b"IEND":
-            if not seen_data:
-                raise ValueError("PNG transparency key unavailable before image data")
-            return key
-    raise ValueError("PNG transparency metadata chunk cap exceeded")
+    if not seen_data:
+        raise ValueError("PNG transparency key unavailable before image data")
+    return key
+
+
+def _png_display_exif_chunk(image: Image.Image) -> tuple[int, bytes] | None:
+    """Record one eXIf chunk's length and CRC without reading its payload.
+
+    Historical PNG extensions allowed one eXIf after IDAT, but never between
+    IDAT chunks. Keep that compatibility for explicit display coordinates.
+    """
+    fp = getattr(image, "fp", None)
+    if fp is None:
+        raise ValueError("PNG EXIF source metadata unavailable")
+    position = fp.tell()
+    exif = None
+    seen_data = exif_after_data = False
+    try:
+        for length, tag in _png_chunk_headers(fp, "EXIF"):
+            if tag == b"IDAT":
+                if exif_after_data:
+                    raise ValueError("PNG eXIf chunk between image data chunks")
+                seen_data = True
+            elif tag == b"eXIf":
+                if exif is not None:
+                    raise ValueError("duplicate PNG eXIf chunk")
+                fp.seek(length, 1)
+                exif = length, fp.read(4)
+                exif_after_data = seen_data
+        return exif
+    finally:
+        fp.seek(position)
+
+
+def _verify_png_display_exif(image: Image.Image, source: tuple[int, bytes]) -> None:
+    """Compare the decoder-retained eXIf bytes to their actual chunk checksum."""
+    raw = image.info.get("exif")
+    # Pillow adds this JPEG-style prefix; the PNG payload contains only TIFF.
+    if not isinstance(raw, bytes) or not raw.startswith(b"Exif\0\0"):
+        raise ValueError("decoder EXIF does not match source PNG eXIf")
+    payload = memoryview(raw)[6:]
+    length, checksum = source
+    crc = zlib.crc32(payload, zlib.crc32(b"eXIf"))
+    if len(payload) != length or struct.pack(">I", crc) != checksum:
+        raise ValueError("decoder EXIF does not match source PNG eXIf length or checksum")
 
 
 def decoded_png_gray_key(image: Image.Image) -> int | None:
@@ -429,6 +478,7 @@ def load_measured_source(image: Image.Image, frame_index: int = 0, *,
     if display and frame_scope is not None:
         raise ValueError("display coordinates do not support animation")
 
+    png_exif = _png_display_exif_chunk(image) if display and image.format == "PNG" else None
     tiff = image.format == "TIFF"
     if tiff:
         raw_code = _orientation_tag(image, strict=display)
@@ -438,6 +488,8 @@ def load_measured_source(image: Image.Image, frame_index: int = 0, *,
         encoded_size = image.size
     gray_key = load_visual_source(image)
     frame_scope = finish_frame(image, frame_scope)
+    if png_exif is not None:
+        _verify_png_display_exif(image, png_exif)
     if not tiff:
         raw_code = _orientation_tag(image, strict=display)
     if raw_code is None:

@@ -94,6 +94,8 @@ CLI: `blindsight phone.jpg --coordinate-frame display -f json`. MCP: set `"coord
 
 **How orientation is checked.** The reader checks the bounded classic IFD0 entry table in a TIFF, or in the EXIF bytes exposed by the JPEG/PNG decoder. A present orientation must be one SHORT value that agrees with the decoder. If both report no orientation, use identity. Reject duplicates, invalid values, out-of-bounds entries, a tag reported only outside that IFD0, and unverified cases. This does not validate unrelated metadata or every decoder.
 
+For explicit PNG display coordinates, Blindsight also checks that a source eXIf chunk is unique and agrees with the decoder's EXIF bytes by length and checksum. It rejects eXIf between IDAT chunks. One eXIf after image data remains supported for [older PNG files](https://rsync.osuosl.org/pub/libpng/documents/pngext-1.5.0.html). This is a bounded metadata check, not validation of all PNG chunks or proof that the file was not changed while reading.
+
 **What the descriptor says.** `source_orientation` records the source code, transform, encoded size, metadata-directed display size, actual decoded size, coordinate frame and `exif_applied`. Display mode adds `requested_frame: "display"`, `analyzed_size` and `applied_by` (`blindsight`, `tiff-decoder` or `none`).
 
 If the checked tag is absent, `code` and `valid` are null and the display view is identity. The notice does not depend on selecting Stats or EXIF. The EXIF module always describes the source metadata, not a rewritten file.
