@@ -1,0 +1,944 @@
+{
+  "cases": {
+    "blank": {
+      "baseline": [],
+      "baseline_score": {
+        "no_ruled_table": true
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "3d8eea0c6ad28a0ba8660178a9a559b60fa1e8fcbfca421b041530b54612dc99",
+      "size": [
+        240,
+        160
+      ]
+    },
+    "cssgrid": {
+      "baseline": [],
+      "baseline_score": {
+        "no_ruled_table": true
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "9b068a32811beca5ee533b4591801f32e5828689b0ca9e34e16098f9c5b1059c",
+      "size": [
+        428,
+        277
+      ]
+    },
+    "horizontal": {
+      "baseline": [],
+      "baseline_score": {
+        "no_ruled_table": true
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "5dd71a016ec1605465bab1ca12e30d31b84335191720240c118d6f3c26e9dfa2",
+      "size": [
+        240,
+        160
+      ]
+    },
+    "intact": {
+      "baseline": [
+        {
+          "bbox": [
+            20,
+            20,
+            220,
+            140
+          ],
+          "cols": 4,
+          "rows": 4
+        }
+      ],
+      "baseline_score": {
+        "counts_match": true,
+        "outer_bbox_iou": 1.0,
+        "outer_bbox_iou_at_least_0.9": true
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            false
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.079,
+                0.119,
+                0.929,
+                0.894
+              ],
+              "cols": 4,
+              "position": "center",
+              "rows": 4
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.9488,
+            "outer_bbox_iou_at_least_0.9": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            true
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.079,
+                0.119,
+                0.929,
+                0.894
+              ],
+              "cols": 4,
+              "position": "center",
+              "rows": 4
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.9488,
+            "outer_bbox_iou_at_least_0.9": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "mcp": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "python": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "324e0896500e785350b99c57c9fdb1e873eb82ce355d3f426988d6956d9bff46",
+      "size": [
+        240,
+        160
+      ]
+    },
+    "merge": {
+      "baseline": [
+        {
+          "bbox": [
+            16,
+            16,
+            417,
+            302
+          ],
+          "cols": 4,
+          "rows": 5
+        }
+      ],
+      "baseline_score": {
+        "counts_match": false,
+        "outer_bbox_iou": 0.6179,
+        "outer_bbox_iou_at_least_0.9": false
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            false
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.0,
+                0.0,
+                1.0,
+                0.641
+              ],
+              "cols": 4,
+              "position": "top-center",
+              "rows": 3
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.8715,
+            "outer_bbox_iou_at_least_0.9": false
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            true
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.0,
+                0.0,
+                1.0,
+                0.641
+              ],
+              "cols": 4,
+              "position": "top-center",
+              "rows": 3
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.8715,
+            "outer_bbox_iou_at_least_0.9": false
+          },
+          "probes": {
+            "cli": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "mcp": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "python": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "67381d2b6e02086328ea8f7e63597497ec09915b749cf5a0b17eda87e9e75070",
+      "size": [
+        419,
+        304
+      ]
+    },
+    "merged-control": {
+      "baseline": [
+        {
+          "bbox": [
+            20,
+            20,
+            220,
+            140
+          ],
+          "cols": 4,
+          "rows": 4
+        }
+      ],
+      "baseline_score": {
+        "counts_match": true,
+        "outer_bbox_iou": 1.0,
+        "outer_bbox_iou_at_least_0.9": true
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            false
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.079,
+                0.119,
+                0.929,
+                0.894
+              ],
+              "cols": 4,
+              "position": "center",
+              "rows": 4
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.9488,
+            "outer_bbox_iou_at_least_0.9": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            true
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.079,
+                0.119,
+                0.929,
+                0.894
+              ],
+              "cols": 4,
+              "position": "center",
+              "rows": 4
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.9488,
+            "outer_bbox_iou_at_least_0.9": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "mcp": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "python": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "d558a266e72d72638d6ffb73f20a891c04f234ec6b67903520de2cfc3b843d43",
+      "size": [
+        240,
+        160
+      ]
+    },
+    "split": {
+      "baseline": [
+        {
+          "bbox": [
+            16,
+            16,
+            417,
+            302
+          ],
+          "cols": 4,
+          "rows": 5
+        }
+      ],
+      "baseline_score": {
+        "counts_match": false,
+        "outer_bbox_iou": 0.6179,
+        "outer_bbox_iou_at_least_0.9": false
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            false
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.0,
+                0.0,
+                1.0,
+                0.641
+              ],
+              "cols": 4,
+              "position": "top-center",
+              "rows": 3
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.8715,
+            "outer_bbox_iou_at_least_0.9": false
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            true
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.0,
+                0.0,
+                1.0,
+                0.641
+              ],
+              "cols": 4,
+              "position": "top-center",
+              "rows": 3
+            }
+          ],
+          "geometry_score": {
+            "counts_match": true,
+            "outer_bbox_iou": 0.8715,
+            "outer_bbox_iou_at_least_0.9": false
+          },
+          "probes": {
+            "cli": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "mcp": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "python": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "dff50aad52d72eef2bee0466f8fa0fc9357360df6287faef5c16a70c31241bfc",
+      "size": [
+        419,
+        304
+      ]
+    },
+    "spreadsheet": {
+      "baseline": [
+        {
+          "bbox": [
+            0,
+            0,
+            376,
+            260
+          ],
+          "cols": 5,
+          "rows": 13
+        }
+      ],
+      "baseline_score": null,
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            false
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "cols": 5,
+              "position": "center",
+              "rows": 13
+            }
+          ],
+          "geometry_score": null,
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [
+            true
+          ],
+          "geometry": [
+            {
+              "bbox": [
+                0.0,
+                0.0,
+                1.0,
+                1.0
+              ],
+              "cols": 5,
+              "position": "center",
+              "rows": 13
+            }
+          ],
+          "geometry_score": null,
+          "probes": {
+            "cli": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "mcp": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            },
+            "python": {
+              "counts": {
+                "pytesseract.pytesseract.image_to_data": 1
+              },
+              "processes": [
+                [
+                  "tesseract",
+                  "--version"
+                ],
+                [
+                  "tesseract",
+                  "--psm",
+                  "6"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "c3b05eaa47c15e762d18bfb6533a78c8e495c6a74ac75e876ee31381bfe67bb4",
+      "size": [
+        389,
+        268
+      ]
+    },
+    "truth": {
+      "baseline": [],
+      "baseline_score": {
+        "no_ruled_table": true
+      },
+      "installations": {
+        "base": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        },
+        "ocr": {
+          "api_cli_mcp_agree": true,
+          "cells_present": [],
+          "geometry": [],
+          "geometry_score": {
+            "no_ruled_table": true
+          },
+          "probes": {
+            "cli": {
+              "counts": {},
+              "processes": []
+            },
+            "mcp": {
+              "counts": {},
+              "processes": []
+            },
+            "python": {
+              "counts": {},
+              "processes": []
+            }
+          }
+        }
+      },
+      "same_geometry_across_installations": true,
+      "sha256": "838939c4facdbc97614ffdac246de4c14361f2453607b6e0b7fb3e10677c69b6",
+      "size": [
+        236,
+        202
+      ]
+    }
+  },
+  "controls": {
+    "faces_and_plugin_discovery": {
+      "cli": {
+        "counts": {
+          "blindsight.plugins.discover": 1,
+          "cv2.CascadeClassifier": 2
+        },
+        "processes": []
+      },
+      "mcp": {
+        "counts": {
+          "blindsight.plugins.discover": 1,
+          "cv2.CascadeClassifier": 2
+        },
+        "processes": []
+      },
+      "python": {
+        "counts": {
+          "blindsight.plugins.discover": 1,
+          "cv2.CascadeClassifier": 2
+        },
+        "processes": []
+      }
+    }
+  }
+}

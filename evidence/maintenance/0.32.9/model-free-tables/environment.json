@@ -1,0 +1,17 @@
+{
+  "python": "3.12.16",
+  "os": "linux-x86_64",
+  "modules": {
+    "blindsight": "0.32.9",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python": "4.14.0.94"
+  },
+  "pytesseract": {
+    "base": null,
+    "ocr": "0.3.13"
+  },
+  "tesseract": "tesseract 5.5.0",
+  "tracked_runtime_files_identical": 43,
+  "sha256_of_sorted_source_digests": "119e8b9cd3de2b0545b7f0122c4f70a7f084e98b85bd45826846f7b0c211825e"
+}

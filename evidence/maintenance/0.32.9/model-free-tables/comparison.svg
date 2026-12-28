@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236" role="img" aria-labelledby="title desc">
+<title id="title">Two different grids; same reported geometry</title><desc id="desc">The right grid has a missing divider between the first two cells of the top row. Both produce the same four by four geometry and approximate outside box.</desc>
+<rect width="600" height="236" fill="white"/>
+<g font-family="system-ui,sans-serif" fill="#182235"><text x="20" y="24" font-size="17" font-weight="bold">A missing divider does not change the grid count</text>
+<g transform="translate(18,51)"><text x="0" y="0" font-size="14">Complete</text>
+<path d="M 20 20 V 140" stroke="#111" fill="none"/>
+<path d="M 70 20 V 140" stroke="#111" fill="none"/>
+<path d="M 120 20 V 140" stroke="#111" fill="none"/>
+<path d="M 170 20 V 140" stroke="#111" fill="none"/>
+<path d="M 220 20 V 140" stroke="#111" fill="none"/>
+<path d="M 20 20 H 220" stroke="#111" fill="none"/>
+<path d="M 20 50 H 220" stroke="#111" fill="none"/>
+<path d="M 20 80 H 220" stroke="#111" fill="none"/>
+<path d="M 20 110 H 220" stroke="#111" fill="none"/>
+<path d="M 20 140 H 220" stroke="#111" fill="none"/>
+<rect x="18.96" y="19.04" width="204.00" height="124.00" fill="none" stroke="#3c728d" stroke-dasharray="4 3"/>
+<text x="20" y="166" font-size="13">Returned: 4 rows × 4 columns</text></g>
+<g transform="translate(318,51)"><text x="0" y="0" font-size="14">Top-left cells joined</text>
+<path d="M 20 20 V 140" stroke="#111" fill="none"/>
+<path d="M 70 50 V 140" stroke="#111" fill="none"/>
+<path d="M 120 20 V 140" stroke="#111" fill="none"/>
+<path d="M 170 20 V 140" stroke="#111" fill="none"/>
+<path d="M 220 20 V 140" stroke="#111" fill="none"/>
+<path d="M 20 20 H 220" stroke="#111" fill="none"/>
+<path d="M 20 50 H 220" stroke="#111" fill="none"/>
+<path d="M 20 80 H 220" stroke="#111" fill="none"/>
+<path d="M 20 110 H 220" stroke="#111" fill="none"/>
+<path d="M 20 140 H 220" stroke="#111" fill="none"/>
+<rect x="18.96" y="19.04" width="204.00" height="124.00" fill="none" stroke="#3c728d" stroke-dasharray="4 3"/>
+<text x="20" y="166" font-size="13">Returned: 4 rows × 4 columns</text></g>
+</g>
+</svg>
