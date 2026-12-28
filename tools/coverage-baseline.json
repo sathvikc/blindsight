@@ -1,11 +1,11 @@
 {
-  "source_version": "0.32.8",
+  "source_version": "0.32.9",
   "scope": "Linux Python 3.12.16, full extras; maximum missed statements and branch exits by shipped file. New files default to zero.",
   "totals": {
-    "covered_statements": 5288,
-    "statements": 5736,
-    "covered_branch_exits": 2062,
-    "branch_exits": 2416
+    "covered_statements": 5303,
+    "statements": 5742,
+    "covered_branch_exits": 2068,
+    "branch_exits": 2420
   },
   "files": {
     "blindsight/__init__.py": [
@@ -85,8 +85,8 @@
       0
     ],
     "blindsight/mcp_server.py": [
-      58,
-      31
+      53,
+      30
     ],
     "blindsight/modules/__init__.py": [
       0,
@@ -125,7 +125,7 @@
       1
     ],
     "blindsight/modules/ocr.py": [
-      12,
+      10,
       7
     ],
     "blindsight/modules/page_outline.py": [
@@ -153,8 +153,8 @@
       2
     ],
     "blindsight/modules/tables.py": [
-      14,
-      8
+      12,
+      7
     ],
     "blindsight/plugins.py": [
       3,

@@ -37,7 +37,7 @@ Build into a clean `dist/` containing one wheel and one source archive. On Ubunt
 ## What blocks the reference job?
 
 - A test fails, errors, or skips. The floating-version jobs report skips separately.
-- Statement or branch coverage falls below its exact reference ratio. On 0.32.8 the reference run covered 5,288/5,736 statements and 2,062/2,416 branch exits.
+- Statement or branch coverage falls below its exact reference ratio. See the [current exact reference counts](../../tools/coverage-baseline.json).
 - A module exceeds its missed-statement or missed-branch cap, even if another module improved. New files start with no allowed gaps.
 - A changed line or branch exit is missed when compared to the previous Git commit. On a first push with no predecessor, only the package and file rules apply.
 

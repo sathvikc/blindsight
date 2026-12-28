@@ -1,0 +1,59 @@
+[
+  {
+    "python_wrapper": "absent",
+    "system_tesseract_reachable": false,
+    "old_ocr_status": "ocr        UNAVAILABLE  needs the tesseract binary (No module named 'pytesseract')",
+    "new_ocr_status": "ocr        UNAVAILABLE  Python OCR support unavailable; install or check blindsight[ocr]",
+    "new_table_status": "tables     available    ruled grid geometry; cell text needs working OCR",
+    "grid_rows": 2,
+    "grid_columns": 2,
+    "cell_text": null,
+    "blank_result": "OCR unavailable",
+    "descriptor_and_both_read_text_outputs_unchanged": true
+  },
+  {
+    "python_wrapper": "absent",
+    "system_tesseract_reachable": true,
+    "old_ocr_status": "ocr        UNAVAILABLE  needs the tesseract binary (No module named 'pytesseract')",
+    "new_ocr_status": "ocr        UNAVAILABLE  Python OCR support unavailable; install or check blindsight[ocr]",
+    "new_table_status": "tables     available    ruled grid geometry; cell text needs working OCR",
+    "grid_rows": 2,
+    "grid_columns": 2,
+    "cell_text": null,
+    "blank_result": "OCR unavailable",
+    "descriptor_and_both_read_text_outputs_unchanged": true
+  },
+  {
+    "python_wrapper": "installed",
+    "system_tesseract_reachable": false,
+    "old_ocr_status": "ocr        UNAVAILABLE  needs the tesseract binary (tesseract is not installed or it's not in your PATH. See README file for more information.)",
+    "new_ocr_status": "ocr        UNAVAILABLE  could not run the Tesseract executable; check installation and PATH",
+    "new_table_status": "tables     available    ruled grid geometry; cell text needs working OCR",
+    "grid_rows": 2,
+    "grid_columns": 2,
+    "cell_text": null,
+    "blank_result": "OCR unavailable",
+    "descriptor_and_both_read_text_outputs_unchanged": true
+  },
+  {
+    "python_wrapper": "installed",
+    "system_tesseract_reachable": true,
+    "old_ocr_status": "ocr        available    tesseract 5.5.0",
+    "new_ocr_status": "ocr        available    tesseract 5.5.0",
+    "new_table_status": "tables     available    ruled grid geometry; cell text needs working OCR",
+    "grid_rows": 2,
+    "grid_columns": 2,
+    "cell_text": [
+      [
+        "SUN",
+        "MOON"
+      ],
+      [
+        "DAY",
+        "NIGHT"
+      ]
+    ],
+    "blank_result": "no text detected",
+    "descriptor_and_both_read_text_outputs_unchanged": true
+  }
+]

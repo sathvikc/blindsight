@@ -784,12 +784,18 @@ def _probe_module(module) -> tuple[bool, str]:
         extra = "installed" if find_spec("zxingcpp") else "needs blindsight[codes]"
         return codes.cv2 is not None, f"opencv default, optional zxing {extra}"
     if module.NAME == "ocr":
+        # Use the same wrapper the extractor actually loaded. A binary cannot
+        # make OCR available if its optional Python dependency failed to import.
+        reader = module.pytesseract
+        if reader is None:
+            return False, "Python OCR support unavailable; install or check blindsight[ocr]"
         try:
-            import pytesseract
-            version = pytesseract.get_tesseract_version()
-            return True, f"tesseract {version}"
-        except Exception as exc:
-            return False, f"needs the tesseract binary ({exc})"
+            version = reader.get_tesseract_version()
+        except reader.TesseractNotFoundError:
+            return False, "could not run the Tesseract executable; check installation and PATH"
+        except Exception:
+            return False, "could not verify Tesseract version; check the configured executable"
+        return True, f"tesseract {version}"
     if module.NAME == "indexed_color":
         return True, "opt-in experimental lossy RGB grid"
     if module.NAME not in _BUILTIN_NAMES:
@@ -800,6 +806,8 @@ def _probe_module(module) -> tuple[bool, str]:
         import cv2  # noqa: F401 - probing the import is the point
     except ImportError:
         return False, "needs opencv-python"
+    if module.NAME == "tables":
+        return True, "ruled grid geometry; cell text needs working OCR"
     if module.NAME == "diagram":
         return True, "opt-in box connections"
     if module.NAME == "containment":
