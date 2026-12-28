@@ -1,0 +1,240 @@
+[
+  {
+    "mode": "descriptor",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": true,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": true,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 211
+      },
+      {
+        "format": "json",
+        "equal_bytes": 613
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": true,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    }
+  },
+  {
+    "mode": "color",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": true,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": true,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 332
+      },
+      {
+        "format": "json",
+        "equal_bytes": 616
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": true,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    }
+  },
+  {
+    "mode": "locate-in",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": true,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": true,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 168
+      },
+      {
+        "format": "json",
+        "equal_bytes": 357
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": true,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    }
+  },
+  {
+    "mode": "compare-to",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": true,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": true,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 177
+      },
+      {
+        "format": "json",
+        "equal_bytes": 489
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": true,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    }
+  },
+  {
+    "mode": "find-occurrences-in",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": true,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": true,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 187
+      },
+      {
+        "format": "json",
+        "equal_bytes": 293
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": true,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    }
+  },
+  {
+    "mode": "overlap-with",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": true,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": true,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 191
+      },
+      {
+        "format": "json",
+        "equal_bytes": 248
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": true,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    }
+  },
+  {
+    "mode": "map-region",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": false,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": false,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 126
+      },
+      {
+        "format": "json",
+        "equal_bytes": 142
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": false,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    },
+    "ascii_stdout": "error: could not write stdout: output encoding cannot represent this text",
+    "utf8_bytes_unchanged": 112,
+    "unencodable_file": "error: could not write output: result: cannot encode this text as UTF-8"
+  },
+  {
+    "mode": "measure-retention",
+    "file_errors": [
+      {
+        "path": ".",
+        "old_traceback": false,
+        "new_error": "error: could not write output: .: Is a directory"
+      },
+      {
+        "path": "missing/out",
+        "old_traceback": false,
+        "new_error": "error: could not write output: missing/out: No such file or directory"
+      }
+    ],
+    "successful_controls": [
+      {
+        "format": "text",
+        "equal_bytes": 188
+      },
+      {
+        "format": "json",
+        "equal_bytes": 155
+      }
+    ],
+    "unbuffered_closed_pipe": {
+      "old_traceback": false,
+      "new_error": "error: could not write stdout: [Errno 32] Broken pipe"
+    },
+    "ascii_stdout": "error: could not write stdout: output encoding cannot represent this text",
+    "utf8_bytes_unchanged": 174,
+    "unencodable_file": "error: could not write output: result: cannot encode this text as UTF-8"
+  }
+]

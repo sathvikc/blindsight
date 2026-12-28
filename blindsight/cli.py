@@ -91,6 +91,30 @@ def _mapping_json(path: str):
     return json.loads(data)
 
 
+def _write_result(rendered: str, output: str | None, fmt: str, label: str) -> int:
+    if not output:
+        try:
+            print(rendered)
+        except UnicodeError:
+            print("error: could not write stdout: output encoding cannot represent this text", file=sys.stderr)
+            return 1
+        except OSError as exc:
+            print(f"error: could not write stdout: {exc}", file=sys.stderr)
+            return 1
+        return 0
+    try:
+        with open(output, "w", encoding="utf-8") as fh:
+            fh.write(rendered + "\n")
+    except UnicodeError:
+        print(f"error: could not write output: {output}: cannot encode this text as UTF-8", file=sys.stderr)
+        return 1
+    except OSError as exc:
+        print(f"error: could not write output: {output}: {exc.strerror or exc}", file=sys.stderr)
+        return 1
+    print(f"wrote {fmt} {label} to {output}", file=sys.stderr)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     args = _build_parser().parse_args(argv)
 
@@ -112,16 +136,10 @@ def main(argv: list[str] | None = None) -> int:
             result = measure_region_retention(_mapping_json(args.image), args.measure_retention,
                 crop=_mapping_json(args.map_crop) if args.map_crop is not None else None)
             rendered = json.dumps(result, indent=2) if args.format == "json" else render_region_retention(result)
-            if args.output:
-                with open(args.output, "w", encoding="utf-8") as fh:
-                    fh.write(rendered + "\n")
-                print(f"wrote {args.format} region retention to {args.output}", file=sys.stderr)
-            else:
-                print(rendered)
         except (OSError, ValueError) as exc:
             print(f"error: could not measure retention: {exc}", file=sys.stderr)
             return 1
-        return 0
+        return _write_result(rendered, args.output, args.format, "region retention")
 
     if args.map_region is not None:
         if (args.modules is not None or args.max_chars is not None
@@ -136,16 +154,10 @@ def main(argv: list[str] | None = None) -> int:
                 direction=args.map_direction or DIRECTIONS[0],
                 crop=_mapping_json(args.map_crop) if args.map_crop is not None else None)
             rendered = json.dumps(result, indent=2) if args.format == "json" else render_region_mapping(result)
-            if args.output:
-                with open(args.output, "w", encoding="utf-8") as fh:
-                    fh.write(rendered + "\n")
-                print(f"wrote {args.format} mapped region to {args.output}", file=sys.stderr)
-            else:
-                print(rendered)
         except (OSError, ValueError) as exc:
             print(f"error: could not map region: {exc}", file=sys.stderr)
             return 1
-        return 0
+        return _write_result(rendered, args.output, args.format, "mapped region")
 
     if args.measure_color is not None:
         if (args.modules is not None or args.max_chars is not None
@@ -163,13 +175,7 @@ def main(argv: list[str] | None = None) -> int:
         except Exception as exc:
             print(f"error: could not measure color pixels: {exc}", file=sys.stderr)
             return 1
-        if args.output:
-            with open(args.output, "w", encoding="utf-8") as fh:
-                fh.write(rendered + "\n")
-            print(f"wrote {args.format} color evidence to {args.output}", file=sys.stderr)
-        else:
-            print(rendered)
-        return 0
+        return _write_result(rendered, args.output, args.format, "color evidence")
 
     pair_options = (
         (args.locate_in, "--locate-in", "location", locate_image, render_location, "locate"),
@@ -192,13 +198,7 @@ def main(argv: list[str] | None = None) -> int:
         except Exception as exc:
             print(f"error: could not {verb} image: {exc}", file=sys.stderr)
             return 1
-        if args.output:
-            with open(args.output, "w", encoding="utf-8") as fh:
-                fh.write(rendered + "\n")
-            print(f"wrote {args.format} {pair_label} to {args.output}", file=sys.stderr)
-        else:
-            print(rendered)
-        return 0
+        return _write_result(rendered, args.output, args.format, pair_label)
 
     if args.max_chars is not None and (args.max_chars < 1 or args.format != "text"):
         print("error: --max-chars requires positive text budget", file=sys.stderr)
@@ -227,14 +227,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 
-    if args.output:
-        with open(args.output, "w", encoding="utf-8") as fh:
-            fh.write(rendered + "\n")
-        print(f"wrote {args.format} descriptor to {args.output}", file=sys.stderr)
-    else:
-        print(rendered)
-
-    return 0
+    return _write_result(rendered, args.output, args.format, "descriptor")
 
 
 if __name__ == "__main__":

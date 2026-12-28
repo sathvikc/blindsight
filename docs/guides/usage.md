@@ -2,6 +2,8 @@
 
 ## Usage
 
+Use `-f json -o result.json` to write a report to a file. The parent directory must already exist. If that file cannot be written, the CLI reports the error on stderr and exits with status 1. Errors raised while printing to stdout also get a short diagnostic; a buffer that fails only after the CLI returns is handled by the host.
+
 ### Command line
 
 ```bash

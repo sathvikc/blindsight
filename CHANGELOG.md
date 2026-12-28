@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.8] — Unreleased
+
+### Fixed
+
+- If the CLI cannot write to `--output`, it now reports a file error and exits with status 1 instead of printing a Python traceback or blaming the measurement. An output error raised while printing to stdout also gets a short diagnostic. Successful reports are unchanged.
+
 ## [0.32.7] — Unreleased
 
 ### Fixed
