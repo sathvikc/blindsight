@@ -16,7 +16,7 @@ Extraction describes the selected decoded frame (index zero by default) on a whi
 
 1-, 2-, 4- and 8-bit grayscale and palette PNG keys are supported, as are 8-bit RGB transparency keys. Associated grayscale TIFF alpha is unpremultiplied before compositing when the installed Pillow decoder supports it; Pillow 10.4.0 cannot open those files and raises a decoding error.
 
-For 1-, 2- and 4-bit grayscale PNGs, the original key's low bits determine transparency ([PNG specification](https://www.w3.org/TR/png-3/#11tRNS)). Encoders should zero unused high bits; decoders must ignore them. Blindsight checks for a single valid key chunk before image data, not every aspect of PNG conformance. Do not modify an image source while it is being read.
+For 1-, 2- and 4-bit grayscale PNGs, the original key's low bits determine transparency ([PNG specification](https://www.w3.org/TR/png-3/#11tRNS)). Encoders should zero unused high bits; decoders must ignore them. For supported keyed PNGs, Blindsight checks for a single valid transparency chunk after the palette (if present) and before image data. Indexed alpha tables can be shorter than the palette; the remaining entries are opaque. This is not a complete PNG validator. Do not modify an image source while it is being read.
 
 A 16-bit PNG with a transparency key is rejected before extraction or cropping (even if that key is unused): the decoder can lose the precision needed to distinguish matching from nonmatching samples. Composite such an image with a decoder that preserves its original key first, then supply the opaque result.
 

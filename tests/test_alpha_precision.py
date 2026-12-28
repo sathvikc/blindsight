@@ -465,3 +465,117 @@ def test_late_duplicate_grayscale_key_refused(tmp_path, late_key):
                  lambda: _crop(p, (0, 0, 1, 1))):
         with pytest.raises(ValueError, match="late or duplicate"):
             call()
+
+
+# Existing ordinary visual PNG support: validate key structure before allowing
+# a decoder to interpret it. Indexed alpha tables remain independent of depth.
+_KEYED_FORMATS = [(8, 0), (8, 2), (1, 3), (2, 3), (4, 3), (8, 3)]
+
+
+def _ordinary_keyed_png(path, depth, color):
+    if color == 0:
+        row, key, other, palette = bytes([0, 1] * 16), b"\0\0", b"\0\1", None
+    elif color == 2:
+        row = bytes([0, 1, 2, 1, 2, 3] * 16)
+        key, other = struct.pack("!3H", 0, 1, 2), struct.pack("!3H", 1, 2, 3)
+        palette = bytes([0, 1, 2, 1, 2, 3])  # optional truecolor suggested palette
+    else:
+        row = _packed([0, 1] * 16, depth)
+        key, other, palette = bytes([0, 255]), bytes([255, 0]), bytes([0, 0, 0, 20, 30, 40])
+    _png(path, depth, color, [row] * 16, trns=key, palette=palette)
+    key_chunk = _chunk(b"tRNS", key)
+    return path.read_bytes(), key_chunk, _chunk(b"tRNS", other), palette
+
+
+@pytest.mark.parametrize("depth,color", _KEYED_FORMATS)
+@pytest.mark.parametrize("variant", ["early", "late-other", "late-same", "oversized", "bad-crc"])
+def test_supported_png_key_requires_unique_valid_chunk(depth, color, variant, tmp_path, monkeypatch):
+    path = tmp_path / "key.png"
+    raw, key, other, _ = _ordinary_keyed_png(path, depth, color)
+    start = raw.index(key)
+    if variant == "early":
+        altered = raw[:start] + other + raw[start:]
+    elif variant in ("late-other", "late-same"):
+        altered = raw[:-12] + (other if variant == "late-other" else key) + raw[-12:]
+    elif variant == "oversized":
+        altered = raw[:start] + _chunk(b"tRNS", key[8:-4] + b"\0") + raw[start+len(key):]
+    else:
+        altered = raw[:start+len(key)-1] + bytes([key[-1] ^ 1]) + raw[start+len(key):]
+        monkeypatch.setattr(ImageFile, "LOAD_TRUNCATED_IMAGES", True)
+    path.write_bytes(altered)
+    for call in (lambda: extract(path, modules=["stats"]),
+                 lambda: _crop(path, (0, 0, 1, 1))):
+        with pytest.raises(ValueError, match="transparency (chunk|checksum)"):
+            call()
+
+
+@pytest.mark.parametrize("depth,color", [(8, 2), (1, 3), (2, 3), (4, 3), (8, 3)])
+def test_png_key_must_follow_palette(depth, color, tmp_path):
+    path = tmp_path / "key.png"
+    raw, key, _, palette = _ordinary_keyed_png(path, depth, color)
+    plte = _chunk(b"PLTE", palette)
+    assert raw[33:].startswith(plte + key)
+    path.write_bytes(raw[:33] + key + plte + raw[33+len(plte)+len(key):])
+    for call in (lambda: extract(path, modules=["stats"]),
+                 lambda: _crop(path, (0, 0, 1, 1))):
+        with pytest.raises(ValueError, match="palette follows transparency|transparency chunk"):
+            call()
+
+
+@pytest.mark.parametrize("variant", ["duplicate", "too-many"])
+def test_png_palette_bounds_for_transparency(variant, tmp_path):
+    path = tmp_path / "key.png"
+    raw, key, _, palette = _ordinary_keyed_png(path, 1, 3)
+    plte = _chunk(b"PLTE", palette)
+    altered = plte + plte if variant == "duplicate" else _chunk(b"PLTE", palette + bytes([90, 80, 70]))
+    path.write_bytes(raw[:33] + altered + raw[33+len(plte):])
+    with pytest.raises(ValueError, match="invalid PNG palette for transparency"):
+        extract(path, modules=["stats"])
+
+
+@pytest.mark.parametrize("depth", [1, 2, 4, 8])
+@pytest.mark.parametrize("table", [b"", bytes([128]), bytes([0, 255])])
+def test_indexed_key_table_can_be_short_or_empty(depth, table, tmp_path):
+    path = _png(tmp_path / "table.png", depth, 3, [_packed([0] * 16 + [1] * 16, depth)] * 16,
+                palette=bytes([0, 10, 20, 30, 40, 50]), trns=table)
+    a = np.array([table[0] if table else 255, 255], dtype=np.uint32)
+    source = np.array([[0, 10, 20], [30, 40, 50]], dtype=np.uint32)
+    colors = ((source * a[:, None] + 255 * (255 - a[:, None]) + 127) // 255).astype("uint8")
+    samples = np.tile(np.array([0] * 16 + [1] * 16), (16, 1))
+    _check(path, colors[samples], a[samples].astype("uint8"), tmp_path)
+
+
+@pytest.mark.parametrize("color,key", [(0, (256,)), (2, (256, 257, 258))])
+def test_8bit_key_unused_high_bits_unchanged(color, key, tmp_path):
+    ordinary = [0, 1] if color == 0 else [(0, 1, 2), (1, 2, 3)]
+    first, second = ([ordinary[0]], [ordinary[1]]) if color == 0 else ordinary
+    row = bytes(list(first) * 16 + list(second) * 16)
+    path = _png(tmp_path / "high.png", 8, color, [row] * 16, trns=struct.pack("!"+"H"*len(key), *key))
+    opaque = (1, 1, 1) if color == 0 else second
+    expected = np.tile(np.array([(255,255,255)] * 16 + [opaque] * 16, dtype="uint8"), (16, 1, 1))
+    alpha = np.tile(np.array([0] * 16 + [255] * 16, dtype="uint8"), (16, 1))
+    _check(path, expected, alpha, tmp_path)
+
+
+@pytest.mark.parametrize("depth,color", [(8, 2), (1, 3), (8, 3)])
+def test_key_scan_restores_decoder_cursor_and_bounds(depth, color, tmp_path, monkeypatch):
+    path = tmp_path / "key.png"
+    _ordinary_keyed_png(path, depth, color)
+    with Image.open(path) as image:
+        pos = image.fp.tell()
+        assert decoded_png_gray_key(image) is None
+        assert image.fp.tell() == pos
+        monkeypatch.setattr("blindsight.context._MAX_PNG_KEY_CHUNKS", 1)
+        with pytest.raises(ValueError, match="chunk cap"):
+            decoded_png_gray_key(image)
+        assert image.fp.tell() == pos
+
+
+def test_rgb_key_after_optional_palette_unchanged(tmp_path):
+    path = tmp_path / "rgb.png"
+    first, second = (0, 1, 2), (1, 2, 3)
+    row = bytes(list(first)*16 + list(second)*16)
+    _png(path, 8, 2, [row]*16, palette=bytes(first+second), trns=struct.pack("!3H", *first))
+    expected = np.tile(np.array([(255,255,255)]*16 + [second]*16, dtype="uint8"), (16,1,1))
+    alpha = np.tile(np.array([0]*16 + [255]*16, dtype="uint8"), (16,1))
+    _check(path, expected, alpha, tmp_path)

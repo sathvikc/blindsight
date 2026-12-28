@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.32.12] — Unreleased
+
+### Fixed
+
+- The visual reader now rejects duplicate, misplaced and invalid transparency chunks in supported 8-bit grayscale, RGB and indexed PNGs instead of measuring pixels using whichever key the decoder kept. Valid transparency tables and ordinary color conversion are unchanged.
+
 ## [0.32.11] — Unreleased
 
 ### Fixed

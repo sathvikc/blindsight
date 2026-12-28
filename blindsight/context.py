@@ -88,13 +88,15 @@ def has_alpha_data(image: Image.Image) -> bool:
     return any(band in ("A", "a") for band in image.getbands()) or "transparency" in image.info
 
 
-def _raw_png_gray_key(fp) -> int:
-    """Read one pre-IDAT grayscale key; reject duplicates without reading raster bytes."""
+def _raw_png_key(fp, depth: int, color_type: int) -> bytes:
+    """Validate one pre-IDAT transparency chunk without reading raster bytes."""
     fp.seek(0, 2)
     end = fp.tell()
     fp.seek(33)
     key = None
+    palette_entries = None
     seen_data = False
+    label = {0: "grayscale", 2: "RGB", 3: "palette"}.get(color_type, "unsupported")
     for _ in range(_MAX_PNG_KEY_CHUNKS):
         header = fp.read(8)
         if len(header) != 8:
@@ -106,13 +108,24 @@ def _raw_png_gray_key(fp) -> int:
             if key is None:
                 raise ValueError("PNG transparency key unavailable before image data")
             seen_data = True
+        if tag == b"PLTE" and color_type in (2, 3):
+            if key is not None:
+                raise ValueError("PNG palette follows transparency key")
+            if color_type == 3:
+                if palette_entries is not None or length % 3 or not 0 < length <= 3 * min(256, 1 << depth):
+                    raise ValueError("invalid PNG palette for transparency")
+                palette_entries = length // 3
         if tag == b"tRNS":
-            if seen_data or key is not None or length != 2:
-                raise ValueError("invalid, late or duplicate grayscale PNG transparency chunk")
-            raw, crc = fp.read(2), fp.read(4)
-            if len(raw) != 2 or len(crc) != 4 or zlib.crc32(tag + raw) != int.from_bytes(crc, "big"):
-                raise ValueError("invalid grayscale PNG transparency checksum")
-            key = int.from_bytes(raw, "big")
+            if color_type == 3:
+                valid_length = palette_entries is not None and length <= palette_entries
+            else:
+                valid_length = length == {0: 2, 2: 6}.get(color_type)
+            if seen_data or key is not None or not valid_length:
+                raise ValueError(f"invalid, late or duplicate {label} PNG transparency chunk")
+            raw, crc = fp.read(length), fp.read(4)
+            if len(raw) != length or len(crc) != 4 or zlib.crc32(tag + raw) != int.from_bytes(crc, "big"):
+                raise ValueError(f"invalid {label} PNG transparency checksum")
+            key = raw
         else:
             fp.seek(length + 4, 1)
         if tag == b"IEND":
@@ -123,12 +136,13 @@ def _raw_png_gray_key(fp) -> int:
 
 
 def decoded_png_gray_key(image: Image.Image) -> int | None:
-    """Validate PNG transparency before a decoder loses sample precision.
+    """Validate supported PNG transparency and return an expanded gray key.
 
     Pillow expands 1/2/4-bit grayscale samples to eight bits. Read the raw
     key because decoded metadata can lose its original value. PNG requires
-    masking unused high bits. Reject 16-bit keys before visual extraction
-    because the decoded raster may have lost sample precision.
+    masking unused high bits. For the other supported keyed formats, only
+    validate the chunk; keep the existing decoder conversion. Reject 16-bit
+    keys because the decoded raster may have lost sample precision.
     The opened source is seekable; restore the decoder's file position.
     """
     if image.format != "PNG" or "transparency" not in image.info:
@@ -147,12 +161,13 @@ def decoded_png_gray_key(image: Image.Image) -> int | None:
     depth, color_type = header[24:26]
     if color_type in (0, 2) and depth == 16:
         raise ValueError("16-bit PNG transparency keys are unsupported; composite using a decoder that preserves the original key first")
+    try:
+        raw = _raw_png_key(fp, depth, color_type)
+    finally:
+        fp.seek(position)
     if color_type == 0 and depth in (1, 2, 4):
         maximum = (1 << depth) - 1
-        try:
-            key = _raw_png_gray_key(fp) & maximum
-        finally:
-            fp.seek(position)
+        key = int.from_bytes(raw, "big") & maximum
         return key * (255 // maximum)
     return None
 
