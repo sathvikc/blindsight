@@ -2,9 +2,9 @@
   "source_version": "0.32.9",
   "scope": "Linux Python 3.12.16, full extras; maximum missed statements and branch exits by shipped file. New files default to zero.",
   "totals": {
-    "covered_statements": 5303,
+    "covered_statements": 5309,
     "statements": 5742,
-    "covered_branch_exits": 2068,
+    "covered_branch_exits": 2074,
     "branch_exits": 2420
   },
   "files": {
@@ -21,8 +21,8 @@
       14
     ],
     "blindsight/apng.py": [
-      33,
-      33
+      27,
+      27
     ],
     "blindsight/cli.py": [
       12,
