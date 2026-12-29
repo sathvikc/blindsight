@@ -19,6 +19,7 @@ from .color_regions import (measure_color_regions, measure_color_regions_batch,
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import REGISTRY, codes
+from .text_locations import DEFAULT_MATCH_LIMIT, locate_text, render_text_locations
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
 
@@ -30,6 +31,7 @@ def _build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("image", help="path to the input image (saved location JSON for --map-region or --measure-retention)")
     pair = parser.add_mutually_exclusive_group()
+    pair.add_argument("--locate-text", metavar="QUERY", help="locate exact observed OCR tokens")
     pair.add_argument("--locate-in", metavar="REFERENCE",
                       help="opt-in: locate a whole input query in a reference image")
     pair.add_argument("--compare-to", metavar="REFERENCE",
@@ -48,6 +50,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="map a normalized region using saved location/comparison JSON")
     pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="estimate reference-region geometry retained in a located query using saved JSON")
+    parser.add_argument("--text-match-limit", type=int, default=None, help="maximum returned observed text candidates (1–32)")
+    parser.add_argument("--text-max-gap-ratio", type=float, default=None, help="optional horizontal gap policy for observed text")
     parser.add_argument("--pixel-sample-mode", choices=SAMPLE_MODES, default=None,
                         help="exact comparison only: rgb8 (default) or unsigned grayscale PNG16")
     parser.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
@@ -70,7 +74,7 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--max-chars", type=int, help="optional text output character budget (whole sections only)")
     parser.add_argument("--codes-backend", choices=codes.BACKENDS, default="opencv",
                         help="decoder for codes (zxing requires blindsight[codes])")
-    parser.add_argument("--ocr-word-limit", type=int, default=DEFAULT_OCR_WORD_LIMIT,
+    parser.add_argument("--ocr-word-limit", type=int, default=None,
                         help=f"maximum OCR word centers in JSON ({DEFAULT_OCR_WORD_LIMIT}–{MAX_OCR_WORD_LIMIT})")
     parser.add_argument("--frame-index", type=int, default=0,
                         help="decoder frame index (0 default); later GIF/WebP/AVIF and strict APNG, 0–31")
@@ -79,7 +83,7 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="native decoder coordinates, or explicit display EXIF coordinates (still JPEG/PNG/single-page classic TIFF)")
     parser.add_argument("--color-mode", choices=("decoded", "icc-srgb"), default="decoded",
                         help="decoded colors (default), or convert embedded RGB/gray matrix ICC to 8-bit sRGB")
-    parser.add_argument("--ocr-order", choices=("spatial", "engine"), default="spatial",
+    parser.add_argument("--ocr-order", choices=("spatial", "engine"), default=None,
                         help="keep existing spatial OCR order or the native engine sequence (not verified human order)")
     parser.add_argument("--ocr-word-extents", action="store_true",
                         help="include measured OCR word bounds and confidence")
@@ -146,6 +150,14 @@ def _write_result(rendered: str, output: str | None, fmt: str, label: str) -> in
 def main(argv: list[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
+    explicit_ocr_selection = args.ocr_word_limit is not None or args.ocr_order is not None
+    if args.ocr_word_limit is None:
+        args.ocr_word_limit = DEFAULT_OCR_WORD_LIMIT
+    if args.ocr_order is None:
+        args.ocr_order = "spatial"
+    if args.locate_text is None and (args.text_match_limit is not None or args.text_max_gap_ratio is not None):
+        print("error: text query options require --locate-text", file=sys.stderr)
+        return 2
     if args.measure_colors is not None and len(args.measure_colors) != 1:
         parser.error("--measure-colors requires one JSON list")
     if args.compare_pixels_to is not None and len(args.compare_pixels_to) != 1:
@@ -166,6 +178,25 @@ def main(argv: list[str] | None = None) -> int:
     if args.map_region is None and (args.map_direction is not None or (args.map_crop is not None and args.measure_retention is None)):
         print("error: mapping options require --map-region", file=sys.stderr)
         return 2
+    if args.locate_text is not None:
+        if (args.modules is not None or args.max_chars is not None or args.enable_plugins
+                or args.codes_backend != "opencv" or explicit_ocr_selection or args.ocr_word_extents):
+            print("error: --locate-text selects engine OCR and its word geometry automatically", file=sys.stderr)
+            return 2
+        try:
+            result = locate_text(args.image, args.locate_text,
+                match_limit=DEFAULT_MATCH_LIMIT if args.text_match_limit is None else args.text_match_limit,
+                max_gap_ratio=args.text_max_gap_ratio, crop=args.crop, frame_index=args.frame_index,
+                page_index=args.page_index, coordinate_frame=args.coordinate_frame, color_mode=args.color_mode)
+            rendered = json.dumps(result, indent=2) if args.format == "json" else render_text_locations(result)
+        except SelectionError as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 2
+        except (OSError, ValueError) as exc:
+            print(f"error: could not locate text: {exc}", file=sys.stderr)
+            return 1
+        return _write_result(rendered, args.output, args.format, "text locations")
+
     if args.measure_retention is not None:
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins

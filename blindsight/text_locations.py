@@ -1,0 +1,181 @@
+"""Locate exact observed OCR token sequences, not authored labels or meanings."""
+from __future__ import annotations
+
+import json
+from os import PathLike
+from typing import Any
+
+from .context import MAX_OCR_WORD_LIMIT
+from .diagram_words import _extent
+from .extractor import SelectionError, extract
+
+MAX_QUERY_CHARS = 512
+MAX_QUERY_WORDS = 32
+DEFAULT_MATCH_LIMIT = 8
+MAX_MATCH_LIMIT = 32
+MAX_GAP_RATIO = 1000
+
+
+def validate_text_query(query: str, match_limit: int, max_gap_ratio: float | None) -> tuple[str, ...]:
+    if not isinstance(query, str) or len(query) > MAX_QUERY_CHARS:
+        raise SelectionError(f"query must be text of at most {MAX_QUERY_CHARS} characters")
+    try:
+        query.encode("utf-8")
+    except UnicodeError as exc:
+        raise SelectionError("query must be valid Unicode text") from exc
+    tokens = tuple(query.split())
+    if not tokens or len(tokens) > MAX_QUERY_WORDS or "\x00" in query:
+        raise SelectionError(f"query must contain 1–{MAX_QUERY_WORDS} nonempty words without NUL")
+    if type(match_limit) is not int or not 1 <= match_limit <= MAX_MATCH_LIMIT:
+        raise SelectionError(f"match_limit must be an integer from 1 to {MAX_MATCH_LIMIT}")
+    if max_gap_ratio is not None and (type(max_gap_ratio) not in (int, float)
+            or not 0 <= max_gap_ratio <= MAX_GAP_RATIO):
+        raise SelectionError(f"max_gap_ratio must be a finite number from 0 to {MAX_GAP_RATIO}")
+    return tokens
+
+
+def _linked_lines(data: dict):
+    """Verify the engine-order prefix, without guessing line or word membership.
+
+    Multiple whitespace-separated tokens in one engine record cannot be given
+    separate word boxes. The text is still observed, but their positions aren't.
+    """
+    words, boxes = data["word_extents"], data["word_boxes"]
+    at = 0
+    broken = False
+    for line in data["line_boxes"]:
+        tokens = line["text"].split()
+        extents: list[dict | None] = [None] * len(tokens)
+        pos = 0
+        while not broken and at < len(words) and pos < len(tokens):
+            word = words[at]
+            parts = word["text"].split()
+            if not parts or boxes[at]["text"] != word["text"] or tokens[pos:pos+len(parts)] != parts:
+                broken = True
+                extents = [None] * len(tokens)
+                break
+            if len(parts) == 1:
+                extents[pos] = word
+            pos += len(parts)
+            at += 1
+        yield tokens, extents
+
+
+def _gap_ratio(words: list[dict], width: int, height: int) -> float | None:
+    """Maximum positive horizontal pixel gap / larger adjacent glyph height.
+
+    Only axis-aligned, left-to-right, vertically overlapping rectangles are
+    comparable by this particular diagnostic. It is not an authored boundary.
+    """
+    if len(words) == 1:
+        return 0.0
+    gap = 0.0
+    for a, b in zip(words, words[1:]):
+        l, t, r, d = a["bbox"]
+        L, T, R, D = b["bbox"]
+        if (a["quad"] != [[l,t],[r,t],[r,d],[l,d]] or b["quad"] != [[L,T],[R,T],[R,D],[L,D]]
+                or l+r >= L+R or max(t,T) >= min(d,D)):
+            return None
+        gap = max(gap, (L-r)*width / (max(d-t,D-T)*height))
+    # Keep enough precision for an explicit policy boundary (no rounded filter).
+    return gap
+
+
+def _candidate(extents: list[dict | None], width: int, height: int,
+               max_gap_ratio: float | None) -> dict:
+    # Only full measured, in-raster word geometry supports a union rectangle.
+    # Do not invent a rectangle from a line box or a word center.
+    if any(w is None for w in extents):
+        return {"status": "unlocated", "reason": "word_link_unavailable", "gap_ratio": None}
+    try:
+        valid = all(_extent(w) is not None and w["within_image"] for w in extents)
+    except ValueError:
+        valid = False
+    if not valid:
+        return {"status": "unlocated", "reason": "word_extent_unavailable", "gap_ratio": None}
+    words = [{k: w[k] for k in ("text", "confidence", "quad", "bbox")} for w in extents]
+    boxes = [w["bbox"] for w in words]
+    gap = _gap_ratio(words, width, height)
+    out = {"status": "located", "bbox": [min(b[0] for b in boxes), min(b[1] for b in boxes),
+                                         max(b[2] for b in boxes), max(b[3] for b in boxes)],
+           "words": words, "gap_ratio": gap}
+    if max_gap_ratio is not None:
+        out["gap_policy"] = ("not_measured" if gap is None else
+                             "within_limit" if gap <= max_gap_ratio else "exceeds_limit")
+    return out
+
+
+def project_text_locations(descriptor, tokens: tuple[str, ...], match_limit: int,
+                           max_gap_ratio: float | None) -> dict[str, Any]:
+    """Project an internal engine-order descriptor; no additional OCR call."""
+    out = {"source": descriptor.source, "width": descriptor.width, "height": descriptor.height,
+           "query": " ".join(tokens), "match_limit": match_limit, "max_gap_ratio": max_gap_ratio,
+           "method": "exact-observed-ocr-tokens", "matches": []}
+    for name in ("region", "source_frame", "source_page", "source_orientation", "image_view", "color_view"):
+        value = getattr(descriptor, name)
+        if value is not None:
+            out[name] = value
+    ocr = descriptor.get("ocr")
+    if ocr is None or not ocr.available:
+        # Do not echo arbitrary OCR exception text in a query-specific result.
+        reason = "OCR unavailable or failed; check OCR installation and source"
+        if ocr is not None and ocr.note == "pytesseract is not installed (pip install pytesseract)":
+            reason = "OCR unavailable: install blindsight[ocr] and system Tesseract"
+        elif ocr is not None and isinstance(ocr.note, str) and ocr.note.startswith("tesseract binary not available:"):
+            reason = "OCR unavailable: check system Tesseract installation and PATH"
+        return {**out, "status": "ocr_unavailable", "reason": reason}
+    data = ocr.data
+    count = 0
+    for line, (observed, extents) in enumerate(_linked_lines(data)):
+        for start in range(len(observed)-len(tokens)+1):
+            if tuple(observed[start:start+len(tokens)]) != tokens:
+                continue
+            count += 1
+            if len(out["matches"]) < match_limit:
+                match = _candidate(extents[start:start+len(tokens)], descriptor.width, descriptor.height, max_gap_ratio)
+                if max_gap_ratio is not None and match["status"] == "unlocated":
+                    match["gap_policy"] = "not_measured"
+                out["matches"].append({"line": line, **match})
+    return {**out, "status": "observed", "observed_match_count": count, "matches_truncated": count > match_limit,
+            "ocr_word_count": data["word_count"], "word_boxes_count": data["word_boxes_count"],
+            "word_boxes_truncated": data["word_boxes_truncated"], "ocr_confidence": data["confidence"],
+            "ocr_pass": data["pass"], "numeric_disagreements": bool(data.get("numeric_disagreements"))}
+
+
+def locate_text(path: str | PathLike[str], query: str, *, match_limit: int = DEFAULT_MATCH_LIMIT,
+                max_gap_ratio: float | None = None, crop=None, frame_index: int = 0,
+                page_index: int | None = None, coordinate_frame: str = "native",
+                color_mode: str = "decoded") -> dict[str, Any]:
+    """Return bounded exact observed-token candidates and measured word geometry.
+
+    Whitespace is normalized; case, punctuation and Unicode spelling aren't.
+    Matches never cross an emitted engine line. No match proves absence or
+    authorship. The optional horizontal gap policy reports, never removes, hits.
+    Only the first 2,000 OCR words are eligible for geometry; text beyond that
+    cap can still yield an explicitly unlocated candidate. Crop geometry is local.
+    """
+    tokens = validate_text_query(query, match_limit, max_gap_ratio)
+    descriptor = extract(path, modules=["ocr"], ocr_word_limit=MAX_OCR_WORD_LIMIT,
+                         ocr_word_extents=True, ocr_order="engine", crop=crop,
+                         frame_index=frame_index, page_index=page_index,
+                         coordinate_frame=coordinate_frame, color_mode=color_mode)
+    return project_text_locations(descriptor, tokens, match_limit, max_gap_ratio)
+
+
+def render_text_locations(result: dict) -> str:
+    lines = [f'Observed OCR tokens: {result["query"]!r}',
+             f'Source raster: {result["width"]}x{result["height"]}',
+             'Evidence only: not proof of an authored phrase or absence.']
+    if result["status"] == "ocr_unavailable":
+        return "\n".join([*lines, f'OCR unavailable: {result["reason"]}'])
+    lines.append(f'{result["observed_match_count"]} observed candidates; {len(result["matches"])} returned.')
+    if result["word_boxes_truncated"]:
+        lines.append('Word geometry capped; later matches may be unlocated.')
+    if result["numeric_disagreements"]:
+        lines.append('OCR passes disagreed on some digits; verify against the image.')
+    for name in ("source_frame", "source_page", "source_orientation", "image_view", "color_view", "region"):
+        if name in result:
+            lines.append(name + ": " + json.dumps(result[name]))
+    for match in result["matches"]:
+        lines.append(json.dumps(match, ensure_ascii=False))
+    return "\n".join(lines)

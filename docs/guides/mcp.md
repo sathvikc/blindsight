@@ -58,6 +58,7 @@ Read `modules.codes` from the returned descriptor. A missed code is not proof th
 |---|---|
 | `describe_image` | Measure the selected modules for an image path, URL, data URI or base64 input |
 | `read_text` | Read OCR text and paragraphs, plus cells in supported ruled tables |
+| `locate_text` | Find exact observed token candidates with measured word geometry and optional spacing evidence ([contract](../reference/text-locations.md)) |
 | `inspect_region` | Measure a region of the original pixels, within the usual analysis-size cap |
 | `locate_image` | Compare two local image files; locate a whole query or abstain, with measured image-space evidence ([contract](../reference/image-location.md)) |
 | `compare_images` | Report supported salient local differences after bounded alignment; never a proof of equality ([contract](../reference/image-changes.md)) |

@@ -9,6 +9,7 @@ from __future__ import annotations
 from typing import Any
 
 from .color_regions import _MAX_BATCH_QUERIES
+from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO
 
 
 def _object(properties: dict, required=None, **extra) -> dict:
@@ -289,8 +290,34 @@ _RETENTION = _object({
 ])
 
 
+_TEXT_MATCH = _object({
+    "line": _COUNT, "status": _enum("located", "unlocated"),
+    "bbox": _BBOX,
+    "words": _array(_object({"text": _TEXT, "confidence": {"type": ["number", "null"]},
+                             "bbox": _BBOX, "quad": _QUAD}), minItems=1, maxItems=32),
+    "gap_ratio": {"type": ["number", "null"], "minimum": 0},
+    "gap_policy": _enum("within_limit", "exceeds_limit", "not_measured"),
+    "reason": _enum("word_link_unavailable", "word_extent_unavailable"),
+}, ["line", "status", "gap_ratio"], additionalProperties=False,
+    oneOf=[_state("located", "bbox", "words"), _state("unlocated", "reason")])
+_TEXT_LOCATIONS = _object({
+    **{k: v for k, v in _DESCRIPTOR_PROPERTIES.items() if k != "modules"}, "region": _REGION,
+    "query": _TEXT, "match_limit": {"type": "integer", "minimum": 1, "maximum": MAX_MATCH_LIMIT},
+    "max_gap_ratio": {"type": ["number", "null"], "minimum": 0, "maximum": MAX_GAP_RATIO},
+    "method": {"const": "exact-observed-ocr-tokens"}, "status": _enum("observed", "ocr_unavailable"),
+    "matches": _array(_TEXT_MATCH, maxItems=MAX_MATCH_LIMIT), "reason": _REASON,
+    "observed_match_count": _COUNT, "matches_truncated": _BOOL, "ocr_word_count": _COUNT,
+    "word_boxes_count": _COUNT, "word_boxes_truncated": _BOOL,
+    "ocr_confidence": {"type": ["number", "null"]}, "ocr_pass": _TEXT, "numeric_disagreements": _BOOL,
+}, ["source", "width", "height", "query", "match_limit", "max_gap_ratio", "method", "status", "matches"],
+    additionalProperties=False, oneOf=[_state("observed", "observed_match_count", "matches_truncated", "ocr_word_count",
+        "word_boxes_count", "word_boxes_truncated", "ocr_confidence", "ocr_pass", "numeric_disagreements"),
+        _state("ocr_unavailable", "reason", matches={"maxItems": 0})])
+
+
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "describe_image": _DESCRIPTOR,
+    "locate_text": _TEXT_LOCATIONS,
     "inspect_region": _CROP,
     "locate_image": _LOCATION,
     "compare_images": _CHANGE,

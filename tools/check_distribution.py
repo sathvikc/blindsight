@@ -131,6 +131,15 @@ def main():
                 "Installed native color batch entrypoints disagree.")
         require(batch_api == {"results": [color_api, blindsight.measure_color_regions(file, "#ffffff")]},
                 "Installed batch result differs from individual queries.")
+        text_api = blindsight.locate_text(file, "known words")
+        text_cli = json.loads(run("blindsight", [str(file), "--locate-text", "known words", "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "locate_text", "arguments": {"source": str(file), "query": "known words", "format": "json"}}}
+        text_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not text_reply["isError"] and text_api == text_cli == text_reply["structuredContent"],
+                "Installed unavailable OCR query entrypoints disagree.")
+        require(text_api["status"] == "ocr_unavailable" and "observed_match_count" not in text_api,
+                "Missing OCR must not report absence.")
         changed = file.parent / "changed.png"
         with Image.open(file) as original:
             original.putpixel((3, 2), (100, 120, 141))

@@ -44,6 +44,7 @@ Building from source? Your installer normally supplies the build tools. For an o
 
 | Question | Start here |
 |---|---|
+| Where are these known words? | `locate_text(image, query)` gives bounded observed OCR candidates and word boxes. |
 | What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/13037712340055b3793368fd0718cc6ed8763d8d/docs/reference/reading-images.md) |
 | Which color appears in this region? | [Measure local color](https://github.com/sathvikc/blindsight/blob/33c29eda6c0dbdc811f4372db9d64215df79009b/docs/reference/color-regions.md); [experimental coarse color grid](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/indexed-color.md) |
 | Does this screenshot contain a patch? Where do two screenshots overlap or differ? | [Locate an image](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/image-location.md), [find repeated patches](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/image-occurrences.md), [measure overlap](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/viewport-overlap.md) or [compare changes](https://github.com/sathvikc/blindsight/blob/c72aac8015adeee9b06208c98e7602c4dba84167/docs/reference/image-changes.md) |

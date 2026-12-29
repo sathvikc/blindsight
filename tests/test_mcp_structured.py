@@ -97,7 +97,7 @@ def test_schema_and_native_evidence_roundtrip(monkeypatch, cases):
     monkeypatch.setattr(mcp_server, "_JSON_ONLY", True)
     _, tools, *results = _exchange(_initialize(), _LIST, *(_call(name, **args) for name, args in cases))
     schemas = {t["name"]: t["outputSchema"] for t in tools["tools"] if "outputSchema" in t}
-    assert set(schemas) == {"describe_image", "inspect_region", "locate_image", "compare_images", "compare_pixel_changes",
+    assert set(schemas) == {"describe_image", "inspect_region", "locate_text", "locate_image", "compare_images", "compare_pixel_changes",
                             "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "measure_color_regions_batch", "map_region", "measure_region_retention"}
     for schema in schemas.values():
         jsonschema.Draft202012Validator.check_schema(schema)

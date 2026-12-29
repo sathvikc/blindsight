@@ -34,6 +34,8 @@ from .extractor import SelectionError, extract_selected, resolve_modules, valida
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .pixel_changes import SAMPLE_MODES, compare_pixel_changes, render_pixel_changes
+from .text_locations import (DEFAULT_MATCH_LIMIT, MAX_MATCH_LIMIT, MAX_QUERY_CHARS, MAX_GAP_RATIO,
+                             validate_text_query, project_text_locations, render_text_locations)
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (_MAX_BATCH_QUERIES, measure_color_regions, measure_color_regions_batch,
@@ -186,6 +188,31 @@ _TOOLS: list[dict[str, Any]] = [
                 },
             },
             "required": ["source"],
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "locate_text",
+        "description": ("Locate exact case- and punctuation-sensitive observed OCR words within one engine line. "
+                        "Whitespace is normalized. Returns only requested candidates with measured word geometry, "
+                        "not confirmed authored phrases, UI elements or absence. Repeated/unlocated results are explicit. "
+                        "Optional max_gap_ratio reports a horizontal spacing policy, never hides candidates."),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": _SOURCE_DESC},
+                "query": {"type": "string", "minLength": 1, "maxLength": MAX_QUERY_CHARS},
+                "match_limit": {"type": "integer", "minimum": 1, "maximum": MAX_MATCH_LIMIT, "default": DEFAULT_MATCH_LIMIT},
+                "max_gap_ratio": {"type": "number", "minimum": 0, "maximum": MAX_GAP_RATIO,
+                                  "description": "Optional maximum horizontal gap divided by larger adjacent glyph height; reports policy only."},
+                "crop": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1}, "minItems": 4, "maxItems": 4},
+                "frame_index": _FRAME_PROP,
+                "page_index": _PAGE_PROP,
+                "coordinate_frame": _COORDINATE_PROP,
+                "color_mode": _COLOR_MODE_PROP,
+                "format": _FORMAT_PROP,
+            },
+            "required": ["source", "query"], "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
     },
@@ -647,6 +674,26 @@ def _tool_read_text(args: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def _tool_locate_text(args: dict[str, Any], *, native=False) -> str | dict:
+    if set(args) - {"source", "query", "match_limit", "max_gap_ratio", "crop", "frame_index",
+                    "page_index", "coordinate_frame", "color_mode", "format"}:
+        raise SourceError("locate_text accepts only query, source, match_limit, max_gap_ratio, crop, image selectors and format")
+    _output_options(args)
+    limit = args.get("match_limit", DEFAULT_MATCH_LIMIT)
+    gap = args.get("max_gap_ratio")
+    if "max_gap_ratio" in args and gap is None:
+        raise SourceError("max_gap_ratio must be a number when supplied")
+    tokens = validate_text_query(args["query"], limit, gap)
+    crop = validate_crop(args["crop"]) if "crop" in args else None
+    descriptor = _extract_from_source(args["source"], modules=["ocr"], crop=crop,
+                                      ocr_word_limit=MAX_OCR_WORD_LIMIT, ocr_word_extents=True,
+                                      ocr_order="engine", frame_index=args.get("frame_index", 0),
+                                      coordinate_frame=args.get("coordinate_frame", "native"),
+                                      color_mode=args.get("color_mode", "decoded"), page_index=_page_option(args))
+    result = project_text_locations(descriptor, tokens, limit, gap)
+    return (result if native else json.dumps(result, indent=2)) if args.get("format", "text") == "json" else render_text_locations(result)
+
+
 def _tool_inspect_region(args: dict[str, Any], *, native=False) -> str | dict:
     _output_options(args)
     coords = [crop_coordinate(key, args[key]) for key in ("x0", "y0", "x1", "y1")]
@@ -845,6 +892,7 @@ def _tool_measure_region_retention(args: dict[str, Any], *, native=False) -> str
 _TOOL_HANDLERS = {
     "describe_image": _tool_describe_image,
     "read_text": _tool_read_text,
+    "locate_text": _tool_locate_text,
     "inspect_region": _tool_inspect_region,
     "capabilities": _tool_capabilities,
     "locate_image": _tool_locate_image,

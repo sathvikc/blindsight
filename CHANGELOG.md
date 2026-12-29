@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.38.0] — Unreleased
+
+### Added
+
+- Locate exact observed OCR token sequences with `locate_text`, CLI `--locate-text` or MCP. Return bounded repeated candidates with measured word boxes, confidence, unlocated/truncated evidence and an optional explicit horizontal spacing annotation. This does not change OCR recognition, establish authorship or prove absence.
+
 ## [0.37.0] — Unreleased
 
 ### Added

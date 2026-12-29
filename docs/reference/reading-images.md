@@ -71,6 +71,8 @@ The recognized words, confidence, original word center/extent order, caps and OC
 
 ## Locate words in dense documents
 
+If you know the words to find, use [locate_text](text-locations.md) instead of returning all recognized text and word geometry. It reports bounded exact observed candidates, not confirmed phrases.
+
 OCR returns full recognized text and line boxes. Individual word centers in JSON are limited to 80 by default. `word_count` is the total recognized word count; `word_boxes_count` is the number of centers returned, and `word_boxes_truncated` tells you whether more recognized words lack returned centers. This is not an estimate of unread or misrecognized words.
 
 Use a higher limit (80–2000) when you need a word's location:

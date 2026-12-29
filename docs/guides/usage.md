@@ -110,3 +110,5 @@ Select `indexed_color` to get a bounded letter grid with a quantized RGB legend:
 ### Select one TIFF page
 
 `blindsight book.tif --page-index 150 -m ocr,regions` (Python: `extract("book.tif", page_index=150)`). Requires supported classic TIFF and native decoded coordinates. [Page-local evidence and limits](../reference/tiff-pages.md).
+
+For a known text query, `blindsight screenshot.png --locate-text "Help center access" -f json` returns bounded observed token candidates; see [exact text locations](../reference/text-locations.md).
