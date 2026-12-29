@@ -1,0 +1,36 @@
+[
+  {
+    "source": "missing.png",
+    "error_type": "FileNotFoundError",
+    "message": "missing.png",
+    "base_and_prototype_equal": true
+  },
+  {
+    "source": ".",
+    "error_type": "ValueError",
+    "message": "source must be an existing regular local image file",
+    "base_and_prototype_equal": true
+  },
+  {
+    "source": "truncated.png",
+    "error_type": "OSError",
+    "message": "image file is truncated",
+    "base_and_prototype_equal": true
+  },
+  {
+    "source": "keyed16.png",
+    "error_type": "ValueError",
+    "message": "16-bit PNG transparency keys are unsupported; composite using a decoder that preserves the original key first",
+    "base_and_prototype_equal": true
+  },
+  {
+    "source": "bars.png",
+    "case": "later physically empty crop",
+    "error_type": "ValueError",
+    "message": "region (0.0, 0.0, 0.0001, 0.0001) is smaller than 1x1 pixels of this 975x675 image \u2014 widen it",
+    "counts": {
+      "load": 0,
+      "measure": 0
+    }
+  }
+]

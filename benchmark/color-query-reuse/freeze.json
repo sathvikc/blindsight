@@ -1,0 +1,452 @@
+{
+  "source_refs": {
+    "bars.png": "../native-color-roi/study.py: CDC Data Brief 562 Fig2",
+    "ui-button.png": "../ui-text-color-evidence/freeze.json: govuk-default.png",
+    "dust.png": "../native-color-roi/study.py: NASA InSight panel",
+    "alpha/palette/gray16/caps": "../native-color-roi/study.py control_cases",
+    "icc.png": "examples/icc-color/swapped.png",
+    "native.jpg": "examples/display-coordinates/order-encoded.jpg"
+  },
+  "file_sha256": {
+    "bars.png": "e7cf35cffaec5e6fb3c240499341a3bf86a2d5409c944282f32bf2094de1e7cc",
+    "ui-button.png": "2e516d2b5cd860f44b4c66d3020bca4101c9331469c59204899193b23ef07740",
+    "dust.png": "1e22bcd85df7a9970c89e488fc9b58c01a2e8c588f2bb6c6f4979226595bc5b9",
+    "alpha.png": "c72ddfdacca1b2c5c77d1aba09e636d0462dc077fec272f65b8d5dd3c0b0390d",
+    "palette.png": "ed85d0138b230993229d2fcb174d67dd3af8d05eb651bafb291a90eb5da51ac9",
+    "gray16.png": "38aa5a956ac6cbe5924b991af5f5b8a3a58feb4e0fc028a8b64e6da1eba42eef",
+    "icc.png": "c02dbd0cce7ff291763c5923615b4ed27378616e931269c7f5ac9f2b9d787356",
+    "native.jpg": "416e0e8ca9354a242c15ce5c25cb8d41ad6269a2c27526f99c27ecbd49527846",
+    "area-cap.png": "d987aa5a542dcc929c53368253995317130680319d7e9700c040e9c85e139389",
+    "side-cap.png": "45f33b6a1cde9975d7835c65435954531585a3b9ee8269872fe83e56c0ea8ba2",
+    "bytes-cap.png": "bdf7fbb54387c24608fd757a1b31c32cabcd7b6bee8ff3345c897139fffc072a",
+    "unsupported.tiff": "3077ce1eaf197bc44d6e297890a5f9583735046069e8a9d564c0f367299b68d4",
+    "animated.gif": "53245d0f1632740d153d9ea420b706e1008371752b027d8e2213618ae7ff0259"
+  },
+  "cases": [
+    {
+      "id": "chart",
+      "source": "bars.png",
+      "queries": [
+        {
+          "color": "#002b5c",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        },
+        {
+          "color": "#002b5c",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.09230769230769231,
+            0.1925925925925926,
+            0.9641025641025641,
+            0.717037037037037
+          ]
+        },
+        {
+          "color": "#002b5c",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.09230769230769231,
+            0.4444444444444444,
+            0.9641025641025641,
+            0.5925925925925926
+          ]
+        },
+        {
+          "color": "#ff00ff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.09230769230769231,
+            0.1925925925925926,
+            0.9641025641025641,
+            0.717037037037037
+          ]
+        },
+        {
+          "color": "#002b5c",
+          "tolerance": 0,
+          "min_pixels": 16,
+          "crop": [
+            0.09230769230769231,
+            0.1925925925925926,
+            0.9641025641025641,
+            0.717037037037037
+          ]
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.09230769230769231,
+            0.1925925925925926,
+            0.9641025641025641,
+            0.717037037037037
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "source": "ui-button.png",
+      "queries": [
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        },
+        {
+          "color": "#0f7a52",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.042,
+            0.04875,
+            0.2,
+            0.075
+          ]
+        },
+        {
+          "color": "#0f7a52",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.042,
+            0.04875,
+            0.2,
+            0.075
+          ]
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 12,
+          "min_pixels": 1,
+          "crop": [
+            0.042,
+            0.04875,
+            0.2,
+            0.075
+          ]
+        },
+        {
+          "color": "#0f7a52",
+          "tolerance": 0,
+          "min_pixels": 16,
+          "crop": [
+            0.042,
+            0.04875,
+            0.2,
+            0.075
+          ]
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "source": "dust.png",
+      "queries": [
+        {
+          "color": "#cf8355",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        },
+        {
+          "color": "#cf8355",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.52734375,
+            0.52734375,
+            0.87890625,
+            0.6982421875
+          ]
+        },
+        {
+          "color": "#cf8355",
+          "tolerance": 8,
+          "min_pixels": 1,
+          "crop": null
+        },
+        {
+          "color": "#cf8355",
+          "tolerance": 8,
+          "min_pixels": 1,
+          "crop": [
+            0.52734375,
+            0.52734375,
+            0.87890625,
+            0.6982421875
+          ]
+        },
+        {
+          "color": "#cf8355",
+          "tolerance": 8,
+          "min_pixels": 32,
+          "crop": [
+            0.52734375,
+            0.52734375,
+            0.87890625,
+            0.6982421875
+          ]
+        },
+        {
+          "color": "#cf8355",
+          "tolerance": 8,
+          "min_pixels": 32,
+          "crop": null
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "alpha",
+      "source": "alpha.png",
+      "queries": [
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.16666666666666666,
+            0.125,
+            0.75,
+            0.875
+          ]
+        },
+        {
+          "color": "#7f7fff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.16666666666666666,
+            0.125,
+            0.75,
+            0.875
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palette",
+      "source": "palette.png",
+      "queries": [
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.16666666666666666,
+            0.125,
+            0.75,
+            0.875
+          ]
+        },
+        {
+          "color": "#00ff00",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "gray16",
+      "source": "gray16.png",
+      "queries": [
+        {
+          "color": "#808080",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0.25,
+            0.125,
+            0.875,
+            0.875
+          ]
+        },
+        {
+          "color": "#000000",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "icc",
+      "source": "icc.png",
+      "queries": [
+        {
+          "color": "#990000",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        },
+        {
+          "color": "#009900",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "jpeg",
+      "source": "native.jpg",
+      "queries": [
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        },
+        {
+          "color": "#000000",
+          "tolerance": 16,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "area-cap.png",
+      "source": "area-cap.png",
+      "queries": [
+        {
+          "color": "#ff0000",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0,
+            0,
+            0.001,
+            1
+          ]
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "side-cap.png",
+      "source": "side-cap.png",
+      "queries": [
+        {
+          "color": "#ff0000",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0,
+            0,
+            0.001,
+            1
+          ]
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "bytes-cap.png",
+      "source": "bytes-cap.png",
+      "queries": [
+        {
+          "color": "#ff0000",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0,
+            0,
+            0.001,
+            1
+          ]
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "unsupported.tiff",
+      "source": "unsupported.tiff",
+      "queries": [
+        {
+          "color": "#ff0000",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0,
+            0,
+            0.001,
+            1
+          ]
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "animated.gif",
+      "source": "animated.gif",
+      "queries": [
+        {
+          "color": "#ff0000",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": [
+            0,
+            0,
+            0.001,
+            1
+          ]
+        },
+        {
+          "color": "#ffffff",
+          "tolerance": 0,
+          "min_pixels": 1,
+          "crop": null
+        }
+      ]
+    }
+  ],
+  "proposed_research_limits": {
+    "max_queries": 8,
+    "max_aggregate_pixels": 8000000
+  },
+  "timing": {
+    "rounds": 9,
+    "order": "rotating A1,A2,B (A1/A2 same public repeated calls; B one decode prototype)",
+    "warmup": 1,
+    "threads": 1,
+    "report": "median per six-query task plus A/A variation; same methodology for one-query first item; fresh process peak RSS including shared imports"
+  },
+  "correctness": "Each result field exactly equals current installed public query. Independent per-query decoded RGB equality/original mask 8-connectivity and all listed boxes; no approximation or modified detector."
+}

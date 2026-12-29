@@ -1,0 +1,391 @@
+[
+  {
+    "case": "chart",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 6,
+      "load_measured_source": 6
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "no_match",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "chart",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "no_match",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "ui",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 6,
+      "load_measured_source": 6
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "ui",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "photo",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 6,
+      "load_measured_source": 6
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "no_match",
+      "component_cap",
+      "component_cap",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "photo",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "no_match",
+      "component_cap",
+      "component_cap",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "alpha",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "alpha",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "palette",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "palette",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "gray16",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "gray16",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "icc",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "no_match"
+    ]
+  },
+  {
+    "case": "icc",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "no_match"
+    ]
+  },
+  {
+    "case": "jpeg",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "jpeg",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "area-cap.png",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "area-cap.png",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "side-cap.png",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "side-cap.png",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "bytes-cap.png",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "bytes-cap.png",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "unsupported.tiff",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "unsupported.tiff",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "animated.gif",
+    "mode": "repeated",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "animated.gif",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "query-limit",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0
+    },
+    "error": "invalid query count"
+  },
+  {
+    "case": "invalid-later-option",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0
+    },
+    "error": "tolerance must be an integer from 0 to 255"
+  },
+  {
+    "case": "aggregate-limit",
+    "mode": "prototype",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "error": "aggregate measured pixels exceed bounded study limit"
+  }
+]
