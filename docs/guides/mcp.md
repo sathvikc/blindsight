@@ -83,7 +83,7 @@ For an exact color, row, seed, or known text query, go directly to the matching 
 | `measure_region_retention` | Estimate the fraction of a reference region inside a located query; distinguish partial/outside/indeterminate geometry from unmeasured pixel agreement ([contract](../reference/region-retention.md)) |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |
 
-If OCR is unavailable, call `capabilities`. Install the `ocr` extra in the server's environment if its Python wrapper is missing. If the executable check fails, check Tesseract and the server's PATH. A successful version check does not verify language packs. Without OCR, measured table rows and columns can still be available; their text is unavailable, not blank.
+If OCR is unavailable, call `capabilities`. Install the `ocr` extra in the server's environment if its Python wrapper is missing. If the executable check fails, check Tesseract and the server's PATH. A successful version check does not verify language packs. Without OCR, measured table rows and columns can still be available; their text is unavailable, not blank. To skip table cell reading even with OCR installed, set `table_text: false` and `modules: ["tables"]` in `describe_image` or `inspect_region`. General OCR remains independent; `read_text` does not accept this option. [Grid estimates and limits](../reference/modules.md#grid-geometry-without-ocr).
 
 For overview, text and crop requests, keep these choices consistent:
 

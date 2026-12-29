@@ -46,16 +46,19 @@ This set is extensible: third-party packages can add their own modules to the li
 
 ## Grid geometry without OCR
 
-If you only need the rough grid, use a fresh environment with the base package, **without `pytesseract`**. From a checkout of this version:
+If you only need the rough grid, ask for `tables` and skip its cell reader. This works whether or not the OCR extra is installed.
 
-```sh
-python -m venv .venv-tables
-.venv-tables/bin/python -m pip install .
-.venv-tables/bin/blindsight sheet.png -m tables -f json
+```python
+from blindsight import extract
+
+grid = extract("sheet.png", modules=["tables"], table_text=False)
+print(grid.to_json())
 ```
 
-On Windows use `.venv-tables\Scripts\python.exe` and `.venv-tables\Scripts\blindsight.exe` instead. The Python call is `extract("sheet.png", modules=["tables"])`. With the same base-only MCP server, call `describe_image` using `{"source":"sheet.png","modules":["tables"],"format":"json"}`; provide a permitted local path. Keep plugins off (the default).
+CLI: `blindsight sheet.png -m tables --no-table-text -f json`.
 
-Read `modules.tables.data.tables`. Each detected grid has an estimated `rows`, `cols` and normalized outside `bbox`; it does not provide measured rectangles for every cell. No detected grid gives an empty list, not proof the image contains no table.
+MCP: call `describe_image` or `inspect_region` with `modules: ["tables"]`, `table_text: false`, and `format: "json"`. Use a permitted source and add the crop coordinates for `inspect_region`.
 
-Selecting `tables` alone **does not turn off OCR**. On a machine with the OCR wrapper installed, a detected grid can still start Tesseract. A null `cells` field means text is unavailable; it doesn't prove the reader never ran. See the [nine-image comparison and merged-cell example](../../evidence/maintenance/0.32.9/model-free-tables/README.md).
+Read `modules.tables.data`. It includes `cell_text_status: "not_requested"` (even if no grid is detected), and `cells: null` for every returned grid. The `rows`, `cols` and normalized outside `bbox` are the same estimates the ordinary table module produces. It does not return measured rectangles for every cell or guarantee detection of table structure. An empty list is not proof there is no table; merged, separated, faint or open cells can cause missed or incorrect grids.
+
+Selecting `tables` alone without the option can still start Tesseract when the OCR wrapper is installed. A default null `cells` means text is unavailable, not that the reader was skipped. `table_text=False` requires the built-in `tables` module and skips only its cell reader: selecting `ocr`, including in the default module set, can still read the image independently. `read_text` retains its existing behavior. See the [earlier grid comparison](../../evidence/maintenance/0.32.9/model-free-tables/README.md) for merged-cell limitations.

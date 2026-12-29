@@ -16,6 +16,9 @@ python blindsight.py photo.jpg --format json
 # Only specific modules
 python blindsight.py photo.jpg --modules ocr,colors,codes
 
+# Grid estimates without reading table cells
+blindsight sheet.png -m tables --no-table-text
+
 # Write to a file
 python blindsight.py photo.jpg --output descriptor.txt
 ```

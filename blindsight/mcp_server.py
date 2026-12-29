@@ -30,7 +30,7 @@ from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .formatter import alpha_notice, color_notice, orientation_notice, page_notice, validate_budget
 from .crop_extraction import (SourceError, _generated_path_error, crop_coordinate, validate_crop,
                               extract_resolved)
-from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index, validate_ocr_language, MAX_OCR_LANGUAGE_CHARS, OCR_LANGUAGE_PATTERN
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index, validate_ocr_language, MAX_OCR_LANGUAGE_CHARS, OCR_LANGUAGE_PATTERN, table_text_runner
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .pixel_changes import SAMPLE_MODES, compare_pixel_changes, render_pixel_changes
@@ -157,6 +157,8 @@ _TOOLS: list[dict[str, Any]] = [
                                     "(diagram, containment, scoped_diagram, page_outline, control_marks and indexed_color require explicit selection)."),
                 },
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
+                "table_text": {"type": "boolean", "default": True,
+                               "description": "False skips only table cell text; requires tables module. Other OCR may still run."},
                 "ocr_word_extents": {"type": "boolean", "default": False,
                                      "description": "Include measured OCR word bounds and native confidence."},
                 "format": _FORMAT_PROP,
@@ -272,6 +274,8 @@ _TOOLS: list[dict[str, Any]] = [
                 "ocr_order": _OCR_ORDER_PROP,
                 **_REGION_PROPS,
                 "ocr_word_limit": _OCR_WORD_LIMIT_PROP,
+                "table_text": {"type": "boolean", "default": True,
+                               "description": "False skips only table cell text; requires tables module. Other OCR may still run."},
                 "ocr_word_extents": {"type": "boolean", "default": False,
                                      "description": "Include measured OCR word bounds and native confidence."},
                 "format": _FORMAT_PROP,
@@ -727,7 +731,7 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                          ocr_word_extents: bool = False, frame_index: int = 0,
                          coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded",
-                         page_index: int | None = None, _runner=None):
+                         page_index: int | None = None, _runner=None, table_text: bool = True):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label instead of the server-created temporary filename.
@@ -742,9 +746,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
     if crop is not None:
         crop = validate_crop(crop)
+    runner = table_text_runner(extract_selected if _runner is None else _runner, selected, table_text)
     data, label = _source_bytes(source)
-
-    runner = extract_selected if _runner is None else _runner
     return extract_resolved(source, label, selected, codes_backend, runner,
                             data=data, crop=crop, ocr_word_limit=ocr_word_limit,
                             ocr_word_extents=ocr_word_extents, frame_index=frame_index,
@@ -795,7 +798,7 @@ def _tool_describe_image(args: dict[str, Any], *, native=False) -> str | dict:
                                       coordinate_frame=args.get("coordinate_frame", "native"),
                                       ocr_order=args.get("ocr_order", "spatial"),
                                       color_mode=args.get("color_mode", "decoded"),
-                                      page_index=_page_option(args))
+                                      page_index=_page_option(args), table_text=args.get("table_text", True))
     return _render_descriptor(descriptor, args, native=native)
 
 
@@ -933,7 +936,7 @@ def _tool_inspect_region(args: dict[str, Any], *, native=False) -> str | dict:
                                       coordinate_frame=args.get("coordinate_frame", "native"),
                                       ocr_order=args.get("ocr_order", "spatial"),
                                       color_mode=args.get("color_mode", "decoded"),
-                                      page_index=_page_option(args))
+                                      page_index=_page_option(args), table_text=args.get("table_text", True))
     return _render_descriptor(descriptor, args, native=native)
 
 
@@ -970,7 +973,7 @@ def _probe_module(module) -> tuple[bool, str]:
     except ImportError:
         return False, "needs opencv-python"
     if module.NAME == "tables":
-        return True, "ruled grid geometry; cell text needs working OCR"
+        return True, "ruled grid geometry; cell text needs working OCR (table_text=false skips cell reading)"
     if module.NAME == "diagram":
         return True, "opt-in box connections"
     if module.NAME == "containment":
@@ -1248,6 +1251,8 @@ def _handle_tools_call(params: dict[str, Any], *, structured=False, json_only=Fa
             raise SelectionError("channel_tolerance is supported only by compare_pixel_changes")
         if "ocr_language" in args and name not in ("locate_text", "locate_text_batch"):
             raise SelectionError("ocr_language is supported only by locate_text and locate_text_batch")
+        if "table_text" in args and name not in ("describe_image", "inspect_region"):
+            raise SelectionError("table_text is supported only by describe_image and inspect_region")
         if structured and name in OUTPUT_SCHEMAS:
             if json_only:
                 if args.get("format", "json") != "json":

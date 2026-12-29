@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.46.0](0.46.0.md) | Explicitly skip only the table cell reader |
 | [0.45.0](0.45.0.md) | Explicit bounded native ROI in larger RGB8 PNG/JPEG originals |
 | [0.44.0](0.44.0.md) | Optional native RGB8 channel tolerance, exact by default |
 | [0.43.0](0.43.0.md) | Explicit installed language for literal known-text queries |

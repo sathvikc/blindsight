@@ -103,6 +103,8 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="decoded colors (default), or convert embedded RGB/gray matrix ICC to 8-bit sRGB")
     parser.add_argument("--ocr-order", choices=("spatial", "engine"), default=None,
                         help="keep existing spatial OCR order or the native engine sequence (not verified human order)")
+    parser.add_argument("--no-table-text", action="store_true",
+                        help="skip only table cell text (requires tables module; general OCR may still run)")
     parser.add_argument("--ocr-word-extents", action="store_true",
                         help="include measured OCR word bounds and confidence")
     parser.add_argument("--enable-plugins", action="store_true",
@@ -168,6 +170,11 @@ def _write_result(rendered: str, output: str | None, fmt: str, label: str) -> in
 def main(argv: list[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
+    if args.no_table_text and (args.measure_color_palette or any(value is not None for value in (
+            args.locate_text, args.locate_texts, args.locate_in, args.compare_to, args.compare_pixels_to,
+            args.find_occurrences_in, args.overlap_with, args.measure_color, args.measure_colors,
+            args.measure_color_runs, args.measure_color_connectivity, args.map_region, args.measure_retention))):
+        parser.error("--no-table-text is only for ordinary extraction")
     if args.locate_text is not None:
         if len(args.locate_text) != 1:
             parser.error("--locate-text requires exactly one query")
@@ -367,7 +374,8 @@ def main(argv: list[str] | None = None) -> int:
                              enable_plugins=args.enable_plugins, ocr_word_limit=args.ocr_word_limit,
                              ocr_word_extents=args.ocr_word_extents, frame_index=args.frame_index,
                              coordinate_frame=args.coordinate_frame, ocr_order=args.ocr_order,
-                             color_mode=args.color_mode, page_index=args.page_index, crop=args.crop)
+                             color_mode=args.color_mode, page_index=args.page_index, crop=args.crop,
+                             table_text=not args.no_table_text)
     except SelectionError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

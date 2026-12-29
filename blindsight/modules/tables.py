@@ -166,7 +166,7 @@ def _cell_texts(ctx: ImageContext, bbox: tuple[int, int, int, int],
     return [[" ".join(cell) for cell in row] for row in cells]
 
 
-def run(ctx: ImageContext) -> dict[str, Any]:
+def run(ctx: ImageContext, *, table_text: bool = True) -> dict[str, Any]:
     if cv2 is None:
         raise ModuleUnavailable("opencv-python is not installed")
 
@@ -213,7 +213,7 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         if not _crossings_exist(h_mask, v_mask, ys, xs):
             continue
 
-        cells = _cell_texts(ctx, (x0, y0, x1, y1), ys, xs, w, h)
+        cells = _cell_texts(ctx, (x0, y0, x1, y1), ys, xs, w, h) if table_text else None
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
         tables.append({
             "rows": len(ys) - 1,
@@ -225,7 +225,10 @@ def run(ctx: ImageContext) -> dict[str, Any]:
         })
 
     tables.sort(key=lambda t: t["bbox"][1])  # report in reading order
-    return {"count": len(tables), "tables": tables}
+    result = {"count": len(tables), "tables": tables}
+    if not table_text:
+        result["cell_text_status"] = "not_requested"
+    return result
 
 
 def _clip(text: str) -> str:
@@ -234,15 +237,19 @@ def _clip(text: str) -> str:
 
 def render(data: dict[str, Any]) -> list[str]:
     if data["count"] == 0:
-        return []
+        return ["count: 0", "cell text: not requested"] if data.get("cell_text_status") == "not_requested" else []
     lines: list[str] = [f"count: {data['count']}"]
+    not_requested = data.get("cell_text_status") == "not_requested"
+    if not_requested:
+        lines.append("cell text: not requested")
     for n, table in enumerate(data["tables"], start=1):
         lines.append(
             f"table {n}: {table['rows']} rows x {table['cols']} cols "
             f"({table['position']}, ruled)")
         cells = table["cells"]
         if cells is None:
-            lines.append("  cells: text unavailable (OCR missing or failed)")
+            if not not_requested:
+                lines.append("  cells: text unavailable (OCR missing or failed)")
             continue
         for row in cells[:_MAX_RENDER_ROWS]:
             lines.append("  | " + " | ".join(_clip(c) for c in row) + " |")

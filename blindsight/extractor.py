@@ -8,6 +8,7 @@ module's failure never aborts the descriptor.
 from __future__ import annotations
 
 from collections.abc import Iterable, Mapping
+from functools import partial
 from os import PathLike, fspath
 import re
 
@@ -17,7 +18,7 @@ from .tiff_pages import validate_page_index as _validate_page_index
 from .color_management import validate_color_mode as _validate_color_mode
 from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context, _load_ocr_context, validate_coordinate_frame as _validate_coordinate_frame
 from .descriptor import ImageDescriptor, ModuleResult
-from .modules import OPT_IN, codes, ocr, load_registry
+from .modules import OPT_IN, codes, ocr, tables, load_registry
 
 
 def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
@@ -25,7 +26,8 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
             ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
             ocr_word_extents: bool = False, frame_index: int = 0,
             coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None,
-            crop: tuple[float, float, float, float] | list[float] | None = None) -> ImageDescriptor:
+            crop: tuple[float, float, float, float] | list[float] | None = None,
+            table_text: bool = True) -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -46,6 +48,7 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
         page_index: Explicit classic TIFF main-directory index (0–511); None keeps default behavior.
         coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page classic TIFF).
         color_mode: "decoded" (default) or "icc-srgb" (still JPEG/8-bit PNG with matching RGB/gray matrix ICC).
+        table_text: False skips only the built-in table cell reader. General OCR may still run.
         crop: Optional normalized (x0, y0, x1, y1) in the analyzed source raster;
             the crop uses original pixels and returns crop-local evidence and source-region metadata.
 
@@ -57,13 +60,13 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
                                 ocr_word_extents=ocr_word_extents, frame_index=frame_index,
                                 coordinate_frame=coordinate_frame, ocr_order=ocr_order,
                                 color_mode=color_mode, page_index=page_index, crop=crop,
-                                runner=extract_selected)
+                                runner=extract_selected, table_text=table_text)
 
 
 def _extract_with_runner(path, modules=None, enable_plugins=False, *, codes_backend="opencv",
                          ocr_word_limit=DEFAULT_OCR_WORD_LIMIT, ocr_word_extents=False, frame_index=0,
                          coordinate_frame="native", ocr_order="spatial", color_mode="decoded",
-                         page_index=None, crop=None, runner):
+                         page_index=None, crop=None, runner, table_text=True):
     """Share ordinary validation and cropping with a private OCR-only runner."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
@@ -77,6 +80,7 @@ def _extract_with_runner(path, modules=None, enable_plugins=False, *, codes_back
         crop = validate_crop(crop)
     registry = load_registry(enable_plugins=enable_plugins)
     selected = resolve_modules(registry, modules, codes_backend)
+    runner = table_text_runner(runner, selected, table_text)
     if crop is not None:
         path = _path_string(path)
         try:
@@ -177,6 +181,17 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
     return [m for m in registry if m.NAME in selected]
 
 
+def table_text_runner(runner, selected, table_text):
+    """Validate table-only text control before source resolution."""
+    if type(table_text) is not bool:
+        raise SelectionError("table_text must be a boolean")
+    if table_text:
+        return runner
+    if not any(module is tables for module in selected):
+        raise SelectionError("table_text=False requires the built-in tables module")
+    return partial(runner, table_text=False)
+
+
 def _path_string(path):
     # Resolve the path protocol once before I/O, not the filesystem path:
     # selected frames/pages may open or stat it more than once. The same
@@ -194,7 +209,8 @@ def extract_selected(path: str | PathLike[str], selected: list, codes_backend: s
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                      ocr_word_extents: bool = False, frame_index: int = 0,
                      coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded",
-                     page_index: int | None = None, ocr_language: str | None = None) -> ImageDescriptor:
+                     page_index: int | None = None, ocr_language: str | None = None,
+                     table_text: bool = True) -> ImageDescriptor:
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
@@ -221,7 +237,7 @@ def extract_selected(path: str | PathLike[str], selected: list, codes_backend: s
     ctx.ocr_word_limit = ocr_word_limit
     ctx.ocr_word_extents = ocr_word_extents
     ctx.ocr_order = ocr_order
-    results = [_run_module(module, ctx) for module in selected]
+    results = [_run_module(module, ctx, table_text=table_text) for module in selected]
 
     # Derived cross-module section: link OCR text to the regions it sits in.
     # Built after the modules so it never affects their independence; absent
@@ -248,9 +264,10 @@ def extract_selected(path: str | PathLike[str], selected: list, codes_backend: s
     )
 
 
-def _run_module(module, ctx) -> ModuleResult:
+def _run_module(module, ctx, *, table_text=True) -> ModuleResult:
     try:
-        data = module.run(ctx)
+        data = (module.run(ctx, table_text=False) if module is tables and not table_text
+                else module.run(ctx))
         return ModuleResult(
             name=module.NAME,
             title=module.TITLE,
