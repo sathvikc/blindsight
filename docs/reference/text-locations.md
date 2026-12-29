@@ -21,6 +21,22 @@ blindsight screenshot.png --locate-text 'Help center access' -f json
 
 MCP: call `locate_text` with `{"source":"screenshot.png","query":"Help center access","format":"json"}`.
 
+## Text in another language
+
+The default uses your existing Tesseract language setting (normally English). For these two known-text tools only, you can request one or two locally installed languages in a specific order:
+
+```python
+result = locate_text("notice.png", "ఏవిధంగా సమాధానాలు చెప్పాలి", ocr_language="tel+eng")
+```
+
+CLI: `blindsight notice.png --locate-text 'ఏవిధంగా సమాధానాలు చెప్పాలి' --ocr-language tel+eng -f json`. MCP: add `"ocr_language":"tel+eng"`. The same option works for the batch below.
+
+Check `tesseract --list-langs` and install the language data you need using [Tesseract's instructions](https://tesseract-ocr.github.io/tessdoc/Data-Files.html). BlindSight does not download language packs. Accepts one or two distinct flat lowercase codes (letters and underscores, up to 32 characters each), such as `hin`, `chi_sim` or `eng+spa`, not file paths, script paths, `osd`, `equ` or arbitrary Tesseract settings.
+
+The local engine is asked to initialize the exact ordered choice before any recognition pass. A timeout, failure or startup diagnostic returns `ocr_unavailable` with a language-data check, not zero matches or silent fallback. This is a point-in-time check, not a guarantee against changes to local data during recognition. Explicit results include `ocr_language` recording the requested choice, not a proof that every language was recognized correctly. Missing or invalid text is still possible. Matching stays literal, and right-to-left or other word orders use the engine's emitted sequence, not a verified human reading order; horizontal gap evidence may be unavailable.
+
+For now this option is not available on ordinary descriptors, `read_text`, mixed modules or table extraction. No automatic language detection. [Actual multilingual evidence and misses](../../benchmark/known-text-languages/README.md).
+
 ## What the result means
 
 - Matching is case-sensitive and punctuation-sensitive. Whitespace is normalized; Unicode spelling is not changed. Words must be contiguous in one recognized OCR engine line. No fuzzy or semantic search, and no crossing lines.
@@ -75,7 +91,7 @@ blindsight examples/ocr-engine-order/staggered-columns.png --locate-texts '["PAR
 
 MCP: call `locate_text_batch` with `{"source":"page.png","queries":["PART ONE","Start here"],"format":"json"}`.
 
-Provide 1–8 literal strings. Every item in `results` has the same fields as `locate_text`. Input order and duplicates are preserved; all queries use the same crop, image selectors, `match_limit` (default 8) and optional `max_gap_ratio`. Results retain observed counts, unavailable or unlocated status and truncation; the gap policy still never filters candidates. The batch rejects invalid queries before reading the source, not after a partial result.
+Provide 1–8 literal strings. Every item in `results` has the same fields as `locate_text`. Input order and duplicates are preserved; all queries use the same crop, image selectors, `match_limit` (default 8) and optional `max_gap_ratio` and `ocr_language`. Results retain observed counts, unavailable or unlocated status and truncation; the gap policy still never filters candidates. The batch rejects invalid queries before reading the source, not after a partial result.
 
 To bound returned geometry, the total number of whitespace-normalized query words multiplied by `match_limit` must not exceed 1,024. If you hit that limit, lower the match limit or split your queries. This is the same maximum number of requested word slots as the largest single query. It is not a byte-size or total OCR work guarantee.
 

@@ -15,6 +15,8 @@ from __future__ import annotations
 
 import json
 import math
+import subprocess
+from functools import partial
 from itertools import groupby
 from typing import Any, Callable, Iterator
 
@@ -71,9 +73,28 @@ def _size_label(height: float, image_height: int) -> str:
     return "large"
 
 
-def _extract_words(pil: Image.Image) -> list[dict[str, Any]]:
+_LANGUAGE_INIT_UNVERIFIED = "requested OCR language initialization could not be verified"
+
+
+def _verify_language(language: str) -> None:
+    # Tesseract can exit successfully with only some requested languages.
+    # Initialize the exact ordered choice before any reader pass, without
+    # sending an image. A success warning is not verified initialization.
+    try:
+        result = subprocess.run(
+            [pytesseract.pytesseract.tesseract_cmd, "--print-parameters", "-l", language],
+            stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=5, check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        raise ModuleUnavailable(_LANGUAGE_INIT_UNVERIFIED) from None
+    if result.returncode or result.stderr:
+        raise ModuleUnavailable(_LANGUAGE_INIT_UNVERIFIED)
+
+
+def _extract_words(pil: Image.Image, *, language: str | None = None) -> list[dict[str, Any]]:
     """Run Tesseract on one image and return kept word records."""
-    data = pytesseract.image_to_data(pil, output_type=Output.DICT, timeout=10)
+    options = {} if language is None else {"lang": language}
+    data = pytesseract.image_to_data(pil, output_type=Output.DICT, timeout=10, **options)
     words: list[dict[str, Any]] = []
     for i, text in enumerate(data["text"]):
         text = text.strip()
@@ -350,8 +371,13 @@ def run(ctx: ImageContext | _OCRContext) -> dict[str, Any]:
     if pytesseract is None:
         raise ModuleUnavailable("pytesseract is not installed (pip install pytesseract)")
 
+    read_words = _extract_words
+    if isinstance(ctx, _OCRContext) and ctx.ocr_language is not None:
+        _verify_language(ctx.ocr_language)
+        read_words = partial(_extract_words, language=ctx.ocr_language)
+
     try:
-        words = _extract_words(ctx.visual_pil)
+        words = read_words(ctx.visual_pil)
     except (pytesseract.TesseractNotFoundError, EnvironmentError) as exc:
         raise ModuleUnavailable(f"tesseract binary not available: {exc}") from exc
 
@@ -366,7 +392,7 @@ def run(ctx: ImageContext | _OCRContext) -> dict[str, Any]:
         gray = _to_gray(ctx.visual_pil)
         for name, image, mapper in _candidates(gray):
             try:
-                alt = _extract_words(image)
+                alt = read_words(image)
             except Exception:  # pragma: no cover - candidates are best-effort
                 continue
             alt = _map_words(alt, mapper, extent_limit=ctx.ocr_word_limit if ctx.ocr_word_extents else 0)

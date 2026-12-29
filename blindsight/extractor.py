@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from collections.abc import Iterable, Mapping
 from os import PathLike, fspath
+import re
 
 from . import layout
 from .animation import MAX_FRAME_INDEX
@@ -51,6 +52,19 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
     Returns:
         An :class:`ImageDescriptor` with one result per requested module.
     """
+    return _extract_with_runner(path, modules=modules, enable_plugins=enable_plugins,
+                                codes_backend=codes_backend, ocr_word_limit=ocr_word_limit,
+                                ocr_word_extents=ocr_word_extents, frame_index=frame_index,
+                                coordinate_frame=coordinate_frame, ocr_order=ocr_order,
+                                color_mode=color_mode, page_index=page_index, crop=crop,
+                                runner=extract_selected)
+
+
+def _extract_with_runner(path, modules=None, enable_plugins=False, *, codes_backend="opencv",
+                         ocr_word_limit=DEFAULT_OCR_WORD_LIMIT, ocr_word_extents=False, frame_index=0,
+                         coordinate_frame="native", ocr_order="spatial", color_mode="decoded",
+                         page_index=None, crop=None, runner):
+    """Share ordinary validation and cropping with a private OCR-only runner."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
     validate_ocr_order(ocr_order)
@@ -66,19 +80,36 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
     if crop is not None:
         path = _path_string(path)
         try:
-            return extract_resolved(path, path, selected, codes_backend, extract_selected, crop=crop,
+            return extract_resolved(path, path, selected, codes_backend, runner, crop=crop,
                                     ocr_word_limit=ocr_word_limit, ocr_word_extents=ocr_word_extents,
                                     frame_index=frame_index, coordinate_frame=coordinate_frame,
                                     ocr_order=ocr_order, color_mode=color_mode, page_index=page_index)
         except SourceError as exc:
             raise ValueError(str(exc)) from None
-    return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
-                            ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame,
-                            ocr_order=ocr_order, color_mode=color_mode, page_index=page_index)
+    return runner(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
+                  ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame,
+                  ocr_order=ocr_order, color_mode=color_mode, page_index=page_index)
 
 
 class SelectionError(ValueError):
     """Invalid extraction options, independent of the image source."""
+
+
+MAX_OCR_LANGUAGE_CHARS = 65
+OCR_LANGUAGE_PATTERN = r"[a-z][a-z_]{0,31}(?:\+[a-z][a-z_]{0,31})?"
+
+
+def validate_ocr_language(value: str | None) -> str | None:
+    """Validate a bounded ordered flat Tesseract language choice before I/O."""
+    if value is None:
+        return None
+    if (type(value) is not str or len(value) > MAX_OCR_LANGUAGE_CHARS
+            or re.fullmatch(OCR_LANGUAGE_PATTERN, value) is None):
+        raise SelectionError("ocr_language must be one or two flat lowercase language codes, e.g. hin or eng+tel")
+    parts = value.split("+")
+    if len(parts) != len(set(parts)) or any(code in {"osd", "equ"} for code in parts):
+        raise SelectionError("ocr_language requires distinct text language codes; osd and equ are not text languages")
+    return value
 
 
 def validate_ocr_word_limit(value: int) -> None:
@@ -162,7 +193,8 @@ def _path_string(path):
 def extract_selected(path: str | PathLike[str], selected: list, codes_backend: str, *,
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                      ocr_word_extents: bool = False, frame_index: int = 0,
-                     coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None) -> ImageDescriptor:
+                     coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded",
+                     page_index: int | None = None, ocr_language: str | None = None) -> ImageDescriptor:
     """Run a validated selection in registry order without rediscovering plugins."""
     validate_ocr_word_limit(ocr_word_limit)
     validate_ocr_word_extents(ocr_word_extents)
@@ -171,12 +203,17 @@ def extract_selected(path: str | PathLike[str], selected: list, codes_backend: s
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
     validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
+    ocr_language = validate_ocr_language(ocr_language)
+    only_ocr = len(selected) == 1 and selected[0] is ocr
+    if ocr_language is not None and not only_ocr:
+        raise SelectionError("ocr_language is supported only for the built-in known-text OCR path")
     path = _path_string(path)
-    if len(selected) == 1 and selected[0] is ocr:
+    if only_ocr:
         # The built-in OCR module never uses the downscaled working arrays.
         # Identity, not the module name, prevents a plugin receiving this view.
         ctx = _load_ocr_context(path, frame_index=frame_index, coordinate_frame=coordinate_frame,
                                 color_mode=color_mode, page_index=page_index)
+        ctx.ocr_language = ocr_language
     else:
         ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame,
                            color_mode=color_mode, page_index=page_index)

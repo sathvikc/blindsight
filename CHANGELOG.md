@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.43.0] — Unreleased
+
+### Added
+
+- Known-text single and batch queries can request one or two ordered, locally installed Tesseract language codes (`ocr_language` in Python/MCP, `--ocr-language` in the CLI). Explicit results report the requested choice and return unavailable if the engine cannot verify its initialization. No automatic downloads, detection or change to default OCR, descriptors or tables.
+
 ## [0.42.1] — Unreleased
 
 ### Changed

@@ -3,12 +3,14 @@ from __future__ import annotations
 
 import json
 from copy import deepcopy
+from functools import partial
 from os import PathLike
 from typing import Any
 
 from .context import MAX_OCR_WORD_LIMIT
 from .diagram_words import _extent
-from .extractor import SelectionError, extract
+from .extractor import SelectionError, extract, _extract_with_runner, extract_selected, validate_ocr_language
+from .modules.ocr import _LANGUAGE_INIT_UNVERIFIED
 
 MAX_QUERY_CHARS = 512
 MAX_QUERY_WORDS = 32
@@ -153,11 +155,13 @@ def _candidate(extents: list[dict | None], width: int, height: int,
 
 
 def project_text_locations(descriptor, tokens: tuple[str, ...], match_limit: int,
-                           max_gap_ratio: float | None) -> dict[str, Any]:
+                           max_gap_ratio: float | None, *, ocr_language: str | None = None) -> dict[str, Any]:
     """Project an internal engine-order descriptor; no additional OCR call."""
     out = {"source": descriptor.source, "width": descriptor.width, "height": descriptor.height,
            "query": " ".join(tokens), "match_limit": match_limit, "max_gap_ratio": max_gap_ratio,
            "method": "exact-observed-ocr-tokens", "matches": []}
+    if ocr_language is not None:
+        out["ocr_language"] = ocr_language
     for name in ("region", "source_frame", "source_page", "source_orientation", "image_view", "color_view"):
         value = getattr(descriptor, name)
         if value is not None:
@@ -170,6 +174,8 @@ def project_text_locations(descriptor, tokens: tuple[str, ...], match_limit: int
             reason = "OCR unavailable: install blindsight[ocr] and system Tesseract"
         elif ocr is not None and isinstance(ocr.note, str) and ocr.note.startswith("tesseract binary not available:"):
             reason = "OCR unavailable: check system Tesseract installation and PATH"
+        elif ocr is not None and ocr_language is not None and ocr.note == _LANGUAGE_INIT_UNVERIFIED:
+            reason = f"OCR unavailable: could not verify requested language {ocr_language!r}; check Tesseract and its installed language data"
         return {**out, "status": "ocr_unavailable", "reason": reason}
     data = ocr.data
     count = 0
@@ -189,10 +195,21 @@ def project_text_locations(descriptor, tokens: tuple[str, ...], match_limit: int
             "ocr_pass": data["pass"], "numeric_disagreements": bool(data.get("numeric_disagreements"))}
 
 
+def _location_descriptor(path, *, crop, frame_index, page_index, coordinate_frame,
+                         color_mode, ocr_language):
+    options = dict(modules=["ocr"], ocr_word_limit=MAX_OCR_WORD_LIMIT, ocr_word_extents=True,
+                   ocr_order="engine", crop=crop, frame_index=frame_index, page_index=page_index,
+                   coordinate_frame=coordinate_frame, color_mode=color_mode)
+    if ocr_language is None:
+        return extract(path, **options)
+    return _extract_with_runner(path, **options,
+                                runner=partial(extract_selected, ocr_language=ocr_language))
+
+
 def locate_text(path: str | PathLike[str], query: str, *, match_limit: int = DEFAULT_MATCH_LIMIT,
                 max_gap_ratio: float | None = None, crop=None, frame_index: int = 0,
                 page_index: int | None = None, coordinate_frame: str = "native",
-                color_mode: str = "decoded") -> dict[str, Any]:
+                color_mode: str = "decoded", ocr_language: str | None = None) -> dict[str, Any]:
     """Return bounded exact observed-token candidates and measured word geometry.
 
     Whitespace is normalized; case, punctuation and Unicode spelling aren't.
@@ -200,47 +217,52 @@ def locate_text(path: str | PathLike[str], query: str, *, match_limit: int = DEF
     authorship. The optional horizontal gap policy reports, never removes, hits.
     Only the first 2,000 OCR words are eligible for geometry; text beyond that
     cap can still yield an explicitly unlocated candidate. Crop geometry is local.
+    Optional ocr_language requests one or two locally installed Tesseract language
+    codes in caller order; the default engine language is unchanged.
     """
     tokens = validate_text_query(query, match_limit, max_gap_ratio)
-    descriptor = extract(path, modules=["ocr"], ocr_word_limit=MAX_OCR_WORD_LIMIT,
-                         ocr_word_extents=True, ocr_order="engine", crop=crop,
-                         frame_index=frame_index, page_index=page_index,
-                         coordinate_frame=coordinate_frame, color_mode=color_mode)
-    return project_text_locations(descriptor, tokens, match_limit, max_gap_ratio)
+    language = validate_ocr_language(ocr_language)
+    descriptor = _location_descriptor(path, crop=crop, frame_index=frame_index, page_index=page_index,
+                                      coordinate_frame=coordinate_frame, color_mode=color_mode, ocr_language=language)
+    return project_text_locations(descriptor, tokens, match_limit, max_gap_ratio, ocr_language=language)
 
 
 
 def project_text_locations_batch(descriptor, queries: list[tuple[str, ...]],
-                                 match_limit: int, max_gap_ratio: float | None) -> dict[str, Any]:
+                                 match_limit: int, max_gap_ratio: float | None, *,
+                                 ocr_language: str | None = None) -> dict[str, Any]:
     # Projections share the transcript's mutable geometry/source metadata.
     # Separate each result's nested values so caller edits cannot affect another.
-    return {"results": [deepcopy(project_text_locations(descriptor, tokens, match_limit, max_gap_ratio))
+    return {"results": [deepcopy(project_text_locations(descriptor, tokens, match_limit, max_gap_ratio, ocr_language=ocr_language))
                         for tokens in queries]}
 
 
 def locate_text_batch(path: str | PathLike[str], queries: list[str], *,
                       match_limit: int = DEFAULT_MATCH_LIMIT, max_gap_ratio: float | None = None,
                       crop=None, frame_index: int = 0, page_index: int | None = None,
-                      coordinate_frame: str = "native", color_mode: str = "decoded") -> dict[str, Any]:
+                      coordinate_frame: str = "native", color_mode: str = "decoded",
+                      ocr_language: str | None = None) -> dict[str, Any]:
     """Locate 1–8 ordered literal queries on one existing OCR extraction.
 
     The same single-query options and result shape apply to every item.
     The requested word slots (total normalized query tokens × match_limit)
     may not exceed 1,024. Duplicates are preserved. No cross-call cache;
     ordinary OCR recovery passes, geometry limits and unavailable states apply.
+    An explicit ocr_language choice is shared by every query and recovery pass.
     """
     tokens = validate_text_queries(queries, match_limit, max_gap_ratio)
-    descriptor = extract(path, modules=["ocr"], ocr_word_limit=MAX_OCR_WORD_LIMIT,
-                         ocr_word_extents=True, ocr_order="engine", crop=crop,
-                         frame_index=frame_index, page_index=page_index,
-                         coordinate_frame=coordinate_frame, color_mode=color_mode)
-    return project_text_locations_batch(descriptor, tokens, match_limit, max_gap_ratio)
+    language = validate_ocr_language(ocr_language)
+    descriptor = _location_descriptor(path, crop=crop, frame_index=frame_index, page_index=page_index,
+                                      coordinate_frame=coordinate_frame, color_mode=color_mode, ocr_language=language)
+    return project_text_locations_batch(descriptor, tokens, match_limit, max_gap_ratio, ocr_language=language)
 
 
 def render_text_locations(result: dict) -> str:
     lines = [f'Observed OCR tokens: {result["query"]!r}',
              f'Source raster: {result["width"]}x{result["height"]}',
              'Evidence only: not proof of an authored phrase or absence.']
+    if "ocr_language" in result:
+        lines.append(f'requested OCR language: {result["ocr_language"]}')
     for name in ("source_frame", "source_page", "source_orientation", "image_view", "color_view", "region"):
         if name in result:
             lines.append(name + ": " + json.dumps(result[name]))

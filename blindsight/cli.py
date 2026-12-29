@@ -64,6 +64,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="estimate reference-region geometry retained in a located query using saved JSON")
     parser.add_argument("--text-match-limit", type=int, default=None, help="maximum returned observed text candidates (1–32)")
     parser.add_argument("--text-max-gap-ratio", type=float, default=None, help="optional horizontal gap policy for observed text")
+    parser.add_argument("--ocr-language", action="append", metavar="LANG",
+                        help="known-text only: one or two installed language codes, e.g. hin or eng+tel")
     parser.add_argument("--pixel-sample-mode", choices=SAMPLE_MODES, default=None,
                         help="exact comparison only: rgb8 (default) or unsigned grayscale PNG16")
     parser.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
@@ -170,12 +172,16 @@ def main(argv: list[str] | None = None) -> int:
         args.locate_text = args.locate_text[0]
     if args.locate_texts is not None and len(args.locate_texts) != 1:
         parser.error("--locate-texts requires one JSON list")
+    if args.ocr_language is not None:
+        if len(args.ocr_language) != 1:
+            parser.error("--ocr-language requires exactly one ordered language choice")
+        args.ocr_language = args.ocr_language[0]
     explicit_ocr_selection = args.ocr_word_limit is not None or args.ocr_order is not None
     if args.ocr_word_limit is None:
         args.ocr_word_limit = DEFAULT_OCR_WORD_LIMIT
     if args.ocr_order is None:
         args.ocr_order = "spatial"
-    if args.locate_text is None and args.locate_texts is None and (args.text_match_limit is not None or args.text_max_gap_ratio is not None):
+    if args.locate_text is None and args.locate_texts is None and (args.text_match_limit is not None or args.text_max_gap_ratio is not None or args.ocr_language is not None):
         print("error: text query options require --locate-text or --locate-texts", file=sys.stderr)
         return 2
     if args.measure_colors is not None and len(args.measure_colors) != 1:
@@ -228,7 +234,8 @@ def main(argv: list[str] | None = None) -> int:
             result = operation(args.image, queries,
                 match_limit=DEFAULT_MATCH_LIMIT if args.text_match_limit is None else args.text_match_limit,
                 max_gap_ratio=args.text_max_gap_ratio, crop=args.crop, frame_index=args.frame_index,
-                page_index=args.page_index, coordinate_frame=args.coordinate_frame, color_mode=args.color_mode)
+                page_index=args.page_index, coordinate_frame=args.coordinate_frame, color_mode=args.color_mode,
+                ocr_language=args.ocr_language)
             rendered = json.dumps(result, indent=2) if args.format == "json" else render(result)
         except SelectionError as exc:
             print(f"error: {exc}", file=sys.stderr)

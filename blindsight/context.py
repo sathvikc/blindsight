@@ -119,6 +119,8 @@ class _OCRContext:
     color_view: dict | None = None
     source_page: dict | None = None
 
+    ocr_language: str | None = None
+
     @property
     def visual_pil(self) -> Image.Image:
         return self.pil if self._visual_pil is None else self._visual_pil

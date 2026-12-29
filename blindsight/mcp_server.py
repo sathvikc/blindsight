@@ -10,6 +10,8 @@ Run with ``python -m blindsight.mcp_server`` or ``blindsight-mcp``.
 
 from __future__ import annotations
 
+from functools import partial
+
 import base64
 import binascii
 from email.errors import (FirstHeaderLineIsContinuationDefect, InvalidHeaderDefect,
@@ -28,7 +30,7 @@ from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .formatter import alpha_notice, color_notice, orientation_notice, page_notice, validate_budget
 from .crop_extraction import (SourceError, _generated_path_error, crop_coordinate, validate_crop,
                               extract_resolved)
-from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index
+from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index, validate_ocr_language, MAX_OCR_LANGUAGE_CHARS, OCR_LANGUAGE_PATTERN
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .pixel_changes import SAMPLE_MODES, compare_pixel_changes, render_pixel_changes
@@ -91,6 +93,9 @@ _OCR_ORDER_PROP = {"type": "string", "enum": ["spatial", "engine"], "default": "
 
 _BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
 _FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}
+_OCR_LANGUAGE_PROP = {"type": "string", "minLength": 1, "maxLength": MAX_OCR_LANGUAGE_CHARS,
+                      "pattern": "^" + OCR_LANGUAGE_PATTERN + "$",
+                      "description": "Optional ordered locally installed text language codes, e.g. hin or eng+tel. Known-text only; no download."}
 
 _COLOR_QUERY_PROPS = {
     "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
@@ -211,6 +216,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "page_index": _PAGE_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
                 "color_mode": _COLOR_MODE_PROP,
+                "ocr_language": _OCR_LANGUAGE_PROP,
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "query"], "additionalProperties": False,
@@ -237,6 +243,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "page_index": _PAGE_PROP,
                 "coordinate_frame": _COORDINATE_PROP,
                 "color_mode": _COLOR_MODE_PROP,
+                "ocr_language": _OCR_LANGUAGE_PROP,
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "queries"], "additionalProperties": False,
@@ -713,7 +720,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
                          crop: tuple[float, float, float, float] | None = None, *,
                          ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                          ocr_word_extents: bool = False, frame_index: int = 0,
-                         coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None):
+                         coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded",
+                         page_index: int | None = None, _runner=None):
     """Load a source, optionally crop it, and run extraction.
 
     Returns the descriptor with ``source`` rewritten to the display label instead of the server-created temporary filename.
@@ -730,7 +738,8 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
         crop = validate_crop(crop)
     data, label = _source_bytes(source)
 
-    return extract_resolved(source, label, selected, codes_backend, extract_selected,
+    runner = extract_selected if _runner is None else _runner
+    return extract_resolved(source, label, selected, codes_backend, runner,
                             data=data, crop=crop, ocr_word_limit=ocr_word_limit,
                             ocr_word_extents=ocr_word_extents, frame_index=frame_index,
                             coordinate_frame=coordinate_frame, ocr_order=ocr_order,
@@ -856,43 +865,52 @@ def _tool_read_text(args: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def _text_location_descriptor(args: dict[str, Any]):
+def _text_location_language(args: dict[str, Any]) -> str | None:
+    if "ocr_language" in args and args["ocr_language"] is None:
+        raise SelectionError("ocr_language must be a language choice when supplied")
+    return validate_ocr_language(args.get("ocr_language"))
+
+
+def _text_location_descriptor(args: dict[str, Any], language: str | None = None):
     crop = validate_crop(args["crop"]) if "crop" in args else None
+    runner = {} if language is None else {"_runner": partial(extract_selected, ocr_language=language)}
     return _extract_from_source(args["source"], modules=["ocr"], crop=crop,
                                 ocr_word_limit=MAX_OCR_WORD_LIMIT, ocr_word_extents=True,
                                 ocr_order="engine", frame_index=args.get("frame_index", 0),
                                 coordinate_frame=args.get("coordinate_frame", "native"),
-                                color_mode=args.get("color_mode", "decoded"), page_index=_page_option(args))
+                                color_mode=args.get("color_mode", "decoded"), page_index=_page_option(args), **runner)
 
 
 def _tool_locate_text(args: dict[str, Any], *, native=False) -> str | dict:
     if set(args) - {"source", "query", "match_limit", "max_gap_ratio", "crop", "frame_index",
-                    "page_index", "coordinate_frame", "color_mode", "format"}:
-        raise SourceError("locate_text accepts only query, source, match_limit, max_gap_ratio, crop, image selectors and format")
+                    "page_index", "coordinate_frame", "color_mode", "ocr_language", "format"}:
+        raise SourceError("locate_text accepts only query, source, match_limit, max_gap_ratio, crop, image selectors, ocr_language and format")
     _output_options(args)
     limit = args.get("match_limit", DEFAULT_MATCH_LIMIT)
     gap = args.get("max_gap_ratio")
     if "max_gap_ratio" in args and gap is None:
         raise SourceError("max_gap_ratio must be a number when supplied")
     tokens = validate_text_query(args["query"], limit, gap)
-    descriptor = _text_location_descriptor(args)
-    result = project_text_locations(descriptor, tokens, limit, gap)
+    language = _text_location_language(args)
+    descriptor = _text_location_descriptor(args, language)
+    result = project_text_locations(descriptor, tokens, limit, gap, ocr_language=language)
     return (result if native else json.dumps(result, indent=2)) if args.get("format", "text") == "json" else render_text_locations(result)
 
 
 
 def _tool_locate_text_batch(args: dict[str, Any], *, native=False) -> str | dict:
     if set(args) - {"source", "queries", "match_limit", "max_gap_ratio", "crop", "frame_index",
-                    "page_index", "coordinate_frame", "color_mode", "format"}:
-        raise SourceError("locate_text_batch accepts only queries, source, match_limit, max_gap_ratio, crop, image selectors and format")
+                    "page_index", "coordinate_frame", "color_mode", "ocr_language", "format"}:
+        raise SourceError("locate_text_batch accepts only queries, source, match_limit, max_gap_ratio, crop, image selectors, ocr_language and format")
     _output_options(args)
     limit = args.get("match_limit", DEFAULT_MATCH_LIMIT)
     gap = args.get("max_gap_ratio")
     if "max_gap_ratio" in args and gap is None:
         raise SourceError("max_gap_ratio must be a number when supplied")
     tokens = validate_text_queries(args["queries"], limit, gap)
-    descriptor = _text_location_descriptor(args)
-    result = project_text_locations_batch(descriptor, tokens, limit, gap)
+    language = _text_location_language(args)
+    descriptor = _text_location_descriptor(args, language)
+    result = project_text_locations_batch(descriptor, tokens, limit, gap, ocr_language=language)
     return (result if native else json.dumps(result, indent=2)) if args.get("format", "text") == "json" else render_text_locations_batch(result)
 
 
@@ -1217,6 +1235,8 @@ def _handle_tools_call(params: dict[str, Any], *, structured=False, json_only=Fa
     if not isinstance(args, dict):
         return _tool_text("error: arguments must be an object", is_error=True)
     try:
+        if "ocr_language" in args and name not in ("locate_text", "locate_text_batch"):
+            raise SelectionError("ocr_language is supported only by locate_text and locate_text_batch")
         if structured and name in OUTPUT_SCHEMAS:
             if json_only:
                 if args.get("format", "json") != "json":

@@ -13,6 +13,7 @@ from .color_runs import MAX_STRIPS, MAX_RUNS_PER_STRIP
 from .color_connectivity import MAX_POINTS
 from .color_palette import MAX_COLOR_LIMIT
 from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS, MAX_TEXT_BATCH_QUERIES
+from .extractor import MAX_OCR_LANGUAGE_CHARS, OCR_LANGUAGE_PATTERN
 
 
 def _object(properties: dict, required=None, **extra) -> dict:
@@ -308,6 +309,8 @@ _TEXT_MATCH = _object({
 _TEXT_LOCATIONS = _object({
     **{k: v for k, v in _DESCRIPTOR_PROPERTIES.items() if k != "modules"}, "region": _REGION,
     "query": _TEXT, "match_limit": {"type": "integer", "minimum": 1, "maximum": MAX_MATCH_LIMIT},
+    "ocr_language": {"type": "string", "minLength": 1, "maxLength": MAX_OCR_LANGUAGE_CHARS,
+                     "pattern": "^" + OCR_LANGUAGE_PATTERN + "$"},
     "max_gap_ratio": {"type": ["number", "null"], "minimum": 0, "maximum": MAX_GAP_RATIO},
     "method": {"const": "exact-observed-ocr-tokens"}, "status": _enum("observed", "ocr_unavailable"),
     "matches": _array(_TEXT_MATCH, maxItems=MAX_MATCH_LIMIT), "reason": _REASON,

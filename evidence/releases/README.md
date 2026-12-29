@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.43.0](0.43.0.md) | Explicit installed language for literal known-text queries |
 | [0.42.1](0.42.1.md) | Skip unused working arrays on built-in OCR-only calls |
 | [0.42.0](0.42.0.md) | Several literal observed OCR queries per extraction |
 | [0.41.5](0.41.5.md) | Bound grayscale scratch while preserving exact luma |

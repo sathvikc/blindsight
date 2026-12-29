@@ -66,8 +66,8 @@ For an exact color, row, seed, or known text query, go directly to the matching 
 |---|---|
 | `describe_image` | Measure the selected modules for an image path, URL, base64 data URI or bare base64 input |
 | `read_text` | Read OCR text and paragraphs, plus cells in supported ruled tables |
-| `locate_text` | Find exact observed token candidates with measured word geometry and optional spacing evidence ([contract](../reference/text-locations.md)) |
-| `locate_text_batch` | Run 1–8 known literal queries on one OCR extraction ([contract](../reference/text-locations.md#locate-several-known-strings-in-one-image)) |
+| `locate_text` | Find exact observed token candidates with measured word geometry and optional spacing and installed language choice ([contract](../reference/text-locations.md)) |
+| `locate_text_batch` | Run 1–8 known literal queries on one OCR extraction with shared options ([contract](../reference/text-locations.md#locate-several-known-strings-in-one-image)) |
 | `inspect_region` | Measure a region of the original pixels, within the usual analysis-size cap |
 | `locate_image` | Compare two local image files; locate a whole query or abstain, with measured image-space evidence ([contract](../reference/image-location.md)) |
 | `compare_images` | Report supported salient local differences after bounded alignment; never a proof of equality ([contract](../reference/image-changes.md)) |

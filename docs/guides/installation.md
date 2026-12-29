@@ -74,3 +74,5 @@ sudo apt-get install tesseract-ocr
 ```
 
 If the Python package or system binary is missing, OCR reports `unavailable` rather than failing extraction. Tables can still report geometry with text unavailable; other modules continue.
+
+For explicit known-text language selection, install the relevant Tesseract language data yourself and check the codes with `tesseract --list-langs`. For example, on Debian/Ubuntu, the Telugu and Hindi packs are `tesseract-ocr-tel` and `tesseract-ocr-hin`. [Official data-file instructions](https://tesseract-ocr.github.io/tessdoc/Data-Files.html) and [known-text language options](../reference/text-locations.md#text-in-another-language). The normal descriptor and English defaults remain unchanged.
