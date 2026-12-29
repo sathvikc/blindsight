@@ -119,6 +119,18 @@ def main():
         require(color_api["matched_pixels"] == 24 and color_api["image_size"] == [6, 4]
                 and color_api["region"]["box_pixels"] == [3, 2, 9, 6],
                 "Installed native color crop geometry differs.")
+        queries = [{"color": color, "crop": box}, {"color": "#ffffff"}]
+        batch_api = blindsight.measure_color_regions_batch(file, queries)
+        batch_cli = json.loads(run("blindsight", [str(file), "--measure-colors", json.dumps(queries),
+                                                   "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "measure_color_regions_batch", "arguments": {
+                "source": str(file), "queries": queries, "format": "json"}}}
+        batch_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not batch_reply["isError"] and batch_api == batch_cli == batch_reply["structuredContent"],
+                "Installed native color batch entrypoints disagree.")
+        require(batch_api == {"results": [color_api, blindsight.measure_color_regions(file, "#ffffff")]},
+                "Installed batch result differs from individual queries.")
         requests[-1] = request
         # These are two different states: the image has measurable pixels;
         # OCR and ZXing were not run because their optional readers are absent.

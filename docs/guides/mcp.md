@@ -64,6 +64,7 @@ Read `modules.codes` from the returned descriptor. A missed code is not proof th
 | `find_occurrences` | Find distinct same-scale raster patches using full RGB pixel checks; not an object count ([contract](../reference/image-occurrences.md)) |
 | `measure_viewport_overlap` | Measure witnessed vertical displacement between two same-size local screenshot rasters; no stitching ([contract](../reference/viewport-overlap.md)) |
 | `measure_color_regions` | Count pixels and list connected regions of an explicit RGB color in a local still raster or native crop ([contract](../reference/color-regions.md)) |
+| `measure_color_regions_batch` | Run 1–8 explicit color queries against one decoded local still image ([batch contract](../reference/color-regions.md#measure-several-colors-from-one-source)) |
 | `map_region` | Map one supplied rectangle using an existing measured location; get an estimated polygon and enclosing native crop arguments without image decoding ([contract](../reference/region-mapping.md)) |
 | `measure_region_retention` | Estimate the fraction of a reference region inside a located query; distinguish partial/outside/indeterminate geometry from unmeasured pixel agreement ([contract](../reference/region-retention.md)) |
 | `capabilities` | What's installed (e.g. whether Tesseract is present) and how to combine the tools |

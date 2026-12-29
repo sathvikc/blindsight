@@ -22,6 +22,8 @@ _MAX_SIDE = 4096
 _MAX_PIXELS = 4_000_000
 _MAX_SOURCE_BYTES = 32 * 1024 * 1024
 _MAX_REGIONS = 128
+_MAX_BATCH_QUERIES = 8
+_MAX_BATCH_PIXELS = 8_000_000
 _FORMATS = {"PNG", "JPEG", "GIF", "WEBP"}
 
 
@@ -90,6 +92,85 @@ def _measure(rgb: np.ndarray, color: tuple[int, int, int], tolerance: int,
     return {**base, "status": "measured", "regions_complete": True, "regions": regions}
 
 
+def _query_base(color, tolerance, min_pixels):
+    return {"color": color, "tolerance": tolerance, "min_pixels": min_pixels,
+            "connectivity": 8, "color_space": "decoded-rgb8",
+            "alpha_canvas": "#ffffff", "coordinate_frame": "decoded-image-pixel-edges",
+            "exif_applied": False, "image_size": None}
+
+
+def _crop_box(crop, w, h):
+    try:
+        return resolve_crop_box(crop, w, h, min_side=1)
+    except SourceError as exc:
+        raise ValueError(str(exc)) from None
+
+
+def _load_native_rgb(source, *, batch_crops=None):
+    """One source snapshot; preflight batch geometry before loading pixels.
+
+    Return source dimensions, the native visual RGB array, an abstention
+    reason, and any preflighted batch boxes. The single query deliberately
+    resolves its crop after decoding, as before.
+    """
+    if cv2 is None:
+        raise RuntimeError("color-region query requires OpenCV")
+    file = Path(source)
+    if not file.is_file():
+        if not file.exists():
+            raise FileNotFoundError(file)
+        raise ValueError("source must be an existing regular local image file")
+    if file.stat().st_size > _MAX_SOURCE_BYTES:
+        return None, None, "source_bytes_cap", None
+    with Image.open(file) as im:
+        w, h = size = im.size
+        if im.format not in _FORMATS:
+            return size, None, "unsupported_format", None
+        if max(w, h) > _MAX_SIDE or w*h > _MAX_PIXELS:
+            return size, None, "input_cap", None
+        reason = animation_abstention_reason(im)
+        if reason is not None:
+            return size, None, reason, None
+        boxes = None
+        if batch_crops is not None:
+            boxes = [_crop_box(crop, w, h) if crop is not None else None
+                     for crop in batch_crops]
+            area = sum(w*h if box is None else (box[2]-box[0])*(box[3]-box[1])
+                       for box in boxes)
+            if area > _MAX_BATCH_PIXELS:
+                raise ValueError(f"batch exceeds {_MAX_BATCH_PIXELS} measured pixels")
+        gray_key, _, frame_scope = load_measured_source(im, coordinate_frame="native")
+        if frame_scope is not None:
+            return size, None, "animated_image", None
+        if im.size != size:
+            return size, None, "decoded_size_changed", None
+        if has_alpha_data(im):
+            rgba = visual_rgba(im, gray_key)
+            visual = Image.new("RGB", im.size, "white")
+            visual.paste(rgba, mask=rgba.getchannel("A"))
+        else:
+            # Match the established native opaque grayscale PNG16 proxy.
+            visual = gray16_png_rgb(im)
+            if visual is None:
+                visual = im.convert("RGB")
+        return size, np.asarray(visual), None, boxes
+
+
+def _query_result(base, channels, size, rgb, reason, box):
+    base["image_size"] = list(size) if size is not None else None
+    if reason is not None:
+        return {**base, **_abstain(reason)}
+    if box is not None:
+        w, h = size
+        x0, y0, x1, y1 = box
+        rgb = rgb[y0:y1, x0:x1]
+        base["image_size"] = [x1-x0, y1-y0]
+        base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
+        base["region"] = {"original_width": w, "original_height": h,
+                          "box_pixels": list(box)}
+    return {**base, **_measure(rgb, channels, base["tolerance"], base["min_pixels"])}
+
+
 def measure_color_regions(source: str | PathLike[str], color: str, *,
                           tolerance: int = 0, min_pixels: int = 1,
                           crop: tuple[float, float, float, float] | list[float] | None = None
@@ -107,58 +188,46 @@ def measure_color_regions(source: str | PathLike[str], color: str, *,
     color, channels = _options(color, tolerance, min_pixels)
     if crop is not None:
         crop = validate_crop(crop)
-    if cv2 is None:
-        raise RuntimeError("color-region query requires OpenCV")
-    file = Path(source)
-    if not file.is_file():
-        if not file.exists():
-            raise FileNotFoundError(file)
-        raise ValueError("source must be an existing regular local image file")
-    base = {"color": color, "tolerance": tolerance, "min_pixels": min_pixels,
-            "connectivity": 8, "color_space": "decoded-rgb8",
-            "alpha_canvas": "#ffffff", "coordinate_frame": "decoded-image-pixel-edges",
-            "exif_applied": False, "image_size": None}
-    if file.stat().st_size > _MAX_SOURCE_BYTES:
-        return {**base, **_abstain("source_bytes_cap")}
-    with Image.open(file) as im:
-        w, h = im.size
-        base["image_size"] = [w, h]
-        if im.format not in _FORMATS:
-            return {**base, **_abstain("unsupported_format")}
-        if max(w, h) > _MAX_SIDE or w*h > _MAX_PIXELS:
-            return {**base, **_abstain("input_cap")}
-        reason = animation_abstention_reason(im)
-        if reason is not None:
-            return {**base, **_abstain(reason)}
-        gray_key, _, frame_scope = load_measured_source(im, coordinate_frame="native")
-        if frame_scope is not None:
-            return {**base, **_abstain("animated_image")}
-        if im.size != (w, h):
-            return {**base, **_abstain("decoded_size_changed")}
-        if has_alpha_data(im):
-            rgba = visual_rgba(im, gray_key)
-            visual = Image.new("RGB", im.size, "white")
-            visual.paste(rgba, mask=rgba.getchannel("A"))
-        else:
-            # Match the established native opaque grayscale PNG16 proxy.
-            # The size, transparency-key and still-frame checks ran above.
-            visual = gray16_png_rgb(im)
-            if visual is None:
-                visual = im.convert("RGB")
-        rgb = np.asarray(visual)
-        if crop is not None:
-            try:
-                box = resolve_crop_box(crop, w, h, min_side=1)
-            except SourceError as exc:
-                raise ValueError(str(exc)) from None
-            x0, y0, x1, y1 = box
-            rgb = rgb[y0:y1, x0:x1]
-            base["image_size"] = [x1-x0, y1-y0]
-            base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
-            base["region"] = {"original_width": w, "original_height": h,
-                              "box_pixels": list(box)}
-        result = _measure(rgb, channels, tolerance, min_pixels)
-    return {**base, **result}
+    size, rgb, reason, _ = _load_native_rgb(source)
+    box = _crop_box(crop, *size) if reason is None and crop is not None else None
+    return _query_result(_query_base(color, tolerance, min_pixels), channels,
+                         size, rgb, reason, box)
+
+
+def _prepare_batch(queries):
+    if type(queries) is not list or not 1 <= len(queries) <= _MAX_BATCH_QUERIES:
+        raise ValueError(f"queries must be a list of 1 to {_MAX_BATCH_QUERIES} query objects")
+    plans = []
+    for i, query in enumerate(queries, start=1):
+        if type(query) is not dict or set(query) - {"color", "tolerance", "min_pixels", "crop"}:
+            raise ValueError(f"query {i} must be an object with color, optional tolerance, min_pixels and crop")
+        tolerance, minimum = query.get("tolerance", 0), query.get("min_pixels", 1)
+        try:
+            color, channels = _options(query.get("color"), tolerance, minimum)
+            crop = validate_crop(query["crop"]) if "crop" in query else None
+        except ValueError as exc:
+            raise ValueError(f"query {i}: {exc}") from None
+        plans.append((_query_base(color, tolerance, minimum), channels, crop))
+    return plans
+
+
+def measure_color_regions_batch(source: str | PathLike[str],
+                                queries: list[dict[str, Any]]) -> dict[str, Any]:
+    """Measure 1–8 ordered native color queries on one decoded still raster.
+
+    Omit optional fields to use the single-query defaults. Aggregate work
+    is limited to eight million measured pixel visits (overlap counts
+    again). Original source caps apply. A source abstention is returned
+    for each query; invalid options or other errors return no partial batch.
+    No source data is cached between calls.
+    """
+    plans = _prepare_batch(queries)
+    size, rgb, reason, boxes = _load_native_rgb(source, batch_crops=[p[2] for p in plans])
+    if boxes is None:
+        boxes = [None] * len(plans)
+    results = [_query_result(base, channels, size, rgb, reason, box)
+               for (base, channels, _), box in zip(plans, boxes)]
+    return {"results": results}
 
 
 def render_color_regions(result: dict[str, Any]) -> str:
@@ -183,3 +252,8 @@ def render_color_regions(result: dict[str, Any]) -> str:
             lines.append(f"  pixels {r['box_pixels']}: {r['pixels']} matching pixels")
     lines.append("Decoded RGB8 on white for transparency. Pixel evidence only; not object counts or chart values.")
     return "\n".join(lines)
+
+
+def render_color_regions_batch(result: dict[str, Any]) -> str:
+    return "\n\n".join(f"Query {i}\n{render_color_regions(item)}"
+                       for i, item in enumerate(result["results"], start=1))

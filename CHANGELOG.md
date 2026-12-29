@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.35.0] — Unreleased
+
+### Added
+
+- Measure several exact native color queries from one local image decode with `measure_color_regions_batch`, CLI `--measure-colors` or MCP. Up to eight queries and eight million measured pixels; ordered results match individual queries. Original source limits and the single-query contract are unchanged.
+
 ## [0.34.0] — Unreleased
 
 ### Added

@@ -15,9 +15,9 @@ from .image_relation import locate_image
 from .image_changes import compare_images
 from .image_occurrences import find_occurrences
 from .viewport_overlap import measure_viewport_overlap
-from .color_regions import measure_color_regions
+from .color_regions import measure_color_regions, measure_color_regions_batch
 from .region_mapping import map_region
 from .region_retention import measure_region_retention
 
-__all__ = ["extract", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "map_region", "measure_region_retention", "ImageDescriptor", "ModuleResult", "DisplayCoordinateError"]
-__version__ = "0.34.0"
+__all__ = ["extract", "locate_image", "compare_images", "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "measure_color_regions_batch", "map_region", "measure_region_retention", "ImageDescriptor", "ModuleResult", "DisplayCoordinateError"]
+__version__ = "0.35.0"

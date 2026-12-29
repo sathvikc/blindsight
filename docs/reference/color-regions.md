@@ -38,6 +38,26 @@ Give MCP the same four numbers as a `crop` array. On the CDC chart above, this m
 
 The edges round to integer pixels (nearest, ties to even); the rounded box must be at least one pixel wide and high. `image_size` and `matched_fraction` use the cropped rectangle, and all component boxes are local to it. The result's `coordinate_frame` is `crop-local-decoded-image-pixel-edges`, and `region` contains the original width, original height and actual half-open pixel box. Add its left/top offsets to map a local pixel box back to the source. Cropping can split one connected component into several. Original source limits and format restrictions still apply; abstentions are unchanged.
 
+## Measure several colors from one source
+
+For several independent questions about the same image, decode it once with a batch:
+
+```python
+from blindsight import measure_color_regions_batch
+
+result = measure_color_regions_batch("chart.png", [
+    {"color": "#002b5c"},
+    {"color": "#ffffff", "crop": [0.1, 0.2, 0.9, 0.7]},
+])
+print(result["results"])  # same result dictionaries, in query order
+```
+
+```sh
+blindsight chart.png --measure-colors '[{"color":"#002b5c"},{"color":"#ffffff","crop":[0.1,0.2,0.9,0.7]}]' -f json
+```
+
+MCP: call `measure_color_regions_batch` with `source`, the same `queries` array and `format: "json"`. Omit optional fields to use their normal defaults. The batch accepts 1–8 queries and at most 8,000,000 total measured pixels, counting overlapping or repeated rectangles each time. Original source limits apply. Every source abstention is returned per query; malformed queries or processing errors return no partial batch. Nothing is cached between calls.
+
 ## What the result means
 
 - `color`: supplied six-digit RGB hex. `tolerance` (default 0, integer 0–255) matches pixels whose **each** decoded RGB channel differs by no more than that number. This is not perceptual color distance.

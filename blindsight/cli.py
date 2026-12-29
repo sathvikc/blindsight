@@ -13,7 +13,8 @@ from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
-from .color_regions import measure_color_regions, render_color_regions
+from .color_regions import (measure_color_regions, measure_color_regions_batch,
+                            render_color_regions, render_color_regions_batch)
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import REGISTRY, codes
@@ -38,6 +39,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: measure a vertical overlap between two viewport images")
     pair.add_argument("--measure-color", metavar="#RRGGBB",
                       help="opt-in: report native RGB pixel occupancy and connected regions")
+    pair.add_argument("--measure-colors", metavar="JSON_LIST", action="append",
+                      help="opt-in: measure 1–8 native color queries from one decode")
     pair.add_argument("--map-region", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="map a normalized region using saved location/comparison JSON")
     pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
@@ -93,6 +96,24 @@ def _mapping_json(path: str):
     return json.loads(data)
 
 
+def _batch_queries_json(value: str):
+    if len(value.encode("utf-8")) > 16384:
+        raise ValueError("color query list exceeds 16 KiB")
+
+    def unique_object(pairs):
+        result = {}
+        for key, item in pairs:
+            if key in result:
+                raise ValueError(f"duplicate query key: {key}")
+            result[key] = item
+        return result
+
+    def reject_constant(constant):
+        raise ValueError(f"invalid JSON constant: {constant}")
+
+    return json.loads(value, object_pairs_hook=unique_object, parse_constant=reject_constant)
+
+
 def _write_result(rendered: str, output: str | None, fmt: str, label: str) -> int:
     if not output:
         try:
@@ -120,9 +141,13 @@ def _write_result(rendered: str, output: str | None, fmt: str, label: str) -> in
 def main(argv: list[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
+    if args.measure_colors is not None and len(args.measure_colors) != 1:
+        parser.error("--measure-colors requires one JSON list")
     if args.crop is not None and any(value is not None for value in (
             args.locate_in, args.compare_to, args.find_occurrences_in, args.overlap_with,
-            args.map_region, args.measure_retention)):
+            args.map_region, args.measure_retention, args.measure_colors)):
+        if args.measure_colors is not None:
+            parser.error("--crop is not allowed with --measure-colors; use crop in each query")
         parser.error("--crop is not allowed with pairwise or mapping operations")
 
     if args.measure_color is None and (args.color_tolerance is not None or args.color_min_pixels is not None):
@@ -166,20 +191,26 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         return _write_result(rendered, args.output, args.format, "mapped region")
 
-    if args.measure_color is not None:
+    if args.measure_color is not None or args.measure_colors is not None:
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
                 or args.page_index is not None or args.frame_index != 0 or args.coordinate_frame != "native"
                 or args.ocr_order != "spatial" or args.color_mode != "decoded"):
-            print("error: --measure-color does not accept extraction options", file=sys.stderr)
+            option = "--measure-color" if args.measure_colors is None else "--measure-colors"
+            print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
-            result = measure_color_regions(args.image, args.measure_color,
-                tolerance=0 if args.color_tolerance is None else args.color_tolerance,
-                min_pixels=1 if args.color_min_pixels is None else args.color_min_pixels,
-                crop=args.crop)
-            rendered = json.dumps(result, indent=2) if args.format == "json" else render_color_regions(result)
+            if args.measure_colors is not None:
+                result = measure_color_regions_batch(args.image, _batch_queries_json(args.measure_colors[0]))
+                render = render_color_regions_batch
+            else:
+                result = measure_color_regions(args.image, args.measure_color,
+                    tolerance=0 if args.color_tolerance is None else args.color_tolerance,
+                    min_pixels=1 if args.color_min_pixels is None else args.color_min_pixels,
+                    crop=args.crop)
+                render = render_color_regions
+            rendered = json.dumps(result, indent=2) if args.format == "json" else render(result)
         except Exception as exc:
             print(f"error: could not measure color pixels: {exc}", file=sys.stderr)
             return 1

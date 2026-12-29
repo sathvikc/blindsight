@@ -8,6 +8,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from .color_regions import _MAX_BATCH_QUERIES
+
 
 def _object(properties: dict, required=None, **extra) -> dict:
     return {"type": "object", "properties": properties,
@@ -245,6 +247,7 @@ OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "find_occurrences": _OCCURRENCES,
     "measure_viewport_overlap": _VIEWPORT,
     "measure_color_regions": _COLOR,
+    "measure_color_regions_batch": _object({"results": _array(_COLOR, minItems=1, maxItems=_MAX_BATCH_QUERIES)}, additionalProperties=False),
     "map_region": _MAP_REGION,
     "measure_region_retention": _RETENTION,
 }

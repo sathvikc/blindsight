@@ -35,7 +35,8 @@ from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
-from .color_regions import measure_color_regions, render_color_regions
+from .color_regions import (_MAX_BATCH_QUERIES, measure_color_regions, measure_color_regions_batch,
+                            render_color_regions, render_color_regions_batch)
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import codes, load_registry
@@ -84,6 +85,16 @@ _OCR_ORDER_PROP = {"type": "string", "enum": ["spatial", "engine"], "default": "
 
 _BUDGET_PROP = {"type": "integer", "minimum": 1, "description": "Optional text-only character budget; complete sections omitted explicitly."}
 _FORMAT_PROP = {"type": "string", "enum": ["text", "json"], "description": "Default text; JSON preserves all selected evidence."}
+
+_COLOR_QUERY_PROPS = {
+    "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
+    "tolerance": {"type": "integer", "minimum": 0, "maximum": 255, "default": 0},
+    "min_pixels": {"type": "integer", "minimum": 1, "maximum": 4000000, "default": 1},
+    "crop": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1},
+             "minItems": 4, "maxItems": 4,
+             "description": "Native normalized edges [x0,y0,x1,y1]; original source caps apply."},
+}
+
 
 _OCR_WORD_LIMIT_PROP = {"type": "integer", "minimum": DEFAULT_OCR_WORD_LIMIT,
                         "maximum": MAX_OCR_WORD_LIMIT, "default": DEFAULT_OCR_WORD_LIMIT,
@@ -324,15 +335,38 @@ _TOOLS: list[dict[str, Any]] = [
             "type": "object",
             "properties": {
                 "source": {"type": "string", "description": "Existing local image path."},
-                "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
-                "tolerance": {"type": "integer", "minimum": 0, "maximum": 255, "default": 0},
-                "min_pixels": {"type": "integer", "minimum": 1, "maximum": 4000000, "default": 1},
-                "crop": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1},
-                         "minItems": 4, "maxItems": 4,
-                         "description": "Native normalized edges [x0,y0,x1,y1]; original source caps apply."},
+                **_COLOR_QUERY_PROPS,
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "color"],
+            "additionalProperties": False,
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "measure_color_regions_batch",
+        "description": (
+            "Measure 1–8 explicit native color queries from one local still raster decode. "
+            "The ordered results use the same fields as measure_color_regions; original source "
+            "limits and an aggregate 8 million measured pixel limit apply. No cache or partial "
+            "result on a validation or processing error. Not semantic object counts."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": "Existing local image path."},
+                "queries": {
+                    "type": "array", "minItems": 1, "maxItems": _MAX_BATCH_QUERIES,
+                    "items": {
+                        "type": "object",
+                        "properties": _COLOR_QUERY_PROPS,
+                        "required": ["color"],
+                        "additionalProperties": False,
+                    },
+                },
+                "format": _FORMAT_PROP,
+            },
+            "required": ["source", "queries"],
             "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
@@ -730,6 +764,20 @@ def _tool_measure_color_regions(args: dict[str, Any], *, native=False) -> str | 
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_regions(result)
 
 
+def _tool_measure_color_regions_batch(args: dict[str, Any], *, native=False) -> str | dict:
+    if set(args) - {"source", "queries", "format"}:
+        raise SourceError("measure_color_regions_batch accepts only source, queries and format")
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    source = args["source"]
+    if not isinstance(source, str):
+        raise SourceError("source must be an existing local image file")
+    # The public batch validates every query before checking or opening the path.
+    result = measure_color_regions_batch(source, args["queries"])
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_regions_batch(result)
+
+
 def _tool_map_region(args: dict[str, Any], *, native=False) -> str | dict:
     if set(args) - {"location", "region", "direction", "crop", "format"}:
         raise SourceError("map_region accepts only location, region, direction, crop and format")
@@ -767,6 +815,7 @@ _TOOL_HANDLERS = {
     "find_occurrences": _tool_find_occurrences,
     "measure_viewport_overlap": _tool_measure_viewport_overlap,
     "measure_color_regions": _tool_measure_color_regions,
+    "measure_color_regions_batch": _tool_measure_color_regions_batch,
     "map_region": _tool_map_region,
     "measure_region_retention": _tool_measure_region_retention,
 }
