@@ -1,0 +1,148 @@
+{
+  "protocol": "Source-aware QA only. Three fixed known vector edges (diagonal, long curve, vertical). Use source renderer same fixed-layout full SVG, target-edge-only and target-edge-removed reference. Unambiguous expected ink = pixels where full differs from removed, removed is exact white, and full exactly equals target-only render. No threshold or inferred graph. In known matching native raster, partition unambiguous pixels into exact preserved, exact deletion-like, other. Controls: intact, full removal of edge6, 8x8 source-unit white occlusion at exact cubic midpoint of edge1, blank equal-size, unrelated different-size, and original published different renderer at width672. No same-content/identity inference from blank or renderer mismatch. Actual BlindSight exact-coordinate total diff plus independent direct NumPy/SciPy mask/components; no new API. Freeze all sources/variants before measurements.",
+  "source_sha256": "5891b54821dd4e2c873c90358065840054491e16ee068f2e7e39b4b578abb857",
+  "selected_edges": {
+    "edge1": "//absl/random:random->//absl/random:distributions",
+    "edge9": "//absl/random:seed_sequences->//absl/random/internal:nonsecure_base",
+    "edge6": "//absl/random:seed_sequences->//absl/random/internal:seed_material"
+  },
+  "occlusion_edge": "edge1",
+  "occlusion_rect_source": [
+    162.1275,
+    -314.98625,
+    8,
+    8
+  ],
+  "fixed_widths": [
+    1344,
+    672
+  ],
+  "files": [
+    {
+      "id": "full-1344",
+      "path": "full-1344.png",
+      "sha256": "b9d58735a2072db735bb458e8a4463e9aaa5ae77165d978bacf5eba5b233d4c5",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "without-edge1-1344",
+      "path": "without-edge1-1344.png",
+      "sha256": "3e26be9066e4ff33bd152bcf3eb6bdd4269b45c4bfb83d6e7c0fe2ab6b85aea5",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "only-edge1-1344",
+      "path": "only-edge1-1344.png",
+      "sha256": "1006b23c3c8bdb2d15fa87e0744c9df7fe04cdbe5e3136209ec42073fcb74c83",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "without-edge6-1344",
+      "path": "without-edge6-1344.png",
+      "sha256": "d71094ca80b3be2822137f10d2ba5718659fa6d08663092bcb9485a81edbe305",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "only-edge6-1344",
+      "path": "only-edge6-1344.png",
+      "sha256": "01e42ae68f379c1526446cbb379cb6e82706b28f72d9ed9707699afd42a66946",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "without-edge9-1344",
+      "path": "without-edge9-1344.png",
+      "sha256": "84d4fc96c62c19ceadadaa01619bb683bd8f0ac3de22c7f7b37833fe4d963d1b",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "only-edge9-1344",
+      "path": "only-edge9-1344.png",
+      "sha256": "eb58102582674e52d968d0fc754b30a393e5798d11b1a01e9b40d640c413814e",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "full-672",
+      "path": "full-672.png",
+      "sha256": "f5d4ae0526530b1cf13c2fc8bb8fcc20c6299fbc3724674f6297e47778b80bae",
+      "size": [
+        672,
+        396
+      ]
+    },
+    {
+      "id": "without-edge1-672",
+      "path": "without-edge1-672.png",
+      "sha256": "47a234e837cd25fb7964e0d6cfbdae703a5dacbb49134dbe006681b4b1e47713",
+      "size": [
+        672,
+        396
+      ]
+    },
+    {
+      "id": "only-edge1-672",
+      "path": "only-edge1-672.png",
+      "sha256": "c1c5747d242f77fd175eca84b70101ee1aae58fc64ae1ab20511881dfca70088",
+      "size": [
+        672,
+        396
+      ]
+    },
+    {
+      "id": "occluded-edge1-1344",
+      "path": "occluded-edge1-1344.png",
+      "sha256": "cacd1947a575511ed71ab5ca96956dcf95f06c91a6a1527d10accde4fa89006e",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "blank-1344",
+      "path": "blank-1344.png",
+      "sha256": "1e564d8ceefd6d376dab0014209bd81562582fe1f85e912de3fa19ceece21d30",
+      "size": [
+        1344,
+        793
+      ]
+    },
+    {
+      "id": "published-672",
+      "path": "published-672.png",
+      "sha256": "4d50570f16cac21e7d3a85139fb9b1b7759526e2af412df7e95a17aadd7a4556",
+      "size": [
+        672,
+        396
+      ]
+    },
+    {
+      "id": "unrelated",
+      "path": "unrelated.png",
+      "sha256": "2e516d2b5cd860f44b4c66d3020bca4101c9331469c59204899193b23ef07740",
+      "size": [
+        1000,
+        800
+      ]
+    }
+  ]
+}
