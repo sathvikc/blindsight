@@ -65,7 +65,7 @@ Keep names stable. Use modern annotations, `from __future__ import annotations`,
 
 ## Which pixels are we measuring?
 
-**Shared raster.** Decode once. Visual modules read `ctx.visual_pil`, `ctx.rgb`, `ctx.gray` or `ctx.bgr`; never reopen the file. Composite nonopaque pixels on white and say so. Keep `ctx.pil` as the selected decoded frame (default 0) for metadata and plugins. The working raster can be downscaled; report geometry in normalized coordinates (0–1), not working pixels.
+**Shared raster.** Decode once. Visual modules read `ctx.visual_pil`, `ctx.rgb`, `ctx.gray` or `ctx.bgr`; never reopen the file. Composite nonopaque pixels on white and say so. Keep `ctx.pil` as the selected decoded frame (default 0) for metadata and plugins. The working raster can be downscaled; report geometry in normalized coordinates (0–1), not working pixels. An already loaded native RGB JPEG/PNG may be the transient working-array source; keep the original PIL view and independent byte snapshots, and preserve conversion for other decoder classes and pairwise loading.
 
 **Transparency and precision.** Validate encoded PNG transparency keys before decoding or cropping. Refuse keyed PNG16 rather than discarding precision.
 

@@ -1,0 +1,4994 @@
+{
+  "results": {
+    "visits": 226,
+    "exact_pairs": 113,
+    "groups": [
+      {
+        "id": "arboretum",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 76.01171875,
+          "min": 75.95703125,
+          "max": 76.0234375
+        },
+        "pre_rss_mib": {
+          "median": 71.03515625,
+          "min": 70.98046875,
+          "max": 71.04296875
+        },
+        "peak_hwm_mib": {
+          "median": 191.1171875,
+          "min": 191.0625,
+          "max": 191.125
+        },
+        "post_rss_mib": {
+          "median": 135.84375,
+          "min": 135.7890625,
+          "max": 135.8515625
+        },
+        "wall_ms": {
+          "median": 323.21644900002866,
+          "min": 301.28508899724693,
+          "max": 361.0304140020162
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 75.9765625,
+          "min": 75.95703125,
+          "max": 76.02734375
+        },
+        "pre_rss_mib": {
+          "median": 71.48828125,
+          "min": 71.4453125,
+          "max": 71.515625
+        },
+        "peak_hwm_mib": {
+          "median": 144.7265625,
+          "min": 144.68359375,
+          "max": 144.7578125
+        },
+        "post_rss_mib": {
+          "median": 135.8359375,
+          "min": 135.79296875,
+          "max": 135.87109375
+        },
+        "wall_ms": {
+          "median": 282.0516760002647,
+          "min": 269.93266999852494,
+          "max": 382.01714499882655
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "default",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 75.984375,
+          "min": 75.95703125,
+          "max": 76.14453125
+        },
+        "pre_rss_mib": {
+          "median": 71.0078125,
+          "min": 70.9765625,
+          "max": 71.16015625
+        },
+        "peak_hwm_mib": {
+          "median": 350.953125,
+          "min": 350.796875,
+          "max": 351.0234375
+        },
+        "post_rss_mib": {
+          "median": 132.09375,
+          "min": 131.921875,
+          "max": 132.2578125
+        },
+        "wall_ms": {
+          "median": 1700.716104998719,
+          "min": 1426.2472319969675,
+          "max": 1710.5890700004238
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "default",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 76.00390625,
+          "min": 76.00390625,
+          "max": 76.0078125
+        },
+        "pre_rss_mib": {
+          "median": 71.5,
+          "min": 71.4921875,
+          "max": 71.5
+        },
+        "peak_hwm_mib": {
+          "median": 351.28125,
+          "min": 350.8984375,
+          "max": 351.44140625
+        },
+        "post_rss_mib": {
+          "median": 132.5234375,
+          "min": 132.1328125,
+          "max": 132.5234375
+        },
+        "wall_ms": {
+          "median": 1531.173678999039,
+          "min": 1513.1270570018387,
+          "max": 1732.5888010018389
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "known-crop",
+        "variant": "baseline",
+        "kwargs": {
+          "crop": [
+            0.1,
+            0.2,
+            0.8,
+            0.9
+          ],
+          "modules": [
+            "stats",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 76.0078125,
+          "min": 76.0078125,
+          "max": 76.0078125
+        },
+        "pre_rss_mib": {
+          "median": 71.0234375,
+          "min": 71.0234375,
+          "max": 71.0234375
+        },
+        "peak_hwm_mib": {
+          "median": 207.66015625,
+          "min": 207.66015625,
+          "max": 207.66015625
+        },
+        "post_rss_mib": {
+          "median": 80.0078125,
+          "min": 80.0078125,
+          "max": 80.0078125
+        },
+        "wall_ms": {
+          "median": 2302.8412890016625,
+          "min": 2302.8412890016625,
+          "max": 2302.8412890016625
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "known-crop",
+        "variant": "reuse",
+        "kwargs": {
+          "crop": [
+            0.1,
+            0.2,
+            0.8,
+            0.9
+          ],
+          "modules": [
+            "stats",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 75.97265625,
+          "min": 75.97265625,
+          "max": 75.97265625
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "peak_hwm_mib": {
+          "median": 198.88671875,
+          "min": 198.88671875,
+          "max": 198.88671875
+        },
+        "post_rss_mib": {
+          "median": 80.03125,
+          "min": 80.03125,
+          "max": 80.03125
+        },
+        "wall_ms": {
+          "median": 2274.3710879985883,
+          "min": 2274.3710879985883,
+          "max": 2274.3710879985883
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "ocr-context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 76.01953125,
+          "min": 76.01953125,
+          "max": 76.01953125
+        },
+        "pre_rss_mib": {
+          "median": 71.0390625,
+          "min": 71.0390625,
+          "max": 71.0390625
+        },
+        "peak_hwm_mib": {
+          "median": 118.93359375,
+          "min": 118.93359375,
+          "max": 118.93359375
+        },
+        "post_rss_mib": {
+          "median": 118.93359375,
+          "min": 118.93359375,
+          "max": 118.93359375
+        },
+        "wall_ms": {
+          "median": 90.80547800112981,
+          "min": 90.80547800112981,
+          "max": 90.80547800112981
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "ocr-context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 75.95703125,
+          "min": 75.95703125,
+          "max": 75.95703125
+        },
+        "pre_rss_mib": {
+          "median": 71.4453125,
+          "min": 71.4453125,
+          "max": 71.4453125
+        },
+        "peak_hwm_mib": {
+          "median": 118.87890625,
+          "min": 118.87890625,
+          "max": 118.87890625
+        },
+        "post_rss_mib": {
+          "median": 118.87890625,
+          "min": 118.87890625,
+          "max": 118.87890625
+        },
+        "wall_ms": {
+          "median": 99.851442999352,
+          "min": 99.851442999352,
+          "max": 99.851442999352
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "pairwise-context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 75.9765625,
+          "min": 75.9765625,
+          "max": 75.9765625
+        },
+        "pre_rss_mib": {
+          "median": 71.0,
+          "min": 71.0,
+          "max": 71.0
+        },
+        "peak_hwm_mib": {
+          "median": 191.0859375,
+          "min": 191.0859375,
+          "max": 191.0859375
+        },
+        "post_rss_mib": {
+          "median": 135.8125,
+          "min": 135.8125,
+          "max": 135.8125
+        },
+        "wall_ms": {
+          "median": 305.1639920013258,
+          "min": 305.1639920013258,
+          "max": 305.1639920013258
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "pairwise-context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 75.96875,
+          "min": 75.96875,
+          "max": 75.96875
+        },
+        "pre_rss_mib": {
+          "median": 71.45703125,
+          "min": 71.45703125,
+          "max": 71.45703125
+        },
+        "peak_hwm_mib": {
+          "median": 191.1953125,
+          "min": 191.1953125,
+          "max": 191.1953125
+        },
+        "post_rss_mib": {
+          "median": 135.87109375,
+          "min": 135.87109375,
+          "max": 135.87109375
+        },
+        "wall_ms": {
+          "median": 311.22313500236487,
+          "min": 311.22313500236487,
+          "max": 311.22313500236487
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 75.98828125,
+          "min": 75.96875,
+          "max": 76.01953125
+        },
+        "pre_rss_mib": {
+          "median": 71.0078125,
+          "min": 70.98828125,
+          "max": 71.04296875
+        },
+        "peak_hwm_mib": {
+          "median": 191.08984375,
+          "min": 191.06640625,
+          "max": 191.1171875
+        },
+        "post_rss_mib": {
+          "median": 119.71875,
+          "min": 118.76953125,
+          "max": 120.3984375
+        },
+        "wall_ms": {
+          "median": 539.6902829997998,
+          "min": 492.80566800007364,
+          "max": 697.3485519993119
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 75.99609375,
+          "min": 75.96484375,
+          "max": 76.015625
+        },
+        "pre_rss_mib": {
+          "median": 71.48828125,
+          "min": 71.44921875,
+          "max": 71.5234375
+        },
+        "peak_hwm_mib": {
+          "median": 165.23828125,
+          "min": 164.984375,
+          "max": 166.171875
+        },
+        "post_rss_mib": {
+          "median": 119.25,
+          "min": 119.1640625,
+          "max": 120.44921875
+        },
+        "wall_ms": {
+          "median": 474.45364799932577,
+          "min": 449.9053199979244,
+          "max": 510.2082410012372
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "visual",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 76.01171875,
+          "min": 75.9609375,
+          "max": 76.01171875
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 70.98828125,
+          "max": 71.03515625
+        },
+        "peak_hwm_mib": {
+          "median": 191.109375,
+          "min": 191.07421875,
+          "max": 191.1171875
+        },
+        "post_rss_mib": {
+          "median": 91.48046875,
+          "min": 91.453125,
+          "max": 91.5
+        },
+        "wall_ms": {
+          "median": 486.2722590005433,
+          "min": 482.32507899956545,
+          "max": 572.9293359981966
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "visual",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 75.96484375,
+          "min": 75.96484375,
+          "max": 76.0078125
+        },
+        "pre_rss_mib": {
+          "median": 71.453125,
+          "min": 71.44921875,
+          "max": 71.4921875
+        },
+        "peak_hwm_mib": {
+          "median": 180.34765625,
+          "min": 180.33984375,
+          "max": 180.375
+        },
+        "post_rss_mib": {
+          "median": 91.45703125,
+          "min": 91.453125,
+          "max": 91.48046875
+        },
+        "wall_ms": {
+          "median": 511.86053899800754,
+          "min": 474.6263410015672,
+          "max": 512.2502470003383
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {
+          "frame_index": 1
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.0703125,
+          "min": 71.0703125,
+          "max": 71.0703125
+        },
+        "pre_rss_mib": {
+          "median": 71.0703125,
+          "min": 71.0703125,
+          "max": 71.0703125
+        },
+        "peak_hwm_mib": {
+          "median": 74.6640625,
+          "min": 74.6640625,
+          "max": 74.6640625
+        },
+        "post_rss_mib": {
+          "median": 72.6015625,
+          "min": 72.6015625,
+          "max": 72.6015625
+        },
+        "wall_ms": {
+          "median": 4.531456997938221,
+          "min": 4.531456997938221,
+          "max": 4.531456997938221
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.05859375,
+          "min": 71.05859375,
+          "max": 71.05859375
+        },
+        "pre_rss_mib": {
+          "median": 71.05859375,
+          "min": 71.05859375,
+          "max": 71.05859375
+        },
+        "peak_hwm_mib": {
+          "median": 74.37109375,
+          "min": 74.37109375,
+          "max": 74.37109375
+        },
+        "post_rss_mib": {
+          "median": 71.984375,
+          "min": 71.984375,
+          "max": 71.984375
+        },
+        "wall_ms": {
+          "median": 4.264782000973355,
+          "min": 4.264782000973355,
+          "max": 4.264782000973355
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {
+          "frame_index": 1
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.48046875,
+          "min": 71.48046875,
+          "max": 71.48046875
+        },
+        "pre_rss_mib": {
+          "median": 71.48046875,
+          "min": 71.48046875,
+          "max": 71.48046875
+        },
+        "peak_hwm_mib": {
+          "median": 74.875,
+          "min": 74.875,
+          "max": 74.875
+        },
+        "post_rss_mib": {
+          "median": 72.7890625,
+          "min": 72.7890625,
+          "max": 72.7890625
+        },
+        "wall_ms": {
+          "median": 6.817956000304548,
+          "min": 6.817956000304548,
+          "max": 6.817956000304548
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.609375,
+          "min": 71.609375,
+          "max": 71.609375
+        },
+        "pre_rss_mib": {
+          "median": 71.609375,
+          "min": 71.609375,
+          "max": 71.609375
+        },
+        "peak_hwm_mib": {
+          "median": 74.734375,
+          "min": 74.734375,
+          "max": 74.734375
+        },
+        "post_rss_mib": {
+          "median": 72.29296875,
+          "min": 72.29296875,
+          "max": 72.29296875
+        },
+        "wall_ms": {
+          "median": 4.077734996826621,
+          "min": 4.077734996826621,
+          "max": 4.077734996826621
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "selector-api",
+        "variant": "baseline",
+        "kwargs": {
+          "frame_index": 1,
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.08203125,
+          "min": 71.08203125,
+          "max": 71.08203125
+        },
+        "pre_rss_mib": {
+          "median": 71.08203125,
+          "min": 71.08203125,
+          "max": 71.08203125
+        },
+        "peak_hwm_mib": {
+          "median": 83.44140625,
+          "min": 83.44140625,
+          "max": 83.44140625
+        },
+        "post_rss_mib": {
+          "median": 83.44140625,
+          "min": 83.44140625,
+          "max": 83.44140625
+        },
+        "wall_ms": {
+          "median": 43.071119998785434,
+          "min": 43.071119998785434,
+          "max": 43.071119998785434
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "selector-api",
+        "variant": "reuse",
+        "kwargs": {
+          "frame_index": 1,
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "peak_hwm_mib": {
+          "median": 83.4453125,
+          "min": 83.4453125,
+          "max": 83.4453125
+        },
+        "post_rss_mib": {
+          "median": 83.4453125,
+          "min": 83.4453125,
+          "max": 83.4453125
+        },
+        "wall_ms": {
+          "median": 51.77601199829951,
+          "min": 51.77601199829951,
+          "max": 51.77601199829951
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.078125,
+          "min": 71.078125,
+          "max": 71.078125
+        },
+        "pre_rss_mib": {
+          "median": 71.078125,
+          "min": 71.078125,
+          "max": 71.078125
+        },
+        "peak_hwm_mib": {
+          "median": 79.1015625,
+          "min": 79.1015625,
+          "max": 79.1015625
+        },
+        "post_rss_mib": {
+          "median": 79.0703125,
+          "min": 79.0703125,
+          "max": 79.0703125
+        },
+        "wall_ms": {
+          "median": 7.022308000159683,
+          "min": 7.022308000159683,
+          "max": 7.022308000159683
+        }
+      },
+      {
+        "id": "gif-later",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.45703125,
+          "min": 71.45703125,
+          "max": 71.45703125
+        },
+        "pre_rss_mib": {
+          "median": 71.45703125,
+          "min": 71.45703125,
+          "max": 71.45703125
+        },
+        "peak_hwm_mib": {
+          "median": 79.703125,
+          "min": 79.703125,
+          "max": 79.703125
+        },
+        "post_rss_mib": {
+          "median": 79.703125,
+          "min": 79.703125,
+          "max": 79.703125
+        },
+        "wall_ms": {
+          "median": 9.937388000253122,
+          "min": 9.937388000253122,
+          "max": 9.937388000253122
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 75.26171875,
+          "min": 75.25390625,
+          "max": 75.265625
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 71.02734375,
+          "max": 71.03515625
+        },
+        "peak_hwm_mib": {
+          "median": 286.6171875,
+          "min": 286.48828125,
+          "max": 286.62109375
+        },
+        "post_rss_mib": {
+          "median": 179.68359375,
+          "min": 179.6796875,
+          "max": 179.6875
+        },
+        "wall_ms": {
+          "median": 522.1249489986803,
+          "min": 454.77966699763783,
+          "max": 606.0697229986545
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 75.24609375,
+          "min": 75.2109375,
+          "max": 75.375
+        },
+        "pre_rss_mib": {
+          "median": 71.484375,
+          "min": 71.44921875,
+          "max": 71.609375
+        },
+        "peak_hwm_mib": {
+          "median": 194.97265625,
+          "min": 194.9375,
+          "max": 195.0703125
+        },
+        "post_rss_mib": {
+          "median": 179.64453125,
+          "min": 179.609375,
+          "max": 179.81640625
+        },
+        "wall_ms": {
+          "median": 440.2713829986169,
+          "min": 394.7544030015706,
+          "max": 536.9978700000502
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "default",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 75.265625,
+          "min": 75.2265625,
+          "max": 75.3828125
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 70.99609375,
+          "max": 71.1484375
+        },
+        "peak_hwm_mib": {
+          "median": 356.5546875,
+          "min": 356.51953125,
+          "max": 356.76171875
+        },
+        "post_rss_mib": {
+          "median": 120.96875,
+          "min": 120.9453125,
+          "max": 121.1171875
+        },
+        "wall_ms": {
+          "median": 907.4408929991478,
+          "min": 886.134435000713,
+          "max": 1062.1591300005093
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "default",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 75.25,
+          "min": 75.22265625,
+          "max": 75.26171875
+        },
+        "pre_rss_mib": {
+          "median": 71.4921875,
+          "min": 71.46484375,
+          "max": 71.54296875
+        },
+        "peak_hwm_mib": {
+          "median": 356.84765625,
+          "min": 356.734375,
+          "max": 356.953125
+        },
+        "post_rss_mib": {
+          "median": 121.078125,
+          "min": 121.05078125,
+          "max": 121.36328125
+        },
+        "wall_ms": {
+          "median": 980.7654409996758,
+          "min": 836.4395809985581,
+          "max": 1061.6466520004906
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 75.25390625,
+          "min": 75.2109375,
+          "max": 75.265625
+        },
+        "pre_rss_mib": {
+          "median": 71.01953125,
+          "min": 70.98046875,
+          "max": 71.03515625
+        },
+        "peak_hwm_mib": {
+          "median": 286.6015625,
+          "min": 286.5625,
+          "max": 286.609375
+        },
+        "post_rss_mib": {
+          "median": 110.5390625,
+          "min": 109.1328125,
+          "max": 111.31640625
+        },
+        "wall_ms": {
+          "median": 593.096050000895,
+          "min": 537.0654079997621,
+          "max": 670.1166029997694
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 75.25390625,
+          "min": 75.2109375,
+          "max": 75.26171875
+        },
+        "pre_rss_mib": {
+          "median": 71.4921875,
+          "min": 71.44921875,
+          "max": 71.50390625
+        },
+        "peak_hwm_mib": {
+          "median": 200.87109375,
+          "min": 200.125,
+          "max": 201.5859375
+        },
+        "post_rss_mib": {
+          "median": 109.84375,
+          "min": 109.046875,
+          "max": 110.56640625
+        },
+        "wall_ms": {
+          "median": 491.03026700322516,
+          "min": 444.716056001198,
+          "max": 712.5538529980986
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "visual",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 75.2578125,
+          "min": 75.203125,
+          "max": 75.2734375
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 70.9765625,
+          "max": 71.046875
+        },
+        "peak_hwm_mib": {
+          "median": 286.62109375,
+          "min": 286.5625,
+          "max": 286.6328125
+        },
+        "post_rss_mib": {
+          "median": 88.765625,
+          "min": 88.71484375,
+          "max": 88.78125
+        },
+        "wall_ms": {
+          "median": 675.3081050010223,
+          "min": 668.3737250023114,
+          "max": 771.9718469998043
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "visual",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 75.203125,
+          "min": 75.203125,
+          "max": 75.2265625
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.4375,
+          "max": 71.4609375
+        },
+        "peak_hwm_mib": {
+          "median": 269.109375,
+          "min": 269.09765625,
+          "max": 269.12890625
+        },
+        "post_rss_mib": {
+          "median": 88.703125,
+          "min": 88.6875,
+          "max": 88.7109375
+        },
+        "wall_ms": {
+          "median": 645.1874679987668,
+          "min": 585.1713529991684,
+          "max": 652.6097099995241
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {
+          "color_mode": "icc-srgb"
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.1328125,
+          "min": 71.1328125,
+          "max": 71.1328125
+        },
+        "pre_rss_mib": {
+          "median": 71.1328125,
+          "min": 71.1328125,
+          "max": 71.1328125
+        },
+        "peak_hwm_mib": {
+          "median": 75.07421875,
+          "min": 75.07421875,
+          "max": 75.07421875
+        },
+        "post_rss_mib": {
+          "median": 73.03125,
+          "min": 73.03125,
+          "max": 73.03125
+        },
+        "wall_ms": {
+          "median": 24.02520400210051,
+          "min": 24.02520400210051,
+          "max": 24.02520400210051
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.26171875,
+          "min": 71.26171875,
+          "max": 71.26171875
+        },
+        "pre_rss_mib": {
+          "median": 71.26171875,
+          "min": 71.26171875,
+          "max": 71.26171875
+        },
+        "peak_hwm_mib": {
+          "median": 74.59375,
+          "min": 74.59375,
+          "max": 74.59375
+        },
+        "post_rss_mib": {
+          "median": 72.234375,
+          "min": 72.234375,
+          "max": 72.234375
+        },
+        "wall_ms": {
+          "median": 4.631994997907896,
+          "min": 4.631994997907896,
+          "max": 4.631994997907896
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {
+          "color_mode": "icc-srgb"
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "peak_hwm_mib": {
+          "median": 75.375,
+          "min": 75.375,
+          "max": 75.375
+        },
+        "post_rss_mib": {
+          "median": 73.23828125,
+          "min": 73.23828125,
+          "max": 73.23828125
+        },
+        "wall_ms": {
+          "median": 10.252151001623133,
+          "min": 10.252151001623133,
+          "max": 10.252151001623133
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.4609375,
+          "min": 71.4609375,
+          "max": 71.4609375
+        },
+        "pre_rss_mib": {
+          "median": 71.4609375,
+          "min": 71.4609375,
+          "max": 71.4609375
+        },
+        "peak_hwm_mib": {
+          "median": 74.4765625,
+          "min": 74.4765625,
+          "max": 74.4765625
+        },
+        "post_rss_mib": {
+          "median": 72.3828125,
+          "min": 72.3828125,
+          "max": 72.3828125
+        },
+        "wall_ms": {
+          "median": 5.364575001294725,
+          "min": 5.364575001294725,
+          "max": 5.364575001294725
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "selector-api",
+        "variant": "baseline",
+        "kwargs": {
+          "color_mode": "icc-srgb",
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.1484375,
+          "min": 71.1484375,
+          "max": 71.1484375
+        },
+        "pre_rss_mib": {
+          "median": 71.1484375,
+          "min": 71.1484375,
+          "max": 71.1484375
+        },
+        "peak_hwm_mib": {
+          "median": 83.98828125,
+          "min": 83.98828125,
+          "max": 83.98828125
+        },
+        "post_rss_mib": {
+          "median": 83.83984375,
+          "min": 83.83984375,
+          "max": 83.83984375
+        },
+        "wall_ms": {
+          "median": 156.90178300064872,
+          "min": 156.90178300064872,
+          "max": 156.90178300064872
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "selector-api",
+        "variant": "reuse",
+        "kwargs": {
+          "color_mode": "icc-srgb",
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "peak_hwm_mib": {
+          "median": 84.09375,
+          "min": 84.09375,
+          "max": 84.09375
+        },
+        "post_rss_mib": {
+          "median": 83.875,
+          "min": 83.875,
+          "max": 83.875
+        },
+        "wall_ms": {
+          "median": 50.9769479976967,
+          "min": 50.9769479976967,
+          "max": 50.9769479976967
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.1796875,
+          "min": 71.1796875,
+          "max": 71.1796875
+        },
+        "pre_rss_mib": {
+          "median": 71.1796875,
+          "min": 71.1796875,
+          "max": 71.1796875
+        },
+        "peak_hwm_mib": {
+          "median": 81.69140625,
+          "min": 81.69140625,
+          "max": 81.69140625
+        },
+        "post_rss_mib": {
+          "median": 81.69140625,
+          "min": 81.69140625,
+          "max": 81.69140625
+        },
+        "wall_ms": {
+          "median": 27.324388996930793,
+          "min": 27.324388996930793,
+          "max": 27.324388996930793
+        }
+      },
+      {
+        "id": "icc-profile",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.46484375,
+          "min": 71.46484375,
+          "max": 71.46484375
+        },
+        "pre_rss_mib": {
+          "median": 71.46484375,
+          "min": 71.46484375,
+          "max": 71.46484375
+        },
+        "peak_hwm_mib": {
+          "median": 81.60546875,
+          "min": 81.60546875,
+          "max": 81.60546875
+        },
+        "post_rss_mib": {
+          "median": 81.60546875,
+          "min": 81.60546875,
+          "max": 81.60546875
+        },
+        "wall_ms": {
+          "median": 32.329165002010996,
+          "min": 32.329165002010996,
+          "max": 32.329165002010996
+        }
+      },
+      {
+        "id": "mode-CMYK",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.0546875,
+          "min": 71.0546875,
+          "max": 71.0546875
+        },
+        "pre_rss_mib": {
+          "median": 71.0546875,
+          "min": 71.0546875,
+          "max": 71.0546875
+        },
+        "peak_hwm_mib": {
+          "median": 75.03125,
+          "min": 75.03125,
+          "max": 75.03125
+        },
+        "post_rss_mib": {
+          "median": 72.56640625,
+          "min": 72.56640625,
+          "max": 72.56640625
+        },
+        "wall_ms": {
+          "median": 4.3663420001394115,
+          "min": 4.3663420001394115,
+          "max": 4.3663420001394115
+        }
+      },
+      {
+        "id": "mode-CMYK",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.4765625,
+          "min": 71.4765625,
+          "max": 71.4765625
+        },
+        "pre_rss_mib": {
+          "median": 71.4765625,
+          "min": 71.4765625,
+          "max": 71.4765625
+        },
+        "peak_hwm_mib": {
+          "median": 75.39453125,
+          "min": 75.39453125,
+          "max": 75.39453125
+        },
+        "post_rss_mib": {
+          "median": 72.92578125,
+          "min": 72.92578125,
+          "max": 72.92578125
+        },
+        "wall_ms": {
+          "median": 4.508112000621622,
+          "min": 4.508112000621622,
+          "max": 4.508112000621622
+        }
+      },
+      {
+        "id": "mode-CMYK",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.07421875,
+          "min": 71.07421875,
+          "max": 71.07421875
+        },
+        "pre_rss_mib": {
+          "median": 71.07421875,
+          "min": 71.07421875,
+          "max": 71.07421875
+        },
+        "peak_hwm_mib": {
+          "median": 82.03125,
+          "min": 82.03125,
+          "max": 82.03125
+        },
+        "post_rss_mib": {
+          "median": 82.03125,
+          "min": 82.03125,
+          "max": 82.03125
+        },
+        "wall_ms": {
+          "median": 18.805643001542194,
+          "min": 18.805643001542194,
+          "max": 18.805643001542194
+        }
+      },
+      {
+        "id": "mode-CMYK",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "pre_rss_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "peak_hwm_mib": {
+          "median": 82.02734375,
+          "min": 82.02734375,
+          "max": 82.02734375
+        },
+        "post_rss_mib": {
+          "median": 82.02734375,
+          "min": 82.02734375,
+          "max": 82.02734375
+        },
+        "wall_ms": {
+          "median": 21.57255300335237,
+          "min": 21.57255300335237,
+          "max": 21.57255300335237
+        }
+      },
+      {
+        "id": "mode-L",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.01171875,
+          "min": 71.01171875,
+          "max": 71.01171875
+        },
+        "pre_rss_mib": {
+          "median": 71.01171875,
+          "min": 71.01171875,
+          "max": 71.01171875
+        },
+        "peak_hwm_mib": {
+          "median": 74.24609375,
+          "min": 74.24609375,
+          "max": 74.24609375
+        },
+        "post_rss_mib": {
+          "median": 71.9140625,
+          "min": 71.9140625,
+          "max": 71.9140625
+        },
+        "wall_ms": {
+          "median": 4.007759998785332,
+          "min": 4.007759998785332,
+          "max": 4.007759998785332
+        }
+      },
+      {
+        "id": "mode-L",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.46484375,
+          "min": 71.46484375,
+          "max": 71.46484375
+        },
+        "pre_rss_mib": {
+          "median": 71.46484375,
+          "min": 71.46484375,
+          "max": 71.46484375
+        },
+        "peak_hwm_mib": {
+          "median": 74.515625,
+          "min": 74.515625,
+          "max": 74.515625
+        },
+        "post_rss_mib": {
+          "median": 72.21875,
+          "min": 72.21875,
+          "max": 72.21875
+        },
+        "wall_ms": {
+          "median": 4.0860860026441514,
+          "min": 4.0860860026441514,
+          "max": 4.0860860026441514
+        }
+      },
+      {
+        "id": "mode-L",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.07421875,
+          "min": 71.07421875,
+          "max": 71.07421875
+        },
+        "pre_rss_mib": {
+          "median": 71.07421875,
+          "min": 71.07421875,
+          "max": 71.07421875
+        },
+        "peak_hwm_mib": {
+          "median": 81.4140625,
+          "min": 81.4140625,
+          "max": 81.4140625
+        },
+        "post_rss_mib": {
+          "median": 81.4140625,
+          "min": 81.4140625,
+          "max": 81.4140625
+        },
+        "wall_ms": {
+          "median": 21.471733998623677,
+          "min": 21.471733998623677,
+          "max": 21.471733998623677
+        }
+      },
+      {
+        "id": "mode-L",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.4765625,
+          "min": 71.4765625,
+          "max": 71.4765625
+        },
+        "pre_rss_mib": {
+          "median": 71.4765625,
+          "min": 71.4765625,
+          "max": 71.4765625
+        },
+        "peak_hwm_mib": {
+          "median": 81.828125,
+          "min": 81.828125,
+          "max": 81.828125
+        },
+        "post_rss_mib": {
+          "median": 81.828125,
+          "min": 81.828125,
+          "max": 81.828125
+        },
+        "wall_ms": {
+          "median": 19.311452997499146,
+          "min": 19.311452997499146,
+          "max": 19.311452997499146
+        }
+      },
+      {
+        "id": "mode-P",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "peak_hwm_mib": {
+          "median": 74.2890625,
+          "min": 74.2890625,
+          "max": 74.2890625
+        },
+        "post_rss_mib": {
+          "median": 71.89453125,
+          "min": 71.89453125,
+          "max": 71.89453125
+        },
+        "wall_ms": {
+          "median": 3.059537000808632,
+          "min": 3.059537000808632,
+          "max": 3.059537000808632
+        }
+      },
+      {
+        "id": "mode-P",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.484375,
+          "min": 71.484375,
+          "max": 71.484375
+        },
+        "pre_rss_mib": {
+          "median": 71.484375,
+          "min": 71.484375,
+          "max": 71.484375
+        },
+        "peak_hwm_mib": {
+          "median": 74.53515625,
+          "min": 74.53515625,
+          "max": 74.53515625
+        },
+        "post_rss_mib": {
+          "median": 72.1796875,
+          "min": 72.1796875,
+          "max": 72.1796875
+        },
+        "wall_ms": {
+          "median": 4.1263940001954325,
+          "min": 4.1263940001954325,
+          "max": 4.1263940001954325
+        }
+      },
+      {
+        "id": "mode-P",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.04296875,
+          "min": 71.04296875,
+          "max": 71.04296875
+        },
+        "pre_rss_mib": {
+          "median": 71.04296875,
+          "min": 71.04296875,
+          "max": 71.04296875
+        },
+        "peak_hwm_mib": {
+          "median": 81.50390625,
+          "min": 81.50390625,
+          "max": 81.50390625
+        },
+        "post_rss_mib": {
+          "median": 81.50390625,
+          "min": 81.50390625,
+          "max": 81.50390625
+        },
+        "wall_ms": {
+          "median": 27.759343000070658,
+          "min": 27.759343000070658,
+          "max": 27.759343000070658
+        }
+      },
+      {
+        "id": "mode-P",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.51953125,
+          "min": 71.51953125,
+          "max": 71.51953125
+        },
+        "pre_rss_mib": {
+          "median": 71.51953125,
+          "min": 71.51953125,
+          "max": 71.51953125
+        },
+        "peak_hwm_mib": {
+          "median": 81.546875,
+          "min": 81.546875,
+          "max": 81.546875
+        },
+        "post_rss_mib": {
+          "median": 81.546875,
+          "min": 81.546875,
+          "max": 81.546875
+        },
+        "wall_ms": {
+          "median": 25.472544999502134,
+          "min": 25.472544999502134,
+          "max": 25.472544999502134
+        }
+      },
+      {
+        "id": "mode-RGB-key",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.140625,
+          "min": 71.140625,
+          "max": 71.140625
+        },
+        "pre_rss_mib": {
+          "median": 71.140625,
+          "min": 71.140625,
+          "max": 71.140625
+        },
+        "peak_hwm_mib": {
+          "median": 74.53515625,
+          "min": 74.53515625,
+          "max": 74.53515625
+        },
+        "post_rss_mib": {
+          "median": 72.5390625,
+          "min": 72.5390625,
+          "max": 72.5390625
+        },
+        "wall_ms": {
+          "median": 6.693680999887874,
+          "min": 6.693680999887874,
+          "max": 6.693680999887874
+        }
+      },
+      {
+        "id": "mode-RGB-key",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "pre_rss_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "peak_hwm_mib": {
+          "median": 74.71875,
+          "min": 74.71875,
+          "max": 74.71875
+        },
+        "post_rss_mib": {
+          "median": 72.7109375,
+          "min": 72.7109375,
+          "max": 72.7109375
+        },
+        "wall_ms": {
+          "median": 5.67309899997781,
+          "min": 5.67309899997781,
+          "max": 5.67309899997781
+        }
+      },
+      {
+        "id": "mode-RGB-key",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.13671875,
+          "min": 71.13671875,
+          "max": 71.13671875
+        },
+        "pre_rss_mib": {
+          "median": 71.13671875,
+          "min": 71.13671875,
+          "max": 71.13671875
+        },
+        "peak_hwm_mib": {
+          "median": 81.72265625,
+          "min": 81.72265625,
+          "max": 81.72265625
+        },
+        "post_rss_mib": {
+          "median": 81.72265625,
+          "min": 81.72265625,
+          "max": 81.72265625
+        },
+        "wall_ms": {
+          "median": 36.091501999180764,
+          "min": 36.091501999180764,
+          "max": 36.091501999180764
+        }
+      },
+      {
+        "id": "mode-RGB-key",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.5,
+          "min": 71.5,
+          "max": 71.5
+        },
+        "pre_rss_mib": {
+          "median": 71.5,
+          "min": 71.5,
+          "max": 71.5
+        },
+        "peak_hwm_mib": {
+          "median": 82.03125,
+          "min": 82.03125,
+          "max": 82.03125
+        },
+        "post_rss_mib": {
+          "median": 82.03125,
+          "min": 82.03125,
+          "max": 82.03125
+        },
+        "wall_ms": {
+          "median": 29.849642000044696,
+          "min": 29.849642000044696,
+          "max": 29.849642000044696
+        }
+      },
+      {
+        "id": "mode-RGBA",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.046875,
+          "min": 71.046875,
+          "max": 71.046875
+        },
+        "pre_rss_mib": {
+          "median": 71.046875,
+          "min": 71.046875,
+          "max": 71.046875
+        },
+        "peak_hwm_mib": {
+          "median": 74.62109375,
+          "min": 74.62109375,
+          "max": 74.62109375
+        },
+        "post_rss_mib": {
+          "median": 72.15625,
+          "min": 72.15625,
+          "max": 72.15625
+        },
+        "wall_ms": {
+          "median": 7.055248999677133,
+          "min": 7.055248999677133,
+          "max": 7.055248999677133
+        }
+      },
+      {
+        "id": "mode-RGBA",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.4609375,
+          "min": 71.4609375,
+          "max": 71.4609375
+        },
+        "pre_rss_mib": {
+          "median": 71.4609375,
+          "min": 71.4609375,
+          "max": 71.4609375
+        },
+        "peak_hwm_mib": {
+          "median": 74.8046875,
+          "min": 74.8046875,
+          "max": 74.8046875
+        },
+        "post_rss_mib": {
+          "median": 72.44921875,
+          "min": 72.44921875,
+          "max": 72.44921875
+        },
+        "wall_ms": {
+          "median": 7.113322000805056,
+          "min": 7.113322000805056,
+          "max": 7.113322000805056
+        }
+      },
+      {
+        "id": "mode-RGBA",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "peak_hwm_mib": {
+          "median": 81.37890625,
+          "min": 81.37890625,
+          "max": 81.37890625
+        },
+        "post_rss_mib": {
+          "median": 81.37890625,
+          "min": 81.37890625,
+          "max": 81.37890625
+        },
+        "wall_ms": {
+          "median": 27.03153599941288,
+          "min": 27.03153599941288,
+          "max": 27.03153599941288
+        }
+      },
+      {
+        "id": "mode-RGBA",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.49609375,
+          "min": 71.49609375,
+          "max": 71.49609375
+        },
+        "pre_rss_mib": {
+          "median": 71.49609375,
+          "min": 71.49609375,
+          "max": 71.49609375
+        },
+        "peak_hwm_mib": {
+          "median": 81.6953125,
+          "min": 81.6953125,
+          "max": 81.6953125
+        },
+        "post_rss_mib": {
+          "median": 81.6953125,
+          "min": 81.6953125,
+          "max": 81.6953125
+        },
+        "wall_ms": {
+          "median": 36.188876001688186,
+          "min": 36.188876001688186,
+          "max": 36.188876001688186
+        }
+      },
+      {
+        "id": "mode-RGBA-alpha",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.01953125,
+          "min": 71.01953125,
+          "max": 71.01953125
+        },
+        "pre_rss_mib": {
+          "median": 71.01953125,
+          "min": 71.01953125,
+          "max": 71.01953125
+        },
+        "peak_hwm_mib": {
+          "median": 74.6015625,
+          "min": 74.6015625,
+          "max": 74.6015625
+        },
+        "post_rss_mib": {
+          "median": 72.4296875,
+          "min": 72.4296875,
+          "max": 72.4296875
+        },
+        "wall_ms": {
+          "median": 5.424060000223108,
+          "min": 5.424060000223108,
+          "max": 5.424060000223108
+        }
+      },
+      {
+        "id": "mode-RGBA-alpha",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.4453125,
+          "min": 71.4453125,
+          "max": 71.4453125
+        },
+        "pre_rss_mib": {
+          "median": 71.4453125,
+          "min": 71.4453125,
+          "max": 71.4453125
+        },
+        "peak_hwm_mib": {
+          "median": 74.68359375,
+          "min": 74.68359375,
+          "max": 74.68359375
+        },
+        "post_rss_mib": {
+          "median": 72.60546875,
+          "min": 72.60546875,
+          "max": 72.60546875
+        },
+        "wall_ms": {
+          "median": 7.241701998282224,
+          "min": 7.241701998282224,
+          "max": 7.241701998282224
+        }
+      },
+      {
+        "id": "mode-RGBA-alpha",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "peak_hwm_mib": {
+          "median": 81.4140625,
+          "min": 81.4140625,
+          "max": 81.4140625
+        },
+        "post_rss_mib": {
+          "median": 81.33984375,
+          "min": 81.33984375,
+          "max": 81.33984375
+        },
+        "wall_ms": {
+          "median": 28.673860997514566,
+          "min": 28.673860997514566,
+          "max": 28.673860997514566
+        }
+      },
+      {
+        "id": "mode-RGBA-alpha",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.47265625,
+          "min": 71.47265625,
+          "max": 71.47265625
+        },
+        "pre_rss_mib": {
+          "median": 71.47265625,
+          "min": 71.47265625,
+          "max": 71.47265625
+        },
+        "peak_hwm_mib": {
+          "median": 81.71875,
+          "min": 81.71875,
+          "max": 81.71875
+        },
+        "post_rss_mib": {
+          "median": 81.51171875,
+          "min": 81.51171875,
+          "max": 81.51171875
+        },
+        "wall_ms": {
+          "median": 40.28827900037868,
+          "min": 40.28827900037868,
+          "max": 40.28827900037868
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 71.515625,
+          "min": 71.5,
+          "max": 71.515625
+        },
+        "pre_rss_mib": {
+          "median": 71.03515625,
+          "min": 71.01953125,
+          "max": 71.03515625
+        },
+        "peak_hwm_mib": {
+          "median": 158.73046875,
+          "min": 158.71875,
+          "max": 158.734375
+        },
+        "post_rss_mib": {
+          "median": 120.84765625,
+          "min": 120.83203125,
+          "max": 120.8515625
+        },
+        "wall_ms": {
+          "median": 247.4765639999532,
+          "min": 243.37386600018363,
+          "max": 265.4139980004402
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 71.4765625,
+          "min": 71.4609375,
+          "max": 71.53125
+        },
+        "pre_rss_mib": {
+          "median": 71.46484375,
+          "min": 71.44921875,
+          "max": 71.51953125
+        },
+        "peak_hwm_mib": {
+          "median": 128.41015625,
+          "min": 128.3984375,
+          "max": 128.46875
+        },
+        "post_rss_mib": {
+          "median": 121.0390625,
+          "min": 121.0234375,
+          "max": 121.09375
+        },
+        "wall_ms": {
+          "median": 236.36000400074408,
+          "min": 222.3858069992275,
+          "max": 302.46289299975615
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "default",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 71.51171875,
+          "min": 71.47265625,
+          "max": 71.515625
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 70.99609375,
+          "max": 71.03515625
+        },
+        "peak_hwm_mib": {
+          "median": 328.53515625,
+          "min": 327.61328125,
+          "max": 328.87109375
+        },
+        "post_rss_mib": {
+          "median": 96.6953125,
+          "min": 96.64453125,
+          "max": 126.6171875
+        },
+        "wall_ms": {
+          "median": 1011.6896740000811,
+          "min": 983.6870149993047,
+          "max": 1081.1756629991578
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "default",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 71.50390625,
+          "min": 71.45703125,
+          "max": 71.52734375
+        },
+        "pre_rss_mib": {
+          "median": 71.49609375,
+          "min": 71.4453125,
+          "max": 71.515625
+        },
+        "peak_hwm_mib": {
+          "median": 328.6484375,
+          "min": 328.37890625,
+          "max": 328.83203125
+        },
+        "post_rss_mib": {
+          "median": 127.22265625,
+          "min": 94.765625,
+          "max": 127.66796875
+        },
+        "wall_ms": {
+          "median": 969.7595799989358,
+          "min": 861.4248289995885,
+          "max": 1254.0285119976033
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "known-crop",
+        "variant": "baseline",
+        "kwargs": {
+          "crop": [
+            0.1,
+            0.2,
+            0.8,
+            0.9
+          ],
+          "modules": [
+            "stats",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.5078125,
+          "min": 71.5078125,
+          "max": 71.5078125
+        },
+        "pre_rss_mib": {
+          "median": 71.015625,
+          "min": 71.015625,
+          "max": 71.015625
+        },
+        "peak_hwm_mib": {
+          "median": 176.125,
+          "min": 176.125,
+          "max": 176.125
+        },
+        "post_rss_mib": {
+          "median": 96.7265625,
+          "min": 96.7265625,
+          "max": 96.7265625
+        },
+        "wall_ms": {
+          "median": 376.03025200223783,
+          "min": 376.03025200223783,
+          "max": 376.03025200223783
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "known-crop",
+        "variant": "reuse",
+        "kwargs": {
+          "crop": [
+            0.1,
+            0.2,
+            0.8,
+            0.9
+          ],
+          "modules": [
+            "stats",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.484375,
+          "min": 71.484375,
+          "max": 71.484375
+        },
+        "pre_rss_mib": {
+          "median": 71.4609375,
+          "min": 71.4609375,
+          "max": 71.4609375
+        },
+        "peak_hwm_mib": {
+          "median": 173.61328125,
+          "min": 173.61328125,
+          "max": 173.61328125
+        },
+        "post_rss_mib": {
+          "median": 79.1171875,
+          "min": 79.1171875,
+          "max": 79.1171875
+        },
+        "wall_ms": {
+          "median": 396.20696399651933,
+          "min": 396.20696399651933,
+          "max": 396.20696399651933
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "mixed-ocr",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "ocr",
+            "tables",
+            "stats"
+          ],
+          "table_text": false
+        },
+        "visits": 2,
+        "pre_hwm_mib": {
+          "median": 65.154296875,
+          "min": 65.01953125,
+          "max": 65.2890625
+        },
+        "pre_rss_mib": {
+          "median": 64.681640625,
+          "min": 64.58984375,
+          "max": 64.7734375
+        },
+        "peak_hwm_mib": {
+          "median": 152.3828125,
+          "min": 152.28515625,
+          "max": 152.48046875
+        },
+        "post_rss_mib": {
+          "median": 98.419921875,
+          "min": 98.31640625,
+          "max": 98.5234375
+        },
+        "wall_ms": {
+          "median": 2824.7530500011635,
+          "min": 2809.422116002679,
+          "max": 2840.083983999648
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "mixed-ocr",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "ocr",
+            "tables",
+            "stats"
+          ],
+          "table_text": false
+        },
+        "visits": 2,
+        "pre_hwm_mib": {
+          "median": 65.2421875,
+          "min": 65.23046875,
+          "max": 65.25390625
+        },
+        "pre_rss_mib": {
+          "median": 65.2421875,
+          "min": 65.23046875,
+          "max": 65.25390625
+        },
+        "peak_hwm_mib": {
+          "median": 129.65625,
+          "min": 129.625,
+          "max": 129.6875
+        },
+        "post_rss_mib": {
+          "median": 98.53125,
+          "min": 98.51171875,
+          "max": 98.55078125
+        },
+        "wall_ms": {
+          "median": 2906.0822005030786,
+          "min": 2897.3243970031035,
+          "max": 2914.8400040030538
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "ocr-context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.515625,
+          "min": 71.515625,
+          "max": 71.515625
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "peak_hwm_mib": {
+          "median": 103.3984375,
+          "min": 103.3984375,
+          "max": 103.3984375
+        },
+        "post_rss_mib": {
+          "median": 103.3984375,
+          "min": 103.3984375,
+          "max": 103.3984375
+        },
+        "wall_ms": {
+          "median": 70.24778800041531,
+          "min": 70.24778800041531,
+          "max": 70.24778800041531
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "ocr-context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.515625,
+          "min": 71.515625,
+          "max": 71.515625
+        },
+        "pre_rss_mib": {
+          "median": 71.51171875,
+          "min": 71.51171875,
+          "max": 71.51171875
+        },
+        "peak_hwm_mib": {
+          "median": 103.578125,
+          "min": 103.578125,
+          "max": 103.578125
+        },
+        "post_rss_mib": {
+          "median": 103.578125,
+          "min": 103.578125,
+          "max": 103.578125
+        },
+        "wall_ms": {
+          "median": 75.23613900048076,
+          "min": 75.23613900048076,
+          "max": 75.23613900048076
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "only-ocr",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "ocr"
+          ]
+        },
+        "visits": 2,
+        "pre_hwm_mib": {
+          "median": 65.216796875,
+          "min": 65.2109375,
+          "max": 65.22265625
+        },
+        "pre_rss_mib": {
+          "median": 64.775390625,
+          "min": 64.76953125,
+          "max": 64.78125
+        },
+        "peak_hwm_mib": {
+          "median": 98.080078125,
+          "min": 98.07421875,
+          "max": 98.0859375
+        },
+        "post_rss_mib": {
+          "median": 66.267578125,
+          "min": 66.26171875,
+          "max": 66.2734375
+        },
+        "wall_ms": {
+          "median": 2533.8822245012125,
+          "min": 2498.8950030019623,
+          "max": 2568.8694460004626
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "only-ocr",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "ocr"
+          ]
+        },
+        "visits": 2,
+        "pre_hwm_mib": {
+          "median": 65.232421875,
+          "min": 65.21484375,
+          "max": 65.25
+        },
+        "pre_rss_mib": {
+          "median": 65.232421875,
+          "min": 65.21484375,
+          "max": 65.25
+        },
+        "peak_hwm_mib": {
+          "median": 98.05859375,
+          "min": 98.04296875,
+          "max": 98.07421875
+        },
+        "post_rss_mib": {
+          "median": 66.255859375,
+          "min": 66.23828125,
+          "max": 66.2734375
+        },
+        "wall_ms": {
+          "median": 2699.1507684997487,
+          "min": 2506.008397998812,
+          "max": 2892.293139000685
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "pairwise-context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.5,
+          "min": 71.5,
+          "max": 71.5
+        },
+        "pre_rss_mib": {
+          "median": 71.01953125,
+          "min": 71.01953125,
+          "max": 71.01953125
+        },
+        "peak_hwm_mib": {
+          "median": 158.72265625,
+          "min": 158.72265625,
+          "max": 158.72265625
+        },
+        "post_rss_mib": {
+          "median": 120.83203125,
+          "min": 120.83203125,
+          "max": 120.83203125
+        },
+        "wall_ms": {
+          "median": 247.0846750002238,
+          "min": 247.0846750002238,
+          "max": 247.0846750002238
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "pairwise-context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.515625,
+          "min": 71.515625,
+          "max": 71.515625
+        },
+        "pre_rss_mib": {
+          "median": 71.50390625,
+          "min": 71.50390625,
+          "max": 71.50390625
+        },
+        "peak_hwm_mib": {
+          "median": 158.859375,
+          "min": 158.859375,
+          "max": 158.859375
+        },
+        "post_rss_mib": {
+          "median": 121.01953125,
+          "min": 121.01953125,
+          "max": 121.01953125
+        },
+        "wall_ms": {
+          "median": 245.77156500163255,
+          "min": 245.77156500163255,
+          "max": 245.77156500163255
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 71.484375,
+          "min": 71.28515625,
+          "max": 71.51953125
+        },
+        "pre_rss_mib": {
+          "median": 71.00390625,
+          "min": 70.984375,
+          "max": 71.03515625
+        },
+        "peak_hwm_mib": {
+          "median": 158.703125,
+          "min": 158.51171875,
+          "max": 158.73828125
+        },
+        "post_rss_mib": {
+          "median": 115.35546875,
+          "min": 114.80859375,
+          "max": 116.3984375
+        },
+        "wall_ms": {
+          "median": 313.60163199860835,
+          "min": 302.30223500257125,
+          "max": 327.5150180015771
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 71.46875,
+          "min": 71.41796875,
+          "max": 71.51953125
+        },
+        "pre_rss_mib": {
+          "median": 71.45703125,
+          "min": 71.41796875,
+          "max": 71.5078125
+        },
+        "peak_hwm_mib": {
+          "median": 147.109375,
+          "min": 145.21875,
+          "max": 147.6953125
+        },
+        "post_rss_mib": {
+          "median": 115.73828125,
+          "min": 114.01171875,
+          "max": 116.51953125
+        },
+        "wall_ms": {
+          "median": 329.10659100161865,
+          "min": 298.0571990010503,
+          "max": 430.9346129994083
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "visual",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 71.50390625,
+          "min": 71.50390625,
+          "max": 71.51171875
+        },
+        "pre_rss_mib": {
+          "median": 71.0234375,
+          "min": 71.0234375,
+          "max": 71.03125
+        },
+        "peak_hwm_mib": {
+          "median": 158.7265625,
+          "min": 158.7265625,
+          "max": 158.734375
+        },
+        "post_rss_mib": {
+          "median": 89.46484375,
+          "min": 89.46484375,
+          "max": 89.47265625
+        },
+        "wall_ms": {
+          "median": 340.8766550019209,
+          "min": 322.1561619975546,
+          "max": 344.4532829998934
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "visual",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 71.45703125,
+          "min": 71.453125,
+          "max": 71.52734375
+        },
+        "pre_rss_mib": {
+          "median": 71.44140625,
+          "min": 71.4375,
+          "max": 71.5078125
+        },
+        "peak_hwm_mib": {
+          "median": 162.046875,
+          "min": 162.0078125,
+          "max": 162.08203125
+        },
+        "post_rss_mib": {
+          "median": 89.55859375,
+          "min": 89.5546875,
+          "max": 89.625
+        },
+        "wall_ms": {
+          "median": 311.2161049975839,
+          "min": 310.71307999809505,
+          "max": 314.7787210000388
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {
+          "coordinate_frame": "display"
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.07421875,
+          "min": 71.07421875,
+          "max": 71.07421875
+        },
+        "pre_rss_mib": {
+          "median": 71.07421875,
+          "min": 71.07421875,
+          "max": 71.07421875
+        },
+        "peak_hwm_mib": {
+          "median": 75.3359375,
+          "min": 75.3359375,
+          "max": 75.3359375
+        },
+        "post_rss_mib": {
+          "median": 73.32421875,
+          "min": 73.32421875,
+          "max": 73.32421875
+        },
+        "wall_ms": {
+          "median": 5.675541997334221,
+          "min": 5.675541997334221,
+          "max": 5.675541997334221
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.1484375,
+          "min": 71.1484375,
+          "max": 71.1484375
+        },
+        "pre_rss_mib": {
+          "median": 71.1484375,
+          "min": 71.1484375,
+          "max": 71.1484375
+        },
+        "peak_hwm_mib": {
+          "median": 75.51953125,
+          "min": 75.51953125,
+          "max": 75.51953125
+        },
+        "post_rss_mib": {
+          "median": 73.0625,
+          "min": 73.0625,
+          "max": 73.0625
+        },
+        "wall_ms": {
+          "median": 5.00560900036362,
+          "min": 5.00560900036362,
+          "max": 5.00560900036362
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {
+          "coordinate_frame": "display"
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.48828125,
+          "min": 71.48828125,
+          "max": 71.48828125
+        },
+        "pre_rss_mib": {
+          "median": 71.48828125,
+          "min": 71.48828125,
+          "max": 71.48828125
+        },
+        "peak_hwm_mib": {
+          "median": 75.609375,
+          "min": 75.609375,
+          "max": 75.609375
+        },
+        "post_rss_mib": {
+          "median": 73.484375,
+          "min": 73.484375,
+          "max": 73.484375
+        },
+        "wall_ms": {
+          "median": 7.041646997095086,
+          "min": 7.041646997095086,
+          "max": 7.041646997095086
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.49609375,
+          "min": 71.49609375,
+          "max": 71.49609375
+        },
+        "pre_rss_mib": {
+          "median": 71.49609375,
+          "min": 71.49609375,
+          "max": 71.49609375
+        },
+        "peak_hwm_mib": {
+          "median": 75.140625,
+          "min": 75.140625,
+          "max": 75.140625
+        },
+        "post_rss_mib": {
+          "median": 73.05078125,
+          "min": 73.05078125,
+          "max": 73.05078125
+        },
+        "wall_ms": {
+          "median": 5.810681999719236,
+          "min": 5.810681999719236,
+          "max": 5.810681999719236
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "selector-api",
+        "variant": "baseline",
+        "kwargs": {
+          "coordinate_frame": "display",
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.09765625,
+          "min": 71.09765625,
+          "max": 71.09765625
+        },
+        "pre_rss_mib": {
+          "median": 71.09765625,
+          "min": 71.09765625,
+          "max": 71.09765625
+        },
+        "peak_hwm_mib": {
+          "median": 84.15234375,
+          "min": 84.15234375,
+          "max": 84.15234375
+        },
+        "post_rss_mib": {
+          "median": 84.0234375,
+          "min": 84.0234375,
+          "max": 84.0234375
+        },
+        "wall_ms": {
+          "median": 48.88244199901237,
+          "min": 48.88244199901237,
+          "max": 48.88244199901237
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "selector-api",
+        "variant": "reuse",
+        "kwargs": {
+          "coordinate_frame": "display",
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "pre_rss_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "peak_hwm_mib": {
+          "median": 84.21484375,
+          "min": 84.21484375,
+          "max": 84.21484375
+        },
+        "post_rss_mib": {
+          "median": 83.984375,
+          "min": 83.984375,
+          "max": 83.984375
+        },
+        "wall_ms": {
+          "median": 60.77954799911822,
+          "min": 60.77954799911822,
+          "max": 60.77954799911822
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.05078125,
+          "min": 71.05078125,
+          "max": 71.05078125
+        },
+        "pre_rss_mib": {
+          "median": 71.05078125,
+          "min": 71.05078125,
+          "max": 71.05078125
+        },
+        "peak_hwm_mib": {
+          "median": 82.07421875,
+          "min": 82.07421875,
+          "max": 82.07421875
+        },
+        "post_rss_mib": {
+          "median": 82.07421875,
+          "min": 82.07421875,
+          "max": 82.07421875
+        },
+        "wall_ms": {
+          "median": 29.79865400266135,
+          "min": 29.79865400266135,
+          "max": 29.79865400266135
+        }
+      },
+      {
+        "id": "orientation6",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.46875,
+          "min": 71.46875,
+          "max": 71.46875
+        },
+        "pre_rss_mib": {
+          "median": 71.46875,
+          "min": 71.46875,
+          "max": 71.46875
+        },
+        "peak_hwm_mib": {
+          "median": 82.01171875,
+          "min": 82.01171875,
+          "max": 82.01171875
+        },
+        "post_rss_mib": {
+          "median": 82.01171875,
+          "min": 82.01171875,
+          "max": 82.01171875
+        },
+        "wall_ms": {
+          "median": 21.539715002290905,
+          "min": 21.539715002290905,
+          "max": 21.539715002290905
+        }
+      },
+      {
+        "id": "rgb-large-png",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 84.38671875,
+          "min": 84.38671875,
+          "max": 84.38671875
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "peak_hwm_mib": {
+          "median": 146.734375,
+          "min": 146.734375,
+          "max": 146.734375
+        },
+        "post_rss_mib": {
+          "median": 123.01953125,
+          "min": 123.01953125,
+          "max": 123.01953125
+        },
+        "wall_ms": {
+          "median": 384.4646649995411,
+          "min": 384.4646649995411,
+          "max": 384.4646649995411
+        }
+      },
+      {
+        "id": "rgb-large-png",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 84.33203125,
+          "min": 84.33203125,
+          "max": 84.33203125
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "peak_hwm_mib": {
+          "median": 122.8125,
+          "min": 122.8125,
+          "max": 122.8125
+        },
+        "post_rss_mib": {
+          "median": 122.8125,
+          "min": 122.8125,
+          "max": 122.8125
+        },
+        "wall_ms": {
+          "median": 348.9988139990601,
+          "min": 348.9988139990601,
+          "max": 348.9988139990601
+        }
+      },
+      {
+        "id": "rgb-large-png",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 84.375,
+          "min": 84.375,
+          "max": 84.375
+        },
+        "pre_rss_mib": {
+          "median": 71.01171875,
+          "min": 71.01171875,
+          "max": 71.01171875
+        },
+        "peak_hwm_mib": {
+          "median": 146.71484375,
+          "min": 146.71484375,
+          "max": 146.71484375
+        },
+        "post_rss_mib": {
+          "median": 129.65625,
+          "min": 129.65625,
+          "max": 129.65625
+        },
+        "wall_ms": {
+          "median": 678.6884959983581,
+          "min": 678.6884959983581,
+          "max": 678.6884959983581
+        }
+      },
+      {
+        "id": "rgb-large-png",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 84.3828125,
+          "min": 84.3828125,
+          "max": 84.3828125
+        },
+        "pre_rss_mib": {
+          "median": 71.49609375,
+          "min": 71.49609375,
+          "max": 71.49609375
+        },
+        "peak_hwm_mib": {
+          "median": 149.8046875,
+          "min": 149.8046875,
+          "max": 149.8046875
+        },
+        "post_rss_mib": {
+          "median": 134.66796875,
+          "min": 134.66796875,
+          "max": 134.66796875
+        },
+        "wall_ms": {
+          "median": 601.0771869987366,
+          "min": 601.0771869987366,
+          "max": 601.0771869987366
+        }
+      },
+      {
+        "id": "rgb-odd-over",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.890625,
+          "min": 74.890625,
+          "max": 74.890625
+        },
+        "pre_rss_mib": {
+          "median": 71.03125,
+          "min": 71.03125,
+          "max": 71.03125
+        },
+        "peak_hwm_mib": {
+          "median": 102.796875,
+          "min": 102.796875,
+          "max": 102.796875
+        },
+        "post_rss_mib": {
+          "median": 95.7265625,
+          "min": 95.7265625,
+          "max": 95.7265625
+        },
+        "wall_ms": {
+          "median": 183.38198000128614,
+          "min": 183.38198000128614,
+          "max": 183.38198000128614
+        }
+      },
+      {
+        "id": "rgb-odd-over",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.8359375,
+          "min": 74.8359375,
+          "max": 74.8359375
+        },
+        "pre_rss_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "peak_hwm_mib": {
+          "median": 103.02734375,
+          "min": 103.02734375,
+          "max": 103.02734375
+        },
+        "post_rss_mib": {
+          "median": 95.78515625,
+          "min": 95.78515625,
+          "max": 95.78515625
+        },
+        "wall_ms": {
+          "median": 151.9346359964402,
+          "min": 151.9346359964402,
+          "max": 151.9346359964402
+        }
+      },
+      {
+        "id": "rgb-odd-over",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.87890625,
+          "min": 74.87890625,
+          "max": 74.87890625
+        },
+        "pre_rss_mib": {
+          "median": 71.0234375,
+          "min": 71.0234375,
+          "max": 71.0234375
+        },
+        "peak_hwm_mib": {
+          "median": 123.859375,
+          "min": 123.859375,
+          "max": 123.859375
+        },
+        "post_rss_mib": {
+          "median": 117.04296875,
+          "min": 117.04296875,
+          "max": 117.04296875
+        },
+        "wall_ms": {
+          "median": 341.4342449977994,
+          "min": 341.4342449977994,
+          "max": 341.4342449977994
+        }
+      },
+      {
+        "id": "rgb-odd-over",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.8984375,
+          "min": 74.8984375,
+          "max": 74.8984375
+        },
+        "pre_rss_mib": {
+          "median": 71.51171875,
+          "min": 71.51171875,
+          "max": 71.51171875
+        },
+        "peak_hwm_mib": {
+          "median": 124.8671875,
+          "min": 124.8671875,
+          "max": 124.8671875
+        },
+        "post_rss_mib": {
+          "median": 118.41015625,
+          "min": 118.41015625,
+          "max": 118.41015625
+        },
+        "wall_ms": {
+          "median": 376.466232999519,
+          "min": 376.466232999519,
+          "max": 376.466232999519
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.125,
+          "min": 71.125,
+          "max": 71.125
+        },
+        "pre_rss_mib": {
+          "median": 71.125,
+          "min": 71.125,
+          "max": 71.125
+        },
+        "peak_hwm_mib": {
+          "median": 74.48828125,
+          "min": 74.48828125,
+          "max": 74.48828125
+        },
+        "post_rss_mib": {
+          "median": 72.02734375,
+          "min": 72.02734375,
+          "max": 72.02734375
+        },
+        "wall_ms": {
+          "median": 5.852365000464488,
+          "min": 5.852365000464488,
+          "max": 5.852365000464488
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.4921875,
+          "min": 71.4921875,
+          "max": 71.4921875
+        },
+        "pre_rss_mib": {
+          "median": 71.4921875,
+          "min": 71.4921875,
+          "max": 71.4921875
+        },
+        "peak_hwm_mib": {
+          "median": 74.4140625,
+          "min": 74.4140625,
+          "max": 74.4140625
+        },
+        "post_rss_mib": {
+          "median": 72.41796875,
+          "min": 72.41796875,
+          "max": 72.41796875
+        },
+        "wall_ms": {
+          "median": 4.320254000049317,
+          "min": 4.320254000049317,
+          "max": 4.320254000049317
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "known-crop",
+        "variant": "baseline",
+        "kwargs": {
+          "crop": [
+            0.1,
+            0.2,
+            0.8,
+            0.9
+          ],
+          "modules": [
+            "stats",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.13671875,
+          "min": 71.13671875,
+          "max": 71.13671875
+        },
+        "pre_rss_mib": {
+          "median": 71.13671875,
+          "min": 71.13671875,
+          "max": 71.13671875
+        },
+        "peak_hwm_mib": {
+          "median": 79.3984375,
+          "min": 79.3984375,
+          "max": 79.3984375
+        },
+        "post_rss_mib": {
+          "median": 79.3984375,
+          "min": 79.3984375,
+          "max": 79.3984375
+        },
+        "wall_ms": {
+          "median": 16.723741999157937,
+          "min": 16.723741999157937,
+          "max": 16.723741999157937
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "known-crop",
+        "variant": "reuse",
+        "kwargs": {
+          "crop": [
+            0.1,
+            0.2,
+            0.8,
+            0.9
+          ],
+          "modules": [
+            "stats",
+            "tables"
+          ],
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.47265625,
+          "min": 71.47265625,
+          "max": 71.47265625
+        },
+        "pre_rss_mib": {
+          "median": 71.47265625,
+          "min": 71.47265625,
+          "max": 71.47265625
+        },
+        "peak_hwm_mib": {
+          "median": 79.45703125,
+          "min": 79.45703125,
+          "max": 79.45703125
+        },
+        "post_rss_mib": {
+          "median": 79.45703125,
+          "min": 79.45703125,
+          "max": 79.45703125
+        },
+        "wall_ms": {
+          "median": 17.413593999663135,
+          "min": 17.413593999663135,
+          "max": 17.413593999663135
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "ocr-context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.18359375,
+          "min": 71.18359375,
+          "max": 71.18359375
+        },
+        "pre_rss_mib": {
+          "median": 71.18359375,
+          "min": 71.18359375,
+          "max": 71.18359375
+        },
+        "peak_hwm_mib": {
+          "median": 71.5546875,
+          "min": 71.5546875,
+          "max": 71.5546875
+        },
+        "post_rss_mib": {
+          "median": 71.5546875,
+          "min": 71.5546875,
+          "max": 71.5546875
+        },
+        "wall_ms": {
+          "median": 2.895962999900803,
+          "min": 2.895962999900803,
+          "max": 2.895962999900803
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "ocr-context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.50390625,
+          "min": 71.50390625,
+          "max": 71.50390625
+        },
+        "pre_rss_mib": {
+          "median": 71.50390625,
+          "min": 71.50390625,
+          "max": 71.50390625
+        },
+        "peak_hwm_mib": {
+          "median": 71.8671875,
+          "min": 71.8671875,
+          "max": 71.8671875
+        },
+        "post_rss_mib": {
+          "median": 71.8671875,
+          "min": 71.8671875,
+          "max": 71.8671875
+        },
+        "wall_ms": {
+          "median": 2.8699850008706562,
+          "min": 2.8699850008706562,
+          "max": 2.8699850008706562
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "pairwise-context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.1796875,
+          "min": 71.1796875,
+          "max": 71.1796875
+        },
+        "pre_rss_mib": {
+          "median": 71.1796875,
+          "min": 71.1796875,
+          "max": 71.1796875
+        },
+        "peak_hwm_mib": {
+          "median": 74.54296875,
+          "min": 74.54296875,
+          "max": 74.54296875
+        },
+        "post_rss_mib": {
+          "median": 72.078125,
+          "min": 72.078125,
+          "max": 72.078125
+        },
+        "wall_ms": {
+          "median": 4.730623000796186,
+          "min": 4.730623000796186,
+          "max": 4.730623000796186
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "pairwise-context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.48828125,
+          "min": 71.48828125,
+          "max": 71.48828125
+        },
+        "pre_rss_mib": {
+          "median": 71.48828125,
+          "min": 71.48828125,
+          "max": 71.48828125
+        },
+        "peak_hwm_mib": {
+          "median": 74.7890625,
+          "min": 74.7890625,
+          "max": 74.7890625
+        },
+        "post_rss_mib": {
+          "median": 72.328125,
+          "min": 72.328125,
+          "max": 72.328125
+        },
+        "wall_ms": {
+          "median": 5.856208998011425,
+          "min": 5.856208998011425,
+          "max": 5.856208998011425
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.14453125,
+          "min": 71.14453125,
+          "max": 71.14453125
+        },
+        "pre_rss_mib": {
+          "median": 71.14453125,
+          "min": 71.14453125,
+          "max": 71.14453125
+        },
+        "peak_hwm_mib": {
+          "median": 81.2578125,
+          "min": 81.2578125,
+          "max": 81.2578125
+        },
+        "post_rss_mib": {
+          "median": 81.2578125,
+          "min": 81.2578125,
+          "max": 81.2578125
+        },
+        "wall_ms": {
+          "median": 26.737159001640975,
+          "min": 26.737159001640975,
+          "max": 26.737159001640975
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.51171875,
+          "min": 71.51171875,
+          "max": 71.51171875
+        },
+        "pre_rss_mib": {
+          "median": 71.51171875,
+          "min": 71.51171875,
+          "max": 71.51171875
+        },
+        "peak_hwm_mib": {
+          "median": 81.5078125,
+          "min": 81.5078125,
+          "max": 81.5078125
+        },
+        "post_rss_mib": {
+          "median": 81.5078125,
+          "min": 81.5078125,
+          "max": 81.5078125
+        },
+        "wall_ms": {
+          "median": 28.768919000867754,
+          "min": 28.768919000867754,
+          "max": 28.768919000867754
+        }
+      },
+      {
+        "id": "rgb-threshold",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.87890625,
+          "min": 74.87890625,
+          "max": 74.87890625
+        },
+        "pre_rss_mib": {
+          "median": 71.01953125,
+          "min": 71.01953125,
+          "max": 71.01953125
+        },
+        "peak_hwm_mib": {
+          "median": 102.75,
+          "min": 102.75,
+          "max": 102.75
+        },
+        "post_rss_mib": {
+          "median": 93.9765625,
+          "min": 93.9765625,
+          "max": 93.9765625
+        },
+        "wall_ms": {
+          "median": 109.49241100024665,
+          "min": 109.49241100024665,
+          "max": 109.49241100024665
+        }
+      },
+      {
+        "id": "rgb-threshold",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.85546875,
+          "min": 74.85546875,
+          "max": 74.85546875
+        },
+        "pre_rss_mib": {
+          "median": 71.46875,
+          "min": 71.46875,
+          "max": 71.46875
+        },
+        "peak_hwm_mib": {
+          "median": 95.51953125,
+          "min": 95.51953125,
+          "max": 95.51953125
+        },
+        "post_rss_mib": {
+          "median": 94.23046875,
+          "min": 94.23046875,
+          "max": 94.23046875
+        },
+        "wall_ms": {
+          "median": 100.19364899926586,
+          "min": 100.19364899926586,
+          "max": 100.19364899926586
+        }
+      },
+      {
+        "id": "rgb-threshold",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.8359375,
+          "min": 74.8359375,
+          "max": 74.8359375
+        },
+        "pre_rss_mib": {
+          "median": 70.9765625,
+          "min": 70.9765625,
+          "max": 70.9765625
+        },
+        "peak_hwm_mib": {
+          "median": 123.703125,
+          "min": 123.703125,
+          "max": 123.703125
+        },
+        "post_rss_mib": {
+          "median": 111.5859375,
+          "min": 111.5859375,
+          "max": 111.5859375
+        },
+        "wall_ms": {
+          "median": 326.81668500299565,
+          "min": 326.81668500299565,
+          "max": 326.81668500299565
+        }
+      },
+      {
+        "id": "rgb-threshold",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 74.88671875,
+          "min": 74.88671875,
+          "max": 74.88671875
+        },
+        "pre_rss_mib": {
+          "median": 71.50390625,
+          "min": 71.50390625,
+          "max": 71.50390625
+        },
+        "peak_hwm_mib": {
+          "median": 125.11328125,
+          "min": 125.11328125,
+          "max": 125.11328125
+        },
+        "post_rss_mib": {
+          "median": 113.0234375,
+          "min": 113.0234375,
+          "max": 113.0234375
+        },
+        "wall_ms": {
+          "median": 397.01154899739777,
+          "min": 397.01154899739777,
+          "max": 397.01154899739777
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {
+          "page_index": 1
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.33203125,
+          "min": 71.33203125,
+          "max": 71.33203125
+        },
+        "pre_rss_mib": {
+          "median": 70.9765625,
+          "min": 70.9765625,
+          "max": 70.9765625
+        },
+        "peak_hwm_mib": {
+          "median": 79.09375,
+          "min": 79.09375,
+          "max": 79.09375
+        },
+        "post_rss_mib": {
+          "median": 76.0078125,
+          "min": 76.0078125,
+          "max": 76.0078125
+        },
+        "wall_ms": {
+          "median": 29.099518000293756,
+          "min": 29.099518000293756,
+          "max": 29.099518000293756
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.3671875,
+          "min": 71.3671875,
+          "max": 71.3671875
+        },
+        "pre_rss_mib": {
+          "median": 71.015625,
+          "min": 71.015625,
+          "max": 71.015625
+        },
+        "peak_hwm_mib": {
+          "median": 76.17578125,
+          "min": 76.17578125,
+          "max": 76.17578125
+        },
+        "post_rss_mib": {
+          "median": 73.0703125,
+          "min": 73.0703125,
+          "max": 73.0703125
+        },
+        "wall_ms": {
+          "median": 7.156048999604536,
+          "min": 7.156048999604536,
+          "max": 7.156048999604536
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {
+          "page_index": 1
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.4609375,
+          "min": 71.4609375,
+          "max": 71.4609375
+        },
+        "pre_rss_mib": {
+          "median": 71.4609375,
+          "min": 71.4609375,
+          "max": 71.4609375
+        },
+        "peak_hwm_mib": {
+          "median": 79.1015625,
+          "min": 79.1015625,
+          "max": 79.1015625
+        },
+        "post_rss_mib": {
+          "median": 76.03515625,
+          "min": 76.03515625,
+          "max": 76.03515625
+        },
+        "wall_ms": {
+          "median": 36.25554600148462,
+          "min": 36.25554600148462,
+          "max": 36.25554600148462
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "pre_rss_mib": {
+          "median": 71.453125,
+          "min": 71.453125,
+          "max": 71.453125
+        },
+        "peak_hwm_mib": {
+          "median": 76.265625,
+          "min": 76.265625,
+          "max": 76.265625
+        },
+        "post_rss_mib": {
+          "median": 73.203125,
+          "min": 73.203125,
+          "max": 73.203125
+        },
+        "wall_ms": {
+          "median": 5.8656040018831845,
+          "min": 5.8656040018831845,
+          "max": 5.8656040018831845
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "selector-api",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "page_index": 1,
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.3828125,
+          "min": 71.3828125,
+          "max": 71.3828125
+        },
+        "pre_rss_mib": {
+          "median": 71.01171875,
+          "min": 71.01171875,
+          "max": 71.01171875
+        },
+        "peak_hwm_mib": {
+          "median": 85.08203125,
+          "min": 85.08203125,
+          "max": 85.08203125
+        },
+        "post_rss_mib": {
+          "median": 85.08203125,
+          "min": 85.08203125,
+          "max": 85.08203125
+        },
+        "wall_ms": {
+          "median": 40.18609200284118,
+          "min": 40.18609200284118,
+          "max": 40.18609200284118
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "selector-api",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "tables"
+          ],
+          "page_index": 1,
+          "table_text": false
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "peak_hwm_mib": {
+          "median": 85.08203125,
+          "min": 85.08203125,
+          "max": 85.08203125
+        },
+        "post_rss_mib": {
+          "median": 85.08203125,
+          "min": 85.08203125,
+          "max": 85.08203125
+        },
+        "wall_ms": {
+          "median": 51.789408000331605,
+          "min": 51.789408000331605,
+          "max": 51.789408000331605
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.3359375,
+          "min": 71.3359375,
+          "max": 71.3359375
+        },
+        "pre_rss_mib": {
+          "median": 70.98046875,
+          "min": 70.98046875,
+          "max": 70.98046875
+        },
+        "peak_hwm_mib": {
+          "median": 81.078125,
+          "min": 81.078125,
+          "max": 81.078125
+        },
+        "post_rss_mib": {
+          "median": 81.078125,
+          "min": 81.078125,
+          "max": 81.078125
+        },
+        "wall_ms": {
+          "median": 11.317413998767734,
+          "min": 11.317413998767734,
+          "max": 11.317413998767734
+        }
+      },
+      {
+        "id": "tiff-page",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 1,
+        "pre_hwm_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44921875,
+          "max": 71.44921875
+        },
+        "peak_hwm_mib": {
+          "median": 81.13671875,
+          "min": 81.13671875,
+          "max": 81.13671875
+        },
+        "post_rss_mib": {
+          "median": 81.13671875,
+          "min": 81.13671875,
+          "max": 81.13671875
+        },
+        "wall_ms": {
+          "median": 9.101251998799853,
+          "min": 9.101251998799853,
+          "max": 9.101251998799853
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 77.49609375,
+          "min": 77.45703125,
+          "max": 77.51953125
+        },
+        "pre_rss_mib": {
+          "median": 71.015625,
+          "min": 70.9765625,
+          "max": 71.0390625
+        },
+        "peak_hwm_mib": {
+          "median": 191.109375,
+          "min": 191.08203125,
+          "max": 191.15625
+        },
+        "post_rss_mib": {
+          "median": 135.80859375,
+          "min": 135.80078125,
+          "max": 135.83203125
+        },
+        "wall_ms": {
+          "median": 350.95351400013897,
+          "min": 318.83950699921115,
+          "max": 403.30325099785114
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 77.4921875,
+          "min": 77.4609375,
+          "max": 77.50390625
+        },
+        "pre_rss_mib": {
+          "median": 71.484375,
+          "min": 71.44921875,
+          "max": 71.5
+        },
+        "peak_hwm_mib": {
+          "median": 144.69921875,
+          "min": 144.53125,
+          "max": 144.7265625
+        },
+        "post_rss_mib": {
+          "median": 135.8359375,
+          "min": 135.8046875,
+          "max": 135.8828125
+        },
+        "wall_ms": {
+          "median": 359.27434399854974,
+          "min": 310.9420839973609,
+          "max": 482.9589410001063
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "default",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 77.4609375,
+          "min": 77.45703125,
+          "max": 77.5
+        },
+        "pre_rss_mib": {
+          "median": 70.984375,
+          "min": 70.98046875,
+          "max": 71.01953125
+        },
+        "peak_hwm_mib": {
+          "median": 343.23046875,
+          "min": 343.0859375,
+          "max": 343.484375
+        },
+        "post_rss_mib": {
+          "median": 129.46875,
+          "min": 129.39453125,
+          "max": 129.6484375
+        },
+        "wall_ms": {
+          "median": 1352.3291659985262,
+          "min": 1319.2949059994135,
+          "max": 1432.9074650013354
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "default",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 77.45703125,
+          "min": 77.453125,
+          "max": 77.45703125
+        },
+        "pre_rss_mib": {
+          "median": 71.4453125,
+          "min": 71.4453125,
+          "max": 71.48046875
+        },
+        "peak_hwm_mib": {
+          "median": 343.4609375,
+          "min": 343.4296875,
+          "max": 344.30078125
+        },
+        "post_rss_mib": {
+          "median": 97.38671875,
+          "min": 97.30078125,
+          "max": 97.41015625
+        },
+        "wall_ms": {
+          "median": 1196.8745739977749,
+          "min": 1152.040945002227,
+          "max": 1373.8264680032444
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 77.47265625,
+          "min": 77.4609375,
+          "max": 77.50390625
+        },
+        "pre_rss_mib": {
+          "median": 70.9921875,
+          "min": 70.98046875,
+          "max": 71.01953125
+        },
+        "peak_hwm_mib": {
+          "median": 191.078125,
+          "min": 191.05859375,
+          "max": 191.16796875
+        },
+        "post_rss_mib": {
+          "median": 116.80859375,
+          "min": 115.79296875,
+          "max": 117.6484375
+        },
+        "wall_ms": {
+          "median": 498.99047700091614,
+          "min": 488.4200870001223,
+          "max": 511.4760260003095
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 5,
+        "pre_hwm_mib": {
+          "median": 77.4765625,
+          "min": 77.453125,
+          "max": 77.52734375
+        },
+        "pre_rss_mib": {
+          "median": 71.46484375,
+          "min": 71.453125,
+          "max": 71.515625
+        },
+        "peak_hwm_mib": {
+          "median": 162.51171875,
+          "min": 161.4453125,
+          "max": 162.91796875
+        },
+        "post_rss_mib": {
+          "median": 116.796875,
+          "min": 115.73046875,
+          "max": 117.28125
+        },
+        "wall_ms": {
+          "median": 469.2062319991237,
+          "min": 437.04748600066523,
+          "max": 570.378399999754
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "visual",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 77.453125,
+          "min": 77.453125,
+          "max": 77.50390625
+        },
+        "pre_rss_mib": {
+          "median": 70.98046875,
+          "min": 70.9765625,
+          "max": 71.02734375
+        },
+        "peak_hwm_mib": {
+          "median": 191.0625,
+          "min": 191.05859375,
+          "max": 191.20703125
+        },
+        "post_rss_mib": {
+          "median": 91.00390625,
+          "min": 90.99609375,
+          "max": 91.0859375
+        },
+        "wall_ms": {
+          "median": 490.00809600329376,
+          "min": 478.08057099973666,
+          "max": 503.791294999246
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "visual",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 3,
+        "pre_hwm_mib": {
+          "median": 77.46484375,
+          "min": 77.45703125,
+          "max": 77.49609375
+        },
+        "pre_rss_mib": {
+          "median": 71.44921875,
+          "min": 71.44140625,
+          "max": 71.4765625
+        },
+        "peak_hwm_mib": {
+          "median": 180.28515625,
+          "min": 180.28515625,
+          "max": 180.31640625
+        },
+        "post_rss_mib": {
+          "median": 91.04296875,
+          "min": 91.03515625,
+          "max": 91.05859375
+        },
+        "wall_ms": {
+          "median": 483.4050600002229,
+          "min": 465.76350900068064,
+          "max": 498.15260999821476
+        }
+      }
+    ]
+  },
+  "adverse-results": {
+    "visits": 56,
+    "exact_pairs": 28,
+    "groups": [
+      {
+        "id": "arboretum",
+        "job": "visual",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 73.30859375,
+          "min": 73.20703125,
+          "max": 73.40234375
+        },
+        "pre_rss_mib": {
+          "median": 68.37109375,
+          "min": 68.33984375,
+          "max": 68.40234375
+        },
+        "peak_hwm_mib": {
+          "median": 189.26953125,
+          "min": 189.1484375,
+          "max": 189.3359375
+        },
+        "post_rss_mib": {
+          "median": 89.60546875,
+          "min": 89.5703125,
+          "max": 89.640625
+        },
+        "wall_ms": {
+          "median": 560.3125574998558,
+          "min": 512.7621960018587,
+          "max": 708.3476090010663
+        }
+      },
+      {
+        "id": "arboretum",
+        "job": "visual",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 73.302734375,
+          "min": 73.203125,
+          "max": 73.375
+        },
+        "pre_rss_mib": {
+          "median": 68.833984375,
+          "min": 68.79296875,
+          "max": 68.84765625
+        },
+        "peak_hwm_mib": {
+          "median": 178.53125,
+          "min": 178.4921875,
+          "max": 178.578125
+        },
+        "post_rss_mib": {
+          "median": 89.814453125,
+          "min": 89.7734375,
+          "max": 89.8671875
+        },
+        "wall_ms": {
+          "median": 487.97443299918086,
+          "min": 448.0670529992494,
+          "max": 526.6280889991322
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "default",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 72.48828125,
+          "min": 72.453125,
+          "max": 72.51953125
+        },
+        "pre_rss_mib": {
+          "median": 68.359375,
+          "min": 68.32421875,
+          "max": 68.3828125
+        },
+        "peak_hwm_mib": {
+          "median": 354.921875,
+          "min": 354.57421875,
+          "max": 355.34765625
+        },
+        "post_rss_mib": {
+          "median": 119.642578125,
+          "min": 119.484375,
+          "max": 120.14453125
+        },
+        "wall_ms": {
+          "median": 955.9857994991035,
+          "min": 826.551489000849,
+          "max": 1132.132090999221
+        }
+      },
+      {
+        "id": "golden-hours",
+        "job": "default",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 72.466796875,
+          "min": 72.45703125,
+          "max": 72.5078125
+        },
+        "pre_rss_mib": {
+          "median": 68.8046875,
+          "min": 68.796875,
+          "max": 68.81640625
+        },
+        "peak_hwm_mib": {
+          "median": 354.974609375,
+          "min": 354.7421875,
+          "max": 355.16015625
+        },
+        "post_rss_mib": {
+          "median": 119.6953125,
+          "min": 119.66796875,
+          "max": 120.86328125
+        },
+        "wall_ms": {
+          "median": 913.8115320001816,
+          "min": 796.2617039993347,
+          "max": 1257.8131779991963
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "mixed-ocr",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "ocr",
+            "tables",
+            "stats"
+          ],
+          "table_text": false
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 63.802734375,
+          "min": 63.796875,
+          "max": 63.8203125
+        },
+        "pre_rss_mib": {
+          "median": 63.306640625,
+          "min": 63.296875,
+          "max": 63.33203125
+        },
+        "peak_hwm_mib": {
+          "median": 151.419921875,
+          "min": 151.4140625,
+          "max": 151.4453125
+        },
+        "post_rss_mib": {
+          "median": 96.55859375,
+          "min": 96.53515625,
+          "max": 96.5703125
+        },
+        "wall_ms": {
+          "median": 2942.74701950053,
+          "min": 2692.264362001879,
+          "max": 3095.4909779975424
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "mixed-ocr",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "ocr",
+            "tables",
+            "stats"
+          ],
+          "table_text": false
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 63.814453125,
+          "min": 63.72265625,
+          "max": 63.83203125
+        },
+        "pre_rss_mib": {
+          "median": 63.787109375,
+          "min": 63.69921875,
+          "max": 63.80859375
+        },
+        "peak_hwm_mib": {
+          "median": 127.72265625,
+          "min": 127.66796875,
+          "max": 127.78125
+        },
+        "post_rss_mib": {
+          "median": 96.583984375,
+          "min": 96.5,
+          "max": 96.6015625
+        },
+        "wall_ms": {
+          "median": 2892.1062469999015,
+          "min": 2662.491074999707,
+          "max": 3128.120649998891
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 68.748046875,
+          "min": 68.703125,
+          "max": 68.75390625
+        },
+        "pre_rss_mib": {
+          "median": 68.3671875,
+          "min": 68.3203125,
+          "max": 68.37109375
+        },
+        "peak_hwm_mib": {
+          "median": 156.953125,
+          "min": 156.72265625,
+          "max": 156.98046875
+        },
+        "post_rss_mib": {
+          "median": 113.177734375,
+          "min": 113.01953125,
+          "max": 113.83203125
+        },
+        "wall_ms": {
+          "median": 356.98643700015964,
+          "min": 316.8414940009825,
+          "max": 390.660527998989
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 68.818359375,
+          "min": 68.796875,
+          "max": 68.83984375
+        },
+        "pre_rss_mib": {
+          "median": 68.818359375,
+          "min": 68.796875,
+          "max": 68.83984375
+        },
+        "peak_hwm_mib": {
+          "median": 145.05078125,
+          "min": 144.3359375,
+          "max": 146.203125
+        },
+        "post_rss_mib": {
+          "median": 113.708984375,
+          "min": 113.0625,
+          "max": 114.73828125
+        },
+        "wall_ms": {
+          "median": 336.44760500101256,
+          "min": 303.1383730012749,
+          "max": 367.4709389997588
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "visual",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 68.734375,
+          "min": 68.7109375,
+          "max": 68.7734375
+        },
+        "pre_rss_mib": {
+          "median": 68.35546875,
+          "min": 68.33203125,
+          "max": 68.40234375
+        },
+        "peak_hwm_mib": {
+          "median": 156.96484375,
+          "min": 156.94921875,
+          "max": 157.0078125
+        },
+        "post_rss_mib": {
+          "median": 87.689453125,
+          "min": 87.66796875,
+          "max": 87.7265625
+        },
+        "wall_ms": {
+          "median": 375.01720349973766,
+          "min": 351.7710089981847,
+          "max": 413.16885500054923
+        }
+      },
+      {
+        "id": "nist-page",
+        "job": "visual",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "colors",
+            "regions"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 68.841796875,
+          "min": 68.796875,
+          "max": 68.84375
+        },
+        "pre_rss_mib": {
+          "median": 68.841796875,
+          "min": 68.796875,
+          "max": 68.84375
+        },
+        "peak_hwm_mib": {
+          "median": 160.298828125,
+          "min": 160.2421875,
+          "max": 160.3046875
+        },
+        "post_rss_mib": {
+          "median": 87.845703125,
+          "min": 87.8125,
+          "max": 87.85546875
+        },
+        "wall_ms": {
+          "median": 332.902728998306,
+          "min": 312.07349699980114,
+          "max": 406.6595399999642
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "stats-shapes",
+        "variant": "baseline",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 68.4921875,
+          "min": 68.4765625,
+          "max": 68.52734375
+        },
+        "pre_rss_mib": {
+          "median": 68.4921875,
+          "min": 68.4765625,
+          "max": 68.52734375
+        },
+        "peak_hwm_mib": {
+          "median": 79.669921875,
+          "min": 79.65625,
+          "max": 79.7578125
+        },
+        "post_rss_mib": {
+          "median": 79.669921875,
+          "min": 79.65625,
+          "max": 79.7578125
+        },
+        "wall_ms": {
+          "median": 32.259744499242515,
+          "min": 31.706185000075493,
+          "max": 42.22029600350652
+        }
+      },
+      {
+        "id": "rgb-small",
+        "job": "stats-shapes",
+        "variant": "reuse",
+        "kwargs": {
+          "modules": [
+            "stats",
+            "structure",
+            "shapes"
+          ]
+        },
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 68.83203125,
+          "min": 68.8125,
+          "max": 68.8515625
+        },
+        "pre_rss_mib": {
+          "median": 68.83203125,
+          "min": 68.8125,
+          "max": 68.8515625
+        },
+        "peak_hwm_mib": {
+          "median": 79.83984375,
+          "min": 79.78515625,
+          "max": 79.8671875
+        },
+        "post_rss_mib": {
+          "median": 79.83984375,
+          "min": 79.78515625,
+          "max": 79.8671875
+        },
+        "wall_ms": {
+          "median": 32.20818350018817,
+          "min": 29.288933998032007,
+          "max": 33.21384499940905
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "context",
+        "variant": "baseline",
+        "kwargs": {},
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 74.708984375,
+          "min": 74.69921875,
+          "max": 74.7265625
+        },
+        "pre_rss_mib": {
+          "median": 68.322265625,
+          "min": 68.31640625,
+          "max": 68.34375
+        },
+        "peak_hwm_mib": {
+          "median": 189.259765625,
+          "min": 189.23828125,
+          "max": 189.28125
+        },
+        "post_rss_mib": {
+          "median": 133.880859375,
+          "min": 133.86328125,
+          "max": 133.91015625
+        },
+        "wall_ms": {
+          "median": 352.52833899903635,
+          "min": 329.4386969973857,
+          "max": 384.4128270029614
+        }
+      },
+      {
+        "id": "vondelpark",
+        "job": "context",
+        "variant": "reuse",
+        "kwargs": {},
+        "visits": 4,
+        "pre_hwm_mib": {
+          "median": 74.736328125,
+          "min": 74.6953125,
+          "max": 74.7734375
+        },
+        "pre_rss_mib": {
+          "median": 68.833984375,
+          "min": 68.79296875,
+          "max": 68.87109375
+        },
+        "peak_hwm_mib": {
+          "median": 142.796875,
+          "min": 142.75,
+          "max": 142.83203125
+        },
+        "post_rss_mib": {
+          "median": 134.0078125,
+          "min": 133.96875,
+          "max": 134.046875
+        },
+        "wall_ms": {
+          "median": 324.974024999392,
+          "min": 314.57310900077573,
+          "max": 410.4754079999111
+        }
+      }
+    ]
+  }
+}

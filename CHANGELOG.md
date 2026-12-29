@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.46.1] — Unreleased
+
+### Changed
+
+- Avoid an unnecessary decoded RGB copy when preparing the working image for built-in JPEG or PNG extraction. Preserve the original image, metadata, coordinate frames and independent working arrays. Measured context and selected-module peaks fell on larger test sources; full-default peak did not materially change on those sources.
+
 ## [0.46.0] — Unreleased
 
 ### Added

@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.46.1](0.46.1.md) | Reuse already decoded RGB in selected preparation paths |
 | [0.46.0](0.46.0.md) | Explicitly skip only the table cell reader |
 | [0.45.0](0.45.0.md) | Explicit bounded native ROI in larger RGB8 PNG/JPEG originals |
 | [0.44.0](0.44.0.md) | Optional native RGB8 channel tolerance, exact by default |

@@ -1,0 +1,12 @@
+{
+  "protocol": "Follow-up explicitly selected slower/no-gain primary cases, not replacement or pooling. Four fresh balanced adjacent AB/BA pairs per plan with two-classes-only lazy decode-type guard; retained primary raw. Compare exact proof, pre/post HWM and medians/ranges; no speed claim if mixed. Small no-resize control included; all installed deps unchanged.",
+  "plans": [
+    {"id":"vondelpark","job":"context","kwargs":{},"env":"base"},
+    {"id":"nist-page","job":"stats-shapes","kwargs":{"modules":["stats","structure","shapes"]},"env":"base"},
+    {"id":"arboretum","job":"visual","kwargs":{"modules":["stats","colors","regions"]},"env":"base"},
+    {"id":"golden-hours","job":"default","kwargs":{},"env":"base"},
+    {"id":"nist-page","job":"visual","kwargs":{"modules":["stats","colors","regions"]},"env":"base"},
+    {"id":"nist-page","job":"mixed-ocr","kwargs":{"modules":["ocr","tables","stats"],"table_text":false},"env":"ocr"},
+    {"id":"rgb-small","job":"stats-shapes","kwargs":{"modules":["stats","structure","shapes"]},"env":"base"}
+  ]
+}

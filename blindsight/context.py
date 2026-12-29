@@ -678,6 +678,21 @@ def _luma8(rgb: np.ndarray) -> np.ndarray:
     return gray
 
 
+def _working_rgb_image(pil_original: Image.Image, visual: Image.Image | None, *,
+                       composite_alpha: bool) -> Image.Image:
+    if visual is not None:
+        return visual
+    if composite_alpha and pil_original.mode == "RGB":
+        from PIL import JpegImagePlugin, PngImagePlugin
+
+        # The native decoder owns these loaded pixels. This image is only a
+        # transient resize/array source; NumPy snapshots Pillow's RGB bytes.
+        # Keep the existing conversion for other classes and pairwise loading.
+        if type(pil_original) in (JpegImagePlugin.JpegImageFile, PngImagePlugin.PngImageFile):
+            return pil_original
+    return pil_original.convert("RGB")
+
+
 def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native", color_mode: str = "decoded", page_index: int | None = None) -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
@@ -799,7 +814,7 @@ def _load_context(path: str, max_side: int, *, composite_alpha: bool, frame_inde
     if ocr_only:
         return _OCRContext(**source)
 
-    rgb_pil = visual if visual is not None else pil_original.convert("RGB")
+    rgb_pil = _working_rgb_image(pil_original, visual, composite_alpha=composite_alpha)
     longest = max(rgb_pil.size)
     if longest > max_side:
         scale = max_side / longest
