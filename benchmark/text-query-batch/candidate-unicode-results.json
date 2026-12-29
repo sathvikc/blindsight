@@ -1,0 +1,9 @@
+{
+  "query_count": 8,
+  "characters_each": 512,
+  "escaped_valid_json_bytes": 49184,
+  "oversized_json_bytes": 114720,
+  "installed_cli_python_exact": true,
+  "oversize_rejected_before_source": true,
+  "error": "error: invalid --locate-texts JSON list: text query list exceeds 64 KiB"
+}

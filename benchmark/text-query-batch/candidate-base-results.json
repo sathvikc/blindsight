@@ -1,0 +1,65 @@
+{
+  "missing_ocr": {
+    "results": [
+      {
+        "source": "gnome",
+        "width": 776,
+        "height": 494,
+        "query": "Cancel",
+        "match_limit": 8,
+        "max_gap_ratio": null,
+        "method": "exact-observed-ocr-tokens",
+        "matches": [],
+        "status": "ocr_unavailable",
+        "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+      },
+      {
+        "source": "gnome",
+        "width": 776,
+        "height": 494,
+        "query": "Downloads",
+        "match_limit": 8,
+        "max_gap_ratio": null,
+        "method": "exact-observed-ocr-tokens",
+        "matches": [],
+        "status": "ocr_unavailable",
+        "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+      },
+      {
+        "source": "gnome",
+        "width": 776,
+        "height": 494,
+        "query": "missing",
+        "match_limit": 8,
+        "max_gap_ratio": null,
+        "method": "exact-observed-ocr-tokens",
+        "matches": [],
+        "status": "ocr_unavailable",
+        "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+      }
+    ]
+  },
+  "transports": [
+    {
+      "protocol": "2025-06-18",
+      "strict": false,
+      "old_17_schemas_unchanged": true,
+      "new_18_tools": true,
+      "missing_ocr_exact": true
+    },
+    {
+      "protocol": "2025-06-18",
+      "strict": true,
+      "old_17_schemas_unchanged": true,
+      "new_18_tools": true,
+      "missing_ocr_exact": true
+    },
+    {
+      "protocol": "2024-11-05",
+      "strict": false,
+      "old_17_schemas_unchanged": true,
+      "new_18_tools": true,
+      "missing_ocr_exact": true
+    }
+  ]
+}

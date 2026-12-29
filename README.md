@@ -44,8 +44,8 @@ Building from source? Your installer normally supplies the build tools. For an o
 
 | Question | Start here |
 |---|---|
-| Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/2dae4ac00c3a1aaf8ca988bfc98a8a2ac74aa06d/docs/reference/text-locations.md) with bounded OCR candidates and word boxes; batch several known strings on one extraction. |
-| What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/13037712340055b3793368fd0718cc6ed8763d8d/docs/reference/reading-images.md) |
+| Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/reference/text-locations.md) with bounded OCR candidates and word boxes; batch several known strings on one extraction. |
+| What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/reference/reading-images.md) |
 | Which exact RGB samples occur in a known region? | [Measure actual color counts](https://github.com/sathvikc/blindsight/blob/88fc1933fb807e70d9019221ee9bafaf1e1082d5/docs/reference/color-palette.md) (literal decoded colors and omitted tail) |
 | Which color appears in this region? | [Measure local color](https://github.com/sathvikc/blindsight/blob/33c29eda6c0dbdc811f4372db9d64215df79009b/docs/reference/color-regions.md); [experimental coarse color grid](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/indexed-color.md) |
 | Where does a known color cross selected rows or columns? | [Measure color runs](https://github.com/sathvikc/blindsight/blob/d6c09625933122479bd955ee1189b1ca774791d2/docs/reference/color-runs.md) (native pixel intervals, no interpolation) |
@@ -54,7 +54,7 @@ Building from source? Your installer normally supplies the build tools. For an o
 | Which pixels or full 16-bit grayscale samples changed at known matching coordinates? | [Exact pixel changes](https://github.com/sathvikc/blindsight/blob/865f5e1d8c50adf50001d17ebcb085aedafa0b86/docs/reference/pixel-changes.md) (no alignment) |
 | Where are the page corners or the marks inside small outlines? | [Page outline](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/page-outline.md) and [outline marks](https://github.com/sathvikc/blindsight/blob/800293c9f867da14b9638fd5525b64d9c6af2c49/docs/reference/control-marks.md) |
 | Which shapes touch or connect? | [Diagram geometry](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/geometry.md) |
-| Which pixels were actually measured? | [Orientation, animation, transparency and color profiles](https://github.com/sathvikc/blindsight/blob/13037712340055b3793368fd0718cc6ed8763d8d/docs/reference/reading-images.md); [select a TIFF page](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/reference/tiff-pages.md) |
+| Which pixels were actually measured? | [Orientation, animation, transparency and color profiles](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/reference/reading-images.md); [select a TIFF page](https://github.com/sathvikc/blindsight/blob/ba313321829710933d35de36ba73c26342705028/docs/reference/tiff-pages.md) |
 
 A missing result is not proof that nothing is there. For example, the diagram method recovered 14 of 15 synthetic positive routes, but it did not improve the positive results on the public-image set. [Measurements and misses](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/benchmark/scoped_diagrams/README.md).
 
@@ -92,10 +92,10 @@ A missing result is not proof that nothing is there. For example, the diagram me
 ## Documentation
 
 - [Python and CLI](https://github.com/sathvikc/blindsight/blob/88fc1933fb807e70d9019221ee9bafaf1e1082d5/docs/guides/usage.md): choose modules, set a text budget and inspect crops.
-- [MCP](https://github.com/sathvikc/blindsight/blob/ee0e04d87942ff4bec3a7f38a915e2b032a7aba5/docs/guides/mcp.md): connect a client and request structured measurements.
-- [Exact measurement walkthrough](https://github.com/sathvikc/blindsight/blob/865f5e1d8c50adf50001d17ebcb085aedafa0b86/docs/guides/exact-measurements.md): use colors, runs, seed groups, text and screenshot comparisons together.
+- [MCP](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/guides/mcp.md): connect a client and request structured measurements.
+- [Exact measurement walkthrough](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/guides/exact-measurements.md): use colors, runs, seed groups, text and screenshot comparisons together.
 - [What leaves your machine](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/model-handoff.md): review text, file names and metadata before sharing a descriptor.
-- [All modules](https://github.com/sathvikc/blindsight/blob/95f9c009cd515126dfed4afd34a5888f2db3cdb8/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/5b1bae76226afbbb2db4a786152850764e62be03/docs/README.md).
-- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/5b1bae76226afbbb2db4a786152850764e62be03/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/a24ac3472c940ad6a5a73b8e4327f744acb1746f/AGENTS.md).
+- [All modules](https://github.com/sathvikc/blindsight/blob/95f9c009cd515126dfed4afd34a5888f2db3cdb8/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/README.md).
+- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/AGENTS.md).
 
 [MIT license](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/LICENSE).
