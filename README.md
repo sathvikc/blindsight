@@ -44,7 +44,7 @@ Building from source? Your installer normally supplies the build tools. For an o
 
 | Question | Start here |
 |---|---|
-| Where are these known words? | `locate_text(image, query)` gives bounded observed OCR candidates and word boxes. |
+| Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/2b700e28555592a120e8b09410259e51c841864b/docs/reference/text-locations.md) with bounded OCR candidates and word boxes. |
 | What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/13037712340055b3793368fd0718cc6ed8763d8d/docs/reference/reading-images.md) |
 | Which color appears in this region? | [Measure local color](https://github.com/sathvikc/blindsight/blob/33c29eda6c0dbdc811f4372db9d64215df79009b/docs/reference/color-regions.md); [experimental coarse color grid](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/indexed-color.md) |
 | Does this screenshot contain a patch? Where do two screenshots overlap or differ? | [Locate an image](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/image-location.md), [find repeated patches](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/image-occurrences.md), [measure overlap](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/viewport-overlap.md) or [compare changes](https://github.com/sathvikc/blindsight/blob/c72aac8015adeee9b06208c98e7602c4dba84167/docs/reference/image-changes.md) |
@@ -92,6 +92,6 @@ A missing result is not proof that nothing is there. For example, the diagram me
 - [MCP](https://github.com/sathvikc/blindsight/blob/04c92551cc93ccd144472ff7226962d3b8245479/docs/guides/mcp.md): connect a client and request structured measurements.
 - [What leaves your machine](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/model-handoff.md): review text, file names and metadata before sharing a descriptor.
 - [All modules](https://github.com/sathvikc/blindsight/blob/95f9c009cd515126dfed4afd34a5888f2db3cdb8/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/4192026aa5e74286235e3a7b63bbffa0153afd29/docs/README.md).
-- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/04c92551cc93ccd144472ff7226962d3b8245479/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/04c92551cc93ccd144472ff7226962d3b8245479/AGENTS.md).
+- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/2b700e28555592a120e8b09410259e51c841864b/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/2b700e28555592a120e8b09410259e51c841864b/AGENTS.md).
 
 [MIT license](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/LICENSE).
