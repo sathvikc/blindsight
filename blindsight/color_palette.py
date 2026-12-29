@@ -26,13 +26,15 @@ def _top_indices(values, counts, limit):
         parts = [hot]
         # np.unique gives ascending values. Avoid an unbounded array of all
         # equal-count indices on a high-cardinality image.
-        for start in range(0, len(counts), _TIE_CHUNK):
+        start = 0
+        while remaining:
+            # The K-th threshold guarantees enough ties before exhaustion.
+            assert start < len(counts)
             same = np.flatnonzero(counts[start:start+_TIE_CHUNK] == cutoff)
             take = min(remaining, len(same))
             parts.append(same[:take] + start)
             remaining -= take
-            if not remaining:
-                break
+            start += _TIE_CHUNK
         idx = np.concatenate(parts)
     return idx[np.lexsort((values[idx], -counts[idx]))]
 
