@@ -1,0 +1,297 @@
+{
+  "version": "0.41.0",
+  "deps": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python": "4.14.0.94"
+  },
+  "plans": {
+    "bootstrap-solid-0": {
+      "canonical_sha256": "81b87130aaa4d578efd60bdfa347d8564ba5bd853d68e2c958eabb4a869155a1",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-1": {
+      "canonical_sha256": "ab499e4790d4acf1463728db6b6a32171914e1d4b33049cedf409d36bf1347d9",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-2": {
+      "canonical_sha256": "b587214313a7846aa80e815930a3f1625927a19b01e62053f1faaf92979e0cec",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-3": {
+      "canonical_sha256": "dd9dea41f91a75f6217ea112c7738f33a90c86f1f1f55fb1d3092caab76f37a9",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-4": {
+      "canonical_sha256": "d15fe1c2877ef249486283764b05448124bcdbfceaa497ec5dc6a96b68da20e2",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-5": {
+      "canonical_sha256": "8488028639c152cd716f486d84fcb9660cd83e8b7c50dcbcc738939e7beb692a",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-6": {
+      "canonical_sha256": "137aa6e3d0550d077832d062e45904e81408e2b57a9cc652fba8206a925719a1",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-7": {
+      "canonical_sha256": "95addce412cd1f2fa6a028cefcdfeb1ee5a9fda483acfd34a91f9abb29da59a3",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-8": {
+      "canonical_sha256": "fa47564584ae3d9fd995194762f7ab47f0319df0d7e7351071861ae78f27c78c",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-solid-row": {
+      "canonical_sha256": "2ed866d100af64671e10ee89682b15535ebb2eb17991e6faf991de4c5ce6c766",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-0": {
+      "canonical_sha256": "2b85a46e45ea5019d2f7e9ca33634fad81ec56271a3131ac4d8d3b664752846b",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-1": {
+      "canonical_sha256": "fe1a36e0622d4b43fdf3600973c64d9a87b1d63496fe0a3e10e945cc16be2daf",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-2": {
+      "canonical_sha256": "bec4efb5b95c65af0f462623affdfa60b08fd2272af51e73c317550154d6990b",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-3": {
+      "canonical_sha256": "5451847f1bc82f2fd8ac28f3258125364a3f2bd17409a83485fac0d3db6afdf1",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-4": {
+      "canonical_sha256": "140efc18a12072b61073c528273555dbea07822dea0b03cf043f71f481addd6a",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-5": {
+      "canonical_sha256": "fa6bd2d19cdcd34d89da728f7ca47a2d000ac484e871ec6ee2869163977d0b6a",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-6": {
+      "canonical_sha256": "f3a5dc2ebdcbaf4cf3fa626ffb7f5139d8ce9848527c813178248490c674e6e4",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-7": {
+      "canonical_sha256": "82820151117a40e070975b841b6df157571b2f1e7e647d82f1293ed3b684e912",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "bootstrap-outline-row": {
+      "canonical_sha256": "42e63035ad8bbad4f673124dd8bec0ac1c6cc9ffc41229b363e7a8c0167cca48",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "pico-solid-0": {
+      "canonical_sha256": "7b06cc00ed38993d8cbcf905db47573d3c81c35869fc818aab59743456505a93",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "pico-solid-1": {
+      "canonical_sha256": "386745147d957870d46e7a4e96230add5d72fc64efde48422d2cd8cdfb81430b",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "pico-solid-row": {
+      "canonical_sha256": "da5f91e76e235fabc10e3012662a526c736c7627b456d764781d59ffe98cf3ee",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "pico-outline-0": {
+      "canonical_sha256": "03a440ade06968da588371c75c89284b37ab83a256e66e61745af98fe10193f9",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "pico-outline-1": {
+      "canonical_sha256": "ddbcc39883c7f4f8d9be835b91d1c28b072a8ad7bb3963392318f53615b3dd8a",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "pico-outline-2": {
+      "canonical_sha256": "3635f810e20686b5018b83a57a4fed917cc2bc41022e12422a82102b73e8e96e",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "pico-outline-row": {
+      "canonical_sha256": "fb40d8512fbcc5bffe3d21097ca42fff7680880de3ea6174295e9aca2a95896e",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "stacked-plot": {
+      "canonical_sha256": "a212f90a9bcd0493bcdab0ecca262e7250c4a18bee7d1d7a9707e7a374261638",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "stacked-legend": {
+      "canonical_sha256": "552b84e876d222cc9fdadc48066d654dbc7239176665f299725a639767724c6b",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "swatches-top32": {
+      "canonical_sha256": "f563c2394b5975220240fc325b2f11f23940181c95296d0e722af5b85162e0ae",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "swatches-top16": {
+      "canonical_sha256": "f8dcbe01f56f7c0b77074491ed11c2f9ad61a04ac0e9410af8d818f1f961963d",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "photo": {
+      "canonical_sha256": "45bd39e1e114f0cdb7c5a20df22c8b0b5129e850a14729222c9a9910502814f1",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "dither": {
+      "canonical_sha256": "c78d31641f75140414b28513560e046b688b5e32ae95c7445aea0e174879893c",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "ties16": {
+      "canonical_sha256": "586ba746d5af96b848285aa78176ee344f640d45a16e1c742cf5e827e6b63aee",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "ties32": {
+      "canonical_sha256": "3d2077d6028299c6f6fe6e140566589c09aceefb812ff3da17c4cc9373006dbe",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "rare-top1": {
+      "canonical_sha256": "930876b980f331be0cf8e1cbef698fff39c14d2b7c16d9db8ae3deb3e004a76a",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "one-pixel-crop": {
+      "canonical_sha256": "d7d67ec11af7ae2ccb7d131e3a8dc8a05a50d51b6cadecef3f4a00736e1c57bd",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "alpha": {
+      "canonical_sha256": "872dcbbca64c4194d716593157e5e3849b1ad8b8a2b9f2b3077eadf20662ded3",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "key": {
+      "canonical_sha256": "7eb8dd3c5d6096d37a383336934bf6438d744c517a2adf760b994e68e55ec85e",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "unsupported.tiff": {
+      "canonical_sha256": "12b9ca331bf4505e37b6dd76756b59639ffc3e975824b91de0568900b3142814",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "animated.gif": {
+      "canonical_sha256": "7ec3bfdbb9e0d54a7793ea49b51fb3954b5ed88cd29733008a9a6e1082100057",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "oversize.png": {
+      "canonical_sha256": "26822964cf1b800e117964bb2c156249d2bafcc11193f20405da1365bdee7ea8",
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    }
+  }
+}

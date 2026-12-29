@@ -1,0 +1,62 @@
+{
+  "unsupported.tiff": {
+    "limit": 16,
+    "color_space": "decoded-rgb8",
+    "alpha_canvas": "#ffffff",
+    "coordinate_frame": "decoded-image-pixel-edges",
+    "exif_applied": false,
+    "image_size": [
+      4,
+      4
+    ],
+    "status": "abstain",
+    "reason": "unsupported_format",
+    "colors": [],
+    "measured_pixels": null,
+    "distinct_colors": null,
+    "colors_complete": false,
+    "listed_fraction": null,
+    "omitted_colors": null,
+    "omitted_pixels": null
+  },
+  "animated.gif": {
+    "limit": 16,
+    "color_space": "decoded-rgb8",
+    "alpha_canvas": "#ffffff",
+    "coordinate_frame": "decoded-image-pixel-edges",
+    "exif_applied": false,
+    "image_size": [
+      4,
+      4
+    ],
+    "status": "abstain",
+    "reason": "animated_image",
+    "colors": [],
+    "measured_pixels": null,
+    "distinct_colors": null,
+    "colors_complete": false,
+    "listed_fraction": null,
+    "omitted_colors": null,
+    "omitted_pixels": null
+  },
+  "oversize.png": {
+    "limit": 16,
+    "color_space": "decoded-rgb8",
+    "alpha_canvas": "#ffffff",
+    "coordinate_frame": "decoded-image-pixel-edges",
+    "exif_applied": false,
+    "image_size": [
+      4097,
+      1
+    ],
+    "status": "abstain",
+    "reason": "input_cap",
+    "colors": [],
+    "measured_pixels": null,
+    "distinct_colors": null,
+    "colors_complete": false,
+    "listed_fraction": null,
+    "omitted_colors": null,
+    "omitted_pixels": null
+  }
+}

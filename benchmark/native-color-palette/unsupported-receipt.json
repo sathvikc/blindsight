@@ -1,0 +1,23 @@
+{
+  "unsupported.tiff": {
+    "reason": "unsupported_format",
+    "image_size": [
+      4,
+      4
+    ]
+  },
+  "animated.gif": {
+    "reason": "animated_image",
+    "image_size": [
+      4,
+      4
+    ]
+  },
+  "oversize.png": {
+    "reason": "input_cap",
+    "image_size": [
+      4097,
+      1
+    ]
+  }
+}

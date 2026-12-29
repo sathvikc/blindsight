@@ -1,0 +1,866 @@
+{
+  "sources": {
+    "bootstrap.html": {
+      "url": "https://getbootstrap.com/docs/5.3/components/buttons/",
+      "sha256": "d9c6fdf79643adafd8d52f045cabf5233901cdaf7d371cb2a9c74e3101f8ba57",
+      "bytes": 185936,
+      "credit": "Bootstrap authors; project docs CC BY 3.0, example code MIT"
+    },
+    "pico.html": {
+      "url": "https://picocss.com/docs/button",
+      "sha256": "1f7ba3c0b3184dcc567467e0fa7678375a1ee0e11d144b028b794c61bdcfb368",
+      "bytes": 47913,
+      "credit": "Pico CSS authors; MIT example and CSS"
+    },
+    "swatches.svg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/ColorChart.svg",
+      "sha256": "4447393124a60d19d6682ccd1630e6ef7af5aab55c669267ce9ed0752879b5dd",
+      "bytes": 1512,
+      "credit": "CC0, Wikimedia file source/author credits"
+    },
+    "stacked.svg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Charts_SVG_Example_9_-_Stacked_Bar_Chart.svg",
+      "sha256": "288605da4bfdfd8881ca31213cd1e34cf1fc07573c2f6736afb8880a232ab872",
+      "bytes": 6300,
+      "credit": "CC BY-SA 3.0, Chart SVG documentation example"
+    },
+    "dither.png": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/3-Level_RGB_Palette_Color_Test_Chart_Dither.png",
+      "sha256": "4fad66c0c33cab471bea631a854685d4aa359ceb1160474b7b45a823b9208d04",
+      "bytes": 18128,
+      "credit": "CC0, Wikimedia source"
+    },
+    "photo.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Fruits_and_Vegetables_at_a_Farmers_Market.jpg",
+      "sha256": "a6a19810cf4bde80ad3344262f1f909872a935af6b173c9d54fea9a95e46f262",
+      "bytes": 1025083,
+      "credit": "CC0, Alabama Extension/ACES Bruce Dupree"
+    },
+    "bootstrap.css": {
+      "url": "https://getbootstrap.com/docs/5.3/dist/css/bootstrap.min.css",
+      "sha256": "9caac977a0af0c2229abd397eee3345899c4020da2a1a0b711c1cc543fe3719d",
+      "bytes": 232360,
+      "credit": "Published CSS / MIT license file"
+    },
+    "bootstrap-license": {
+      "url": "https://raw.githubusercontent.com/twbs/bootstrap/v5.3.8/LICENSE",
+      "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+      "bytes": 1093,
+      "credit": "Published CSS / MIT license file"
+    },
+    "pico-main.css": {
+      "url": "https://picocss.com/build/_assets/main-NHSSTHEQ.css",
+      "sha256": "8726d654f3f77251fd14274f8f4a466cbad6d5869dd7c19993ae0ff8a86ff0fb",
+      "bytes": 103061,
+      "credit": "Published CSS / MIT license file"
+    },
+    "pico-docs.css": {
+      "url": "https://picocss.com/build/_assets/docs-X4QYOAQA.css",
+      "sha256": "156c4cca4b6f0a3bbc1e01af07f382729d4cd51b33a48b8dd2cc235043d9375d",
+      "bytes": 20084,
+      "credit": "Published CSS / MIT license file"
+    },
+    "pico-license": {
+      "url": "https://raw.githubusercontent.com/picocss/pico/main/LICENSE.md",
+      "sha256": "afaff063e044233f917b7807dccab022f09dca474f92b642846bee4850655bbf",
+      "bytes": 1066,
+      "credit": "Published CSS / MIT license file"
+    }
+  },
+  "authored_sha256": "4329d621cf2f0bf3d467e7429f86b33fd3d53d348356de7dfa0f2b9aae91e866",
+  "rasters": {
+    "rasters/alpha.png": {
+      "sha256": "10319dffe7d3ee9675d359496eaa5e664d472350e6affc39ddf343b4cf94d9fa",
+      "size": [
+        5,
+        1
+      ],
+      "mode": "RGBA"
+    },
+    "rasters/bootstrap-outline.png": {
+      "sha256": "7ddeccd17440b222c5d1d36b69f017c20899e6daa7795f8f13b70ec8215ac293",
+      "size": [
+        1000,
+        800
+      ],
+      "mode": "RGB"
+    },
+    "rasters/bootstrap-solid.png": {
+      "sha256": "d33466fa8f8e8bb638df20bb7594212e4658dea6eee245d08894eb2554af7084",
+      "size": [
+        1000,
+        800
+      ],
+      "mode": "RGB"
+    },
+    "rasters/dither.png": {
+      "sha256": "2eeb8a7552a100626708727946a7c043f253b7c69c8baacffc6f1cc8cc697ddb",
+      "size": [
+        258,
+        200
+      ],
+      "mode": "RGB"
+    },
+    "rasters/key.png": {
+      "sha256": "aae07a49bafa785fa5293af28e900614e995bd530bc8ad55ee6a2b3d63ccd44e",
+      "size": [
+        5,
+        1
+      ],
+      "mode": "P"
+    },
+    "rasters/photo.png": {
+      "sha256": "6b126d37e7666ab9058698e3452d511724b0a465f18140f3f976ce1ea84b890f",
+      "size": [
+        1504,
+        2256
+      ],
+      "mode": "RGB"
+    },
+    "rasters/pico-outline.png": {
+      "sha256": "632571ac2ad9b408a34ee3793bdfe26ac5423ae4e81985bdf6bf32af92987268",
+      "size": [
+        1000,
+        800
+      ],
+      "mode": "RGB"
+    },
+    "rasters/pico-solid.png": {
+      "sha256": "8e6bf7fe6fc3e826dd63b2932dfe34ffd4875f2bbc4308ebe7ff7f1d2421dc00",
+      "size": [
+        1000,
+        800
+      ],
+      "mode": "RGB"
+    },
+    "rasters/rare.png": {
+      "sha256": "275c233b67dc8848060e16a1701ad88b502cb708af6e88b7b1282d5a79c29f9f",
+      "size": [
+        16,
+        16
+      ],
+      "mode": "RGB"
+    },
+    "rasters/stacked.png": {
+      "sha256": "6575b82377d7391d872ce298f1e136133a4e2c70a579d88b12f7fb06beb4e5c2",
+      "size": [
+        692,
+        395
+      ],
+      "mode": "RGB"
+    },
+    "rasters/swatches.png": {
+      "sha256": "af4f95ee800f7a310c2c2f09e98e0560cb86201fe315813cf87900011bf91f41",
+      "size": [
+        610,
+        410
+      ],
+      "mode": "RGB"
+    },
+    "rasters/ties.png": {
+      "sha256": "9ec5383369de00ad556e9a5b10eb009a119a5458246f345352706d14002aaafb",
+      "size": [
+        32,
+        1
+      ],
+      "mode": "RGB"
+    }
+  },
+  "unsupported": {
+    "unsupported.tiff": "d03c41c4034d3207b6e93758caf567e2ef9b230a3cd4cae5ab9799b7ed2d7e3c",
+    "animated.gif": "1a7a54ebb335e56b033224880d3c13e619322a695b5d4c8a9160a999074676c4",
+    "oversize.png": "c7e36d354986994273127010e7f902ddfdf7874e054a4550439bc6579d725993"
+  },
+  "plans": [
+    {
+      "id": "bootstrap-solid-0",
+      "source": "bootstrap-solid",
+      "box": [
+        20,
+        20,
+        106,
+        58
+      ],
+      "targets": [
+        "#0d6efd",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-1",
+      "source": "bootstrap-solid",
+      "box": [
+        109,
+        20,
+        214,
+        58
+      ],
+      "targets": [
+        "#6c757d",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-2",
+      "source": "bootstrap-solid",
+      "box": [
+        218,
+        20,
+        303,
+        58
+      ],
+      "targets": [
+        "#198754",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-3",
+      "source": "bootstrap-solid",
+      "box": [
+        306,
+        20,
+        389,
+        58
+      ],
+      "targets": [
+        "#dc3545",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-4",
+      "source": "bootstrap-solid",
+      "box": [
+        392,
+        20,
+        483,
+        58
+      ],
+      "targets": [
+        "#000000",
+        "#ffc107"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-5",
+      "source": "bootstrap-solid",
+      "box": [
+        486,
+        20,
+        544,
+        58
+      ],
+      "targets": [
+        "#000000",
+        "#0dcaf0"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-6",
+      "source": "bootstrap-solid",
+      "box": [
+        547,
+        20,
+        612,
+        58
+      ],
+      "targets": [
+        "#000000",
+        "#f8f9fa"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-7",
+      "source": "bootstrap-solid",
+      "box": [
+        615,
+        20,
+        678,
+        58
+      ],
+      "targets": [
+        "#212529",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-8",
+      "source": "bootstrap-solid",
+      "box": [
+        681,
+        20,
+        739,
+        58
+      ],
+      "targets": [
+        "#0d6efd",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-solid-row",
+      "source": "bootstrap-solid",
+      "box": [
+        20,
+        20,
+        739,
+        58
+      ],
+      "targets": [
+        "#000000",
+        "#0d6efd",
+        "#0dcaf0",
+        "#198754",
+        "#212529",
+        "#6c757d",
+        "#dc3545",
+        "#f8f9fa",
+        "#ffc107",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "All authored buttons in actual example row, same computed color targets; caller crop encompasses entire group."
+    },
+    {
+      "id": "bootstrap-outline-0",
+      "source": "bootstrap-outline",
+      "box": [
+        20,
+        20,
+        106,
+        58
+      ],
+      "targets": [
+        "#0d6efd",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-1",
+      "source": "bootstrap-outline",
+      "box": [
+        109,
+        20,
+        214,
+        58
+      ],
+      "targets": [
+        "#6c757d",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-2",
+      "source": "bootstrap-outline",
+      "box": [
+        218,
+        20,
+        303,
+        58
+      ],
+      "targets": [
+        "#198754",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-3",
+      "source": "bootstrap-outline",
+      "box": [
+        306,
+        20,
+        389,
+        58
+      ],
+      "targets": [
+        "#dc3545",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-4",
+      "source": "bootstrap-outline",
+      "box": [
+        392,
+        20,
+        483,
+        58
+      ],
+      "targets": [
+        "#ffc107",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-5",
+      "source": "bootstrap-outline",
+      "box": [
+        486,
+        20,
+        544,
+        58
+      ],
+      "targets": [
+        "#0dcaf0",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-6",
+      "source": "bootstrap-outline",
+      "box": [
+        547,
+        20,
+        612,
+        58
+      ],
+      "targets": [
+        "#f8f9fa",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-7",
+      "source": "bootstrap-outline",
+      "box": [
+        615,
+        20,
+        678,
+        58
+      ],
+      "targets": [
+        "#212529",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "bootstrap-outline-row",
+      "source": "bootstrap-outline",
+      "box": [
+        20,
+        20,
+        678,
+        58
+      ],
+      "targets": [
+        "#0d6efd",
+        "#0dcaf0",
+        "#198754",
+        "#212529",
+        "#6c757d",
+        "#dc3545",
+        "#f8f9fa",
+        "#ffc107",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "All authored buttons in actual example row, same computed color targets; caller crop encompasses entire group."
+    },
+    {
+      "id": "pico-solid-0",
+      "source": "pico-solid",
+      "box": [
+        20,
+        20,
+        461,
+        76
+      ],
+      "targets": [
+        "#525f7a",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "pico-solid-1",
+      "source": "pico-solid",
+      "box": [
+        479,
+        20,
+        920,
+        76
+      ],
+      "targets": [
+        "#181c25",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "pico-solid-row",
+      "source": "pico-solid",
+      "box": [
+        20,
+        20,
+        920,
+        76
+      ],
+      "targets": [
+        "#181c25",
+        "#525f7a",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "All authored buttons in actual example row, same computed color targets; caller crop encompasses entire group."
+    },
+    {
+      "id": "pico-outline-0",
+      "source": "pico-outline",
+      "box": [
+        20,
+        20,
+        308,
+        76
+      ],
+      "targets": [
+        "#0172ad",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "pico-outline-1",
+      "source": "pico-outline",
+      "box": [
+        326,
+        20,
+        614,
+        76
+      ],
+      "targets": [
+        "#5d6b89",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "pico-outline-2",
+      "source": "pico-outline",
+      "box": [
+        632,
+        20,
+        920,
+        76
+      ],
+      "targets": [
+        "#181c25",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual published button, literal computed opaque RGB color/background/border; crop outward to integer DOM bounds."
+    },
+    {
+      "id": "pico-outline-row",
+      "source": "pico-outline",
+      "box": [
+        20,
+        20,
+        920,
+        76
+      ],
+      "targets": [
+        "#0172ad",
+        "#181c25",
+        "#5d6b89",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "All authored buttons in actual example row, same computed color targets; caller crop encompasses entire group."
+    },
+    {
+      "id": "stacked-plot",
+      "source": "stacked",
+      "box": [
+        79,
+        12,
+        529,
+        362
+      ],
+      "targets": [
+        "#0000ff",
+        "#00c000"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Actual authored series1/series2 fills and plot enclosure, no chart semantics."
+    },
+    {
+      "id": "stacked-legend",
+      "source": "stacked",
+      "box": [
+        563,
+        47,
+        686,
+        101
+      ],
+      "targets": [
+        "#000000",
+        "#0000ff",
+        "#00c000",
+        "#ffffff"
+      ],
+      "limit": 16,
+      "kind": "real",
+      "basis": "Source legend fill swatches and white legend panel/black text as literal candidate colors."
+    },
+    {
+      "id": "swatches-top32",
+      "source": "swatches",
+      "box": [
+        0,
+        0,
+        610,
+        410
+      ],
+      "targets": [
+        "#000000",
+        "#0885a1",
+        "#343434",
+        "#383d96",
+        "#469449",
+        "#505ba6",
+        "#555555",
+        "#576c43",
+        "#5e3c6c",
+        "#627a9d",
+        "#67bdaa",
+        "#735244",
+        "#7a7a79",
+        "#8580b1",
+        "#9dbc40",
+        "#a0a0a0",
+        "#af363c",
+        "#bb5695",
+        "#c15a63",
+        "#c29682",
+        "#c8c8c8",
+        "#d67e2c",
+        "#e0a340",
+        "#e7c71f",
+        "#f3f3f2"
+      ],
+      "limit": 32,
+      "kind": "real",
+      "basis": "All 24 equally sized source swatches + background; explicit cap accommodates 25 known possible colors."
+    },
+    {
+      "id": "swatches-top16",
+      "source": "swatches",
+      "box": [
+        0,
+        0,
+        610,
+        410
+      ],
+      "targets": [
+        "#000000",
+        "#0885a1",
+        "#343434",
+        "#383d96",
+        "#469449",
+        "#505ba6",
+        "#555555",
+        "#576c43",
+        "#5e3c6c",
+        "#627a9d",
+        "#67bdaa",
+        "#735244",
+        "#7a7a79",
+        "#8580b1",
+        "#9dbc40",
+        "#a0a0a0",
+        "#af363c",
+        "#bb5695",
+        "#c15a63",
+        "#c29682",
+        "#c8c8c8",
+        "#d67e2c",
+        "#e0a340",
+        "#e7c71f",
+        "#f3f3f2"
+      ],
+      "limit": 16,
+      "kind": "cap_control",
+      "basis": "Same actual swatches, explicit smaller list; deterministic partial ties not a semantic palette."
+    },
+    {
+      "id": "photo",
+      "source": "photo",
+      "box": [
+        0,
+        0,
+        1504,
+        2256
+      ],
+      "targets": [],
+      "limit": 16,
+      "kind": "real_control",
+      "basis": "Actual licensed photograph/dithered test. No declared semantic targets; exact sample distribution only."
+    },
+    {
+      "id": "dither",
+      "source": "dither",
+      "box": [
+        0,
+        0,
+        258,
+        200
+      ],
+      "targets": [],
+      "limit": 16,
+      "kind": "real_control",
+      "basis": "Actual licensed photograph/dithered test. No declared semantic targets; exact sample distribution only."
+    },
+    {
+      "id": "ties16",
+      "source": "ties",
+      "box": [
+        0,
+        0,
+        32,
+        1
+      ],
+      "targets": [],
+      "limit": 16,
+      "kind": "synthetic",
+      "basis": "32 exact equally frequent values, input reverse order, tie must use ascending packed RGB."
+    },
+    {
+      "id": "ties32",
+      "source": "ties",
+      "box": [
+        0,
+        0,
+        32,
+        1
+      ],
+      "targets": [],
+      "limit": 32,
+      "kind": "synthetic",
+      "basis": "All colors complete."
+    },
+    {
+      "id": "rare-top1",
+      "source": "rare",
+      "box": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "targets": [],
+      "limit": 1,
+      "kind": "synthetic",
+      "basis": "Two omitted exact colors, three omitted pixels."
+    },
+    {
+      "id": "one-pixel-crop",
+      "source": "rare",
+      "box": [
+        15,
+        15,
+        16,
+        16
+      ],
+      "targets": [
+        "#05c802"
+      ],
+      "limit": 16,
+      "kind": "synthetic",
+      "basis": "1\u00d71 native crop; baseline ordinary descriptor minimum 4\u00d74 may refuse."
+    },
+    {
+      "id": "alpha",
+      "source": "alpha",
+      "box": [
+        0,
+        0,
+        5,
+        1
+      ],
+      "targets": [],
+      "limit": 16,
+      "kind": "synthetic",
+      "basis": "Transparent black and red both white; half-alpha red white-matted."
+    },
+    {
+      "id": "key",
+      "source": "key",
+      "box": [
+        0,
+        0,
+        5,
+        1
+      ],
+      "targets": [],
+      "limit": 16,
+      "kind": "synthetic",
+      "basis": "Explicit palette alpha table, duplicate palette RGB entries with different alpha."
+    }
+  ]
+}
