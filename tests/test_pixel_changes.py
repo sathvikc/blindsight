@@ -560,3 +560,155 @@ def test_channel_tolerance_cli_mcp_and_schema(tmp_path,capsys):
     jsonschema.validate({**raw,"channel_tolerance":0},input_schema)
     for invalid in ({**raw,"sample_mode":"gray16","channel_tolerance":0},{**raw,"channel_tolerance":255},{**raw,"channel_tolerance":None}):
         with pytest.raises(jsonschema.ValidationError):jsonschema.validate(invalid,input_schema)
+
+
+def _large_crop(size,box):
+    w,h=size
+    return [box[0]/w,box[1]/h,box[2]/w,box[3]/h]
+
+
+@pytest.mark.parametrize("fmt",["png","jpg"])
+def test_large_native_rgb8_crop_exact_with_tolerance_and_provenance(tmp_path,fmt):
+    size=(3840,2160);box=[3000,2000,3008,2008]
+    a=Image.new("RGB",size,(10,20,30));b=a.copy()
+    b.paste((10,22,30),(3000,2000,3003,2003))
+    b.paste((255,20,30),(3006,2006,3008,2008))
+    p=save(tmp_path,a,'a.'+fmt);q=save(tmp_path,b,'b.'+fmt)
+    with Image.open(p) as im:before=np.asarray(im.crop(box).convert("RGB"))
+    with Image.open(q) as im:after=np.asarray(im.crop(box).convert("RGB"))
+    delta=np.abs(before.astype(np.int16)-after.astype(np.int16)).max(axis=2)
+    for t in (None,0,2,16,254):
+        r=compare_pixel_changes(p,q,crop=_large_crop(size,box),channel_tolerance=t);schema(r)
+        assert r["first_size"]==r["second_size"]==list(size)
+        assert r["coordinate_frame"]=="crop-local-decoded-image-pixel-edges"
+        assert r["region"]=={"original_width":3840,"original_height":2160,"box_pixels":box}
+        assert r["image_size"]==[8,8] and r["changed_pixels"]==int((delta>(t or 0)).sum())
+        assert r["changed_fraction"]==r["changed_pixels"]/64
+        assert ("channel_tolerance" in r)==(t is not None)
+        assert compare_pixel_changes(q,p,crop=_large_crop(size,box),channel_tolerance=t)==r
+    old=compare_pixel_changes(p,q);schema(old)
+    assert old["reason"]=="input_cap" and old["changed_pixels"] is None
+
+
+def test_large_native_crop_actual_exact_source_and_roi_limits(tmp_path,monkeypatch):
+    from PIL import ImageFile
+    size=(4000,2250)
+    p=save(tmp_path,Image.new("RGB",size,(1,2,3)));q=save(tmp_path,Image.new("RGB",size,(1,2,4)),"b.png")
+    r=compare_pixel_changes(p,q,crop=_large_crop(size,[0,0,2000,2000]))
+    schema(r)
+    assert r["changed_pixels"]==4_000_000 and r["components"]==1
+    assert r["regions"]==[{"box_pixels":[0,0,2000,2000],"pixels":4_000_000,"bbox":[0,0,1,1]}]
+    loads=[]
+    real=ImageFile.ImageFile.load
+    def spy(self,*args,**kw):loads.append(self.size);return real(self,*args,**kw)
+    monkeypatch.setattr(ImageFile.ImageFile,"load",spy)
+    for box in ([0,0,2000,2001],[0,0,4000,2250]):
+        r=compare_pixel_changes(p,q,crop=_large_crop(size,box),channel_tolerance=16);schema(r)
+        assert r["status"]=="abstain" and r["reason"]=="crop_cap" and r["changed_pixels"] is None
+        assert r["first_size"]==r["second_size"]==list(size) and r["channel_tolerance"]==16
+        assert "region" not in r and loads==[]
+        assert "Choose a smaller region" in pixel_changes.render_pixel_changes(r)
+    with monkeypatch.context() as m:
+        m.setattr(color_regions,"_crop_box",lambda *a:[0,0,4001,1])
+        with pytest.raises(ValueError,match="outside native source bounds"):
+            compare_pixel_changes(p,q,crop=[0,0,.5,.5])
+        assert loads==[]
+
+
+def _header_only_png(path,size,depth=8,color_type=2):
+    def chunk(tag,data):
+        return struct.pack(">I",len(data))+tag+data+struct.pack(">I",zlib.crc32(tag+data)&0xffffffff)
+    w,h=size
+    path.write_bytes(b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">2I5B",w,h,depth,color_type,0,0,0))+
+                     chunk(b"IDAT",zlib.compress(b"\0"))+chunk(b"IEND",b""))
+    return path
+
+
+def test_large_native_crop_preflight_source_boundaries(tmp_path,monkeypatch):
+    from PIL import ImageFile
+    from blindsight import measure_color_regions
+    size=(4000,2250);crop=_large_crop(size,[0,0,1,1])
+    p=save(tmp_path,Image.new("RGB",size,"white"))
+    over=_header_only_png(tmp_path/"over.png",(4000,2251))
+    side=_header_only_png(tmp_path/"side.png",(4097,10))
+    depth=_header_only_png(tmp_path/"depth.png",size,16,2)
+    gray=_header_only_png(tmp_path/"gray16.png",size,16,0)
+    different=save(tmp_path,Image.new("RGB",(4000,2249),"white"),"different.png")
+    small=save(tmp_path,Image.new("RGB",(4,4),"white"),"small.png")
+    webp=save(tmp_path,Image.new("RGB",size,"white"),"large.webp",lossless=True)
+    gif=save(tmp_path,Image.new("P",size,1),"large.gif")
+    anim=save(tmp_path,Image.new("RGB",size,"white"),"anim.png",save_all=True,
+              append_images=[Image.new("RGB",size,"black")],duration=100)
+    too_big=tmp_path/"bytes.png"
+    with too_big.open("wb") as f:
+        f.write(b"not png");f.seek(32*1024*1024);f.write(b"\0")
+    loads=[];real=ImageFile.ImageFile.load
+    def spy(self,*args,**kw):loads.append(self.size);return real(self,*args,**kw)
+    monkeypatch.setattr(ImageFile.ImageFile,"load",spy)
+    for first,second,expected,source,mode in (
+        (small,over,"input_cap","second","rgb8"),(p,over,"input_cap","first","rgb8"),(side,p,"input_cap","first","rgb8"),
+        (p,depth,"unsupported_sample_depth","second","rgb8"),(gray,gray,"input_cap","first","gray16"),
+        (p,webp,"input_cap","first","rgb8"),(gif,p,"input_cap","first","rgb8"),
+        (p,anim,"animated_image","second","rgb8"),(too_big,p,"source_bytes_cap","first","rgb8"),
+        (p,different,"input_cap","first","rgb8")):
+        r=compare_pixel_changes(first,second,crop=crop,sample_mode=mode);schema(r)
+        assert r["reason"]==expected and r.get("reason_source")==source and r["status"]=="abstain"
+        assert r["changed_pixels"] is None and loads==[]
+    assert measure_color_regions(p,"#ffffff",crop=crop)["reason"]=="input_cap" and loads==[]
+    monkeypatch.setattr(Image,"MAX_IMAGE_PIXELS",8_999_999)
+    with pytest.warns(Image.DecompressionBombWarning),pytest.raises(ValueError,match="exceeds 8999999 pixels"):
+        compare_pixel_changes(p,p,crop=crop)
+    assert loads==[]
+
+
+@pytest.mark.parametrize("mode",["RGBA","LA","L","P"])
+def test_large_crop_whole_source_alpha_key_outside_roi_is_not_ignored(tmp_path,mode):
+    size=(2001,2000);box=[100,100,103,103];kwargs={}
+    if mode=="RGBA":
+        a=Image.new(mode,size,(10,20,30,255));bad=(10,20,30,254)
+    elif mode=="LA":
+        a=Image.new(mode,size,(10,255));bad=(10,254)
+    elif mode=="L":
+        a=Image.new(mode,size,10);kwargs={"transparency":0};bad=0
+    else:
+        a=Image.new(mode,size,1);a.putpalette([0,0,0,10,20,30]+[0]*762)
+        kwargs={"transparency":0};bad=0
+    p=save(tmp_path,a,**kwargs);b=a.copy();b.putpixel((0,0),bad);q=save(tmp_path,b,"b.png",**kwargs)
+    crop=_large_crop(size,box)
+    positive=compare_pixel_changes(p,p,crop=crop);schema(positive)
+    assert positive["changed_pixels"]==0 and positive["image_size"]==[3,3]
+    for first,second,source in ((p,q,"second"),(q,p,"first")):
+        r=compare_pixel_changes(first,second,crop=crop,channel_tolerance=16);schema(r)
+        assert r["status"]=="abstain" and r["reason"]=="nonopaque_image" and r["reason_source"]==source
+        assert r["changed_pixels"] is None and r["channel_tolerance"]==16
+
+
+def test_large_crop_native_orientation_and_sequential_release(tmp_path,monkeypatch):
+    size=(2001,2000);crop=_large_crop(size,[100,100,103,103])
+    a=Image.new("RGB",size,(10,20,30));exif=Image.Exif();exif[274]=6
+    p=save(tmp_path,a,"a.jpg",quality=95);q=save(tmp_path,a,"b.jpg",quality=95,exif=exif)
+    images=[];original=pixel_changes._opaque_rgb
+    def spy(im,sz,*,box=None):
+        assert box==(100,100,103,103)
+        if images:
+            with pytest.raises(ValueError):_ = images[0].im
+        images.append(im)
+        return original(im,sz,box=box)
+    monkeypatch.setattr(pixel_changes,"_opaque_rgb",spy)
+    r=compare_pixel_changes(p,q,crop=crop);schema(r)
+    assert len(images)==2 and r["changed_pixels"]==0 and r["first_size"]==list(size)
+    assert r["exif_applied"] is False
+
+
+def test_large_crop_cli_mcp_and_invalid_crop_before_paths(tmp_path,capsys,monkeypatch):
+    size=(2001,2000);box=[100,100,103,103];crop=_large_crop(size,box)
+    p=save(tmp_path,Image.new("RGB",size,"black"));q=save(tmp_path,Image.new("RGB",size,"white"),"b.png")
+    expected=compare_pixel_changes(p,q,crop=crop,channel_tolerance=16);schema(expected)
+    assert main([str(p),"--compare-pixels-to",str(q),"--crop",*map(str,crop),"--pixel-channel-tolerance","16","-f","json"])==0
+    assert json.loads(capsys.readouterr().out)==expected
+    r=call({"first":str(p),"second":str(q),"crop":crop,"channel_tolerance":16,"format":"json"})
+    assert not r["isError"] and json.loads(r["content"][0]["text"])==expected
+    def fail(*args,**kwargs):pytest.fail("invalid crop reached source path")
+    monkeypatch.setattr(color_regions,"_native_path",fail)
+    with pytest.raises(ValueError,match="between 0 and 1"):
+        compare_pixel_changes("missing","missing",crop=[0,0,1.001,1])

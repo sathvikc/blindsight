@@ -1,0 +1,38 @@
+gray-key [10, 10, 250, 150] 1 130.27734375
+palette-key [10, 10, 250, 150] 0 130.33203125
+gray-jpeg [0, 0, 2000, 2000] 0 166.57421875
+gray1 [0, 0, 2000, 2000] 0 166.234375
+gray1 [0, 0, 2000, 2000] 2 166.2734375
+gray1 [10, 10, 250, 150] 1 87.8203125
+palette-key [10, 10, 250, 150] 1 130.3046875
+gray1 [10, 10, 250, 150] 0 87.80078125
+gray-key [10, 10, 250, 150] 2 130.3828125
+gray-alpha [10, 10, 250, 150] 1 156.09375
+gray-alpha [0, 0, 2000, 2000] 0 207.375
+gray1 [0, 0, 2000, 2000] 1 166.2890625
+palette-key [0, 0, 2000, 2000] 0 175.27734375
+gray-key [0, 0, 2000, 2000] 1 175.29296875
+gray-alpha [0, 0, 2000, 2000] 1 207.3828125
+gray1 [10, 10, 250, 150] 2 87.82421875
+gray-key [0, 0, 2000, 2000] 0 175.359375
+gray-jpeg [0, 0, 2000, 2000] 1 166.40234375
+palette-key [0, 0, 2000, 2000] 2 175.26953125
+gray-key [0, 0, 2000, 2000] 2 175.33984375
+gray-alpha [0, 0, 2000, 2000] 2 207.36328125
+palette-key [10, 10, 250, 150] 2 130.3515625
+gray-alpha [10, 10, 250, 150] 0 156.1484375
+gray-jpeg [10, 10, 250, 150] 0 88.30078125
+gray-jpeg [10, 10, 250, 150] 1 88.30859375
+gray-key [10, 10, 250, 150] 0 130.33203125
+gray-jpeg [0, 0, 2000, 2000] 2 166.4375
+gray-alpha [10, 10, 250, 150] 2 156.14453125
+palette-key [0, 0, 2000, 2000] 1 175.29296875
+gray-jpeg [10, 10, 250, 150] 2 88.28515625
+control rgb16-rejected unsupported_sample_depth 0
+control webp-large-abstain unsupported_large_source_format 0
+control gif-large-abstain unsupported_large_source_format 0
+Traceback (most recent call last):
+  File "roi4k-study/extra-review.py", line 38, in <module>
+    r=run({**plan,'method':'candidate'});v=r['result'];why=v.get('reason',v.get('status') if v.get('status')=='error' else None);assert why==plan['reason'],(plan,r)
+                                                                                                                                        ^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'case': 'out-of-range-box', 'a': 'pure-retina-base.png', 'b': 'pure-retina-text.png', 'crop': [0, 0, 3841, 1], 'reason': 'error'}, {'plan': {'case': 'out-of-range-box', 'a': 'pure-retina-base.png', 'b': 'pure-retina-text.png', 'crop': [0, 0, 3841, 1], 'reason': 'error', 'method': 'candidate'}, 'pre': {'VmRSS': 77052, 'VmHWM': 77052}, 'post': {'VmRSS': 111804, 'VmHWM': 111804}, 'ms': 194.90240599770914, 'result': {'status': 'compared', 'image_size': [3841, 1], 'region': {'original_width': 3840, 'original_height': 2160, 'box_pixels': [0, 0, 3841, 1]}, 'changed_pixels': 0, 'components': 0, 'regions_complete': True, 'regions': [], 'changed_fraction': 0.0}, 'digest': 'e4c01117c188a71473e2a149dede35355eb52c8256aea2cd613fd9162853d5c8', 'opencv_threads': 9, 'decoder_load_invocations': [['PNG', [3840, 2160]], ['PNG', [3840, 2160]], ['PNG', [3840, 2160]], ['PNG', [3840, 2160]], ['PNG', [3840, 2160]], ['PNG', [3840, 2160]]]})

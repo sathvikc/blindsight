@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.45.0] — Unreleased
+
+### Added
+
+- Compare an explicit region of a matching native RGB8 PNG/JPEG pair whose originals have up to 9,000,000 pixels each (such as a 4K screenshot). The original byte/side and 4,000,000 measured-pixel crop bounds remain. Decode and validate each entire source sequentially, including opacity outside the crop; preserve original pixel provenance without separate exported crops. Full comparisons, gray16, GIF/WebP and other native measurements keep the previous source cap.
+
 ## [0.44.0] — Unreleased
 
 ### Added

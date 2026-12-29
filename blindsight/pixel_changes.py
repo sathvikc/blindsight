@@ -19,10 +19,12 @@ from .crop_extraction import validate_crop
 _MODES = {"1", "L", "LA", "P", "RGB", "RGBA"}
 _GRAY16_MODES = {"I", "I;16", "I;16L", "I;16B", "I;16N"}
 SAMPLE_MODES = ("rgb8", "gray16")
+_MAX_RGB8_CROP_SOURCE_PIXELS = 9_000_000
 
 
-def _header_reason(image, sample_mode="rgb8"):
-    reason = color_regions._native_header_reason(image)
+def _header_reason(image, sample_mode="rgb8", *, large_crop=False):
+    reason = color_regions._native_header_reason(image,
+        max_pixels=_MAX_RGB8_CROP_SOURCE_PIXELS if large_crop else None)
     if reason is not None:
         return reason
     if sample_mode == "gray16":
@@ -45,7 +47,7 @@ def _header_reason(image, sample_mode="rgb8"):
     return None
 
 
-def _opaque_rgb(image, size):
+def _opaque_rgb(image, size, *, box=None):
     gray_key, _, frame_scope = load_measured_source(image, coordinate_frame="native")
     if frame_scope is not None:
         return None, "animated_image"
@@ -57,8 +59,14 @@ def _opaque_rgb(image, size):
         rgba = visual_rgba(image, gray_key)
         if rgba.getchannel("A").getextrema() != (255, 255):
             return None, "nonopaque_image"
-        return np.asarray(rgba.convert("RGB")), None
-    return np.asarray(image.convert("RGB")), None
+        visual = rgba
+    else:
+        visual = image
+    # Opacity and decoded size are verified for the whole source, even when
+    # only a small ROI is needed. Pillow still decodes the original image.
+    if box is not None:
+        visual = visual.crop(box)
+    return np.asarray(visual.convert("RGB")), None
 
 
 
@@ -175,7 +183,9 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
     The caller must already know these coordinates correspond. Never aligns,
     resizes, applies EXIF/profile conversion, or chooses an alpha canvas.
     Optional normalized crop edges apply to both original rasters. Source
-    limits apply before cropping. A component cap withholds boxes, not exact
+    limits apply before cropping. Explicit RGB8 PNG/JPEG crops admit up to
+    9M source pixels and 4M measured pixels; both sources are fully decoded.
+    A component cap withholds boxes, not exact
     counts. Default equality compares decoded RGB8 pixels; explicit gray16
     mode compares retained unsigned grayscale PNG16 samples without reduction.
     Optional RGB8 channel_tolerance (0–254) counts a pixel only when any
@@ -208,27 +218,45 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
     with Image.open(paths[0]) as a, Image.open(paths[1]) as b:
         first_size, second_size = a.size, b.size
         base.update(first_size=list(first_size), second_size=list(second_size))
+        # Only the matching, explicitly cropped RGB8 PNG/JPEG pair can use
+        # the wider source limit. Every other pair keeps the old header cap
+        # and refusal precedence, including mismatched dimensions.
+        large_roi = (crop is not None and sample_mode == "rgb8" and first_size == second_size
+                     and first_size[0]*first_size[1] > color_regions._MAX_PIXELS
+                     and a.format in ("PNG", "JPEG") and b.format in ("PNG", "JPEG"))
         for name, image in zip(names, (a, b)):
-            reason = _header_reason(image, sample_mode)
+            reason = _header_reason(image, sample_mode, large_crop=large_roi)
             if reason is not None:
                 return _abstain(base, reason, name)
         if first_size != second_size:
             return _abstain(base, "different_dimensions")
         w, h = first_size
         box = color_regions._crop_box(crop, w, h) if crop is not None else None
+        if large_roi:
+            x0, y0, x1, y1 = box
+            if not (0 <= x0 < x1 <= w and 0 <= y0 < y1 <= h):
+                raise ValueError("crop box lies outside native source bounds")
+            if (x1-x0)*(y1-y0) > color_regions._MAX_PIXELS:
+                return _abstain(base, "crop_cap")
         if sample_mode == "gray16":
             for image in (a, b):
                 _validate_gray16_png(image)
         load = _opaque_gray16 if sample_mode == "gray16" else _opaque_rgb
-        left, reason = load(a, first_size)
+        options = {"box": box} if large_roi else {}
+        left, reason = load(a, first_size, **options)
         if reason is not None:
             return _abstain(base, reason, "first")
-        right, reason = load(b, second_size)
+        if large_roi:
+            a.close()
+        right, reason = load(b, second_size, **options)
         if reason is not None:
             return _abstain(base, reason, "second")
+        if large_roi:
+            b.close()
         if box is not None:
-            x0, y0, x1, y1 = box
-            left, right = left[y0:y1, x0:x1], right[y0:y1, x0:x1]
+            if not large_roi:
+                x0, y0, x1, y1 = box
+                left, right = left[y0:y1, x0:x1], right[y0:y1, x0:x1]
             base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
             base["region"] = {"original_width": w, "original_height": h, "box_pixels": list(box)}
         base["image_size"] = [left.shape[1], left.shape[0]]
@@ -261,6 +289,8 @@ def render_pixel_changes(result: dict[str, Any]) -> str:
     if result["status"] == "abstain":
         source = result.get("reason_source")
         lines.append(f"Not measured: {result['reason']}" + (f" ({source} image)" if source else ""))
+        if result["reason"] == "crop_cap":
+            lines.append("Choose a smaller region (at most 4,000,000 native pixels).")
     else:
         w, h = result["image_size"]
         lines.append(f"Measured {w}x{h}: {result['changed_pixels']} changed pixels ({result['changed_fraction']:.2%}), {result['components']} components")

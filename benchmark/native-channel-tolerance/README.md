@@ -66,7 +66,9 @@ python tolerance-study/mask-timing.py
 python tolerance-study/make-proof.py
 ```
 
-The split full-result files concatenate in manifest order to reconstruct the original JSON array. The feature adds no alignment, decoder formats, alpha fallback, dependencies or default threshold. ## Actual installed 0.44.0
+The split full-result files concatenate in manifest order to reconstruct the original JSON array. The feature adds no alignment, decoder formats, alpha fallback, dependencies or default threshold.
+
+## Actual installed 0.44.0
 
 Fresh local wheel, Python3.12.16, NumPy2.6.0, Pillow13.0.0 and OpenCV4.14.0.94. All126 frozen full plans match the older default and every frozen threshold's precise count, fraction, cap and complete box list. Ten calls per plan: omitted, explicit0, seven positive frozen thresholds and extra254. All108 known ROI plans repeat the old exact result and eight threshold counts/provenance. In addition, independent SciPy reconstruction matches full returned payload hashes for every extra254 case and all864 ROI threshold cases (990 extra geometry checks). No old default output changes.
 

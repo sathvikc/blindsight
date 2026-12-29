@@ -127,11 +127,12 @@ def _native_path(source):
     return file
 
 
-def _native_header_reason(image):
+def _native_header_reason(image, *, max_pixels=None):
     if image.format not in _FORMATS:
         return "unsupported_format"
     w, h = image.size
-    if max(w, h) > _MAX_SIDE or w*h > _MAX_PIXELS:
+    limit = _MAX_PIXELS if max_pixels is None else max_pixels
+    if max(w, h) > _MAX_SIDE or w*h > limit:
         return "input_cap"
     return animation_abstention_reason(image)
 

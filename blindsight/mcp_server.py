@@ -350,6 +350,7 @@ _TOOLS: list[dict[str, Any]] = [
             "in two equal-size local opaque still rasters. Caller must already know "
             "the coordinates correspond. Optional same normalized crop; boxes are crop-local. "
             "Optional RGB8 channel_tolerance 0–254 counts any channel difference greater than it. "
+            "Explicit RGB8 PNG/JPEG crops allow up to 9M original and 4M measured pixels; full decode. "
             "No alignment, resize, alpha canvas, perceptual or semantic equality."
         ),
         "inputSchema": {

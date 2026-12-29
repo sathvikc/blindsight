@@ -1,0 +1,185 @@
+{
+  "base_freeze_sha256": "7e5cde9f95ae688de6b7f1f61c0b31a39bef35262ab4abc05b5b545d25fcd4fd",
+  "controls": [
+    {
+      "id": "pure-base-jpeg95",
+      "file": "pure-retina-base-jpeg95.jpg",
+      "sha256": "b765db5c209c052cd11d1e1f4ff13972a68718e99b1df8ea9ad8225d288648d2",
+      "bytes": 784615,
+      "size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        39,
+        88,
+        261,
+        172
+      ]
+    },
+    {
+      "id": "pure-text-jpeg95",
+      "file": "pure-retina-text-jpeg95.jpg",
+      "sha256": "1a68035611259a95c13699dc4effcb8a4168b1b505b8855951bbddb78b32b07e",
+      "bytes": 784541,
+      "size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        39,
+        88,
+        261,
+        172
+      ]
+    },
+    {
+      "id": "skeleton-base-jpeg95",
+      "file": "skeleton-retina-base-jpeg95.jpg",
+      "sha256": "a83b55c5434f652ad3a6cdd001ef0d9a541c267ed19a7620f0a57091d8d644f5",
+      "bytes": 593305,
+      "size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        728,
+        636,
+        3112,
+        768
+      ]
+    },
+    {
+      "id": "skeleton-text-jpeg95",
+      "file": "skeleton-retina-text-jpeg95.jpg",
+      "sha256": "fc0dea7f9f80a407bc711778854011f49fb92ffb5ff7bbbd54f4f8fcea34520c",
+      "bytes": 592922,
+      "size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        728,
+        636,
+        3112,
+        768
+      ]
+    },
+    {
+      "id": "apg-base-jpeg95",
+      "file": "apg-retina-base-jpeg95.jpg",
+      "sha256": "3f05008878b7636b494455bf65766bc1fea130751a60ba4f0b73f5dbcc6017c0",
+      "bytes": 811277,
+      "size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        423,
+        1031,
+        692,
+        1130
+      ]
+    },
+    {
+      "id": "apg-text-jpeg95",
+      "file": "apg-retina-text-jpeg95.jpg",
+      "sha256": "c86d596c54595930e8543b8bfe052dc0959d747ace0360aa255ba1842253e916",
+      "bytes": 812616,
+      "size": [
+        3840,
+        2160
+      ],
+      "crop": [
+        423,
+        1031,
+        692,
+        1130
+      ]
+    },
+    {
+      "id": "opaque-rgba.png",
+      "file": "opaque-rgba.png",
+      "sha256": "39b0bd4c90516f14f4f4d8ae7506b063f05c50479b1b4bccff3f26c2b9713c3f",
+      "bytes": 455997
+    },
+    {
+      "id": "outer-alpha.png",
+      "file": "outer-alpha.png",
+      "sha256": "80faf40c828290c919d6489d7740a37915db4fffa05153740b10a6d73526c535",
+      "bytes": 456002
+    },
+    {
+      "id": "edited-rgba.png",
+      "file": "edited-rgba.png",
+      "sha256": "a364199a5a58bf6cad6067f27ec74e703371182a04a256edbc9ce9dcc0f7f99b",
+      "bytes": 455664
+    },
+    {
+      "id": "tagged-jpeg.jpg",
+      "file": "tagged-jpeg.jpg",
+      "sha256": "57a9b80dbbb5c9d6f52c7e3cc66d0dac5bc6f1992125cf0eb9b023276713742b",
+      "bytes": 784651
+    },
+    {
+      "id": "old-cap-a.png",
+      "file": "old-cap-a.png",
+      "sha256": "67f9eafd4052fedb2606165fce51c8824be02420cbf93c96331a810885e1c030",
+      "bytes": 12009259
+    },
+    {
+      "id": "old-cap-b.png",
+      "file": "old-cap-b.png",
+      "sha256": "a808c319d7a243dd26eea1c90311f01b2b78769cb43892302c1a6e72505fd120",
+      "bytes": 12009251
+    },
+    {
+      "id": "large-cap-a.png",
+      "file": "large-cap-a.png",
+      "sha256": "8f2d6f685145793ee0c3ea709288bf3d76016eb984e59ef6ab15eca7625bf5aa",
+      "bytes": 27017233
+    },
+    {
+      "id": "large-cap-b.png",
+      "file": "large-cap-b.png",
+      "sha256": "6b46a4a8d9fd341cfcf57c25c23ad7e78b80a2fe57f27353c246d3e98eb807d2",
+      "bytes": 27017210
+    },
+    {
+      "id": "large-cap-rgba-a.png",
+      "file": "large-cap-rgba-a.png",
+      "sha256": "d4cce2b787b159d9d601ffdd9f974fbe417e69ed7fd0b5b1bfdc9388d179cbc9",
+      "bytes": 30969577
+    },
+    {
+      "id": "large-cap-rgba-b.png",
+      "file": "large-cap-rgba-b.png",
+      "sha256": "ffa7444f67a40a357948d1f3a986c0c5eec2196f5c32f2e8982895e1072b87fa",
+      "bytes": 30978474
+    },
+    {
+      "id": "side-over.png",
+      "file": "side-over.png",
+      "sha256": "56fbacdbca984c80d7b9c2d68d21a8727fa66ba8877b30eabd94354275798c8a",
+      "bytes": 66
+    },
+    {
+      "id": "area-over.png",
+      "file": "area-over.png",
+      "sha256": "376ec432640011a53ca919f004b7a8d4c9641e22f5d1f3e57eb45e1f0ac9acb1",
+      "bytes": 66
+    },
+    {
+      "id": "bytes-over.png",
+      "file": "bytes-over.png",
+      "sha256": "a67d762216c3c438f1a0b8459075ff2bb26c39cf96085e14c97b6c4dc3f57553",
+      "bytes": 33554433
+    },
+    {
+      "id": "truncated.png",
+      "file": "truncated.png",
+      "sha256": "5ed961fdebee061fc37a213a547a77160bc32bef752703d73268463fe77d414f",
+      "bytes": 189346
+    }
+  ]
+}

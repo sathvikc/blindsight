@@ -80,6 +80,8 @@ else:
 
 CLI: `blindsight before-white.png --compare-pixels-to after-white.png -f json`. MCP: `compare_pixel_changes` with `first`, `second` and `format: "json"`. For supported unsigned grayscale PNG16, use the separate `sample_mode="gray16"` option instead; [precision and refusal rules](../reference/pixel-changes.md).
 
+For a known region of a matching native opaque 4K PNG/JPEG pair, you can compare with an explicit crop directly; [source and crop limits](../reference/pixel-changes.md#compare-a-small-region-in-a-4k-screenshot). Both originals fully decode.
+
 If you explicitly accept small decoded RGB8 channel differences, use `channel_tolerance=16` (integer 0–254; exact by default). This can miss real edits; see [the precise rule](../reference/pixel-changes.md#ignore-small-channel-differences-optional).
 
 This compares appearance on the chosen canvas, not original alpha or hidden source colors. It does not align photos. In the tested transparent dialog, a known 8 × 8 edit changed exactly 64 pixels on white; the original alpha-bearing pair abstained.

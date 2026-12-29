@@ -15,7 +15,17 @@ blindsight before.png --compare-pixels-to after.png -f json
 
 MCP: call `compare_pixel_changes` with `{"first":"before.png","second":"after.png","format":"json"}`. Both paths must be existing local files.
 
-For a specific known region, supply the same normalized source edges to both rasters: Python `crop=(0.1, 0.2, 0.9, 0.7)`, CLI `--crop 0.1 0.2 0.9 0.7`, or an MCP `crop` array. Edges round to native integer pixels; at least one pixel each side is required. Original source limits and equal dimensions still apply. The result gives the actual original half-open box and crop-local geometry.
+For a specific known region, supply the same normalized source edges to both rasters: Python `crop=(0.1, 0.2, 0.9, 0.7)`, CLI `--crop 0.1 0.2 0.9 0.7`, or an MCP `crop` array. Edges round to native integer pixels; at least one pixel each side is required. Equal original dimensions and the explicit source limits below still apply. The result gives the actual original half-open box and crop-local geometry.
+
+### Compare a small region in a 4K screenshot
+
+For example, two 3840×2160 opaque PNG screenshots can be compared over a known region without exporting two separate crops:
+
+```sh
+blindsight before.png --compare-pixels-to after.png --crop 0.1 0.1 0.4 0.4 -f json
+```
+
+Only matching native RGB8 PNG/JPEG pairs with an explicit crop admit larger originals: at most 9,000,000 pixels each, with the actual rounded crop at most 4,000,000 pixels. The 4,096-per-side and 32 MiB-per-source limits remain. Both originals are fully decoded and verified, including opacity outside the crop. No partial-decoding or small-process-memory guarantee. A crop that exceeds the measured limit returns `crop_cap`; choose a smaller region. Without a crop, or for gray16, GIF or WebP, the original 4,000,000-pixel cap remains.
 
 ## Ignore small channel differences (optional)
 
@@ -46,7 +56,7 @@ print(result["changed_pixels"], result["regions"])
 blindsight master.png --compare-pixels-to edited.png --pixel-sample-mode gray16 -f json
 ```
 
-MCP accepts `"sample_mode":"gray16"` with the same local-file arguments. The default remains `rgb8`. Both files must contain still opaque PNG color type 0 and sample depth 16. Mixed bit depths, keyed transparency, alpha, color PNG16, animation, TIFF and other formats are outside this mode. The same crop and original-source limits apply. The explicit mode also validates the bounded PNG chunk lengths, CRCs, critical chunk order and terminal IEND, the complete zlib pixel stream, exact scanline sizes and filter codes for ordinary or Adam7-interlaced images. It does not validate the semantics of every ancillary metadata chunk. Malformed sources can raise rather than produce a comparison.
+MCP accepts `"sample_mode":"gray16"` with the same local-file arguments. The default remains `rgb8`. Both files must contain still opaque PNG color type 0 and sample depth 16. Mixed bit depths, keyed transparency, alpha, color PNG16, animation, TIFF and other formats are outside this mode. The original 4,000,000-pixel source cap applies even to a crop in this mode. The explicit mode also validates the bounded PNG chunk lengths, CRCs, critical chunk order and terminal IEND, the complete zlib pixel stream, exact scanline sizes and filter codes for ordinary or Adam7-interlaced images. It does not validate the semantics of every ancillary metadata chunk. Malformed sources can raise rather than produce a comparison.
 
 In this mode `method` is `same_coordinate_decoded_gray16` and `color_space` is `decoded-gray16`, including on refusal. Counts and boxes measure changed unsigned sample codes, not physical intensity, elevation, color-managed appearance or file byte equality. No normalization, reduction, alpha matte or fallback.
 
@@ -64,7 +74,7 @@ A one-code change can be invisible after reduction to eight bits. [Real displace
 
 `first_size` and `second_size` describe the original opened dimensions, or null if unavailable. `image_size` describes the measured region, `region` (if cropped) records original width, height and actual box. No change geometry or counts are returned for `status: abstain`; the reason identifies unsupported sources or incompatible dimensions. Bad paths, invalid crop options or decoder failures can raise instead. No automatic fallback.
 
-In default RGB8 mode, only opaque still PNG, JPEG, GIF and WebP with supported decoded RGB8 samples; fully opaque RGBA and lossless expansion of lower-bit grayscale/palette colors are allowed. Nonopaque or ambiguous alpha, high-depth sources and unsupported modes (including CMYK) are rejected rather than converted silently. ICC profiles and EXIF display orientation are not applied. No resampling or smoothing. Channel tolerance is never implicit. Both original images must satisfy 32 MiB source bytes, 4,096 pixels per side and 4,000,000 pixels per original raster. Limits bound measured pixels, not all decoder work or memory.
+In default RGB8 mode, only opaque still PNG, JPEG, GIF and WebP with supported decoded RGB8 samples; fully opaque RGBA and lossless expansion of lower-bit grayscale/palette colors are allowed. Nonopaque or ambiguous alpha, high-depth sources and unsupported modes (including CMYK) are rejected rather than converted silently. ICC profiles and EXIF display orientation are not applied. No resampling or smoothing. Channel tolerance is never implicit. Both original images must satisfy 32 MiB source bytes and 4,096 pixels per side. The usual original-raster cap is 4,000,000 pixels; only the explicitly cropped matching native RGB8 PNG/JPEG pair above may use the larger 9,000,000-pixel original cap, with a 4,000,000-pixel measured crop. Limits bound admitted pixels, not all decoder work or memory.
 
 If the source is transparent, decide which canvas the comparison should represent. For an explicitly chosen white background, composite **both** images onto white and save opaque RGB PNGs, then compare those exported rasters. For source-alpha or hidden-color equality, that conversion answers a different question; do not use it as a substitute. The tool does not choose a canvas automatically. [Worked example](../guides/exact-measurements.md#compare-a-screenshot-with-transparency).
 

@@ -1,0 +1,1134 @@
+{
+  "protocol": "Three original public layout/ARIA examples, locally rendered fixed 1920x1080 CSS viewport at 1x and 2x, independent fresh browser processes, external resources blocked and pinned permitted CSS only; no personal data/images fetched. Stored native 3840x2160 Retina images, exact same-view coordinate asserted by caller. Fixed DOM text/accent edits, repeated no-edit; ROI union actual authored DOM boxes + eight native pixel margin. No comparisons between 1x and 2x. Freeze before scoring. Compare actual existing native refusal, explicit known crop exported losslessly, direct signed sample+independent CCL, inspect_region ordinary recipe, full-source decode + sequential crop variant with strict source validation. Whole-original 4M native caps intentionally unchanged during research. Report actual bounded source/ROI and no partial-decode claim.",
+  "sources": [
+    {
+      "id": "pure",
+      "repo": "pure-css/pure-css.github.io",
+      "commit": "7f4a9f03a0225b44507cf751c6790cb990ea0262",
+      "html": "/layouts/email/index.html",
+      "files": {
+        "/layouts/email/index.html": "pure-email.html",
+        "/css/pure/pure-min.css": "pure.min.css",
+        "/layouts/email/styles.css": "pure-email.css"
+      },
+      "target": ".primary-button.pure-button",
+      "text": "ComposE",
+      "license": "Yahoo BSD (actual published site code and CSS notice); external avatar images blocked",
+      "source_sha256": {
+        "pure-email.html": "c099ba52ae4b5bb43f05f416decd129b6adc715665f4ee19dd247ace7bcd7a05",
+        "pure.min.css": "09e55dd770f449aabdb59ac23f60d0c04f3f5bc755a2117bcedfac5625e53a91",
+        "pure-email.css": "80ffdce5987f012155dfa9fb7806ac653265ffdb438d8f165936620137e3e381"
+      },
+      "captures": [
+        {
+          "kind": "retina",
+          "mode": "base",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            49,
+            96,
+            251,
+            164
+          ],
+          "witness": {
+            "box": [
+              24.75,
+              48,
+              125.234375,
+              82
+            ],
+            "text": "Compose",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-retina-base.png",
+          "sha256": "968aeab852b759f9f0564537fafacb4758bda46aa6a6c46c414e3f74da2b2119",
+          "bytes": 378692,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            39,
+            88,
+            261,
+            172
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "repeat",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            49,
+            96,
+            251,
+            164
+          ],
+          "witness": {
+            "box": [
+              24.75,
+              48,
+              125.234375,
+              82
+            ],
+            "text": "Compose",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-retina-repeat.png",
+          "sha256": "968aeab852b759f9f0564537fafacb4758bda46aa6a6c46c414e3f74da2b2119",
+          "bytes": 378692,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            39,
+            88,
+            261,
+            172
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "text",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            47,
+            96,
+            253,
+            164
+          ],
+          "witness": {
+            "box": [
+              23.875,
+              48,
+              126.125,
+              82
+            ],
+            "text": "ComposE",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-retina-text.png",
+          "sha256": "95cb8f93c77707888c78e385458875e3a5d72d1a699067d13c4d183a89fd3242",
+          "bytes": 378420,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            39,
+            88,
+            261,
+            172
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "line",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            49,
+            96,
+            251,
+            164
+          ],
+          "witness": {
+            "box": [
+              24.75,
+              48,
+              125.234375,
+              82
+            ],
+            "text": "Compose",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-retina-line.png",
+          "sha256": "39f401373e4eab7f7cab87a785686c1d1228ecd656d000a1c76d927a148ee969",
+          "bytes": 379033,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            39,
+            88,
+            261,
+            172
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "base",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            24,
+            48,
+            126,
+            82
+          ],
+          "witness": {
+            "box": [
+              24.75,
+              48,
+              125.234375,
+              82
+            ],
+            "text": "Compose",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-ordinary-base.png",
+          "sha256": "5bbce17c7b342aaf380161c50b16c148c9ded642935ce12c2b7afbf383f1f599",
+          "bytes": 145428,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            15,
+            40,
+            135,
+            90
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "repeat",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            24,
+            48,
+            126,
+            82
+          ],
+          "witness": {
+            "box": [
+              24.75,
+              48,
+              125.234375,
+              82
+            ],
+            "text": "Compose",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-ordinary-repeat.png",
+          "sha256": "5bbce17c7b342aaf380161c50b16c148c9ded642935ce12c2b7afbf383f1f599",
+          "bytes": 145428,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            15,
+            40,
+            135,
+            90
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "text",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            23,
+            48,
+            127,
+            82
+          ],
+          "witness": {
+            "box": [
+              23.875,
+              48,
+              126.125,
+              82
+            ],
+            "text": "ComposE",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-ordinary-text.png",
+          "sha256": "d0b1055f280e2e7dbc88aba57bc03147c451a6859db3924bcc9f46e77b5daa83",
+          "bytes": 145119,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            15,
+            40,
+            135,
+            90
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "line",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            24,
+            48,
+            126,
+            82
+          ],
+          "witness": {
+            "box": [
+              24.75,
+              48,
+              125.234375,
+              82
+            ],
+            "text": "Compose",
+            "background": "rgb(27, 152, 248)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "pure-ordinary-line.png",
+          "sha256": "10056f86f9f905fbf34e808c2141eaddbed9bede4116179cb55d12bdd1a946e9",
+          "bytes": 145553,
+          "served": [
+            "pure-email.css",
+            "pure-email.html",
+            "pure.min.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            15,
+            40,
+            135,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "repo": "skeleton-framework/skeleton-framework",
+      "commit": "97282ee59e8d6da95f9fc84f9b71ec131108fd53",
+      "html": "/dist/index.html",
+      "files": {
+        "/dist/index.html": "skeleton.html",
+        "/dist/skeleton.css": "skeleton.css"
+      },
+      "target": ".demo-col",
+      "text": "Twelve columns",
+      "license": "MIT; LICENSE-skeleton.txt",
+      "source_sha256": {
+        "skeleton.html": "f38c05212966a8351b15eb25242f3d834461cfc87420a5c71914e4dbd92ab1de",
+        "skeleton.css": "e1b9a73f06349e18cdaa7100f8725425119a2ab576aa21d5e0bd2ccac885747f"
+      },
+      "captures": [
+        {
+          "kind": "retina",
+          "mode": "base",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            736,
+            644,
+            3104,
+            760
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-retina-base.png",
+          "sha256": "bfaa38f90f2acde5755d85629709353a3c461f7b72043542b28ab1b12b6afeb7",
+          "bytes": 119260,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            728,
+            636,
+            3112,
+            768
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "repeat",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            736,
+            644,
+            3104,
+            760
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-retina-repeat.png",
+          "sha256": "bfaa38f90f2acde5755d85629709353a3c461f7b72043542b28ab1b12b6afeb7",
+          "bytes": 119260,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            728,
+            636,
+            3112,
+            768
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "text",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            736,
+            644,
+            3104,
+            760
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "Twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-retina-text.png",
+          "sha256": "ed97a29938af723779b9b2035d631f43f8319e0ed104cc154dcd378c5fa3828e",
+          "bytes": 119217,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            728,
+            636,
+            3112,
+            768
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "line",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            736,
+            644,
+            3104,
+            760
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-retina-line.png",
+          "sha256": "a2e5822ca460a653e3dd96fb8359cdf7e52f041c5b4a4932df63a710d0e9c3ce",
+          "bytes": 119271,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            728,
+            636,
+            3112,
+            768
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "base",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            368,
+            322,
+            1552,
+            380
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-ordinary-base.png",
+          "sha256": "15fd134b686880ce522ea1711a7ad9fcdb162955d3f8dd737e4d0b60e6652c6f",
+          "bytes": 45908,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            360,
+            314,
+            1560,
+            388
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "repeat",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            368,
+            322,
+            1552,
+            380
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-ordinary-repeat.png",
+          "sha256": "15fd134b686880ce522ea1711a7ad9fcdb162955d3f8dd737e4d0b60e6652c6f",
+          "bytes": 45908,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            360,
+            314,
+            1560,
+            388
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "text",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            368,
+            322,
+            1552,
+            380
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "Twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-ordinary-text.png",
+          "sha256": "12376ffbdd124f8be7edc8dda12a69a95ea9178d5f84233358437feb469c384a",
+          "bytes": 45864,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            360,
+            314,
+            1560,
+            388
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "line",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            368,
+            322,
+            1552,
+            380
+          ],
+          "witness": {
+            "box": [
+              368,
+              322.109375,
+              1552,
+              379.703125
+            ],
+            "text": "twelve columns",
+            "background": "rgb(0, 116, 217)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "scroll": [
+              0,
+              0
+            ]
+          },
+          "raster": "skeleton-ordinary-line.png",
+          "sha256": "888fde89eaa9f766025c22078db765bba618b3d610c13d9a199461648bde9228",
+          "bytes": 45919,
+          "served": [
+            "skeleton.css",
+            "skeleton.html"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            360,
+            314,
+            1560,
+            388
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apg",
+      "repo": "w3c/aria-practices",
+      "commit": "cd214bd34a458293874367971d546c7c08c0e5d7",
+      "html": "/content/patterns/grid/examples/data-grids.html",
+      "files": {
+        "/content/patterns/grid/examples/data-grids.html": "apg-grid.html",
+        "/content/shared/css/core.css": "apg-core.css",
+        "/content/patterns/grid/examples/css/menuButton.css": "apg-menu.css",
+        "/content/patterns/grid/examples/css/dataGrids.css": "apg-grid.css",
+        "https://www.w3.org/StyleSheets/TR/2016/base.css": "apg-w3c-base.css"
+      },
+      "target": "#ex1-grid td:nth-child(2)",
+      "text": "DEPOSIT",
+      "license": "W3C Software and Document License; LICENSE-apg.md",
+      "source_sha256": {
+        "apg-grid.html": "807eae337d0545431014f64d0d9eb37787cac1f45f2abad1d24bf1113f59982a",
+        "apg-core.css": "c4e759265a9d148f5910b86d7bec9744f029bc74b537531fa1663891c2c87435",
+        "apg-menu.css": "ee7e79197174fd945d11e35735d371d922633b7113f872b607c31f408e0d5d15",
+        "apg-grid.css": "65b118f9caad4c2043e6f70a925544875245148c2f366d85f3830a4e4aeed970",
+        "apg-w3c-base.css": "a1dcdbf6ee9a7a6f6df9d3557e16fc4a73be2a3bec8b70376db8ccc5076365ef"
+      },
+      "captures": [
+        {
+          "kind": "retina",
+          "mode": "base",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            438,
+            1039,
+            656,
+            1122
+          ],
+          "witness": {
+            "box": [
+              219.140625,
+              519.765625,
+              327.84375,
+              560.765625
+            ],
+            "text": "Deposit",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-retina-base.png",
+          "sha256": "0ba03eff12ad5a278b991d06e3afb62940368b66bd61d3686c65c28d8469ddbc",
+          "bytes": 396108,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            423,
+            1031,
+            692,
+            1130
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "repeat",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            438,
+            1039,
+            656,
+            1122
+          ],
+          "witness": {
+            "box": [
+              219.140625,
+              519.765625,
+              327.84375,
+              560.765625
+            ],
+            "text": "Deposit",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-retina-repeat.png",
+          "sha256": "0ba03eff12ad5a278b991d06e3afb62940368b66bd61d3686c65c28d8469ddbc",
+          "bytes": 396108,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            423,
+            1031,
+            692,
+            1130
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "text",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            431,
+            1039,
+            684,
+            1122
+          ],
+          "witness": {
+            "box": [
+              215.90625,
+              519.765625,
+              341.59375,
+              560.765625
+            ],
+            "text": "DEPOSIT",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-retina-text.png",
+          "sha256": "c7617420ba655ea0e8fb6694d877f22c5d14a8446d898d2c842c4ebdeaf6679f",
+          "bytes": 393796,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            423,
+            1031,
+            692,
+            1130
+          ]
+        },
+        {
+          "kind": "retina",
+          "mode": "line",
+          "size": [
+            3840,
+            2160
+          ],
+          "pixel_box": [
+            438,
+            1039,
+            656,
+            1122
+          ],
+          "witness": {
+            "box": [
+              219.140625,
+              519.765625,
+              327.84375,
+              560.765625
+            ],
+            "text": "Deposit",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-retina-line.png",
+          "sha256": "eb8559895b584f57f00a9cae34c0a2cfe1b22f76c363a40680bf6dfc7dd52ff7",
+          "bytes": 396121,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            423,
+            1031,
+            692,
+            1130
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "base",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            219,
+            519,
+            328,
+            561
+          ],
+          "witness": {
+            "box": [
+              219.140625,
+              519.765625,
+              327.84375,
+              560.765625
+            ],
+            "text": "Deposit",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-ordinary-base.png",
+          "sha256": "674076948a3324108794ba88c9bb12e9c7496dd026d820bc8b0cf44fd4245e54",
+          "bytes": 151020,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            207,
+            511,
+            350,
+            569
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "repeat",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            219,
+            519,
+            328,
+            561
+          ],
+          "witness": {
+            "box": [
+              219.140625,
+              519.765625,
+              327.84375,
+              560.765625
+            ],
+            "text": "Deposit",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-ordinary-repeat.png",
+          "sha256": "674076948a3324108794ba88c9bb12e9c7496dd026d820bc8b0cf44fd4245e54",
+          "bytes": 151020,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            207,
+            511,
+            350,
+            569
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "text",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            215,
+            519,
+            342,
+            561
+          ],
+          "witness": {
+            "box": [
+              215.90625,
+              519.765625,
+              341.59375,
+              560.765625
+            ],
+            "text": "DEPOSIT",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "none",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-ordinary-text.png",
+          "sha256": "b0b6317fb713685c756f07229b242dbfceb260e56f65c7e943723e37bf7457e3",
+          "bytes": 149986,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            207,
+            511,
+            350,
+            569
+          ]
+        },
+        {
+          "kind": "ordinary",
+          "mode": "line",
+          "size": [
+            1920,
+            1080
+          ],
+          "pixel_box": [
+            219,
+            519,
+            328,
+            561
+          ],
+          "witness": {
+            "box": [
+              219.140625,
+              519.765625,
+              327.84375,
+              560.765625
+            ],
+            "text": "Deposit",
+            "background": "rgba(0, 0, 0, 0)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "scroll": [
+              0,
+              317
+            ]
+          },
+          "raster": "apg-ordinary-line.png",
+          "sha256": "96868f16ecb7ec3da9ce4080d719c44b72df50c40313498eb67e568e96010523",
+          "bytes": 151031,
+          "served": [
+            "apg-core.css",
+            "apg-grid.css",
+            "apg-grid.html",
+            "apg-menu.css",
+            "apg-w3c-base.css"
+          ],
+          "browser": "156.0.8078.4",
+          "crop": [
+            207,
+            511,
+            350,
+            569
+          ]
+        }
+      ]
+    }
+  ]
+}
