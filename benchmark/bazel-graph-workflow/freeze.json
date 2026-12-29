@@ -1,0 +1,360 @@
+{
+  "protocol": "Independent public Bazel build dependency diagram. All literal DOT edges cross-checked against SVG edge titles, all vector polygon bounds frozen; actual published raster plus two fixed source renders (not upscaled bitmap). Normalized node IoU >=0.8 unique highest, no nearest guess. Score all8 nodes,15 direct directed arrow edges, extras and four fixed route questions. Missing measured route is no evidence, not proof of a negative. Source DOT/SVG parsed directly is strongest source-available baseline. No source alteration or tuning. Outline witnesses independently establish source vector geometry against dark raster borders before BlindSight extraction; witness not a detector or proof of semantic identity.",
+  "source_page": "https://graphviz.org/Gallery/directed/bazel.html",
+  "sources": {
+    "bazel.gv.txt": "729a4e0935d36bf9c1307fdd8500c23d5e79a92094f8bf67188a2a65c7849d80",
+    "bazel.png": "4d50570f16cac21e7d3a85139fb9b1b7759526e2af412df7e95a17aadd7a4556",
+    "bazel.svg": "5891b54821dd4e2c873c90358065840054491e16ee068f2e7e39b4b578abb857"
+  },
+  "inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+  "viewbox": [
+    0.0,
+    0.0,
+    685.43,
+    404.0
+  ],
+  "nodes": [
+    {
+      "name": "random",
+      "label": "//absl/random:random",
+      "box": [
+        0.237806924120625,
+        0.009900990099009901,
+        0.45664765183899164,
+        0.09900990099009901
+      ]
+    },
+    {
+      "name": "distributions",
+      "label": "//absl/random:distributions",
+      "box": [
+        0.005835752739156442,
+        0.36633663366336633,
+        0.2626088732620399,
+        0.45544554455445546
+      ]
+    },
+    {
+      "name": "seed_sequences",
+      "label": "//absl/random:seed_sequences",
+      "box": [
+        0.43330464088236587,
+        0.18811881188118812,
+        0.7338459069489226,
+        0.27722772277227725
+      ]
+    },
+    {
+      "name": "pool_urbg",
+      "label": "//absl/random/internal:pool_urbg",
+      "box": [
+        0.19622718585413537,
+        0.5445544554455446,
+        0.5069810192142159,
+        0.6336633663366337
+      ]
+    },
+    {
+      "name": "nonsecure_base",
+      "label": "//absl/random/internal:nonsecure_base",
+      "box": [
+        0.3997490626322163,
+        0.36633663366336633,
+        0.7674014851990721,
+        0.45544554455445546
+      ]
+    },
+    {
+      "name": "strings",
+      "label": "//absl/strings:strings",
+      "box": [
+        0.24437214595217602,
+        0.900990099009901,
+        0.44424667726828415,
+        0.9900990099009901
+      ]
+    },
+    {
+      "name": "seed_material",
+      "label": "//absl/random/internal:seed_material",
+      "box": [
+        0.3749471134908014,
+        0.7227722772277227,
+        0.7221744014706097,
+        0.8118811881188119
+      ]
+    },
+    {
+      "name": "salted_seed_seq",
+      "label": "//absl/random/internal:salted_seed_seq",
+      "box": [
+        0.5894110266548007,
+        0.5445544554455446,
+        0.9599813255912347,
+        0.6336633663366337
+      ]
+    }
+  ],
+  "edges": [
+    [
+      "distributions",
+      "strings"
+    ],
+    [
+      "nonsecure_base",
+      "pool_urbg"
+    ],
+    [
+      "nonsecure_base",
+      "salted_seed_seq"
+    ],
+    [
+      "nonsecure_base",
+      "seed_material"
+    ],
+    [
+      "pool_urbg",
+      "seed_material"
+    ],
+    [
+      "random",
+      "distributions"
+    ],
+    [
+      "random",
+      "nonsecure_base"
+    ],
+    [
+      "random",
+      "pool_urbg"
+    ],
+    [
+      "random",
+      "seed_sequences"
+    ],
+    [
+      "salted_seed_seq",
+      "seed_material"
+    ],
+    [
+      "seed_material",
+      "strings"
+    ],
+    [
+      "seed_sequences",
+      "nonsecure_base"
+    ],
+    [
+      "seed_sequences",
+      "pool_urbg"
+    ],
+    [
+      "seed_sequences",
+      "salted_seed_seq"
+    ],
+    [
+      "seed_sequences",
+      "seed_material"
+    ]
+  ],
+  "questions": [
+    [
+      "random",
+      "strings"
+    ],
+    [
+      "seed_sequences",
+      "nonsecure_base"
+    ],
+    [
+      "strings",
+      "random"
+    ],
+    [
+      "distributions",
+      "seed_sequences"
+    ]
+  ],
+  "variants": [
+    {
+      "id": "published",
+      "path": "bazel.png",
+      "sha256": "4d50570f16cac21e7d3a85139fb9b1b7759526e2af412df7e95a17aadd7a4556",
+      "size": [
+        672,
+        396
+      ],
+      "minimum_outline_witness": 1.0,
+      "outline_witnesses": {
+        "random": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "distributions": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "seed_sequences": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pool_urbg": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonsecure_base": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strings": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "seed_material": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "salted_seed_seq": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "vector-672",
+      "path": "vector-672.png",
+      "sha256": "f5d4ae0526530b1cf13c2fc8bb8fcc20c6299fbc3724674f6297e47778b80bae",
+      "size": [
+        672,
+        396
+      ],
+      "minimum_outline_witness": 1.0,
+      "outline_witnesses": {
+        "random": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "distributions": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "seed_sequences": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pool_urbg": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonsecure_base": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strings": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "seed_material": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "salted_seed_seq": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "vector-1344",
+      "path": "vector-1344.png",
+      "sha256": "b9d58735a2072db735bb458e8a4463e9aaa5ae77165d978bacf5eba5b233d4c5",
+      "size": [
+        1344,
+        793
+      ],
+      "minimum_outline_witness": 1.0,
+      "outline_witnesses": {
+        "random": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "distributions": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "seed_sequences": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "pool_urbg": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonsecure_base": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strings": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "seed_material": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "salted_seed_seq": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

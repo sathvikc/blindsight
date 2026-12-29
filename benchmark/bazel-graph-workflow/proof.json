@@ -1,0 +1,1228 @@
+[
+  {
+    "case": "published",
+    "matched_nodes": {
+      "random": {
+        "id": 0,
+        "iou": 0.947655102754974
+      },
+      "distributions": {
+        "id": 2,
+        "iou": 0.9457670542743892
+      },
+      "seed_sequences": {
+        "id": 1,
+        "iou": 0.9751943300432079
+      },
+      "pool_urbg": {
+        "id": 4,
+        "iou": 0.9483771256904056
+      },
+      "nonsecure_base": {
+        "id": 3,
+        "iou": 0.9501006643104704
+      },
+      "strings": {
+        "id": 7,
+        "iou": 0.9488718451091277
+      },
+      "seed_material": {
+        "id": 6,
+        "iou": 0.9732604598576241
+      },
+      "salted_seed_seq": {
+        "id": 5,
+        "iou": 0.9461952356644078
+      }
+    },
+    "unmatched_measured_nodes": [],
+    "correct_unordered_pairs": [
+      [
+        "nonsecure_base",
+        "seed_sequences"
+      ]
+    ],
+    "false_unordered_pairs": [],
+    "unmapped_links": [],
+    "correct_directed_heads": [
+      [
+        "seed_sequences",
+        "nonsecure_base"
+      ]
+    ],
+    "false_directed_heads": [],
+    "exact_label_groups": [],
+    "route_questions": [
+      {
+        "from": "random",
+        "to": "strings",
+        "literal_source_route": [
+          "random",
+          "distributions",
+          "strings"
+        ],
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      },
+      {
+        "from": "seed_sequences",
+        "to": "nonsecure_base",
+        "literal_source_route": [
+          "seed_sequences",
+          "nonsecure_base"
+        ],
+        "runtime_path": [
+          0
+        ],
+        "recovered_aliases": [
+          "seed_sequences",
+          "nonsecure_base"
+        ],
+        "word_path": null
+      },
+      {
+        "from": "strings",
+        "to": "random",
+        "literal_source_route": null,
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      },
+      {
+        "from": "distributions",
+        "to": "seed_sequences",
+        "literal_source_route": null,
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      }
+    ],
+    "source_assisted_local_ocr": [
+      {
+        "name": "random",
+        "text": "/fabsV/random:random",
+        "expected": "//absl/random:random",
+        "box": [
+          160,
+          4,
+          307,
+          39
+        ]
+      },
+      {
+        "name": "distributions",
+        "text": "Jlabsvrandom:distributions",
+        "expected": "//absl/random:distributions",
+        "box": [
+          4,
+          145,
+          176,
+          180
+        ]
+      },
+      {
+        "name": "seed_sequences",
+        "text": "/absi/random:seed_sequences",
+        "expected": "//absl/random:seed_sequences",
+        "box": [
+          291,
+          74,
+          493,
+          110
+        ]
+      },
+      {
+        "name": "pool_urbg",
+        "text": "/absi/randonvintemal:pool_urbg",
+        "expected": "//absl/random/internal:pool_urbg",
+        "box": [
+          132,
+          216,
+          341,
+          251
+        ]
+      },
+      {
+        "name": "nonsecure_base",
+        "text": "//abs\\/random/intemal:nonsecut ase",
+        "expected": "//absl/random/internal:nonsecure_base",
+        "box": [
+          269,
+          145,
+          516,
+          180
+        ]
+      },
+      {
+        "name": "strings",
+        "text": "/abs\\/strings:strings",
+        "expected": "//absl/strings:strings",
+        "box": [
+          164,
+          357,
+          299,
+          392
+        ]
+      },
+      {
+        "name": "seed_material",
+        "text": "Jlabs\\/randony internal:seed_material",
+        "expected": "//absl/random/internal:seed_material",
+        "box": [
+          252,
+          286,
+          485,
+          322
+        ]
+      },
+      {
+        "name": "salted_seed_seq",
+        "text": "/fabsl/random/internal:saited_seed_seq",
+        "expected": "//absl/random/internal:salted_seed_seq",
+        "box": [
+          396,
+          216,
+          645,
+          251
+        ]
+      }
+    ],
+    "direct_contour_baseline": {
+      "candidate_count": 8,
+      "matches": {
+        "random": {
+          "id": 7,
+          "iou": 0.947655102754974
+        },
+        "distributions": {
+          "id": 5,
+          "iou": 0.972038361337567
+        },
+        "seed_sequences": {
+          "id": 6,
+          "iou": 0.9751943300432079
+        },
+        "pool_urbg": {
+          "id": 3,
+          "iou": 0.9747209347373611
+        },
+        "nonsecure_base": {
+          "id": 4,
+          "iou": 0.9764923494302058
+        },
+        "strings": {
+          "id": 0,
+          "iou": 0.9488718451091277
+        },
+        "seed_material": {
+          "id": 1,
+          "iou": 0.9732604598576241
+        },
+        "salted_seed_seq": {
+          "id": 2,
+          "iou": 0.9763683504017053
+        }
+      }
+    },
+    "descriptor_sha256": "64004e1ca8ffc863b7271e4534492b8589d7773d2d6193d68b6cf65e1789ca33",
+    "actual_graph": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.23660714285714285,
+            0.007575757575757576,
+            0.4568452380952381,
+            0.10101010101010101
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.4330357142857143,
+            0.18686868686868688,
+            0.7351190476190477,
+            0.2777777777777778
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.004464285714285714,
+            0.36363636363636365,
+            0.26339285714285715,
+            0.45707070707070707
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.39880952380952384,
+            0.36363636363636365,
+            0.7678571428571429,
+            0.45707070707070707
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.1949404761904762,
+            0.5429292929292929,
+            0.5074404761904762,
+            0.6363636363636364
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5877976190476191,
+            0.5429292929292929,
+            0.9613095238095238,
+            0.6363636363636364
+          ]
+        },
+        {
+          "id": 6,
+          "box": [
+            0.37351190476190477,
+            0.7222222222222222,
+            0.7232142857142857,
+            0.8131313131313131
+          ]
+        },
+        {
+          "id": 7,
+          "box": [
+            0.24404761904761904,
+            0.898989898989899,
+            0.44494047619047616,
+            0.9924242424242424
+          ]
+        }
+      ],
+      "links": [
+        {
+          "ends": [
+            1,
+            3
+          ],
+          "heads": [
+            3
+          ],
+          "path": [
+            [
+              0.5840773809523809,
+              0.27904040404040403
+            ],
+            [
+              0.5840773809523809,
+              0.36237373737373735
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "unsupported_path": 9,
+        "contact_count": 2
+      }
+    },
+    "containment_frame_count": 8,
+    "scope_count": 0,
+    "ocr_text": "Jlabs\\random:random, Jlabs\\irandom:seed_sequences Jlabsvrandom:distributions //abs\\random/intemal:nonsecure_base a | NS Jfabs\\irandom/intemal:pool_urbg /fabsiirandom/internal:salted_seed_seq Ne Jlabs\\/randony internal:seed_material a Jfabslistrings:strings",
+    "word_groups": [
+      {
+        "node": 0,
+        "indices": [
+          0
+        ],
+        "words": [
+          "Jlabs\\random:random,"
+        ]
+      },
+      {
+        "node": 1,
+        "indices": [
+          1
+        ],
+        "words": [
+          "Jlabs\\irandom:seed_sequences"
+        ]
+      },
+      {
+        "node": 2,
+        "indices": [
+          2
+        ],
+        "words": [
+          "Jlabsvrandom:distributions"
+        ]
+      },
+      {
+        "node": 3,
+        "indices": [
+          3
+        ],
+        "words": [
+          "//abs\\random/intemal:nonsecure_base"
+        ]
+      },
+      {
+        "node": 4,
+        "indices": [
+          7
+        ],
+        "words": [
+          "Jfabs\\irandom/intemal:pool_urbg"
+        ]
+      },
+      {
+        "node": 5,
+        "indices": [
+          8
+        ],
+        "words": [
+          "/fabsiirandom/internal:salted_seed_seq"
+        ]
+      },
+      {
+        "node": 6,
+        "indices": [
+          10,
+          11
+        ],
+        "words": [
+          "Jlabs\\/randony",
+          "internal:seed_material"
+        ]
+      },
+      {
+        "node": 7,
+        "indices": [
+          13
+        ],
+        "words": [
+          "Jfabslistrings:strings"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "vector-672",
+    "matched_nodes": {
+      "random": {
+        "id": 0,
+        "iou": 0.947655102754974
+      },
+      "distributions": {
+        "id": 2,
+        "iou": 0.9457670542743892
+      },
+      "seed_sequences": {
+        "id": 1,
+        "iou": 0.9751943300432079
+      },
+      "pool_urbg": {
+        "id": 4,
+        "iou": 0.9483771256904056
+      },
+      "nonsecure_base": {
+        "id": 3,
+        "iou": 0.9501006643104704
+      },
+      "strings": {
+        "id": 7,
+        "iou": 0.9488718451091277
+      },
+      "seed_material": {
+        "id": 6,
+        "iou": 0.9732604598576241
+      },
+      "salted_seed_seq": {
+        "id": 5,
+        "iou": 0.9461952356644078
+      }
+    },
+    "unmatched_measured_nodes": [],
+    "correct_unordered_pairs": [
+      [
+        "nonsecure_base",
+        "seed_sequences"
+      ]
+    ],
+    "false_unordered_pairs": [],
+    "unmapped_links": [],
+    "correct_directed_heads": [
+      [
+        "seed_sequences",
+        "nonsecure_base"
+      ]
+    ],
+    "false_directed_heads": [],
+    "exact_label_groups": [],
+    "route_questions": [
+      {
+        "from": "random",
+        "to": "strings",
+        "literal_source_route": [
+          "random",
+          "distributions",
+          "strings"
+        ],
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      },
+      {
+        "from": "seed_sequences",
+        "to": "nonsecure_base",
+        "literal_source_route": [
+          "seed_sequences",
+          "nonsecure_base"
+        ],
+        "runtime_path": [
+          0
+        ],
+        "recovered_aliases": [
+          "seed_sequences",
+          "nonsecure_base"
+        ],
+        "word_path": null
+      },
+      {
+        "from": "strings",
+        "to": "random",
+        "literal_source_route": null,
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      },
+      {
+        "from": "distributions",
+        "to": "seed_sequences",
+        "literal_source_route": null,
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      }
+    ],
+    "source_assisted_local_ocr": [
+      {
+        "name": "random",
+        "text": "| Hlabsl/random:random",
+        "expected": "//absl/random:random",
+        "box": [
+          160,
+          4,
+          307,
+          39
+        ]
+      },
+      {
+        "name": "distributions",
+        "text": "Habsl/random:distributions",
+        "expected": "//absl/random:distributions",
+        "box": [
+          4,
+          145,
+          176,
+          180
+        ]
+      },
+      {
+        "name": "seed_sequences",
+        "text": "Habsl/random:seed_sequences",
+        "expected": "//absl/random:seed_sequences",
+        "box": [
+          291,
+          74,
+          493,
+          110
+        ]
+      },
+      {
+        "name": "pool_urbg",
+        "text": "Habsl/random/internal:pool_urbg",
+        "expected": "//absl/random/internal:pool_urbg",
+        "box": [
+          132,
+          216,
+          341,
+          251
+        ]
+      },
+      {
+        "name": "nonsecure_base",
+        "text": "Habsl/random/internal:nonsecur ase",
+        "expected": "//absl/random/internal:nonsecure_base",
+        "box": [
+          269,
+          145,
+          516,
+          180
+        ]
+      },
+      {
+        "name": "strings",
+        "text": "labs\\/strings:strings",
+        "expected": "//absl/strings:strings",
+        "box": [
+          164,
+          357,
+          299,
+          392
+        ]
+      },
+      {
+        "name": "seed_material",
+        "text": "HabslVrandom/internal:seed_material",
+        "expected": "//absl/random/internal:seed_material",
+        "box": [
+          252,
+          286,
+          485,
+          322
+        ]
+      },
+      {
+        "name": "salted_seed_seq",
+        "text": "Habs\\/randomvinternal:salte",
+        "expected": "//absl/random/internal:salted_seed_seq",
+        "box": [
+          396,
+          216,
+          645,
+          251
+        ]
+      }
+    ],
+    "direct_contour_baseline": {
+      "candidate_count": 8,
+      "matches": {
+        "random": {
+          "id": 7,
+          "iou": 0.9696726389923299
+        },
+        "distributions": {
+          "id": 5,
+          "iou": 0.972038361337567
+        },
+        "seed_sequences": {
+          "id": 6,
+          "iou": 0.9751943300432079
+        },
+        "pool_urbg": {
+          "id": 3,
+          "iou": 0.9747209347373611
+        },
+        "nonsecure_base": {
+          "id": 4,
+          "iou": 0.9764923494302058
+        },
+        "strings": {
+          "id": 0,
+          "iou": 0.9709149313144679
+        },
+        "seed_material": {
+          "id": 1,
+          "iou": 0.9732604598576241
+        },
+        "salted_seed_seq": {
+          "id": 2,
+          "iou": 0.9763683504017053
+        }
+      }
+    },
+    "descriptor_sha256": "6e66f641d64341e18ade5ea1783da3ac57dc782f551c73ff7a8cc318a82d9ecc",
+    "actual_graph": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.23660714285714285,
+            0.007575757575757576,
+            0.4568452380952381,
+            0.10101010101010101
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.4330357142857143,
+            0.18686868686868688,
+            0.7351190476190477,
+            0.2777777777777778
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.004464285714285714,
+            0.36363636363636365,
+            0.26339285714285715,
+            0.45707070707070707
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.39880952380952384,
+            0.36363636363636365,
+            0.7678571428571429,
+            0.45707070707070707
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.1949404761904762,
+            0.5429292929292929,
+            0.5074404761904762,
+            0.6363636363636364
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5877976190476191,
+            0.5429292929292929,
+            0.9613095238095238,
+            0.6363636363636364
+          ]
+        },
+        {
+          "id": 6,
+          "box": [
+            0.37351190476190477,
+            0.7222222222222222,
+            0.7232142857142857,
+            0.8131313131313131
+          ]
+        },
+        {
+          "id": 7,
+          "box": [
+            0.24404761904761904,
+            0.898989898989899,
+            0.44494047619047616,
+            0.9924242424242424
+          ]
+        }
+      ],
+      "links": [
+        {
+          "ends": [
+            1,
+            3
+          ],
+          "heads": [
+            3
+          ],
+          "path": [
+            [
+              0.5840773809523809,
+              0.27904040404040403
+            ],
+            [
+              0.5840773809523809,
+              0.36237373737373735
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "unsupported_path": 9,
+        "contact_count": 2
+      }
+    },
+    "containment_frame_count": 8,
+    "scope_count": 0,
+    "ocr_text": "Habsl/random:random Habslirandom:seed_sequences Jlabs\\irandom:distributions Habsl/random/internal:nonsecure_base wa f S /abs\\irandom/internal:pool_urbg Jlabs\\irandomvinternal:salted_seed_seq Ne Habslirandom/internal:seed_material =a labs\\/strings:strings",
+    "word_groups": [
+      {
+        "node": 0,
+        "indices": [
+          0
+        ],
+        "words": [
+          "Habsl/random:random"
+        ]
+      },
+      {
+        "node": 1,
+        "indices": [
+          1
+        ],
+        "words": [
+          "Habslirandom:seed_sequences"
+        ]
+      },
+      {
+        "node": 2,
+        "indices": [
+          2
+        ],
+        "words": [
+          "Jlabs\\irandom:distributions"
+        ]
+      },
+      {
+        "node": 3,
+        "indices": [
+          3
+        ],
+        "words": [
+          "Habsl/random/internal:nonsecure_base"
+        ]
+      },
+      {
+        "node": 4,
+        "indices": [
+          7
+        ],
+        "words": [
+          "/abs\\irandom/internal:pool_urbg"
+        ]
+      },
+      {
+        "node": 5,
+        "indices": [
+          8
+        ],
+        "words": [
+          "Jlabs\\irandomvinternal:salted_seed_seq"
+        ]
+      },
+      {
+        "node": 6,
+        "indices": [
+          10
+        ],
+        "words": [
+          "Habslirandom/internal:seed_material"
+        ]
+      },
+      {
+        "node": 7,
+        "indices": [
+          12
+        ],
+        "words": [
+          "labs\\/strings:strings"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "vector-1344",
+    "matched_nodes": {
+      "random": {
+        "id": 0,
+        "iou": 0.9618496046054269
+      },
+      "distributions": {
+        "id": 2,
+        "iou": 0.9626996542079601
+      },
+      "seed_sequences": {
+        "id": 1,
+        "iou": 0.9630499423714372
+      },
+      "pool_urbg": {
+        "id": 4,
+        "iou": 0.9648797751975007
+      },
+      "nonsecure_base": {
+        "id": 3,
+        "iou": 0.9643317971334412
+      },
+      "strings": {
+        "id": 7,
+        "iou": 0.9595307543901421
+      },
+      "seed_material": {
+        "id": 6,
+        "iou": 0.9631894946018936
+      },
+      "salted_seed_seq": {
+        "id": 5,
+        "iou": 0.9642093423020578
+      }
+    },
+    "unmatched_measured_nodes": [],
+    "correct_unordered_pairs": [
+      [
+        "nonsecure_base",
+        "seed_sequences"
+      ]
+    ],
+    "false_unordered_pairs": [],
+    "unmapped_links": [],
+    "correct_directed_heads": [
+      [
+        "seed_sequences",
+        "nonsecure_base"
+      ]
+    ],
+    "false_directed_heads": [],
+    "exact_label_groups": [
+      "distributions",
+      "salted_seed_seq",
+      "strings"
+    ],
+    "route_questions": [
+      {
+        "from": "random",
+        "to": "strings",
+        "literal_source_route": [
+          "random",
+          "distributions",
+          "strings"
+        ],
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      },
+      {
+        "from": "seed_sequences",
+        "to": "nonsecure_base",
+        "literal_source_route": [
+          "seed_sequences",
+          "nonsecure_base"
+        ],
+        "runtime_path": [
+          0
+        ],
+        "recovered_aliases": [
+          "seed_sequences",
+          "nonsecure_base"
+        ],
+        "word_path": null
+      },
+      {
+        "from": "strings",
+        "to": "random",
+        "literal_source_route": null,
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      },
+      {
+        "from": "distributions",
+        "to": "seed_sequences",
+        "literal_source_route": null,
+        "runtime_path": null,
+        "recovered_aliases": null,
+        "word_path": null
+      }
+    ],
+    "source_assisted_local_ocr": [
+      {
+        "name": "random",
+        "text": "//abs\\/random:random",
+        "expected": "//absl/random:random",
+        "box": [
+          320,
+          8,
+          614,
+          79
+        ]
+      },
+      {
+        "name": "distributions",
+        "text": "//absl\\/random:distributions",
+        "expected": "//absl/random:distributions",
+        "box": [
+          8,
+          291,
+          353,
+          361
+        ]
+      },
+      {
+        "name": "seed_sequences",
+        "text": "//absl/random:seed_sequences",
+        "expected": "//absl/random:seed_sequences",
+        "box": [
+          582,
+          149,
+          986,
+          220
+        ]
+      },
+      {
+        "name": "pool_urbg",
+        "text": "//abs\\/random/internal:pool_urbg",
+        "expected": "//absl/random/internal:pool_urbg",
+        "box": [
+          264,
+          432,
+          681,
+          502
+        ]
+      },
+      {
+        "name": "nonsecure_base",
+        "text": "//absl\\/random/internal:nonsecure_base",
+        "expected": "//absl/random/internal:nonsecure_base",
+        "box": [
+          537,
+          291,
+          1031,
+          361
+        ]
+      },
+      {
+        "name": "strings",
+        "text": "//absl/strings:strings",
+        "expected": "//absl/strings:strings",
+        "box": [
+          328,
+          714,
+          597,
+          785
+        ]
+      },
+      {
+        "name": "seed_material",
+        "text": "//absl/random/internal:seed_ material",
+        "expected": "//absl/random/internal:seed_material",
+        "box": [
+          504,
+          573,
+          971,
+          644
+        ]
+      },
+      {
+        "name": "salted_seed_seq",
+        "text": "//abs\\/random/internal:salted_seed_seq",
+        "expected": "//absl/random/internal:salted_seed_seq",
+        "box": [
+          792,
+          432,
+          1290,
+          502
+        ]
+      }
+    ],
+    "direct_contour_baseline": {
+      "candidate_count": 8,
+      "matches": {
+        "random": {
+          "id": 7,
+          "iou": 0.9889059539218957
+        },
+        "distributions": {
+          "id": 5,
+          "iou": 0.9900098267588229
+        },
+        "seed_sequences": {
+          "id": 6,
+          "iou": 0.9936610812698177
+        },
+        "pool_urbg": {
+          "id": 3,
+          "iou": 0.9890631208142316
+        },
+        "nonsecure_base": {
+          "id": 4,
+          "iou": 0.9893141486525857
+        },
+        "strings": {
+          "id": 0,
+          "iou": 0.9892434916100672
+        },
+        "seed_material": {
+          "id": 1,
+          "iou": 0.9942607028534595
+        },
+        "salted_seed_seq": {
+          "id": 2,
+          "iou": 0.9898532764542473
+        }
+      }
+    },
+    "descriptor_sha256": "30aee0badacac997b076a3ff005206515c75b9d3f3cd4c1fabd2d6539e8c0cdb",
+    "actual_graph": {
+      "nodes": [
+        {
+          "id": 0,
+          "box": [
+            0.23735119047619047,
+            0.008827238335435058,
+            0.4575892857142857,
+            0.1008827238335435
+          ]
+        },
+        {
+          "id": 1,
+          "box": [
+            0.4322916666666667,
+            0.18663303909205547,
+            0.734375,
+            0.2786885245901639
+          ]
+        },
+        {
+          "id": 2,
+          "box": [
+            0.005208333333333333,
+            0.3644388398486759,
+            0.26339285714285715,
+            0.45649432534678436
+          ]
+        },
+        {
+          "id": 3,
+          "box": [
+            0.39880952380952384,
+            0.3644388398486759,
+            0.7678571428571429,
+            0.45649432534678436
+          ]
+        },
+        {
+          "id": 4,
+          "box": [
+            0.1956845238095238,
+            0.5435056746532156,
+            0.5074404761904762,
+            0.6355611601513241
+          ]
+        },
+        {
+          "id": 5,
+          "box": [
+            0.5885416666666666,
+            0.5435056746532156,
+            0.9605654761904762,
+            0.6355611601513241
+          ]
+        },
+        {
+          "id": 6,
+          "box": [
+            0.3742559523809524,
+            0.7213114754098361,
+            0.7232142857142857,
+            0.8133669609079445
+          ]
+        },
+        {
+          "id": 7,
+          "box": [
+            0.24330357142857142,
+            0.8991172761664565,
+            0.44494047619047616,
+            0.9911727616645649
+          ]
+        }
+      ],
+      "links": [
+        {
+          "ends": [
+            1,
+            3
+          ],
+          "heads": [
+            3
+          ],
+          "path": [
+            [
+              0.5837053571428571,
+              0.2793190416141236
+            ],
+            [
+              0.5837053571428571,
+              0.36380832282471626
+            ]
+          ]
+        }
+      ],
+      "rejected": {
+        "unsupported_path": 9,
+        "contact_count": 2
+      }
+    },
+    "containment_frame_count": 4,
+    "scope_count": 0,
+    "ocr_text": "iabstirandom:random random es \u2018fabstrandom:seed_sequences: //absl/random:seed 5 ifabstrandominternalnonsecure_base ifabstrandominternalnonsecure_base base //absl/random:distributions \u2018labslrandom/internal:pool_urbg \u2018labslrandom/internal:pool_urbg urbg //absl/random/internal:salted_seed_seq //absl/random/internal:seed_ material //absl/strings:strings",
+    "word_groups": [
+      {
+        "node": 0,
+        "indices": [
+          1
+        ],
+        "words": [
+          "random"
+        ]
+      },
+      {
+        "node": 1,
+        "indices": [
+          3
+        ],
+        "words": [
+          "//absl/random:seed"
+        ]
+      },
+      {
+        "node": 3,
+        "indices": [
+          7
+        ],
+        "words": [
+          "base"
+        ]
+      },
+      {
+        "node": 2,
+        "indices": [
+          8
+        ],
+        "words": [
+          "//absl/random:distributions"
+        ]
+      },
+      {
+        "node": 4,
+        "indices": [
+          11
+        ],
+        "words": [
+          "urbg"
+        ]
+      },
+      {
+        "node": 5,
+        "indices": [
+          12
+        ],
+        "words": [
+          "//absl/random/internal:salted_seed_seq"
+        ]
+      },
+      {
+        "node": 6,
+        "indices": [
+          13,
+          14
+        ],
+        "words": [
+          "//absl/random/internal:seed_",
+          "material"
+        ]
+      },
+      {
+        "node": 7,
+        "indices": [
+          16
+        ],
+        "words": [
+          "//absl/strings:strings"
+        ]
+      }
+    ]
+  }
+]
