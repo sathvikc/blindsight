@@ -27,7 +27,7 @@ MCP: call `measure_color_connectivity` with the same JSON fields, plus `source: 
 
 For example, two points with groups 1 and 1 are connected by some path of matching pixels on this raster, allowing diagonal contact. Groups 1 and 2 are not connected through this particular color mask. Neither establishes real-world connection, an electrical net, route, semantic identity or authorization. A nonmatching point is simply a different decoded color. No path coordinates, inferred graph, source-vector association, physical length or complete component list is provided.
 
-`status: "measured"` with no matching seeds has an empty groups list. `status: "abstain"` includes a reason, original dimensions when known and no seeds or groups. Invalid point indices (including any outside the native raster) raise rather than returning partial results. A malformed decoder input can raise as well.
+`status: "measured"` with no matching seeds has an empty groups list. `status: "abstain"` includes a reason, original dimensions when known and no seeds or groups. Malformed point options raise before source I/O. For an admitted source, any point outside the actual native raster raises before decoding rather than returning partial results. Unsupported or over-cap sources abstain before this geometry check. A malformed decoder input can raise as well.
 
 ## Source and work limits
 
