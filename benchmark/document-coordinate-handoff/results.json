@@ -1,0 +1,2222 @@
+{
+  "source_url": "https://www.fda.gov/media/76299/download",
+  "source_sha256": "1147d7c86bb002cba7fb9352ca8e3402524d8fa0236916b7bf7e5dcdcf88bf9c",
+  "raster_sha256": {
+    "master.png": "0c066d8676b71ecfad36de347fca15c0fb8e7362cb634c6acebfe1b3c4c3bec7",
+    "exact-crop.png": "924973f923601ad598127e5570085fc18e2a827e2c150f2e99fb7239da2f7aff",
+    "rendered-crop.png": "d39e2fe41565192827d4466721a39e5e849ac5d5a35b43e9857f85ea79f8b887",
+    "unrelated.png": "f5272a610a7b94c3192b73c18030d67fcdfa0b894089d2d100189525fcb5e3b4"
+  },
+  "source_page": 3,
+  "unrelated_page": 2,
+  "master_render_scale": 2,
+  "query_render_scale": 1.5,
+  "query_pdf_clip": [
+    24,
+    20,
+    588,
+    700
+  ],
+  "results": [
+    {
+      "query": "exact-crop.png",
+      "pairs": [
+        {
+          "reference": "master.png",
+          "location": {
+            "status": "mapped",
+            "query_size": [
+              1128,
+              1360
+            ],
+            "reference_size": [
+              1224,
+              1584
+            ],
+            "query_working_size": [
+              995,
+              1200
+            ],
+            "reference_working_size": [
+              927,
+              1200
+            ],
+            "method": "sift_similarity_pixel_check",
+            "coordinate_frame": "encoded-image-normalized",
+            "exif_applied": false,
+            "query_to_reference": [
+              [
+                0.9216020782,
+                -1.68526e-05,
+                0.0392300791
+              ],
+              [
+                1.07946e-05,
+                0.8586182176,
+                0.0252267202
+              ]
+            ],
+            "reference_quad": [
+              [
+                0.03923008,
+                0.02522672
+              ],
+              [
+                0.96083216,
+                0.02523751
+              ],
+              [
+                0.9608153,
+                0.88385573
+              ],
+              [
+                0.03921323,
+                0.88384494
+              ]
+            ],
+            "evidence": {
+              "inlier_count": 338,
+              "distinct_matches": 393,
+              "median_residual_reference_working_px": 0.112,
+              "max_residual_reference_working_px": 1.91384,
+              "query_inlier_hull_fraction": 0.88275,
+              "query_occupied_grid_cells": 15,
+              "pixels": {
+                "coverage": 1.0,
+                "mean_absolute_rgb_error": 0.86566,
+                "max_grid_mean_rgb_error": 1.68737,
+                "edge_mean_rgb_error": 4.0845,
+                "edge_pixel_count": 225925
+              },
+              "observed_correspondences": [
+                {
+                  "query": [
+                    0.11788115,
+                    0.05096168
+                  ],
+                  "reference": [
+                    0.14822895,
+                    0.06915552
+                  ]
+                },
+                {
+                  "query": [
+                    0.34266854,
+                    0.18408376
+                  ],
+                  "reference": [
+                    0.35524788,
+                    0.18326977
+                  ]
+                },
+                {
+                  "query": [
+                    0.59405346,
+                    0.18386419
+                  ],
+                  "reference": [
+                    0.58628172,
+                    0.18309141
+                  ]
+                },
+                {
+                  "query": [
+                    0.78597222,
+                    0.23683553
+                  ],
+                  "reference": [
+                    0.76372126,
+                    0.22863093
+                  ]
+                },
+                {
+                  "query": [
+                    0.16864782,
+                    0.28619774
+                  ],
+                  "reference": [
+                    0.1945957,
+                    0.27095467
+                  ]
+                },
+                {
+                  "query": [
+                    0.35762298,
+                    0.25028814
+                  ],
+                  "reference": [
+                    0.36884743,
+                    0.24018623
+                  ]
+                },
+                {
+                  "query": [
+                    0.71273856,
+                    0.29345657
+                  ],
+                  "reference": [
+                    0.69611814,
+                    0.27722544
+                  ]
+                },
+                {
+                  "query": [
+                    0.78609865,
+                    0.26278501
+                  ],
+                  "reference": [
+                    0.76371237,
+                    0.2508979
+                  ]
+                },
+                {
+                  "query": [
+                    0.06787618,
+                    0.62524373
+                  ],
+                  "reference": [
+                    0.10181622,
+                    0.56207296
+                  ]
+                },
+                {
+                  "query": [
+                    0.27765052,
+                    0.60356827
+                  ],
+                  "reference": [
+                    0.29511956,
+                    0.54340836
+                  ]
+                },
+                {
+                  "query": [
+                    0.71092468,
+                    0.60328771
+                  ],
+                  "reference": [
+                    0.69458324,
+                    0.54318832
+                  ]
+                },
+                {
+                  "query": [
+                    0.7945334,
+                    0.60364156
+                  ],
+                  "reference": [
+                    0.77148036,
+                    0.54348694
+                  ]
+                },
+                {
+                  "query": [
+                    0.16409372,
+                    0.96764842
+                  ],
+                  "reference": [
+                    0.19033568,
+                    0.85606283
+                  ]
+                },
+                {
+                  "query": [
+                    0.44123817,
+                    0.96755829
+                  ],
+                  "reference": [
+                    0.44582129,
+                    0.85593597
+                  ]
+                },
+                {
+                  "query": [
+                    0.50975446,
+                    0.97322347
+                  ],
+                  "reference": [
+                    0.50839628,
+                    0.86067149
+                  ]
+                },
+                {
+                  "query": [
+                    0.7750184,
+                    0.98240845
+                  ],
+                  "reference": [
+                    0.75347953,
+                    0.86875519
+                  ]
+                }
+              ]
+            }
+          },
+          "comparison": {
+            "status": "compared",
+            "location": {
+              "status": "mapped",
+              "query_size": [
+                1128,
+                1360
+              ],
+              "reference_size": [
+                1224,
+                1584
+              ],
+              "query_working_size": [
+                995,
+                1200
+              ],
+              "reference_working_size": [
+                927,
+                1200
+              ],
+              "method": "sift_similarity_bounded_change_check",
+              "coordinate_frame": "encoded-image-normalized",
+              "exif_applied": false,
+              "query_to_reference": [
+                [
+                  0.9216020782,
+                  -1.68526e-05,
+                  0.0392300791
+                ],
+                [
+                  1.07946e-05,
+                  0.8586182176,
+                  0.0252267202
+                ]
+              ],
+              "reference_quad": [
+                [
+                  0.03923008,
+                  0.02522672
+                ],
+                [
+                  0.96083216,
+                  0.02523751
+                ],
+                [
+                  0.9608153,
+                  0.88385573
+                ],
+                [
+                  0.03921323,
+                  0.88384494
+                ]
+              ],
+              "evidence": {
+                "inlier_count": 338,
+                "distinct_matches": 393,
+                "median_residual_reference_working_px": 0.112,
+                "max_residual_reference_working_px": 1.91384,
+                "query_inlier_hull_fraction": 0.88275,
+                "query_occupied_grid_cells": 15,
+                "pixels": {
+                  "coverage": 1.0,
+                  "mean_absolute_rgb_error": 0.86566,
+                  "max_grid_mean_rgb_error": 1.68737,
+                  "edge_mean_rgb_error": 4.0845,
+                  "edge_pixel_count": 225925,
+                  "excluded_fraction": 0.0,
+                  "excluded_regions": 0
+                },
+                "observed_correspondences": [
+                  {
+                    "query": [
+                      0.11788115,
+                      0.05096168
+                    ],
+                    "reference": [
+                      0.14822895,
+                      0.06915552
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.34266854,
+                      0.18408376
+                    ],
+                    "reference": [
+                      0.35524788,
+                      0.18326977
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.59405346,
+                      0.18386419
+                    ],
+                    "reference": [
+                      0.58628172,
+                      0.18309141
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.78597222,
+                      0.23683553
+                    ],
+                    "reference": [
+                      0.76372126,
+                      0.22863093
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.16864782,
+                      0.28619774
+                    ],
+                    "reference": [
+                      0.1945957,
+                      0.27095467
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.35762298,
+                      0.25028814
+                    ],
+                    "reference": [
+                      0.36884743,
+                      0.24018623
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.71273856,
+                      0.29345657
+                    ],
+                    "reference": [
+                      0.69611814,
+                      0.27722544
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.78609865,
+                      0.26278501
+                    ],
+                    "reference": [
+                      0.76371237,
+                      0.2508979
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.06787618,
+                      0.62524373
+                    ],
+                    "reference": [
+                      0.10181622,
+                      0.56207296
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.27765052,
+                      0.60356827
+                    ],
+                    "reference": [
+                      0.29511956,
+                      0.54340836
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.71092468,
+                      0.60328771
+                    ],
+                    "reference": [
+                      0.69458324,
+                      0.54318832
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.7945334,
+                      0.60364156
+                    ],
+                    "reference": [
+                      0.77148036,
+                      0.54348694
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.16409372,
+                      0.96764842
+                    ],
+                    "reference": [
+                      0.19033568,
+                      0.85606283
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.44123817,
+                      0.96755829
+                    ],
+                    "reference": [
+                      0.44582129,
+                      0.85593597
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.50975446,
+                      0.97322347
+                    ],
+                    "reference": [
+                      0.50839628,
+                      0.86067149
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.7750184,
+                      0.98240845
+                    ],
+                    "reference": [
+                      0.75347953,
+                      0.86875519
+                    ]
+                  }
+                ]
+              }
+            },
+            "regions": [],
+            "region_count": 0,
+            "regions_truncated": false,
+            "checked_query_fraction": 0.97806,
+            "minimum_region_pixels": 1791,
+            "comparison_working_size": [
+              995,
+              1200
+            ],
+            "method": "symmetric_local_smoothed_rgb_residual"
+          }
+        },
+        {
+          "reference": "unrelated.png",
+          "location": {
+            "status": "abstain",
+            "query_size": [
+              1128,
+              1360
+            ],
+            "reference_size": [
+              1224,
+              1584
+            ],
+            "query_working_size": [
+              995,
+              1200
+            ],
+            "reference_working_size": [
+              927,
+              1200
+            ],
+            "method": "sift_similarity_pixel_check",
+            "coordinate_frame": "encoded-image-normalized",
+            "exif_applied": false,
+            "reason": "insufficient_consistent_matches"
+          },
+          "comparison": {
+            "status": "abstain",
+            "location": {
+              "status": "abstain",
+              "query_size": [
+                1128,
+                1360
+              ],
+              "reference_size": [
+                1224,
+                1584
+              ],
+              "query_working_size": [
+                995,
+                1200
+              ],
+              "reference_working_size": [
+                927,
+                1200
+              ],
+              "method": "sift_similarity_bounded_change_check",
+              "coordinate_frame": "encoded-image-normalized",
+              "exif_applied": false,
+              "reason": "insufficient_consistent_matches"
+            },
+            "reason": "location_not_supported"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "label": "low-test-range",
+          "pdf_text": "Low Test Range",
+          "pdf_text_bbox": [
+            226.1815185546875,
+            42.10346984863281,
+            291.3595886230469,
+            54.27546691894531
+          ],
+          "observed_query_text": "Low Test Range",
+          "query_word_boxes": [
+            {
+              "text": "Low",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.35904255319148937,
+                  0.03676470588235294
+                ],
+                [
+                  0.3882978723404255,
+                  0.03676470588235294
+                ],
+                [
+                  0.3882978723404255,
+                  0.045588235294117645
+                ],
+                [
+                  0.35904255319148937,
+                  0.045588235294117645
+                ]
+              ],
+              "bbox": [
+                0.35904255319148937,
+                0.03676470588235294,
+                0.3882978723404255,
+                0.045588235294117645
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Test",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.39273049645390073,
+                  0.03676470588235294
+                ],
+                [
+                  0.4237588652482269,
+                  0.03676470588235294
+                ],
+                [
+                  0.4237588652482269,
+                  0.045588235294117645
+                ],
+                [
+                  0.39273049645390073,
+                  0.045588235294117645
+                ]
+              ],
+              "bbox": [
+                0.39273049645390073,
+                0.03676470588235294,
+                0.4237588652482269,
+                0.045588235294117645
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Range",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.42907801418439717,
+                  0.03676470588235294
+                ],
+                [
+                  0.4734042553191489,
+                  0.03676470588235294
+                ],
+                [
+                  0.4734042553191489,
+                  0.04852941176470588
+                ],
+                [
+                  0.42907801418439717,
+                  0.04852941176470588
+                ]
+              ],
+              "bbox": [
+                0.42907801418439717,
+                0.03676470588235294,
+                0.4734042553191489,
+                0.04852941176470588
+              ],
+              "within_image": true
+            }
+          ],
+          "query_crop": [
+            0.3537234042553192,
+            0.03235294117647059,
+            0.4787234042553191,
+            0.052941176470588235
+          ],
+          "mapped": {
+            "status": "mapped",
+            "direction": "query_to_reference",
+            "coordinate_frame": "encoded-image-normalized",
+            "source_size": [
+              1128,
+              1360
+            ],
+            "target_size": [
+              1224,
+              1584
+            ],
+            "source_bbox": [
+              0.3537234042553192,
+              0.03235294117647059,
+              0.4787234042553191,
+              0.052941176470588235
+            ],
+            "target_quad": [
+              [
+                0.3652217583385044,
+                0.053009363189718404
+              ],
+              [
+                0.4804220181135044,
+                0.0530107125147184
+              ],
+              [
+                0.4804216711482102,
+                0.0706881464064831
+              ],
+              [
+                0.36522141137321024,
+                0.07068679708148311
+              ]
+            ],
+            "target_bbox": [
+              0.36522141137321024,
+              0.053009363189718404,
+              0.4804220181135044,
+              0.0706881464064831
+            ],
+            "target_box_pixels": [
+              447,
+              83,
+              589,
+              112
+            ],
+            "inspect_region": {
+              "x0": 0.36519607843137253,
+              "y0": 0.052398989898989896,
+              "x1": 0.4812091503267974,
+              "y1": 0.0707070707070707,
+              "coordinate_frame": "native",
+              "frame_index": 0
+            },
+            "alignment_residual": {
+              "median_residual_reference_working_px": 0.112,
+              "max_residual_reference_working_px": 1.91384,
+              "reference_working_size": [
+                927,
+                1200
+              ]
+            }
+          },
+          "maximum_corner_error_px": 0.047946442349723964,
+          "actual_original_crop": {
+            "original_width": 1224,
+            "original_height": 1584,
+            "box_pixels": [
+              447,
+              83,
+              589,
+              112
+            ],
+            "coordinate_frame": "crop-local-encoded",
+            "exif_applied": false
+          },
+          "reread": "Low Test Range",
+          "black_pixels": 329,
+          "independent_black_pixels": 329,
+          "all_interfaces_equal": true
+        },
+        {
+          "label": "high-test-range",
+          "pdf_text": "High Test Range",
+          "pdf_text_bbox": [
+            351.1570129394531,
+            42.02699279785156,
+            418.2221374511719,
+            54.19898986816406
+          ],
+          "observed_query_text": "High Test Range",
+          "query_word_boxes": [
+            {
+              "text": "High",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.5806737588652482,
+                  0.03676470588235294
+                ],
+                [
+                  0.6125886524822695,
+                  0.03676470588235294
+                ],
+                [
+                  0.6125886524822695,
+                  0.04852941176470588
+                ],
+                [
+                  0.5806737588652482,
+                  0.04852941176470588
+                ]
+              ],
+              "bbox": [
+                0.5806737588652482,
+                0.03676470588235294,
+                0.6125886524822695,
+                0.04852941176470588
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Test",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.6179078014184397,
+                  0.03676470588235294
+                ],
+                [
+                  0.648936170212766,
+                  0.03676470588235294
+                ],
+                [
+                  0.648936170212766,
+                  0.045588235294117645
+                ],
+                [
+                  0.6179078014184397,
+                  0.045588235294117645
+                ]
+              ],
+              "bbox": [
+                0.6179078014184397,
+                0.03676470588235294,
+                0.648936170212766,
+                0.045588235294117645
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Range",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.6542553191489362,
+                  0.03676470588235294
+                ],
+                [
+                  0.6985815602836879,
+                  0.03676470588235294
+                ],
+                [
+                  0.6985815602836879,
+                  0.04852941176470588
+                ],
+                [
+                  0.6542553191489362,
+                  0.04852941176470588
+                ]
+              ],
+              "bbox": [
+                0.6542553191489362,
+                0.03676470588235294,
+                0.6985815602836879,
+                0.04852941176470588
+              ],
+              "within_image": true
+            }
+          ],
+          "query_crop": [
+            0.5753546099290779,
+            0.03235294117647059,
+            0.7039007092198581,
+            0.052941176470588235
+          ],
+          "mapped": {
+            "status": "mapped",
+            "direction": "query_to_reference",
+            "coordinate_frame": "encoded-image-normalized",
+            "source_size": [
+              1128,
+              1360
+            ],
+            "target_size": [
+              1224,
+              1584
+            ],
+            "source_bbox": [
+              0.5753546099290779,
+              0.03235294117647059,
+              0.7039007092198581,
+              0.052941176470588235
+            ],
+            "target_quad": [
+              [
+                0.5694775380814121,
+                0.05301175560993117
+              ],
+              [
+                0.6879458903322987,
+                0.05301314321365457
+              ],
+              [
+                0.6879455433670045,
+                0.07069057710541927
+              ],
+              [
+                0.5694771911161179,
+                0.07068918950169586
+              ]
+            ],
+            "target_bbox": [
+              0.5694771911161179,
+              0.05301175560993117,
+              0.6879458903322987,
+              0.07069057710541927
+            ],
+            "target_box_pixels": [
+              697,
+              83,
+              843,
+              112
+            ],
+            "inspect_region": {
+              "x0": 0.5694444444444444,
+              "y0": 0.052398989898989896,
+              "x1": 0.6887254901960784,
+              "y1": 0.0707070707070707,
+              "coordinate_frame": "native",
+              "frame_index": 0
+            },
+            "alignment_residual": {
+              "median_residual_reference_working_px": 0.112,
+              "max_residual_reference_working_px": 1.91384,
+              "reference_working_size": [
+                927,
+                1200
+              ]
+            }
+          },
+          "maximum_corner_error_px": 0.05323238148780526,
+          "actual_original_crop": {
+            "original_width": 1224,
+            "original_height": 1584,
+            "box_pixels": [
+              697,
+              83,
+              843,
+              112
+            ],
+            "coordinate_frame": "crop-local-encoded",
+            "exif_applied": false
+          },
+          "reread": "High Test Range",
+          "black_pixels": 351,
+          "independent_black_pixels": 351,
+          "all_interfaces_equal": true
+        },
+        {
+          "label": "date",
+          "pdf_text": "Date (e.g., 01-Jan-1900)",
+          "pdf_text_bbox": [
+            477.1780090332031,
+            40.99848937988281,
+            570.24462890625,
+            53.17048645019531
+          ],
+          "observed_query_text": "Date (e.g., 01-Jan-1900)",
+          "query_word_boxes": [
+            {
+              "text": "Date",
+              "confidence": 93.0,
+              "quad": [
+                [
+                  0.8040780141843972,
+                  0.03529411764705882
+                ],
+                [
+                  0.8359929078014184,
+                  0.03529411764705882
+                ],
+                [
+                  0.8359929078014184,
+                  0.04411764705882353
+                ],
+                [
+                  0.8040780141843972,
+                  0.04411764705882353
+                ]
+              ],
+              "bbox": [
+                0.8040780141843972,
+                0.03529411764705882,
+                0.8359929078014184,
+                0.04411764705882353
+              ],
+              "within_image": true
+            },
+            {
+              "text": "(e.g.,",
+              "confidence": 86.0,
+              "quad": [
+                [
+                  0.8413120567375887,
+                  0.03529411764705882
+                ],
+                [
+                  0.87322695035461,
+                  0.03529411764705882
+                ],
+                [
+                  0.87322695035461,
+                  0.047058823529411764
+                ],
+                [
+                  0.8413120567375887,
+                  0.047058823529411764
+                ]
+              ],
+              "bbox": [
+                0.8413120567375887,
+                0.03529411764705882,
+                0.87322695035461,
+                0.047058823529411764
+              ],
+              "within_image": true
+            },
+            {
+              "text": "01-Jan-1900)",
+              "confidence": 95.0,
+              "quad": [
+                [
+                  0.8803191489361702,
+                  0.03529411764705882
+                ],
+                [
+                  0.9680851063829787,
+                  0.03529411764705882
+                ],
+                [
+                  0.9680851063829787,
+                  0.047058823529411764
+                ],
+                [
+                  0.8803191489361702,
+                  0.047058823529411764
+                ]
+              ],
+              "bbox": [
+                0.8803191489361702,
+                0.03529411764705882,
+                0.9680851063829787,
+                0.047058823529411764
+              ],
+              "within_image": true
+            }
+          ],
+          "query_crop": [
+            0.7987588652482269,
+            0.030882352941176472,
+            0.973404255319149,
+            0.051470588235294115
+          ],
+          "mapped": {
+            "status": "mapped",
+            "direction": "query_to_reference",
+            "coordinate_frame": "encoded-image-normalized",
+            "source_size": [
+              1128,
+              1360
+            ],
+            "target_size": [
+              1224,
+              1584
+            ],
+            "source_bbox": [
+              0.7987588652482269,
+              0.030882352941176472,
+              0.973404255319149,
+              0.051470588235294115
+            ],
+            "target_quad": [
+              [
+                0.7753673888454985,
+                0.05175149332009387
+              ],
+              [
+                0.9363209432829098,
+                0.05175337854722153
+              ],
+              [
+                0.9363205963176158,
+                0.06943081243898623
+              ],
+              [
+                0.7753670418802044,
+                0.06942892721185857
+              ]
+            ],
+            "target_bbox": [
+              0.7753670418802044,
+              0.05175149332009387,
+              0.9363209432829098,
+              0.06943081243898623
+            ],
+            "target_box_pixels": [
+              949,
+              81,
+              1147,
+              110
+            ],
+            "inspect_region": {
+              "x0": 0.7753267973856209,
+              "y0": 0.05113636363636364,
+              "x1": 0.9370915032679739,
+              "y1": 0.06944444444444445,
+              "coordinate_frame": "native",
+              "frame_index": 0
+            },
+            "alignment_residual": {
+              "median_residual_reference_working_px": 0.112,
+              "max_residual_reference_working_px": 1.91384,
+              "reference_working_size": [
+                927,
+                1200
+              ]
+            }
+          },
+          "maximum_corner_error_px": 0.06118103022580933,
+          "actual_original_crop": {
+            "original_width": 1224,
+            "original_height": 1584,
+            "box_pixels": [
+              949,
+              81,
+              1147,
+              110
+            ],
+            "coordinate_frame": "crop-local-encoded",
+            "exif_applied": false
+          },
+          "reread": "Date (e.g., 01-Jan-1900)",
+          "black_pixels": 206,
+          "independent_black_pixels": 206,
+          "all_interfaces_equal": true
+        }
+      ]
+    },
+    {
+      "query": "rendered-crop.png",
+      "pairs": [
+        {
+          "reference": "master.png",
+          "location": {
+            "status": "mapped",
+            "query_size": [
+              846,
+              1020
+            ],
+            "reference_size": [
+              1224,
+              1584
+            ],
+            "query_working_size": [
+              846,
+              1020
+            ],
+            "reference_working_size": [
+              927,
+              1200
+            ],
+            "method": "sift_similarity_pixel_check",
+            "coordinate_frame": "encoded-image-normalized",
+            "exif_applied": false,
+            "query_to_reference": [
+              [
+                0.9218474552,
+                4.1327e-05,
+                0.0390659554
+              ],
+              [
+                -2.64791e-05,
+                0.8585930288,
+                0.0251358545
+              ]
+            ],
+            "reference_quad": [
+              [
+                0.03906596,
+                0.02513585
+              ],
+              [
+                0.96091341,
+                0.02510938
+              ],
+              [
+                0.96095474,
+                0.8837024
+              ],
+              [
+                0.03910728,
+                0.88372888
+              ]
+            ],
+            "evidence": {
+              "inlier_count": 351,
+              "distinct_matches": 393,
+              "median_residual_reference_working_px": 0.32731,
+              "max_residual_reference_working_px": 1.91858,
+              "query_inlier_hull_fraction": 0.90362,
+              "query_occupied_grid_cells": 15,
+              "pixels": {
+                "coverage": 1.0,
+                "mean_absolute_rgb_error": 1.3029,
+                "max_grid_mean_rgb_error": 2.53326,
+                "edge_mean_rgb_error": 5.89152,
+                "edge_pixel_count": 182189
+              },
+              "observed_correspondences": [
+                {
+                  "query": [
+                    0.0405474,
+                    0.22385303
+                  ],
+                  "reference": [
+                    0.07676267,
+                    0.21723897
+                  ]
+                },
+                {
+                  "query": [
+                    0.38366623,
+                    0.04314403
+                  ],
+                  "reference": [
+                    0.39297084,
+                    0.06187048
+                  ]
+                },
+                {
+                  "query": [
+                    0.57977685,
+                    0.2368671
+                  ],
+                  "reference": [
+                    0.57307976,
+                    0.22877655
+                  ]
+                },
+                {
+                  "query": [
+                    0.87256134,
+                    0.03145035
+                  ],
+                  "reference": [
+                    0.84332638,
+                    0.05238986
+                  ]
+                },
+                {
+                  "query": [
+                    0.02704993,
+                    0.27513751
+                  ],
+                  "reference": [
+                    0.0642336,
+                    0.26144892
+                  ]
+                },
+                {
+                  "query": [
+                    0.35763921,
+                    0.25028865
+                  ],
+                  "reference": [
+                    0.36884743,
+                    0.24018623
+                  ]
+                },
+                {
+                  "query": [
+                    0.58019071,
+                    0.27686591
+                  ],
+                  "reference": [
+                    0.57373679,
+                    0.26300631
+                  ]
+                },
+                {
+                  "query": [
+                    0.78882492,
+                    0.29333969
+                  ],
+                  "reference": [
+                    0.76652966,
+                    0.2772892
+                  ]
+                },
+                {
+                  "query": [
+                    0.10691401,
+                    0.60379262
+                  ],
+                  "reference": [
+                    0.13793382,
+                    0.54332316
+                  ]
+                },
+                {
+                  "query": [
+                    0.33204842,
+                    0.61065997
+                  ],
+                  "reference": [
+                    0.34511654,
+                    0.54912267
+                  ]
+                },
+                {
+                  "query": [
+                    0.71100647,
+                    0.60355117
+                  ],
+                  "reference": [
+                    0.69458324,
+                    0.54318832
+                  ]
+                },
+                {
+                  "query": [
+                    0.89990444,
+                    0.61725649
+                  ],
+                  "reference": [
+                    0.8686742,
+                    0.55468979
+                  ]
+                },
+                {
+                  "query": [
+                    0.15307222,
+                    0.96793189
+                  ],
+                  "reference": [
+                    0.18014503,
+                    0.85637828
+                  ]
+                },
+                {
+                  "query": [
+                    0.32399874,
+                    0.97545519
+                  ],
+                  "reference": [
+                    0.33790876,
+                    0.86296407
+                  ]
+                },
+                {
+                  "query": [
+                    0.52395096,
+                    0.95132303
+                  ],
+                  "reference": [
+                    0.52221719,
+                    0.8420546
+                  ]
+                },
+                {
+                  "query": [
+                    0.79762575,
+                    0.98593594
+                  ],
+                  "reference": [
+                    0.77439675,
+                    0.87182068
+                  ]
+                }
+              ]
+            }
+          },
+          "comparison": {
+            "status": "compared",
+            "location": {
+              "status": "mapped",
+              "query_size": [
+                846,
+                1020
+              ],
+              "reference_size": [
+                1224,
+                1584
+              ],
+              "query_working_size": [
+                846,
+                1020
+              ],
+              "reference_working_size": [
+                927,
+                1200
+              ],
+              "method": "sift_similarity_bounded_change_check",
+              "coordinate_frame": "encoded-image-normalized",
+              "exif_applied": false,
+              "query_to_reference": [
+                [
+                  0.9218474552,
+                  4.1327e-05,
+                  0.0390659554
+                ],
+                [
+                  -2.64791e-05,
+                  0.8585930288,
+                  0.0251358545
+                ]
+              ],
+              "reference_quad": [
+                [
+                  0.03906596,
+                  0.02513585
+                ],
+                [
+                  0.96091341,
+                  0.02510938
+                ],
+                [
+                  0.96095474,
+                  0.8837024
+                ],
+                [
+                  0.03910728,
+                  0.88372888
+                ]
+              ],
+              "evidence": {
+                "inlier_count": 351,
+                "distinct_matches": 393,
+                "median_residual_reference_working_px": 0.32731,
+                "max_residual_reference_working_px": 1.91858,
+                "query_inlier_hull_fraction": 0.90362,
+                "query_occupied_grid_cells": 15,
+                "pixels": {
+                  "coverage": 1.0,
+                  "mean_absolute_rgb_error": 1.3029,
+                  "max_grid_mean_rgb_error": 2.53326,
+                  "edge_mean_rgb_error": 5.89152,
+                  "edge_pixel_count": 182189,
+                  "excluded_fraction": 0.0,
+                  "excluded_regions": 0
+                },
+                "observed_correspondences": [
+                  {
+                    "query": [
+                      0.0405474,
+                      0.22385303
+                    ],
+                    "reference": [
+                      0.07676267,
+                      0.21723897
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.38366623,
+                      0.04314403
+                    ],
+                    "reference": [
+                      0.39297084,
+                      0.06187048
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.57977685,
+                      0.2368671
+                    ],
+                    "reference": [
+                      0.57307976,
+                      0.22877655
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.87256134,
+                      0.03145035
+                    ],
+                    "reference": [
+                      0.84332638,
+                      0.05238986
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.02704993,
+                      0.27513751
+                    ],
+                    "reference": [
+                      0.0642336,
+                      0.26144892
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.35763921,
+                      0.25028865
+                    ],
+                    "reference": [
+                      0.36884743,
+                      0.24018623
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.58019071,
+                      0.27686591
+                    ],
+                    "reference": [
+                      0.57373679,
+                      0.26300631
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.78882492,
+                      0.29333969
+                    ],
+                    "reference": [
+                      0.76652966,
+                      0.2772892
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.10691401,
+                      0.60379262
+                    ],
+                    "reference": [
+                      0.13793382,
+                      0.54332316
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.33204842,
+                      0.61065997
+                    ],
+                    "reference": [
+                      0.34511654,
+                      0.54912267
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.71100647,
+                      0.60355117
+                    ],
+                    "reference": [
+                      0.69458324,
+                      0.54318832
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.89990444,
+                      0.61725649
+                    ],
+                    "reference": [
+                      0.8686742,
+                      0.55468979
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.15307222,
+                      0.96793189
+                    ],
+                    "reference": [
+                      0.18014503,
+                      0.85637828
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.32399874,
+                      0.97545519
+                    ],
+                    "reference": [
+                      0.33790876,
+                      0.86296407
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.52395096,
+                      0.95132303
+                    ],
+                    "reference": [
+                      0.52221719,
+                      0.8420546
+                    ]
+                  },
+                  {
+                    "query": [
+                      0.79762575,
+                      0.98593594
+                    ],
+                    "reference": [
+                      0.77439675,
+                      0.87182068
+                    ]
+                  }
+                ]
+              }
+            },
+            "regions": [],
+            "region_count": 0,
+            "regions_truncated": false,
+            "checked_query_fraction": 0.97422,
+            "minimum_region_pixels": 1295,
+            "comparison_working_size": [
+              846,
+              1020
+            ],
+            "method": "symmetric_local_smoothed_rgb_residual"
+          }
+        },
+        {
+          "reference": "unrelated.png",
+          "location": {
+            "status": "abstain",
+            "query_size": [
+              846,
+              1020
+            ],
+            "reference_size": [
+              1224,
+              1584
+            ],
+            "query_working_size": [
+              846,
+              1020
+            ],
+            "reference_working_size": [
+              927,
+              1200
+            ],
+            "method": "sift_similarity_pixel_check",
+            "coordinate_frame": "encoded-image-normalized",
+            "exif_applied": false,
+            "reason": "insufficient_consistent_matches"
+          },
+          "comparison": {
+            "status": "abstain",
+            "location": {
+              "status": "abstain",
+              "query_size": [
+                846,
+                1020
+              ],
+              "reference_size": [
+                1224,
+                1584
+              ],
+              "query_working_size": [
+                846,
+                1020
+              ],
+              "reference_working_size": [
+                927,
+                1200
+              ],
+              "method": "sift_similarity_bounded_change_check",
+              "coordinate_frame": "encoded-image-normalized",
+              "exif_applied": false,
+              "reason": "insufficient_consistent_matches"
+            },
+            "reason": "location_not_supported"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "label": "low-test-range",
+          "pdf_text": "Low Test Range",
+          "pdf_text_bbox": [
+            226.1815185546875,
+            42.10346984863281,
+            291.3595886230469,
+            54.27546691894531
+          ],
+          "observed_query_text": "Low Test Range",
+          "query_word_boxes": [
+            {
+              "text": "Low",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.3546099290780142,
+                  0.024509803921568627
+                ],
+                [
+                  0.38416075650118203,
+                  0.024509803921568627
+                ],
+                [
+                  0.38416075650118203,
+                  0.05392156862745098
+                ],
+                [
+                  0.3546099290780142,
+                  0.05392156862745098
+                ]
+              ],
+              "bbox": [
+                0.3546099290780142,
+                0.024509803921568627,
+                0.38416075650118203,
+                0.05392156862745098
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Test",
+              "confidence": 96.0,
+              "quad": [
+                [
+                  0.39243498817966904,
+                  0.03725490196078431
+                ],
+                [
+                  0.4243498817966903,
+                  0.03725490196078431
+                ],
+                [
+                  0.4243498817966903,
+                  0.04607843137254902
+                ],
+                [
+                  0.39243498817966904,
+                  0.04607843137254902
+                ]
+              ],
+              "bbox": [
+                0.39243498817966904,
+                0.03725490196078431,
+                0.4243498817966903,
+                0.04607843137254902
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Range",
+              "confidence": 94.0,
+              "quad": [
+                [
+                  0.42907801418439717,
+                  0.03725490196078431
+                ],
+                [
+                  0.4739952718676123,
+                  0.03725490196078431
+                ],
+                [
+                  0.4739952718676123,
+                  0.049019607843137254
+                ],
+                [
+                  0.42907801418439717,
+                  0.049019607843137254
+                ]
+              ],
+              "bbox": [
+                0.42907801418439717,
+                0.03725490196078431,
+                0.4739952718676123,
+                0.049019607843137254
+              ],
+              "within_image": true
+            }
+          ],
+          "query_crop": [
+            0.349290780141844,
+            0.020098039215686272,
+            0.4793144208037825,
+            0.058333333333333334
+          ],
+          "mapped": {
+            "status": "mapped",
+            "direction": "query_to_reference",
+            "coordinate_frame": "encoded-image-normalized",
+            "source_size": [
+              846,
+              1020
+            ],
+            "target_size": [
+              1224,
+              1584
+            ],
+            "source_bbox": [
+              0.349290780141844,
+              0.020098039215686272,
+              0.4793144208037825,
+              0.058333333333333334
+            ],
+            "target_quad": [
+              [
+                0.3610596027902483,
+                0.0423826419576408
+              ],
+              [
+                0.48092156505029554,
+                0.04237919904865735
+              ],
+              [
+                0.4809231452002955,
+                0.07520775603218675
+              ],
+              [
+                0.36106118294024825,
+                0.0752111989411702
+              ]
+            ],
+            "target_bbox": [
+              0.3610596027902483,
+              0.04237919904865735,
+              0.4809231452002955,
+              0.0752111989411702
+            ],
+            "target_box_pixels": [
+              441,
+              67,
+              589,
+              120
+            ],
+            "inspect_region": {
+              "x0": 0.3602941176470588,
+              "y0": 0.0422979797979798,
+              "x1": 0.4812091503267974,
+              "y1": 0.07575757575757576,
+              "coordinate_frame": "native",
+              "frame_index": 0
+            },
+            "alignment_residual": {
+              "median_residual_reference_working_px": 0.32731,
+              "max_residual_reference_working_px": 1.91858,
+              "reference_working_size": [
+                927,
+                1200
+              ]
+            }
+          },
+          "maximum_corner_error_px": 0.2089660394339191,
+          "actual_original_crop": {
+            "original_width": 1224,
+            "original_height": 1584,
+            "box_pixels": [
+              441,
+              67,
+              589,
+              120
+            ],
+            "coordinate_frame": "crop-local-encoded",
+            "exif_applied": false
+          },
+          "reread": "Low Test Range",
+          "black_pixels": 329,
+          "independent_black_pixels": 329,
+          "all_interfaces_equal": true
+        },
+        {
+          "label": "high-test-range",
+          "pdf_text": "High Test Range",
+          "pdf_text_bbox": [
+            351.1570129394531,
+            42.02699279785156,
+            418.2221374511719,
+            54.19898986816406
+          ],
+          "observed_query_text": "High Test Range",
+          "query_word_boxes": [
+            {
+              "text": "High",
+              "confidence": 94.0,
+              "quad": [
+                [
+                  0.5803782505910166,
+                  0.03725490196078431
+                ],
+                [
+                  0.6122931442080378,
+                  0.03725490196078431
+                ],
+                [
+                  0.6122931442080378,
+                  0.049019607843137254
+                ],
+                [
+                  0.5803782505910166,
+                  0.049019607843137254
+                ]
+              ],
+              "bbox": [
+                0.5803782505910166,
+                0.03725490196078431,
+                0.6122931442080378,
+                0.049019607843137254
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Test",
+              "confidence": 93.0,
+              "quad": [
+                [
+                  0.6182033096926713,
+                  0.03725490196078431
+                ],
+                [
+                  0.648936170212766,
+                  0.03725490196078431
+                ],
+                [
+                  0.648936170212766,
+                  0.04607843137254902
+                ],
+                [
+                  0.6182033096926713,
+                  0.04607843137254902
+                ]
+              ],
+              "bbox": [
+                0.6182033096926713,
+                0.03725490196078431,
+                0.648936170212766,
+                0.04607843137254902
+              ],
+              "within_image": true
+            },
+            {
+              "text": "Range",
+              "confidence": 93.0,
+              "quad": [
+                [
+                  0.6536643026004728,
+                  0.03725490196078431
+                ],
+                [
+                  0.6985815602836879,
+                  0.03725490196078431
+                ],
+                [
+                  0.6985815602836879,
+                  0.049019607843137254
+                ],
+                [
+                  0.6536643026004728,
+                  0.049019607843137254
+                ]
+              ],
+              "bbox": [
+                0.6536643026004728,
+                0.03725490196078431,
+                0.6985815602836879,
+                0.049019607843137254
+              ],
+              "within_image": true
+            }
+          ],
+          "query_crop": [
+            0.5750591016548463,
+            0.03284313725490196,
+            0.7039007092198581,
+            0.053431372549019605
+          ],
+          "mapped": {
+            "status": "mapped",
+            "direction": "query_to_reference",
+            "coordinate_frame": "encoded-image-normalized",
+            "source_size": [
+              846,
+              1020
+            ],
+            "target_size": [
+              1224,
+              1584
+            ],
+            "source_bbox": [
+              0.5750591016548463,
+              0.03284313725490196,
+              0.7039007092198581,
+              0.053431372549019605
+            ],
+            "target_quad": [
+              [
+                0.5691840821584515,
+                0.05331951614352176
+              ],
+              [
+                0.6879563902161347,
+                0.05331610453371089
+              ],
+              [
+                0.6879572410661348,
+                0.07099301983253442
+              ],
+              [
+                0.5691849330084515,
+                0.07099643144234528
+              ]
+            ],
+            "target_bbox": [
+              0.5691840821584515,
+              0.05331610453371089,
+              0.6879572410661348,
+              0.07099643144234528
+            ],
+            "target_box_pixels": [
+              696,
+              84,
+              843,
+              113
+            ],
+            "inspect_region": {
+              "x0": 0.5686274509803921,
+              "y0": 0.05303030303030303,
+              "x1": 0.6887254901960784,
+              "y1": 0.07133838383838384,
+              "coordinate_frame": "native",
+              "frame_index": 0
+            },
+            "alignment_residual": {
+              "median_residual_reference_working_px": 0.32731,
+              "max_residual_reference_working_px": 1.91858,
+              "reference_working_size": [
+                927,
+                1200
+              ]
+            }
+          },
+          "maximum_corner_error_px": 0.22189481682894355,
+          "actual_original_crop": {
+            "original_width": 1224,
+            "original_height": 1584,
+            "box_pixels": [
+              696,
+              84,
+              843,
+              113
+            ],
+            "coordinate_frame": "crop-local-encoded",
+            "exif_applied": false
+          },
+          "reread": "High Test Range",
+          "black_pixels": 351,
+          "independent_black_pixels": 351,
+          "all_interfaces_equal": true
+        },
+        {
+          "label": "date",
+          "pdf_text": "Date (e.g., 01-Jan-1900)",
+          "pdf_text_bbox": [
+            477.1780090332031,
+            40.99848937988281,
+            570.24462890625,
+            53.17048645019531
+          ],
+          "observed_query_text": "Date (e.9., 01-Jan-1900)",
+          "query_word_boxes": [
+            {
+              "text": "Date",
+              "confidence": 93.0,
+              "quad": [
+                [
+                  0.8037825059101655,
+                  0.03529411764705882
+                ],
+                [
+                  0.8356973995271868,
+                  0.03529411764705882
+                ],
+                [
+                  0.8356973995271868,
+                  0.04411764705882353
+                ],
+                [
+                  0.8037825059101655,
+                  0.04411764705882353
+                ]
+              ],
+              "bbox": [
+                0.8037825059101655,
+                0.03529411764705882,
+                0.8356973995271868,
+                0.04411764705882353
+              ],
+              "within_image": true
+            },
+            {
+              "text": "(e.9.,",
+              "confidence": 60.0,
+              "quad": [
+                [
+                  0.8416075650118203,
+                  0.03529411764705882
+                ],
+                [
+                  0.8735224586288416,
+                  0.03529411764705882
+                ],
+                [
+                  0.8735224586288416,
+                  0.047058823529411764
+                ],
+                [
+                  0.8416075650118203,
+                  0.047058823529411764
+                ]
+              ],
+              "bbox": [
+                0.8416075650118203,
+                0.03529411764705882,
+                0.8735224586288416,
+                0.047058823529411764
+              ],
+              "within_image": true
+            },
+            {
+              "text": "01-Jan-1900)",
+              "confidence": 91.0,
+              "quad": [
+                [
+                  0.8794326241134752,
+                  0.03529411764705882
+                ],
+                [
+                  0.9680851063829787,
+                  0.03529411764705882
+                ],
+                [
+                  0.9680851063829787,
+                  0.047058823529411764
+                ],
+                [
+                  0.8794326241134752,
+                  0.047058823529411764
+                ]
+              ],
+              "bbox": [
+                0.8794326241134752,
+                0.03529411764705882,
+                0.9680851063829787,
+                0.047058823529411764
+              ],
+              "within_image": true
+            }
+          ],
+          "query_crop": [
+            0.7984633569739953,
+            0.030882352941176472,
+            0.973404255319149,
+            0.051470588235294115
+          ],
+          "mapped": {
+            "status": "mapped",
+            "direction": "query_to_reference",
+            "coordinate_frame": "encoded-image-normalized",
+            "source_size": [
+              846,
+              1020
+            ],
+            "target_size": [
+              1224,
+              1584
+            ],
+            "source_bbox": [
+              0.7984633569739953,
+              0.030882352941176472,
+              0.973404255319149,
+              0.051470588235294115
+            ],
+            "target_quad": [
+              [
+                0.7751286453719267,
+                0.05163008485715964
+              ],
+              [
+                0.9363974673218086,
+                0.05162545257961827
+              ],
+              [
+                0.9363983181718086,
+                0.0693023678784418
+              ],
+              [
+                0.7751294962219267,
+                0.06930700015598316
+              ]
+            ],
+            "target_bbox": [
+              0.7751286453719267,
+              0.05162545257961827,
+              0.9363983181718086,
+              0.06930700015598316
+            ],
+            "target_box_pixels": [
+              948,
+              81,
+              1147,
+              110
+            ],
+            "inspect_region": {
+              "x0": 0.7745098039215687,
+              "y0": 0.05113636363636364,
+              "x1": 0.9370915032679739,
+              "y1": 0.06944444444444445,
+              "coordinate_frame": "native",
+              "frame_index": 0
+            },
+            "alignment_residual": {
+              "median_residual_reference_working_px": 0.32731,
+              "max_residual_reference_working_px": 1.91858,
+              "reference_working_size": [
+                927,
+                1200
+              ]
+            }
+          },
+          "maximum_corner_error_px": 0.27131529151109307,
+          "actual_original_crop": {
+            "original_width": 1224,
+            "original_height": 1584,
+            "box_pixels": [
+              948,
+              81,
+              1147,
+              110
+            ],
+            "coordinate_frame": "crop-local-encoded",
+            "exif_applied": false
+          },
+          "reread": "Date (e.g., 01-Jan-1900)",
+          "black_pixels": 206,
+          "independent_black_pixels": 206,
+          "all_interfaces_equal": true
+        }
+      ]
+    }
+  ]
+}
