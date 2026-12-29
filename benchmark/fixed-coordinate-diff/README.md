@@ -44,7 +44,7 @@ magick compare -metric AE -fuzz 0 before.png after.png null:
 
 The CLI metric gives an exact count for the tested opaque equal-size inputs; `measure.py` checks the full mask too. Component geometry can be independently obtained from eight-connected labels. This is not a substitute for alignment checks on unknown inputs, and the simple example doesn't implement source decoder or resource caps.
 
-A distinct opt-in exact fixed-native-coordinate operation could be useful for Python/CLI/MCP clients that need reusable original coordinate provenance, ROI and bounded counts/boxes without building array or ImageMagick tooling. It must remain separate from existing aligned salient comparison. This experiment does not establish a speed advantage, general semantic recognition, an alignment method, or any accuracy improvement over the manual mask. No production API, version or threshold changed.
+The original study proposed a distinct opt-in exact fixed-native-coordinate operation (now implemented in 0.36.0, see below) for Python/CLI/MCP clients that need reusable original coordinate provenance, ROI and bounded counts/boxes without building array or ImageMagick tooling. It must remain separate from existing aligned salient comparison. This experiment does not establish a speed advantage, general semantic recognition, an alignment method, or any accuracy improvement over the manual mask. The original evidence-only study changed no production API, version or threshold.
 
 ## Reproduce
 
@@ -66,3 +66,21 @@ cmp contact-sheet.png "$D/contact-sheet.png"
 ```
 
 [Full observed outcomes, masks, geometry and source-control hashes](proof.json). No product code, dependencies or package version changed.
+
+## Installed 0.36.0 exact operation
+
+The final separately reviewed `compare_pixel_changes` implementation matches all 49 frozen real and control cases across Python, CLI, structured MCP, JSON-only strict MCP and legacy MCP. All 31 supported measurements agree with an independent exact SciPy mask and component boxes (30 compared and one component-cap result); all eighteen unsupported or incompatible cases explicitly abstain. Thirteen previous aligned salient outputs and all 38 native color single/batch results remain exactly unchanged. The earlier observed ImageMagick and OpenCV evidence is not altered. [Installed receipt](installed-proof.json), [unchanged color receipt](installed-color-proof.json), [version evidence](../../evidence/releases/0.36.0.md).
+
+The exact same-size result refers only to decoded opaque RGB8 at supplied coordinates; there is no implicit alignment or alpha matte. The additional [adversarial receipt](installed-adversarial-proof.json) records different JPEG EXIF tags with independently identical native RGB8 samples and dimensions, plus four original raw 16-bit PNG color types rejected before the measured pixel loader even when Pillow opens them as an RGB/RGBA mode.
+
+To repeat the installed check, prepare the original UI scratch directory named `responsive-ui-audit` from [its replay](../responsive-ui-audit/README.md); this independent scratch directory named `fixed-diff-study`; and `color-batch-research` from [the previous native color replay](../color-query-reuse/README.md). Keep the same source hashes and separate installed package targets (0.35.0 and final 0.36.0) with the same pinned dependencies. The verifier creates synthetic source controls in the supplied writable `pixel-feature-controls` directory.
+
+```sh
+D=/path/to/blindsight/benchmark/fixed-coordinate-diff
+OMP_THREAD_LIMIT=1 python "$D/verify_installed.py" responsive-ui-audit fixed-diff-study color-batch-research pixel-feature-controls /path/to/0.35-target /path/to/0.36-target installed-proof.json
+OMP_THREAD_LIMIT=1 PYTHONPATH=/path/to/0.36-target python "$D/verify_adversarial.py" pixel-feature-controls installed-adversarial-proof.json
+cd color-batch-research
+OMP_THREAD_LIMIT=1 python "$D/../color-query-reuse/verify_installed.py" . /path/to/0.35-target /path/to/0.36-target ../installed-color-proof.json
+```
+
+The three correctness receipts reproduce exactly with the pinned source inputs and dependencies. The result is not a claim of greater accuracy or speed than a direct manual exact mask.

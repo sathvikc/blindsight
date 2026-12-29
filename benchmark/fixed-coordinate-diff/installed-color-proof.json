@@ -1,0 +1,93 @@
+[
+  {
+    "case": "chart",
+    "queries": 6,
+    "exact_frozen_payload_sha256": "8d13171c8ecb892b9831f9a70d035b2ee7e250593bd6ebd8bf6e3b6f6fe004c5",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "ui",
+    "queries": 6,
+    "exact_frozen_payload_sha256": "52d876188227eca3730c7177992e4f6d46762ccbed7c8bcec9c1ccdbcf52ca63",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "photo",
+    "queries": 6,
+    "exact_frozen_payload_sha256": "a43892a17464f2830c7ec361b6bd327f945fafd3c6b38e99020567a58ec586f7",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "alpha",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "5b5638f04f41fa69dd9e8c44ff6497e9f770f9126ec9862b6a9bb519538c0f8b",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "palette",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "f825c63a1e8737c0670e7a45f039f2c3e7f9ee57461808cbdcfc35acdf52a155",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "gray16",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "7a788b37f72a46f4fdc4a333096acc0742e49a6f42d9b4992dfbc1ab806a189a",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "icc",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "839d02bb8febd3900afc675e89396f18a8f09d5683285bbecd5543570b7f496b",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "jpeg",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "536cc19e4acc20ce70f6aa96f5140aa019472cfd228bd72f86e9faa4cc5a4992",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "area-cap.png",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "4334c8245d2e689a14cac1da05360b833d4787eca12afff7fb5948b31412941a",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "side-cap.png",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "ed8c9847fbfd40dbde02f0228700e1857db6b221a59ec66d9fdefb22d6988384",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "bytes-cap.png",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "bf1c909cd87f2ef81b0514cb10763db96a10901abb33eafe55925241357b5769",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "unsupported.tiff",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "c55171901cf03e44ff4d3d85fb0d16af4aa8323f899c7f52f731aee0f8bf2e09",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  },
+  {
+    "case": "animated.gif",
+    "queries": 2,
+    "exact_frozen_payload_sha256": "094433acb1624c0d07c0ecb9dd3bdb5d0270644d279a202bdad2e7d5a2bea6eb",
+    "all_old_new_single_batch_python_cli_mcp_equal": true,
+    "strict_schema_checked": true
+  }
+]

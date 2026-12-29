@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.36.0](0.36.0.md) | Compare exact pixel changes at caller-known native coordinates |
 | [0.35.0](0.35.0.md) | Measure several exact native color queries on one decode |
 | [0.34.0](0.34.0.md) | Measure exact native color pixels in a crop |
 | [0.33.1](0.33.1.md) | Explain orientation verification failures and explicit native retry |

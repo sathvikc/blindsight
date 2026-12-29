@@ -1,0 +1,154 @@
+{
+  "distinct_exif_tag_native": {
+    "first_sha256": "9d41bfe38170cead650cca0257daa212a0a841e2d95ca1606d041afea4848696",
+    "second_sha256": "70bf5e7783edd295dc7f7daf7efa290465f62dde0e1b246f34812d95f029f6e3",
+    "display_size": [
+      9,
+      17
+    ],
+    "result": {
+      "method": "same_coordinate_decoded_rgb8",
+      "coordinate_frame": "decoded-image-pixel-edges",
+      "exif_applied": false,
+      "color_space": "decoded-rgb8",
+      "connectivity": 8,
+      "first_size": [
+        17,
+        9
+      ],
+      "second_size": [
+        17,
+        9
+      ],
+      "image_size": [
+        17,
+        9
+      ],
+      "status": "compared",
+      "changed_pixels": 0,
+      "changed_fraction": 0.0,
+      "components": 0,
+      "regions_complete": true,
+      "regions": []
+    }
+  },
+  "raw_high_depth": [
+    {
+      "raw_color_type": 0,
+      "opened_mode": "I;16",
+      "source_sha256": "74972309c8f07e874c9d82186f3acd4b6ba7680e917dac5a9a58041eb0172b19",
+      "result": {
+        "method": "same_coordinate_decoded_rgb8",
+        "coordinate_frame": "decoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "connectivity": 8,
+        "first_size": [
+          30,
+          1
+        ],
+        "second_size": [
+          30,
+          1
+        ],
+        "image_size": null,
+        "status": "abstain",
+        "reason": "unsupported_sample_depth",
+        "reason_source": "second",
+        "changed_pixels": null,
+        "changed_fraction": null,
+        "components": null,
+        "regions_complete": false,
+        "regions": []
+      }
+    },
+    {
+      "raw_color_type": 2,
+      "opened_mode": "RGB",
+      "source_sha256": "fb09b13fd77fff017b7041d4e48a0a38ca9cca1376b46ec9707e9177cb05c583",
+      "result": {
+        "method": "same_coordinate_decoded_rgb8",
+        "coordinate_frame": "decoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "connectivity": 8,
+        "first_size": [
+          30,
+          1
+        ],
+        "second_size": [
+          30,
+          1
+        ],
+        "image_size": null,
+        "status": "abstain",
+        "reason": "unsupported_sample_depth",
+        "reason_source": "second",
+        "changed_pixels": null,
+        "changed_fraction": null,
+        "components": null,
+        "regions_complete": false,
+        "regions": []
+      }
+    },
+    {
+      "raw_color_type": 4,
+      "opened_mode": "RGBA",
+      "source_sha256": "c9359a5fdcd71e63b504a84b0293df28593c0e6b2e569e19a4c0c0890901db08",
+      "result": {
+        "method": "same_coordinate_decoded_rgb8",
+        "coordinate_frame": "decoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "connectivity": 8,
+        "first_size": [
+          30,
+          1
+        ],
+        "second_size": [
+          30,
+          1
+        ],
+        "image_size": null,
+        "status": "abstain",
+        "reason": "unsupported_sample_depth",
+        "reason_source": "second",
+        "changed_pixels": null,
+        "changed_fraction": null,
+        "components": null,
+        "regions_complete": false,
+        "regions": []
+      }
+    },
+    {
+      "raw_color_type": 6,
+      "opened_mode": "RGBA",
+      "source_sha256": "06e50b10bfa24f75d90f61576cdaf51e943be6aee31b7f10af21fc7c81b70b21",
+      "result": {
+        "method": "same_coordinate_decoded_rgb8",
+        "coordinate_frame": "decoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "connectivity": 8,
+        "first_size": [
+          30,
+          1
+        ],
+        "second_size": [
+          30,
+          1
+        ],
+        "image_size": null,
+        "status": "abstain",
+        "reason": "unsupported_sample_depth",
+        "reason_source": "second",
+        "changed_pixels": null,
+        "changed_fraction": null,
+        "components": null,
+        "regions_complete": false,
+        "regions": []
+      }
+    }
+  ],
+  "measured_loader_calls": 0
+}
