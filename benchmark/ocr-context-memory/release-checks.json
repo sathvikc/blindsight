@@ -1,0 +1,130 @@
+{
+  "version": "0.42.1",
+  "base": "8a7963bc01a824eea99d7a3f207c382322771f0a",
+  "source": "f11e21e4853fbb06a1610e7adaf33e8e39884723",
+  "source_tree": "ce134fc0aaa071d1fb9491b92cdb9b9c6416b3b6",
+  "metadata_pinned_tree": "9c51d09a9871a3a1c0840a2787a60f3e585dc775",
+  "tests": {
+    "tests": 2396,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "focused_new_tests": 9,
+  "coverage": {
+    "covered_lines": 6433,
+    "num_statements": 6817,
+    "percent_covered": 92.80345928137548,
+    "percent_covered_display": "92.80",
+    "missing_lines": 384,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.36702361742702,
+    "percent_statements_covered_display": "94.37",
+    "num_branches": 2896,
+    "num_partial_branches": 289,
+    "covered_branches": 2581,
+    "missing_branches": 315,
+    "percent_branches_covered": 89.12292817679558,
+    "percent_branches_covered_display": "89.12"
+  },
+  "strict_changed_line_gate": true,
+  "coverage_gate_self_tests": 11,
+  "runtime_files": 49,
+  "changed_runtime_files": [
+    "blindsight/__init__.py",
+    "blindsight/context.py",
+    "blindsight/extractor.py",
+    "blindsight/modules/ocr.py"
+  ],
+  "dependencies_unchanged": true,
+  "mcp_all_18_tools_and_schemas_unchanged": true,
+  "installed_distribution_pass": true,
+  "pip_check_base_and_ocr": true,
+  "feasibility_processes": 156,
+  "negative_pairs": 6,
+  "installed_common_processes": 96,
+  "installed_common_plans": 18,
+  "installed_known_text_processes": 48,
+  "installed_ocr_only_processes": 48,
+  "installed_ocr_five_transport_plans": 20,
+  "installed_base_five_transport_plans": 5,
+  "installed_unrelated_five_transport_plans": 5,
+  "installed_read_text_protocols": 3,
+  "archives": {
+    "blindsight-0.42.1.tar.gz": {
+      "bytes": 321139,
+      "sha256": "4d946ea257e40ceebcfc9f91b349c35e3204085a560c97fd91ebb44032ee18c8"
+    },
+    "blindsight-0.42.1-py3-none-any.whl": {
+      "bytes": 186412,
+      "sha256": "728c6d64417aca5b2269af2ef100013370607833b9854476385fcd03cdef9199"
+    }
+  },
+  "build": {
+    "setuptools": "84.2.1",
+    "source_date_epoch": 1798570800,
+    "Python": "3.12.16"
+  },
+  "installed_environments": {
+    "base": {
+      "numpy": "2.5.5",
+      "Pillow": "13.0.0",
+      "opencv-python": "4.14.0.94"
+    },
+    "ocr": {
+      "numpy": "2.6.0",
+      "Pillow": "13.0.0",
+      "opencv-python": "4.14.0.94",
+      "pytesseract": "0.3.13",
+      "packaging": "26.4",
+      "Tesseract": "5.5.0",
+      "OMP_THREAD_LIMIT": "1"
+    }
+  },
+  "pinned_README_links_checked": 32,
+  "evidence_sha256": {
+    "additional.py": "f43432b77969746856d9ab4a6fbf4b7578f74f29b6a4bf8df4e1238f7a1589b3",
+    "frozen-repeat.json": "7ef4b410b57abc0ecd53aca789930191d1ca8bc9ad54744a3c0b644eed1037ec",
+    "frozen.json": "4618bb412bc07db7cce579ff72dff45c6648de8a731586e3f2473c8d0d84886e",
+    "installed-base-results.json.gz": "9066da9dae2e0ccd43274b94fc7d45a92c5fd4849e63ad9cbae29a193c5778ca",
+    "installed-common-results.json.gz": "86a3d97717b6db9e904552a0fd4a526ac733ef546fc7a0697355887236a03e0d",
+    "installed-common.py": "91727f13e75c999efdd9c8bddfaceefb53d0865931cf610c1580f69529437d67",
+    "installed-entrypoint-results.json.gz": "690df6762f4b4655b00415e0fa9826001f3b17e7e82b55ba16829628f40b14f2",
+    "installed-entrypoints.py": "711388eec112e95ba08384d8a430236a600208a9dce82aaf59e0664ed1ac551c",
+    "installed-proof.png": "f51c57251f413147b81e2f03ccc32b7543b016bb146fe554dcea9bdfe6ddd26e",
+    "installed-read-text-results.json.gz": "30a025476bf2a94d20b115d26a1156263202955eb9b2715435eb162f050691dc",
+    "installed-unchanged-results.json.gz": "3e6c586bea1bf44435a7b184f95cee39890445ac8539cf581f328b2f3a396b66",
+    "installed-unchanged.py": "c65c6191fa41282c925f26421cb9f3f49451c5f15b5c8f919bb6b38cb3f10435",
+    "known-text-freeze.json": "354f9716d7cdd958670dafef4b42a173f6610e13b83c3decc0682981f3c6e8d8",
+    "known-text-results.json.gz": "38f37b993d9f2bee7479b4944ecb9faa6294ffcf23a984e96b9cf71d369a089f",
+    "known-text.py": "bdcaf35d31116d719cdd61ff6397a097aea8758ffd1487ee7140b012716861b0",
+    "make-installed-proof.py": "13904cb906c18badc7ec925e5389b6f1b2f7079d7ae768d15e68436a1bd12e84",
+    "make-proof.py": "f7ad87837995d5669c440b83f43b747919cc68f25f6716c35154c21784731e06",
+    "measure.py": "7580f076cf302115ecf7a85f4eebb9fb5fb74117a064b6316c49035552f32af2",
+    "negative-results.json": "b4196b2b116e270d9bfbafca7da5a4fbf6a9be239a031fb6234770d77fa109e6",
+    "negative.py": "7bf70a7f9f3971047101143ace68fa53db3e8fe7cd2d6013e6d08487c334a781",
+    "proof.png": "569b7e1e9d150bf9aac8fad372f305793132da0402abced45b256ee28c9e44ff",
+    "protocol.md": "4dbd93f9aa35dc7846fa1875130b4df06951a84c2f87d66e68d0ae0a9db5da4c",
+    "repeat-results.json.gz": "a850e49ca4d457fd864afa139415b1e432f981d93774e4c15a9d0868b9918c83",
+    "results.json.gz": "27fd638e7a8673666c5707317e801b67fd5cef838422279ac7762374af69e0ba"
+  },
+  "final_rebuild": {
+    "tree_before_receipt_update": "18391afac6451668588de4c61554c57f10f50177",
+    "archives": {
+      "blindsight-0.42.1.tar.gz": {
+        "bytes": 321161,
+        "sha256": "8199dad46502cfb728aad663f2935d70424adf0d29210bc4bead8752bd03fda6"
+      },
+      "blindsight-0.42.1-py3-none-any.whl": {
+        "bytes": 186412,
+        "sha256": "728c6d64417aca5b2269af2ef100013370607833b9854476385fcd03cdef9199"
+      }
+    },
+    "wheel_byte_identical": true,
+    "sdist_member_names_and_file_payloads_identical": true,
+    "sdist_member_mtime_differences": 16,
+    "distribution_check_pass": true,
+    "note": "setuptools generated tar/gzip timestamps vary; member names and file contents unchanged"
+  }
+}
