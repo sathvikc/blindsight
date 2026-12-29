@@ -299,7 +299,7 @@ def test_text_batch_order_parity_one_extraction_and_independent_results(scene, m
     options = {"crop": (0, .05, 1, 1), "max_gap_ratio": 1, "match_limit": 1}
     expected = [locate_text(scene, query, **options) for query in queries]
     counts = {"load": 0, "ocr": 0}
-    old_load, old_ocr = extractor.load_context, ocr._extract_words
+    old_load, old_ocr = extractor._load_ocr_context, ocr._extract_words
 
     def load(*args, **kwargs):
         counts["load"] += 1
@@ -309,7 +309,7 @@ def test_text_batch_order_parity_one_extraction_and_independent_results(scene, m
         counts["ocr"] += 1
         return old_ocr(*args, **kwargs)
 
-    monkeypatch.setattr(extractor, "load_context", load)
+    monkeypatch.setattr(extractor, "_load_ocr_context", load)
     monkeypatch.setattr(ocr, "_extract_words", read)
     result = locate_text_batch(scene, queries, **options)
     assert counts == {"load": 1, "ocr": 1}

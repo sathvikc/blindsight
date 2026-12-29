@@ -1,0 +1,84 @@
+[
+  {
+    "id": "missing-reader",
+    "variant": "baseline",
+    "wall_ms": 62.468732,
+    "context_ms": 62.149928,
+    "loads": 1,
+    "engine_passes": 0,
+    "precall_hwm_kib": 77696,
+    "parent_hwm_kib": 91124,
+    "child_hwm_kib": 0,
+    "digest": "838a1656f5b98a16b147aa7393897b76270e2d2ea6410998c2d337df33138351",
+    "text_digest": "2352aee0074c627af4a8e6e5d6c6f2fbc2db1611e74ea2f82d2353387d175cfe",
+    "pass": null,
+    "word_count": null,
+    "available": false
+  },
+  {
+    "id": "missing-reader",
+    "variant": "skip-working",
+    "wall_ms": 14.773622,
+    "context_ms": 14.605504,
+    "loads": 1,
+    "engine_passes": 0,
+    "precall_hwm_kib": 77736,
+    "parent_hwm_kib": 79912,
+    "child_hwm_kib": 0,
+    "digest": "838a1656f5b98a16b147aa7393897b76270e2d2ea6410998c2d337df33138351",
+    "text_digest": "2352aee0074c627af4a8e6e5d6c6f2fbc2db1611e74ea2f82d2353387d175cfe",
+    "pass": null,
+    "word_count": null,
+    "available": false
+  },
+  {
+    "id": "missing-source",
+    "variant": "baseline",
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ocr-context-study/does-not-exist.png'"
+  },
+  {
+    "id": "missing-source",
+    "variant": "skip-working",
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: 'ocr-context-study/does-not-exist.png'"
+  },
+  {
+    "id": "corrupt-source",
+    "variant": "baseline",
+    "error": "PIL.UnidentifiedImageError: cannot identify image file 'ocr-context-study/corrupt.png'"
+  },
+  {
+    "id": "corrupt-source",
+    "variant": "skip-working",
+    "error": "PIL.UnidentifiedImageError: cannot identify image file 'ocr-context-study/corrupt.png'"
+  },
+  {
+    "id": "invalid-display-selector",
+    "variant": "baseline",
+    "error": "blindsight.extractor.SelectionError: display coordinates do not support later frame selection"
+  },
+  {
+    "id": "invalid-display-selector",
+    "variant": "skip-working",
+    "error": "blindsight.extractor.SelectionError: display coordinates do not support later frame selection"
+  },
+  {
+    "id": "invalid-icc-gif",
+    "variant": "baseline",
+    "error": "ValueError: icc-srgb supports still JPEG and 8-bit PNG only"
+  },
+  {
+    "id": "invalid-icc-gif",
+    "variant": "skip-working",
+    "error": "ValueError: icc-srgb supports still JPEG and 8-bit PNG only"
+  },
+  {
+    "id": "invalid-page",
+    "variant": "baseline",
+    "error": "ValueError: page selection requires a classic TIFF header"
+  },
+  {
+    "id": "invalid-page",
+    "variant": "skip-working",
+    "error": "ValueError: page selection requires a classic TIFF header"
+  }
+]

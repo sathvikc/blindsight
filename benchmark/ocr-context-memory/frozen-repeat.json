@@ -1,0 +1,80 @@
+[
+  {
+    "id": "fda",
+    "path": "perspective-study/fda-front.png",
+    "options": {},
+    "input_sha256": "1e6eda44404b14fa13ac31e9695a2e37cc2cbbb0c97507c221504d13e7cabf72",
+    "dimensions": [
+      1224,
+      1584
+    ]
+  },
+  {
+    "id": "display",
+    "path": "blindsight/examples/display-coordinates/order-encoded.jpg",
+    "options": {
+      "coordinate_frame": "display"
+    },
+    "input_sha256": "416e0e8ca9354a242c15ce5c25cb8d41ad6269a2c27526f99c27ecbd49527846",
+    "dimensions": [
+      420,
+      600
+    ]
+  },
+  {
+    "id": "later",
+    "path": "blindsight/examples/animation-frames/status.gif",
+    "options": {
+      "frame_index": 2
+    },
+    "input_sha256": "c2a661025a1f67d411eac47e33c339609770a709037c42436bc93baf6baf2453",
+    "dimensions": [
+      320,
+      240
+    ]
+  },
+  {
+    "id": "page",
+    "path": "gray-context-study/two-pages.tif",
+    "options": {
+      "page_index": 1
+    },
+    "input_sha256": "7c511a2d32a4c8b09866431850da77cf1cc066fa732ac60f9dc87a66805646b2",
+    "dimensions": [
+      100,
+      120
+    ]
+  },
+  {
+    "id": "icc",
+    "path": "blindsight/examples/icc-color/swapped.png",
+    "options": {
+      "color_mode": "icc-srgb"
+    },
+    "input_sha256": "c02dbd0cce7ff291763c5923615b4ed27378616e931269c7f5ac9f2b9d787356",
+    "dimensions": [
+      64,
+      48
+    ]
+  },
+  {
+    "id": "alpha",
+    "path": "adoption-study/rasters/ui-alpha-before.png",
+    "options": {},
+    "input_sha256": "be165f14251145a7b034eae38aff7341b407172dd6f8513db457f7ad2791adcb",
+    "dimensions": [
+      776,
+      494
+    ]
+  },
+  {
+    "id": "actual-tiny",
+    "path": "blindsight/tests/fixtures/avif/white_1x1.avif",
+    "options": {},
+    "dimensions": [
+      1,
+      1
+    ],
+    "input_sha256": "ea4e43d1f07e4c00de16c13afa32376111bb306e51f08212cf4c1b6064df3667"
+  }
+]

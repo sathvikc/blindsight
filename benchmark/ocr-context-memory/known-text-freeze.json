@@ -1,0 +1,95 @@
+[
+  {
+    "id": "gnome-single",
+    "path": "adoption-study/rasters/ui-before.png",
+    "input_sha256": "bda4b688c83b69c57fa4c3a568f528e4c4aaa1163e4768c11993df0111803ff6",
+    "queries": [
+      "Open File"
+    ],
+    "options": {
+      "match_limit": 8,
+      "max_gap_ratio": 1.0
+    }
+  },
+  {
+    "id": "gnome-batch",
+    "path": "adoption-study/rasters/ui-before.png",
+    "input_sha256": "bda4b688c83b69c57fa4c3a568f528e4c4aaa1163e4768c11993df0111803ff6",
+    "queries": [
+      "Open File",
+      "Cancel",
+      "Downloads",
+      " Music ",
+      "Downloads",
+      "Automatically Detected",
+      "Text Files",
+      "ZzyzxQ9"
+    ],
+    "options": {
+      "match_limit": 8,
+      "max_gap_ratio": 1.0
+    }
+  },
+  {
+    "id": "cdc-single",
+    "path": "adoption-study/rasters/document.png",
+    "input_sha256": "65a5fa8749747209e19ffe47cca6ff4d1f5ed8a9adcba86e85ea829dc2000666",
+    "queries": [
+      "STOP THE SPREAD OF GERMS"
+    ],
+    "options": {
+      "match_limit": 8,
+      "max_gap_ratio": 1.0
+    }
+  },
+  {
+    "id": "cdc-batch",
+    "path": "adoption-study/rasters/document.png",
+    "input_sha256": "65a5fa8749747209e19ffe47cca6ff4d1f5ed8a9adcba86e85ea829dc2000666",
+    "queries": [
+      "STOP THE SPREAD OF GERMS",
+      "Avoid",
+      "Wash your hands",
+      "20 seconds.",
+      "cdc.gov/COVID19",
+      "Avoid",
+      "touching your eyes,",
+      "ZzyzxQ9"
+    ],
+    "options": {
+      "match_limit": 8,
+      "max_gap_ratio": 1.0
+    }
+  },
+  {
+    "id": "fda-single",
+    "path": "perspective-study/fda-front.png",
+    "input_sha256": "1e6eda44404b14fa13ac31e9695a2e37cc2cbbb0c97507c221504d13e7cabf72",
+    "queries": [
+      "Handling Flour Safely:"
+    ],
+    "options": {
+      "match_limit": 8,
+      "max_gap_ratio": 1.0
+    }
+  },
+  {
+    "id": "fda-batch",
+    "path": "perspective-study/fda-front.png",
+    "input_sha256": "1e6eda44404b14fa13ac31e9695a2e37cc2cbbb0c97507c221504d13e7cabf72",
+    "queries": [
+      "Handling Flour Safely:",
+      "OUTBREAK",
+      "Dos and Don\u2019ts",
+      "cookie and pastry dough",
+      "March 2022",
+      "raw flour",
+      "raw flour",
+      "ZzyzxQ9"
+    ],
+    "options": {
+      "match_limit": 8,
+      "max_gap_ratio": 1.0
+    }
+  }
+]

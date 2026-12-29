@@ -22,7 +22,7 @@ import cv2
 import numpy as np
 from PIL import Image
 
-from ..context import ImageContext, ModuleUnavailable
+from ..context import ImageContext, ModuleUnavailable, _OCRContext
 from ..geometry import region_name
 
 NAME = "ocr"
@@ -345,7 +345,7 @@ def _word_extent(word: dict[str, Any], width: int, height: int) -> dict[str, Any
             "within_image": bbox is not None and all(0 <= value <= 1 for value in bbox)}
 
 
-def run(ctx: ImageContext) -> dict[str, Any]:
+def run(ctx: ImageContext | _OCRContext) -> dict[str, Any]:
     ctx.ocr_spatial_line_boxes = None
     if pytesseract is None:
         raise ModuleUnavailable("pytesseract is not installed (pip install pytesseract)")
@@ -392,8 +392,7 @@ def run(ctx: ImageContext) -> dict[str, Any]:
     avg_conf = round(_conf_mass(words) / len(words), 1)
 
     # Word boxes are already mapped into ctx.visual_pil space (the original image),
-    # so normalise against the original dimensions — ctx.rgb may be a
-    # downscaled working copy.
+    # so normalise against the original visual dimensions.
     img_w, img_h = ctx.visual_pil.size
 
     def _rel(value: float, extent: int) -> float:

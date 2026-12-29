@@ -14,9 +14,9 @@ from . import layout
 from .animation import MAX_FRAME_INDEX
 from .tiff_pages import validate_page_index as _validate_page_index
 from .color_management import validate_color_mode as _validate_color_mode
-from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context, validate_coordinate_frame as _validate_coordinate_frame
+from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT, ModuleUnavailable, load_context, _load_ocr_context, validate_coordinate_frame as _validate_coordinate_frame
 from .descriptor import ImageDescriptor, ModuleResult
-from .modules import OPT_IN, codes, load_registry
+from .modules import OPT_IN, codes, ocr, load_registry
 
 
 def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
@@ -172,8 +172,14 @@ def extract_selected(path: str | PathLike[str], selected: list, codes_backend: s
     validate_color_mode(color_mode, frame_index)
     validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
     path = _path_string(path)
-    ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame,
-                       color_mode=color_mode, page_index=page_index)
+    if len(selected) == 1 and selected[0] is ocr:
+        # The built-in OCR module never uses the downscaled working arrays.
+        # Identity, not the module name, prevents a plugin receiving this view.
+        ctx = _load_ocr_context(path, frame_index=frame_index, coordinate_frame=coordinate_frame,
+                                color_mode=color_mode, page_index=page_index)
+    else:
+        ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame,
+                           color_mode=color_mode, page_index=page_index)
     ctx.codes_backend = codes_backend
     ctx.ocr_word_limit = ocr_word_limit
     ctx.ocr_word_extents = ocr_word_extents

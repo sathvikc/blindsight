@@ -1,8 +1,8 @@
 """Shared image context passed to every module.
 
 Loading and colour-space conversions happen once, here, instead of inside each
-module. Modules read whichever representation they need (PIL, RGB, grayscale,
-or OpenCV's BGR) without re-decoding the file.
+module. Mixed selections and plugins receive all working views (PIL, RGB,
+grayscale and OpenCV's BGR). OCR alone uses the full visual PIL view.
 """
 
 from __future__ import annotations
@@ -92,6 +92,36 @@ class ImageContext:
     def bgr(self) -> np.ndarray:
         """OpenCV-ordered (BGR) view of the image."""
         return self.rgb[:, :, ::-1]
+
+
+@dataclass
+class _OCRContext:
+    """Internal full-resolution view for the built-in OCR module alone.
+
+    It deliberately has no working RGB/gray arrays. Plugins and every mixed
+    selection continue to receive the complete ImageContext.
+    """
+
+    path: str
+    pil: Image.Image
+    width: int
+    height: int
+    codes_backend: str = "opencv"
+    layout_region_masks: None = None
+    ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT
+    ocr_word_extents: bool = False
+    _visual_pil: Image.Image | None = None
+    image_view: dict | None = None
+    source_orientation: dict | None = None
+    source_frame: dict | None = None
+    ocr_order: str = "spatial"
+    ocr_spatial_line_boxes: list[dict] | None = None
+    color_view: dict | None = None
+    source_page: dict | None = None
+
+    @property
+    def visual_pil(self) -> Image.Image:
+        return self.pil if self._visual_pil is None else self._visual_pil
 
 
 def check_image_size(image: Image.Image) -> None:
@@ -654,6 +684,22 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     Extraction retains the existing decoder frame by default. Explicit display
     extraction applies the source EXIF orientation to visual pixels only.
     """
+    return _load_context(path, max_side, composite_alpha=composite_alpha, frame_index=frame_index,
+                         coordinate_frame=coordinate_frame, color_mode=color_mode, page_index=page_index,
+                         ocr_only=False)
+
+
+def _load_ocr_context(path: str, *, frame_index: int = 0, coordinate_frame: str = "native",
+                      color_mode: str = "decoded", page_index: int | None = None) -> _OCRContext:
+    """Keep full measured pixels and metadata without unused working arrays."""
+    return _load_context(path, 1600, composite_alpha=True, frame_index=frame_index,
+                         coordinate_frame=coordinate_frame, color_mode=color_mode, page_index=page_index,
+                         ocr_only=True)
+
+
+def _load_context(path: str, max_side: int, *, composite_alpha: bool, frame_index: int,
+                  coordinate_frame: str, color_mode: str, page_index: int | None,
+                  ocr_only: bool) -> ImageContext | _OCRContext:
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
     validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
@@ -743,6 +789,14 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
         orig_w, orig_h = visual.size
         if [orig_w, orig_h] != source_orientation["analyzed_size"]:
             raise ValueError("display transform dimensions do not match source orientation")
+    source = dict(path=path, pil=pil_original, width=orig_w, height=orig_h, _visual_pil=visual,
+                  image_view=view, source_orientation=source_orientation, source_frame=source_frame,
+                  source_page=source_page, color_view=color_view)
+    # OCR (including its own recovery passes) uses the full visual PIL raster.
+    # Do not resize or compute luma when no other selected module needs them.
+    if ocr_only:
+        return _OCRContext(**source)
+
     rgb_pil = visual if visual is not None else pil_original.convert("RGB")
     longest = max(rgb_pil.size)
     if longest > max_side:
@@ -753,17 +807,4 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
     rgb = np.asarray(rgb_pil, dtype=np.uint8)
     gray = _luma8(rgb)
 
-    return ImageContext(
-        path=path,
-        pil=pil_original,
-        rgb=rgb,
-        gray=gray,
-        width=orig_w,
-        height=orig_h,
-        _visual_pil=visual,
-        image_view=view,
-        source_orientation=source_orientation,
-        source_frame=source_frame,
-        source_page=source_page,
-        color_view=color_view,
-    )
+    return ImageContext(rgb=rgb, gray=gray, **source)

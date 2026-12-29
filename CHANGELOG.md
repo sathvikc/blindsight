@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.42.1] — Unreleased
+
+### Changed
+
+- Skip unused downscaled RGB and grayscale preparation when only the built-in OCR module runs, including literal text location and batch queries. Keep the full visual image, recovery, results and source metadata unchanged. Mixed selections, tables and plugin contexts retain their complete working arrays; no API or dependency change.
+
 ## [0.42.0] — Unreleased
 
 ### Added
