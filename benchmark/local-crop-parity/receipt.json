@@ -1,0 +1,580 @@
+[
+  {
+    "case": "nist-2",
+    "source": "nist-full-2.png",
+    "source_sha256": "b6656d7f1dc3be1719115de14c6412925861ea2802344e04d75556b929656d94",
+    "crop": [
+      0.26633986928104575,
+      0.7007575757575758,
+      0.7336601307189542,
+      0.8017676767676768
+    ],
+    "modules": [
+      "ocr",
+      "control_marks"
+    ],
+    "options": {},
+    "baseline_full_sha256": "ce434f623be73e224ff2ef93bb03df0e021de906002d8d497569494e1e2e0c53",
+    "candidate_full_sha256": "ce434f623be73e224ff2ef93bb03df0e021de906002d8d497569494e1e2e0c53",
+    "baseline_crop_sha256": "65c90b3728b91430cd56c21b70a9514c5eb03e016f1c8d07aca5b305f487ebe4",
+    "candidate_crop_sha256": "65c90b3728b91430cd56c21b70a9514c5eb03e016f1c8d07aca5b305f487ebe4",
+    "candidate_python_sha256": "65c90b3728b91430cd56c21b70a9514c5eb03e016f1c8d07aca5b305f487ebe4",
+    "candidate_cli_sha256": "65c90b3728b91430cd56c21b70a9514c5eb03e016f1c8d07aca5b305f487ebe4",
+    "region": {
+      "original_width": 1224,
+      "original_height": 1584,
+      "box_pixels": [
+        326,
+        1110,
+        898,
+        1270
+      ],
+      "coordinate_frame": "crop-local-encoded",
+      "exif_applied": false
+    },
+    "source_orientation": null,
+    "source_page": null,
+    "source_frame": null,
+    "color_view": null,
+    "crop_ocr": "Building Type O 1. Single family (@) 2. Multi-family, # housing units O 3. Mobile home (e) 4. Other, please describe",
+    "full_ocr_excerpt": "ldren enrolled in school. This ability to adaptively adjust and record the survey data being transferred provided significant time saving and accuracy benefits compared to using spreadsheet-based tools like Microsoft Excel and Google Sheets. In general, using Qualtrics increased the effectiveness, speed, and accuracy of the survey data entry process. Admin. Information Surveyor(s) Name Date (OD/MMVYY) Building 1D Unit Address Building Type O 1.Singte family O [2 Muttitamily, # housing units O 3.Mobite home fo) 4. Other, please describe Comments Figure 5A-2. Screenshot of Qualtrics survey. A-32",
+    "control_marks": {
+      "status": "observed",
+      "working_size": [
+        572,
+        160
+      ],
+      "controls": [
+        {
+          "box": [
+            0.026224,
+            0.33125,
+            0.024476,
+            0.09375
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 60,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 6
+        },
+        {
+          "box": [
+            0.026224,
+            0.46875,
+            0.024476,
+            0.09375
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 60,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 3
+        },
+        {
+          "box": [
+            0.026224,
+            0.625,
+            0.024476,
+            0.09375
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 60,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 5
+        },
+        {
+          "box": [
+            0.026224,
+            0.76875,
+            0.024476,
+            0.09375
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 60,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 1
+        }
+      ]
+    }
+  },
+  {
+    "case": "nist-4",
+    "source": "nist-full-4.png",
+    "source_sha256": "e5aa22343dc4a14df4c496506299e4b807267da006723a42f2115e022b942729",
+    "crop": [
+      0.26633986928104575,
+      0.7007575757575758,
+      0.7336601307189542,
+      0.8017676767676768
+    ],
+    "modules": [
+      "ocr",
+      "control_marks"
+    ],
+    "options": {},
+    "baseline_full_sha256": "c5548b83835afab1120a55bdec1832521590afd3053d92ccdf6b79ca9898f937",
+    "candidate_full_sha256": "c5548b83835afab1120a55bdec1832521590afd3053d92ccdf6b79ca9898f937",
+    "baseline_crop_sha256": "206481cc4c40039d8951f6c0decaf1bbdbd91d6ec48b95b541df5fc5b45f8889",
+    "candidate_crop_sha256": "206481cc4c40039d8951f6c0decaf1bbdbd91d6ec48b95b541df5fc5b45f8889",
+    "candidate_python_sha256": "206481cc4c40039d8951f6c0decaf1bbdbd91d6ec48b95b541df5fc5b45f8889",
+    "candidate_cli_sha256": "206481cc4c40039d8951f6c0decaf1bbdbd91d6ec48b95b541df5fc5b45f8889",
+    "region": {
+      "original_width": 2448,
+      "original_height": 3168,
+      "box_pixels": [
+        652,
+        2220,
+        1796,
+        2540
+      ],
+      "coordinate_frame": "crop-local-encoded",
+      "exif_applied": false
+    },
+    "source_orientation": null,
+    "source_page": null,
+    "source_frame": null,
+    "color_view": null,
+    "crop_ocr": "Building Type O 1. Single family Oo 2. Multi-family, # housing units O 3. Mobile home Oo 4. Other, please describe",
+    "full_ocr_excerpt": "dren enrolled in school. This ability to adaptively adjust and record the survey data being transferred provided significant time saving and accuracy benefits compared to using spreadsheet-based tools like Microsoft Excel and Google Sheets. In general, using Qualtrics increased the effectiveness, speed, and accuracy of the survey data entry process. Admin. Information Surveyor(s) Name Date (DD/MM/YY) Building ID Unit Address Building Type O 1. Single family O 2. Multi-family, # housing units O 3. Mobile home O 4. Other, please describe Comments Figure 5A-2. Screenshot of Qualtrics survey. A-32",
+    "control_marks": {
+      "status": "observed",
+      "working_size": [
+        1144,
+        320
+      ],
+      "controls": [
+        {
+          "box": [
+            0.026224,
+            0.334375,
+            0.024476,
+            0.090625
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 224,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 8
+        },
+        {
+          "box": [
+            0.026224,
+            0.471875,
+            0.024476,
+            0.090625
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 224,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 4
+        },
+        {
+          "box": [
+            0.026224,
+            0.628125,
+            0.024476,
+            0.09375
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 220,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 8
+        },
+        {
+          "box": [
+            0.026224,
+            0.76875,
+            0.024476,
+            0.090625
+          ],
+          "kind": "circle",
+          "state": "empty",
+          "outline_support": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "interior_pixels": 224,
+          "interior_ink_pixels": 0,
+          "interior_background_luma": 254.0,
+          "surround_background_luma": 254.0,
+          "adjacent_runs": 1
+        }
+      ]
+    }
+  },
+  {
+    "case": "fda-2",
+    "source": "fda-full-2.png",
+    "source_sha256": "ec128e3ef05529b147444d92b255ac320b43cc7977fd2d7fbbb5fee4bb105f70",
+    "crop": [
+      0.45751633986928103,
+      0.5050505050505051,
+      0.9477124183006536,
+      0.6565656565656566
+    ],
+    "modules": [
+      "ocr",
+      "control_marks"
+    ],
+    "options": {},
+    "baseline_full_sha256": "72c4b117ca9a024d31f1a5423471947445218b725b46f1f19474092c0426a802",
+    "candidate_full_sha256": "72c4b117ca9a024d31f1a5423471947445218b725b46f1f19474092c0426a802",
+    "baseline_crop_sha256": "ec8f8b8a89041ba105ef4d5d3e6e313e21023e453e700d9b3d53d07282eaa10c",
+    "candidate_crop_sha256": "ec8f8b8a89041ba105ef4d5d3e6e313e21023e453e700d9b3d53d07282eaa10c",
+    "candidate_python_sha256": "ec8f8b8a89041ba105ef4d5d3e6e313e21023e453e700d9b3d53d07282eaa10c",
+    "candidate_cli_sha256": "ec8f8b8a89041ba105ef4d5d3e6e313e21023e453e700d9b3d53d07282eaa10c",
+    "region": {
+      "original_width": 1224,
+      "original_height": 1584,
+      "box_pixels": [
+        560,
+        800,
+        1160,
+        1040
+      ],
+      "coordinate_frame": "crop-local-encoded",
+      "exif_applied": false
+    },
+    "source_orientation": null,
+    "source_page": null,
+    "source_frame": null,
+    "color_view": null,
+    "crop_ocr": "Death \u2014 Date of death (e.g., 01-Jan-1900): Hospitalization (initial or prolonged) Life-threatening Disability or Permanent Damage Required Intervention to Prevent Permanent Impairment/Damage Congenital Anomaly/Birth Defects Other Serious or Important Medical Events",
+    "full_ocr_excerpt": "., defects/malfunctions) Disability or Permanent Damage Problem with Different Manufacturer of Same Medicine Required Intervention to Prevent Permanent Impairment/Damage Congenital Anomaly/Birth Defects Other Serious or Important Medical Events 3. Date of Event (e.g., 01-Jan-1900) 4, Date of this Report (e.g., 01-Jan-1900) Submission of a report does not constitute an admission that medical personnel or the product caused or contributed to the event. * Please see instructions Form FDA-3500 MedWatch (09/2025) MedWatch Health Professionals Voluntary Reporting Page 1 of 8 (continued on next page)",
+    "control_marks": {
+      "status": "none",
+      "working_size": [
+        600,
+        240
+      ],
+      "controls": []
+    }
+  },
+  {
+    "case": "display",
+    "source": "blindsight/examples/display-coordinates/order-encoded.jpg",
+    "source_sha256": "416e0e8ca9354a242c15ce5c25cb8d41ad6269a2c27526f99c27ecbd49527846",
+    "crop": [
+      0.1,
+      0.15,
+      0.75,
+      0.85
+    ],
+    "modules": [
+      "stats",
+      "colors",
+      "ocr"
+    ],
+    "options": {
+      "coordinate_frame": "display"
+    },
+    "baseline_full_sha256": "cf4eead469db66c586f4ce2c9472abc257d103ec0f218378e0017c73a0352d2a",
+    "candidate_full_sha256": "cf4eead469db66c586f4ce2c9472abc257d103ec0f218378e0017c73a0352d2a",
+    "baseline_crop_sha256": "37e58c9d080443914cf5b6c28fce376c5e85f01e46923904f6f7c494a8054227",
+    "candidate_crop_sha256": "37e58c9d080443914cf5b6c28fce376c5e85f01e46923904f6f7c494a8054227",
+    "candidate_python_sha256": "37e58c9d080443914cf5b6c28fce376c5e85f01e46923904f6f7c494a8054227",
+    "candidate_cli_sha256": "37e58c9d080443914cf5b6c28fce376c5e85f01e46923904f6f7c494a8054227",
+    "region": {
+      "original_width": 600,
+      "original_height": 420,
+      "box_pixels": [
+        60,
+        63,
+        450,
+        357
+      ],
+      "coordinate_frame": "crop-local-display",
+      "exif_applied": true,
+      "requested_frame": "display"
+    },
+    "source_orientation": {
+      "code": 6,
+      "valid": true,
+      "transform": "rotate-90-clockwise",
+      "encoded_size": [
+        420,
+        600
+      ],
+      "display_size": [
+        600,
+        420
+      ],
+      "decoded_size": [
+        420,
+        600
+      ],
+      "coordinate_frame": "display-image-normalized",
+      "exif_applied": true,
+      "requested_frame": "display",
+      "applied_by": "blindsight",
+      "analyzed_size": [
+        600,
+        420
+      ]
+    },
+    "source_page": null,
+    "source_frame": null,
+    "color_view": null,
+    "crop_ocr": "Total 8:",
+    "full_ocr_excerpt": "ORDER 7391 [READY \u2014s ae Total 82.15",
+    "control_marks": null
+  },
+  {
+    "case": "icc",
+    "source": "blindsight/examples/icc-color/swapped.png",
+    "source_sha256": "c02dbd0cce7ff291763c5923615b4ed27378616e931269c7f5ac9f2b9d787356",
+    "crop": [
+      0.1,
+      0.15,
+      0.75,
+      0.85
+    ],
+    "modules": [
+      "colors",
+      "stats"
+    ],
+    "options": {
+      "color_mode": "icc-srgb"
+    },
+    "baseline_full_sha256": "b156f04310fc0748546e910321431c0a01cc82835d2589af9f98ac662d2ba78d",
+    "candidate_full_sha256": "b156f04310fc0748546e910321431c0a01cc82835d2589af9f98ac662d2ba78d",
+    "baseline_crop_sha256": "7624cb98b2dcd4a15f39650582dbfe83e0da207fca1dfd4f8297b8c1a5c18b78",
+    "candidate_crop_sha256": "7624cb98b2dcd4a15f39650582dbfe83e0da207fca1dfd4f8297b8c1a5c18b78",
+    "candidate_python_sha256": "7624cb98b2dcd4a15f39650582dbfe83e0da207fca1dfd4f8297b8c1a5c18b78",
+    "candidate_cli_sha256": "7624cb98b2dcd4a15f39650582dbfe83e0da207fca1dfd4f8297b8c1a5c18b78",
+    "region": {
+      "original_width": 64,
+      "original_height": 48,
+      "box_pixels": [
+        6,
+        7,
+        48,
+        41
+      ],
+      "coordinate_frame": "crop-local-encoded",
+      "exif_applied": false
+    },
+    "source_orientation": null,
+    "source_page": null,
+    "source_frame": null,
+    "color_view": {
+      "method": "embedded-icc-matrix-to-srgb",
+      "source_color_space": "RGB",
+      "output_color_space": "sRGB",
+      "rendering_intent": "relative-colorimetric",
+      "profile_version_major": 4,
+      "profile_bytes": 588
+    },
+    "crop_ocr": null,
+    "full_ocr_excerpt": "",
+    "control_marks": null
+  },
+  {
+    "case": "photo",
+    "source": "blindsight/examples/showcase/waterfall-master.jpg",
+    "source_sha256": "b9055fd5ff0b75a62a396116e7eda538977595276acd9c053cd699fd3b16b16d",
+    "crop": [
+      0.1,
+      0.15,
+      0.75,
+      0.85
+    ],
+    "modules": [
+      "stats",
+      "colors",
+      "regions"
+    ],
+    "options": {},
+    "baseline_full_sha256": "30974dc46831a6c61af0b49e80e3a8ba44d25edd1d0949d4552ca336d5f8ab8b",
+    "candidate_full_sha256": "30974dc46831a6c61af0b49e80e3a8ba44d25edd1d0949d4552ca336d5f8ab8b",
+    "baseline_crop_sha256": "0cd344fe8a2af04885176d58a212f2bb6026bc185d6dfcb1f7f8535b87bf9da9",
+    "candidate_crop_sha256": "0cd344fe8a2af04885176d58a212f2bb6026bc185d6dfcb1f7f8535b87bf9da9",
+    "candidate_python_sha256": "0cd344fe8a2af04885176d58a212f2bb6026bc185d6dfcb1f7f8535b87bf9da9",
+    "candidate_cli_sha256": "0cd344fe8a2af04885176d58a212f2bb6026bc185d6dfcb1f7f8535b87bf9da9",
+    "region": {
+      "original_width": 360,
+      "original_height": 265,
+      "box_pixels": [
+        36,
+        40,
+        270,
+        225
+      ],
+      "coordinate_frame": "crop-local-encoded",
+      "exif_applied": false
+    },
+    "source_orientation": null,
+    "source_page": null,
+    "source_frame": null,
+    "color_view": null,
+    "crop_ocr": null,
+    "full_ocr_excerpt": "",
+    "control_marks": null
+  },
+  {
+    "case": "frame",
+    "source": "frames.gif",
+    "source_sha256": "3c0ffbc2a3e689f3fe3fe6b40aaf3df231627fb042aeb95cc43c264648e2db35",
+    "crop": [
+      0.1,
+      0.15,
+      0.75,
+      0.85
+    ],
+    "modules": [
+      "stats",
+      "colors"
+    ],
+    "options": {
+      "frame_index": 1
+    },
+    "baseline_full_sha256": "7f5b5ff1bd6068114910a811d19b9df05a42e0370dc3a226f718dff0cd7ae41f",
+    "candidate_full_sha256": "7f5b5ff1bd6068114910a811d19b9df05a42e0370dc3a226f718dff0cd7ae41f",
+    "baseline_crop_sha256": "c75662130a34ffd7d0eec2a83259d972aaa35c5da970c5506e549ed25428ea8c",
+    "candidate_crop_sha256": "c75662130a34ffd7d0eec2a83259d972aaa35c5da970c5506e549ed25428ea8c",
+    "candidate_python_sha256": "c75662130a34ffd7d0eec2a83259d972aaa35c5da970c5506e549ed25428ea8c",
+    "candidate_cli_sha256": "c75662130a34ffd7d0eec2a83259d972aaa35c5da970c5506e549ed25428ea8c",
+    "region": {
+      "original_width": 40,
+      "original_height": 30,
+      "box_pixels": [
+        4,
+        4,
+        30,
+        26
+      ],
+      "coordinate_frame": "crop-local-encoded",
+      "exif_applied": false
+    },
+    "source_orientation": null,
+    "source_page": null,
+    "source_frame": {
+      "format": "GIF",
+      "animation_status": "animated",
+      "decoder_frame_index": 1,
+      "animation_frame_index": 1,
+      "frame_role": "animation-frame",
+      "has_default_image": false,
+      "decoder_frame_count": null,
+      "duration_ms": 70,
+      "loop_field": null,
+      "loop_field_kind": "gif-netscape-loop-field"
+    },
+    "color_view": null,
+    "crop_ocr": null,
+    "full_ocr_excerpt": "",
+    "control_marks": null
+  },
+  {
+    "case": "page",
+    "source": "pages.tif",
+    "source_sha256": "486335564c2cb34dd89bed33fcdc845c05b129231f4de72f0264ece213065887",
+    "crop": [
+      0.1,
+      0.15,
+      0.75,
+      0.85
+    ],
+    "modules": [
+      "stats",
+      "colors"
+    ],
+    "options": {
+      "page_index": 1
+    },
+    "baseline_full_sha256": "454f7879800b7c66d7734592b62c9d660584e4aa4fe3b1ab4ac9a2100c0d5c33",
+    "candidate_full_sha256": "454f7879800b7c66d7734592b62c9d660584e4aa4fe3b1ab4ac9a2100c0d5c33",
+    "baseline_crop_sha256": "aab6ebacd9e31fa0020e5bbdaf67431b56df486f97d90f07a6fa4aa31336e899",
+    "candidate_crop_sha256": "aab6ebacd9e31fa0020e5bbdaf67431b56df486f97d90f07a6fa4aa31336e899",
+    "candidate_python_sha256": "aab6ebacd9e31fa0020e5bbdaf67431b56df486f97d90f07a6fa4aa31336e899",
+    "candidate_cli_sha256": "aab6ebacd9e31fa0020e5bbdaf67431b56df486f97d90f07a6fa4aa31336e899",
+    "region": {
+      "original_width": 37,
+      "original_height": 33,
+      "box_pixels": [
+        4,
+        5,
+        28,
+        28
+      ],
+      "coordinate_frame": "crop-local-tiff-page",
+      "exif_applied": false,
+      "page_index": 1
+    },
+    "source_orientation": null,
+    "source_page": {
+      "format": "TIFF",
+      "ifd_index": 1,
+      "next_ifd_present": false,
+      "coordinate_frame": "page-local-decoder-normalized"
+    },
+    "source_frame": null,
+    "color_view": null,
+    "crop_ocr": null,
+    "full_ocr_excerpt": "",
+    "control_marks": null
+  }
+]
