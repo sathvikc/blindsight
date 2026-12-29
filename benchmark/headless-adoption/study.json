@@ -1,0 +1,69 @@
+{
+  "base": "da6ae324d78cdb4d75bf677b28a0e7e6b583cda9",
+  "version": "0.41.2",
+  "platform": "Linux x86-64, CPython 3.12",
+  "wheels": {
+    "opencv-python": {
+      "filename": "opencv_python-4.14.0.94-cp37-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "726a2b40c1120a0bbd0116394c6a5b2aa0a4dfa4e609a81ee10d12c6a34cd372",
+      "archive_bytes": 77393698,
+      "uncompressed_member_bytes": 211032154,
+      "requires_python": ">=3.6",
+      "requires_dist": [
+        "numpy<2.0; python_version < \"3.9\"",
+        "numpy>=2; python_version >= \"3.9\""
+      ],
+      "files": 197
+    },
+    "opencv-python-headless": {
+      "filename": "opencv_python_headless-4.14.0.94-cp37-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "211e581f5a4670acbbe08fff36a35e9946039d2eea28b80394632d036d1be527",
+      "archive_bytes": 61960165,
+      "uncompressed_member_bytes": 168828506,
+      "requires_python": ">=3.6",
+      "requires_dist": [
+        "numpy<2.0; python_version < \"3.9\"",
+        "numpy>=2; python_version >= \"3.9\""
+      ],
+      "files": 158
+    }
+  },
+  "record_common_paths": 81,
+  "record_shared_different_hash_paths": [
+    "cv2/cv2.abi3.so",
+    "cv2/typing/__init__.py",
+    "cv2/version.py"
+  ],
+  "tests": {
+    "tests": 2341,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "test_env_numpy": "2.5.5",
+  "installed_ocr_numpy": "2.6.0",
+  "installed_measurement_equal": [
+    "requests",
+    "prior_color_recipe",
+    "prior_image_comparison",
+    "missing_tesseract",
+    "mcp"
+  ],
+  "prior_text_recipe_equal_except_absolute_source_label_bytes": 6,
+  "installed_plan_count": 8,
+  "tool_paths": 5,
+  "current_headless_only_pip_check": "blindsight 0.41.2 requires opencv-python, which is not installed.",
+  "hypothetical_wheel": "scratch metadata-only version 0.41.3.dev0; not delivered or installed; no dependency repository change",
+  "sources": [
+    "https://pypi.org/project/opencv-python/4.14.0.94/",
+    "https://pypi.org/project/opencv-python-headless/4.14.0.94/",
+    "https://packaging.python.org/en/latest/specifications/dependency-specifiers/",
+    "https://peps.python.org/pep-0771/"
+  ],
+  "evidence_hashes": {
+    "no-gl.json": "d4f6ebc3d434429028e2f83481df0d7791d385c41637f725637c6096bd10d4be",
+    "installed-headless-ocr.json.gz": "dae58dd7e53f4ce65bf1db7cc823f4f207dbda5b49fdb9824a1f56b06e340d9a",
+    "resolver-plans.json": "82c80cf08e8dbf6eb57d47ab8006f3d738861f5e2b41dddfed816c96dd099d20"
+  }
+}
