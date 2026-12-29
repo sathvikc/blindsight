@@ -353,3 +353,96 @@ def test_gray16_legacy_signed_decoder_exact_values():
         image = Image.fromarray(np.array([[invalid]], dtype=np.int32))
         with pytest.raises(ValueError, match='invalid decoded unsigned'):
             pixel_changes.gray16_samples(image)
+
+
+def _encoded_gray16(samples, interlace=0, filter_code=0):
+    """Independent literal PNG encoder used for malformed and Adam7 fixtures."""
+    def chunk(tag, data, corrupt=False):
+        return (struct.pack('>I',len(data))+tag+data+
+                struct.pack('>I',(zlib.crc32(tag+data)+int(corrupt))&0xffffffff))
+    h,w=samples.shape
+    header=chunk(b'IHDR',struct.pack('>IIBBBBB',w,h,16,0,0,0,interlace))
+    scans=[]
+    if interlace:
+        for x,y,dx,dy in ((0,0,8,8),(4,0,8,8),(0,4,4,8),(2,0,4,4),
+                          (0,2,2,4),(1,0,2,2),(0,1,1,2)):
+            for row in samples[y::dy,x::dx]:
+                if len(row):
+                    scans.append(bytes([filter_code])+row.astype('>u2').tobytes())
+    else:
+        scans=[bytes([filter_code])+row.astype('>u2').tobytes() for row in samples]
+    return b'\x89PNG\r\n\x1a\n'+header, zlib.compress(b''.join(scans)), chunk
+
+
+@pytest.mark.parametrize("shape",[(1,1),(1,7),(7,1),(7,13),(16,16)])
+def test_gray16_independent_adam7_and_multi_idat(tmp_path,shape):
+    original=(np.arange(np.prod(shape),dtype=np.uint16)*257+1).reshape(shape)
+    plain=save(tmp_path,Image.fromarray(original))
+    h,d,ch=_encoded_gray16(original,interlace=1)
+    p=tmp_path/'adam7.png'
+    p.write_bytes(h+ch(b'qXYZ',b'unknown ancillary')+ch(b'IDAT',d[:3])+
+                  ch(b'IDAT',b'')+ch(b'IDAT',d[3:])+ch(b'qXYZ',b'after IDAT')+ch(b'IEND',b''))
+    r=compare_pixel_changes(plain,p,sample_mode='gray16');schema(r)
+    assert r['changed_pixels']==0
+    changed=original.copy();changed[-1,-1]+=1
+    changed_path=save(tmp_path,Image.fromarray(changed),'changed.png')
+    assert compare_pixel_changes(changed_path,p,sample_mode='gray16')['regions'][0]['box_pixels']==[
+        shape[1]-1,shape[0]-1,shape[1],shape[0]]
+
+
+@pytest.mark.parametrize("case", [
+    "idat_crc","iend_crc","missing_iend","nonempty_iend","trailing_iend",
+    "unknown_critical","duplicate_ihdr","gap_idat","bad_chunk_name","late_key",
+    "missing_adler","extra_scanline","extra_compressed","invalid_zlib","bad_filter",
+    "late_animation","missing_idat",
+])
+def test_gray16_malformed_container_and_compressed_data(tmp_path,case):
+    samples=np.array([[0x1234,0x5678]],dtype=np.uint16)
+    h,d,ch=_encoded_gray16(samples)
+    i=ch(b'IDAT',d);e=ch(b'IEND',b'')
+    valid=tmp_path/'valid.png';valid.write_bytes(h+i+e)
+    raw=b'\0'+samples.astype('>u2').tobytes()
+    malformed={
+        'idat_crc':h+ch(b'IDAT',d,True)+e,
+        'iend_crc':h+i+ch(b'IEND',b'',True),
+        'missing_iend':h+i,
+        'nonempty_iend':h+i+ch(b'IEND',b'x'),
+        'trailing_iend':h+i+e+b'junk',
+        'unknown_critical':h+i+ch(b'QXYZ',b'x')+e,
+        'duplicate_ihdr':h+i+h[8:]+e,
+        'gap_idat':h+ch(b'IDAT',d[:3])+ch(b'qXYZ',b'x')+ch(b'IDAT',d[3:])+e,
+        'bad_chunk_name':h+i+ch(b'qXyZ',b'x')+e,
+        'late_key':h+i+ch(b'tRNS',b'\0\0')+e,
+        'missing_adler':h+ch(b'IDAT',d[:-4])+e,
+        'extra_scanline':h+ch(b'IDAT',zlib.compress(raw+b'\0\xfe\xff'))+e,
+        'extra_compressed':h+ch(b'IDAT',d+b'junk')+e,
+        'invalid_zlib':h+ch(b'IDAT',b'not-zlib')+e,
+        'bad_filter':h+ch(b'IDAT',zlib.compress(b'\x05'+raw[1:]))+e,
+        'late_animation':h+i+ch(b'acTL',struct.pack('>II',1,0))+e,
+        'missing_idat':h+e,
+    }[case]
+    p=tmp_path/'bad.png';p.write_bytes(malformed)
+    with pytest.raises((ValueError,OSError,SyntaxError)):
+        compare_pixel_changes(valid,p,sample_mode='gray16')
+
+
+def test_gray16_opened_source_changed_or_grown(tmp_path,monkeypatch):
+    from io import BytesIO
+    h,d,ch=_encoded_gray16(np.array([[1,2]],np.uint16));tail=ch(b'IDAT',d)+ch(b'IEND',b'')
+    raw=h+tail
+    # Validate the actual open stream, not merely the path stat or previously
+    # decoded header. A file can change between preflight and strict validation.
+    with Image.open(BytesIO(raw)) as im:
+        im.fp.seek(0);im.fp.write(b'X')
+        with pytest.raises(ValueError,match='IHDR or CRC'):
+            pixel_changes._validate_gray16_png(im)
+    with Image.open(BytesIO(raw)) as im:
+        other_h,_,_=_encoded_gray16(np.array([[1,2,3]],np.uint16))
+        im.fp.seek(0);im.fp.write(other_h)
+        with pytest.raises(ValueError,match='unsupported IHDR'):
+            pixel_changes._validate_gray16_png(im)
+    with Image.open(BytesIO(raw)) as im:
+        monkeypatch.setattr(color_regions,'_MAX_SOURCE_BYTES',len(raw)+1)
+        im.fp.seek(0,2);im.fp.write(b'xx')
+        with pytest.raises(ValueError,match='source byte cap'):
+            pixel_changes._validate_gray16_png(im)

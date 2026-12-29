@@ -2,13 +2,16 @@
 from __future__ import annotations
 
 from os import PathLike
+import struct
+import zlib
 from typing import Any
 
 import numpy as np
 from PIL import Image
 
 from . import color_regions
-from .context import gray16_samples, has_alpha_data, load_measured_source, png_sample_fields, visual_rgba
+from .context import (_png_chunk_headers, gray16_samples, has_alpha_data,
+                      load_measured_source, png_sample_fields, visual_rgba)
 from .crop_extraction import validate_crop
 
 # Lossless expansion to RGB8 is supported; CMYK, high-depth and unusual
@@ -56,6 +59,90 @@ def _opaque_rgb(image, size):
             return None, "nonopaque_image"
         return np.asarray(rgba.convert("RGB")), None
     return np.asarray(image.convert("RGB")), None
+
+
+
+def _gray16_scanlines(w, h, interlace):
+    """Return (row count, bytes per row including filter) for PNG/Adam7."""
+    if interlace == 0:
+        return [(h, 2*w + 1)]
+    passes = ((0, 0, 8, 8), (4, 0, 8, 8), (0, 4, 4, 8),
+              (2, 0, 4, 4), (0, 2, 2, 4), (1, 0, 2, 2), (0, 1, 1, 2))
+    rows = []
+    for x, y, dx, dy in passes:
+        cols, count = (w-x+dx-1)//dx, (h-y+dy-1)//dy
+        if cols > 0 and count > 0:
+            rows.append((count, 2*cols + 1))
+    return rows
+
+
+def _validate_gray16_png(image):
+    """Check a bounded still PNG's pixel stream before trusting decoder samples.
+
+    Pillow may retain pixels from malformed CRC/zlib/terminal data. Validate
+    container structure, exact scanline lengths and filter codes without
+    reconstructing pixels or interpreting unrelated ancillary semantics.
+    """
+    error = "invalid grayscale PNG16: "
+    fp = image.fp
+    position = fp.tell()
+    try:
+        fp.seek(0, 2)
+        end = fp.tell()
+        if end > color_regions._MAX_SOURCE_BYTES:
+            raise ValueError(error + "source byte cap")
+        fp.seek(0)
+        raw = fp.read(33)
+        if (len(raw) != 33 or raw[:16] != b"\x89PNG\r\n\x1a\n\0\0\0\x0dIHDR"
+                or zlib.crc32(raw[12:29]) != int.from_bytes(raw[29:], "big")):
+            raise ValueError(error + "IHDR or CRC")
+        w, h, depth, kind, compression, filter_mode, interlace = struct.unpack(">IIBBBBB", raw[16:29])
+        if ((w, h) != image.size or depth != 16 or kind != 0 or compression or filter_mode
+                or interlace not in (0, 1)):
+            raise ValueError(error + "unsupported IHDR")
+        rows = _gray16_scanlines(w, h, interlace)
+        expected = sum(count*stride for count, stride in rows)
+        stream = zlib.decompressobj()
+        scanlines = bytearray()
+        seen_data = data_ended = False
+        for length, tag in _png_chunk_headers(fp, "gray16"):
+            if (any(not (65 <= c <= 90 or 97 <= c <= 122) for c in tag)
+                    or not 65 <= tag[2] <= 90):
+                raise ValueError(error + "invalid chunk name")
+            payload = fp.read(length)
+            crc = fp.read(4)
+            if len(payload) != length or len(crc) != 4 or zlib.crc32(payload, zlib.crc32(tag)) != int.from_bytes(crc, "big"):
+                raise ValueError(error + "chunk CRC")
+            if tag == b"tRNS":
+                raise ValueError("16-bit PNG transparency keys are unsupported in gray16")
+            if tag in (b"acTL", b"fcTL", b"fdAT"):
+                raise ValueError(error + "animation chunk")
+            if tag == b"IDAT":
+                if data_ended:
+                    raise ValueError(error + "nonconsecutive IDAT")
+                seen_data = True
+                try:
+                    scanlines.extend(stream.decompress(payload, expected + 1 - len(scanlines)))
+                except zlib.error as exc:
+                    raise ValueError(error + "compressed pixel stream") from exc
+                if len(scanlines) > expected or stream.unconsumed_tail or stream.unused_data:
+                    raise ValueError(error + "pixel stream length or trailing data")
+            elif tag == b"IEND":
+                if length or fp.tell() != end or not seen_data or not stream.eof or len(scanlines) != expected:
+                    raise ValueError(error + "incomplete stream or invalid IEND")
+                offset = 0
+                for count, stride in rows:
+                    stop = offset + count*stride
+                    if any(v > 4 for v in scanlines[offset:stop:stride]):
+                        raise ValueError(error + "invalid row filter")
+                    offset = stop
+                return
+            elif 65 <= tag[0] <= 90:
+                raise ValueError(error + "unsupported critical chunk")
+            elif seen_data:
+                data_ended = True
+    finally:
+        fp.seek(position)
 
 
 def _opaque_gray16(image, size):
@@ -116,6 +203,9 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
             return _abstain(base, "different_dimensions")
         w, h = first_size
         box = color_regions._crop_box(crop, w, h) if crop is not None else None
+        if sample_mode == "gray16":
+            for image in (a, b):
+                _validate_gray16_png(image)
         load = _opaque_gray16 if sample_mode == "gray16" else _opaque_rgb
         left, reason = load(a, first_size)
         if reason is not None:

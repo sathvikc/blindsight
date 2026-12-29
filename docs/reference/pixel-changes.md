@@ -30,7 +30,7 @@ print(result["changed_pixels"], result["regions"])
 blindsight master.png --compare-pixels-to edited.png --pixel-sample-mode gray16 -f json
 ```
 
-MCP accepts `"sample_mode":"gray16"` with the same local-file arguments. The default remains `rgb8`. Both files must contain still opaque PNG color type 0 and sample depth 16. Mixed bit depths, keyed transparency, alpha, color PNG16, animation, TIFF and other formats are outside this mode. The same crop and original-source limits apply.
+MCP accepts `"sample_mode":"gray16"` with the same local-file arguments. The default remains `rgb8`. Both files must contain still opaque PNG color type 0 and sample depth 16. Mixed bit depths, keyed transparency, alpha, color PNG16, animation, TIFF and other formats are outside this mode. The same crop and original-source limits apply. The explicit mode also validates the bounded PNG chunk lengths, CRCs, critical chunk order and terminal IEND, the complete zlib pixel stream, exact scanline sizes and filter codes for ordinary or Adam7-interlaced images. It does not validate the semantics of every ancillary metadata chunk. Malformed sources can raise rather than produce a comparison.
 
 In this mode `method` is `same_coordinate_decoded_gray16` and `color_space` is `decoded-gray16`, including on refusal. Counts and boxes measure changed unsigned sample codes, not physical intensity, elevation, color-managed appearance or file byte equality. No normalization, reduction, alpha matte or fallback.
 

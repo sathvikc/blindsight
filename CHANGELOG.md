@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Compare exact unsigned grayscale PNG16 samples with `compare_pixel_changes(..., sample_mode="gray16")`, CLI `--pixel-sample-mode gray16` or the MCP option. Both sources must be supported opaque still grayscale PNG16. This detects changes an 8-bit reduction can erase, without changing default RGB8 behavior.
+- Compare exact unsigned grayscale PNG16 samples with `compare_pixel_changes(..., sample_mode="gray16")`, CLI `--pixel-sample-mode gray16` or the MCP option. Both sources must be supported opaque still grayscale PNG16. This detects changes an 8-bit reduction can erase, without changing default RGB8 behavior. The opt-in validates the bounded PNG container and complete compressed scanlines before accepting samples.
 
 ## [0.36.0] — Unreleased
 
