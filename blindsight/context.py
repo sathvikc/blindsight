@@ -36,6 +36,25 @@ class ModuleUnavailable(Exception):
     """
 
 
+class DisplayCoordinateError(ValueError):
+    """Explicit display orientation could not be verified.
+
+    ``reason`` is a stable diagnostic code. ``native_retry`` indicates that
+    an explicit native-pixel request is a possible alternative, not a promise
+    that decoding will succeed. No coordinate frame is changed automatically.
+    """
+
+    def __init__(self, reason: str, detail: str, *, native_retry: bool = False):
+        self.reason = reason
+        self.native_retry = native_retry
+        message = f"{detail} [display_coordinates:{reason}]"
+        if native_retry:
+            message += ('. To try decoder-native pixels, use coordinate_frame="native" '
+                        '(CLI: --coordinate-frame native). Recompute any crop in native coordinates. '
+                        'Decoding may still fail.')
+        super().__init__(message)
+
+
 @dataclass
 class ImageContext:
     """Pre-decoded views of a single image."""
@@ -158,11 +177,11 @@ def _png_display_exif_chunk(image: Image.Image) -> tuple[int, bytes] | None:
         for length, tag in _png_chunk_headers(fp, "EXIF"):
             if tag == b"IDAT":
                 if exif_after_data:
-                    raise ValueError("PNG eXIf chunk between image data chunks")
+                    raise DisplayCoordinateError("png_exif_misplaced", "PNG eXIf chunk between image data chunks", native_retry=True)
                 seen_data = True
             elif tag == b"eXIf":
                 if exif is not None:
-                    raise ValueError("duplicate PNG eXIf chunk")
+                    raise DisplayCoordinateError("png_exif_duplicate", "duplicate PNG eXIf chunk", native_retry=True)
                 fp.seek(length, 1)
                 exif = length, fp.read(4)
                 exif_after_data = seen_data
@@ -176,12 +195,12 @@ def _verify_png_display_exif(image: Image.Image, source: tuple[int, bytes]) -> N
     raw = image.info.get("exif")
     # Pillow adds this JPEG-style prefix; the PNG payload contains only TIFF.
     if not isinstance(raw, bytes) or not raw.startswith(b"Exif\0\0"):
-        raise ValueError("decoder EXIF does not match source PNG eXIf")
+        raise DisplayCoordinateError("png_exif_decoder_mismatch", "decoder EXIF does not match source PNG eXIf", native_retry=True)
     payload = memoryview(raw)[6:]
     length, checksum = source
     crc = zlib.crc32(payload, zlib.crc32(b"eXIf"))
     if len(payload) != length or struct.pack(">I", crc) != checksum:
-        raise ValueError("decoder EXIF does not match source PNG eXIf length or checksum")
+        raise DisplayCoordinateError("png_exif_decoder_mismatch", "decoder EXIF does not match source PNG eXIf length or checksum", native_retry=True)
 
 
 def decoded_png_gray_key(image: Image.Image) -> int | None:
@@ -394,7 +413,9 @@ def _orientation_tag(image: Image.Image, *, strict: bool = False):
         # Malformed optional metadata must not break unrelated visual modules.
         # The TIFF decoder's own handling of corrupt headers can still raise.
         if strict:
-            raise ValueError(f"cannot read source EXIF orientation: {exc}") from exc
+            raise DisplayCoordinateError("exif_orientation_unverified",
+                                         f"cannot read source EXIF orientation: {exc}",
+                                         native_retry=image.format in ("JPEG", "PNG")) from exc
         if image.format == "TIFF":
             return image.tag_v2.get(274)
         return None
@@ -439,7 +460,9 @@ def display_orientation(image: Image.Image, view: dict | None) -> dict:
                 "coordinate_frame": "display-image-normalized", "exif_applied": False,
                 "requested_frame": "display", "applied_by": "none", "analyzed_size": size}
     if not view["valid"]:
-        raise ValueError("invalid EXIF orientation; display coordinates unavailable")
+        raise DisplayCoordinateError("invalid_exif_orientation",
+                                     "invalid EXIF orientation; display coordinates unavailable",
+                                     native_retry=image.format in ("JPEG", "PNG"))
     applied_by = ("tiff-decoder" if view["exif_applied"] else
                   "blindsight" if view["code"] != 1 else "none")
     return {**view, "coordinate_frame": "display-image-normalized",

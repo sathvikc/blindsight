@@ -178,3 +178,94 @@ def test_display_exif_requires_open_source_for_verification(tmp_path):
         image.load()
         with pytest.raises(ValueError, match="EXIF source metadata unavailable"):
             _png_display_exif_chunk(image)
+
+
+@pytest.mark.parametrize("variant,reason", [
+    ("early-duplicate", "png_exif_duplicate"),
+    ("early-same", "png_exif_duplicate"),
+    ("late-duplicate", "png_exif_duplicate"),
+    ("late-same", "png_exif_duplicate"),
+    ("between-idat", "png_exif_misplaced"),
+    ("bad-crc-late", "png_exif_decoder_mismatch"),
+    ("text-overrides-early", "png_exif_decoder_mismatch"),
+    ("text-overrides-late", "png_exif_decoder_mismatch"),
+    ("text-not-exif", "png_exif_decoder_mismatch"),
+])
+def test_orientation_diagnostic_suggests_explicit_retry_without_substituting_pixels(tmp_path, monkeypatch, variant, reason):
+    from blindsight import DisplayCoordinateError
+    p, pixels = _file(tmp_path, variant)
+    # Older Pillow versions need this existing compatibility setting to
+    # reach the optional metadata verification rather than refusing decode.
+    if variant == "bad-crc-late":
+        monkeypatch.setattr(ImageFile, "LOAD_TRUNCATED_IMAGES", True)
+    for opts in ({}, {"crop": (0, 0, .5, .5)}):
+        with pytest.raises(DisplayCoordinateError) as error:
+            extract(p, modules=["stats"], coordinate_frame="display", **opts)
+        assert isinstance(error.value, ValueError)
+        assert error.value.reason == reason and error.value.native_retry is True
+        text = str(error.value)
+        assert f"[display_coordinates:{reason}]" in text
+        assert 'coordinate_frame="native"' in text and "--coordinate-frame native" in text
+        assert "Recompute any crop in native coordinates" in text
+        assert "Decoding may still fail" in text
+    # Native remains unchanged; some decoders independently refuse a badly
+    # corrupted optional text chunk, and this diagnostic never promises success.
+    if variant != "text-not-exif":
+        np.testing.assert_array_equal(load_context(p, composite_alpha=True).rgb, pixels)
+        np.testing.assert_array_equal(load_context(p).rgb, pixels)
+
+
+def test_recovery_diagnostics_over_actual_cli_and_mcp(tmp_path):
+    p, _ = _file(tmp_path, "early-duplicate")
+    for crop in (False, True):
+        argv = [sys.executable, "-m", "blindsight", str(p), "-m", "stats", "-f", "json"]
+        if crop:
+            argv += ["--crop", "0", "0", ".5", ".5"]
+        display = subprocess.run(argv + ["--coordinate-frame", "display"], capture_output=True, text=True)
+        assert display.returncode == 1 and not display.stdout
+        native = subprocess.run(argv + ["--coordinate-frame", "native"], capture_output=True, text=True, check=True)
+        expected = json.loads(native.stdout)
+        for frame in ("display", "native"):
+            name, extra = ("inspect_region", dict(x0=0, y0=0, x1=.5, y1=.5)) if crop else ("describe_image", {})
+            frames = [
+                dict(jsonrpc="2.0", id=1, method="initialize", params=dict(protocolVersion="2025-06-18",
+                     capabilities={}, clientInfo={"name": "test", "version": "1"})),
+                dict(jsonrpc="2.0", id=2, method="tools/call",
+                     params=dict(name=name, arguments=dict(source=str(p), modules=["stats"], format="json",
+                                                          coordinate_frame=frame, **extra))),
+            ]
+            run = subprocess.run([sys.executable, "-m", "blindsight.mcp_server"],
+                                 input="".join(json.dumps(x) + "\n" for x in frames),
+                                 capture_output=True, text=True, check=True)
+            result = json.loads(run.stdout.splitlines()[-1])["result"]
+            if frame == "display":
+                assert result["isError"] and "structuredContent" not in result
+                assert result["content"][0]["text"] == display.stderr.strip()
+                assert "[display_coordinates:png_exif_duplicate]" in display.stderr
+                assert "Recompute any crop in native coordinates" in display.stderr
+            else:
+                assert not result["isError"] and result["structuredContent"] == expected
+                assert [expected["width"], expected["height"]] == ([16, 8] if crop else [32, 16])
+
+
+def test_no_native_retry_hint_for_generic_decoder_alpha_icc_and_format_errors(tmp_path):
+    from blindsight import DisplayCoordinateError
+    bad_crc, _ = _file(tmp_path, "bad-crc-early")
+    head = b"\x89PNG\r\n\x1a\n" + _chunk(b"IHDR", struct.pack(">2I5B", 16, 16, 8, 0, 0, 0, 0))
+    key = _chunk(b"tRNS", struct.pack(">H", 1))
+    data = _chunk(b"IDAT", zlib.compress((b"\x00" + b"\x01" * 16) * 16))
+    alpha = tmp_path / "ambiguous-alpha.png"
+    alpha.write_bytes(head + key + key + data + _chunk(b"IEND", b""))
+    gif = tmp_path / "unsupported.gif"
+    Image.new("RGB", (16, 16), "white").save(gif)
+    ordinary = tmp_path / "no-profile.png"
+    Image.new("RGB", (16, 16), "white").save(ordinary)
+    for p, extra, match in [(bad_crc, {}, "cannot identify image file"),
+                            (alpha, {}, "PNG transparency chunk"),
+                            (gif, {}, "display coordinates support"),
+                            (ordinary, {"color_mode": "icc-srgb"}, "requires an embedded ICC profile")]:
+        for crop in ({}, {"crop": (0, 0, .5, .5)}):
+            with pytest.raises((OSError, ValueError), match=match) as error:
+                extract(p, modules=["stats"], coordinate_frame="display", **extra, **crop)
+            assert not isinstance(error.value, DisplayCoordinateError)
+            assert "decoder-native pixels" not in str(error.value)

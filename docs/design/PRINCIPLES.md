@@ -160,3 +160,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** saving a manual crop can lose source geometry and selected-frame provenance; decoded and displayed coordinates can refer to different pixels. The original-pixel crop also helps when overview resampling loses detail.
 - **Alternatives:** require a saved crop or a running MCP server. Both can work, but the saved crop alone does not carry the original evidence scope.
 - **Limits:** identical crop validation and measurements, not a new detector or universal OCR improvement. No automatic crop or display fallback, no pairwise crop option, no additional dependency.
+
+
+## Orientation diagnostic recovery (0.33.1)
+
+- **Decision:** retain strict explicit display validation and identify known optional orientation metadata failures with a typed error and stable reason. For JPEG/PNG, tell the caller when a new native-pixel request may help; never substitute it.
+- **Reason:** conflicting orientation metadata can make display geometry unknowable even when the decoded pixels remain usable. Returning coordinates in a different frame silently would make subsequent crops misleading.
+- **Limits:** an explicit retry can still fail if the decoder cannot read the image; TIFF may already be transformed by the decoder. Other raster, profile and transparency failures retain their existing diagnostics. No partial success, repair or additional decode probe.

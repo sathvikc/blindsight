@@ -171,3 +171,13 @@ def test_corrupt_cached_exif_is_not_absent_tag(tmp_path,fmt):
         extract(str(p),modules=["stats"],coordinate_frame="display")
     with pytest.raises(ValueError,match="cannot read source EXIF orientation"):
         _extract_from_source(str(p),modules=["stats"],crop=(0,0,1,1),coordinate_frame="display")
+
+
+def test_invalid_orientation_has_typed_reason(tmp_path):
+    from blindsight import DisplayCoordinateError
+    p, _ = source(tmp_path, "PNG", 9)
+    for crop in ({}, {"crop": (0, 0, 1, 1)}):
+        with pytest.raises(DisplayCoordinateError) as error:
+            extract(p, modules=["stats"], coordinate_frame="display", **crop)
+        assert error.value.reason == "invalid_exif_orientation" and error.value.native_retry
+        assert "[display_coordinates:invalid_exif_orientation]" in str(error.value)

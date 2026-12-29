@@ -96,6 +96,10 @@ CLI: `blindsight phone.jpg --coordinate-frame display -f json`. MCP: set `"coord
 
 For explicit PNG display coordinates, Blindsight also checks that a source eXIf chunk is unique and agrees with the decoder's EXIF bytes by length and checksum. It rejects eXIf between IDAT chunks. One eXIf after image data remains supported for [older PNG files](https://rsync.osuosl.org/pub/libpng/documents/pngext-1.5.0.html). This is a bounded metadata check, not validation of all PNG chunks or proof that the file was not changed while reading.
 
+**When orientation cannot be verified.** The requested display view fails rather than returning measurements in a different frame. Python raises `DisplayCoordinateError` (a `ValueError`) for conflicting or invalid orientation metadata; its `reason` identifies the problem and `native_retry` indicates whether explicitly trying native pixels may help. CLI and MCP show the same reason in an error message, for example `[display_coordinates:png_exif_duplicate]`. Other reason codes are `png_exif_misplaced`, `png_exif_decoder_mismatch`, `exif_orientation_unverified` and `invalid_exif_orientation`.
+
+For these JPEG/PNG orientation failures, try a new request with `coordinate_frame="native"` (CLI: `--coordinate-frame native`) if decoder-native pixels are useful. Recompute any crop using that frame. It may still fail to decode; TIFF and unrelated decoding, profile or transparency errors do not receive this hint. The failed display request never returns native measurements automatically.
+
 **What the descriptor says.** `source_orientation` records the source code, transform, encoded size, metadata-directed display size, actual decoded size, coordinate frame and `exif_applied`. Display mode adds `requested_frame: "display"`, `analyzed_size` and `applied_by` (`blindsight`, `tiff-decoder` or `none`).
 
 If the checked tag is absent, `code` and `valid` are null and the display view is identity. The notice does not depend on selecting Stats or EXIF. The EXIF module always describes the source metadata, not a rewritten file.

@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.33.1] — Unreleased
+
+### Fixed
+
+- Explicit display-orientation failures now identify the unverified metadata with a typed Python error and stable reason in CLI/MCP diagnostics. When useful, they explain how to try native coordinates and recompute a crop. No automatic fallback or change to valid, native or pairwise measurements.
+
 ## [0.33.0] — Unreleased
 
 ### Added

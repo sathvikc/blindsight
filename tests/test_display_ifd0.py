@@ -223,3 +223,18 @@ def test_actual_tiff_out_of_bounds_ifd0(tmp_path,damage):
     ):
         with pytest.raises((ValueError,OSError)):
             call()
+
+
+@pytest.mark.parametrize("fmt", ["JPEG", "PNG", "TIFF"])
+def test_typed_exif_diagnostic_native_retry_scope(tmp_path, fmt):
+    from blindsight import DisplayCoordinateError
+    if fmt == "TIFF":
+        p, _ = raw_tiff(tmp_path, "<", [(3, 1, 6), (3, 1, 8)])
+    else:
+        p = embedded(tmp_path, fmt, "<", [(3, 1, 6), (3, 1, 8)])
+    for opts in ({}, {"crop": (0, 0, 1, 1)}):
+        with pytest.raises(DisplayCoordinateError) as error:
+            extract(p, modules=["stats"], coordinate_frame="display", **opts)
+        assert error.value.reason == "exif_orientation_unverified"
+        assert error.value.native_retry is (fmt != "TIFF")
+        assert ("decoder-native pixels" in str(error.value)) is (fmt != "TIFF")
