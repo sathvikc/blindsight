@@ -1,0 +1,24 @@
+{
+  "changed_pixels": 700,
+  "dom_text_empty": true,
+  "dom_color": "rgb(22, 22, 22)",
+  "results": {
+    "#501020": {
+      "matched_pixels": 142,
+      "changed_pixels": 142,
+      "query_equals_direct_mask": true
+    },
+    "#eeeeee": {
+      "matched_pixels": 15500,
+      "changed_pixels": 0,
+      "query_equals_direct_mask": true
+    },
+    "#161616": {
+      "matched_pixels": 0,
+      "changed_pixels": 0,
+      "query_equals_direct_mask": true
+    }
+  },
+  "eligible": false,
+  "abstention_reason": "DOM color is not canvas paint; actual color pair only known from controlled caller-provided draw values"
+}

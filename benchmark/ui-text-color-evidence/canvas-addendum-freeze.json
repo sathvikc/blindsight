@@ -1,0 +1,28 @@
+{
+  "source_sha256": "3825fc8e9e16ede49ec3fd613eb0c6a696f16ca6f985a8228b21f7019de6ffb1",
+  "browser": "156.0.8078.4",
+  "viewport": [
+    1000,
+    800
+  ],
+  "dpr": 1,
+  "truth": {
+    "box": [
+      24,
+      24,
+      324,
+      78
+    ],
+    "dom_color": "rgb(22, 22, 22)",
+    "dom_background": "rgba(0, 0, 0, 0)",
+    "dom_text": ""
+  },
+  "known_control_draw": {
+    "text": "Canvas text",
+    "fill": "#501020",
+    "background": "#eeeeee"
+  },
+  "visible_sha256": "57c97827f86e193d44c105b12a800899429786179a6d9a459035290d733b022b",
+  "hidden_sha256": "885eec321cc589c568bac06a225fea43cd226af28ac183de820d65a3d0b76062",
+  "rule": "DOM element CSS color is not canvas draw fill; rendered color witness with known caller colors only; no text semantic/contrast inference."
+}

@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>Controlled raster-only evidence limits</title>
+<style>
+body{margin:24px;background:#fff;color:#161616;font:20px Arial}
+.box{width:300px;height:54px;display:flex;align-items:center;justify-content:center;margin:10px 0;font:20px Arial;background:#fff;color:#111}
+#tiny{font:9px Arial;color:#777;background:#fff}
+#opacity{opacity:.45;color:#111;background:#f2b8b8}
+#alpha{color:rgba(10,10,120,.35);background:#fafafa}
+#gradient{color:#fff;background:linear-gradient(90deg,#002b5c,#eee)}
+#layer-parent{background:linear-gradient(90deg,#001234,#bbbbbb);padding:5px;width:310px}
+#layer{color:#fff;background:rgba(200,0,0,.35);mix-blend-mode:multiply;margin:0}
+#transparent{color:#246;background:transparent}
+canvas{display:block;margin:10px 0}
+</style>
+<div class="box" id="tiny">Fine print</div>
+<div class="box" id="opacity">Opacity group</div>
+<div class="box" id="alpha">Translucent text</div>
+<div class="box" id="gradient">Gradient background</div>
+<div id="layer-parent"><div class="box" id="layer">Multiple layers</div></div>
+<div class="box" id="transparent">Transparent surface</div>
+<canvas id="canvas" width="300" height="54"></canvas>

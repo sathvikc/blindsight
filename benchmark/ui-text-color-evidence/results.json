@@ -1,0 +1,1507 @@
+[
+  {
+    "id": "govuk-default",
+    "family": "GOV.UK",
+    "text": "Save and continue",
+    "box": [
+      42,
+      39,
+      200,
+      60
+    ],
+    "foreground": "#ffffff",
+    "declared_background": "#0f7a52",
+    "changed_pixels": 964,
+    "exact_foreground_in_changed_mask": 189,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#0f7a52",
+        "pixels": 964
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 5.349004316637674,
+    "exact_color_queries": {
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 189,
+        "oracle_pixels": 189,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          200,
+          60
+        ]
+      },
+      "#0f7a52": {
+        "status": "measured",
+        "matched_pixels": 2354,
+        "oracle_pixels": 2354,
+        "hidden_rgb_pixels": 3318,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          200,
+          60
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#0f7a52",
+        "pixels": 2354
+      },
+      {
+        "hex": "#ffffff",
+        "pixels": 189
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#0F7A52",
+      "#399170",
+      "#73B19A",
+      "#97C5B4",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#0f7a52",
+      "#177e58",
+      "#268762",
+      "#338e6c",
+      "#409576",
+      "#519f82",
+      "#5fa78c",
+      "#6dae96",
+      "#79b59e",
+      "#86bca8",
+      "#9ec9b9",
+      "#bbd9ce"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "govuk-secondary",
+    "family": "GOV.UK",
+    "text": "Find address",
+    "box": [
+      42,
+      39,
+      152,
+      60
+    ],
+    "foreground": "#0b0c0c",
+    "declared_background": "#f3f3f3",
+    "changed_pixels": 694,
+    "exact_foreground_in_changed_mask": 123,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#f3f3f3",
+        "pixels": 694
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 17.652185955127976,
+    "exact_color_queries": {
+      "#0b0c0c": {
+        "status": "measured",
+        "matched_pixels": 123,
+        "oracle_pixels": 123,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          152,
+          60
+        ]
+      },
+      "#f3f3f3": {
+        "status": "measured",
+        "matched_pixels": 1616,
+        "oracle_pixels": 1616,
+        "hidden_rgb_pixels": 2310,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          152,
+          60
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#f3f3f3",
+        "pixels": 1616
+      },
+      {
+        "hex": "#0b0c0c",
+        "pixels": 123
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#0D0E0E",
+      "#F3F3F3"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#404141",
+      "#5d5e5e",
+      "#777878",
+      "#949494",
+      "#a4a4a4",
+      "#b0b0b0",
+      "#c2c2c2",
+      "#d4d4d4",
+      "#e0e0e0",
+      "#eaeaea",
+      "#efefef",
+      "#f3f3f3"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "high",
+    "independent_count_equal": true
+  },
+  {
+    "id": "govuk-warning",
+    "family": "GOV.UK",
+    "text": "Delete account",
+    "box": [
+      42,
+      39,
+      169,
+      60
+    ],
+    "foreground": "#ffffff",
+    "declared_background": "#ca3535",
+    "changed_pixels": 806,
+    "exact_foreground_in_changed_mask": 171,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#ca3535",
+        "pixels": 806
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 5.157220547390329,
+    "exact_color_queries": {
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 171,
+        "oracle_pixels": 171,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          169,
+          60
+        ]
+      },
+      "#ca3535": {
+        "status": "measured",
+        "matched_pixels": 1861,
+        "oracle_pixels": 1861,
+        "hidden_rgb_pixels": 2667,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          169,
+          60
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#ca3535",
+        "pixels": 1861
+      },
+      {
+        "hex": "#ffffff",
+        "pixels": 171
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#CA3535",
+      "#E8A5A5",
+      "#F5D9D9",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#ca3535",
+      "#cc3d3d",
+      "#cf4949",
+      "#d35757",
+      "#d76565",
+      "#da7373",
+      "#de8080",
+      "#e29090",
+      "#e59b9b",
+      "#e8a8a8",
+      "#eebdbd",
+      "#f6d9d9"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "govuk-inverse",
+    "family": "GOV.UK",
+    "text": "Create an account",
+    "box": [
+      42,
+      39,
+      198,
+      60
+    ],
+    "foreground": "#1d70b8",
+    "declared_background": "#ffffff",
+    "changed_pixels": 900,
+    "exact_foreground_in_changed_mask": 159,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#ffffff",
+        "pixels": 900
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 5.169805101766914,
+    "exact_color_queries": {
+      "#1d70b8": {
+        "status": "measured",
+        "matched_pixels": 159,
+        "oracle_pixels": 159,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          198,
+          60
+        ]
+      },
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 2376,
+        "oracle_pixels": 2376,
+        "hidden_rgb_pixels": 3276,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          198,
+          60
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#ffffff",
+        "pixels": 2376
+      },
+      {
+        "hex": "#1d70b8",
+        "pixels": 159
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#1F71B8",
+      "#4F90C8",
+      "#74A7D3",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#4e8fc8",
+      "#75a8d4",
+      "#90b9dc",
+      "#accbe5",
+      "#b8d2e8",
+      "#c3d9ec",
+      "#d5e4f2",
+      "#e1ecf6",
+      "#ebf2f9",
+      "#f3f8fc",
+      "#fbfcfe",
+      "#ffffff"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "govuk-disabled",
+    "family": "GOV.UK",
+    "text": "Disabled button",
+    "box": [
+      42,
+      39,
+      175,
+      60
+    ],
+    "foreground": "#ffffff",
+    "declared_background": "#0f7a52",
+    "changed_pixels": 864,
+    "exact_foreground_in_changed_mask": 175,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#86bba7",
+        "pixels": 864
+      }
+    ],
+    "eligible": false,
+    "abstention_reasons": [
+      "opacity_blend_or_filter",
+      "underlying_background_not_declared_flat",
+      "no_exact_background_witness"
+    ],
+    "declared_pair_ratio": null,
+    "exact_color_queries": {
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 175,
+        "oracle_pixels": 175,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          175,
+          60
+        ]
+      },
+      "#0f7a52": {
+        "status": "no_match",
+        "matched_pixels": 0,
+        "oracle_pixels": 0,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          42,
+          39,
+          175,
+          60
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#86bba7",
+        "pixels": 1929
+      },
+      {
+        "hex": "#ffffff",
+        "pixels": 175
+      }
+    ],
+    "top2_exact_pair": null,
+    "approximate_palette": [
+      "#86BBA7",
+      "#9EC9B9",
+      "#BDDACF",
+      "#E0EDE8",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": null,
+    "indexed_palette": [
+      "#86bba7",
+      "#8bbeab",
+      "#91c1af",
+      "#95c4b2",
+      "#9bc7b7",
+      "#a3ccbc",
+      "#aacfc1",
+      "#b2d4c7",
+      "#bbd9ce",
+      "#c8e0d7",
+      "#d5e7e0",
+      "#e8f2ee"
+    ],
+    "indexed_contains_pair": null,
+    "stats_contrast": "low",
+    "independent_count_equal": true
+  },
+  {
+    "id": "uswds-default",
+    "family": "USWDS",
+    "text": "Default",
+    "box": [
+      56,
+      571,
+      114,
+      591
+    ],
+    "foreground": "#ffffff",
+    "declared_background": "#005ea2",
+    "changed_pixels": 420,
+    "exact_foreground_in_changed_mask": 132,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#005ea2",
+        "pixels": 420
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 6.724716042744287,
+    "exact_color_queries": {
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 132,
+        "oracle_pixels": 132,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          56,
+          571,
+          114,
+          591
+        ]
+      },
+      "#005ea2": {
+        "status": "measured",
+        "matched_pixels": 740,
+        "oracle_pixels": 740,
+        "hidden_rgb_pixels": 1160,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          56,
+          571,
+          114,
+          591
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#005ea2",
+        "pixels": 740
+      },
+      {
+        "hex": "#ffffff",
+        "pixels": 132
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#005EA2",
+      "#2776B0",
+      "#669EC7",
+      "#99BEDA",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#005ea2",
+      "#0f67a8",
+      "#2274af",
+      "#337eb5",
+      "#4489bb",
+      "#5694c1",
+      "#6aa1c9",
+      "#75a8cd",
+      "#88b4d4",
+      "#b3cfe3",
+      "#e6eff6",
+      "#fefeff"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "high",
+    "independent_count_equal": true
+  },
+  {
+    "id": "uswds-secondary",
+    "family": "USWDS",
+    "text": "Default",
+    "box": [
+      56,
+      675,
+      114,
+      695
+    ],
+    "foreground": "#ffffff",
+    "declared_background": "#d83933",
+    "changed_pixels": 420,
+    "exact_foreground_in_changed_mask": 132,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#d83933",
+        "pixels": 420
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 4.612505390215398,
+    "exact_color_queries": {
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 132,
+        "oracle_pixels": 132,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          56,
+          675,
+          114,
+          695
+        ]
+      },
+      "#d83933": {
+        "status": "measured",
+        "matched_pixels": 740,
+        "oracle_pixels": 740,
+        "hidden_rgb_pixels": 1160,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          56,
+          675,
+          114,
+          695
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#d83933",
+        "pixels": 740
+      },
+      {
+        "hex": "#ffffff",
+        "pixels": 132
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#D83933",
+      "#DE5752",
+      "#E78784",
+      "#F0B0AD",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#d83933",
+      "#da453f",
+      "#dd544e",
+      "#e0605b",
+      "#e36e6a",
+      "#e57b77",
+      "#e88a87",
+      "#ea9390",
+      "#eda2a0",
+      "#f4c4c2",
+      "#fcebea",
+      "#fffefe"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "uswds-accent-warm",
+    "family": "USWDS",
+    "text": "Default",
+    "box": [
+      56,
+      390,
+      114,
+      410
+    ],
+    "foreground": "#1b1b1b",
+    "declared_background": "#fa9441",
+    "changed_pixels": 420,
+    "exact_foreground_in_changed_mask": 132,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#fa9441",
+        "pixels": 420
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 7.6911719466989155,
+    "exact_color_queries": {
+      "#1b1b1b": {
+        "status": "measured",
+        "matched_pixels": 132,
+        "oracle_pixels": 132,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          56,
+          390,
+          114,
+          410
+        ]
+      },
+      "#fa9441": {
+        "status": "measured",
+        "matched_pixels": 740,
+        "oracle_pixels": 740,
+        "hidden_rgb_pixels": 1160,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          56,
+          390,
+          114,
+          410
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#fa9441",
+        "pixels": 740
+      },
+      {
+        "hex": "#1b1b1b",
+        "pixels": 132
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#1B1B1B",
+      "#32271E",
+      "#794D2A",
+      "#DD843B",
+      "#FA9441"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#1c1c1b",
+      "#30261f",
+      "#483322",
+      "#5e3f26",
+      "#744b2a",
+      "#975e30",
+      "#a46532",
+      "#b26d35",
+      "#c27537",
+      "#d27e3a",
+      "#e5893d",
+      "#fa9441"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "uswds-outline-inverse",
+    "family": "USWDS",
+    "text": "Default",
+    "box": [
+      64,
+      390,
+      122,
+      410
+    ],
+    "foreground": "#e6e6e6",
+    "declared_background": "#1b1b1b",
+    "changed_pixels": 420,
+    "exact_foreground_in_changed_mask": 132,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#1b1b1b",
+        "pixels": 420
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 13.800797948951445,
+    "exact_color_queries": {
+      "#e6e6e6": {
+        "status": "measured",
+        "matched_pixels": 132,
+        "oracle_pixels": 132,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          64,
+          390,
+          122,
+          410
+        ]
+      },
+      "#1b1b1b": {
+        "status": "measured",
+        "matched_pixels": 740,
+        "oracle_pixels": 740,
+        "hidden_rgb_pixels": 1160,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          64,
+          390,
+          122,
+          410
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#1b1b1b",
+        "pixels": 740
+      },
+      {
+        "hex": "#e6e6e6",
+        "pixels": 132
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#1B1B1B",
+      "#959595",
+      "#E6E6E6"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#1b1b1b",
+      "#282828",
+      "#383838",
+      "#454545",
+      "#535353",
+      "#5f5f5f",
+      "#6f6f6f",
+      "#787878",
+      "#878787",
+      "#a9a9a9",
+      "#d1d1d1",
+      "#e5e5e5"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "high",
+    "independent_count_equal": true
+  },
+  {
+    "id": "uswds-disabled",
+    "family": "USWDS",
+    "text": "Disabled",
+    "box": [
+      470,
+      571,
+      541,
+      591
+    ],
+    "foreground": "#454545",
+    "declared_background": "#c9c9c9",
+    "changed_pixels": 525,
+    "exact_foreground_in_changed_mask": 161,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#c9c9c9",
+        "pixels": 525
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 5.7900762380888295,
+    "exact_color_queries": {
+      "#454545": {
+        "status": "measured",
+        "matched_pixels": 161,
+        "oracle_pixels": 161,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          470,
+          571,
+          541,
+          591
+        ]
+      },
+      "#c9c9c9": {
+        "status": "measured",
+        "matched_pixels": 895,
+        "oracle_pixels": 895,
+        "hidden_rgb_pixels": 1420,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          470,
+          571,
+          541,
+          591
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#c9c9c9",
+        "pixels": 895
+      },
+      {
+        "hex": "#454545",
+        "pixels": 161
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#454545",
+      "#686868",
+      "#7C7C7C",
+      "#989898",
+      "#C9C9C9"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#464646",
+      "#4e4e4e",
+      "#555555",
+      "#5e5e5e",
+      "#686868",
+      "#757575",
+      "#7f7f7f",
+      "#8f8f8f",
+      "#a2a2a2",
+      "#b1b1b1",
+      "#bfbfbf",
+      "#c9c9c9"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "control-tiny",
+    "family": "controlled",
+    "text": "Fine print",
+    "box": [
+      155,
+      46,
+      193,
+      56
+    ],
+    "foreground": "#777777",
+    "declared_background": "#ffffff",
+    "changed_pixels": 156,
+    "exact_foreground_in_changed_mask": 0,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#ffffff",
+        "pixels": 156
+      }
+    ],
+    "eligible": false,
+    "abstention_reasons": [
+      "no_exact_foreground_witness"
+    ],
+    "declared_pair_ratio": null,
+    "exact_color_queries": {
+      "#777777": {
+        "status": "no_match",
+        "matched_pixels": 0,
+        "oracle_pixels": 0,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          155,
+          46,
+          193,
+          56
+        ]
+      },
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 224,
+        "oracle_pixels": 224,
+        "hidden_rgb_pixels": 380,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          155,
+          46,
+          193,
+          56
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#ffffff",
+        "pixels": 224
+      },
+      {
+        "hex": "#ebebeb",
+        "pixels": 16
+      }
+    ],
+    "top2_exact_pair": null,
+    "approximate_palette": [
+      "#929292",
+      "#A2A2A2",
+      "#A5A5A5",
+      "#EBEBEB",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": null,
+    "indexed_palette": [
+      "#8b8b8b",
+      "#979797",
+      "#a1a1a1",
+      "#a6a6a6",
+      "#aeaeae",
+      "#b9b9b9",
+      "#d8d8d8",
+      "#eaeaea",
+      "#ececec",
+      "#ededed",
+      "#f5f5f5",
+      "#ffffff"
+    ],
+    "indexed_contains_pair": null,
+    "stats_contrast": "low",
+    "independent_count_equal": true
+  },
+  {
+    "id": "control-opacity",
+    "family": "controlled",
+    "text": "Opacity group",
+    "box": [
+      111,
+      103,
+      237,
+      126
+    ],
+    "foreground": "#111111",
+    "declared_background": "#f2b8b8",
+    "changed_pixels": 882,
+    "exact_foreground_in_changed_mask": 0,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#f9dede",
+        "pixels": 882
+      }
+    ],
+    "eligible": false,
+    "abstention_reasons": [
+      "opacity_blend_or_filter",
+      "underlying_background_not_declared_flat",
+      "no_exact_foreground_witness",
+      "no_exact_background_witness"
+    ],
+    "declared_pair_ratio": null,
+    "exact_color_queries": {
+      "#111111": {
+        "status": "no_match",
+        "matched_pixels": 0,
+        "oracle_pixels": 0,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          111,
+          103,
+          237,
+          126
+        ]
+      },
+      "#f2b8b8": {
+        "status": "no_match",
+        "matched_pixels": 0,
+        "oracle_pixels": 0,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          111,
+          103,
+          237,
+          126
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#f9dede",
+        "pixels": 2016
+      },
+      {
+        "hex": "#939393",
+        "pixels": 191
+      }
+    ],
+    "top2_exact_pair": null,
+    "approximate_palette": [
+      "#939393",
+      "#AEA7A7",
+      "#C5B8B8",
+      "#E0CCCC",
+      "#F9DEDE"
+    ],
+    "palette_contains_pair": null,
+    "indexed_palette": [
+      "#a39f9f",
+      "#b2aaaa",
+      "#bcb2b2",
+      "#c2b6b6",
+      "#cabbbb",
+      "#d2c1c1",
+      "#dbc8c8",
+      "#e4cece",
+      "#ecd5d5",
+      "#f5dbdb",
+      "#f8dede",
+      "#f9dede"
+    ],
+    "indexed_contains_pair": null,
+    "stats_contrast": "low",
+    "independent_count_equal": true
+  },
+  {
+    "id": "control-alpha",
+    "family": "controlled",
+    "text": "Translucent text",
+    "box": [
+      103,
+      167,
+      245,
+      190
+    ],
+    "foreground": "#0a0a78",
+    "declared_background": "#fafafa",
+    "changed_pixels": 910,
+    "exact_foreground_in_changed_mask": 0,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#fafafa",
+        "pixels": 910
+      }
+    ],
+    "eligible": false,
+    "abstention_reasons": [
+      "nonopaque_text",
+      "no_exact_foreground_witness"
+    ],
+    "declared_pair_ratio": null,
+    "exact_color_queries": {
+      "#0a0a78": {
+        "status": "no_match",
+        "matched_pixels": 0,
+        "oracle_pixels": 0,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          103,
+          167,
+          245,
+          190
+        ]
+      },
+      "#fafafa": {
+        "status": "measured",
+        "matched_pixels": 2356,
+        "oracle_pixels": 2356,
+        "hidden_rgb_pixels": 3266,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          103,
+          167,
+          245,
+          190
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#fafafa",
+        "pixels": 2356
+      },
+      {
+        "hex": "#a6a6cd",
+        "pixels": 198
+      }
+    ],
+    "top2_exact_pair": null,
+    "approximate_palette": [
+      "#A6A6CD",
+      "#FAFAFA"
+    ],
+    "palette_contains_pair": null,
+    "indexed_palette": [
+      "#b8b8d7",
+      "#c7c7df",
+      "#d0d0e4",
+      "#d6d6e7",
+      "#dbdbea",
+      "#e2e2ed",
+      "#e8e8f0",
+      "#ebebf2",
+      "#efeff4",
+      "#f4f4f7",
+      "#f8f8f9",
+      "#fafafa"
+    ],
+    "indexed_contains_pair": null,
+    "stats_contrast": "low",
+    "independent_count_equal": true
+  },
+  {
+    "id": "control-gradient",
+    "family": "controlled",
+    "text": "Gradient background",
+    "box": [
+      80,
+      231,
+      268,
+      254
+    ],
+    "foreground": "#ffffff",
+    "declared_background": null,
+    "changed_pixels": 1305,
+    "exact_foreground_in_changed_mask": 288,
+    "hidden_changed_unique_colors": 280,
+    "hidden_changed_top": [
+      {
+        "hex": "#4e6b8c",
+        "pixels": 19
+      },
+      {
+        "hex": "#c0c8d2",
+        "pixels": 16
+      },
+      {
+        "hex": "#758ba4",
+        "pixels": 16
+      },
+      {
+        "hex": "#96a6b8",
+        "pixels": 16
+      }
+    ],
+    "eligible": false,
+    "abstention_reasons": [
+      "background_image",
+      "underlying_background_not_declared_flat"
+    ],
+    "declared_pair_ratio": null,
+    "exact_color_queries": {
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 288,
+        "oracle_pixels": 288,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          80,
+          231,
+          268,
+          254
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#ffffff",
+        "pixels": 288
+      },
+      {
+        "hex": "#6a829d",
+        "pixels": 33
+      }
+    ],
+    "top2_exact_pair": null,
+    "approximate_palette": [
+      "#6B829D",
+      "#8295AC",
+      "#99A8BA",
+      "#AEBAC7",
+      "#FAFBFC"
+    ],
+    "palette_contains_pair": null,
+    "indexed_palette": [
+      "#3d5d81",
+      "#597493",
+      "#6e85a0",
+      "#7f94ab",
+      "#90a1b5",
+      "#9eadbe",
+      "#a9b6c5",
+      "#b1bdca",
+      "#bac4cf",
+      "#c2cbd6",
+      "#ccd4dc",
+      "#dbe0e6"
+    ],
+    "indexed_contains_pair": null,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "control-layer",
+    "family": "controlled",
+    "text": "Multiple layers",
+    "box": [
+      115,
+      300,
+      243,
+      323
+    ],
+    "foreground": "#ffffff",
+    "declared_background": null,
+    "changed_pixels": 917,
+    "exact_foreground_in_changed_mask": 0,
+    "hidden_changed_unique_colors": 124,
+    "hidden_changed_top": [
+      {
+        "hex": "#3a303f",
+        "pixels": 25
+      },
+      {
+        "hex": "#4f3e4a",
+        "pixels": 23
+      },
+      {
+        "hex": "#39303f",
+        "pixels": 20
+      },
+      {
+        "hex": "#453845",
+        "pixels": 20
+      }
+    ],
+    "eligible": false,
+    "abstention_reasons": [
+      "opacity_blend_or_filter",
+      "background_alpha_layer",
+      "underlying_background_not_declared_flat",
+      "no_exact_foreground_witness"
+    ],
+    "declared_pair_ratio": null,
+    "exact_color_queries": {
+      "#ffffff": {
+        "status": "no_match",
+        "matched_pixels": 0,
+        "oracle_pixels": 0,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          115,
+          300,
+          243,
+          323
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#5f4852",
+        "pixels": 49
+      },
+      {
+        "hex": "#53414c",
+        "pixels": 41
+      }
+    ],
+    "top2_exact_pair": null,
+    "approximate_palette": [
+      "#403544",
+      "#473E4C",
+      "#56434E",
+      "#674D56",
+      "#6B545E"
+    ],
+    "palette_contains_pair": null,
+    "indexed_palette": [
+      "#38303f",
+      "#3c3748",
+      "#434558",
+      "#483c49",
+      "#50414d",
+      "#515161",
+      "#5a4651",
+      "#5c5562",
+      "#664e57",
+      "#68606c",
+      "#71565e",
+      "#766f7a"
+    ],
+    "indexed_contains_pair": null,
+    "stats_contrast": "low",
+    "independent_count_equal": true
+  },
+  {
+    "id": "control-transparent",
+    "family": "controlled",
+    "text": "Transparent surface",
+    "box": [
+      84,
+      369,
+      264,
+      392
+    ],
+    "foreground": "#224466",
+    "declared_background": "#ffffff",
+    "changed_pixels": 1165,
+    "exact_foreground_in_changed_mask": 251,
+    "hidden_changed_unique_colors": 1,
+    "hidden_changed_top": [
+      {
+        "hex": "#ffffff",
+        "pixels": 1165
+      }
+    ],
+    "eligible": true,
+    "abstention_reasons": [],
+    "declared_pair_ratio": 10.063606935786206,
+    "exact_color_queries": {
+      "#224466": {
+        "status": "measured",
+        "matched_pixels": 251,
+        "oracle_pixels": 251,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          84,
+          369,
+          264,
+          392
+        ]
+      },
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 2975,
+        "oracle_pixels": 2975,
+        "hidden_rgb_pixels": 4140,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          84,
+          369,
+          264,
+          392
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#ffffff",
+        "pixels": 2975
+      },
+      {
+        "hex": "#224466",
+        "pixels": 251
+      }
+    ],
+    "top2_exact_pair": true,
+    "approximate_palette": [
+      "#224466",
+      "#355473",
+      "#516C87",
+      "#899BAD",
+      "#BCC6D0",
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": false,
+    "indexed_palette": [
+      "#5c758e",
+      "#798da2",
+      "#8c9eaf",
+      "#98a8b8",
+      "#9faebd",
+      "#a9b6c3",
+      "#b5c0cc",
+      "#c6cfd8",
+      "#dae0e5",
+      "#e9ecf0",
+      "#f5f6f8",
+      "#ffffff"
+    ],
+    "indexed_contains_pair": false,
+    "stats_contrast": "medium",
+    "independent_count_equal": true
+  },
+  {
+    "id": "control-canvas",
+    "family": "controlled",
+    "text": null,
+    "box": [
+      24,
+      418,
+      976,
+      590
+    ],
+    "foreground": "#161616",
+    "declared_background": "#ffffff",
+    "changed_pixels": 0,
+    "exact_foreground_in_changed_mask": 0,
+    "hidden_changed_unique_colors": 0,
+    "hidden_changed_top": [],
+    "eligible": false,
+    "abstention_reasons": [
+      "canvas_no_DOM_text",
+      "no_text_paint_change",
+      "underlying_background_not_declared_flat",
+      "no_exact_foreground_witness"
+    ],
+    "declared_pair_ratio": null,
+    "exact_color_queries": {
+      "#161616": {
+        "status": "no_match",
+        "matched_pixels": 0,
+        "oracle_pixels": 0,
+        "hidden_rgb_pixels": 0,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          24,
+          418,
+          976,
+          590
+        ]
+      },
+      "#ffffff": {
+        "status": "measured",
+        "matched_pixels": 163744,
+        "oracle_pixels": 163744,
+        "hidden_rgb_pixels": 163744,
+        "coordinate_frame": "crop-local-decoded-image-pixel-edges",
+        "actual_box": [
+          24,
+          418,
+          976,
+          590
+        ]
+      }
+    },
+    "top2": [
+      {
+        "hex": "#ffffff",
+        "pixels": 163744
+      }
+    ],
+    "top2_exact_pair": null,
+    "approximate_palette": [
+      "#FFFFFF"
+    ],
+    "palette_contains_pair": null,
+    "indexed_palette": [
+      "#ffffff"
+    ],
+    "indexed_contains_pair": null,
+    "stats_contrast": "low",
+    "independent_count_equal": true
+  }
+]
