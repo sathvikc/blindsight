@@ -11,6 +11,7 @@ from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .extractor import SelectionError, extract
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
+from .pixel_changes import compare_pixel_changes, render_pixel_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (measure_color_regions, measure_color_regions_batch,
@@ -33,6 +34,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: locate a whole input query in a reference image")
     pair.add_argument("--compare-to", metavar="REFERENCE",
                       help="opt-in: report localized appearance differences against a reference")
+    pair.add_argument("--compare-pixels-to", metavar="SECOND", action="append",
+                      help="opt-in: count exact changes at matching native coordinates (no alignment)")
     pair.add_argument("--find-occurrences-in", metavar="REFERENCE",
                       help="opt-in: find witnessed same-scale local patches in a reference")
     pair.add_argument("--overlap-with", metavar="SECOND",
@@ -143,6 +146,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.measure_colors is not None and len(args.measure_colors) != 1:
         parser.error("--measure-colors requires one JSON list")
+    if args.compare_pixels_to is not None and len(args.compare_pixels_to) != 1:
+        parser.error("--compare-pixels-to requires one second image")
     if args.crop is not None and any(value is not None for value in (
             args.locate_in, args.compare_to, args.find_occurrences_in, args.overlap_with,
             args.map_region, args.measure_retention, args.measure_colors)):
@@ -219,6 +224,8 @@ def main(argv: list[str] | None = None) -> int:
     pair_options = (
         (args.locate_in, "--locate-in", "location", locate_image, render_location, "locate"),
         (args.compare_to, "--compare-to", "comparison", compare_images, render_changes, "compare"),
+        (args.compare_pixels_to[0] if args.compare_pixels_to is not None else None,
+         "--compare-pixels-to", "exact pixel changes", compare_pixel_changes, render_pixel_changes, "compare pixels of"),
         (args.find_occurrences_in, "--find-occurrences-in", "occurrences", find_occurrences, render_occurrences, "find occurrences of"),
         (args.overlap_with, "--overlap-with", "viewport overlap", measure_viewport_overlap, render_viewport_overlap, "measure overlap of"),
     )
@@ -232,7 +239,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
-            result=operation(args.image,reference)
+            result = (operation(args.image, reference, crop=args.crop) if option == "--compare-pixels-to"
+                      else operation(args.image, reference))
             rendered=json.dumps(result,indent=2) if args.format=="json" else render(result)
         except Exception as exc:
             print(f"error: could not {verb} image: {exc}", file=sys.stderr)

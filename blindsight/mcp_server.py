@@ -33,6 +33,7 @@ from .crop_extraction import (SourceError, _generated_path_error, crop_coordinat
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
+from .pixel_changes import compare_pixel_changes, render_pixel_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (_MAX_BATCH_QUERIES, measure_color_regions, measure_color_regions_batch,
@@ -278,6 +279,27 @@ _TOOLS: list[dict[str, Any]] = [
                 "format": _FORMAT_PROP,
             },
             "required": ["query", "reference"],
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "compare_pixel_changes",
+        "description": (
+            "Count exact decoded RGB8 pixel changes at matching native coordinates "
+            "in two equal-size local opaque still rasters. Caller must already know "
+            "the coordinates correspond. Optional same normalized crop; boxes are crop-local. "
+            "No alignment, resize, alpha canvas, tolerance, semantic change or identity."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "first": {"type": "string", "description": "Existing local first image path."},
+                "second": {"type": "string", "description": "Existing local second image path."},
+                "crop": _COLOR_QUERY_PROPS["crop"],
+                "format": _FORMAT_PROP,
+            },
+            "required": ["first", "second"],
+            "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
     },
@@ -741,6 +763,20 @@ def _tool_compare_images(args: dict[str, Any], *, native=False) -> str | dict:
     return _pair_tool(args, compare_images, render_changes, native=native)
 
 
+def _tool_compare_pixel_changes(args: dict[str, Any], *, native=False) -> str | dict:
+    if set(args) - {"first", "second", "crop", "format"}:
+        raise SourceError("compare_pixel_changes accepts only first, second, crop and format")
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    crop = validate_crop(args["crop"]) if "crop" in args else None
+    for name in ("first", "second"):
+        if not isinstance(args[name], str):
+            raise SourceError(f"{name} must be an existing local image file")
+    result = compare_pixel_changes(args["first"], args["second"], crop=crop)
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_pixel_changes(result)
+
+
 def _tool_find_occurrences(args: dict[str, Any], *, native=False) -> str | dict:
     return _pair_tool(args, find_occurrences, render_occurrences, native=native)
 
@@ -812,6 +848,7 @@ _TOOL_HANDLERS = {
     "capabilities": _tool_capabilities,
     "locate_image": _tool_locate_image,
     "compare_images": _tool_compare_images,
+    "compare_pixel_changes": _tool_compare_pixel_changes,
     "find_occurrences": _tool_find_occurrences,
     "measure_viewport_overlap": _tool_measure_viewport_overlap,
     "measure_color_regions": _tool_measure_color_regions,

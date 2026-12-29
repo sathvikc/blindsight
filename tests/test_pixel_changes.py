@@ -1,0 +1,249 @@
+"""Exact same-coordinate RGB evidence and explicit refusal boundaries."""
+from __future__ import annotations
+
+import copy
+import json
+import struct
+import zlib
+
+import jsonschema
+import numpy as np
+from PIL import Image
+import pytest
+
+from blindsight import compare_pixel_changes, mcp_server
+from blindsight import color_regions, pixel_changes
+from blindsight.cli import main
+from blindsight.mcp_schemas import OUTPUT_SCHEMAS
+
+
+def save(tmp_path, im, name='a.png', **kwargs):
+    p=tmp_path/name
+    im.save(p, **kwargs)
+    return p
+
+
+def pair(tmp_path, size=(20, 15)):
+    return save(tmp_path, Image.new('RGB', size, 'black')), save(tmp_path, Image.new('RGB', size, 'white'), 'b.png')
+
+
+def call(args):
+    return mcp_server.handle_message({'jsonrpc':'2.0','id':1,'method':'tools/call',
+        'params':{'name':'compare_pixel_changes','arguments':args}})['result']
+
+
+def schema(result):
+    jsonschema.validate(result, OUTPUT_SCHEMAS['compare_pixel_changes'])
+
+
+def test_exact_geometry_and_crop(tmp_path):
+    arr=np.zeros((8,10,3),np.uint8);a=save(tmp_path,Image.fromarray(arr))
+    arr[1,1,0]=1;arr[2,2,2]=1;arr[3,3,1]=1;arr[7,8:10]=255
+    b=save(tmp_path,Image.fromarray(arr),'b.png')
+    r=compare_pixel_changes(a,b);schema(r)
+    assert r['status']=='compared' and r['changed_pixels']==5 and r['changed_fraction']==5/80
+    assert r['regions']==[{'box_pixels':[1,1,4,4],'pixels':3,'bbox':[.1,.125,.4,.5]},
+                          {'box_pixels':[8,7,10,8],'pixels':2,'bbox':[.8,.875,1,1]}]
+    assert r['components']==2 and r['regions_complete'] and 'region' not in r
+    assert compare_pixel_changes(b,a)==r
+    local=compare_pixel_changes(a,b,crop=[.2,.25,.4,.5]);schema(local)
+    assert local['first_size']==local['second_size']==[10,8]
+    assert local['image_size']==[2,2] and local['changed_pixels']==2 and local['changed_fraction']==.5
+    assert local['region']=={'original_width':10,'original_height':8,'box_pixels':[2,2,4,4]}
+    assert local['coordinate_frame']=='crop-local-decoded-image-pixel-edges'
+    assert local['regions']==[{'box_pixels':[0,0,2,2],'pixels':2,'bbox':[0,0,1,1]}]
+    one=compare_pixel_changes(a,b,crop=[.1,.125,.2,.25]);schema(one)
+    assert one['image_size']==[1,1] and one['changed_fraction']==1
+    zero=compare_pixel_changes(a,a,crop=[0,0,.1,.125]);schema(zero)
+    assert zero['status']=='compared' and zero['changed_pixels']==zero['components']==0 and zero['regions']==[]
+
+
+def test_component_cap_exact(tmp_path):
+    a=np.zeros((30,30,3),np.uint8);p=save(tmp_path,Image.fromarray(a))
+    coords=[(y,x) for y in range(0,30,2) for x in range(0,30,2)]
+    for y,x in coords[:128]:a[y,x]=255
+    b=save(tmp_path,Image.fromarray(a),'b.png');r=compare_pixel_changes(p,b)
+    assert r['status']=='compared' and len(r['regions'])==128;schema(r)
+    y,x=coords[128];a[y,x]=255;b=save(tmp_path,Image.fromarray(a),'b.png')
+    r=compare_pixel_changes(p,b);schema(r)
+    assert r['status']=='component_cap' and r['reason']=='too_many_components'
+    assert r['changed_pixels']==r['components']==129 and r['regions']==[] and not r['regions_complete']
+
+
+@pytest.mark.parametrize('mode,kwargs,name', [('RGB',{},'b.png'),('RGBA',{},'b.png'),
+    ('L',{},'b.png'),('LA',{},'b.png'),('1',{},'b.png'),('P',{'bits':1},'b.png'),
+    ('P',{},'b.gif'),('RGB',{'lossless':True},'b.webp'),('RGB',{},'b.jpg'),('L',{},'b.jpg')])
+def test_opaque_decoded_equivalence(tmp_path,mode,kwargs,name):
+    im=Image.new(mode,(4,6),255 if mode in ('L','1','P') else (255,255) if mode=='LA' else (255,255,255,255) if mode=='RGBA' else (255,255,255))
+    if mode=='P':
+        im=Image.new('P',(4,6),1);im.putpalette([0,0,0,255,255,255]+[0]*762)
+    a=save(tmp_path,Image.new('RGB',(4,6),'white'));b=save(tmp_path,im,name,**kwargs)
+    r=compare_pixel_changes(a,b);schema(r)
+    assert r['status']=='compared' and r['changed_pixels']==0
+
+
+def test_palette_index_not_pixel_equality(tmp_path):
+    im=Image.new('P',(4,4),0);im.putpalette([1,2,3,1,2,3]+[0]*762);a=save(tmp_path,im)
+    b=save(tmp_path,Image.fromarray(np.ones((4,4),np.uint8),'P'),'b.png')
+    im.paste(1,(0,0,4,4));im.save(b)
+    assert compare_pixel_changes(a,b)['changed_pixels']==0
+
+
+def png_raw(tmp_path,depth,color_type,raw,name='raw.png',pre=(),post=()):
+    def chunk(t,data):return struct.pack('>I',len(data))+t+data+struct.pack('>I',zlib.crc32(t+data)&0xffffffff)
+    p=tmp_path/name
+    p.write_bytes(b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',2,1,depth,color_type,0,0,0))+
+                  b''.join(chunk(t,d) for t,d in pre)+chunk(b'IDAT',zlib.compress(b'\0'+raw))+
+                  b''.join(chunk(t,d) for t,d in post)+chunk(b'IEND',b''))
+    return p
+
+
+@pytest.mark.parametrize('color_type,channels',[(0,1),(2,3),(4,2),(6,4)])
+def test_raw_png16_rejects_before_pixel_decode(tmp_path,monkeypatch,color_type,channels):
+    a=save(tmp_path,Image.new('RGB',(2,1),'black'))
+    b=png_raw(tmp_path,16,color_type,b'\0\x01'*channels*2)
+    monkeypatch.setattr(pixel_changes,'load_measured_source',lambda *a,**k:pytest.fail('high-depth decoded'))
+    r=compare_pixel_changes(a,b);schema(r)
+    assert r['status']=='abstain' and r['reason']=='unsupported_sample_depth' and r['reason_source']=='second'
+    assert r['changed_pixels'] is None and r['image_size'] is None
+
+
+@pytest.mark.parametrize('depth,raw,value',[(1,b'\x80',255),(2,b'\x40',85),(4,b'\x10',17)])
+def test_low_bit_grayscale_lossless_expansion(tmp_path,depth,raw,value):
+    a=png_raw(tmp_path,depth,0,raw)
+    b=save(tmp_path,Image.fromarray(np.array([[value,0]],np.uint8)),'b.png')
+    assert compare_pixel_changes(a,b)['changed_pixels']==0
+
+
+def test_alpha_and_keyed_sources(tmp_path):
+    a,b=pair(tmp_path,(2,1))
+    rgba=save(tmp_path,Image.new('RGBA',(2,1),(0,0,0,255)),'opaque.png')
+    assert compare_pixel_changes(a,rgba)['changed_pixels']==0
+    for alpha in (0,128):
+        p=save(tmp_path,Image.new('RGBA',(2,1),(0,0,0,alpha)),'alpha.png')
+        r=compare_pixel_changes(p,rgba);schema(r)
+        assert r['reason']=='nonopaque_image' and r['reason_source']=='first' and r['changed_pixels'] is None
+    im=Image.new('P',(2,1),1);im.putpalette([255,0,0,0,0,0]+[0]*762)
+    p=save(tmp_path,im,'key.png',transparency=0);assert compare_pixel_changes(p,a)['changed_pixels']==0
+    im.putpixel((1,0),0);im.save(p,transparency=0)
+    assert compare_pixel_changes(a,p,crop=[0,0,.5,1])['reason']=='nonopaque_image'
+    # Raw low-bit key 1 expands to 85. Its visible sample is transparent.
+    low=png_raw(tmp_path,2,0,b'\x40',pre=[(b'tRNS',b'\0\1')])
+    assert compare_pixel_changes(a,low)['reason']=='nonopaque_image'
+    malformed=png_raw(tmp_path,8,0,b'\0\xff',post=[(b'tRNS',b'\0\0')])
+    with pytest.raises(ValueError,match='transparency key'):
+        compare_pixel_changes(a,malformed)
+
+
+@pytest.mark.parametrize('name,mode,reason', [('a.bmp','RGB','unsupported_format'),('a.tiff','RGB','unsupported_format'),
+    ('a.jpg','CMYK','unsupported_mode')])
+def test_unsupported_format_mode(tmp_path,name,mode,reason):
+    a,b=pair(tmp_path,(4,4));p=save(tmp_path,Image.new(mode,(4,4)),name)
+    r=compare_pixel_changes(a,p);schema(r);assert r['reason']==reason and r['reason_source']=='second'
+
+
+@pytest.mark.parametrize('name',['anim.gif','anim.png','anim.webp'])
+def test_animation_refused(tmp_path,name):
+    a,b=pair(tmp_path,(4,4));p=save(tmp_path,Image.new('RGB',(4,4),'red'),name,save_all=True,append_images=[Image.new('RGB',(4,4),'blue')],duration=50)
+    r=compare_pixel_changes(a,p);schema(r);assert r['reason']=='animated_image' and r['reason_source']=='second'
+
+
+def test_original_caps_and_early_geometry(tmp_path,monkeypatch):
+    a,b=pair(tmp_path,(4,4));different=save(tmp_path,Image.new('RGB',(3,4)),'different.png')
+    for size in ((4097,1),(2001,2000)):
+        p=save(tmp_path,Image.new('RGB',size),'big.png');r=compare_pixel_changes(a,p,crop=[0,0,.25,.25]);schema(r)
+        assert r['reason']=='input_cap' and r['reason_source']=='second'
+    huge=tmp_path/'large.bin'
+    with huge.open('wb') as f:f.truncate(32*1024*1024+1)
+    old_open=Image.open
+    with monkeypatch.context() as m:
+        m.setattr(Image,'open',lambda *a,**k:pytest.fail('byte cap opened source'))
+        r=compare_pixel_changes(a,huge);schema(r);assert r['reason']=='source_bytes_cap' and r['first_size'] is None
+    monkeypatch.setattr(pixel_changes,'load_measured_source',lambda *a,**k:pytest.fail('invalid geometry decoded'))
+    r=compare_pixel_changes(a,different);schema(r);assert r['reason']=='different_dimensions' and 'reason_source' not in r
+    with pytest.raises(ValueError,match='smaller than 1x1'):compare_pixel_changes(a,b,crop=[0,0,.001,.001])
+
+
+@pytest.mark.parametrize('crop',[[0,0,0,1],[False,0,1,1],[0,0,float('nan'),1],[],[0,0,1,2]])
+def test_invalid_options_before_path(crop):
+    class Unread:
+        def __fspath__(self):pytest.fail('invalid crop reached path')
+    with pytest.raises(ValueError):compare_pixel_changes(Unread(),Unread(),crop=crop)
+
+
+def test_missing_directory_stricter_pillow_and_decoder(tmp_path,monkeypatch):
+    a,b=pair(tmp_path,(4,4))
+    with pytest.raises(FileNotFoundError):compare_pixel_changes(a,tmp_path/'missing')
+    with pytest.raises(ValueError,match='regular local'):compare_pixel_changes(a,tmp_path)
+    p=tmp_path/'broken.png';p.write_bytes(a.read_bytes()[:30])
+    with pytest.raises((OSError,ValueError)):compare_pixel_changes(a,p)
+    monkeypatch.setattr(Image,'MAX_IMAGE_PIXELS',10)
+    with pytest.warns(Image.DecompressionBombWarning),pytest.raises(ValueError,match='exceeds 10 pixels'):
+        compare_pixel_changes(a,b)
+
+
+def test_defensive_source_outcomes(tmp_path,monkeypatch):
+    a,b=pair(tmp_path,(4,4));real=pixel_changes.load_measured_source
+    with monkeypatch.context() as m:
+        m.setattr(pixel_changes,'load_measured_source',lambda *a,**k:(None,None,{}))
+        assert compare_pixel_changes(a,b)['reason']=='animated_image'
+    for expected in ('decoded_size_changed','unsupported_mode'):
+        class Dummy:
+            size=(123,456) if expected=='decoded_size_changed' else (4,4)
+            mode='CMYK'
+        monkeypatch.setattr(pixel_changes,'load_measured_source',lambda *a,**k:(None,None,None))
+        assert pixel_changes._opaque_rgb(Dummy(),(4,4))==(None,expected)
+    monkeypatch.setattr(pixel_changes,'load_measured_source',real)
+    class OddJPEG:
+        format='JPEG';size=(4,4);mode='RGB';bits=12;is_animated=False
+    assert pixel_changes._header_reason(OddJPEG())=='unsupported_sample_depth'
+    monkeypatch.setattr(color_regions,'cv2',None)
+    with pytest.raises(RuntimeError,match='OpenCV'):compare_pixel_changes(a,b)
+
+
+def test_cli_and_mcp_strict_options_and_text(tmp_path,capsys):
+    a,b=pair(tmp_path,(4,4));args=[str(a),'--compare-pixels-to',str(b)]
+    expected=compare_pixel_changes(a,b,crop=[0,0,.5,.5])
+    assert main(args+['--crop','0','0','.5','.5','-f','json'])==0
+    assert json.loads(capsys.readouterr().out)==expected
+    assert main(args)==0 and '16 changed pixels' in capsys.readouterr().out
+    assert 'Original pixel crop' in pixel_changes.render_pixel_changes(expected)
+    cap={**expected,'status':'component_cap','regions_complete':False,'regions':[]};assert 'Component cap' in pixel_changes.render_pixel_changes(cap)
+    raw={'first':str(a),'second':str(b),'crop':[0,0,.5,.5],'format':'json'}
+    result=call(raw);assert not result['isError'] and json.loads(result['content'][0]['text'])==expected
+    text=call({'first':str(a),'second':str(b)});assert 'EXACT PIXEL CHANGES' in text['content'][0]['text']
+    different=save(tmp_path,Image.new('RGB',(1,1)),'other.png');d=compare_pixel_changes(a,different)
+    assert 'Not measured: different_dimensions' in pixel_changes.render_pixel_changes(d)
+    d=compare_pixel_changes(a,save(tmp_path,Image.new('RGBA',(4,4)),'alpha.png'))
+    assert '(second image)' in pixel_changes.render_pixel_changes(d)
+    for options in (['--modules','stats'],['--frame-index','1'],['--coordinate-frame','display'],['--color-mode','icc-srgb'],['--color-tolerance','1'],['--map-direction','query_to_reference']):
+        assert main(args+options)==2;capsys.readouterr()
+    with pytest.raises(SystemExit) as e:main(args+['--compare-pixels-to',str(b)])
+    assert e.value.code==2;capsys.readouterr()
+    assert main([str(a),'--compare-pixels-to',str(tmp_path/'missing')])==1;assert 'could not compare pixels' in capsys.readouterr().err
+    for invalid in ({'format':'bad'},{'crop':None},{'first':123},{'page_index':0},{'frame_index':0},{'tolerance':0}):
+        assert call({**raw,**invalid})['isError']
+
+
+def test_schema_rejects_false_zero_and_extra_fields(tmp_path):
+    a,b=pair(tmp_path,(4,4));r=compare_pixel_changes(a,b);schema(r)
+    for bad in ({**r,'invented':True},{**r,'status':'abstain'},{**r,'changed_pixels':0},{**r,'reason':'guessed'},{**r,'coordinate_frame':'crop-local-decoded-image-pixel-edges'}):
+        with pytest.raises(jsonschema.ValidationError):schema(bad)
+    different=save(tmp_path,Image.new('RGB',(1,1)),'other.png');d=compare_pixel_changes(a,different)
+    with pytest.raises(jsonschema.ValidationError):schema({**d,'changed_pixels':0})
+
+
+def test_png_sample_fields_require_original_header(tmp_path):
+    import io
+    from types import SimpleNamespace
+    from blindsight.context import png_sample_fields
+    p=save(tmp_path,Image.new('RGB',(2,1)))
+    with Image.open(p) as im:
+        im.load()
+        with pytest.raises(ValueError,match='sample depth encoding unavailable'):
+            png_sample_fields(im,purpose='sample depth')
+    for raw in (b'short', b'\0'*29):
+        stream=io.BytesIO(raw);stream.seek(2)
+        with pytest.raises(ValueError,match='invalid PNG header for sample depth decoding'):
+            png_sample_fields(SimpleNamespace(fp=stream),purpose='sample depth')
+        assert stream.tell()==2

@@ -50,7 +50,7 @@ Use `blindsight crop.jpg --locate-in original.jpg -f json` or `locate_image("cro
 
 ## Compare local appearance changes
 
-Use `blindsight query.jpg --compare-to reference.jpg -f json` or `compare_images("query.jpg", "reference.jpg")`. This is separate from the strict locator and returns supported local residual regions or abstains. See [the result contract and sensitivity limits](../reference/image-changes.md).
+Use `blindsight query.jpg --compare-to reference.jpg -f json` or `compare_images("query.jpg", "reference.jpg")`. This is separate from the strict locator and returns supported local residual regions or abstains. See [the result contract and sensitivity limits](../reference/image-changes.md). If you already know both rasters share the same native coordinates, use `blindsight before.png --compare-pixels-to after.png -f json` or `compare_pixel_changes` for [exact pixel differences](../reference/pixel-changes.md).
 
 ## Check geometric crop retention
 

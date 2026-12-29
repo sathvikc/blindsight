@@ -203,6 +203,22 @@ def _verify_png_display_exif(image: Image.Image, source: tuple[int, bytes]) -> N
         raise DisplayCoordinateError("png_exif_decoder_mismatch", "decoder EXIF does not match source PNG eXIf length or checksum", native_retry=True)
 
 
+def png_sample_fields(image: Image.Image, *, purpose: str) -> tuple[int, int]:
+    """Read the original IHDR depth and color type before Pillow expands samples."""
+    fp = getattr(image, "fp", None)
+    if fp is None:
+        raise ValueError(f"PNG {purpose} encoding unavailable before decoding")
+    position = fp.tell()
+    try:
+        fp.seek(0)
+        header = fp.read(29)
+    finally:
+        fp.seek(position)
+    if (len(header) != 29 or header[:16] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\x0dIHDR"):
+        raise ValueError(f"invalid PNG header for {purpose} decoding")
+    return tuple(header[24:26])
+
+
 def decoded_png_gray_key(image: Image.Image) -> int | None:
     """Validate supported PNG transparency and return an expanded gray key.
 
@@ -215,18 +231,9 @@ def decoded_png_gray_key(image: Image.Image) -> int | None:
     """
     if image.format != "PNG" or "transparency" not in image.info:
         return None
-    fp = getattr(image, "fp", None)
-    if fp is None:
-        raise ValueError("PNG transparency encoding unavailable before decoding")
+    depth, color_type = png_sample_fields(image, purpose="transparency")
+    fp = image.fp
     position = fp.tell()
-    try:
-        fp.seek(0)
-        header = fp.read(29)
-    finally:
-        fp.seek(position)
-    if (len(header) != 29 or header[:16] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\x0dIHDR"):
-        raise ValueError("invalid PNG header for transparency decoding")
-    depth, color_type = header[24:26]
     if color_type in (0, 2) and depth == 16:
         raise ValueError("16-bit PNG transparency keys are unsupported; composite using a decoder that preserves the original key first")
     try:

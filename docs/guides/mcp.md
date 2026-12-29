@@ -61,6 +61,7 @@ Read `modules.codes` from the returned descriptor. A missed code is not proof th
 | `inspect_region` | Measure a region of the original pixels, within the usual analysis-size cap |
 | `locate_image` | Compare two local image files; locate a whole query or abstain, with measured image-space evidence ([contract](../reference/image-location.md)) |
 | `compare_images` | Report supported salient local differences after bounded alignment; never a proof of equality ([contract](../reference/image-changes.md)) |
+| `compare_pixel_changes` | Exact decoded RGB8 changes at caller-known matching native coordinates; no alignment ([contract](../reference/pixel-changes.md)) |
 | `find_occurrences` | Find distinct same-scale raster patches using full RGB pixel checks; not an object count ([contract](../reference/image-occurrences.md)) |
 | `measure_viewport_overlap` | Measure witnessed vertical displacement between two same-size local screenshot rasters; no stitching ([contract](../reference/viewport-overlap.md)) |
 | `measure_color_regions` | Count pixels and list connected regions of an explicit RGB color in a local still raster or native crop ([contract](../reference/color-regions.md)) |
@@ -88,4 +89,4 @@ Request `format: "json"` when you need exact fields. Check `isError` first. On M
 
 Pass `page_index` to `describe_image`, `read_text` or `inspect_region`. Use the same zero-based main-directory index for overview and crop; a TIFF page is not an animation frame. [Example and supported subset](../reference/tiff-pages.md).
 
-Pairwise tools do not select later animation frames or TIFF pages. Supplying a nonzero or invalid `frame_index`, or any explicit `page_index`, is a tool error; omit both. An explicit integer `frame_index: 0` keeps the normal default behavior. For pairwise evidence from a selected frame or page, supply an explicit local decoded raster for that selection.
+Pairwise tools do not select later animation frames or TIFF pages. Supplying a nonzero or invalid `frame_index`, or any explicit `page_index`, is a tool error; omit both. An explicit integer `frame_index: 0` keeps the normal default behavior for aligned/legacy pairwise tools. The exact pixel-change tool accepts only `first`, `second`, optional `crop` and `format`. For pairwise evidence from a selected frame or page, supply an explicit local decoded raster for that selection.

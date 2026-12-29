@@ -45,10 +45,15 @@ def _abstain(reason: str) -> dict[str, Any]:
 
 def _measure(rgb: np.ndarray, color: tuple[int, int, int], tolerance: int,
              min_pixels: int) -> dict[str, Any]:
-    h, w = rgb.shape[:2]
     lower = tuple(max(0, c - tolerance) for c in color)
     upper = tuple(min(255, c + tolerance) for c in color)
     mask = cv2.inRange(rgb, lower, upper)
+    return _measure_mask(mask, min_pixels)
+
+
+def _measure_mask(mask: np.ndarray, min_pixels: int) -> dict[str, Any]:
+    """Count foreground pixels and bounded eight-connected component geometry."""
+    h, w = mask.shape
     n, labels = cv2.connectedComponentsWithAlgorithm(mask, 8, cv2.CV_32S, cv2.CCL_SAUF)
     # Count every label, including those too small for the requested list.
     # Avoid per-label centroid/statistics allocations from a parallel CCL.
@@ -106,6 +111,24 @@ def _crop_box(crop, w, h):
         raise ValueError(str(exc)) from None
 
 
+def _native_path(source):
+    file = Path(source)
+    if not file.is_file():
+        if not file.exists():
+            raise FileNotFoundError(file)
+        raise ValueError("source must be an existing regular local image file")
+    return file
+
+
+def _native_header_reason(image):
+    if image.format not in _FORMATS:
+        return "unsupported_format"
+    w, h = image.size
+    if max(w, h) > _MAX_SIDE or w*h > _MAX_PIXELS:
+        return "input_cap"
+    return animation_abstention_reason(image)
+
+
 def _load_native_rgb(source, *, batch_crops=None):
     """One source snapshot; preflight batch geometry before loading pixels.
 
@@ -115,20 +138,12 @@ def _load_native_rgb(source, *, batch_crops=None):
     """
     if cv2 is None:
         raise RuntimeError("color-region query requires OpenCV")
-    file = Path(source)
-    if not file.is_file():
-        if not file.exists():
-            raise FileNotFoundError(file)
-        raise ValueError("source must be an existing regular local image file")
+    file = _native_path(source)
     if file.stat().st_size > _MAX_SOURCE_BYTES:
         return None, None, "source_bytes_cap", None
     with Image.open(file) as im:
         w, h = size = im.size
-        if im.format not in _FORMATS:
-            return size, None, "unsupported_format", None
-        if max(w, h) > _MAX_SIDE or w*h > _MAX_PIXELS:
-            return size, None, "input_cap", None
-        reason = animation_abstention_reason(im)
+        reason = _native_header_reason(im)
         if reason is not None:
             return size, None, reason, None
         boxes = None

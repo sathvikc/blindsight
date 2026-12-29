@@ -131,6 +131,21 @@ def main():
                 "Installed native color batch entrypoints disagree.")
         require(batch_api == {"results": [color_api, blindsight.measure_color_regions(file, "#ffffff")]},
                 "Installed batch result differs from individual queries.")
+        changed = file.parent / "changed.png"
+        with Image.open(file) as original:
+            original.putpixel((3, 2), (100, 120, 141))
+            original.save(changed)
+        exact_api = blindsight.compare_pixel_changes(file, changed, crop=box)
+        exact_cli = json.loads(run("blindsight", [str(file), "--compare-pixels-to", str(changed),
+                                                   "--crop", *map(str, box), "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "compare_pixel_changes", "arguments": {"first": str(file), "second": str(changed),
+                                                               "crop": box, "format": "json"}}}
+        exact_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not exact_reply["isError"] and exact_api == exact_cli == exact_reply["structuredContent"],
+                "Installed exact pixel-change entrypoints disagree.")
+        require(exact_api["changed_pixels"] == 1 and exact_api["region"]["box_pixels"] == [3, 2, 9, 6]
+                and exact_api["regions"][0]["box_pixels"] == [0, 0, 1, 1], "Installed pixel-change geometry differs.")
         requests[-1] = request
         # These are two different states: the image has measurable pixels;
         # OCR and ZXing were not run because their optional readers are absent.

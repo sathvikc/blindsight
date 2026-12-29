@@ -72,6 +72,9 @@ def cases(tmp_path):
         ("locate_image", {"query": local(blank), "reference": local(_IMG / "app_ui.png")}),
         ("compare_images", {"query": local(q), "reference": local(_IMG / "app_ui.png")}),
         ("compare_images", {"query": local(blank), "reference": local(_IMG / "app_ui.png")}),
+        ("compare_pixel_changes", {"first": local(blank), "second": local(blank)}),
+        ("compare_pixel_changes", {"first": local(cap), "second": local(cap), "crop": [.1,.1,.9,.9]}),
+        ("compare_pixel_changes", {"first": local(blank), "second": local(rgba)}),
         ("find_occurrences", {"query": local(q), "reference": local(_IMG / "app_ui.png")}),
         ("find_occurrences", {"query": local(blank), "reference": local(_IMG / "app_ui.png")}),
         ("measure_viewport_overlap", {"first": local(_VIEW / "first.png"), "second": local(_VIEW / "second.png")}),
@@ -94,7 +97,7 @@ def test_schema_and_native_evidence_roundtrip(monkeypatch, cases):
     monkeypatch.setattr(mcp_server, "_JSON_ONLY", True)
     _, tools, *results = _exchange(_initialize(), _LIST, *(_call(name, **args) for name, args in cases))
     schemas = {t["name"]: t["outputSchema"] for t in tools["tools"] if "outputSchema" in t}
-    assert set(schemas) == {"describe_image", "inspect_region", "locate_image", "compare_images",
+    assert set(schemas) == {"describe_image", "inspect_region", "locate_image", "compare_images", "compare_pixel_changes",
                             "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "measure_color_regions_batch", "map_region", "measure_region_retention"}
     for schema in schemas.values():
         jsonschema.Draft202012Validator.check_schema(schema)
@@ -117,6 +120,7 @@ def test_schema_and_native_evidence_roundtrip(monkeypatch, cases):
         statuses.setdefault(name, set()).add(result["structuredContent"].get("status"))
     assert statuses["locate_image"] == {"mapped", "abstain"}
     assert statuses["compare_images"] == {"compared", "abstain"}
+    assert statuses["compare_pixel_changes"] == {"compared", "abstain"}
     assert "matches" in statuses["find_occurrences"]
     assert statuses["find_occurrences"] & {"abstain", "no_match"}
     assert statuses["measure_viewport_overlap"] == {"aligned", "identical_raster", "abstain"}

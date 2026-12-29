@@ -191,6 +191,53 @@ _COLOR = _object({
                   regions={"maxItems": 0})])
 
 
+_PIXEL_CHANGES = _object({
+    "method": {"const": "same_coordinate_decoded_rgb8"},
+    "coordinate_frame": _enum("decoded-image-pixel-edges", "crop-local-decoded-image-pixel-edges"),
+    "exif_applied": {"const": False}, "color_space": {"const": "decoded-rgb8"},
+    "connectivity": {"const": 8}, "first_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "second_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "image_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "region": _object({"original_width": {"type": "integer", "minimum": 1},
+                       "original_height": {"type": "integer", "minimum": 1},
+                       "box_pixels": _BOX}, additionalProperties=False),
+    "status": _enum("compared", "component_cap", "abstain"), "reason": _REASON,
+    "reason_source": _enum("first", "second"), "changed_pixels": _NULL_COUNT,
+    "changed_fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "components": _NULL_COUNT, "regions_complete": _BOOL,
+    "regions": _array(_object({"box_pixels": _BOX, "pixels": {"type": "integer", "minimum": 1},
+                               "bbox": _BBOX}, additionalProperties=False), maxItems=128),
+}, ["method", "coordinate_frame", "exif_applied", "color_space", "connectivity",
+    "first_size", "second_size", "image_size", "status", "changed_pixels", "changed_fraction",
+    "components", "regions_complete", "regions"], additionalProperties=False,
+    allOf=[
+        {"if": {"properties": {"coordinate_frame": {"const": "crop-local-decoded-image-pixel-edges"}}},
+         "then": {"required": ["region"], "properties": {"status": {"not": {"const": "abstain"}}}},
+         "else": {"not": {"required": ["region"]}}},
+        {"if": {"properties": {"status": {"const": "compared"}}},
+         "then": {"not": {"anyOf": [{"required": ["reason"]}, {"required": ["reason_source"]}]}}},
+        {"if": {"properties": {"status": {"const": "component_cap"}}},
+         "then": {"not": {"required": ["reason_source"]}}},
+    ], oneOf=[
+        _state("compared", first_size=_SIZE, second_size=_SIZE, image_size=_SIZE,
+               changed_pixels={"const": 0}, changed_fraction={"const": 0}, components={"const": 0},
+               regions_complete={"const": True}, regions={"maxItems": 0}),
+        _state("compared", first_size=_SIZE, second_size=_SIZE, image_size=_SIZE,
+               changed_pixels={"type": "integer", "minimum": 1},
+               changed_fraction={"type": "number", "exclusiveMinimum": 0},
+               components={"type": "integer", "minimum": 1, "maximum": 128},
+               regions_complete={"const": True}, regions={"minItems": 1}),
+        _state("component_cap", "reason", first_size=_SIZE, second_size=_SIZE, image_size=_SIZE,
+               reason={"const": "too_many_components"}, changed_pixels={"type": "integer", "minimum": 1},
+               changed_fraction={"type": "number", "exclusiveMinimum": 0},
+               components={"type": "integer", "minimum": 129},
+               regions_complete={"const": False}, regions={"maxItems": 0}),
+        _state("abstain", "reason", image_size={"type": "null"}, changed_pixels={"type": "null"},
+               changed_fraction={"type": "null"}, components={"type": "null"},
+               regions_complete={"const": False}, regions={"maxItems": 0}),
+    ])
+
+
 _MAP_REGION = _object({
     "status": _enum("mapped", "abstain"),
     "direction": _enum("query_to_reference", "reference_to_query"),
@@ -244,6 +291,7 @@ OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "inspect_region": _CROP,
     "locate_image": _LOCATION,
     "compare_images": _CHANGE,
+    "compare_pixel_changes": _PIXEL_CHANGES,
     "find_occurrences": _OCCURRENCES,
     "measure_viewport_overlap": _VIEWPORT,
     "measure_color_regions": _COLOR,
