@@ -1,0 +1,80 @@
+[
+  {
+    "case": "recolor",
+    "tool": "compare_images",
+    "sha256": "37dc00da71b82ba925cd6a635b0c6d6c43833decd60ec11802da67dc4eb2bfa2",
+    "all_exact": true
+  },
+  {
+    "case": "hide-label",
+    "tool": "compare_images",
+    "sha256": "288e1ec1e8a71ae23e1f6bbfa1d705049003e450b31ca160e26380f94eeffd77",
+    "all_exact": true
+  },
+  {
+    "case": "move",
+    "tool": "compare_images",
+    "sha256": "13579a2a7a35eb7ef5b9f03b76e33b0db0afbf98cbd2f8219a55e68819be2835",
+    "all_exact": true
+  },
+  {
+    "case": "scroll",
+    "tool": "measure_viewport_overlap",
+    "sha256": "f4bfcb9d9d6702b5dabd1cc318ed58d59749fc19f971ee62639154fe030ec071",
+    "all_exact": true
+  },
+  {
+    "case": "narrow",
+    "tool": "compare_images",
+    "sha256": "26b103a95eb6ac523fd35004537f746eed1a955081b4bf1f738f8da977c537fa",
+    "all_exact": true
+  },
+  {
+    "case": "narrow",
+    "tool": "measure_viewport_overlap",
+    "sha256": "0fdf44c87eb1b98a0677ccd329cb64a3492414e355de8ef4fc148daafda933ba",
+    "all_exact": true
+  },
+  {
+    "case": "unrelated",
+    "tool": "compare_images",
+    "sha256": "8969282aafff38783d286102438db17e097140a03648bdb16cd174c60e5642b5",
+    "all_exact": true
+  },
+  {
+    "case": "narrow:Default",
+    "tool": "find_occurrences",
+    "sha256": "3c139f5fae4154405d75ddf3da65158b749f0fcf4fc64450d2f2023b713aad41",
+    "all_exact": true
+  },
+  {
+    "case": "unrelated:Default",
+    "tool": "find_occurrences",
+    "sha256": "f7507c44619459f9dd0cfb5edce255c7f4bbbae0e44dbca5c75d3ec8e34f0678",
+    "all_exact": true
+  },
+  {
+    "case": "narrow:aria-disabled",
+    "tool": "find_occurrences",
+    "sha256": "774775e14255f21146f989826fdbf7653964bc65407a6df1e3310478dfffb218",
+    "all_exact": true
+  },
+  {
+    "case": "unrelated:aria-disabled",
+    "tool": "find_occurrences",
+    "sha256": "479ea1eec04c4142848a2609583a11178f4b9732972ae2446b46000106ec78f1",
+    "all_exact": true
+  },
+  {
+    "case": "hide-label",
+    "tool": "measure_color_regions_batch",
+    "sha256": "682ffbad57949cccb2e4aa011dc321c7bdc88efffaf46cae936edad8d937790f",
+    "all_exact": true
+  },
+  {
+    "case": "move",
+    "tool": "measure_color_regions_batch",
+    "sha256": "311ccf8e5af8ffb6588dd1887dd0ffbee31289bcc6494000151b9e1c20c54db6",
+    "all_exact": true
+  }
+]

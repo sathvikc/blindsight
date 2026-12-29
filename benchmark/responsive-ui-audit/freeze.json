@@ -1,0 +1,968 @@
+{
+  "protocol": "Public USWDS page baseline and separate identical replay; controlled same-viewport first button recolor, hidden text paint, vertical shift -8px; actual scroll +180, independently rendered width640 and unrelated published GOV.UK screenshot. First seven explicit DOM elements fixed. No BlindSight results consulted. Compare exact same-size direct pixel masks, report salient returned region overlap and location/viewport contract. Different width is not pixel-aligned change localization; evaluate only explicit exact unchanged local patch occurrence and DOM geometry, no semantic mapping claim.",
+  "source": "https://designsystem.digital.gov/components/button/",
+  "source_hashes": [
+    {
+      "url": "https://designsystem.digital.gov/components/button/",
+      "file": "uswds-button.html",
+      "type": "text/html",
+      "sha256": "db0729665c3a29b74772e65acecf182ac0c31504c939a735719ab3016ddb1ff2"
+    },
+    {
+      "url": "https://designsystem.digital.gov/assets/css/styles.css",
+      "file": "uswds-main.css",
+      "type": "text/css",
+      "sha256": "4172a2386ddb32acc32093eafa9b4bf2dc9b826e4de9cfbb5a3c762d2b92b7ab"
+    }
+  ],
+  "browser": "156.0.8078.4",
+  "viewport_height": 800,
+  "cases": [
+    {
+      "id": "wide",
+      "width": 1000,
+      "scroll": [
+        0,
+        0
+      ],
+      "viewport": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            561,
+            134,
+            601
+          ],
+          "text_box": [
+            56,
+            571,
+            114,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            561,
+            234,
+            601
+          ],
+          "text_box": [
+            165,
+            571,
+            214,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            561,
+            337,
+            601
+          ],
+          "text_box": [
+            265,
+            571,
+            317,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            561,
+            439,
+            601
+          ],
+          "text_box": [
+            368,
+            571,
+            419,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            561,
+            561,
+            601
+          ],
+          "text_box": [
+            470,
+            571,
+            541,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            561,
+            718,
+            601
+          ],
+          "text_box": [
+            592,
+            571,
+            698,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            573,
+            847,
+            589
+          ],
+          "text_box": [
+            729,
+            571,
+            847,
+            591
+          ],
+          "color": "rgb(0, 94, 162)",
+          "background_color": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "sha256": "6125c9842abc7c7a9477a811ac166c566a4d6a6ed5963b21cd8d2b28a18a391c"
+    },
+    {
+      "id": "identical",
+      "width": 1000,
+      "scroll": [
+        0,
+        0
+      ],
+      "viewport": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            561,
+            134,
+            601
+          ],
+          "text_box": [
+            56,
+            571,
+            114,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            561,
+            234,
+            601
+          ],
+          "text_box": [
+            165,
+            571,
+            214,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            561,
+            337,
+            601
+          ],
+          "text_box": [
+            265,
+            571,
+            317,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            561,
+            439,
+            601
+          ],
+          "text_box": [
+            368,
+            571,
+            419,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            561,
+            561,
+            601
+          ],
+          "text_box": [
+            470,
+            571,
+            541,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            561,
+            718,
+            601
+          ],
+          "text_box": [
+            592,
+            571,
+            698,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            573,
+            847,
+            589
+          ],
+          "text_box": [
+            729,
+            571,
+            847,
+            591
+          ],
+          "color": "rgb(0, 94, 162)",
+          "background_color": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "sha256": "6125c9842abc7c7a9477a811ac166c566a4d6a6ed5963b21cd8d2b28a18a391c"
+    },
+    {
+      "id": "recolor",
+      "width": 1000,
+      "change": "background-color:#d83933",
+      "scroll": [
+        0,
+        0
+      ],
+      "viewport": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            561,
+            134,
+            601
+          ],
+          "text_box": [
+            56,
+            571,
+            114,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(216, 57, 51)"
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            561,
+            234,
+            601
+          ],
+          "text_box": [
+            165,
+            571,
+            214,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            561,
+            337,
+            601
+          ],
+          "text_box": [
+            265,
+            571,
+            317,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            561,
+            439,
+            601
+          ],
+          "text_box": [
+            368,
+            571,
+            419,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            561,
+            561,
+            601
+          ],
+          "text_box": [
+            470,
+            571,
+            541,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            561,
+            718,
+            601
+          ],
+          "text_box": [
+            592,
+            571,
+            698,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            573,
+            847,
+            589
+          ],
+          "text_box": [
+            729,
+            571,
+            847,
+            591
+          ],
+          "color": "rgb(0, 94, 162)",
+          "background_color": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "sha256": "4ac934bb4482471f0a632d3db4a3496aa40c945a5ac6f1013f3f2fb84bd07e11"
+    },
+    {
+      "id": "hide-label",
+      "width": 1000,
+      "change": "color:transparent",
+      "scroll": [
+        0,
+        0
+      ],
+      "viewport": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            561,
+            134,
+            601
+          ],
+          "text_box": [
+            56,
+            571,
+            114,
+            591
+          ],
+          "color": "rgba(0, 0, 0, 0)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            561,
+            234,
+            601
+          ],
+          "text_box": [
+            165,
+            571,
+            214,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            561,
+            337,
+            601
+          ],
+          "text_box": [
+            265,
+            571,
+            317,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            561,
+            439,
+            601
+          ],
+          "text_box": [
+            368,
+            571,
+            419,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            561,
+            561,
+            601
+          ],
+          "text_box": [
+            470,
+            571,
+            541,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            561,
+            718,
+            601
+          ],
+          "text_box": [
+            592,
+            571,
+            698,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            573,
+            847,
+            589
+          ],
+          "text_box": [
+            729,
+            571,
+            847,
+            591
+          ],
+          "color": "rgb(0, 94, 162)",
+          "background_color": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "sha256": "58dc1d6da9fe39c150b4b5fce4c00e1f929b6d91b872acaf8fc31207d97359b9"
+    },
+    {
+      "id": "move",
+      "width": 1000,
+      "change": "transform:translateY(-8px)",
+      "scroll": [
+        0,
+        0
+      ],
+      "viewport": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            553,
+            134,
+            593
+          ],
+          "text_box": [
+            56,
+            563,
+            114,
+            583
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            561,
+            234,
+            601
+          ],
+          "text_box": [
+            165,
+            571,
+            214,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            561,
+            337,
+            601
+          ],
+          "text_box": [
+            265,
+            571,
+            317,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            561,
+            439,
+            601
+          ],
+          "text_box": [
+            368,
+            571,
+            419,
+            591
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            561,
+            561,
+            601
+          ],
+          "text_box": [
+            470,
+            571,
+            541,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            561,
+            718,
+            601
+          ],
+          "text_box": [
+            592,
+            571,
+            698,
+            591
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            573,
+            847,
+            589
+          ],
+          "text_box": [
+            729,
+            571,
+            847,
+            591
+          ],
+          "color": "rgb(0, 94, 162)",
+          "background_color": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "sha256": "a3e456ac1a0594a8f08da48c2164e8f76353ae0261b44d64a758cb81f398d0d3"
+    },
+    {
+      "id": "scroll",
+      "width": 1000,
+      "scroll": [
+        0,
+        180
+      ],
+      "viewport": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            381,
+            134,
+            421
+          ],
+          "text_box": [
+            56,
+            391,
+            114,
+            411
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            381,
+            234,
+            421
+          ],
+          "text_box": [
+            165,
+            391,
+            214,
+            411
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            381,
+            337,
+            421
+          ],
+          "text_box": [
+            265,
+            391,
+            317,
+            411
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            381,
+            439,
+            421
+          ],
+          "text_box": [
+            368,
+            391,
+            419,
+            411
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            381,
+            561,
+            421
+          ],
+          "text_box": [
+            470,
+            391,
+            541,
+            411
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            381,
+            718,
+            421
+          ],
+          "text_box": [
+            592,
+            391,
+            698,
+            411
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            393,
+            847,
+            409
+          ],
+          "text_box": [
+            729,
+            391,
+            847,
+            411
+          ],
+          "color": "rgb(0, 94, 162)",
+          "background_color": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "sha256": "2881f60c537c8b448d32f746392dbb9bfaa5dee38ebd884a58a1ecb5fb37ec68"
+    },
+    {
+      "id": "narrow",
+      "width": 640,
+      "scroll": [
+        0,
+        0
+      ],
+      "viewport": [
+        640,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            617,
+            134,
+            658
+          ],
+          "text_box": [
+            56,
+            627,
+            114,
+            647
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            617,
+            234,
+            658
+          ],
+          "text_box": [
+            165,
+            627,
+            214,
+            647
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            617,
+            337,
+            658
+          ],
+          "text_box": [
+            265,
+            627,
+            317,
+            647
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            617,
+            439,
+            658
+          ],
+          "text_box": [
+            368,
+            627,
+            419,
+            647
+          ],
+          "color": "rgb(255, 255, 255)",
+          "background_color": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            617,
+            561,
+            658
+          ],
+          "text_box": [
+            470,
+            627,
+            541,
+            647
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            36,
+            657,
+            181,
+            697
+          ],
+          "text_box": [
+            56,
+            667,
+            161,
+            687
+          ],
+          "color": "rgb(69, 69, 69)",
+          "background_color": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            192,
+            669,
+            311,
+            685
+          ],
+          "text_box": [
+            192,
+            667,
+            311,
+            687
+          ],
+          "color": "rgb(0, 94, 162)",
+          "background_color": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "sha256": "d6f8ba46165860f0d7c7b3286f80456904b82fc56ca40918279889ea4e2a0841"
+    }
+  ],
+  "negative": {
+    "id": "unrelated",
+    "source": "https://design-system.service.gov.uk/components/button/default/",
+    "sha256": "2e516d2b5cd860f44b4c66d3020bca4101c9331469c59204899193b23ef07740"
+  }
+}
