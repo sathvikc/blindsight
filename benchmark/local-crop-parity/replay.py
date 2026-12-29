@@ -125,7 +125,7 @@ def main():
     work = args.work.resolve()
     work.mkdir(parents=True, exist_ok=True)
     render_inputs(work, args.nist_pdf, args.fda_pdf)
-    records = compare_cases(work, args.repo.resolve(), args.old_python.resolve(), args.new_python.resolve())
+    records = compare_cases(work, args.repo.resolve(), args.old_python.absolute(), args.new_python.absolute())
     (work / "receipt.json").write_text(json.dumps(records, indent=2) + "\n")
 
 

@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.33.1](0.33.1.md) | Explain orientation verification failures and explicit native retry |
 | [0.33.0](0.33.0.md) | Inspect original-image regions from Python and CLI |
 | [0.32.13](0.32.13.md) | Verify source EXIF for explicit PNG display coordinates |
 | [0.32.12](0.32.12.md) | Refuse ambiguous transparency metadata in supported keyed PNGs |

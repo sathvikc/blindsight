@@ -13,3 +13,5 @@ python benchmark/local-crop-parity/replay.py /tmp/crop-replay /path/to/blindsigh
 ```
 
 The output `receipt.json` records complete descriptor hashes and explicit provenance. Compare it with the checked-in [receipt](receipt.json). All eight cases matched old and new full and MCP crop descriptors, and Python and CLI returned the same crop payload as MCP. The script runs original entry points, including MCP's stdio JSON-RPC negotiation. The installed six-case first run was repeated identically before the frame and page cases were added.
+
+Portability follow-up (0.33.1 evidence only): preserve a supplied virtual environment interpreter path instead of resolving its symlink. Replayed all eight cases with two actual symlinked venv interpreters, each importing its own installed wheel and the pinned evaluation dependencies. The earlier receipt remained byte-for-byte identical.

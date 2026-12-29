@@ -1,0 +1,67 @@
+[
+  {
+    "case": "bad-jpeg",
+    "crop": false,
+    "before": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries",
+    "after": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries [display_coordinates:exif_orientation_unverified]. To try decoder-native pixels, use coordinate_frame=\"native\" (CLI: --coordinate-frame native). Recompute any crop in native coordinates. Decoding may still fail."
+  },
+  {
+    "case": "bad-jpeg",
+    "crop": true,
+    "before": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries",
+    "after": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries [display_coordinates:exif_orientation_unverified]. To try decoder-native pixels, use coordinate_frame=\"native\" (CLI: --coordinate-frame native). Recompute any crop in native coordinates. Decoding may still fail."
+  },
+  {
+    "case": "bad-tiff",
+    "crop": false,
+    "before": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries",
+    "after": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries [display_coordinates:exif_orientation_unverified]"
+  },
+  {
+    "case": "bad-tiff",
+    "crop": true,
+    "before": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries",
+    "after": "error: could not process image: cannot read source EXIF orientation: duplicate IFD0 Orientation entries [display_coordinates:exif_orientation_unverified]"
+  },
+  {
+    "case": "invalid-tag",
+    "crop": false,
+    "before": "error: could not process image: invalid EXIF orientation; display coordinates unavailable",
+    "after": "error: could not process image: invalid EXIF orientation; display coordinates unavailable [display_coordinates:invalid_exif_orientation]. To try decoder-native pixels, use coordinate_frame=\"native\" (CLI: --coordinate-frame native). Recompute any crop in native coordinates. Decoding may still fail."
+  },
+  {
+    "case": "invalid-tag",
+    "crop": true,
+    "before": "error: could not process image: invalid EXIF orientation; display coordinates unavailable",
+    "after": "error: could not process image: invalid EXIF orientation; display coordinates unavailable [display_coordinates:invalid_exif_orientation]. To try decoder-native pixels, use coordinate_frame=\"native\" (CLI: --coordinate-frame native). Recompute any crop in native coordinates. Decoding may still fail."
+  },
+  {
+    "case": "duplicate-alpha",
+    "crop": false,
+    "before": "error: could not process image: invalid, late or duplicate grayscale PNG transparency chunk",
+    "after": "error: could not process image: invalid, late or duplicate grayscale PNG transparency chunk"
+  },
+  {
+    "case": "duplicate-alpha",
+    "crop": true,
+    "before": "error: could not process image: invalid, late or duplicate grayscale PNG transparency chunk",
+    "after": "error: could not process image: invalid, late or duplicate grayscale PNG transparency chunk"
+  },
+  {
+    "case": "unsupported-gif",
+    "crop": false,
+    "before": "error: could not process image: display coordinates support still JPEG, PNG and single-page TIFF only",
+    "after": "error: could not process image: display coordinates support still JPEG, PNG and single-page TIFF only"
+  },
+  {
+    "case": "unsupported-gif",
+    "crop": true,
+    "before": "error: could not process image: display coordinates support still JPEG, PNG and single-page TIFF only",
+    "after": "error: could not process image: display coordinates support still JPEG, PNG and single-page TIFF only"
+  },
+  {
+    "case": "missing-icc",
+    "before": "error: could not process image: icc-srgb requires an embedded ICC profile",
+    "after": "error: could not process image: icc-srgb requires an embedded ICC profile"
+  }
+]

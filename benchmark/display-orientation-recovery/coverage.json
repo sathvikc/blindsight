@@ -1,0 +1,57 @@
+{
+  "totals": {
+    "covered_lines": 5456,
+    "num_statements": 5868,
+    "percent_covered": 91.07784431137725,
+    "percent_covered_display": "91.08",
+    "missing_lines": 412,
+    "excluded_lines": 0,
+    "percent_statements_covered": 92.97886843899114,
+    "percent_statements_covered_display": "92.98",
+    "num_branches": 2482,
+    "num_partial_branches": 299,
+    "covered_branches": 2149,
+    "missing_branches": 333,
+    "percent_branches_covered": 86.58340048348106,
+    "percent_branches_covered_display": "86.58"
+  },
+  "files": {
+    "blindsight/context.py": {
+      "covered_lines": 428,
+      "num_statements": 461,
+      "percent_covered": 90.79939668174963,
+      "percent_covered_display": "90.80",
+      "missing_lines": 33,
+      "excluded_lines": 0,
+      "percent_statements_covered": 92.84164859002169,
+      "percent_statements_covered_display": "92.84",
+      "num_branches": 202,
+      "num_partial_branches": 24,
+      "covered_branches": 174,
+      "missing_branches": 28,
+      "percent_branches_covered": 86.13861386138613,
+      "percent_branches_covered_display": "86.14"
+    },
+    "blindsight/__init__.py": {
+      "covered_lines": 12,
+      "num_statements": 12,
+      "percent_covered": 100,
+      "percent_covered_display": "100.00",
+      "missing_lines": 0,
+      "excluded_lines": 0,
+      "percent_statements_covered": 100,
+      "percent_statements_covered_display": "100.00",
+      "num_branches": 0,
+      "num_partial_branches": 0,
+      "covered_branches": 0,
+      "missing_branches": 0,
+      "percent_branches_covered": 100,
+      "percent_branches_covered_display": "100.00"
+    }
+  },
+  "test_count": 2007,
+  "skips": 0,
+  "warnings": 18,
+  "gate_self_tests": 11,
+  "changed_code_gate": "pass"
+}
