@@ -1,0 +1,800 @@
+[
+  {
+    "id": "document",
+    "full_ocr_text": "6. Relevant Test/Laboratory Data Low Test Range High Test Range Date (e.g., 01-Jan-1900) Additional comments Characters Remaining (max. 2,000): 7. Other Relevant History, Including Preexisting Medical Conditions (e.g., allergies, pregnancy, tobacco product use, liver/kidney problems, etc.) Characters Remaining (max. 2,000): 1. Product Available for Evaluation? (Do not send product to FDA) 2. Do you have a picture of the product? While not Yes required, pictures of all sides of the product will help No FDA review your report. (Check yes if you are including pictures.) Returned to Manufacturer on (e.g., 01-Jan-1900) Yes Form FDA-3500 MedWatch (09/2025) Page 3 of 8 (continued on next page) MedWatch Health Professionals Voluntary Reporting",
+    "full_word_count": 109,
+    "full_returned_extents": 109,
+    "full_ocr_pass": "original",
+    "full_descriptor_sha256": "949354cdee4d3852f971d2a5aa39d1d2471a390c0598ace0360dc8c2c488daa5",
+    "original_direct_counts": {
+      "open_all": 14,
+      "open_original": 7,
+      "save_all": 15
+    },
+    "manual_once_counts": {
+      "open_all": 8,
+      "open_original": 1,
+      "save_all": 15
+    },
+    "targets": [
+      {
+        "truth": {
+          "text": "Low Test Range",
+          "box": [
+            446,
+            78,
+            589,
+            115
+          ],
+          "pdf_bbox": [
+            226.1815185546875,
+            42.10346984863281,
+            291.3595886230469,
+            54.27546691894531
+          ]
+        },
+        "full_selected": "Low Test Range",
+        "local": "Low Test Range",
+        "full_exact": true,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 96.0,
+        "local_word_count": 3,
+        "local_descriptor_sha256": "c93e7e9d407cd80fd175a7e5237eaf938b2af35368b4c03fe12fcaa7156008e9",
+        "manual_nonprovenance_sha256": "b2eca03c7c0fa0e4965995fc008b235c41ff866b87e8dc5002332744ffc31420",
+        "light_descriptor_sha256": "2ea559b03fb5bec5ff9c14ceeea5c7c03a8d0fbc9391a800f28c1fe33820b365",
+        "native_region": {
+          "original_width": 1224,
+          "original_height": 1584,
+          "box_pixels": [
+            446,
+            78,
+            589,
+            115
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 225.4,
+            "std": 75.2
+          },
+          "g": {
+            "mean": 225.4,
+            "std": 75.2
+          },
+          "b": {
+            "mean": 225.4,
+            "std": 75.2
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "High Test Range",
+          "box": [
+            696,
+            78,
+            843,
+            115
+          ],
+          "pdf_bbox": [
+            351.1570129394531,
+            42.02699279785156,
+            418.2221374511719,
+            54.19898986816406
+          ]
+        },
+        "full_selected": "High Test Range",
+        "local": "High Test Range",
+        "full_exact": true,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 95.3,
+        "local_word_count": 3,
+        "local_descriptor_sha256": "5f487c90ea15d25ba1186c430b2b743c275507167d6d8ffc21c418232e27cebd",
+        "manual_nonprovenance_sha256": "87c3f94a6ae3acf27df3cd5de066e07b2e910b25a55b1c4ec52ce1eaadfa641e",
+        "light_descriptor_sha256": "bb5873a1315bdef87fb2932eadfe681d34b39ee16001cb2f5cf60a5e63654106",
+        "native_region": {
+          "original_width": 1224,
+          "original_height": 1584,
+          "box_pixels": [
+            696,
+            78,
+            843,
+            115
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 223.2,
+            "std": 76.8
+          },
+          "g": {
+            "mean": 223.2,
+            "std": 76.8
+          },
+          "b": {
+            "mean": 223.2,
+            "std": 76.8
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Date (e.g., 01-Jan-1900)",
+          "box": [
+            948,
+            75,
+            1147,
+            113
+          ],
+          "pdf_bbox": [
+            477.1780090332031,
+            40.99848937988281,
+            570.24462890625,
+            53.17048645019531
+          ]
+        },
+        "full_selected": "Date (e.g., 01-Jan-1900)",
+        "local": "Date (e.g., 01-Jan-1900)",
+        "full_exact": true,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 82.3,
+        "local_word_count": 3,
+        "local_descriptor_sha256": "f43358b82972a775f662477ae1b66332bd0ba29fc917020110ff52bbb180ab87",
+        "manual_nonprovenance_sha256": "2fa69f417c9676acf36bf5d8dd2f67fef51628abedbd7a0a88ec0acc034ed55f",
+        "light_descriptor_sha256": "d1e73b16719834d11672b4d1df81770cea48399d4a5a6d7a04306ad6e333fc3a",
+        "native_region": {
+          "original_width": 1224,
+          "original_height": 1584,
+          "box_pixels": [
+            948,
+            75,
+            1147,
+            113
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 232.8,
+            "std": 63.3
+          },
+          "g": {
+            "mean": 232.8,
+            "std": 63.3
+          },
+          "b": {
+            "mean": 232.8,
+            "std": 63.3
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Additional comments",
+          "box": [
+            76,
+            418,
+            262,
+            455
+          ],
+          "pdf_bbox": [
+            41.40350341796875,
+            212.1005401611328,
+            127.83148956298828,
+            224.2725372314453
+          ]
+        },
+        "full_selected": "Additional comments",
+        "local": "Additional comments",
+        "full_exact": true,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 92.0,
+        "local_word_count": 2,
+        "local_descriptor_sha256": "98c109f560968b212c2e9cdf505c79ce40df5209c009165da73f30748c4f48b4",
+        "manual_nonprovenance_sha256": "74107819d620c0a08ddd6e31e298226f902782b0214bd72a1fc4ab8f66a90dc4",
+        "light_descriptor_sha256": "f932b1e7e5906fb1fad92d8d34f51f7de5cf0c7b4af51d0f5747ec0ff40af457",
+        "native_region": {
+          "original_width": 1224,
+          "original_height": 1584,
+          "box_pixels": [
+            76,
+            418,
+            262,
+            455
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 208.4,
+            "std": 87.7
+          },
+          "g": {
+            "mean": 208.4,
+            "std": 87.7
+          },
+          "b": {
+            "mean": 208.4,
+            "std": 87.7
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "C. PRODUCT AVAILABILITY",
+          "box": [
+            484,
+            1314,
+            738,
+            1353
+          ],
+          "pdf_bbox": [
+            245.21499633789062,
+            660.385986328125,
+            365.7159118652344,
+            673.2739868164062
+          ]
+        },
+        "full_selected": "",
+        "local": "C. PRODUCT AVAILABILITY",
+        "full_exact": false,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 92.7,
+        "local_word_count": 3,
+        "local_descriptor_sha256": "381c60e348491431e4ce9a12a46590669761f2a0f1928336c6689cea39b69c1d",
+        "manual_nonprovenance_sha256": "056f359addfa3517e9b4484865da9770df71cc8b0176d2715d997f80498e879e",
+        "light_descriptor_sha256": "3311cbf8c7355e3e13133969e5ddfdf6a470b2cb3d3990199fe46cb8a43bc29d",
+        "native_region": {
+          "original_width": 1224,
+          "original_height": 1584,
+          "box_pixels": [
+            484,
+            1314,
+            738,
+            1353
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 37.6,
+            "std": 83.8
+          },
+          "g": {
+            "mean": 148.4,
+            "std": 71.4
+          },
+          "b": {
+            "mean": 183.9,
+            "std": 84.1
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Page 3 of 8",
+          "box": [
+            554,
+            1502,
+            662,
+            1541
+          ],
+          "pdf_bbox": [
+            280.25,
+            754.4449462890625,
+            327.77001953125,
+            767.3329467773438
+          ]
+        },
+        "full_selected": "Page 3 of 8",
+        "local": "Page 3 of 8",
+        "full_exact": true,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 95.5,
+        "local_word_count": 4,
+        "local_descriptor_sha256": "3d7a0f7d28152ec9308bce5ef57ec30934697037a5cbe00730b48ef30a1e5c16",
+        "manual_nonprovenance_sha256": "91665c1a5cc172a635178ac9b58e1c0cb88ce76c575b221fcc9411de2a5c3270",
+        "light_descriptor_sha256": "9fd89da69c5a75b970832e7f4bc568794b3bde67c39d1f2e3603f2236b52374b",
+        "native_region": {
+          "original_width": 1224,
+          "original_height": 1584,
+          "box_pixels": [
+            554,
+            1502,
+            662,
+            1541
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 200.1,
+            "std": 96.9
+          },
+          "g": {
+            "mean": 200.1,
+            "std": 96.9
+          },
+          "b": {
+            "mean": 200.1,
+            "std": 96.9
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "",
+          "box": [
+            100,
+            480,
+            400,
+            680
+          ],
+          "control": "blank interior"
+        },
+        "full_selected": "",
+        "local": "",
+        "full_exact": true,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": null,
+        "local_word_count": 0,
+        "local_descriptor_sha256": "70faa46f7d8edb21903844fdbbaebba8c969859cc68e6cd17cc971cf1a56d484",
+        "manual_nonprovenance_sha256": "e0172337eb9141d98ea0a7a07519d155fe76e1474e843e2f7d19586f840b5732",
+        "light_descriptor_sha256": "404bfd2437a2ae88a24fcd858c5acc5e3984a512e6415727400d5a919b314c64",
+        "native_region": {
+          "original_width": 1224,
+          "original_height": 1584,
+          "box_pixels": [
+            100,
+            480,
+            400,
+            680
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 255.0,
+            "std": 0.0
+          },
+          "g": {
+            "mean": 255.0,
+            "std": 0.0
+          },
+          "b": {
+            "mean": 255.0,
+            "std": 0.0
+          }
+        },
+        "manual_equal_except_source_region": true
+      }
+    ]
+  },
+  {
+    "id": "ui",
+    "full_ocr_text": "An official website of the United States governm: Official websites use .gov Secure .gov websites use HTTPS \u2018A .gov website belongs to an official government organization in Alock (@) or https:// means you've safely connected to the the United States. gov website. Share sensitive information only on official, secure websites. U.S. Web Design System (USWDS) COMPONENTS. Button A button draws attention to important actions with a large selectable surface. Passed WCAG 2.1 AA DEFAULT SECONDARY COL( ACCENT C\\ Default eee Wt active If aoe Disabled aria-disabled",
+    "full_word_count": 86,
+    "full_returned_extents": 86,
+    "full_ocr_pass": "original",
+    "full_descriptor_sha256": "aacf76a24f4049176b8996575a3f62ae3722dda2634ca8223350c2dc84463bfc",
+    "original_direct_counts": {
+      "open_all": 16,
+      "open_original": 8,
+      "save_all": 20
+    },
+    "manual_once_counts": {
+      "open_all": 9,
+      "open_original": 1,
+      "save_all": 20
+    },
+    "targets": [
+      {
+        "truth": {
+          "text": "Default",
+          "box": [
+            36,
+            561,
+            134,
+            601
+          ]
+        },
+        "full_selected": "",
+        "local": "Default",
+        "full_exact": false,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 96.0,
+        "local_word_count": 1,
+        "local_descriptor_sha256": "f3a2e07f7cd1e4123fa358545ec24705b22cd671e4fa31317f14ec676d5291c2",
+        "manual_nonprovenance_sha256": "1a0d0fe25462d6b46e956f3db76a9f3f07c15bb52ecd37aff983dab28242d153",
+        "light_descriptor_sha256": "f9601119efdea56dcab222287e2662029366230b92f5c045b8730b61970fb447",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            36,
+            561,
+            134,
+            601
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 29.7,
+            "std": 76.6
+          },
+          "g": {
+            "mean": 112.7,
+            "std": 48.3
+          },
+          "b": {
+            "mean": 172.8,
+            "std": 27.9
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Hover",
+          "box": [
+            145,
+            561,
+            234,
+            601
+          ]
+        },
+        "full_selected": "",
+        "local": "Hover",
+        "full_exact": false,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 96.0,
+        "local_word_count": 1,
+        "local_descriptor_sha256": "2288ece52aa8767c9d2583918a6a0a530dded0329d143ad974058b43b9057acf",
+        "manual_nonprovenance_sha256": "155a03cf53a45d923cf74f8cb76171844a84665ddb175cf08a7f4433b8a74207",
+        "light_descriptor_sha256": "7a1503796b1240e521f9bc158f3d98a4989d42ca3061998668af5a6b2088bc84",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            145,
+            561,
+            234,
+            601
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 49.7,
+            "std": 66.0
+          },
+          "g": {
+            "mean": 87.3,
+            "std": 53.9
+          },
+          "b": {
+            "mean": 141.1,
+            "std": 36.6
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Active",
+          "box": [
+            245,
+            561,
+            337,
+            601
+          ]
+        },
+        "full_selected": "",
+        "local": "",
+        "full_exact": false,
+        "local_exact": false,
+        "local_pass": "original",
+        "local_confidence": null,
+        "local_word_count": 0,
+        "local_descriptor_sha256": "585a04f3fb74063e268fa15668cc8c746384292896d7b92b6fc335ab84a69b38",
+        "manual_nonprovenance_sha256": "c71dc1c205650c2d20d210cfab98e08d1744ddf3cd6eb06c078665650b907770",
+        "light_descriptor_sha256": "d0896455abaf9827d34f11d7370f5e8677fbf13cb4950f68e2a6d08c35eea84a",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            245,
+            561,
+            337,
+            601
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 46.4,
+            "std": 67.2
+          },
+          "g": {
+            "mean": 67.9,
+            "std": 60.3
+          },
+          "b": {
+            "mean": 99.2,
+            "std": 50.2
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Focus",
+          "box": [
+            348,
+            561,
+            439,
+            601
+          ]
+        },
+        "full_selected": "",
+        "local": "Focus",
+        "full_exact": false,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 96.0,
+        "local_word_count": 1,
+        "local_descriptor_sha256": "c6f5aff166085a4c4d0778c45170145f52340cb7382d7e1e13d85de37b58be5f",
+        "manual_nonprovenance_sha256": "7cac30b1773dbaba7ac4dee8595fe9d4c44159e3a4928523748353e6db792167",
+        "light_descriptor_sha256": "e5129d0148ef87cbbb60515f296abe72b2aa19259d4cad990a55c2f30b8b9281",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            348,
+            561,
+            439,
+            601
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 25.9,
+            "std": 72.6
+          },
+          "g": {
+            "mean": 110.3,
+            "std": 45.8
+          },
+          "b": {
+            "mean": 171.4,
+            "std": 26.5
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Disabled",
+          "box": [
+            450,
+            561,
+            561,
+            601
+          ]
+        },
+        "full_selected": "",
+        "local": "Disabled",
+        "full_exact": false,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 96.0,
+        "local_word_count": 1,
+        "local_descriptor_sha256": "10b735b07b5259a68959989803f53344a30b6945a2555b81a5068c523512934a",
+        "manual_nonprovenance_sha256": "1daf634c37d026181857825e570bddbefa47f37d6ff20ad96c6812570aafd1e5",
+        "light_descriptor_sha256": "41c6de30b581407810766f3caf159be14fb730bfdbc5717d826f5698a789806d",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            450,
+            561,
+            561,
+            601
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 191.6,
+            "std": 34.7
+          },
+          "g": {
+            "mean": 191.6,
+            "std": 34.7
+          },
+          "b": {
+            "mean": 191.6,
+            "std": 34.7
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            561,
+            718,
+            601
+          ]
+        },
+        "full_selected": "",
+        "local": "aria-disabled",
+        "full_exact": false,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": 91.0,
+        "local_word_count": 1,
+        "local_descriptor_sha256": "58bab5e010fb6d3c39ea69d13b4c30d3dfd87cf22c3b0fe3574f8006d289f1bd",
+        "manual_nonprovenance_sha256": "631691121f8b13b667ee3511fec451cefcb3e0ce95a95d4cbb6d519892fece80",
+        "light_descriptor_sha256": "4e12c40710f920c8f0230eaee528dd9371a66ad455040396d0f0fe79e3a890e4",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            572,
+            561,
+            718,
+            601
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 191.8,
+            "std": 36.0
+          },
+          "g": {
+            "mean": 191.8,
+            "std": 36.0
+          },
+          "b": {
+            "mean": 191.8,
+            "std": 36.0
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            573,
+            847,
+            589
+          ]
+        },
+        "full_selected": "",
+        "local": "Unstyled button",
+        "full_exact": false,
+        "local_exact": true,
+        "local_pass": "binarized",
+        "local_confidence": 93.0,
+        "local_word_count": 2,
+        "local_descriptor_sha256": "eeef5f5dde61bb3ad5bd9e3f01649818c84f5e824e503be00455de6cb8c2f361",
+        "manual_nonprovenance_sha256": "f5540beae53bae0b960a047cd626d55767735b294d2854b56661c50a7e94f2f6",
+        "light_descriptor_sha256": "0100311b5c4ce56fbec459831dce2bf6265961344b2a1fc460f2213d6589302f",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            729,
+            573,
+            847,
+            589
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 183.8,
+            "std": 100.0
+          },
+          "g": {
+            "mean": 209.9,
+            "std": 63.2
+          },
+          "b": {
+            "mean": 229.0,
+            "std": 36.5
+          }
+        },
+        "manual_equal_except_source_region": true
+      },
+      {
+        "truth": {
+          "text": "",
+          "box": [
+            700,
+            270,
+            960,
+            320
+          ],
+          "control": "blank white header interior"
+        },
+        "full_selected": "",
+        "local": "",
+        "full_exact": true,
+        "local_exact": true,
+        "local_pass": "original",
+        "local_confidence": null,
+        "local_word_count": 0,
+        "local_descriptor_sha256": "534412a36405ec44fc5ba783295e5b7bc797385fbc6eb708e0388cf03c7f8099",
+        "manual_nonprovenance_sha256": "a5eab814289ebb608fae6ae1cf456cf0d75484420ad3e24871dbcfaf644d011c",
+        "light_descriptor_sha256": "0d7cc58842620aa371eda44b4e781fecb1775ef7396c3eedc7f09d36ac618ca5",
+        "native_region": {
+          "original_width": 1000,
+          "original_height": 800,
+          "box_pixels": [
+            700,
+            270,
+            960,
+            320
+          ],
+          "coordinate_frame": "crop-local-encoded",
+          "exif_applied": false
+        },
+        "actual_channel_stats": {
+          "r": {
+            "mean": 252.0,
+            "std": 0.0
+          },
+          "g": {
+            "mean": 252.0,
+            "std": 0.0
+          },
+          "b": {
+            "mean": 252.0,
+            "std": 0.0
+          }
+        },
+        "manual_equal_except_source_region": true
+      }
+    ]
+  }
+]

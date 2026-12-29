@@ -1,0 +1,217 @@
+{
+  "protocol": "No OCR outputs consulted. Six literal independent PDF labels plus one blank; complete first seven-button authored UI row plus one blank. Crop edges fixed. OCR compare literal normalized whitespace, case-sensitive; full filter uses center inside fixed rectangle and spatial order by returned word sequence. Manual crop uses original native RGB ordinary opaque source decoded once. Compare OCR+stats+colors and stats+colors alone, full extraction+filter only for OCR, no claim that local/global stats are same. 5 rounds rotated A1/A2/B plus full; no tuning.",
+  "sources": [
+    {
+      "id": "document",
+      "path": "document.png",
+      "sha256": "0c066d8676b71ecfad36de347fca15c0fb8e7362cb634c6acebfe1b3c4c3bec7",
+      "size": [
+        1224,
+        1584
+      ],
+      "pdf_sha256": "1147d7c86bb002cba7fb9352ca8e3402524d8fa0236916b7bf7e5dcdcf88bf9c",
+      "targets": [
+        {
+          "text": "Low Test Range",
+          "box": [
+            446,
+            78,
+            589,
+            115
+          ],
+          "pdf_bbox": [
+            226.1815185546875,
+            42.10346984863281,
+            291.3595886230469,
+            54.27546691894531
+          ]
+        },
+        {
+          "text": "High Test Range",
+          "box": [
+            696,
+            78,
+            843,
+            115
+          ],
+          "pdf_bbox": [
+            351.1570129394531,
+            42.02699279785156,
+            418.2221374511719,
+            54.19898986816406
+          ]
+        },
+        {
+          "text": "Date (e.g., 01-Jan-1900)",
+          "box": [
+            948,
+            75,
+            1147,
+            113
+          ],
+          "pdf_bbox": [
+            477.1780090332031,
+            40.99848937988281,
+            570.24462890625,
+            53.17048645019531
+          ]
+        },
+        {
+          "text": "Additional comments",
+          "box": [
+            76,
+            418,
+            262,
+            455
+          ],
+          "pdf_bbox": [
+            41.40350341796875,
+            212.1005401611328,
+            127.83148956298828,
+            224.2725372314453
+          ]
+        },
+        {
+          "text": "C. PRODUCT AVAILABILITY",
+          "box": [
+            484,
+            1314,
+            738,
+            1353
+          ],
+          "pdf_bbox": [
+            245.21499633789062,
+            660.385986328125,
+            365.7159118652344,
+            673.2739868164062
+          ]
+        },
+        {
+          "text": "Page 3 of 8",
+          "box": [
+            554,
+            1502,
+            662,
+            1541
+          ],
+          "pdf_bbox": [
+            280.25,
+            754.4449462890625,
+            327.77001953125,
+            767.3329467773438
+          ]
+        },
+        {
+          "text": "",
+          "box": [
+            100,
+            480,
+            400,
+            680
+          ],
+          "control": "blank interior"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "path": "ui.png",
+      "sha256": "6125c9842abc7c7a9477a811ac166c566a4d6a6ed5963b21cd8d2b28a18a391c",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "box": [
+            36,
+            561,
+            134,
+            601
+          ]
+        },
+        {
+          "text": "Hover",
+          "box": [
+            145,
+            561,
+            234,
+            601
+          ]
+        },
+        {
+          "text": "Active",
+          "box": [
+            245,
+            561,
+            337,
+            601
+          ]
+        },
+        {
+          "text": "Focus",
+          "box": [
+            348,
+            561,
+            439,
+            601
+          ]
+        },
+        {
+          "text": "Disabled",
+          "box": [
+            450,
+            561,
+            561,
+            601
+          ]
+        },
+        {
+          "text": "aria-disabled",
+          "box": [
+            572,
+            561,
+            718,
+            601
+          ]
+        },
+        {
+          "text": "Unstyled button",
+          "box": [
+            729,
+            573,
+            847,
+            589
+          ]
+        },
+        {
+          "text": "",
+          "box": [
+            700,
+            270,
+            960,
+            320
+          ],
+          "control": "blank white header interior"
+        }
+      ],
+      "source": "https://designsystem.digital.gov/components/button/",
+      "source_hashes": [
+        {
+          "url": "https://designsystem.digital.gov/components/button/",
+          "file": "uswds-button.html",
+          "type": "text/html",
+          "sha256": "db0729665c3a29b74772e65acecf182ac0c31504c939a735719ab3016ddb1ff2"
+        },
+        {
+          "url": "https://designsystem.digital.gov/assets/css/styles.css",
+          "file": "uswds-main.css",
+          "type": "text/css",
+          "sha256": "4172a2386ddb32acc32093eafa9b4bf2dc9b826e4de9cfbb5a3c762d2b92b7ab"
+        }
+      ],
+      "browser": "156.0.8078.4"
+    }
+  ]
+}
