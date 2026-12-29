@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.42.0] — Unreleased
+
+### Added
+
+- Locate several known text strings on one OCR extraction with `locate_text_batch` (Python/MCP) and `--locate-texts` (CLI). Return 1–8 ordered single-query results with shared options and a bounded response request; preserve literal matching, repeats, missing geometry and unavailable OCR. No changes to the existing single-query API or recognition.
+
 ## [0.41.5] — Unreleased
 
 ### Changed

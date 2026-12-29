@@ -22,7 +22,8 @@ from .color_palette import DEFAULT_COLOR_LIMIT, measure_color_palette, render_co
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import REGISTRY, codes
-from .text_locations import DEFAULT_MATCH_LIMIT, locate_text, render_text_locations
+from .text_locations import (DEFAULT_MATCH_LIMIT, locate_text, locate_text_batch,
+                             render_text_locations, render_text_locations_batch)
 
 _ALL_MODULES = [m.NAME for m in REGISTRY]
 
@@ -35,6 +36,8 @@ def _build_parser() -> argparse.ArgumentParser:
     parser.add_argument("image", help="path to the input image (saved location JSON for --map-region or --measure-retention)")
     pair = parser.add_mutually_exclusive_group()
     pair.add_argument("--locate-text", metavar="QUERY", action="append", help="locate exact observed OCR tokens")
+    pair.add_argument("--locate-texts", metavar="JSON_LIST", action="append",
+                      help="locate 1–8 literal queries on one OCR extraction")
     pair.add_argument("--locate-in", metavar="REFERENCE",
                       help="opt-in: locate a whole input query in a reference image")
     pair.add_argument("--compare-to", metavar="REFERENCE",
@@ -116,9 +119,9 @@ def _mapping_json(path: str):
     return json.loads(data)
 
 
-def _batch_queries_json(value: str):
-    if len(value.encode("utf-8")) > 16384:
-        raise ValueError("color query list exceeds 16 KiB")
+def _batch_queries_json(value: str, label: str = "color query list", max_bytes: int = 16384):
+    if len(value.encode("utf-8")) > max_bytes:
+        raise ValueError(f"{label} exceeds {max_bytes // 1024} KiB")
 
     def unique_object(pairs):
         result = {}
@@ -165,13 +168,15 @@ def main(argv: list[str] | None = None) -> int:
         if len(args.locate_text) != 1:
             parser.error("--locate-text requires exactly one query")
         args.locate_text = args.locate_text[0]
+    if args.locate_texts is not None and len(args.locate_texts) != 1:
+        parser.error("--locate-texts requires one JSON list")
     explicit_ocr_selection = args.ocr_word_limit is not None or args.ocr_order is not None
     if args.ocr_word_limit is None:
         args.ocr_word_limit = DEFAULT_OCR_WORD_LIMIT
     if args.ocr_order is None:
         args.ocr_order = "spatial"
-    if args.locate_text is None and (args.text_match_limit is not None or args.text_max_gap_ratio is not None):
-        print("error: text query options require --locate-text", file=sys.stderr)
+    if args.locate_text is None and args.locate_texts is None and (args.text_match_limit is not None or args.text_max_gap_ratio is not None):
+        print("error: text query options require --locate-text or --locate-texts", file=sys.stderr)
         return 2
     if args.measure_colors is not None and len(args.measure_colors) != 1:
         parser.error("--measure-colors requires one JSON list")
@@ -204,17 +209,27 @@ def main(argv: list[str] | None = None) -> int:
     if args.map_region is None and (args.map_direction is not None or (args.map_crop is not None and args.measure_retention is None)):
         print("error: mapping options require --map-region", file=sys.stderr)
         return 2
-    if args.locate_text is not None:
+    if args.locate_text is not None or args.locate_texts is not None:
         if (args.modules is not None or args.max_chars is not None or args.enable_plugins
                 or args.codes_backend != "opencv" or explicit_ocr_selection or args.ocr_word_extents):
-            print("error: --locate-text selects engine OCR and its word geometry automatically", file=sys.stderr)
+            flag = "--locate-text" if args.locate_text is not None else "--locate-texts"
+            print(f"error: {flag} selects engine OCR and its word geometry automatically", file=sys.stderr)
             return 2
         try:
-            result = locate_text(args.image, args.locate_text,
+            if args.locate_texts is not None:
+                try:
+                    queries = _batch_queries_json(args.locate_texts[0], "text query list", 65536)
+                except (ValueError, RecursionError) as exc:
+                    raise SelectionError(f"invalid --locate-texts JSON list: {exc}") from None
+                operation, render = locate_text_batch, render_text_locations_batch
+            else:
+                queries = args.locate_text
+                operation, render = locate_text, render_text_locations
+            result = operation(args.image, queries,
                 match_limit=DEFAULT_MATCH_LIMIT if args.text_match_limit is None else args.text_match_limit,
                 max_gap_ratio=args.text_max_gap_ratio, crop=args.crop, frame_index=args.frame_index,
                 page_index=args.page_index, coordinate_frame=args.coordinate_frame, color_mode=args.color_mode)
-            rendered = json.dumps(result, indent=2) if args.format == "json" else render_text_locations(result)
+            rendered = json.dumps(result, indent=2) if args.format == "json" else render(result)
         except SelectionError as exc:
             print(f"error: {exc}", file=sys.stderr)
             return 2

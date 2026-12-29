@@ -12,7 +12,7 @@ from .color_regions import _MAX_BATCH_QUERIES, _MAX_SIDE, _MAX_PIXELS
 from .color_runs import MAX_STRIPS, MAX_RUNS_PER_STRIP
 from .color_connectivity import MAX_POINTS
 from .color_palette import MAX_COLOR_LIMIT
-from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS
+from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS, MAX_TEXT_BATCH_QUERIES
 
 
 def _object(properties: dict, required=None, **extra) -> dict:
@@ -430,6 +430,7 @@ _COLOR_PALETTE = _object({
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "describe_image": _DESCRIPTOR,
     "locate_text": _TEXT_LOCATIONS,
+    "locate_text_batch": _object({"results": _array(_TEXT_LOCATIONS, minItems=1, maxItems=MAX_TEXT_BATCH_QUERIES)}, additionalProperties=False),
     "inspect_region": _CROP,
     "locate_image": _LOCATION,
     "compare_images": _CHANGE,

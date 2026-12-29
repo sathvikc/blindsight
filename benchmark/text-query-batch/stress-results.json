@@ -1,0 +1,43 @@
+{
+  "ocr_words": 2401,
+  "geometry_words": 2000,
+  "truncated": true,
+  "rows": [
+    {
+      "token_count_each": 4,
+      "queries": 8,
+      "match_limit": 32,
+      "requested_word_slots": 1024,
+      "observed_count_each": 2160,
+      "returned_matches_each": 32,
+      "returned_word_objects": 1024,
+      "compact_bytes": 309373,
+      "projection_ms": 18.081322003126843,
+      "all_repeats_equal": true
+    },
+    {
+      "token_count_each": 20,
+      "queries": 8,
+      "match_limit": 32,
+      "requested_word_slots": 5120,
+      "observed_count_each": 880,
+      "returned_matches_each": 32,
+      "returned_word_objects": 5120,
+      "compact_bytes": 1473669,
+      "projection_ms": 51.66357400230481,
+      "all_repeats_equal": true
+    },
+    {
+      "token_count_each": 32,
+      "queries": 8,
+      "match_limit": 32,
+      "requested_word_slots": 8192,
+      "observed_count_each": 0,
+      "returned_matches_each": 0,
+      "returned_word_objects": 0,
+      "compact_bytes": 4637,
+      "projection_ms": 6.516004999866709,
+      "all_repeats_equal": true
+    }
+  ]
+}

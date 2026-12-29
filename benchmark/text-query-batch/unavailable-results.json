@@ -1,0 +1,108 @@
+{
+  "missing_ocr_equal": true,
+  "results": [
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "Open File",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    },
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "Cancel",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    },
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "Downloads",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    },
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "Music",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    },
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "Downloads",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    },
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "Automatically Detected",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    },
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "Text Files",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    },
+    {
+      "source": "adoption-study/rasters/ui-before.png",
+      "width": 776,
+      "height": 494,
+      "query": "ZzyzxQ9",
+      "match_limit": 8,
+      "max_gap_ratio": 1,
+      "method": "exact-observed-ocr-tokens",
+      "matches": [],
+      "status": "ocr_unavailable",
+      "reason": "OCR unavailable: install blindsight[ocr] and system Tesseract"
+    }
+  ],
+  "invalid_query_before_io": [
+    "query must contain 1\u201332 nonempty words without NUL",
+    "query must contain 1\u201332 nonempty words without NUL",
+    "query must be text of at most 512 characters",
+    "query must contain 1\u201332 nonempty words without NUL",
+    "query must contain 1\u201332 nonempty words without NUL"
+  ]
+}

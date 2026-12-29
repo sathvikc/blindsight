@@ -22,7 +22,7 @@ from .color_connectivity import measure_color_connectivity
 from .color_palette import measure_color_palette
 from .region_mapping import map_region
 from .region_retention import measure_region_retention
-from .text_locations import locate_text
+from .text_locations import locate_text, locate_text_batch
 
-__all__ = ["extract", "locate_text", "locate_image", "compare_images", "compare_pixel_changes", "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "measure_color_regions_batch", "measure_color_runs", "measure_color_connectivity", "measure_color_palette", "map_region", "measure_region_retention", "ImageDescriptor", "ModuleResult", "DisplayCoordinateError"]
-__version__ = "0.41.5"
+__all__ = ["extract", "locate_text", "locate_text_batch", "locate_image", "compare_images", "compare_pixel_changes", "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "measure_color_regions_batch", "measure_color_runs", "measure_color_connectivity", "measure_color_palette", "map_region", "measure_region_retention", "ImageDescriptor", "ModuleResult", "DisplayCoordinateError"]
+__version__ = "0.42.0"

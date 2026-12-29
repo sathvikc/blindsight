@@ -1,0 +1,149 @@
+[
+  {
+    "id": "gnome",
+    "relative_path": "adoption-study/rasters/ui-before.png",
+    "sha256": "bda4b688c83b69c57fa4c3a568f528e4c4aaa1163e4768c11993df0111803ff6",
+    "image_size": [
+      776,
+      494
+    ],
+    "queries": [
+      "Open File",
+      "Cancel",
+      "Downloads",
+      " Music ",
+      "Downloads",
+      "Automatically Detected",
+      "Text Files",
+      "ZzyzxQ9"
+    ],
+    "match_limit": 8,
+    "max_gap_ratio": 1.0,
+    "kind": "public_real_source"
+  },
+  {
+    "id": "cdc",
+    "relative_path": "adoption-study/rasters/document.png",
+    "sha256": "65a5fa8749747209e19ffe47cca6ff4d1f5ed8a9adcba86e85ea829dc2000666",
+    "image_size": [
+      1224,
+      1584
+    ],
+    "queries": [
+      "STOP THE SPREAD OF GERMS",
+      "Avoid",
+      "Wash your hands",
+      "20 seconds.",
+      "cdc.gov/COVID19",
+      "Avoid",
+      "touching your eyes,",
+      "ZzyzxQ9"
+    ],
+    "match_limit": 8,
+    "max_gap_ratio": 1.0,
+    "kind": "public_real_source"
+  },
+  {
+    "id": "fda",
+    "relative_path": "perspective-study/fda-front.png",
+    "sha256": "1e6eda44404b14fa13ac31e9695a2e37cc2cbbb0c97507c221504d13e7cabf72",
+    "image_size": [
+      1224,
+      1584
+    ],
+    "queries": [
+      "Handling Flour Safely:",
+      "OUTBREAK",
+      "Dos and Don’ts",
+      "cookie and pastry dough",
+      "March 2022",
+      "raw flour",
+      "raw flour",
+      "ZzyzxQ9"
+    ],
+    "match_limit": 8,
+    "max_gap_ratio": 1.0,
+    "kind": "public_real_source"
+  },
+  {
+    "id": "nasa",
+    "relative_path": "perspective-study/nasa-front.png",
+    "sha256": "d766cbf8fee0816667a85e414bc330faa28de96aa4b1e9d822b00b075cd6fea6",
+    "image_size": [
+      1320,
+      1680
+    ],
+    "queries": [
+      "National Aeronautics",
+      "The Telescope",
+      "Cassegrain reflector,",
+      "95 minutes.",
+      "NASAfacts",
+      "Hubble",
+      "Hubble",
+      "ZzyzxQ9"
+    ],
+    "match_limit": 8,
+    "max_gap_ratio": 1.0,
+    "kind": "public_real_source"
+  },
+  {
+    "id": "va",
+    "relative_path": "perspective-study/va-front.png",
+    "sha256": "678f4f16c244e2e85a3de5daca4ac7326db8d296be48c4feb64f80a1ad7db17b",
+    "image_size": [
+      1224,
+      1584
+    ],
+    "queries": [
+      "Food Safety:",
+      "Clean, Separate, Cook",
+      "Hand washing instructions:",
+      "disposable towel.",
+      "Page 1",
+      "Wash your hands",
+      "  Wash   your hands  ",
+      "ZzyzxQ9"
+    ],
+    "match_limit": 8,
+    "max_gap_ratio": 1.0,
+    "kind": "public_real_source"
+  },
+  {
+    "id": "pico",
+    "relative_path": "palette-study/rasters/pico-outline.png",
+    "sha256": "632571ac2ad9b408a34ee3793bdfe26ac5423ae4e81985bdf6bf32af92987268",
+    "image_size": [
+      1000,
+      800
+    ],
+    "queries": [
+      "Primary",
+      "Secondary",
+      "Contrast",
+      "ZzyzxQ9"
+    ],
+    "match_limit": 8,
+    "max_gap_ratio": 1.0,
+    "kind": "public_real_source"
+  },
+  {
+    "id": "word-cap",
+    "relative_path": "text-batch-study/word-cap.png",
+    "sha256": "a5a3692611a5e61763ff3696f96738a7a2f1fb3924ce7800a356be7fc5e45fb2",
+    "image_size": [
+      3600,
+      3100
+    ],
+    "queries": [
+      "Item",
+      "Item Item",
+      "TailMarker",
+      "ZzyzxQ9",
+      "Item"
+    ],
+    "match_limit": 3,
+    "max_gap_ratio": 1.0,
+    "kind": "synthetic_cap_control"
+  }
+]

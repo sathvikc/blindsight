@@ -44,7 +44,7 @@ Building from source? Your installer normally supplies the build tools. For an o
 
 | Question | Start here |
 |---|---|
-| Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/2dae4ac00c3a1aaf8ca988bfc98a8a2ac74aa06d/docs/reference/text-locations.md) with bounded OCR candidates and word boxes. |
+| Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/2dae4ac00c3a1aaf8ca988bfc98a8a2ac74aa06d/docs/reference/text-locations.md) with bounded OCR candidates and word boxes; batch several known strings on one extraction. |
 | What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/13037712340055b3793368fd0718cc6ed8763d8d/docs/reference/reading-images.md) |
 | Which exact RGB samples occur in a known region? | [Measure actual color counts](https://github.com/sathvikc/blindsight/blob/88fc1933fb807e70d9019221ee9bafaf1e1082d5/docs/reference/color-palette.md) (literal decoded colors and omitted tail) |
 | Which color appears in this region? | [Measure local color](https://github.com/sathvikc/blindsight/blob/33c29eda6c0dbdc811f4372db9d64215df79009b/docs/reference/color-regions.md); [experimental coarse color grid](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/indexed-color.md) |

@@ -47,4 +47,36 @@ CLI: `--text-max-gap-ratio 1.0`. MCP: `"max_gap_ratio":1.0`.
 
 Limits from 0 to 1,000 are accepted, including the exact measured boundary. Each returned candidate then has `gap_policy` equal to `within_limit`, `exceeds_limit` or `not_measured`. **Nothing is filtered out.** The caller decides how to use that measured spacing. There is no default threshold or universal correct ratio.
 
-The query is limited to 512 Unicode characters and 32 whitespace-delimited words. Results are bounded, not OCR work: the same existing OCR pass selection still reads the analyzed image. The helper sends less unrelated recognized text in its response; it does not keep unrelated pixels or text away from the local OCR reader. For very short documents or many different queries, `read_text` or one full `extract(..., ocr_word_extents=True, ocr_order="engine")` may be more economical. No shared OCR cache is implied.
+The query is limited to 512 Unicode characters and 32 whitespace-delimited words. Results are bounded, not OCR work: the same existing OCR pass selection still reads the analyzed image. The helper sends less unrelated recognized text in its response; it does not keep unrelated pixels or text away from the local OCR reader. For very short documents or when you need the whole transcript, `read_text` or one full `extract(..., ocr_word_extents=True, ocr_order="engine")` may return fewer bytes. For several known queries, use the batch below rather than rerunning OCR. No shared OCR cache is implied.
+
+
+## Locate several known strings in one image
+
+Use `locate_text_batch` when you need a checklist of labels on the same raster.
+
+```python
+from blindsight import locate_text_batch
+
+result = locate_text_batch("examples/ocr-engine-order/staggered-columns.png",
+                            ["PART ONE", "Start here", "Second section follows.", "Missing label"])
+for item in result["results"]:
+    print(item["query"], item.get("observed_match_count"))
+# PART ONE 1
+# Start here 1
+# Second section follows. 1
+# Missing label 0
+```
+
+CLI (one JSON list of strings, bounded to 64 KiB):
+
+```sh
+blindsight examples/ocr-engine-order/staggered-columns.png --locate-texts '["PART ONE","Start here"]' -f json
+```
+
+MCP: call `locate_text_batch` with `{"source":"page.png","queries":["PART ONE","Start here"],"format":"json"}`.
+
+Provide 1–8 literal strings. Every item in `results` has the same fields as `locate_text`. Input order and duplicates are preserved; all queries use the same crop, image selectors, `match_limit` (default 8) and optional `max_gap_ratio`. Results retain observed counts, unavailable or unlocated status and truncation; the gap policy still never filters candidates. The batch rejects invalid queries before reading the source, not after a partial result.
+
+To bound returned geometry, the total number of whitespace-normalized query words multiplied by `match_limit` must not exceed 1,024. If you hit that limit, lower the match limit or split your queries. This is the same maximum number of requested word slots as the largest single query. It is not a byte-size or total OCR work guarantee.
+
+One source extraction supplies the existing winning OCR transcript for all queries; its ordinary recovery attempts still apply. There is no shared cache between calls, no new recognition algorithm, no inferred phrase or absence. This can avoid repeated OCR work and omit unrelated recognized text from the response, but OCR still reads the selected raster. A full descriptor with local matching is equally accurate for these exact observations, and can be smaller if the image has very little text. [Measured workflow and limits](../../benchmark/text-query-batch/README.md).

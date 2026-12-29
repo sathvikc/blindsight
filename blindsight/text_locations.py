@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+from copy import deepcopy
 from os import PathLike
 from typing import Any
 
@@ -14,6 +15,9 @@ MAX_QUERY_WORDS = 32
 DEFAULT_MATCH_LIMIT = 8
 MAX_MATCH_LIMIT = 32
 MAX_GAP_RATIO = 1000
+MAX_TEXT_BATCH_QUERIES = 8
+# The single-query maximum is 32 tokens × 32 returned matches.
+MAX_TEXT_BATCH_WORD_SLOTS = MAX_QUERY_WORDS * MAX_MATCH_LIMIT
 
 
 def validate_text_query(query: str, match_limit: int, max_gap_ratio: float | None) -> tuple[str, ...]:
@@ -31,6 +35,23 @@ def validate_text_query(query: str, match_limit: int, max_gap_ratio: float | Non
     if max_gap_ratio is not None and (type(max_gap_ratio) not in (int, float)
             or not 0 <= max_gap_ratio <= MAX_GAP_RATIO):
         raise SelectionError(f"max_gap_ratio must be a finite number from 0 to {MAX_GAP_RATIO}")
+    return tokens
+
+
+
+def validate_text_queries(queries: list[str], match_limit: int, max_gap_ratio: float | None) -> list[tuple[str, ...]]:
+    """Validate the whole requested response envelope before any source work."""
+    if type(queries) is not list or not 1 <= len(queries) <= MAX_TEXT_BATCH_QUERIES:
+        raise SelectionError(f"queries must be a list of 1–{MAX_TEXT_BATCH_QUERIES} literal strings")
+    tokens = []
+    for i, query in enumerate(queries, start=1):
+        try:
+            tokens.append(validate_text_query(query, match_limit, max_gap_ratio))
+        except SelectionError as exc:
+            raise SelectionError(f"query {i}: {exc}") from None
+    if sum(map(len, tokens)) * match_limit > MAX_TEXT_BATCH_WORD_SLOTS:
+        raise SelectionError(f"batch exceeds {MAX_TEXT_BATCH_WORD_SLOTS} requested word slots; "
+                             "reduce match_limit or split the queries")
     return tokens
 
 
@@ -188,6 +209,34 @@ def locate_text(path: str | PathLike[str], query: str, *, match_limit: int = DEF
     return project_text_locations(descriptor, tokens, match_limit, max_gap_ratio)
 
 
+
+def project_text_locations_batch(descriptor, queries: list[tuple[str, ...]],
+                                 match_limit: int, max_gap_ratio: float | None) -> dict[str, Any]:
+    # Projections share the transcript's mutable geometry/source metadata.
+    # Separate each result's nested values so caller edits cannot affect another.
+    return {"results": [deepcopy(project_text_locations(descriptor, tokens, match_limit, max_gap_ratio))
+                        for tokens in queries]}
+
+
+def locate_text_batch(path: str | PathLike[str], queries: list[str], *,
+                      match_limit: int = DEFAULT_MATCH_LIMIT, max_gap_ratio: float | None = None,
+                      crop=None, frame_index: int = 0, page_index: int | None = None,
+                      coordinate_frame: str = "native", color_mode: str = "decoded") -> dict[str, Any]:
+    """Locate 1–8 ordered literal queries on one existing OCR extraction.
+
+    The same single-query options and result shape apply to every item.
+    The requested word slots (total normalized query tokens × match_limit)
+    may not exceed 1,024. Duplicates are preserved. No cross-call cache;
+    ordinary OCR recovery passes, geometry limits and unavailable states apply.
+    """
+    tokens = validate_text_queries(queries, match_limit, max_gap_ratio)
+    descriptor = extract(path, modules=["ocr"], ocr_word_limit=MAX_OCR_WORD_LIMIT,
+                         ocr_word_extents=True, ocr_order="engine", crop=crop,
+                         frame_index=frame_index, page_index=page_index,
+                         coordinate_frame=coordinate_frame, color_mode=color_mode)
+    return project_text_locations_batch(descriptor, tokens, match_limit, max_gap_ratio)
+
+
 def render_text_locations(result: dict) -> str:
     lines = [f'Observed OCR tokens: {result["query"]!r}',
              f'Source raster: {result["width"]}x{result["height"]}',
@@ -205,3 +254,8 @@ def render_text_locations(result: dict) -> str:
     for match in result["matches"]:
         lines.append(json.dumps(match, ensure_ascii=False))
     return "\n".join(lines)
+
+
+def render_text_locations_batch(result: dict) -> str:
+    return "\n\n".join(f"Query {i}\n{render_text_locations(item)}"
+                       for i, item in enumerate(result["results"], start=1))

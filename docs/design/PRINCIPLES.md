@@ -181,3 +181,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** the full float64 conversion of RGB working pixels dominated native peak memory on larger actual document and photo queries.
 - **Alternatives:** direct per-channel float arithmetic and fixed-point integer floor changed some colors near exact integer-luma boundaries. Do not substitute those or OpenCV rounding.
 - **Trade-off:** bounded scratch reduces context/selected-extraction memory; it does not reduce every default OCR peak or the pre-existing full-resolution decoder allocation. [Exhaustive and real-workflow evidence](../../benchmark/context-gray-memory/README.md).
+
+
+## Several known text queries (0.42.0)
+
+- **Decision:** add a bounded batch of 1–8 literal strings with the same single-query options and ordered result shapes. Total requested slots (query token counts × match limit) must be ≤1,024. Validate every query before source I/O. Use one existing OCR extraction and copy mutable result metadata so nested caller edits cannot cross queries.
+- **Reason:** existing clients repeatedly decoded and ran OCR to check multiple labels, or requested all OCR geometry and reconstructed exact token evidence themselves. The real workflow benchmark shows the same result can be obtained from one transcript without returning unrelated text.
+- **Alternatives:** a global cache would introduce lifetime and source-staleness risks; returning a full descriptor with a manual caller matcher is equally accurate and remains useful when all text is needed.
+- **Trade-off:** bounded response size, no new OCR behavior or recognition accuracy gain. Tiny pages can produce a larger batch payload than one full descriptor. [Measured evidence](../../benchmark/text-query-batch/README.md).

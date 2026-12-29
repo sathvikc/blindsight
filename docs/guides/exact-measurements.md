@@ -55,7 +55,7 @@ else:
     print(result["reason"])
 ```
 
-CLI: `blindsight page.png --locate-text 'STOP THE SPREAD OF GERMS' -f json`. MCP: `locate_text` with `source`, `query` and `format: "json"`. This returns only the queried observed words, not the full OCR transcript. A zero observed count is not a proof of absence. OCR can miss or misread text; check the original when it matters.
+CLI: `blindsight page.png --locate-text 'STOP THE SPREAD OF GERMS' -f json`. MCP: `locate_text` with `source`, `query` and `format: "json"`. For several known strings in this image, use `locate_text_batch("page.png", ["STOP THE SPREAD OF GERMS", "Wash your hands"])` (MCP `locate_text_batch`; CLI `--locate-texts`). This returns only the queried observed words, not the full OCR transcript. A zero observed count is not a proof of absence. OCR can miss or misread text; check the original when it matters.
 
 ## Compare a screenshot with transparency
 

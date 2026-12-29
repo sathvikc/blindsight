@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gnome",
+    "repeated": {
+      "load_context": 8,
+      "ocr_engine_pass": 8
+    },
+    "one_transcript": {
+      "load_context": 1,
+      "ocr_engine_pass": 1
+    },
+    "exact": true
+  },
+  {
+    "id": "fda",
+    "repeated": {
+      "load_context": 8,
+      "ocr_engine_pass": 8
+    },
+    "one_transcript": {
+      "load_context": 1,
+      "ocr_engine_pass": 1
+    },
+    "exact": true
+  }
+]
