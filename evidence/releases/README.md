@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.45.0](0.45.0.md) | Explicit bounded native ROI in larger RGB8 PNG/JPEG originals |
 | [0.44.0](0.44.0.md) | Optional native RGB8 channel tolerance, exact by default |
 | [0.43.0](0.43.0.md) | Explicit installed language for literal known-text queries |
 | [0.42.1](0.42.1.md) | Skip unused working arrays on built-in OCR-only calls |
@@ -38,4 +39,4 @@ This removable index records actual version increments, not tags or publications
 | [0.32.1](0.32.1.md) | Exact PNG16 color-region query |
 | [0.32.0](0.32.0.md) | Explicit later AVIF frames |
 
-Earlier records are backfilled from the existing verified receipts, not newly measured results. Evidence-only research commits do not receive another version. [0.44.0 review guide](review-0.44.0.md) gives the current candidate walkthrough; [0.41.3 guide](review-0.41.3.md) retains the installation and naming warning.
+Earlier records are backfilled from the existing verified receipts, not newly measured results. Evidence-only research commits do not receive another version. [0.45.0 review guide](review-0.45.0.md) gives the current candidate walkthrough; [0.41.3 guide](review-0.41.3.md) retains the installation and naming warning.

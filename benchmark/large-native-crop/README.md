@@ -56,4 +56,35 @@ python roi4k-study/last-boundaries.py /path/to/0440/bin/python
 python roi4k-study/make-proof.py
 ```
 
-Current raw evidence normalizes scratch paths, not measurement fields. Source fixtures remain out of repository and package. Final installed 0.45.0 verification follows.
+Current raw evidence normalizes scratch paths, not measurement fields. Source fixtures remain out of repository and package. 
+
+## Installed 0.45.0: actual package confirmation
+
+Fresh installed wheel, Python3.12.16, NumPy2.6.0, Pillow13.0.0 and OpenCV4.14.0.94. All30 real/coded source plans match the frozen signed RGB arithmetic, fraction, cap and complete component geometry. The nine ordinary old results remain exactly identical and omitted tolerance preserves its old shape. Ten supplemental near9M mode/crop plans match the scratch result, now through the actual native API. [Actual real receipts](installed-real-results.json.gz) · [mode receipts](installed-extra-results.json.gz).
+
+Twenty-seven five-transport plans (12 actual source,15 exact cap/source/refusal/precision controls) agree across Python, CLI, modern MCP, strict modern MCP and legacy MCP. All18 MCP input/output schemas remain identical; only the compare tool description changes. Other17 definitions unchanged. Invalid selectors/coordinates error and ping succeeds. Existing color measurement original cap unchanged. [Transport receipts](installed-transports.json.gz).
+
+Actual integrated source and memory confirmation: 57 fresh resource visits (51 new large-source/crop cases plus six old/new ordinary near4M reference), 21 additional source and option controls. Invalid crop, rounded-empty region, cap/format/precision/animation/caller limit and mismatched dimension conditions have witnessed zero decoder load invocations where claimed. Source-byte and invalid public normalized-crop controls also have zero image open invocations. True whole-source alpha outside ROI refuses. Exact9M source and 4M crop boundary admitted, old source-specific cap/reason precedence preserved for ineligible pairs. Max actual candidate HWM 224.91 MiB in the LA source with near9M original and4M ROI; all within frozen256MiB study gate. Actual 4K small ROI peaks123.38–128.02 MiB. [Full resource receipts](installed-resource-results.json.gz) · [Boundary receipts](installed-boundaries.json.gz).
+
+### Match the resource baseline before comparing versions
+
+The initial separate installed environments had different pre-call memory (old/new near4M full median VmHWM56.14/85.60 MiB and post183.83/215.83). Six additional separate-environment exact ordinary calls show the pre difference is resident file-backed pages: median Pss_File30.34/58.86 MiB, Pss_Anon23.83/23.84, pre HWM56.21/84.75 and post183.77/215.43. This does not establish the cause of different residency or a code regression.
+
+Repeat on the **same interpreter and exact dependency files**, with separate wheel-only --target installations, verified package import origin and identical dependency versions/file hashes. 28 balanced fresh processes, same exact output. Old/new ordinary near4M full median pre56.16/56.17, Pss_File29.58/29.59, post183.64/183.72 MiB (five each). New real crop post90.37–94.98, near9M RGB/RGBA with4M ROI157.24/157.35, LA191.72 (three each; max191.77). These observations retain all higher separate-environment measurements, not just favorable numbers. Absolute process HWM/PSS is not incremental space, total system memory or universally bounded decoder allocation.
+
+[Matched-target receipts](installed-common-results.json.gz) · [Dependency provenance](installed-common-dependencies.json.gz) · [Separate environment PSS](installed-separate-pss.json.gz). [Package and full test checks](release-checks.json).
+
+Replay actual installed receipts from the same frozen sources and earlier research raw results, with the two exact wheel environments. The resource script instruments image open and decoder load method invocations (not unique decompression events). The current worker additionally records PSS and package origin; recorded earlier resource rows do not have these telemetry fields. Compare actual result payloads and status, not timing equality.
+
+```sh
+/path/to/0450/bin/python -I roi4k-study/installed.py /path/to/0440/bin/python
+python roi4k-study/installed-resource.py /path/to/0450/bin/python /path/to/0440/bin/python
+python roi4k-study/separate-pss.py /path/to/0440/bin/python /path/to/0450/bin/python
+# For matched-resource checks, install only the two wheels into separate targets:
+mkdir -p roi4k-study/common-targets
+/path/to/0440/bin/python -m pip install --no-deps --target roi4k-study/common-targets/old /path/to/0440.whl
+/path/to/0440/bin/python -m pip install --no-deps --target roi4k-study/common-targets/new /path/to/0450.whl
+/path/to/0440/bin/python -I roi4k-study/common-resource.py /path/to/0440/bin/python
+```
+
+No arbitrary-source decoder or whole-system guarantee follows. The default full, gray16, GIF/WebP and other native tool limits remain.
