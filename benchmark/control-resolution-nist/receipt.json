@@ -1,0 +1,682 @@
+{
+  "source_sha256": "3065da61873d90ba44564deea2940cd036d5f3d883105ffce0c8d3a8e80d3172",
+  "cases": [
+    {
+      "image": "nist-native-crop.png",
+      "sha256": "b34a644db52468660f77e48749b8370b4faf6157f6137e271a00d4bc1a0c9b55",
+      "result": {
+        "source": "nist-native-crop.png",
+        "width": 1109,
+        "height": 318,
+        "modules": {
+          "control_marks": {
+            "title": "Control-like marks",
+            "available": true,
+            "note": null,
+            "data": {
+              "status": "observed",
+              "working_size": [
+                1109,
+                318
+              ],
+              "controls": [
+                {
+                  "box": [
+                    0.029757,
+                    0.31761,
+                    0.024346,
+                    0.08805
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 200,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 8
+                },
+                {
+                  "box": [
+                    0.029757,
+                    0.449686,
+                    0.024346,
+                    0.091195
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 207,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 3
+                },
+                {
+                  "box": [
+                    0.029757,
+                    0.603774,
+                    0.024346,
+                    0.08805
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 200,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 7
+                },
+                {
+                  "box": [
+                    0.029757,
+                    0.738994,
+                    0.024346,
+                    0.08805
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 200,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 1
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "image": "nist-scale-1.25.png",
+      "sha256": "94d0790d46a02f2c428823c906aa919096e7fad0c5c59c475506d30b397fc686",
+      "result": {
+        "source": "nist-scale-1.25.png",
+        "width": 359,
+        "height": 101,
+        "modules": {
+          "control_marks": {
+            "title": "Control-like marks",
+            "available": true,
+            "note": null,
+            "data": {
+              "status": "observed",
+              "working_size": [
+                359,
+                101
+              ],
+              "controls": [
+                {
+                  "box": [
+                    0.02507,
+                    0.336634,
+                    0.027855,
+                    0.09901
+                  ],
+                  "kind": "circle",
+                  "state": "marked",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 24,
+                  "interior_ink_pixels": 4,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 4
+                },
+                {
+                  "box": [
+                    0.02507,
+                    0.475248,
+                    0.027855,
+                    0.09901
+                  ],
+                  "kind": "circle",
+                  "state": "ambiguous",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 24,
+                  "interior_ink_pixels": 2,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 2
+                },
+                {
+                  "box": [
+                    0.02507,
+                    0.772277,
+                    0.027855,
+                    0.09901
+                  ],
+                  "kind": "circle",
+                  "state": "marked",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 24,
+                  "interior_ink_pixels": 4,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 1
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "image": "nist-scale-1.5.png",
+      "sha256": "45740aa61dcec9b2297a7a6dd740271d7b5d74a833ca3ee703b00098236ed36f",
+      "result": {
+        "source": "nist-scale-1.5.png",
+        "width": 430,
+        "height": 121,
+        "modules": {
+          "control_marks": {
+            "title": "Control-like marks",
+            "available": true,
+            "note": null,
+            "data": {
+              "status": "observed",
+              "working_size": [
+                430,
+                121
+              ],
+              "controls": [
+                {
+                  "box": [
+                    0.027907,
+                    0.330579,
+                    0.025581,
+                    0.099174
+                  ],
+                  "kind": "circle",
+                  "state": "ambiguous",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 34,
+                  "interior_ink_pixels": 2,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 3
+                },
+                {
+                  "box": [
+                    0.027907,
+                    0.471074,
+                    0.025581,
+                    0.099174
+                  ],
+                  "kind": "circle",
+                  "state": "ambiguous",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 34,
+                  "interior_ink_pixels": 2,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 3
+                },
+                {
+                  "box": [
+                    0.027907,
+                    0.628099,
+                    0.025581,
+                    0.099174
+                  ],
+                  "kind": "circle",
+                  "state": "ambiguous",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 34,
+                  "interior_ink_pixels": 2,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 2
+                },
+                {
+                  "box": [
+                    0.027907,
+                    0.768595,
+                    0.025581,
+                    0.099174
+                  ],
+                  "kind": "circle",
+                  "state": "ambiguous",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 34,
+                  "interior_ink_pixels": 3,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 1
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "image": "nist-scale-1.png",
+      "sha256": "3e0129f79118611d364ec0963c73a5a722935a4f70c4c376bba1febfccfe7874",
+      "result": {
+        "source": "nist-scale-1.png",
+        "width": 286,
+        "height": 80,
+        "modules": {
+          "control_marks": {
+            "title": "Control-like marks",
+            "available": true,
+            "note": null,
+            "data": {
+              "status": "observed",
+              "working_size": [
+                286,
+                80
+              ],
+              "controls": [
+                {
+                  "box": [
+                    0.024476,
+                    0.325,
+                    0.027972,
+                    0.1
+                  ],
+                  "kind": "square",
+                  "state": "ambiguous",
+                  "outline_support": [
+                    12,
+                    12,
+                    12,
+                    12
+                  ],
+                  "interior_pixels": 16,
+                  "interior_ink_pixels": 1,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 4
+                },
+                {
+                  "box": [
+                    0.024476,
+                    0.4625,
+                    0.027972,
+                    0.1125
+                  ],
+                  "kind": "square",
+                  "state": "marked",
+                  "outline_support": [
+                    12,
+                    12,
+                    12,
+                    12
+                  ],
+                  "interior_pixels": 20,
+                  "interior_ink_pixels": 4,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 2
+                },
+                {
+                  "box": [
+                    0.024476,
+                    0.625,
+                    0.027972,
+                    0.1
+                  ],
+                  "kind": "square",
+                  "state": "marked",
+                  "outline_support": [
+                    12,
+                    12,
+                    12,
+                    12
+                  ],
+                  "interior_pixels": 16,
+                  "interior_ink_pixels": 2,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 3
+                },
+                {
+                  "box": [
+                    0.024476,
+                    0.775,
+                    0.027972,
+                    0.1
+                  ],
+                  "kind": "square",
+                  "state": "marked",
+                  "outline_support": [
+                    12,
+                    12,
+                    12,
+                    12
+                  ],
+                  "interior_pixels": 16,
+                  "interior_ink_pixels": 2,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 1
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "image": "nist-scale-2.png",
+      "sha256": "a63a7740818aec0e66e5e222aace89a08924a80c3bd54f5dcc3d61ce495c576e",
+      "result": {
+        "source": "nist-scale-2.png",
+        "width": 572,
+        "height": 160,
+        "modules": {
+          "control_marks": {
+            "title": "Control-like marks",
+            "available": true,
+            "note": null,
+            "data": {
+              "status": "observed",
+              "working_size": [
+                572,
+                160
+              ],
+              "controls": [
+                {
+                  "box": [
+                    0.026224,
+                    0.33125,
+                    0.024476,
+                    0.09375
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 60,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 6
+                },
+                {
+                  "box": [
+                    0.026224,
+                    0.46875,
+                    0.024476,
+                    0.09375
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 60,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 3
+                },
+                {
+                  "box": [
+                    0.026224,
+                    0.63125,
+                    0.024476,
+                    0.09375
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 60,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 5
+                },
+                {
+                  "box": [
+                    0.026224,
+                    0.76875,
+                    0.024476,
+                    0.09375
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 60,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 1
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "image": "nist-scale-3.png",
+      "sha256": "59d3de11f29e2f081f82c447df428d15569a6688ac6eafd1b2e5e95eddecc1ab",
+      "result": {
+        "source": "nist-scale-3.png",
+        "width": 858,
+        "height": 240,
+        "modules": {
+          "control_marks": {
+            "title": "Control-like marks",
+            "available": true,
+            "note": null,
+            "data": {
+              "status": "observed",
+              "working_size": [
+                858,
+                240
+              ],
+              "controls": [
+                {
+                  "box": [
+                    0.026807,
+                    0.333333,
+                    0.024476,
+                    0.091667
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 124,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 8
+                },
+                {
+                  "box": [
+                    0.026807,
+                    0.470833,
+                    0.024476,
+                    0.091667
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 124,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 3
+                },
+                {
+                  "box": [
+                    0.026807,
+                    0.629167,
+                    0.024476,
+                    0.091667
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 124,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 7
+                },
+                {
+                  "box": [
+                    0.026807,
+                    0.770833,
+                    0.024476,
+                    0.091667
+                  ],
+                  "kind": "circle",
+                  "state": "empty",
+                  "outline_support": [
+                    8,
+                    8,
+                    8,
+                    8
+                  ],
+                  "interior_pixels": 124,
+                  "interior_ink_pixels": 0,
+                  "interior_background_luma": 254,
+                  "surround_background_luma": 254,
+                  "adjacent_runs": 1
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "ground_truth_native_boxes": [
+    [
+      33,
+      471,
+      60,
+      499
+    ],
+    [
+      33,
+      513,
+      60,
+      542
+    ],
+    [
+      33,
+      562,
+      60,
+      590
+    ],
+    [
+      33,
+      605,
+      60,
+      633
+    ]
+  ],
+  "pdf_image_rect": [
+    162,
+    459.3671569824219,
+    449.9867858886719,
+    699.7671508789062
+  ],
+  "pdf_clip": [
+    163,
+    555,
+    449,
+    635
+  ],
+  "native_crop": [
+    0,
+    370,
+    1109,
+    688
+  ]
+}
