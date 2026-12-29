@@ -1,0 +1,466 @@
+{
+  "source_package": "0b902587e494c2254e770a833aff816b2262cf78",
+  "model_efforts": {
+    "gpt-6-luna": "low",
+    "gpt-6.1-terra": "low"
+  },
+  "conditions": [
+    "question-only",
+    "descriptor",
+    "exact",
+    "direct"
+  ],
+  "cases": [
+    {
+      "id": "Q08",
+      "source": "swatches",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        950,
+        78,
+        995,
+        125
+      ],
+      "axis": "columns",
+      "index": 970,
+      "span": [
+        0,
+        650
+      ]
+    },
+    {
+      "id": "Q18",
+      "source": "photo",
+      "kind": "palette",
+      "limit": 4
+    },
+    {
+      "id": "Q01",
+      "source": "stacked",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        150,
+        125,
+        400,
+        190
+      ],
+      "axis": "rows",
+      "index": 150,
+      "span": [
+        100,
+        1750
+      ]
+    },
+    {
+      "id": "Q12",
+      "source": "graph",
+      "kind": "semantic",
+      "limit": 4,
+      "box": [
+        135,
+        70,
+        180,
+        80
+      ],
+      "points": [
+        [
+          150,
+          74
+        ],
+        [
+          200,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "Q11",
+      "source": "graph",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        55,
+        152,
+        65,
+        230
+      ],
+      "points": [
+        [
+          60,
+          175
+        ],
+        [
+          60,
+          220
+        ],
+        [
+          60,
+          75
+        ]
+      ]
+    },
+    {
+      "id": "Q16",
+      "source": "gradient",
+      "kind": "palette",
+      "limit": 4,
+      "box": [
+        40,
+        40,
+        740,
+        740
+      ]
+    },
+    {
+      "id": "Q13",
+      "source": "labyrinth",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        33,
+        33,
+        60,
+        65
+      ],
+      "points": [
+        [
+          40,
+          40
+        ],
+        [
+          170,
+          40
+        ],
+        [
+          40,
+          140
+        ]
+      ]
+    },
+    {
+      "id": "Q09",
+      "source": "swatches",
+      "kind": "palette",
+      "limit": 4,
+      "box": [
+        0,
+        0,
+        1280,
+        570
+      ]
+    },
+    {
+      "id": "Q10",
+      "source": "graph",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        135,
+        70,
+        180,
+        80
+      ],
+      "points": [
+        [
+          150,
+          74
+        ],
+        [
+          200,
+          74
+        ],
+        [
+          286,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "Q03",
+      "source": "stacked",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        1560,
+        390,
+        1600,
+        450
+      ],
+      "axis": "columns",
+      "index": 1580,
+      "span": [
+        90,
+        650
+      ]
+    },
+    {
+      "id": "Q04",
+      "source": "stacked",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        150,
+        110,
+        300,
+        202
+      ],
+      "points": [
+        [
+          200,
+          150
+        ],
+        [
+          400,
+          150
+        ],
+        [
+          200,
+          285
+        ]
+      ]
+    },
+    {
+      "id": "Q07",
+      "source": "swatches",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        15,
+        15,
+        60,
+        45
+      ],
+      "points": [
+        [
+          30,
+          30
+        ],
+        [
+          60,
+          40
+        ],
+        [
+          95,
+          30
+        ]
+      ]
+    },
+    {
+      "id": "Q15",
+      "source": "labyrinth",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        33,
+        33,
+        60,
+        65
+      ],
+      "axis": "rows",
+      "index": 50,
+      "span": [
+        0,
+        1000
+      ]
+    },
+    {
+      "id": "Q19",
+      "source": "photo",
+      "kind": "tail",
+      "limit": 4
+    },
+    {
+      "id": "Q20",
+      "source": "labyrinth",
+      "kind": "semantic",
+      "limit": 4,
+      "box": [
+        88,
+        88,
+        150,
+        140
+      ],
+      "points": [
+        [
+          100,
+          100
+        ],
+        [
+          500,
+          500
+        ]
+      ]
+    },
+    {
+      "id": "Q05",
+      "source": "stacked",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        1590,
+        125,
+        1680,
+        190
+      ],
+      "points": [
+        [
+          1620,
+          150
+        ],
+        [
+          1620,
+          430
+        ],
+        [
+          1100,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "Q06",
+      "source": "swatches",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        15,
+        15,
+        60,
+        45
+      ],
+      "axis": "rows",
+      "index": 35,
+      "span": [
+        0,
+        1280
+      ]
+    },
+    {
+      "id": "Q14",
+      "source": "labyrinth",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        88,
+        88,
+        150,
+        140
+      ],
+      "points": [
+        [
+          100,
+          100
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          400,
+          940
+        ]
+      ]
+    },
+    {
+      "id": "Q17",
+      "source": "gradient",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        370,
+        370,
+        405,
+        410
+      ],
+      "axis": "columns",
+      "index": 380,
+      "span": [
+        0,
+        796
+      ]
+    },
+    {
+      "id": "Q02",
+      "source": "stacked",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        550,
+        250,
+        1200,
+        320
+      ],
+      "axis": "rows",
+      "index": 285,
+      "span": [
+        100,
+        2000
+      ]
+    }
+  ],
+  "rasters": {
+    "gradient": {
+      "sha256": "a9a2056b9f2735ea1df18e76196ba4cbd295c504b17c312510f1e0407f5218bc",
+      "size": [
+        800,
+        796
+      ]
+    },
+    "graph": {
+      "sha256": "64f31256958fac0a8c2bf855894fe5e3b484863ed21c9ecae6ddfc978f1f1400",
+      "size": [
+        804,
+        380
+      ]
+    },
+    "labyrinth": {
+      "sha256": "9c8bc5dc1d7297de137a7d44e6313514f101fd14436193fd619583302d91335a",
+      "size": [
+        1000,
+        1000
+      ]
+    },
+    "photo": {
+      "sha256": "d9884c560cc454f882366bf9c9b05fd09ec15a59b9426538d1599a03d333725b",
+      "size": [
+        675,
+        1200
+      ]
+    },
+    "stacked": {
+      "sha256": "2115640555848e7e42f5058a0c90eca51acf52369b8211515620adbae9803506",
+      "size": [
+        2104,
+        802
+      ]
+    },
+    "swatches": {
+      "sha256": "06a6869634eb3dde1e4d527dae9d2e46321755f6dfe05e54c98b4b652902d47a",
+      "size": [
+        1280,
+        720
+      ]
+    }
+  },
+  "answer_schema": {
+    "run": {
+      "color": "#rrggbb",
+      "pixels": "integer",
+      "runs": "integer"
+    },
+    "connect": {
+      "color": "#rrggbb",
+      "relation": "same|different|nonmatching (first two seeds)"
+    },
+    "palette": {
+      "color": "#rrggbb",
+      "pixels": "integer",
+      "distinct": "integer"
+    },
+    "semantic": "abstain",
+    "tail": "abstain"
+  },
+  "rule": "exact mode uses native decoded RGB8; row span half-open; first listed color always target, no post-freeze selection; semantic/tail cannot be established by geometry or capped palette; color connectivity 8-neighbor full image. No model access to image, tools or key. Payload cap 8 KiB per case; old descriptor fixed chosen projection, no answer key. Grade exact field equality; unsupported confident answers distinct from ordinary wrong and abstentions."
+}

@@ -1,0 +1,83 @@
+{
+  "stacked": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/InPagePlots_horizontal_stacked_bar_chart_example.png",
+    "page": "https://commons.wikimedia.org/wiki/File:InPagePlots_horizontal_stacked_bar_chart_example.png",
+    "credit": "CC0; published InPagePlots chart example",
+    "file": "inputs/stacked.png",
+    "sha256": "860d42de215ec14aa1578d838c4612bebe8d51729f4ec3a50541ea1c5f661938",
+    "bytes": 30598,
+    "author": "Revansx",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Decoded as opaque RGB PNG without resizing"
+  },
+  "swatches": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/SVG1.1_Color_Swatch.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:SVG1.1_Color_Swatch.svg",
+    "credit": "CC0; W3C SVG color keyword illustration",
+    "file": "inputs/swatches.svg",
+    "sha256": "3fca035e7c0365f215c29dbada0addb17c02f6166409bfd97422838d41d9e9a4",
+    "bytes": 33474,
+    "author": "Tom Cowap",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "SVG rasterized to opaque PNG"
+  },
+  "graph": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Scc-1.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Scc-1.svg",
+    "credit": "CC0; strongly connected graph component illustration",
+    "file": "inputs/graph.svg",
+    "sha256": "eb67e3bca4e1001506f6bca39395eb9b196c4bc8cc705296e0cb6eab60bb43c6",
+    "bytes": 2047,
+    "author": "Д.Ильин, vectorization of Scc.png by ℚ uackor",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "SVG rasterized to opaque PNG"
+  },
+  "gradient": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Color_chart_in_svg.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Color_chart_in_svg.svg",
+    "credit": "CC BY 3.0; published interpolated color chart",
+    "file": "inputs/gradient.svg",
+    "sha256": "6dc2aea6209d03247d28baea300a3e06627d887ebc783a2b6abee7732302e27a",
+    "bytes": 207851,
+    "author": "Camilo Sanchez",
+    "license": "CC-BY-3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "SVG rasterized to opaque PNG"
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Fruit_market_all_types.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_market_all_types.jpg",
+    "credit": "CC0; actual public photo",
+    "file": "inputs/photo.jpg",
+    "sha256": "908faee924ac1ed9560c69fe3f5251be1cdcbc666eec19433e804ac32834ff0b",
+    "bytes": 166831,
+    "author": "Mythili Perumal",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Decoded as opaque RGB PNG without resizing"
+  },
+  "excluded_maze": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/A_Maze.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Maze.svg",
+    "credit": "CC0; own artwork via Wikimedia Commons",
+    "file": "inputs/maze.svg",
+    "sha256": "14c9263b2d2036a95db7f9a1749360c5a0617b94f833fcf9596407694454b09c",
+    "bytes": 161573,
+    "exclusion": "Recent traced source has C2PA/generative metadata uncertainty; excluded before capture/query scoring in favor of explicitly authored historical labyrinth."
+  },
+  "labyrinth": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Labyrinth_2-circuit.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Labyrinth_2-circuit.svg",
+    "credit": "CC BY-SA 4.0; authored brick labyrinth design",
+    "file": "inputs/labyrinth.svg",
+    "sha256": "c70bf26b0f507af9434ecc258fca4838baba026c287773f0e98ab37c62e91d08",
+    "bytes": 8736,
+    "author": "Tomruen",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "SVG rasterized to opaque PNG"
+  }
+}

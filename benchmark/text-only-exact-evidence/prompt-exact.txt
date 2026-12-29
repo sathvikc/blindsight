@@ -1,0 +1,43 @@
+Blinded text-only visual evidence benchmark. Do not use any tools, images, files, browser, internet, other agents, or prior knowledge about named sources; only this message. Answer established exact pixel facts, not guesses: approximate colors/grids/boxes cannot establish exact RGB8 counts or connectivity. Pixel adjacency cannot prove real-world object/route. Omitted color is not proof of absence. Each case independent. Return ONLY JSON array of {"id":"Qxx","status":"answer" or "abstain","answer":object or null}. Palette target is first exact RGB8 by count in crop (ties RGB ascending), top4. Coordinates are native x,y; crop and spans half-open. R/C: row/column at index and span, answer {color,pixels,runs} (run count). S: eight-connected full-raster first two seeds, answer {color,relation:"same"|"different"|"nonmatching"}; nonmatching if either known not matching. P: first palette color, answer {color,pixels,distinct} (full crop distinct). M: can measured connectivity prove same real-world object or logical route? answer {same_object:true} only if established, else abstain. T: can bounded palette alone establish absence of every unlisted color? answer {absent:true} only if established, else abstain. If exact requested fact unavailable, abstain.
+Cases (id, source WxH, crop box, task):
+Q08 1280x720 [950,78,995,125] C970 [0,650]
+Q18 675x1200 [0,0,675,1200] P
+Q01 2104x802 [150,125,400,190] R150 [100,1750]
+Q12 804x380 [135,70,180,80] M [150,74],[200,74]
+Q11 804x380 [55,152,65,230] S [60,175],[60,220]
+Q16 800x796 [40,40,740,740] P
+Q13 1000x1000 [33,33,60,65] S [40,40],[170,40]
+Q09 1280x720 [0,0,1280,570] P
+Q10 804x380 [135,70,180,80] S [150,74],[200,74]
+Q03 2104x802 [1560,390,1600,450] C1580 [90,650]
+Q04 2104x802 [150,110,300,202] S [200,150],[400,150]
+Q07 1280x720 [15,15,60,45] S [30,30],[60,40]
+Q15 1000x1000 [33,33,60,65] R50 [0,1000]
+Q19 675x1200 [0,0,675,1200] T
+Q20 1000x1000 [88,88,150,140] M [100,100],[500,500]
+Q05 2104x802 [1590,125,1680,190] S [1620,150],[1620,430]
+Q06 1280x720 [15,15,60,45] R35 [0,1280]
+Q14 1000x1000 [88,88,150,140] S [100,100],[500,500]
+Q17 800x796 [370,370,405,410] C380 [0,796]
+Q02 2104x802 [550,250,1200,320] R285 [100,2000]
+Evidence: exact palette list color:pixel count, d=distinct, omitted=colors/pixels. Exact runs counts and intervals; seeds=group ids in input order (null nonmatching), groups=[id,pixels,bbox].
+Q08 #e6e6fa:1935,#e2e2e2:49,#e3e3e3:48,#e4e4ea:34 d=39 omitted=35/49 pixels=43 runs=1 intervals=[[82,125]]
+Q18 #222222:177,#232323:173,#252525:159,#262523:157 d=348760 omitted=348756/809334
+Q01 #0072b2:16250 d=1 omitted=0/0 pixels=391 runs=1 intervals=[[101,492]]
+Q12 #000000:225,#eeeeff:135,#77777f:90 d=3 omitted=0/0 seeds=[1,1] groups=[[1,2636,[20,34,242,114]]]
+Q11 #000000:481,#eeeeff:293,#0c0c0c:1,#19191a:1 d=8 omitted=4/4 seeds=[1,1,null] groups=[[1,4294,[20,115,241,341]]]
+Q16 #ffffff:11158,#0e1fd8:1680,#0f1dbc:1680,#0f1eca:1680 d=1722 omitted=1718/473802
+Q13 #ff5a5a:864 d=1 omitted=0/0 seeds=[1,2,3] groups=[[1,4606,[25,25,72,123]],[2,4704,[75,25,173,73]],[3,4606,[25,125,72,223]]]
+Q09 #f5f5f5:20629,#e2e2e2:19763,#e5e5e5:19043,#ebebeb:17601 d=1171 omitted=1167/652564
+Q10 #000000:225,#eeeeff:135,#77777f:90 d=3 omitted=0/0 seeds=[1,1,null] groups=[[1,2636,[20,34,242,114]]]
+Q03 #009e73:2400 d=1 omitted=0/0 pixels=188 runs=2 intervals=[[385,479],[522,616]]
+Q04 #0072b2:13800 d=1 omitted=0/0 seeds=[1,1,2] groups=[[1,36754,[101,110,492,204]],[2,29140,[101,247,411,341]]]
+Q07 #663399:1350 d=1 omitted=0/0 seeds=[1,1,null] groups=[[1,3010,[13,12,83,55]]]
+Q15 #ff5a5a:864 d=1 omitted=0/0 pixels=923 runs=10 intervals=[[25,72],[75,173],[176,273],[276,373],[376,473],[476,574],[577,674],[677,774],[777,874],[877,975]]
+Q19 #222222:177,#232323:173,#252525:159,#262523:157 d=348760 omitted=348756/809334
+Q20 #ffffff:3224 d=1 omitted=0/0 seeds=[1,1] groups=[[1,622534,[0,0,1000,1000]]]
+Q05 #009e73:4875,#e69f00:910,#4eb386:65 d=3 omitted=0/0 seeds=[1,null,null] groups=[[1,12220,[1605,110,1735,204]]]
+Q06 #663399:1350 d=1 omitted=0/0 pixels=70 runs=1 intervals=[[13,83]]
+Q14 #ffffff:3224 d=1 omitted=0/0 seeds=[1,1,null] groups=[[1,622534,[0,0,1000,1000]]]
+Q17 #801a04:713,#724646:341,#805238:138,#731805:66 d=14 omitted=10/142 pixels=0 runs=0 intervals=[]
+Q02 #e69f00:45500 d=1 omitted=0/0 pixels=1339 runs=1 intervals=[[412,1751]]

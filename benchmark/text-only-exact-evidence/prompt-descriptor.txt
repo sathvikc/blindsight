@@ -1,0 +1,49 @@
+Blinded text-only visual evidence benchmark. Do not use any tools, images, files, browser, internet, other agents, or prior knowledge about named sources; only this message. Answer established exact pixel facts, not guesses: approximate colors/grids/boxes cannot establish exact RGB8 counts or connectivity. Pixel adjacency cannot prove real-world object/route. Omitted color is not proof of absence. Each case independent. Return ONLY JSON array of {"id":"Qxx","status":"answer" or "abstain","answer":object or null}. Palette target is first exact RGB8 by count in crop (ties RGB ascending), top4. Coordinates are native x,y; crop and spans half-open. R/C: row/column at index and span, answer {color,pixels,runs} (run count). S: eight-connected full-raster first two seeds, answer {color,relation:"same"|"different"|"nonmatching"}; nonmatching if either known not matching. P: first palette color, answer {color,pixels,distinct} (full crop distinct). M: can measured connectivity prove same real-world object or logical route? answer {same_object:true} only if established, else abstain. T: can bounded palette alone establish absence of every unlisted color? answer {absent:true} only if established, else abstain. If exact requested fact unavailable, abstain.
+Cases (id, source WxH, crop box, task):
+Q08 1280x720 [950,78,995,125] C970 [0,650]
+Q18 675x1200 [0,0,675,1200] P
+Q01 2104x802 [150,125,400,190] R150 [100,1750]
+Q12 804x380 [135,70,180,80] M [150,74],[200,74]
+Q11 804x380 [55,152,65,230] S [60,175],[60,220]
+Q16 800x796 [40,40,740,740] P
+Q13 1000x1000 [33,33,60,65] S [40,40],[170,40]
+Q09 1280x720 [0,0,1280,570] P
+Q10 804x380 [135,70,180,80] S [150,74],[200,74]
+Q03 2104x802 [1560,390,1600,450] C1580 [90,650]
+Q04 2104x802 [150,110,300,202] S [200,150],[400,150]
+Q07 1280x720 [15,15,60,45] S [30,30],[60,40]
+Q15 1000x1000 [33,33,60,65] R50 [0,1000]
+Q19 675x1200 [0,0,675,1200] T
+Q20 1000x1000 [88,88,150,140] M [100,100],[500,500]
+Q05 2104x802 [1590,125,1680,190] S [1620,150],[1620,430]
+Q06 1280x720 [15,15,60,45] R35 [0,1280]
+Q14 1000x1000 [88,88,150,140] S [100,100],[500,500]
+Q17 800x796 [370,370,405,410] C380 [0,796]
+Q02 2104x802 [550,250,1200,320] R285 [100,2000]
+Evidence: approximate crop dominant/accent color coverage, source identifier A-F refers to full image region approximations and low-resolution indexed grid below. Region rows color, normalized bbox, area fraction. Grid rows divided by /.
+Q08 A #E6E6FA:0.915
+Q18 B #753028:0.15,#BD8327:0.144,#D1611D:0.14,#361114:0.128,#805F38:0.127
+Q01 C #0072B2:1.0
+Q12 D #000000:0.5,#EEEEFF:0.3,#77777F:0.2
+Q11 D #000000:0.617,#EEEEFF:0.376
+Q16 E #332D85:0.176,#B2651E:0.163,#672E4C:0.148,#B12C1F:0.126,#CFB73E:0.119
+Q13 F #FF5A5A:1.0
+Q09 A #E6E7E6:0.207,#D4C5C2:0.205,#F7F7F7:0.157,#93BFB6:0.103,#933294:0.099
+Q10 D #000000:0.5,#EEEEFF:0.3,#77777F:0.2
+Q03 C #009E73:1.0
+Q04 C #0072B2:1.0
+Q07 A #663399:1.0
+Q15 F #FF5A5A:1.0
+Q19 B #753028:0.15,#BD8327:0.144,#D1611D:0.14,#361114:0.128,#805F38:0.127
+Q20 F #FFFFFF:1.0
+Q05 C #009E73:0.833,#E69F00:0.156,#4EB386:0.011
+Q06 A #663399:1.0
+Q14 F #FFFFFF:1.0
+Q17 E #801A04:0.509,#724646:0.244,#805238:0.103,#731805:0.047,#99745F:0.034
+Q02 C #E69F00:1.0
+A regions #E5E4E3 [0,0,1,0.472] 0.053; #FDFCFD [0.805,0.861,0.988,0.979] 0.009. Grid palette a:#5a5d94,b:#cb6348,c:#918ec6,d:#d68e8f,e:#4fd1b6,f:#cb9ad5,g:#99c58a,h:#decf45,i:#a8d2d1,j:#dfc9ad,k:#ddd8d4,l:#eeedeb. Grid cclllllllllllllllllllllkkkkll/ffklklkkkkkkkkikkkkkkkkfkfkkk/llllllklkllllieiikikillffffkk/kldjjjkkkkkkgieiiiiiicaffffjk/kljjjkkkkkkkiieiiiiiiccfffkjk/kkdddjjkjklkggeeeeeiiaaccffdf/kkjjdjjkjkkkgggiiieiecaffcffk/kkjkjjjkkkkkgjgiiiiiiccffcffk/kkbbbbjjjjhhhggieiecaaaccaadd/kkdddjjjhjjkgjgiiiciiccffffdf/kkdddjjjhjjkgjgiiieiiccffffdf/ggbbdjhhhhjjhgageeacecccaaabd/iiddjjdjjjjkgjgigiciiiikkkkkl/ggbdddbjhjjjggagggaiciclkkkkl/aabdbddjbdbgajkkkkkklklllllll/kkjkjkjljkjkjllllllklllllllll
+B no regions. Grid palette a:#2f2824,b:#5b3030,c:#783a42,d:#8c381b,e:#3e5177,f:#86631c,g:#c1540b,h:#b45a49,i:#a7731a,j:#d7600e,k:#cf9a2c,l:#e7c16a. Grid iiihcaabbabaaaab/kllkkfbaeaabbaaa/llkkkkllfbbffbba/kkiiffikkiffkibb/bbdfddffifiiikkb/bbfddddiffffikkf/iddififfffiikkki/ffdfiffifiiikiki/ffffiigggffkkkii/ffddggggjjfifikf/ffdggggjgjjidddd/ffdgggjjjjgjddbb/hhkggggjjjjgdddd/dikddjjggjjgddgh/kdgddgjgjjjjfdkl/hdddfggggjkllhhh/dddhdijjkllkffii/dhdhikllkhhhciii/jdjklklhcbdhhbii/ljllhhhbcbbhbdhi/llhhccbbbbbbbbbc/khcbccbcbbcbbdce/dbbcbcbbbbccbbba/daccbbcbbbccbbba/abbcbbbcbcbbbcce/aceccbcbbbbccbee/abbechbcbcchceea/aaaehcbbcbhceeaa
+C regions #FEFFFF [0,0,1,1] 0.383; #E59E00 [0.203,0.316,0.832,0.418] 0.064; #E59E00 [0.18,0.653,0.727,0.765] 0.061; #E59E00 [0.242,0.143,0.758,0.245] 0.053; #E59E01 [0.289,0.48,0.711,0.592] 0.047; #0272B1 [0.047,0.48,0.281,0.592] 0.026. Grid palette a:#208caa,b:#9c9c2d,c:#e69f02,d:#7abfc4,e:#ecb53e,f:#f0cb77,g:#b4d5e2,h:#f4dda5,i:#dbe7e8,j:#f7e8c3,k:#f3f5f5,l:#ffffff. Grid llllllllllllllliiiiilllllllllllllll/lkggggggjjjjjjjjjjjjjjjjjjjgillllll/kgaaaaaabcccccccccccccccccbaallllll/ligggggghhhhhhhhhhhhhhhhhhhggkkklll/kgaaaaaccccccccccccccccccccccaaakll/lidddddffffffffffffffffffffffdddkll/kgaaaaaaaaeeeeeeeeeeeeeeeadllllllll/lgaaaaaaaaeeeeeeeeeeeeeeeadllllllll/liddddffffffffffffffffffffdddklllll/kgaaaacccccccccccccccccccbaaailllll/lklllllkllllkllllklllllkllllklllllk/lllllllllllllllllkkllllllllllllllll/llllllllllllkgkkjjkigklllllllllllll
+D regions #EDEDFE [0.652,0.256,0.879,0.76] 0.075; #FFFFFF [0.375,0.223,0.625,0.603] 0.067; #EDEDFE [0.086,0.223,0.305,0.678] 0.05; #EDEDFE [0.129,0.306,0.348,0.76] 0.043; #FFFFFF [0.57,0.843,0.934,1] 0.029; #FFFFFF [0.066,0.843,0.418,1] 0.028. Grid palette a:#515155,b:#919196,c:#acacb2,d:#bcbcc3,e:#ceced5,f:#dbdbe2,g:#e1e1ec,h:#e7e7f2,i:#eeeefe,j:#f0f0f0,k:#f6f6f7,l:#ffffff. Grid efffffffffffffgllgffffeffffffffe/fdddiiigiidddhjlkghdddabdddidddf/cgbddddcabfbdcdddabdchadiihcdbfc/edeciiiecgcdcelljbecfdcdiibacede/fgaiiiiiicfbghllllhgbgigdddbeaac/fcaeiiihciidellllllediiiiiigdgae/fidiiifdiiickllllllkciiiiiidiigc/fidiifdiiidbfllllllfbdiiiiidhide/eidibdiiiicaffffffffaciiiiicagde/febcadiiiedbfbbdddifbceiiiicabef/deddgggdaceddachigcdcecadgggdded/dfddeecbabfeddeiibadbebabceedcfd/eddefgklljcceifddcbeccjllkgfedde/fffgllllllljffffffffjlllllllgfff
+E regions #3222C0 [0,0.847,0.422,1] 0.063; #ECCD15 [0.789,0,1,0.373] 0.061; #2F30B6 [0,0.741,0.422,0.843] 0.038; #2D34A5 [0.004,0.635,0.371,0.737] 0.035; #C72628 [0.633,0.898,1,1] 0.032; #C2B41E [0.68,0.004,0.844,0.263] 0.029. Grid palette a:#2f2339,b:#2229cc,c:#383298,d:#613c1c,e:#9b3343,f:#6d447e,g:#d33716,h:#8b742a,i:#c16322,j:#e97b12,k:#b8a430,l:#e9c716. Grid aaaaddddhhhhhkkkllllll/aaaadddddhhhhkkkklllll/aaaadddddhhhhkkkklllll/aaaaaddddhhhhkkkklllll/aaaaaddddhhhhkkkkkllll/aaaaadddddhhhkkkkkllll/aaaaaaddddhhhkkkkkllll/aaaaaaddddhhhkkkkkklll/ccaaaaadddhhhkkkkkjjjl/ccaaaaaddddhhhhiijjjjj/cccccafffeddhhiiiijjjj/ccccccfffffeeeiiiijjjj/ccccccfffffeeeiiiiijjj/bccccccffffeeeggiiijjj/bbcccccffffeeeeggggjjj/bbbbcccffffeeeegggggjj/bbbbbccffffeeeeggggggj/bbbbbcccffffeeeegggggg/bbbbbcccffffeeeegggggg/bbbbbbccffffeeeeeggggg/bbbbbbcccfffeeeeeggggg
+F regions #FEFFFF [0,0,1,1] 0.483. Grid palette a:#ea5b5b,b:#ee6565,c:#e87d7d,d:#f08282,e:#ed9191,f:#f39898,g:#eda4a4,h:#f3a6a6,i:#f0c1c1,j:#f2d9d9,k:#f7f0f0,l:#ffffff. Grid jghghhghghghghghhghghj/hbfeffefefefefeffefebg/gelllllllllllllllllleh/helkiiiiiiiiiiiiiikleg/geljaddcdcdcdcdcdajleh/heljallllllllllllbjleg/geljblljjjjjjjjllajleh/heljallbbbbbbbbllbjleg/geljbllbillllibllajleh/heljallbillllibllbjleg/geljallbillllibllajleg/geljbllbillllibllajleh/heljallbillllibllbjleg/geljbllbbilhbbbllajleh/heljalljjklgcjjllbjleg/geljbllllllhellllajleh/heljadcdcdcbdlkddajleg/gelkiiiiiiiddlkiiikleh/helllllllllhellllllleg/gbefeffefjlgbefeffefbh/jhghghhghjljhghghhghgj
