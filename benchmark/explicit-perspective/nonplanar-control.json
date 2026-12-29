@@ -1,0 +1,24 @@
+{
+  "synthetic_nonprojective_geometry_only": true,
+  "same_outer_corners": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      999.0,
+      0.0
+    ],
+    [
+      999.0,
+      1399.0
+    ],
+    [
+      0.0,
+      1399.0
+    ]
+  ],
+  "sample_points": 441,
+  "known_center_shift_px": 35.0,
+  "four_corner_inverse_does_not_restore_interior": true
+}
