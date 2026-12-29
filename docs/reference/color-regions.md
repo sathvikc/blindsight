@@ -21,10 +21,27 @@ MCP: call `measure_color_regions` with `{"source":"chart.png","color":"#002b5c",
 
 [CDC Data Brief 562 Figure 2](https://www.cdc.gov/nchs/images/databriefs/561-570/db562-fig2.png) is a 975 × 675 PNG with three dark navy bars and a navy legend swatch. The exact query above returned **37,620 matching pixels across four components**. The four half-open boxes were `[276,86,300,98]`, `[116,217,167,481]`, `[404,220,456,481]` and `[693,283,745,481]`. The small first component is the legend! This is why a color component count is not a count of bars or objects. It cannot infer the data values.
 
+## Measure only part of the image
+
+Use normalized native source edges (left, top, right, bottom):
+
+```python
+plot = measure_color_regions("chart.png", "#002b5c",
+                             crop=(90/975, 130/675, 940/975, 484/675))
+```
+
+```sh
+blindsight chart.png --measure-color '#002b5c' --crop 0.092308 0.192593 0.964103 0.717037 -f json
+```
+
+Give MCP the same four numbers as a `crop` array. On the CDC chart above, this measures 37,332 navy pixels in the plot, excluding the legend. The original image is not changed or exported.
+
+The edges round to integer pixels (nearest, ties to even); the rounded box must be at least one pixel wide and high. `image_size` and `matched_fraction` use the cropped rectangle, and all component boxes are local to it. The result's `coordinate_frame` is `crop-local-decoded-image-pixel-edges`, and `region` contains the original width, original height and actual half-open pixel box. Add its left/top offsets to map a local pixel box back to the source. Cropping can split one connected component into several. Original source limits and format restrictions still apply; abstentions are unchanged.
+
 ## What the result means
 
 - `color`: supplied six-digit RGB hex. `tolerance` (default 0, integer 0–255) matches pixels whose **each** decoded RGB channel differs by no more than that number. This is not perceptual color distance.
-- `matched_pixels`, `matched_fraction`: exact matching pixel count and its share of the whole decoded image. `components` counts all eight-neighbor connected sets, including diagonal contacts. `eligible_components` counts those with at least `min_pixels` (default 1). Changing the minimum only filters the region list, never raw counts.
+- `matched_pixels`, `matched_fraction`: exact matching pixel count and its share of the measured image or crop. `components` counts all eight-neighbor connected sets, including diagonal contacts. `eligible_components` counts those with at least `min_pixels` (default 1). Changing the minimum only filters the region list, never raw counts.
 - `regions`: each has half-open `box_pixels` [left, top, right, bottom], normalized `bbox` and exact matching `pixels` count. A box can contain nonmatching pixels, other components or holes. The list is sorted by top, left, bottom, right and pixel count.
 - `status`: `measured` when pixels match (even if the list is filtered to empty), `no_match` when none match, `component_cap` when over 128 eligible components (exact counts still provided, **no boxes and `regions_complete:false`**), or `abstain` when the input cannot be measured (counts null, no regions). No semantic absence is inferred.
 

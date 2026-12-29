@@ -11,6 +11,7 @@ from PIL import Image
 
 from .animation import animation_abstention_reason
 from .context import gray16_png_rgb, has_alpha_data, load_measured_source, visual_rgba
+from .crop_extraction import SourceError, resolve_crop_box, validate_crop
 
 try:
     import cv2
@@ -90,16 +91,22 @@ def _measure(rgb: np.ndarray, color: tuple[int, int, int], tolerance: int,
 
 
 def measure_color_regions(source: str | PathLike[str], color: str, *,
-                          tolerance: int = 0, min_pixels: int = 1) -> dict[str, Any]:
+                          tolerance: int = 0, min_pixels: int = 1,
+                          crop: tuple[float, float, float, float] | list[float] | None = None
+                          ) -> dict[str, Any]:
     """Count matching decoded RGB pixels and list their 8-connected regions.
 
     Local still PNG/JPEG/GIF/WebP only; transparent pixels are composited on
     white. No profile conversion, EXIF transform or resampling. Tolerance is
     inclusive maximum per-channel difference. Components are pixel sets, not
     objects. Min size filters only the list; a cap withholds every box but
-    retains exact occupancy and component counts.
+    retains exact occupancy and component counts. Optional crop edges are
+    normalized to the native decoded source; geometry and fraction are local
+    to the rounded pixel box. Original source limits still apply.
     """
     color, channels = _options(color, tolerance, min_pixels)
+    if crop is not None:
+        crop = validate_crop(crop)
     if cv2 is None:
         raise RuntimeError("color-region query requires OpenCV")
     file = Path(source)
@@ -138,7 +145,19 @@ def measure_color_regions(source: str | PathLike[str], color: str, *,
             visual = gray16_png_rgb(im)
             if visual is None:
                 visual = im.convert("RGB")
-        result = _measure(np.asarray(visual), channels, tolerance, min_pixels)
+        rgb = np.asarray(visual)
+        if crop is not None:
+            try:
+                box = resolve_crop_box(crop, w, h, min_side=1)
+            except SourceError as exc:
+                raise ValueError(str(exc)) from None
+            x0, y0, x1, y1 = box
+            rgb = rgb[y0:y1, x0:x1]
+            base["image_size"] = [x1-x0, y1-y0]
+            base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
+            base["region"] = {"original_width": w, "original_height": h,
+                              "box_pixels": list(box)}
+        result = _measure(rgb, channels, tolerance, min_pixels)
     return {**base, **result}
 
 
@@ -149,6 +168,10 @@ def render_color_regions(result: dict[str, Any]) -> str:
     if result["status"] == "abstain":
         lines.append("reason: " + result["reason"])
     else:
+        if "region" in result:
+            region = result["region"]
+            lines.append(f"native source: {region['original_width']}x{region['original_height']}; "
+                         f"crop pixels: {region['box_pixels']}; region boxes are crop-local")
         w, h = result["image_size"]
         lines += [f"image: {w}x{h}; matched pixels: {result['matched_pixels']}/{w*h} "
                   f"({result['matched_fraction']:.2%})",

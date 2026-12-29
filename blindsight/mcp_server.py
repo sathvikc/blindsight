@@ -316,6 +316,7 @@ _TOOLS: list[dict[str, Any]] = [
             "Count decoded native RGB8 pixels matching a supplied color and "
             "list their 8-connected regions. Local still PNG/JPEG/GIF/WebP. "
             "White canvas for alpha; inclusive maximum channel tolerance. "
+            "Optional normalized native crop; returned geometry is crop-local. "
             "Component cap withholds all boxes but keeps exact counts. "
             "Not semantic object counts, geographic areas or chart values."
         ),
@@ -326,6 +327,9 @@ _TOOLS: list[dict[str, Any]] = [
                 "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"},
                 "tolerance": {"type": "integer", "minimum": 0, "maximum": 255, "default": 0},
                 "min_pixels": {"type": "integer", "minimum": 1, "maximum": 4000000, "default": 1},
+                "crop": {"type": "array", "items": {"type": "number", "minimum": 0, "maximum": 1},
+                         "minItems": 4, "maxItems": 4,
+                         "description": "Native normalized edges [x0,y0,x1,y1]; original source caps apply."},
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "color"],
@@ -712,16 +716,17 @@ def _tool_measure_viewport_overlap(args: dict[str, Any], *, native=False) -> str
 
 
 def _tool_measure_color_regions(args: dict[str, Any], *, native=False) -> str | dict:
-    if set(args) - {"source", "color", "tolerance", "min_pixels", "format"}:
-        raise SourceError("measure_color_regions accepts only source, color, tolerance, min_pixels and format")
+    if set(args) - {"source", "color", "tolerance", "min_pixels", "crop", "format"}:
+        raise SourceError("measure_color_regions accepts only source, color, tolerance, min_pixels, crop and format")
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")
+    crop = validate_crop(args["crop"]) if "crop" in args else None
     source = args["source"]
     if not isinstance(source, str) or not os.path.isfile(source):
         raise SourceError("source must be an existing local image file")
     result = measure_color_regions(source, args["color"], tolerance=args.get("tolerance", 0),
-                                   min_pixels=args.get("min_pixels", 1))
+                                   min_pixels=args.get("min_pixels", 1), crop=crop)
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_regions(result)
 
 

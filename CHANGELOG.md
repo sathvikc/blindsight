@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.34.0] — Unreleased
+
+### Added
+
+- Measure an explicit color inside a normalized native-image crop from Python, CLI and MCP without exporting a separate image. Counts, fractions and component boxes describe the crop; the result includes its actual source pixel bounds. Original source limits and default whole-image results are unchanged.
+
 ## [0.33.1] — Unreleased
 
 ### Fixed

@@ -97,7 +97,7 @@ Use `blindsight demo.webp --frame-index 3 -f json`, or `extract("demo.gif", fram
 
 ## Find pixels of a specified color
 
-Use `blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f json` or `measure_color_regions("chart.png", "#002b5c", min_pixels=16)`. Exact decoded RGB pixel counts and 8-connected component bounds, not chart values or object counts. [Contract and limits](../reference/color-regions.md).
+Use `blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f json` or `measure_color_regions("chart.png", "#002b5c", min_pixels=16)`. Add `--crop x0 y0 x1 y1` (normalized native source edges) to measure a region directly. Exact decoded RGB pixel counts and 8-connected component bounds, not chart values or object counts. [Contract and limits](../reference/color-regions.md).
 
 ## Profile-managed colors
 

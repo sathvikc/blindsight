@@ -71,6 +71,17 @@ def validate_crop(crop):
     return coords
 
 
+def resolve_crop_box(crop, w: int, h: int, *, min_side: int) -> tuple[int, int, int, int]:
+    """Round validated normalized edges and require a nonempty pixel region."""
+    x0, y0, x1, y1 = crop
+    box = (round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h))
+    if box[2] - box[0] < min_side or box[3] - box[1] < min_side:
+        raise SourceError(
+            f"region {crop} is smaller than {min_side}x{min_side} pixels of this "
+            f"{w}x{h} image — widen it")
+    return box
+
+
 def _remove_if_exists(path):
     if os.path.exists(path):
         os.unlink(path)
@@ -138,12 +149,7 @@ def extract_resolved(path, label, selected, codes_backend, runner, *, data=None,
                             raise ValueError("display transform dimensions do not match source orientation")
                     else:
                         w, h = img.size
-                    box = (round(x0 * w), round(y0 * h),
-                           round(x1 * w), round(y1 * h))
-                    if box[2] - box[0] < 4 or box[3] - box[1] < 4:
-                        raise SourceError(
-                            f"region {crop} is smaller than 4x4 pixels of this "
-                            f"{w}x{h} image — widen it")
+                    box = resolve_crop_box(crop, w, h, min_side=4)
                     if profile is not None or display:
                         region = raster.crop(box)
                         del raster

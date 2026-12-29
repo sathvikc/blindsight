@@ -235,3 +235,132 @@ def test_gray16_query_trns_still_refused(tmp_path):
                   +chunk(b"IEND",b""))
     with pytest.raises(ValueError,match="16-bit PNG transparency"):
         measure_color_regions(p,"#ffffff")
+
+
+def test_crop_uses_local_geometry_and_splits_components(tmp_path):
+    a = np.full((16, 16, 3), 255, np.uint8)
+    a[2:14, 2:4] = a[2:14, 12:14] = a[12:14, 2:14] = (1, 2, 3)
+    p = save(tmp_path, Image.fromarray(a))
+    full = measure_color_regions(p, "#010203")
+    assert full["components"] == 1 and full["matched_pixels"] == 64
+    assert "region" not in full and full["coordinate_frame"] == "decoded-image-pixel-edges"
+    cropped = measure_color_regions(p, "#010203", crop=(0, 0, 1, 10/16), min_pixels=17)
+    assert cropped["image_size"] == [16, 10]
+    assert cropped["region"] == {"original_width": 16, "original_height": 16, "box_pixels": [0, 0, 16, 10]}
+    assert cropped["coordinate_frame"] == "crop-local-decoded-image-pixel-edges"
+    assert cropped["matched_pixels"] == 32 and cropped["matched_fraction"] == 32/160
+    assert cropped["components"] == 2 and cropped["eligible_components"] == 0
+    assert cropped["regions"] == [] and cropped["regions_complete"]
+    cropped = measure_color_regions(p, "#010203", crop=(1/16, 1/16, 15/16, 10/16))
+    assert cropped["regions"] == [
+        {"box_pixels": [1, 1, 3, 9], "bbox": [1/14, 1/9, 3/14, 1.0], "pixels": 16},
+        {"box_pixels": [11, 1, 13, 9], "bbox": [11/14, 1/9, 13/14, 1.0], "pixels": 16},
+    ]
+    assert cropped["exif_applied"] is False
+
+
+@pytest.mark.parametrize("crop", [True, [], (0, 0, 1), [0, 0, 1, 1, 1],
+    [True, 0, 1, 1], [0, 0, float("nan"), 1], [0, 0, float("inf"), 1],
+    [-.1, 0, 1, 1], [0, 0, 1.1, 1], [0.5, 0, .4, 1], [0, 1, 1, 1],
+    [0, "0", 1, 1]])
+def test_crop_invalid_before_source(tmp_path, crop):
+    with pytest.raises(ValueError, match="crop|region|must be a number"):
+        measure_color_regions(tmp_path/"missing.png", "#010203", crop=crop)
+
+
+def test_crop_rounding_one_pixel_and_zero_width(tmp_path):
+    p = save(tmp_path, Image.new("RGB", (5, 5), "red"))
+    result = measure_color_regions(p, "#ff0000", crop=[.3, .3, .6, .6])
+    assert result["image_size"] == [1, 1]
+    assert result["region"]["box_pixels"] == [2, 2, 3, 3]
+    assert result["matched_pixels"] == 1 and result["matched_fraction"] == 1
+    # Both 1.5 and 2.5 round to 2.
+    with pytest.raises(ValueError, match="smaller than 1x1"):
+        measure_color_regions(p, "#ff0000", crop=[.3, .3, .5, .6])
+
+
+def test_crop_keeps_abstention_and_source_caps(tmp_path):
+    for size in [(4097, 1), (2001, 2000)]:
+        p = save(tmp_path, Image.new("RGB", size, "white"))
+        assert measure_color_regions(p, "#ffffff", crop=(0, 0, .001, 1)) == measure_color_regions(p, "#ffffff")
+    p = tmp_path/"huge.bin"
+    with p.open("wb") as f:
+        f.truncate(32*1024*1024+1)
+    assert measure_color_regions(p, "#ffffff", crop=(0, 0, 1, 1)) == measure_color_regions(p, "#ffffff")
+    p = save(tmp_path, Image.new("RGB", (5, 5), "red"), name="unsupported.tiff")
+    assert measure_color_regions(p, "#ff0000", crop=(0, 0, 1, 1)) == measure_color_regions(p, "#ff0000")
+    p = save(tmp_path, Image.new("RGB", (5, 5), "red"), name="animated.gif",
+             save_all=True, append_images=[Image.new("RGB", (5, 5), "blue")], duration=50)
+    assert measure_color_regions(p, "#ff0000", crop=(0, 0, 1, 1)) == measure_color_regions(p, "#ff0000")
+
+
+def test_crop_cap_and_no_match_keep_region(tmp_path):
+    a = np.full((40,40,3), 255, np.uint8)
+    a[::2,::2] = 0
+    p = save(tmp_path, Image.fromarray(a))
+    crop = (0, 0, .75, .75)
+    d = measure_color_regions(p, "#000000", crop=crop)
+    assert d["status"] == "component_cap" and d["matched_pixels"] == d["components"] == 225
+    assert d["region"]["box_pixels"] == [0, 0, 30, 30] and d["regions"] == []
+    d = measure_color_regions(p, "#ff0000", crop=crop)
+    assert d["status"] == "no_match" and d["region"]["box_pixels"] == [0, 0, 30, 30]
+
+
+@pytest.mark.parametrize("kind", ["alpha", "gray16", "palette", "jpeg", "gif", "webp", "icc"])
+def test_crop_matches_manual_decoded_crop(tmp_path, kind):
+    if kind == "gray16":
+        p = save(tmp_path, Image.fromarray(np.arange(64,dtype=np.uint16).reshape(8,8)*1000))
+        color = "#808080"
+    elif kind == "palette":
+        im = Image.new("P",(8,8))
+        im.putpalette([255,0,0,0,255,0]+[0]*762)
+        im.paste(1,(4,0,8,8))
+        p = save(tmp_path, im, transparency=0)
+        color = "#ffffff"
+    elif kind == "alpha":
+        im = Image.new("RGBA",(8,8),(0,0,255,128))
+        im.paste((255,0,0,0),(0,0,4,8))
+        p = save(tmp_path,im)
+        color = "#7f7fff"
+    elif kind == "icc":
+        p = Path(__file__).resolve().parents[1]/"examples/icc-color/swapped.png"
+        color = "#990000"
+    else:
+        im = Image.new("RGB",(8,8),"red")
+        exif = Image.Exif(); exif[274] = 6
+        p = save(tmp_path, im, name="sample."+kind, **({"exif":exif} if kind == "jpeg" else {}))
+        with Image.open(p) as src:
+            color = "#%02x%02x%02x"%src.convert("RGB").getpixel((3,3))
+    with Image.open(p) as src:
+        w,h = src.size
+        box = (2,1,7,6)
+        manual = src.crop(box)
+        extra = {"transparency": src.info["transparency"]} if kind == "palette" else {}
+        manual.info.clear()
+        # For paletted sources retain their actual transparency key.
+        q = save(tmp_path, manual, name="manual.png", **extra)
+    direct = measure_color_regions(p,color,crop=(2/w,1/h,7/w,6/h))
+    assert direct.pop("region") == {"original_width":w,"original_height":h,"box_pixels":list(box)}
+    direct["coordinate_frame"] = "decoded-image-pixel-edges"
+    assert direct == measure_color_regions(q,color)
+
+
+def test_color_crop_cli_and_mcp(tmp_path, capsys, monkeypatch):
+    p = save(tmp_path, Image.new("RGB", (12,8), "red"))
+    args = {"source":str(p),"color":"#ff0000","crop":[.25,.25,.75,.75]}
+    expected = measure_color_regions(p, "#ff0000", crop=args["crop"])
+    cli = [str(p),"--measure-color","#ff0000","--crop",".25",".25",".75",".75"]
+    assert main([*cli,"-f","json"]) == 0
+    assert json.loads(capsys.readouterr().out) == expected
+    assert main(cli) == 0
+    assert "crop-local" in capsys.readouterr().out
+    assert main(["missing.png","--measure-color","#ff0000","--crop","nan","0","1","1"]) == 1
+    assert "x0 must be a number" in capsys.readouterr().err
+    def call(a):
+        return mcp_server.handle_message({"jsonrpc":"2.0","id":1,"method":"tools/call",
+          "params":{"name":"measure_color_regions","arguments":a}})["result"]
+    assert json.loads(call({**args,"format":"json"})["content"][0]["text"])==expected
+    assert call(args)["content"][0]["text"]==render_color_regions(expected)
+    for bad in (None, [0,0,0,1], [False,0,1,1]):
+        out = call({**args,"source":"missing.png","crop":bad})
+        assert out["isError"] and "existing local image file" not in out["content"][0]["text"]

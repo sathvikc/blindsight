@@ -81,6 +81,10 @@ def cases(tmp_path):
         ("measure_color_regions", {"source": local(blank), "color": "#010203"}),
         ("measure_color_regions", {"source": local(cap), "color": "#000000"}),
         ("measure_color_regions", {"source": local(gif), "color": "#000000"}),
+        ("measure_color_regions", {"source": local(blank), "color": "#ffffff", "crop": [.1, .2, .8, .9]}),
+        ("measure_color_regions", {"source": local(blank), "color": "#010203", "crop": [.1, .2, .8, .9]}),
+        ("measure_color_regions", {"source": local(cap), "color": "#000000", "crop": [0, 0, 1, 1]}),
+        ("measure_color_regions", {"source": local(gif), "color": "#000000", "crop": [0, 0, 1, 1]}),
     ]
 
 

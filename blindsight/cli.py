@@ -42,8 +42,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="map a normalized region using saved location/comparison JSON")
     pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="estimate reference-region geometry retained in a located query using saved JSON")
-    pair.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
-                      help="inspect a normalized region of the original analyzed image")
+    parser.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
+                      help="inspect or measure a normalized region of the original analyzed image")
     parser.add_argument("--map-direction", choices=DIRECTIONS, default=None,
                         help="mapping direction (default query_to_reference)")
     parser.add_argument("--map-crop", metavar="CROP_JSON",
@@ -118,7 +118,12 @@ def _write_result(rendered: str, output: str | None, fmt: str, label: str) -> in
 
 
 def main(argv: list[str] | None = None) -> int:
-    args = _build_parser().parse_args(argv)
+    parser = _build_parser()
+    args = parser.parse_args(argv)
+    if args.crop is not None and any(value is not None for value in (
+            args.locate_in, args.compare_to, args.find_occurrences_in, args.overlap_with,
+            args.map_region, args.measure_retention)):
+        parser.error("--crop is not allowed with pairwise or mapping operations")
 
     if args.measure_color is None and (args.color_tolerance is not None or args.color_min_pixels is not None):
         print("error: color options require --measure-color", file=sys.stderr)
@@ -172,7 +177,8 @@ def main(argv: list[str] | None = None) -> int:
         try:
             result = measure_color_regions(args.image, args.measure_color,
                 tolerance=0 if args.color_tolerance is None else args.color_tolerance,
-                min_pixels=1 if args.color_min_pixels is None else args.color_min_pixels)
+                min_pixels=1 if args.color_min_pixels is None else args.color_min_pixels,
+                crop=args.crop)
             rendered = json.dumps(result, indent=2) if args.format == "json" else render_color_regions(result)
         except Exception as exc:
             print(f"error: could not measure color pixels: {exc}", file=sys.stderr)

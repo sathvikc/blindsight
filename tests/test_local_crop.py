@@ -116,7 +116,7 @@ def test_crop_is_local_only(monkeypatch):
 @pytest.mark.parametrize("option", [
     ["--locate-in", "ref.png"], ["--compare-to", "ref.png"],
     ["--find-occurrences-in", "ref.png"], ["--overlap-with", "ref.png"],
-    ["--measure-color", "#ffffff"], ["--map-region", "0", "0", "1", "1"],
+    ["--map-region", "0", "0", "1", "1"],
     ["--measure-retention", "0", "0", "1", "1"],
 ])
 def test_cli_crop_disallows_other_operations_before_io(option, capsys):
