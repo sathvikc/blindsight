@@ -1,0 +1,249 @@
+{
+  "protocol": "Independent published Bootstrap outline/fill heart and OpenMoji 15.0.0 colored/black rocket (actual variant pairs), two real source families. Fixed separate source-derived controls invert invisible RGB under alpha0 or change alpha by64 modulo256 at first row-major partial pixel, plus exact equal and different size. Decoded RGBA equality after valid 8-bit palette expansion is not encoded byte/palette-index equality; visible comparison uses separately chosen opaque white, black, and #102030 canvas and integer source-over, no implicit matte or color-profile transform. Freeze before comparing. Existing native opaque operator must abstain on nonopaque original and incompatible dimensions. Manual composite is a new raster with explicit caller policy, no source cap/ICC/high-depth bypass. Raw RGBA and each visible canvas compared independently.",
+  "sources": {
+    "heart.svg": {
+      "url": "https://raw.githubusercontent.com/twbs/icons/v1.13.1/icons/heart.svg",
+      "sha256": "a05b737fb44a524cccf3ebdb6aef4f521a2d28741bf6c82c4d0525146e3341c0"
+    },
+    "heart-fill.svg": {
+      "url": "https://raw.githubusercontent.com/twbs/icons/v1.13.1/icons/heart-fill.svg",
+      "sha256": "2903966b0b1a314d61485658ec700fea9ac4b996621fbbc08117da1f35896b69"
+    },
+    "rocket-color.png": {
+      "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/15.0.0/color/72x72/1F680.png",
+      "sha256": "a40c3872efce3589934d53bc3382066dae511d718c8899a210c896b76d7438c1"
+    },
+    "rocket-black.png": {
+      "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/15.0.0/black/72x72/1F680.png",
+      "sha256": "c6c1bd1e70419efcbbbf857777505864ccb9fc4796db97d78e5467582fd146a5"
+    }
+  },
+  "inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+  "canvases": {
+    "white": [
+      255,
+      255,
+      255
+    ],
+    "black": [
+      0,
+      0,
+      0
+    ],
+    "theme": [
+      16,
+      32,
+      48
+    ]
+  },
+  "files": [
+    {
+      "id": "heart",
+      "path": "heart.png",
+      "sha256": "97bcac988228d32ba1af012403a68acacabba17c9ce8c6f1ca0197278cdb6489",
+      "raw_depth": 8,
+      "raw_color_type": 6,
+      "decoded_mode": "RGBA",
+      "size": [
+        128,
+        128
+      ],
+      "info_keys": [
+        "dpi",
+        "Software"
+      ]
+    },
+    {
+      "id": "heart-fill",
+      "path": "heart-fill.png",
+      "sha256": "1b869676099182468415c65eb7b9382331aa4575c7d5d398d56ba4f0c8a8544f",
+      "raw_depth": 8,
+      "raw_color_type": 6,
+      "decoded_mode": "RGBA",
+      "size": [
+        128,
+        128
+      ],
+      "info_keys": [
+        "dpi",
+        "Software"
+      ]
+    },
+    {
+      "id": "rocket-color",
+      "path": "rocket-color.png",
+      "sha256": "a40c3872efce3589934d53bc3382066dae511d718c8899a210c896b76d7438c1",
+      "raw_depth": 8,
+      "raw_color_type": 3,
+      "decoded_mode": "P",
+      "size": [
+        72,
+        72
+      ],
+      "info_keys": [
+        "transparency"
+      ]
+    },
+    {
+      "id": "rocket-black",
+      "path": "rocket-black.png",
+      "sha256": "c6c1bd1e70419efcbbbf857777505864ccb9fc4796db97d78e5467582fd146a5",
+      "raw_depth": 8,
+      "raw_color_type": 3,
+      "decoded_mode": "P",
+      "size": [
+        72,
+        72
+      ],
+      "info_keys": [
+        "transparency"
+      ]
+    },
+    {
+      "id": "heart-hidden",
+      "path": "heart-hidden.png",
+      "sha256": "c16e2b07993113fde3ae5a1476a1c87439256bc5c53640d6efa607c124fa2224",
+      "raw_depth": 8,
+      "raw_color_type": 6,
+      "decoded_mode": "RGBA",
+      "size": [
+        128,
+        128
+      ],
+      "info_keys": []
+    },
+    {
+      "id": "heart-alpha",
+      "path": "heart-alpha.png",
+      "sha256": "420957e1530c6ae72402857972e2bda1e5778d2c0867f9c73e9da4d09c025fdc",
+      "raw_depth": 8,
+      "raw_color_type": 6,
+      "decoded_mode": "RGBA",
+      "size": [
+        128,
+        128
+      ],
+      "info_keys": []
+    },
+    {
+      "id": "rocket-color-hidden",
+      "path": "rocket-color-hidden.png",
+      "sha256": "cd130404148992a60bc85b297f3c8063b018a4f0ea49bc63425855b5968e898d",
+      "raw_depth": 8,
+      "raw_color_type": 6,
+      "decoded_mode": "RGBA",
+      "size": [
+        72,
+        72
+      ],
+      "info_keys": []
+    },
+    {
+      "id": "rocket-color-alpha",
+      "path": "rocket-color-alpha.png",
+      "sha256": "e150ab2bf7f786dfa631187435f1da39028485adb6d0ce5c69eeeab411024aef",
+      "raw_depth": 8,
+      "raw_color_type": 6,
+      "decoded_mode": "RGBA",
+      "size": [
+        72,
+        72
+      ],
+      "info_keys": []
+    }
+  ],
+  "controls": [
+    {
+      "id": "heart-hidden",
+      "base": "heart",
+      "operation": "invert hidden RGB where alpha=0",
+      "pixel_count": 12976
+    },
+    {
+      "id": "heart-alpha",
+      "base": "heart",
+      "operation": "change only alpha of first row-major partial pixel by +64 modulo 256",
+      "pixel": [
+        30,
+        0
+      ],
+      "before": [
+        0,
+        0,
+        0,
+        25
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        89
+      ]
+    },
+    {
+      "id": "rocket-color-hidden",
+      "base": "rocket-color",
+      "operation": "invert hidden RGB where alpha=0",
+      "pixel_count": 3750
+    },
+    {
+      "id": "rocket-color-alpha",
+      "base": "rocket-color",
+      "operation": "change only alpha of first row-major partial pixel by +64 modulo 256",
+      "pixel": [
+        48,
+        11
+      ],
+      "before": [
+        0,
+        0,
+        0,
+        30
+      ],
+      "after": [
+        0,
+        0,
+        0,
+        94
+      ]
+    }
+  ],
+  "pairs": [
+    [
+      "heart",
+      "heart"
+    ],
+    [
+      "heart",
+      "heart-fill"
+    ],
+    [
+      "heart",
+      "heart-hidden"
+    ],
+    [
+      "heart",
+      "heart-alpha"
+    ],
+    [
+      "rocket-color",
+      "rocket-color"
+    ],
+    [
+      "rocket-color",
+      "rocket-black"
+    ],
+    [
+      "rocket-color",
+      "rocket-color-hidden"
+    ],
+    [
+      "rocket-color",
+      "rocket-color-alpha"
+    ],
+    [
+      "heart",
+      "rocket-color"
+    ]
+  ]
+}
