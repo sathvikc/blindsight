@@ -63,6 +63,27 @@ def test_initialize_reports_tools_capability():
     assert result["serverInfo"]["name"] == "blindsight"
 
 
+def test_measurement_guidance_routes_by_question_instead_of_full_overview():
+    responses = _roundtrip(
+        {"jsonrpc": "2.0", "id": 1, "method": "initialize",
+         "params": {"protocolVersion": "2024-11-05", "capabilities": {},
+                    "clientInfo": {"name": "t", "version": "0"}}},
+        {"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}},
+        _call(3, "capabilities", {}),
+    )
+    startup = responses[0]["result"]["instructions"]
+    listing = {tool["name"]: tool for tool in responses[1]["result"]["tools"]}
+    capabilities = responses[2]["result"]["content"][0]["text"]
+    for tool in ("describe_image", "read_text", "locate_text",
+                 "measure_color_palette", "measure_color_regions",
+                 "measure_color_runs", "measure_color_connectivity",
+                 "compare_pixel_changes", "compare_images", "inspect_region"):
+        assert tool in startup and tool in capabilities and tool in listing
+    assert "does not prove absence" in startup and "does not prove absence" in capabilities
+    assert "first for any image" not in listing["describe_image"]["description"]
+    assert "dedicated measurement tools" in listing["describe_image"]["description"]
+
+
 def test_unknown_protocol_version_falls_back_to_newest():
     responses = _roundtrip({
         "jsonrpc": "2.0", "id": 1, "method": "initialize",

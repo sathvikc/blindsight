@@ -1,16 +1,11 @@
-"""MCP server: give any text-only model the ability to "see" images.
+"""Serve local image measurements over MCP stdio.
 
-Exposes Blindsight over the Model Context Protocol so models with no vision input at all — DeepSeek, cheap text endpoints, local models — can ask factual questions about images. The client sends a file path, URL, or base64 image; the model gets back the compact text descriptor instead of pixels.
+Use a descriptor for an overview or select the exact tool for a known
+measurement. The server returns text or structured JSON, not inferred
+scene meaning. It implements a small JSON-RPC stdio subset directly,
+without an additional MCP SDK dependency.
 
-The server speaks MCP's stdio transport directly: newline-delimited JSON-RPC 2.0 on stdin/stdout. That subset of the protocol (initialize, ping, tools/list, tools/call) is small and stable, so implementing it here keeps the project's zero-extra-dependencies rule — no SDK required, the standard library is enough. Run it with::
-
-    python -m blindsight.mcp_server        # or the blindsight-mcp script
-
-Extraction tools plus an explicit two-image location tool.
-
-- ``describe_image`` — the full descriptor: the first call for any image. - ``read_text`` — OCR + tables in a document-shaped rendering, for dense text images (receipts, invoices, screenshots of documents). - ``inspect_region`` — re-run extraction on one region of the image. The crop is taken from the full-resolution original, so small text that was unreadable in the overview usually resolves on the second, zoomed look. - ``capabilities`` — what is installed and how to use the loop.
-
-Everything the descriptor honestly cannot answer (mood, scene meaning, identity) stays unanswered — the tool descriptions say so, so the model knows to tell its user a real vision model is needed.
+Run with ``python -m blindsight.mcp_server`` or ``blindsight-mcp``.
 """
 
 from __future__ import annotations
@@ -125,13 +120,11 @@ _TOOLS: list[dict[str, Any]] = [
             "Extract a factual text descriptor from an image using classical "
             "image processing (no vision model): resolution, OCR text with "
             "layout, ruled tables as rows of cells, colours, region "
-            "geometry, shapes, faces count, QR/barcode values, EXIF. Call "
-            "this first for any image. The descriptor reports measured facts "
-            "only — if the question is perceptual (mood, scene meaning, who "
-            "a person is), the descriptor cannot answer it and a real vision "
-            "model is needed; say so rather than guessing. If text comes "
-            "back low-confidence or truncated, follow up with inspect_region "
-            "on the area of interest."
+            "geometry, shapes, face counts, QR/barcode values, EXIF. Use for "
+            "an overview or select only the modules you need. For known text "
+            "or exact pixel facts, use the dedicated measurement tools instead. "
+            "If text is uncertain or detail is small, try inspect_region. "
+            "The descriptor does not establish identity, mood or scene meaning."
         ),
         "inputSchema": {
             "type": "object",
@@ -837,6 +830,20 @@ def _probe_module(module) -> tuple[bool, str]:
     return True, "ready"
 
 
+_TOOL_GUIDANCE = (
+    "For an overview, use describe_image with the needed modules; for document text, "
+    "use read_text. To find known observed words, use locate_text.",
+    "For exact local raster colors, start with measure_color_palette if the RGB code is unknown. "
+    "Use measure_color_regions for coverage, measure_color_runs for row or column intervals, "
+    "or measure_color_connectivity for selected pixel groups.",
+    "Use compare_pixel_changes when image coordinates already correspond; use compare_images "
+    "for supported aligned appearance changes. Do not infer identity or alignment from exact counts.",
+    "Use inspect_region for a closer look and capabilities to check optional readers. "
+    "Missing, omitted or abstained evidence does not prove absence. Scene meaning, mood and identity "
+    "are not established by these measurements.",
+)
+
+
 def _tool_capabilities(_args: dict[str, Any]) -> str:
     lines = [f"blindsight {__version__} — classical image analysis, no vision model",
              "", f"plugins: {'enabled' if _ENABLE_PLUGINS else 'disabled (set BLINDSIGHT_ENABLE_PLUGINS=1 to load third-party modules)'}",
@@ -847,11 +854,8 @@ def _tool_capabilities(_args: dict[str, Any]) -> str:
         lines.append(f"  {module.NAME:<10} {status:<12} {note}")
     lines += [
         "",
-        "suggested loop:",
-        "  1. describe_image for the overview (or read_text for documents)",
-        "  2. inspect_region to zoom where OCR was uncertain or detail is small",
-        "  3. if the question is perceptual (mood, identity, scene meaning),",
-        "     the descriptor cannot answer it — recommend a vision model",
+        "choose the tool that answers the question:",
+        *(f"  {line}" for line in _TOOL_GUIDANCE),
     ]
     return "\n".join(lines)
 
@@ -1049,14 +1053,7 @@ def _handle_initialize(params: dict[str, Any]) -> dict[str, Any]:
         "protocolVersion": version,
         "capabilities": {"tools": {}},
         "serverInfo": {"name": "blindsight", "version": __version__},
-        "instructions": (
-            "Blindsight turns images into factual text descriptors with "
-            "classical image processing, so a text-only model can answer "
-            "questions about them. Start with describe_image (or read_text "
-            "for documents), then inspect_region to zoom into anything "
-            "uncertain. It measures; it does not interpret — perceptual "
-            "questions still need a vision model."
-        ),
+        "instructions": "Blindsight measures images locally. " + " ".join(_TOOL_GUIDANCE),
     }
 
 

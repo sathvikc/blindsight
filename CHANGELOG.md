@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.41.1] — Unreleased
+
+### Fixed
+
+- MCP startup, capabilities and overview tool descriptions now direct callers to the measurement that answers their question instead of always asking for a full descriptor. Existing measurements, schemas and default output formats do not change.
+
+### Documentation
+
+- Walk through exact color, text and screenshot measurements. Clarify the optional grayscale PNG16 comparison argument and how to explicitly choose a background for transparent snapshots.
+
 ## [0.41.0] — Unreleased
 
 ### Added

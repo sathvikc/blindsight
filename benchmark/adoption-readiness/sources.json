@@ -1,0 +1,104 @@
+{
+  "document": {
+    "file": "inputs/document.pdf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Stop-the-spread-of-germs.pdf",
+    "page": "https://commons.wikimedia.org/wiki/File:Stop-the-spread-of-germs.pdf",
+    "sha256": "5bda02559db74578ea85f3c0d6bab23c32f971c40beb9b83332d9acf2be252c9",
+    "bytes": 85029,
+    "author": "US CDC",
+    "license": "U.S. public domain (federal work)"
+  },
+  "ui": {
+    "file": "inputs/ui.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/GNOME_open_file_dialog.png",
+    "page": "https://commons.wikimedia.org/wiki/File:GNOME_open_file_dialog.png",
+    "sha256": "06d945edae7321e4a3dacec39e25f45226f5dbd9fe59ae21c23089815bddf357",
+    "bytes": 47941,
+    "author": "Frap",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "excluded_chart": {
+    "file": "inputs/chart.svg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bar_graph.svg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bar_graph.svg",
+    "sha256": "8762ff834507f3e5a9c3db8feb65f97ce3a4ec70d3be0fe5ab80fa74f53bc089",
+    "bytes": 26465,
+    "reason": "Already used benchmark/svg-proxy; excluded before use."
+  },
+  "chart": {
+    "file": "inputs/chart.PNG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/BarChartExampleHorizontal.PNG",
+    "page": "https://commons.wikimedia.org/wiki/File:BarChartExampleHorizontal.PNG",
+    "sha256": "c5f4902e9806f58f0064cbd8dd08276fb59c427da2cc864305d936ece28ae2c9",
+    "bytes": 4790,
+    "license": "Public domain",
+    "author": "Webaware",
+    "credit_note": "Original upload log records Webaware 2007 self-made PD-Self; prior chart credited Urzumph. Commons migrated-file review flag remains; both upload-log and current documentation identify public-domain image."
+  },
+  "raster_hashes": {
+    "chart.png": {
+      "sha256": "4628f558dabd7eef9ea678849b581ba937d9f48cb2d964058b90d1c39232aabe",
+      "size": [
+        511,
+        341
+      ]
+    },
+    "document.png": {
+      "sha256": "65a5fa8749747209e19ffe47cca6ff4d1f5ed8a9adcba86e85ea829dc2000666",
+      "size": [
+        1224,
+        1584
+      ]
+    },
+    "ui-after.png": {
+      "sha256": "8bb4defbe6207c72f491ebecb160450475def67ce65a730ad21068d4f67045c3",
+      "size": [
+        776,
+        494
+      ]
+    },
+    "ui-alpha-after.png": {
+      "sha256": "b367d8c5e4b4c9557611d9c4ed6fdc9c07baf6a6ebbe6f49a60e7e8ecdcc2475",
+      "size": [
+        776,
+        494
+      ]
+    },
+    "ui-alpha-before.png": {
+      "sha256": "be165f14251145a7b034eae38aff7341b407172dd6f8513db457f7ad2791adcb",
+      "size": [
+        776,
+        494
+      ]
+    },
+    "ui-before.png": {
+      "sha256": "bda4b688c83b69c57fa4c3a568f528e4c4aaa1163e4768c11993df0111803ff6",
+      "size": [
+        776,
+        494
+      ]
+    }
+  },
+  "reproduction": {
+    "poppler": "pdftoppm version 26.05.0",
+    "tesseract": "tesseract 5.5.0",
+    "pdf_render": "pdftoppm -f 1 -l 1 -r 144 -png -singlefile inputs/document.pdf rasters/document",
+    "ui_edit_box": [
+      650,
+      72,
+      658,
+      80
+    ],
+    "ui_edit_rgb": [
+      16,
+      85,
+      190
+    ],
+    "canvas": [
+      255,
+      255,
+      255
+    ]
+  }
+}

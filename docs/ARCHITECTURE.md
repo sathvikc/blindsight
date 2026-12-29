@@ -4,7 +4,7 @@ Developer documentation. Target: a new developer productive in under an hour. Fo
 
 ## 1. The problem it solves
 
-Sending an image to a multimodal LLM is accurate but expensive (hundreds to thousands of input tokens per image), and text-only models cannot accept images at all. Yet a large share of real questions about images are **factual, not perceptual**: *what does this screenshot say?*, *what URL is in this QR code?*, *which bar is tallest?*, *what are the brand colours?* Those answers live in symbolic facts that plain text carries perfectly.
+A multimodal model can inspect an image directly; a text-only model cannot. Some image questions can be answered with measured facts instead: recognized text, a decoded code, a known color's pixel count, or a change at matching coordinates. Whether the evidence is enough depends on the question and measurement.
 
 Blindsight attempts to extract those measurements with local CPU processing (the face cascade and optional Tesseract use trained components) and emits a compact, deterministic text descriptor a language model can reason over. The design intent is a local first pass: try the descriptor, then inspect the original image when it lacks enough evidence. The tool is deliberately honest — it measures, it never interprets, and it prefers emitting nothing to inventing structure ("anti-hallucination" is a first-class design constraint, encoded as named thresholds).
 
@@ -46,7 +46,7 @@ Three load-bearing decisions:
 
 1. **Decode once, share everywhere.** `ImageContext` holds every representation a module might need (decoded PIL frame with EXIF, canonical full-resolution visual PIL image, RGB ndarray, grayscale, BGR view). Visual modules share the white-composited view for nonopaque encoded pixels; raw EXIF uses the original. Modules never re-open the file. Large images are downscaled to max side 1600 for per-pixel work while `ctx.width/height` keep the analyzed raster dimensions before resizing. `source_orientation` gives original encoded, metadata-directed display and decoded sizes when an orientation tag is present. Explicit display extraction uses a separate transformed visual raster and reports its analyzed dimensions; raw metadata stays on the decoded image.
 2. **Modules are independent and fallible.** The orchestrator wraps every module call; `ModuleUnavailable` (missing optional dep) and any other exception both become an `available=False` result with a note. A broken module degrades one section, never the descriptor.
-3. **All geometry is relative** (fractions 0.0–1.0 of image extent). This is what lets `layout.py` link OCR text to regions with pure arithmetic even though OCR ran on the original-size image and regions ran on a ≤256px thumbnail.
+3. **Descriptor geometry is relative** (fractions 0.0–1.0 of image extent). This lets `layout.py` link OCR text to regions even though the modules work at different resolutions. Explicit native pixel queries instead use native indices and half-open pixel boxes; read the tool's coordinate contract before combining results.
 
 The explicit pairwise operations live outside this extraction pipeline: `image_relation.py` provides strict crop location, and `image_changes.py` provides bounded alignment and local residual differences. Both share working-image loading and geometric fitting, release decoded PIL originals before opening the next image, and do not change the module registry. See [comparison contract](reference/image-changes.md).
 

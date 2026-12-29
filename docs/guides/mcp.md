@@ -44,7 +44,7 @@ For other install options, see [installation](installation.md). [Third-party plu
 
 ## Try one image
 
-Start with `describe_image`. For example, call it with these arguments and replace the path with an image on the server:
+For a quick overview, use `describe_image` with the modules that answer your question. For example, call it with these arguments and replace the path with an image on the server:
 
 ```json
 {"source":"/absolute/path/qr.png","modules":["codes"],"format":"json"}
@@ -53,6 +53,8 @@ Start with `describe_image`. For example, call it with these arguments and repla
 Read `modules.codes` from the returned descriptor. A missed code is not proof that no code exists. Use `inspect_region` for a closer look. The server never opens a URL just because a barcode contained one.
 
 ## Pick a tool
+
+For an exact color, row, seed, or known text query, go directly to the matching tool instead of requesting a full descriptor. The [measurement walkthrough](exact-measurements.md) shows how these tools work together.
 
 | Tool | What it does |
 |---|---|
@@ -93,4 +95,4 @@ Request `format: "json"` when you need exact fields. Check `isError` first. On M
 
 Pass `page_index` to `describe_image`, `read_text` or `inspect_region`. Use the same zero-based main-directory index for overview and crop; a TIFF page is not an animation frame. [Example and supported subset](../reference/tiff-pages.md).
 
-Pairwise tools do not select later animation frames or TIFF pages. Supplying a nonzero or invalid `frame_index`, or any explicit `page_index`, is a tool error; omit both. An explicit integer `frame_index: 0` keeps the normal default behavior for aligned/legacy pairwise tools. The exact pixel-change tool accepts only `first`, `second`, optional `crop` and `format`. For pairwise evidence from a selected frame or page, supply an explicit local decoded raster for that selection.
+Pairwise tools do not select later animation frames or TIFF pages. Supplying a nonzero or invalid `frame_index`, or any explicit `page_index`, is a tool error; omit both. An explicit integer `frame_index: 0` keeps the normal default behavior for aligned/legacy pairwise tools. The exact pixel-change tool accepts `first`, `second`, optional `crop`, `sample_mode` (default `rgb8`, or explicit `gray16` for supported grayscale PNG16) and `format`. For pairwise evidence from a selected frame or page, supply an explicit local decoded raster for that selection.

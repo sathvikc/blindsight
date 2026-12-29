@@ -7,6 +7,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Installation](guides/installation.md): install for Python, CLI or MCP.
 - [Python and command line](guides/usage.md): select modules, read output, set a text budget.
 - [MCP](guides/mcp.md): configure the server, request a crop and inspect its result.
+- [Exact measurements](guides/exact-measurements.md): choose a color, count scanline pixels, inspect seed groups, locate text and compare screenshots.
 - [Share only the evidence your model needs](guides/model-handoff.md): choose fields, understand metadata and source labels.
 
 ## Examples
