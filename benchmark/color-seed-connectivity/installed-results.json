@@ -1,0 +1,208 @@
+{
+  "version": "0.40.0",
+  "deps": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python": "4.14.0.94"
+  },
+  "plans": {
+    "maze-gray": {
+      "canonical_sha256": "01e11c52f219f7fe9f8071ceb4281036981f3b675dce6cf1641b11ecf644d182",
+      "seeds": 32,
+      "groups": 7,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mtr-red": {
+      "canonical_sha256": "d6b27805e14247976c0853f70fd9a288bec7626720a441cbe7122603073f9f2d",
+      "seeds": 8,
+      "groups": 4,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mtr-purple": {
+      "canonical_sha256": "edb56ed51f6fe00590ae74abb2f2c2d2cae913039b06c5577556f601fe4a15d0",
+      "seeds": 11,
+      "groups": 4,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mtr-green": {
+      "canonical_sha256": "ffd27bbb8a5f65ec8586c312a02a65789c4e0a1731e66ef2c17febe6a1deceed",
+      "seeds": 8,
+      "groups": 4,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mtr-teal": {
+      "canonical_sha256": "e37fbe63fe623097cbfb40406d8fced95b241c112388cc2e43353843d0a2fa19",
+      "seeds": 8,
+      "groups": 3,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "trace-1": {
+      "canonical_sha256": "6e4b13982b3e9a701583c975c80d63b9d13e00cc13a72fb1f1af2ad6ce76bc2d",
+      "seeds": 28,
+      "groups": 23,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "trace-2": {
+      "canonical_sha256": "3463840e2196e7343efd346f4b9b9f753497e0a51a650a10e69df0c8538f5829",
+      "seeds": 30,
+      "groups": 23,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "land-white": {
+      "canonical_sha256": "c209764649f805d37ed62fc91502c08da88c9c63ade3422d02b34f5a98da1c07",
+      "seeds": 24,
+      "groups": 7,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "land-black": {
+      "canonical_sha256": "fc9f04ab7b7e8fd2b2edd81c9253fcbef03772c81721d058a59b6c940516f4f9",
+      "seeds": 24,
+      "groups": 1,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mask-brown": {
+      "canonical_sha256": "3e1f11e0bfcbfc59f8b9e44044002bf0d15cefd77074a2170d40284c2a6b57f0",
+      "seeds": 22,
+      "groups": 2,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mask-green": {
+      "canonical_sha256": "a468c9af95f32d333fbde95a50c8ba3461fd99ee5847b0b744dcdf1b69baa7af",
+      "seeds": 22,
+      "groups": 2,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mask-black": {
+      "canonical_sha256": "ae2ca2e770211c9a8c804fee50421de16e8df73f31b1abe87aeee16062af00d1",
+      "seeds": 22,
+      "groups": 1,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "mask-gray": {
+      "canonical_sha256": "d72739206a408c8af502f1d1cdf3f33757337585026b67ae26fb421ebdedfaaf",
+      "seeds": 22,
+      "groups": 0,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "maze-cut": {
+      "canonical_sha256": "19a2037fcb6b8b1e6d330c05457a1f034f3d40744844adcd2b20ef7c9945512a",
+      "seeds": 32,
+      "groups": 7,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "maze-join": {
+      "canonical_sha256": "82f6cf221bab40255492abc2ae5e876faa3b5229e570fda810aca6e58e7979fa",
+      "seeds": 32,
+      "groups": 6,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "control-exact": {
+      "canonical_sha256": "36fb74e11968b1567dedc433c7ee61d65789232026a11ed1fa2c91fd74d6dd8c",
+      "seeds": 13,
+      "groups": 4,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "control-tol1": {
+      "canonical_sha256": "e37f13649321ffbc17bef514fdb90101c68d5aa9e9f544d2f3e4a9b6b6852ad1",
+      "seeds": 13,
+      "groups": 4,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "control-absent": {
+      "canonical_sha256": "fb7a9b66c092123f58652d91e33facbff089c9f34a78d1e483233fc7064af1ce",
+      "seeds": 13,
+      "groups": 0,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "control-cap": {
+      "canonical_sha256": "b9e19def3ab2a2b8fe057ac50a89dcd33af542ab3d65ea73d29586848d620fcf",
+      "seeds": 6,
+      "groups": 4,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "development-maze": {
+      "canonical_sha256": "c2266b5cc87b7f6a931bffaa524d864824055e6ce682a5913db5a0582bbd16d4",
+      "seeds": 6,
+      "groups": 2,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "development-maze-cut": {
+      "canonical_sha256": "434e8edfad0388cb12008bf15e2b7c159b13dc2d985951a4d1f3fe8a2c9455a9",
+      "seeds": 6,
+      "groups": 3,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    },
+    "development-maze-join": {
+      "canonical_sha256": "3816308cafdf5bfcf56ef332afbbd0c5ed23b7828d3a36a2df8ebb9b310bf237",
+      "seeds": 6,
+      "groups": 1,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2025-06-18-strict": true,
+      "2024-11-05": true
+    }
+  }
+}

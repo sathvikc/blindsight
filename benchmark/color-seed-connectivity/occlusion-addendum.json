@@ -1,0 +1,102 @@
+{
+  "base_freeze_sha": "f754968b2260a159a53d7ce7213307fcb1e99e63d806df0af1fd3a9ea2d256a7",
+  "purpose": "Development addendum after frozen primary score: authored left-wall x\u224850.9, y=150 above and 260/400 below explicitly frozen occlusion y200..225, plus top entrance points. Never counted as primary or independent real family.",
+  "plans": [
+    {
+      "id": "development-maze",
+      "source": "maze",
+      "color": "#333333",
+      "tolerance": 0,
+      "points": [
+        [
+          50,
+          150
+        ],
+        [
+          50,
+          260
+        ],
+        [
+          50,
+          400
+        ],
+        [
+          100,
+          82
+        ],
+        [
+          124,
+          82
+        ],
+        [
+          905,
+          200
+        ]
+      ]
+    },
+    {
+      "id": "development-maze-cut",
+      "source": "maze-cut",
+      "color": "#333333",
+      "tolerance": 0,
+      "points": [
+        [
+          50,
+          150
+        ],
+        [
+          50,
+          260
+        ],
+        [
+          50,
+          400
+        ],
+        [
+          100,
+          82
+        ],
+        [
+          124,
+          82
+        ],
+        [
+          905,
+          200
+        ]
+      ]
+    },
+    {
+      "id": "development-maze-join",
+      "source": "maze-join",
+      "color": "#333333",
+      "tolerance": 0,
+      "points": [
+        [
+          50,
+          150
+        ],
+        [
+          50,
+          260
+        ],
+        [
+          50,
+          400
+        ],
+        [
+          100,
+          82
+        ],
+        [
+          124,
+          82
+        ],
+        [
+          905,
+          200
+        ]
+      ]
+    }
+  ]
+}

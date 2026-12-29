@@ -1,0 +1,1796 @@
+{
+  "sources": {
+    "maze": {
+      "file": "inputs/maze.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Maze_simple.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Maze_simple.svg",
+      "author": "Jkwchui",
+      "license": "CC0",
+      "sha256": "211623a4b666d67d3ca42defea86a0aa31bd0eaeab65fe00bdfb938a561a4f1c",
+      "bytes": 3393
+    },
+    "mtr": {
+      "file": "inputs/mtr.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/MTR_System_Topological_Map.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:MTR_System_Topological_Map.svg",
+      "author": "Emphrase (2016, 2019 vector revision by Minorax)",
+      "license": "CC0",
+      "sha256": "96dbf9476cb5ee909d50bd51ca50267f57c647adce1b669739c8adfcce16f2c1",
+      "bytes": 448185
+    },
+    "trace": {
+      "file": "inputs/trace.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Circuit_Board_Traces_Silhouette.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Circuit_Board_Traces_Silhouette.svg",
+      "author": "OpenClipart / FreeSVG, uploader YDK1122",
+      "license": "CC0",
+      "sha256": "4e2d36a303dfe5f8601b69f534a1ead1cfc76d4cfc216f3e33f332574387d9ab",
+      "bytes": 306464
+    },
+    "land": {
+      "file": "inputs/land.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/World_Map_Land.png",
+      "page": "https://commons.wikimedia.org/wiki/File:World_Map_Land.png",
+      "author": "Drummyfish",
+      "license": "CC0",
+      "sha256": "e0a2a59fcf2d169f0242ffff0ca2f4dcfc89b761571bb04ac62a4e92b063f8fb",
+      "bytes": 136404
+    },
+    "mask": {
+      "file": "inputs/mask.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/EmiMa-099-semantic-segmentation.png",
+      "page": "https://commons.wikimedia.org/wiki/File:EmiMa-099-semantic-segmentation.png",
+      "author": "Martin Thoma/EmiMa",
+      "license": "CC0",
+      "sha256": "28b82de64085a273831fb5788a2e49348410521dd9e96576b2ccc7350d153e92",
+      "bytes": 133742
+    }
+  },
+  "raster_preparation": {
+    "mask": "stride-four samples [::4,::4] exact RGB, separate raster",
+    "land": "opaque RGBA converted losslessly to RGB, native size",
+    "svg": "offline Chrome156, white canvas, trace 1024\u00d7683, maze950\u00d7598, MTR2000\u00d71600"
+  },
+  "anchor_hashes": {
+    "maze-anchors.json": "a71c70970caf71af3fc6a025b4f4f992229d66cb7f2d9a5bcff0adcbf59498e1",
+    "mtr-anchors.json": "84bc521677026db2109aebb0f0109b496d23bd03cafd11911cbd19bc05ad0dc5",
+    "trace-anchors.json": "93148c73a69e522a3b70aa7640feb1bc0874ae4da4b30c858d6a7b1410b168eb"
+  },
+  "rasters": {
+    "rasters/cap.png": {
+      "size": [
+        40,
+        16
+      ],
+      "sha256": "48a660bd386661a95d68bfb8e85f4ef4cfbd0aedb421108fd3b79be79c9fef79"
+    },
+    "rasters/control.png": {
+      "size": [
+        32,
+        32
+      ],
+      "sha256": "4e70f135d012f274e9c306b48e64f23d13d0dad6c9581293ccc4978227daaa2d"
+    },
+    "rasters/land.png": {
+      "size": [
+        1024,
+        768
+      ],
+      "sha256": "19abe12603a34c7105a708f3ab2044cb5f37cf999f0a912accf3c811ec1d277e"
+    },
+    "rasters/mask.png": {
+      "size": [
+        1386,
+        924
+      ],
+      "sha256": "71023a54d9d00391c60c38ee27c20a763b8b9aa345b7b145612773f5e3ecba48"
+    },
+    "rasters/maze-cut.png": {
+      "size": [
+        950,
+        598
+      ],
+      "sha256": "27382b1c73aae43da4e2c3019b8461f396ceb3feb9ddf44846ec9e9c580f9139"
+    },
+    "rasters/maze-join.png": {
+      "size": [
+        950,
+        598
+      ],
+      "sha256": "e0806bb3eb81e1b292de15e70e3f443576ab30ccae6d086c619e4f18b17d0a99"
+    },
+    "rasters/maze.png": {
+      "size": [
+        950,
+        598
+      ],
+      "sha256": "eea0b05b3066191c57aee46ce90162e608e6aa64717fa67aec5f6fda72158f98"
+    },
+    "rasters/mtr.png": {
+      "size": [
+        2000,
+        1600
+      ],
+      "sha256": "4a6201f3ddd5c6a343239a7cd3dae0b0d802b773e770d9576ba28c07b9914734"
+    },
+    "rasters/trace.png": {
+      "size": [
+        1024,
+        683
+      ],
+      "sha256": "ce11af3dce0501387246d0a6269264eea5ff179a0ace0381450ef3b0a1ab24b7"
+    }
+  },
+  "plans": [
+    {
+      "id": "maze-gray",
+      "source": "maze",
+      "color": "#333333",
+      "tolerance": 0,
+      "points": [
+        [
+          50,
+          264
+        ],
+        [
+          526,
+          517
+        ],
+        [
+          64,
+          349
+        ],
+        [
+          117,
+          349
+        ],
+        [
+          390,
+          439
+        ],
+        [
+          390,
+          494
+        ],
+        [
+          307,
+          82
+        ],
+        [
+          905,
+          213
+        ],
+        [
+          562,
+          96
+        ],
+        [
+          562,
+          151
+        ],
+        [
+          139,
+          214
+        ],
+        [
+          306,
+          383
+        ],
+        [
+          218,
+          274
+        ],
+        [
+          218,
+          327
+        ],
+        [
+          308,
+          109
+        ],
+        [
+          308,
+          216
+        ],
+        [
+          820,
+          323
+        ],
+        [
+          862,
+          261
+        ],
+        [
+          759,
+          435
+        ],
+        [
+          862,
+          435
+        ],
+        [
+          479,
+          215
+        ],
+        [
+          733,
+          219
+        ],
+        [
+          815,
+          174
+        ],
+        [
+          757,
+          174
+        ],
+        [
+          479,
+          398
+        ],
+        [
+          644,
+          425
+        ],
+        [
+          564,
+          439
+        ],
+        [
+          564,
+          494
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          94,
+          82
+        ],
+        [
+          50,
+          200
+        ],
+        [
+          50,
+          300
+        ]
+      ],
+      "basis": "Two preselected authored stroke fractions per known SVG wall; four fixed control positions.",
+      "kind": "real"
+    },
+    {
+      "id": "mtr-red",
+      "source": "mtr",
+      "color": "#e82a2a",
+      "tolerance": 0,
+      "points": [
+        [
+          71,
+          1367
+        ],
+        [
+          85,
+          1367
+        ],
+        [
+          100,
+          1367
+        ],
+        [
+          833,
+          507
+        ],
+        [
+          976,
+          750
+        ],
+        [
+          976,
+          1087
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1999,
+          1599
+        ]
+      ],
+      "basis": "Same authored SVG stroke RGB: fixed path/legend fractions, plus corner nonmatching controls; no transit identity.",
+      "kind": "real"
+    },
+    {
+      "id": "mtr-purple",
+      "source": "mtr",
+      "color": "#8e00db",
+      "tolerance": 0,
+      "points": [
+        [
+          71,
+          1335
+        ],
+        [
+          85,
+          1335
+        ],
+        [
+          100,
+          1335
+        ],
+        [
+          1853,
+          978
+        ],
+        [
+          1629,
+          1024
+        ],
+        [
+          1536,
+          1181
+        ],
+        [
+          1940,
+          1088
+        ],
+        [
+          1884,
+          1088
+        ],
+        [
+          1840,
+          1056
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1999,
+          1599
+        ]
+      ],
+      "basis": "Same authored SVG stroke RGB: fixed path/legend fractions, plus corner nonmatching controls; no transit identity.",
+      "kind": "real"
+    },
+    {
+      "id": "mtr-green",
+      "source": "mtr",
+      "color": "#00b620",
+      "tolerance": 0,
+      "points": [
+        [
+          71,
+          1238
+        ],
+        [
+          85,
+          1238
+        ],
+        [
+          100,
+          1238
+        ],
+        [
+          1096,
+          1024
+        ],
+        [
+          1097,
+          815
+        ],
+        [
+          1515,
+          816
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1999,
+          1599
+        ]
+      ],
+      "basis": "Same authored SVG stroke RGB: fixed path/legend fractions, plus corner nonmatching controls; no transit identity.",
+      "kind": "real"
+    },
+    {
+      "id": "mtr-teal",
+      "source": "mtr",
+      "color": "#00a17a",
+      "tolerance": 0,
+      "points": [
+        [
+          71,
+          1111
+        ],
+        [
+          85,
+          1111
+        ],
+        [
+          100,
+          1111
+        ],
+        [
+          824,
+          993
+        ],
+        [
+          875,
+          575
+        ],
+        [
+          480,
+          661
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1999,
+          1599
+        ]
+      ],
+      "basis": "Same authored SVG stroke RGB: fixed path/legend fractions, plus corner nonmatching controls; no transit identity.",
+      "kind": "real"
+    },
+    {
+      "id": "trace-1",
+      "source": "trace",
+      "color": "#0a0a0a",
+      "tolerance": 1,
+      "points": [
+        [
+          280,
+          164
+        ],
+        [
+          182,
+          5
+        ],
+        [
+          270,
+          65
+        ],
+        [
+          312,
+          139
+        ],
+        [
+          307,
+          199
+        ],
+        [
+          399,
+          16
+        ],
+        [
+          564,
+          23
+        ],
+        [
+          583,
+          16
+        ],
+        [
+          549,
+          46
+        ],
+        [
+          608,
+          37
+        ],
+        [
+          611,
+          46
+        ],
+        [
+          849,
+          21
+        ],
+        [
+          459,
+          220
+        ],
+        [
+          1015,
+          29
+        ],
+        [
+          415,
+          277
+        ],
+        [
+          33,
+          228
+        ],
+        [
+          294,
+          249
+        ],
+        [
+          810,
+          254
+        ],
+        [
+          294,
+          272
+        ],
+        [
+          270,
+          276
+        ],
+        [
+          750,
+          315
+        ],
+        [
+          931,
+          297
+        ],
+        [
+          523,
+          79
+        ],
+        [
+          849,
+          26
+        ],
+        [
+          1012,
+          119
+        ],
+        [
+          1017,
+          119
+        ],
+        [
+          500,
+          300
+        ],
+        [
+          500,
+          680
+        ]
+      ],
+      "basis": "Authored black fill opacity .96 on white implies about RGB10; fixed vector interior probes. Two visual-region controls.",
+      "kind": "real"
+    },
+    {
+      "id": "trace-2",
+      "source": "trace",
+      "color": "#0a0a0a",
+      "tolerance": 1,
+      "points": [
+        [
+          777,
+          390
+        ],
+        [
+          926,
+          388
+        ],
+        [
+          39,
+          666
+        ],
+        [
+          915,
+          370
+        ],
+        [
+          75,
+          448
+        ],
+        [
+          245,
+          418
+        ],
+        [
+          262,
+          425
+        ],
+        [
+          388,
+          456
+        ],
+        [
+          971,
+          448
+        ],
+        [
+          505,
+          460
+        ],
+        [
+          937,
+          456
+        ],
+        [
+          920,
+          502
+        ],
+        [
+          211,
+          505
+        ],
+        [
+          363,
+          657
+        ],
+        [
+          238,
+          528
+        ],
+        [
+          731,
+          537
+        ],
+        [
+          403,
+          549
+        ],
+        [
+          297,
+          550
+        ],
+        [
+          708,
+          608
+        ],
+        [
+          374,
+          572
+        ],
+        [
+          300,
+          590
+        ],
+        [
+          241,
+          664
+        ],
+        [
+          971,
+          454
+        ],
+        [
+          505,
+          498
+        ],
+        [
+          505,
+          535
+        ],
+        [
+          937,
+          462
+        ],
+        [
+          920,
+          507
+        ],
+        [
+          926,
+          556
+        ],
+        [
+          500,
+          300
+        ],
+        [
+          500,
+          680
+        ]
+      ],
+      "basis": "Authored black fill opacity .96 on white implies about RGB10; fixed vector interior probes. Two visual-region controls.",
+      "kind": "real"
+    },
+    {
+      "id": "land-white",
+      "source": "land",
+      "color": "#ffffff",
+      "tolerance": 0,
+      "points": [
+        [
+          224,
+          175
+        ],
+        [
+          175,
+          137
+        ],
+        [
+          347,
+          425
+        ],
+        [
+          333,
+          499
+        ],
+        [
+          570,
+          329
+        ],
+        [
+          576,
+          455
+        ],
+        [
+          717,
+          187
+        ],
+        [
+          867,
+          182
+        ],
+        [
+          384,
+          70
+        ],
+        [
+          642,
+          466
+        ],
+        [
+          883,
+          495
+        ],
+        [
+          1003,
+          554
+        ],
+        [
+          932,
+          729
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          241,
+          148
+        ],
+        [
+          620,
+          235
+        ],
+        [
+          658,
+          204
+        ],
+        [
+          493,
+          140
+        ],
+        [
+          834,
+          336
+        ],
+        [
+          943,
+          261
+        ],
+        [
+          449,
+          427
+        ],
+        [
+          471,
+          120
+        ],
+        [
+          252,
+          285
+        ],
+        [
+          1004,
+          603
+        ]
+      ],
+      "basis": "Manual fixed preview-land and water points, query exact white mask samples; no geographic truth beyond displayed approximate raster.",
+      "kind": "real"
+    },
+    {
+      "id": "land-black",
+      "source": "land",
+      "color": "#000000",
+      "tolerance": 0,
+      "points": [
+        [
+          224,
+          175
+        ],
+        [
+          175,
+          137
+        ],
+        [
+          347,
+          425
+        ],
+        [
+          333,
+          499
+        ],
+        [
+          570,
+          329
+        ],
+        [
+          576,
+          455
+        ],
+        [
+          717,
+          187
+        ],
+        [
+          867,
+          182
+        ],
+        [
+          384,
+          70
+        ],
+        [
+          642,
+          466
+        ],
+        [
+          883,
+          495
+        ],
+        [
+          1003,
+          554
+        ],
+        [
+          932,
+          729
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          241,
+          148
+        ],
+        [
+          620,
+          235
+        ],
+        [
+          658,
+          204
+        ],
+        [
+          493,
+          140
+        ],
+        [
+          834,
+          336
+        ],
+        [
+          943,
+          261
+        ],
+        [
+          449,
+          427
+        ],
+        [
+          471,
+          120
+        ],
+        [
+          252,
+          285
+        ],
+        [
+          1004,
+          603
+        ]
+      ],
+      "basis": "Same fixed coordinates, exact black; includes internal lakes/seas/water and land controls.",
+      "kind": "real"
+    },
+    {
+      "id": "mask-brown",
+      "source": "mask",
+      "color": "#aa6600",
+      "tolerance": 0,
+      "points": [
+        [
+          679,
+          169
+        ],
+        [
+          686,
+          332
+        ],
+        [
+          677,
+          436
+        ],
+        [
+          698,
+          707
+        ],
+        [
+          992,
+          678
+        ],
+        [
+          546,
+          512
+        ],
+        [
+          776,
+          624
+        ],
+        [
+          803,
+          645
+        ],
+        [
+          860,
+          724
+        ],
+        [
+          905,
+          423
+        ],
+        [
+          874,
+          482
+        ],
+        [
+          619,
+          549
+        ],
+        [
+          555,
+          692
+        ],
+        [
+          367,
+          706
+        ],
+        [
+          414,
+          761
+        ],
+        [
+          249,
+          676
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          1108,
+          554
+        ],
+        [
+          693,
+          69
+        ],
+        [
+          814,
+          645
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1384,
+          922
+        ]
+      ],
+      "basis": "Manual fixed preview points of sampled published class mask, including disconnected visible patches, occlusions and nonmatching controls.",
+      "kind": "real"
+    },
+    {
+      "id": "mask-green",
+      "source": "mask",
+      "color": "#00ff00",
+      "tolerance": 0,
+      "points": [
+        [
+          679,
+          169
+        ],
+        [
+          686,
+          332
+        ],
+        [
+          677,
+          436
+        ],
+        [
+          698,
+          707
+        ],
+        [
+          992,
+          678
+        ],
+        [
+          546,
+          512
+        ],
+        [
+          776,
+          624
+        ],
+        [
+          803,
+          645
+        ],
+        [
+          860,
+          724
+        ],
+        [
+          905,
+          423
+        ],
+        [
+          874,
+          482
+        ],
+        [
+          619,
+          549
+        ],
+        [
+          555,
+          692
+        ],
+        [
+          367,
+          706
+        ],
+        [
+          414,
+          761
+        ],
+        [
+          249,
+          676
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          1108,
+          554
+        ],
+        [
+          693,
+          69
+        ],
+        [
+          814,
+          645
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1384,
+          922
+        ]
+      ],
+      "basis": "Manual fixed preview points of sampled published class mask, including disconnected visible patches, occlusions and nonmatching controls.",
+      "kind": "real"
+    },
+    {
+      "id": "mask-black",
+      "source": "mask",
+      "color": "#000000",
+      "tolerance": 0,
+      "points": [
+        [
+          679,
+          169
+        ],
+        [
+          686,
+          332
+        ],
+        [
+          677,
+          436
+        ],
+        [
+          698,
+          707
+        ],
+        [
+          992,
+          678
+        ],
+        [
+          546,
+          512
+        ],
+        [
+          776,
+          624
+        ],
+        [
+          803,
+          645
+        ],
+        [
+          860,
+          724
+        ],
+        [
+          905,
+          423
+        ],
+        [
+          874,
+          482
+        ],
+        [
+          619,
+          549
+        ],
+        [
+          555,
+          692
+        ],
+        [
+          367,
+          706
+        ],
+        [
+          414,
+          761
+        ],
+        [
+          249,
+          676
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          1108,
+          554
+        ],
+        [
+          693,
+          69
+        ],
+        [
+          814,
+          645
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1384,
+          922
+        ]
+      ],
+      "basis": "Manual fixed preview points of sampled published class mask, including disconnected visible patches, occlusions and nonmatching controls.",
+      "kind": "real"
+    },
+    {
+      "id": "mask-gray",
+      "source": "mask",
+      "color": "#aaaaaa",
+      "tolerance": 0,
+      "points": [
+        [
+          679,
+          169
+        ],
+        [
+          686,
+          332
+        ],
+        [
+          677,
+          436
+        ],
+        [
+          698,
+          707
+        ],
+        [
+          992,
+          678
+        ],
+        [
+          546,
+          512
+        ],
+        [
+          776,
+          624
+        ],
+        [
+          803,
+          645
+        ],
+        [
+          860,
+          724
+        ],
+        [
+          905,
+          423
+        ],
+        [
+          874,
+          482
+        ],
+        [
+          619,
+          549
+        ],
+        [
+          555,
+          692
+        ],
+        [
+          367,
+          706
+        ],
+        [
+          414,
+          761
+        ],
+        [
+          249,
+          676
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          1108,
+          554
+        ],
+        [
+          693,
+          69
+        ],
+        [
+          814,
+          645
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1384,
+          922
+        ]
+      ],
+      "basis": "Manual fixed preview points of sampled published class mask, including disconnected visible patches, occlusions and nonmatching controls.",
+      "kind": "real"
+    },
+    {
+      "id": "maze-cut",
+      "source": "maze-cut",
+      "color": "#333333",
+      "tolerance": 0,
+      "points": [
+        [
+          50,
+          264
+        ],
+        [
+          526,
+          517
+        ],
+        [
+          64,
+          349
+        ],
+        [
+          117,
+          349
+        ],
+        [
+          390,
+          439
+        ],
+        [
+          390,
+          494
+        ],
+        [
+          307,
+          82
+        ],
+        [
+          905,
+          213
+        ],
+        [
+          562,
+          96
+        ],
+        [
+          562,
+          151
+        ],
+        [
+          139,
+          214
+        ],
+        [
+          306,
+          383
+        ],
+        [
+          218,
+          274
+        ],
+        [
+          218,
+          327
+        ],
+        [
+          308,
+          109
+        ],
+        [
+          308,
+          216
+        ],
+        [
+          820,
+          323
+        ],
+        [
+          862,
+          261
+        ],
+        [
+          759,
+          435
+        ],
+        [
+          862,
+          435
+        ],
+        [
+          479,
+          215
+        ],
+        [
+          733,
+          219
+        ],
+        [
+          815,
+          174
+        ],
+        [
+          757,
+          174
+        ],
+        [
+          479,
+          398
+        ],
+        [
+          644,
+          425
+        ],
+        [
+          564,
+          439
+        ],
+        [
+          564,
+          494
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          94,
+          82
+        ],
+        [
+          50,
+          200
+        ],
+        [
+          50,
+          300
+        ]
+      ],
+      "basis": "Explicit white occlusion on original left vertical wall or gray bridge across top entrance, same seeds. Control not actual source defect.",
+      "kind": "controlled_source"
+    },
+    {
+      "id": "maze-join",
+      "source": "maze-join",
+      "color": "#333333",
+      "tolerance": 0,
+      "points": [
+        [
+          50,
+          264
+        ],
+        [
+          526,
+          517
+        ],
+        [
+          64,
+          349
+        ],
+        [
+          117,
+          349
+        ],
+        [
+          390,
+          439
+        ],
+        [
+          390,
+          494
+        ],
+        [
+          307,
+          82
+        ],
+        [
+          905,
+          213
+        ],
+        [
+          562,
+          96
+        ],
+        [
+          562,
+          151
+        ],
+        [
+          139,
+          214
+        ],
+        [
+          306,
+          383
+        ],
+        [
+          218,
+          274
+        ],
+        [
+          218,
+          327
+        ],
+        [
+          308,
+          109
+        ],
+        [
+          308,
+          216
+        ],
+        [
+          820,
+          323
+        ],
+        [
+          862,
+          261
+        ],
+        [
+          759,
+          435
+        ],
+        [
+          862,
+          435
+        ],
+        [
+          479,
+          215
+        ],
+        [
+          733,
+          219
+        ],
+        [
+          815,
+          174
+        ],
+        [
+          757,
+          174
+        ],
+        [
+          479,
+          398
+        ],
+        [
+          644,
+          425
+        ],
+        [
+          564,
+          439
+        ],
+        [
+          564,
+          494
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          94,
+          82
+        ],
+        [
+          50,
+          200
+        ],
+        [
+          50,
+          300
+        ]
+      ],
+      "basis": "Explicit white occlusion on original left vertical wall or gray bridge across top entrance, same seeds. Control not actual source defect.",
+      "kind": "controlled_source"
+    },
+    {
+      "id": "control-exact",
+      "source": "control",
+      "color": "#112233",
+      "tolerance": 0,
+      "points": [
+        [
+          2,
+          2
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "basis": "Outer ring vs enclosed distinct islands; 8-neighbor diagonal pair; near-color excluded, wrong-color points, boundaries, repeats.",
+      "kind": "synthetic"
+    },
+    {
+      "id": "control-tol1",
+      "source": "control",
+      "color": "#112233",
+      "tolerance": 1,
+      "points": [
+        [
+          2,
+          2
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "basis": "Same authored topology and inclusive per-channel tolerance 1; near-color included but still no gap fill.",
+      "kind": "synthetic"
+    },
+    {
+      "id": "control-absent",
+      "source": "control",
+      "color": "#ff00ff",
+      "tolerance": 0,
+      "points": [
+        [
+          2,
+          2
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          29,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "basis": "No seed matches absent color; not a negative same-group answer.",
+      "kind": "synthetic"
+    },
+    {
+      "id": "control-cap",
+      "source": "cap",
+      "color": "#112233",
+      "tolerance": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          38,
+          14
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          38,
+          14
+        ]
+      ],
+      "basis": "160 isolated dots and repeated seeds above the old complete-region cap.",
+      "kind": "synthetic"
+    }
+  ]
+}
