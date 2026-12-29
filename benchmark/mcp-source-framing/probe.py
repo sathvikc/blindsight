@@ -73,6 +73,27 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 for start in range(0,len(data),211):
                     chunk=data[start:start+211];self.wfile.write(f"{len(chunk):X}\r\n".encode()+chunk+b"\r\n")
                 self.wfile.write(b"0\r\n\r\n");self.wfile.flush()
+            elif self.path.startswith("/raw-header"):
+                n=len(data)
+                raw={
+                    "/raw-header-space": f"Content-Length : {n+100}\r\n".encode(),
+                    "/raw-header-tab": f"Content-Length\t: {n+100}\r\n".encode(),
+                    "/raw-header-hidden": f"broken line\r\nContent-Length: {n+100}\r\n".encode(),
+                    "/raw-header-hidden-conflict": f"Content-Length: {n}\r\nbroken line\r\nContent-Length: {n+100}\r\n".encode(),
+                    "/raw-header-continuation": f" Content-Length: {n+100}\r\n".encode(),
+                    "/raw-header-empty-name": b": bad\r\n",
+                    "/raw-header-transfer": b"Transfer-Encoding : chunked\r\n",
+                    "/raw-header-mime": f"Content-Type: multipart/mixed; boundary=a\r\nContent-Length: {n}\r\n".encode(),
+                }[self.path]
+                self.close_connection=True
+                self.wfile.write(b"HTTP/1.1 200 OK\r\n"+raw+b"Connection: close\r\n\r\n"+data);self.wfile.flush()
+            elif self.path.startswith("/wire-chunk"):
+                self.send_response(200);self.send_header("Transfer-Encoding","chunked");self.send_header("Connection","close");self.end_headers();self.close_connection=True
+                wire=f"{len(data):X}\r\n".encode()+data+b"\r\n0\r\n\r\n"
+                if self.path=="/wire-chunk-bad-delimiter":wire=f"{len(data):X}\r\n".encode()+data+b"xx0\r\n\r\n"
+                elif self.path=="/wire-chunk-signed-size":wire=b"+"+wire
+                elif self.path=="/wire-chunk-no-trailer-blank":wire=wire[:-2]
+                self.wfile.write(wire);self.wfile.flush()
             elif self.path=="/slow":
                 self.send_response(200);self.send_header("Content-Length",str(len(data)));self.send_header("Connection","close");self.end_headers();self.close_connection=True
                 for start in range(0,len(data),800):
@@ -124,6 +145,14 @@ try:
            "redirect-file":base+"/redirect-file","uri-without-base64-marker":"data:image/png,"+base64str,"uri-invalid":"data:image/png;base64,@!","uri-no-comma":"data:image/png;base64",
            "duplicate-identical":base+"/duplicate-identical","combined-identical":base+"/combined-identical","combined-conflict":base+"/combined-conflict","invalid-plus-length":base+"/invalid-plus-length","declared-zero":base+"/declared-zero","both-framing":base+"/both-framing","chunked-truncated":base+"/chunked-truncated","chunked-oversize":base+"/chunked-oversize",
            "uri-upper-marker":"data:image/PNG;BASE64,"+base64str,"uri-mime-param":"data:image/png;name=chart%20sample;base64,"+base64str,"uri-omitted-mime":"data:;base64,"+base64str,"uri-duplicate-marker":"data:image/png;base64;base64,"+base64str,"uri-plain-percent":"data:image/png,%89PNG","uri-unmarked-parameter":"data:image/png;base64=1,"+base64str}
+    # Additional peer-found controls are separate from the frozen baseline.
+    if "--peer-controls" in sys.argv:
+        for suffix in ("space","tab","hidden","hidden-conflict","continuation","empty-name","transfer","mime"):
+            cases["raw-header-"+suffix]=base+"/raw-header-"+suffix
+        for suffix in ("bad-delimiter","signed-size","no-trailer-blank"):
+            cases["wire-chunk-"+suffix]=base+"/wire-chunk-"+suffix
+        for suffix,value in [("bad-percent","bad%GG"),("short-percent","bad%A"),("fragment","raw#fragment"),("raw-pipe","a|b"),("encoded-delimiters","a%3Bb%2Cc%3D"),("opaque-octet","%00%23%7C%5E"),("legal-raw","abc-_.!~*'&+$")]:
+            cases["uri-peer-"+suffix]="data:image/png;name="+value+";base64,"+base64str
     for name,source in cases.items():
         r=call("describe_image",dict(args,source=source));result[name]=r;m=extract(r)
         print(name,"ERROR" if m is None else f"MEASURED {m['width']}x{m['height']}",r["result"]["content"][0]["text"][:140] if m is None else "",flush=True)
@@ -147,4 +176,4 @@ finally:
 # Remove ephemeral port and local path, preserving all actual result fields and errors.
 version=__import__("importlib.metadata").metadata.version("blindsight")
 out=json.dumps({"results":result,"local_server_requests":log,"version":version},indent=2).replace(base,"http://127.0.0.1:PORT").replace(str(chart),"<public-chart-path>")
-P("probe-expanded-"+version+".json").write_text(out+"\n")
+P(("probe-peer-" if "--peer-controls" in sys.argv else "probe-expanded-")+version+".json").write_text(out+"\n")

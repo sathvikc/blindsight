@@ -1,0 +1,43 @@
+{
+  "base": {
+    "identical_plans": 8,
+    "deps": {
+      "numpy": "2.5.5",
+      "Pillow": "13.0.0",
+      "opencv-python": "4.14.0.94",
+      "pytesseract": null
+    },
+    "legacy_modern_strict": true,
+    "prior_recipe_equal": true
+  },
+  "ocr": {
+    "identical_plans": 8,
+    "deps": {
+      "numpy": "2.6.0",
+      "Pillow": "13.0.0",
+      "opencv-python": "4.14.0.94",
+      "pytesseract": "0.3.13"
+    },
+    "legacy_modern_strict": true,
+    "prior_recipe_equal": true
+  },
+  "prior_failure_controls_equal": true,
+  "normal": {
+    "unchanged_schema_excluding_source_description": true,
+    "description_only": [
+      "describe_image",
+      "read_text",
+      "locate_text",
+      "inspect_region"
+    ]
+  },
+  "strict": {
+    "unchanged_schema_excluding_source_description": true,
+    "description_only": [
+      "describe_image",
+      "read_text",
+      "locate_text",
+      "inspect_region"
+    ]
+  }
+}

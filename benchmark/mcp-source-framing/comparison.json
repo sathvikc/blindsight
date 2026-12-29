@@ -1,0 +1,44 @@
+{
+  "existing_valid_unchanged": [
+    "local",
+    "url",
+    "redirect",
+    "no-length",
+    "chunked",
+    "uri",
+    "bare",
+    "duplicate-identical",
+    "uri-upper-marker",
+    "uri-mime-param",
+    "uri-omitted-mime"
+  ],
+  "normalized_identical_combined_now_measured": true,
+  "false_acceptance_refused_before_decode": [
+    "truncated-declared",
+    "negative-length",
+    "conflicting-lengths",
+    "invalid-plus-length",
+    "both-framing",
+    "uri-without-base64-marker",
+    "uri-duplicate-marker",
+    "uri-unmarked-parameter"
+  ],
+  "existing_error_stays_error": [
+    "invalid-text-length",
+    "combined-conflict",
+    "declared-zero",
+    "chunked-truncated",
+    "oversize-header",
+    "oversize-stream",
+    "chunked-oversize",
+    "404",
+    "redirect-file",
+    "uri-invalid",
+    "uri-no-comma",
+    "uri-plain-percent",
+    "stall-short-test-timeout"
+  ],
+  "slow_socket_timeout_policy_unchanged": true,
+  "crop_and_locate_protocol_parity": 6,
+  "next_ping_all": true
+}

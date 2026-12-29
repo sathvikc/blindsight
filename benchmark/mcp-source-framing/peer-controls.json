@@ -1,0 +1,92 @@
+{
+  "raw-header-space": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "raw-header-tab": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "raw-header-hidden": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "raw-header-hidden-conflict": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "raw-header-continuation": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "raw-header-empty-name": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "raw-header-transfer": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "raw-header-mime": {
+    "before": "measured",
+    "after": "measured",
+    "same_measurement_if_admitted": true
+  },
+  "wire-chunk-bad-delimiter": {
+    "before": "measured",
+    "after": "measured",
+    "same_measurement_if_admitted": true
+  },
+  "wire-chunk-signed-size": {
+    "before": "measured",
+    "after": "measured",
+    "same_measurement_if_admitted": true
+  },
+  "wire-chunk-no-trailer-blank": {
+    "before": "measured",
+    "after": "measured",
+    "same_measurement_if_admitted": true
+  },
+  "uri-peer-bad-percent": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "uri-peer-short-percent": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "uri-peer-fragment": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "uri-peer-raw-pipe": {
+    "before": "measured",
+    "after": "error",
+    "same_measurement_if_admitted": false
+  },
+  "uri-peer-encoded-delimiters": {
+    "before": "measured",
+    "after": "measured",
+    "same_measurement_if_admitted": true
+  },
+  "uri-peer-opaque-octet": {
+    "before": "measured",
+    "after": "measured",
+    "same_measurement_if_admitted": true
+  },
+  "uri-peer-legal-raw": {
+    "before": "measured",
+    "after": "measured",
+    "same_measurement_if_admitted": true
+  }
+}

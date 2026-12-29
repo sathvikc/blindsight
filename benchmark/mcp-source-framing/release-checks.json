@@ -1,0 +1,131 @@
+{
+  "version": "0.41.2",
+  "reviewed_source": "ee0e04d87942ff4bec3a7f38a915e2b032a7aba5",
+  "reviewed_source_tree": "1cec95d6bbc466a826954cb9e1ed383752e57fc8",
+  "base": "93eccf0f398cd513cba47a967cdd31aa2b497e54",
+  "metadata_pinned_tree": "e118632f21ef955701e9578c0cda15ca33f9bc75",
+  "tests": {
+    "tests": 2341,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "focused_tests": 66,
+  "coverage": {
+    "covered_lines": 6339,
+    "num_statements": 6723,
+    "percent_covered": 92.71647389809316,
+    "percent_covered_display": "92.72",
+    "missing_lines": 384,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.28826416778224,
+    "percent_statements_covered_display": "94.29",
+    "num_branches": 2874,
+    "num_partial_branches": 289,
+    "covered_branches": 2559,
+    "missing_branches": 315,
+    "percent_branches_covered": 89.03966597077245,
+    "percent_branches_covered_display": "89.04"
+  },
+  "mcp_coverage": {
+    "covered_lines": 526,
+    "num_statements": 550,
+    "percent_covered": 95.25,
+    "percent_covered_display": "95.25",
+    "missing_lines": 24,
+    "excluded_lines": 0,
+    "percent_statements_covered": 95.63636363636364,
+    "percent_statements_covered_display": "95.64",
+    "num_branches": 250,
+    "num_partial_branches": 14,
+    "covered_branches": 236,
+    "missing_branches": 14,
+    "percent_branches_covered": 94.4,
+    "percent_branches_covered_display": "94.40"
+  },
+  "strict_changed_line_gate": true,
+  "coverage_gate_self_tests": 11,
+  "runtime_files": 49,
+  "changed_runtime_files": [
+    "blindsight/__init__.py",
+    "blindsight/mcp_server.py"
+  ],
+  "runtime_identical_exercised_and_final_wheel": true,
+  "archives": {
+    "blindsight-0.41.2-py3-none-any.whl": {
+      "bytes": 184015,
+      "sha256": "9d299f259e63ba17633550a6cff54ca0d5ac43118493037c1abf25bd37f090a3"
+    },
+    "blindsight-0.41.2.tar.gz": {
+      "bytes": 311250,
+      "sha256": "7d6785af97908aeebb51432ea08a78d84863fe06761b46cf1c9ae41f0827d181"
+    }
+  },
+  "build": {
+    "setuptools": "84.2.1",
+    "source_date_epoch": 1798552800,
+    "isolation": true
+  },
+  "installed_final_distribution_check": true,
+  "pip_check_both": true,
+  "peer_control_count": 18,
+  "peer_incorrect_source_acceptance_fixed": 11,
+  "measured_protocol_limit_controls": 3,
+  "measurement_parity": {
+    "base": {
+      "identical_plans": 8,
+      "deps": {
+        "numpy": "2.5.5",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": null
+      },
+      "legacy_modern_strict": true,
+      "prior_recipe_equal": true
+    },
+    "ocr": {
+      "identical_plans": 8,
+      "deps": {
+        "numpy": "2.6.0",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": "0.3.13"
+      },
+      "legacy_modern_strict": true,
+      "prior_recipe_equal": true
+    },
+    "prior_failure_controls_equal": true,
+    "normal": {
+      "unchanged_schema_excluding_source_description": true,
+      "description_only": [
+        "describe_image",
+        "read_text",
+        "locate_text",
+        "inspect_region"
+      ]
+    },
+    "strict": {
+      "unchanged_schema_excluding_source_description": true,
+      "description_only": [
+        "describe_image",
+        "read_text",
+        "locate_text",
+        "inspect_region"
+      ]
+    }
+  },
+  "evidence_sha256": {
+    "audit-0.41.2-base.json.gz": "b2ce9f3e313b0b3a04d2183b827760b69aa6fd593356c583b68ed4ca6c818e48",
+    "audit-0.41.2-ocr.json.gz": "7b48bd6232ec65efde78aa5ea5a5d2fafcb32b5331d5874d794f75a4be814e24",
+    "comparison.json": "8bf77c67b178d9be5a172c74df0b4dac9779dee2b15d78596e42ea94fcc82c63",
+    "failures-0.41.2.json.gz": "00d1157bcb97f1fceba438aefe1f43b93440f9770f5bccd87a88ca56152aae82",
+    "measurement-parity.json": "eae1d1f4d97202e1e85d9064b1d7fdfb1ac7072cca9549888d9ae442fead6542",
+    "peer-controls.json": "b2dd3ce397012d3856fecb3efbe5936abba3d9259b551e15b912ff8ec494ca36",
+    "probe-expanded-0.41.1.json.gz": "dc089e8e1cb11863d50931e016512f00e88b2bf6112186abe28e031348388b21",
+    "probe-expanded-0.41.2.json.gz": "8120a77867926d52e69f428f0bf196932ea7e3c25bf0e13cc619c47ca7f40789",
+    "probe-first-0.41.1.json.gz": "5e914336ae255086e4e50c781cb037c108b3573d1dc6fa0cae49b8afae3e9891",
+    "probe-peer-0.41.1.json.gz": "200dee491d3238e8503237c66fb8c4e3eac7d23354925faf19760104e0184976",
+    "probe-peer-0.41.2.json.gz": "394474c054027723af60013ae853a153bcab02ec6cfe8ebc24c82224e532e9ed"
+  }
+}
