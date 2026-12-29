@@ -38,3 +38,39 @@ Four realistic full default/OCR cases (chart, CDC, market photo, Bootstrap), two
 ## Replay
 
 The in-memory study clones the exact installed 0.41.4 `load_context` and replaces only the gray expression, with the same arguments, decoder state and output fields. Use the exact prior installed base/OCR wheels and the 4.8/NumPy1.26 environment to reproduce exhaustive precision. Source inputs and attribution are the frozen [color-grid manifest and licensed replay guide](../color-grid-performance/README.md#reproduce). Copy the scripts into a writable scratch root `gray-context-study` directory with the prior `performance-next` input/manifest layout, then run `python -I gray-context-study/exhaustive.py <result.json>`, `profile.py` (add argument `swatches` for the extra replay), `memory.py`, and in the OCR environment `workflows.py`. The work uses local public/licensed and deterministic generated inputs; no private data, external fetching or model changes.
+
+## Installed confirmation (0.41.4 vs 0.41.5)
+
+![Controlled comparison of installed color extraction peak memory](installed-memory-proof.png)
+
+This second experiment installs both exact wheels into separate target directories, uses the **same interpreter and dependency files**, and verifies the 49 runtime files against their wheel bytes. All 112 fresh-process context/color visits are balanced AB/BA, four pairs for each input and mode. Prior to extraction the median Linux /proc VmHWM is 64.24 MiB for 0.41.4 and 64.23 MiB for 0.41.5. Current RSS is also matched. Whole selected-color process high-water medians:
+
+| Image | Prior MiB | Candidate MiB |
+|---|---:|---:|
+| CDC | 145.67 | 96.13 |
+| W-9 | 153.26 | 98.95 |
+| Market photo | 148.49 | 108.65 |
+| Bootstrap | 101.12 | 86.09 |
+| Pico | 101.18 | 86.15 |
+| Random | 177.66 | 105.48 |
+| Solid | 177.69 | 105.86 |
+
+All context/descriptor digests agree. These are process high-water marks, not incremental allocation bytes or total machine memory. The [raw controlled measurements](common-memory-results.json.gz) include current RSS, peak, separately traced allocation and PSS.
+
+The initial 96-process independently installed venv comparison also returned exact outputs and smaller absolute peaks on the three large real inputs, but was confounded by a pre-call peak difference (roughly 61.6 vs 83.6 MiB). Import probes before extraction found differing file-backed residency despite matching native binary hashes and nearly identical anonymous PSS (initial 21,876 vs 21,872 KiB; file PSS 37,371 vs 59,755 KiB). Fresh streaming-hash repeats still showed differing file PSS after imports (about 36,915 vs 53,607 KiB). The underlying cause was not established. An earlier full-binary-hashing parent also inflated inherited child ru_maxrss; that trace is retained but not used for inference. The [separate-env and both diagnostic receipts](installed-separate-memory.json.gz) keep these observations, not a clean causal comparison. The common-dependency test avoids that initial imbalance and uses /proc VmHWM, not inherited ru_maxrss.
+
+The 204 warm separate-environment visits and 288 balanced same-dependency stage-timed visits all give identical JSON and text. Timing is mixed; there is **no general speed or throughput claim**. The same-dependency medians and ranges include actual adverse cases:
+
+| Selected workflow | Prior ms | Candidate ms | Context load prior → candidate ms |
+|---|---:|---:|---:|
+| W-9 visual | 280.35 | 285.89 | 112.90 → 103.79 |
+| Random visual | 917.49 | 907.13 | 94.08 → 88.77 |
+| Small visual | 4.35 | 4.85 | 0.250 → 0.233 |
+| GNOME color | 22.01 | 24.99 | 10.55 → 13.09 |
+| Market photo visual | 357.27 | 386.78 | 134.66 → 133.34 |
+
+W-9 range about 246–430 vs 240–384 ms, GNOME 19.27–69.98 vs 20.86–32.73 ms, market photo 311–500 vs 320–590 ms. On the photo the unchanged color and structure stages also vary (47.55→54.00 and 61.21→73.60 ms). We retain the real 3 ms GNOME and 0.5 ms small median adverse results, and the photo's slower total; no adaptive threshold is tuned to these noisy timings. All stage timings and raw samples are in [controlled timing](common-timing-results.json.gz), with the separate timings in [installed validation](installed-validation.json.gz).
+
+The actual installed helper independently matches the exhaustive 16,777,216 RGB8 triples plus 36 shape/stride controls on each of three dependency environments. [Exact native gray receipts](installed-exhaustive.json). Across both installed releases: all 17 color images agree on Python, CLI and three MCP modes; 14 selector/pairwise/default-workflow results agree; eight previous adoption plans in each base and OCR environments and existing failure controls agree. All 17 MCP tool schemas (normal and strict) and requirement metadata are unchanged. The full default/OCR checks use a scratch single-worker control, not a new shipped setting. No default extraction peak improvement is claimed.
+
+Replay the installed work with the paired wheel environments and input layout described above. The [common crossover](common-crossover.py) accepts the base environment interpreter and `memory` or `timing`; install each exact wheel with `pip install --no-deps --target gray-common/old` and `gray-common/new` respectively. [Import diagnostics](import-residency.py), [installed precision](installed-exhaustive.py), [timing](installed-pair.py), [transports](installed-transport.py), [separate memory](installed-memory.py), and [workflows](installed-workflows.py) are retained alongside the raw receipts. The [release checks](release-checks.json) record package hashes, coverage and tests. Evidence is excluded from wheel and sdist.

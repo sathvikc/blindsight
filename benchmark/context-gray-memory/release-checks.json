@@ -1,0 +1,227 @@
+{
+  "version": "0.41.5",
+  "base": "e837947761261d2dffc9e5225254371b20d6eeea",
+  "source": "5b1bae76226afbbb2db4a786152850764e62be03",
+  "source_tree": "e3c7190c8ba90726e7b3da0cc2738382bbd8d5d0",
+  "metadata_pinned_tree": "23fd0a854450a4377e2336ee0d86ea29293b43c6",
+  "tests": {
+    "tests": 2361,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "focused_tests": 10,
+  "coverage": {
+    "covered_lines": 6354,
+    "num_statements": 6738,
+    "percent_covered": 92.73086522462562,
+    "percent_covered_display": "92.73",
+    "missing_lines": 384,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.30097951914514,
+    "percent_statements_covered_display": "94.30",
+    "num_branches": 2878,
+    "num_partial_branches": 289,
+    "covered_branches": 2563,
+    "missing_branches": 315,
+    "percent_branches_covered": 89.05489923558027,
+    "percent_branches_covered_display": "89.05"
+  },
+  "context_coverage": {
+    "covered_lines": 450,
+    "num_statements": 479,
+    "percent_covered": 92.4087591240876,
+    "percent_covered_display": "92.41",
+    "missing_lines": 29,
+    "excluded_lines": 0,
+    "percent_statements_covered": 93.94572025052192,
+    "percent_statements_covered_display": "93.95",
+    "num_branches": 206,
+    "num_partial_branches": 21,
+    "covered_branches": 183,
+    "missing_branches": 23,
+    "percent_branches_covered": 88.83495145631068,
+    "percent_branches_covered_display": "88.83"
+  },
+  "strict_changed_line_gate": true,
+  "coverage_gate_self_tests": 11,
+  "runtime_files": 49,
+  "changed_runtime_files": [
+    "blindsight/__init__.py",
+    "blindsight/context.py"
+  ],
+  "dependencies_unchanged": true,
+  "mcp_tools_list_equal_normal_and_strict": 17,
+  "installed_distribution_pass": true,
+  "pip_check_all_three": true,
+  "archives": {
+    "blindsight-0.41.5-py3-none-any.whl": {
+      "bytes": 184677,
+      "sha256": "47bbf8d0abfcc29ea04d60727413efd35e75f87369a25234b98e7112b1cd6f78"
+    },
+    "blindsight-0.41.5.tar.gz": {
+      "bytes": 314100,
+      "sha256": "19a06e3295c49276bea2c23eb8296838d2ca6f55d7a037081adad0b870204ed3"
+    }
+  },
+  "build": {
+    "setuptools": "84.2.1",
+    "source_date_epoch": 1798563600,
+    "isolation": true
+  },
+  "readme_pins_checked": 32,
+  "prior_plans_each_base_ocr": 8,
+  "installed_exhaustive_triples_each": 16777216,
+  "installed_shape_controls_each": 36,
+  "installed_paired_selected_timings": 204,
+  "installed_selected_five_transports_both_releases": 17,
+  "installed_workflows_exact": 14,
+  "separate_memory_confounded_processes": 96,
+  "common_dependency_memory_processes": 112,
+  "common_dependency_timing_visits": 288,
+  "common_color_HWM_MiB": {
+    "cdc": [
+      145.66796875,
+      96.134765625
+    ],
+    "w9": [
+      153.259765625,
+      98.951171875
+    ],
+    "photo": [
+      148.494140625,
+      108.654296875
+    ],
+    "bootstrap": [
+      101.119140625,
+      86.0859375
+    ],
+    "pico": [
+      101.17578125,
+      86.154296875
+    ],
+    "random-large": [
+      177.658203125,
+      105.48046875
+    ],
+    "solid": [
+      177.6875,
+      105.859375
+    ]
+  },
+  "evidence_files": {
+    "installed-validation.json.gz": {
+      "bytes": 19965,
+      "sha256": "5735c65c1e72fc5a6b44fc8c590665241c82b5747a55b6adf4fba0ef5475b06d"
+    },
+    "common-timing-results.json.gz": {
+      "bytes": 12178,
+      "sha256": "6de95e38c3e5941b10db99baf25a28615ab440159566ead81df95c3eb0ef53e8"
+    },
+    "context-memory-proof.png": {
+      "bytes": 51260,
+      "sha256": "45a473763dbe4a47bd8a8f07d65ef07a736d1fd2ee853a65a72b9c46a05d124c"
+    },
+    "installed-exhaustive.json": {
+      "bytes": 1048,
+      "sha256": "e4090267f6ec164196a72b7c055916734ef39c51a6bca662cbfb2b486e2d0904"
+    },
+    "protocol.md": {
+      "bytes": 1495,
+      "sha256": "99747c4b35dce0bfeed4a77ea2be4f19ff5304496434d45ce23c681bf722cb01"
+    },
+    "exhaustive.py": {
+      "bytes": 2566,
+      "sha256": "2726b81a91f731dd463d2d75b45d00f94f0d12a94d46cf447887f4bba9753920"
+    },
+    "swatches-extra-results.json.gz": {
+      "bytes": 833,
+      "sha256": "fef055fbf947d0609f688cedaf714c8296f29b59ebf2bc1644ed744022d55982"
+    },
+    "selector-pairwise-results.json.gz": {
+      "bytes": 6487,
+      "sha256": "1613118107bf28d0e5efdaecc9f1a560a9cd3a49ea3c231693d23087eb75c808"
+    },
+    "memory.py": {
+      "bytes": 2397,
+      "sha256": "3c7725d59af232392ab746fb0af209022a4d5dc7707e4ac171af974432a02a36"
+    },
+    "installed-memory.py": {
+      "bytes": 2047,
+      "sha256": "9cce74229824e3dc6910fb57a8ed670e400e57115b5b39ed5bbd6cbc1154bb96"
+    },
+    "common-memory-results.json.gz": {
+      "bytes": 4582,
+      "sha256": "cc8a5ac3c31b81a32e5855333383691cd3b2c00a228363e6247336182ac0b57b"
+    },
+    "import-residency.py": {
+      "bytes": 2734,
+      "sha256": "e7542f486960b46dc5426e849ef40c3f1f38500a862a464275fcc7927ff8b877"
+    },
+    "default-results.json.gz": {
+      "bytes": 997,
+      "sha256": "e1974d67470584f38f395b2fe09201c43ed88b957cf7d7be8e5e66fcd1a70f7e"
+    },
+    "installed-exhaustive.py": {
+      "bytes": 1360,
+      "sha256": "e4c8555bbd027901f8e70f96378a9dd7363d9cc3dfe5841c644a126c5b05ef7b"
+    },
+    "installed-transport.py": {
+      "bytes": 1859,
+      "sha256": "33d9a72df02cbfbd71c82cd3bfd50ef856a3f25213d930d28aff9d53bfcbc209"
+    },
+    "memory-results.json.gz": {
+      "bytes": 4564,
+      "sha256": "dbb0c15ae9805faea09d52ad385a068d489123ca8ccc3c122592628761d15a13"
+    },
+    "profile-results.json.gz": {
+      "bytes": 11068,
+      "sha256": "c9bfeeecbbc65da8bacda66c7e3bd9fe9679f6e6bebf76482b755c4da5d78bf7"
+    },
+    "exhaustive-base.json.gz": {
+      "bytes": 1018,
+      "sha256": "d9f26ff12c1c1c7b1d45ca2c5e4edfd5bac46f6b4a5a6b5772fac5c2754cfb01"
+    },
+    "installed-memory-proof.png": {
+      "bytes": 53901,
+      "sha256": "6fd39e91113ae6b27ec22b48b24709691f1cdd62135f834760a34f7148d4f5c9"
+    },
+    "workflows.py": {
+      "bytes": 5080,
+      "sha256": "6cd6a454efcad546f9496f8ed897c8ded7eb500f352ed92f72df062c5cc12e2a"
+    },
+    "installed-workflows.py": {
+      "bytes": 2777,
+      "sha256": "e9caf3a940aca6469f8e6ef9785c1550bac795b65aa358be549130da8228dc86"
+    },
+    "exhaustive-ocr.json.gz": {
+      "bytes": 1018,
+      "sha256": "ca072a74275d5d438fb2de70847dfcf46b148f14d02ca833abab002f58865f26"
+    },
+    "summary.json": {
+      "bytes": 46342,
+      "sha256": "6fb282cee164863bb6d79b9e544d2d3fe3eccb6795a5bbb5ee8e467601a2e574"
+    },
+    "installed-separate-memory.json.gz": {
+      "bytes": 3877,
+      "sha256": "076c4880612fd74631b00576d875e3505e21c8ffe5a0e74c982885883a4b42c0"
+    },
+    "installed-pair.py": {
+      "bytes": 2129,
+      "sha256": "f2af90ecdc76efbee4bf7115ce78b39f3c3b0891acb5c0287a90cbbf097f81d1"
+    },
+    "exhaustive-old-cv.json.gz": {
+      "bytes": 1019,
+      "sha256": "c4491d6e556e83b3dd2e79220ba57d96623e5c733dd9fb325df860f97271f2fe"
+    },
+    "profile.py": {
+      "bytes": 3435,
+      "sha256": "230478b8d3993b942e272b0c6dd8418e5b26f0a73ac5e897d800b11f9a8a1835"
+    },
+    "common-crossover.py": {
+      "bytes": 5686,
+      "sha256": "70345bc7f295bbbccbb90bae6aa169a5ee8e09c35f4e0b220d69895ed9be0011"
+    }
+  }
+}
