@@ -1,0 +1,1238 @@
+{
+  "cases": [
+    {
+      "case": "equal",
+      "shape": [
+        1000,
+        800
+      ],
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          1000,
+          800
+        ],
+        "reference_size": [
+          1000,
+          800
+        ],
+        "query_working_size": [
+          1000,
+          800
+        ],
+        "reference_working_size": [
+          1000,
+          800
+        ],
+        "method": "sift_similarity_pixel_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "matches_too_concentrated"
+      },
+      "salient": {
+        "status": "abstain",
+        "location": {
+          "status": "abstain",
+          "query_size": [
+            1000,
+            800
+          ],
+          "reference_size": [
+            1000,
+            800
+          ],
+          "query_working_size": [
+            1000,
+            800
+          ],
+          "reference_working_size": [
+            1000,
+            800
+          ],
+          "method": "sift_similarity_bounded_change_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "matches_too_concentrated"
+        },
+        "reason": "location_not_supported"
+      },
+      "overlap": {
+        "first_size": [
+          1000,
+          800
+        ],
+        "second_size": [
+          1000,
+          800
+        ],
+        "method": "vertical_moving_tile_witness",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "status": "identical_raster",
+        "reason": "no_displacement_claim"
+      },
+      "full": {
+        "changed_pixels": 0,
+        "fraction": 0.0,
+        "component_count": 0,
+        "components_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "component_boxes_original": [],
+        "boxes_complete": true
+      },
+      "roi": {
+        "changed_pixels": 0,
+        "fraction": 0.0,
+        "component_count": 0,
+        "components_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "component_boxes_original": [],
+        "boxes_complete": true
+      },
+      "magick_ae": 0,
+      "mask_sha256": "8568d6b117678d53edec66018e6d52abe48837f64aebd6aee0153ddf2001ea51",
+      "roi_pixels": 37600,
+      "full_sha256": "07b51dd7c7c50f751b88fbf5d5177b7ebff0f0835b1bb1074bb6e99dce665daa"
+    },
+    {
+      "case": "character",
+      "shape": [
+        1000,
+        800
+      ],
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          1000,
+          800
+        ],
+        "reference_size": [
+          1000,
+          800
+        ],
+        "query_working_size": [
+          1000,
+          800
+        ],
+        "reference_working_size": [
+          1000,
+          800
+        ],
+        "method": "sift_similarity_pixel_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "matches_too_concentrated"
+      },
+      "salient": {
+        "status": "abstain",
+        "location": {
+          "status": "abstain",
+          "query_size": [
+            1000,
+            800
+          ],
+          "reference_size": [
+            1000,
+            800
+          ],
+          "query_working_size": [
+            1000,
+            800
+          ],
+          "reference_working_size": [
+            1000,
+            800
+          ],
+          "method": "sift_similarity_bounded_change_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "matches_too_concentrated"
+        },
+        "reason": "location_not_supported"
+      },
+      "overlap": {
+        "first_size": [
+          1000,
+          800
+        ],
+        "second_size": [
+          1000,
+          800
+        ],
+        "method": "vertical_moving_tile_witness",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "status": "abstain",
+        "reason": "no_candidate",
+        "candidate_count": 0,
+        "patch_count": 0,
+        "repetitive_patches": 0
+      },
+      "full": {
+        "changed_pixels": 135,
+        "fraction": 0.00016875,
+        "component_count": 1,
+        "components_sha256": "4480732a6b3dc591fd18b1a8900c38f18953c1c01a8f69709f52826d4588bc77",
+        "component_boxes_original": [
+          [
+            100,
+            98,
+            114,
+            111,
+            135
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "roi": {
+        "changed_pixels": 135,
+        "fraction": 0.0035904255319148936,
+        "component_count": 1,
+        "components_sha256": "4480732a6b3dc591fd18b1a8900c38f18953c1c01a8f69709f52826d4588bc77",
+        "component_boxes_original": [
+          [
+            100,
+            98,
+            114,
+            111,
+            135
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "magick_ae": 135,
+      "mask_sha256": "e26c71124f7b7ee809cf18ac9a6c15036303586d46aca23b3be8696f1b33b48e",
+      "roi_pixels": 37600,
+      "full_sha256": "655dccf8b6db0972b757925937661775f4fd2fed4be04fab1893cd7df052b9a4"
+    },
+    {
+      "case": "one-pixel-line",
+      "shape": [
+        1000,
+        800
+      ],
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          1000,
+          800
+        ],
+        "reference_size": [
+          1000,
+          800
+        ],
+        "query_working_size": [
+          1000,
+          800
+        ],
+        "reference_working_size": [
+          1000,
+          800
+        ],
+        "method": "sift_similarity_pixel_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "matches_too_concentrated"
+      },
+      "salient": {
+        "status": "abstain",
+        "location": {
+          "status": "abstain",
+          "query_size": [
+            1000,
+            800
+          ],
+          "reference_size": [
+            1000,
+            800
+          ],
+          "query_working_size": [
+            1000,
+            800
+          ],
+          "reference_working_size": [
+            1000,
+            800
+          ],
+          "method": "sift_similarity_bounded_change_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "matches_too_concentrated"
+        },
+        "reason": "location_not_supported"
+      },
+      "overlap": {
+        "first_size": [
+          1000,
+          800
+        ],
+        "second_size": [
+          1000,
+          800
+        ],
+        "method": "vertical_moving_tile_witness",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "status": "abstain",
+        "reason": "no_candidate",
+        "candidate_count": 0,
+        "patch_count": 4,
+        "repetitive_patches": 0
+      },
+      "full": {
+        "changed_pixels": 936,
+        "fraction": 0.00117,
+        "component_count": 1,
+        "components_sha256": "bb7d1e955cf1c99ee10c7b39cdf52aa7c7beb180812f976a58fe23069f243cf8",
+        "component_boxes_original": [
+          [
+            32,
+            87,
+            968,
+            88,
+            936
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "roi": {
+        "changed_pixels": 936,
+        "fraction": 0.024893617021276595,
+        "component_count": 1,
+        "components_sha256": "bb7d1e955cf1c99ee10c7b39cdf52aa7c7beb180812f976a58fe23069f243cf8",
+        "component_boxes_original": [
+          [
+            32,
+            87,
+            968,
+            88,
+            936
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "magick_ae": 936,
+      "mask_sha256": "2a9cd96276e5f388c67abf4bd3f2b0c13d2b85c0e773e0658aa0bb46bf3656a4",
+      "roi_pixels": 37600,
+      "full_sha256": "45ee5e5c93c7d2df15f3da7094748f37b4dd29c56bf7fb075ffb8434e97e8515"
+    },
+    {
+      "case": "focused",
+      "shape": [
+        1000,
+        800
+      ],
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          1000,
+          800
+        ],
+        "reference_size": [
+          1000,
+          800
+        ],
+        "query_working_size": [
+          1000,
+          800
+        ],
+        "reference_working_size": [
+          1000,
+          800
+        ],
+        "method": "sift_similarity_pixel_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "matches_too_concentrated"
+      },
+      "salient": {
+        "status": "abstain",
+        "location": {
+          "status": "abstain",
+          "query_size": [
+            1000,
+            800
+          ],
+          "reference_size": [
+            1000,
+            800
+          ],
+          "query_working_size": [
+            1000,
+            800
+          ],
+          "reference_working_size": [
+            1000,
+            800
+          ],
+          "method": "sift_similarity_bounded_change_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "matches_too_concentrated"
+        },
+        "reason": "location_not_supported"
+      },
+      "overlap": {
+        "first_size": [
+          1000,
+          800
+        ],
+        "second_size": [
+          1000,
+          800
+        ],
+        "method": "vertical_moving_tile_witness",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "status": "abstain",
+        "reason": "no_candidate",
+        "candidate_count": 0,
+        "patch_count": 4,
+        "repetitive_patches": 0
+      },
+      "full": {
+        "changed_pixels": 9788,
+        "fraction": 0.012235,
+        "component_count": 2,
+        "components_sha256": "9d73e318d5facf054a8b4a3b235752e256acd77d38ba8d2b6bdf2882fca6e9fc",
+        "component_boxes_original": [
+          [
+            27,
+            82,
+            973,
+            128,
+            5916
+          ],
+          [
+            32,
+            87,
+            968,
+            123,
+            3872
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "roi": {
+        "changed_pixels": 3872,
+        "fraction": 0.10297872340425532,
+        "component_count": 1,
+        "components_sha256": "8e31eb5469eafb43d5f5a10dfe19d2d4233bf83c9caa277c4f7ff56a6050a265",
+        "component_boxes_original": [
+          [
+            32,
+            87,
+            968,
+            123,
+            3872
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "magick_ae": 9788,
+      "mask_sha256": "03a5e512d5908516951aa3e8a090df55ce94041a00fc0abaca963fbdc64264cc",
+      "roi_pixels": 37600,
+      "full_sha256": "3ab4ef8d4c3c25240980007d07f540672c48ebb98d8abb3288b5957a840fdabb"
+    },
+    {
+      "case": "different-size",
+      "shape": [
+        900,
+        800
+      ],
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          900,
+          800
+        ],
+        "reference_size": [
+          1000,
+          800
+        ],
+        "query_working_size": [
+          900,
+          800
+        ],
+        "reference_working_size": [
+          1000,
+          800
+        ],
+        "method": "sift_similarity_pixel_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "matches_too_concentrated"
+      },
+      "salient": {
+        "status": "abstain",
+        "location": {
+          "status": "abstain",
+          "query_size": [
+            900,
+            800
+          ],
+          "reference_size": [
+            1000,
+            800
+          ],
+          "query_working_size": [
+            900,
+            800
+          ],
+          "reference_working_size": [
+            1000,
+            800
+          ],
+          "method": "sift_similarity_bounded_change_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "matches_too_concentrated"
+        },
+        "reason": "location_not_supported"
+      },
+      "overlap": {
+        "first_size": [
+          1000,
+          800
+        ],
+        "second_size": [
+          900,
+          800
+        ],
+        "method": "vertical_moving_tile_witness",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "status": "abstain",
+        "reason": "different_dimensions"
+      },
+      "exact_contract": "incompatible_dimensions"
+    },
+    {
+      "case": "unrelated",
+      "shape": [
+        1000,
+        800
+      ],
+      "location": {
+        "status": "abstain",
+        "query_size": [
+          1000,
+          800
+        ],
+        "reference_size": [
+          1000,
+          800
+        ],
+        "query_working_size": [
+          1000,
+          800
+        ],
+        "reference_working_size": [
+          1000,
+          800
+        ],
+        "method": "sift_similarity_pixel_check",
+        "coordinate_frame": "encoded-image-normalized",
+        "exif_applied": false,
+        "reason": "insufficient_consistent_matches"
+      },
+      "salient": {
+        "status": "abstain",
+        "location": {
+          "status": "abstain",
+          "query_size": [
+            1000,
+            800
+          ],
+          "reference_size": [
+            1000,
+            800
+          ],
+          "query_working_size": [
+            1000,
+            800
+          ],
+          "reference_working_size": [
+            1000,
+            800
+          ],
+          "method": "sift_similarity_bounded_change_check",
+          "coordinate_frame": "encoded-image-normalized",
+          "exif_applied": false,
+          "reason": "insufficient_consistent_matches"
+        },
+        "reason": "location_not_supported"
+      },
+      "overlap": {
+        "first_size": [
+          1000,
+          800
+        ],
+        "second_size": [
+          1000,
+          800
+        ],
+        "method": "vertical_moving_tile_witness",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "status": "abstain",
+        "reason": "no_candidate",
+        "candidate_count": 0,
+        "patch_count": 27,
+        "repetitive_patches": 0
+      },
+      "full": {
+        "changed_pixels": 587883,
+        "fraction": 0.73485375,
+        "component_count": 85,
+        "components_sha256": "dc26e2d4b64bd8bf05d1e6254d0b988b6c1543425d11a17a1e11762c4869dfd6",
+        "component_boxes_original": [
+          [
+            0,
+            0,
+            1000,
+            800,
+            514382
+          ],
+          [
+            37,
+            531,
+            45,
+            542,
+            57
+          ],
+          [
+            47,
+            531,
+            55,
+            542,
+            61
+          ],
+          [
+            57,
+            531,
+            64,
+            542,
+            40
+          ],
+          [
+            64,
+            531,
+            73,
+            542,
+            55
+          ],
+          [
+            75,
+            531,
+            83,
+            542,
+            51
+          ],
+          [
+            86,
+            531,
+            93,
+            542,
+            32
+          ],
+          [
+            92,
+            531,
+            101,
+            542,
+            45
+          ],
+          [
+            340,
+            554,
+            446,
+            609,
+            1222
+          ],
+          [
+            36,
+            562,
+            133,
+            601,
+            3647
+          ],
+          [
+            145,
+            562,
+            233,
+            601,
+            3311
+          ],
+          [
+            245,
+            562,
+            336,
+            601,
+            3432
+          ],
+          [
+            348,
+            562,
+            438,
+            601,
+            3414
+          ],
+          [
+            450,
+            562,
+            561,
+            601,
+            4325
+          ],
+          [
+            573,
+            562,
+            717,
+            601,
+            5612
+          ],
+          [
+            729,
+            575,
+            775,
+            590,
+            207
+          ],
+          [
+            730,
+            575,
+            740,
+            587,
+            61
+          ],
+          [
+            786,
+            575,
+            794,
+            587,
+            60
+          ],
+          [
+            800,
+            575,
+            809,
+            587,
+            71
+          ],
+          [
+            810,
+            576,
+            837,
+            587,
+            180
+          ],
+          [
+            742,
+            578,
+            750,
+            587,
+            45
+          ],
+          [
+            776,
+            578,
+            785,
+            587,
+            59
+          ],
+          [
+            838,
+            578,
+            846,
+            587,
+            45
+          ],
+          [
+            770,
+            588,
+            847,
+            589,
+            77
+          ],
+          [
+            36,
+            635,
+            44,
+            646,
+            61
+          ],
+          [
+            46,
+            635,
+            54,
+            646,
+            61
+          ],
+          [
+            56,
+            635,
+            64,
+            646,
+            52
+          ],
+          [
+            66,
+            635,
+            75,
+            646,
+            60
+          ],
+          [
+            77,
+            635,
+            86,
+            646,
+            75
+          ],
+          [
+            89,
+            635,
+            97,
+            646,
+            56
+          ],
+          [
+            99,
+            635,
+            108,
+            646,
+            53
+          ],
+          [
+            110,
+            635,
+            118,
+            646,
+            63
+          ],
+          [
+            119,
+            635,
+            128,
+            646,
+            49
+          ],
+          [
+            134,
+            635,
+            143,
+            646,
+            57
+          ],
+          [
+            145,
+            635,
+            154,
+            646,
+            62
+          ],
+          [
+            156,
+            635,
+            163,
+            646,
+            32
+          ],
+          [
+            164,
+            635,
+            173,
+            646,
+            62
+          ],
+          [
+            176,
+            635,
+            184,
+            646,
+            61
+          ],
+          [
+            340,
+            658,
+            446,
+            713,
+            1222
+          ],
+          [
+            36,
+            666,
+            133,
+            705,
+            3647
+          ],
+          [
+            145,
+            666,
+            233,
+            705,
+            3311
+          ],
+          [
+            245,
+            666,
+            336,
+            705,
+            3432
+          ],
+          [
+            348,
+            666,
+            438,
+            705,
+            3414
+          ],
+          [
+            450,
+            666,
+            561,
+            705,
+            4325
+          ],
+          [
+            573,
+            666,
+            717,
+            705,
+            5612
+          ],
+          [
+            729,
+            679,
+            775,
+            694,
+            207
+          ],
+          [
+            730,
+            679,
+            740,
+            691,
+            61
+          ],
+          [
+            786,
+            679,
+            794,
+            691,
+            60
+          ],
+          [
+            800,
+            679,
+            809,
+            691,
+            71
+          ],
+          [
+            810,
+            680,
+            837,
+            691,
+            180
+          ],
+          [
+            742,
+            682,
+            750,
+            691,
+            45
+          ],
+          [
+            776,
+            682,
+            785,
+            691,
+            59
+          ],
+          [
+            838,
+            682,
+            846,
+            691,
+            45
+          ],
+          [
+            770,
+            692,
+            847,
+            693,
+            77
+          ],
+          [
+            36,
+            739,
+            45,
+            750,
+            55
+          ],
+          [
+            47,
+            739,
+            55,
+            750,
+            50
+          ],
+          [
+            57,
+            739,
+            66,
+            750,
+            57
+          ],
+          [
+            68,
+            739,
+            76,
+            750,
+            61
+          ],
+          [
+            78,
+            739,
+            86,
+            750,
+            62
+          ],
+          [
+            88,
+            739,
+            97,
+            750,
+            45
+          ],
+          [
+            103,
+            739,
+            112,
+            750,
+            56
+          ],
+          [
+            114,
+            739,
+            123,
+            750,
+            63
+          ],
+          [
+            125,
+            739,
+            134,
+            750,
+            62
+          ],
+          [
+            136,
+            739,
+            143,
+            750,
+            32
+          ],
+          [
+            150,
+            739,
+            158,
+            750,
+            50
+          ],
+          [
+            160,
+            739,
+            169,
+            750,
+            62
+          ],
+          [
+            172,
+            739,
+            179,
+            750,
+            32
+          ],
+          [
+            180,
+            739,
+            189,
+            750,
+            62
+          ],
+          [
+            191,
+            739,
+            200,
+            750,
+            67
+          ],
+          [
+            340,
+            762,
+            446,
+            800,
+            694
+          ],
+          [
+            36,
+            770,
+            133,
+            800,
+            2908
+          ],
+          [
+            145,
+            770,
+            233,
+            800,
+            2638
+          ],
+          [
+            245,
+            770,
+            336,
+            800,
+            2615
+          ],
+          [
+            348,
+            770,
+            438,
+            800,
+            2698
+          ],
+          [
+            450,
+            770,
+            561,
+            800,
+            3328
+          ],
+          [
+            573,
+            770,
+            717,
+            800,
+            4318
+          ],
+          [
+            729,
+            783,
+            775,
+            798,
+            207
+          ],
+          [
+            730,
+            783,
+            740,
+            795,
+            61
+          ],
+          [
+            786,
+            783,
+            794,
+            795,
+            60
+          ],
+          [
+            800,
+            783,
+            809,
+            795,
+            71
+          ],
+          [
+            810,
+            784,
+            837,
+            795,
+            180
+          ],
+          [
+            742,
+            786,
+            750,
+            795,
+            45
+          ],
+          [
+            776,
+            786,
+            785,
+            795,
+            59
+          ],
+          [
+            838,
+            786,
+            846,
+            795,
+            45
+          ],
+          [
+            770,
+            796,
+            847,
+            797,
+            77
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "roi": {
+        "changed_pixels": 37301,
+        "fraction": 0.9920478723404256,
+        "component_count": 1,
+        "components_sha256": "7676ab90c503b302dcc511c69119729fdbc63a74912f2e259502e6644b77dc54",
+        "component_boxes_original": [
+          [
+            30,
+            85,
+            970,
+            125,
+            37301
+          ]
+        ],
+        "boxes_complete": true
+      },
+      "magick_ae": 587883,
+      "mask_sha256": "6bfddb97101cd5837bfbe790aad953abaeb8974d9084d221bfdd337e71132294",
+      "roi_pixels": 37600,
+      "full_sha256": "6125c9842abc7c7a9477a811ac166c566a4d6a6ed5963b21cd8d2b28a18a391c"
+    }
+  ],
+  "alpha_controls": [
+    {
+      "case": "rgb-vs-opaque-rgba",
+      "raw_rgba_changed": 0,
+      "native_opaque_rgb_policy_eligible": true,
+      "black_canvas_changed": 0,
+      "white_canvas_changed": 0
+    },
+    {
+      "case": "hidden-rgb",
+      "raw_rgba_changed": 1,
+      "native_opaque_rgb_policy_eligible": false,
+      "black_canvas_changed": 0,
+      "white_canvas_changed": 0
+    },
+    {
+      "case": "alpha-opacity",
+      "raw_rgba_changed": 1,
+      "native_opaque_rgb_policy_eligible": false,
+      "black_canvas_changed": 1,
+      "white_canvas_changed": 1
+    }
+  ],
+  "alpha_files": {
+    "opaque-rgba": "2ead1be1794ce3dac747031f9073739f27541d2b24605d2f53fc883a7c6e6fbc",
+    "hidden_a": "9b103ae8c437d3bb31aac1d3198b6cb8ca2a2350796c88022ee8481b7ff312f5",
+    "hidden_b": "70e054731c8c86c2a2b9def6a1503cfe8b12233064a11c4e5bfd2a4702a43336",
+    "partial": "dcbba1db3b3c3827e720f62fdfa408513b3244396035155af6032d9c5e7ec18a"
+  },
+  "magick_version": "Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org"
+}

@@ -1,0 +1,212 @@
+{
+  "protocol": "Independent published GOV.UK text-input example. Controlled local same-coordinate one-character value edit, one-pixel inset accent line, and actual focused state, plus exact repeated equal, unrelated same-size and different-size. No source site change claim, no personal values, caret hidden consistently. Freeze before any BlindSight or exact diff results. ROI is original element rectangle; compare full and ROI exact decoded RGB masks and eight-connected component boxes, independent NumPy/SciPy/ImageMagick. Separate deterministic alpha controls documented before measurement.",
+  "sources": [
+    {
+      "url": "https://design-system.service.gov.uk/components/text-input/default/",
+      "file": "input.html",
+      "type": "text/html",
+      "sha256": "9b9935f8b2889f41a0ad001f67df5eb3c0c35b3dd9086d46d766bee7ca0cdf52"
+    },
+    {
+      "url": "https://design-system.service.gov.uk/stylesheets/govuk-frontend-19425e5e83713c223caeea2a404a39b8.min.css",
+      "file": "govuk-main.css",
+      "type": "text/css",
+      "sha256": "0f06a04719c0c0118bf62196adf3c8e59df933697fc1f810eacb151352a9b7d8"
+    },
+    {
+      "url": "https://design-system.service.gov.uk/stylesheets/example-fefc95eb8efde8ae6167db60e417e88d.css",
+      "file": "govuk-example.css",
+      "type": "text/css",
+      "sha256": "afcbc2b9c6e9d6ecc5f22424577c8b8f37a58539f11088d16a74aab54efcdba5"
+    }
+  ],
+  "browser": "156.0.8078.4",
+  "cases": [
+    {
+      "id": "base",
+      "width": 1000,
+      "value": "Project A",
+      "viewport": [
+        1000,
+        800
+      ],
+      "target": {
+        "box": [
+          30,
+          85,
+          970,
+          125
+        ],
+        "value": "Project A",
+        "focused": false,
+        "border": "2px solid rgb(11, 12, 12)",
+        "shadow": "none",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "background": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "font": "19px / 25px \"GDS Transport\", arial, sans-serif",
+        "scroll": [
+          0,
+          0
+        ]
+      },
+      "sha256": "07b51dd7c7c50f751b88fbf5d5177b7ebff0f0835b1bb1074bb6e99dce665daa"
+    },
+    {
+      "id": "equal",
+      "width": 1000,
+      "value": "Project A",
+      "viewport": [
+        1000,
+        800
+      ],
+      "target": {
+        "box": [
+          30,
+          85,
+          970,
+          125
+        ],
+        "value": "Project A",
+        "focused": false,
+        "border": "2px solid rgb(11, 12, 12)",
+        "shadow": "none",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "background": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "font": "19px / 25px \"GDS Transport\", arial, sans-serif",
+        "scroll": [
+          0,
+          0
+        ]
+      },
+      "sha256": "07b51dd7c7c50f751b88fbf5d5177b7ebff0f0835b1bb1074bb6e99dce665daa"
+    },
+    {
+      "id": "character",
+      "width": 1000,
+      "value": "Project B",
+      "viewport": [
+        1000,
+        800
+      ],
+      "target": {
+        "box": [
+          30,
+          85,
+          970,
+          125
+        ],
+        "value": "Project B",
+        "focused": false,
+        "border": "2px solid rgb(11, 12, 12)",
+        "shadow": "none",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "background": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "font": "19px / 25px \"GDS Transport\", arial, sans-serif",
+        "scroll": [
+          0,
+          0
+        ]
+      },
+      "sha256": "655dccf8b6db0972b757925937661775f4fd2fed4be04fab1893cd7df052b9a4"
+    },
+    {
+      "id": "one-pixel-line",
+      "width": 1000,
+      "value": "Project A",
+      "shadow": "inset 0 1px 0 #d83933",
+      "viewport": [
+        1000,
+        800
+      ],
+      "target": {
+        "box": [
+          30,
+          85,
+          970,
+          125
+        ],
+        "value": "Project A",
+        "focused": false,
+        "border": "2px solid rgb(11, 12, 12)",
+        "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "background": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "font": "19px / 25px \"GDS Transport\", arial, sans-serif",
+        "scroll": [
+          0,
+          0
+        ]
+      },
+      "sha256": "45ee5e5c93c7d2df15f3da7094748f37b4dd29c56bf7fb075ffb8434e97e8515"
+    },
+    {
+      "id": "focused",
+      "width": 1000,
+      "value": "Project A",
+      "focused": true,
+      "viewport": [
+        1000,
+        800
+      ],
+      "target": {
+        "box": [
+          30,
+          85,
+          970,
+          125
+        ],
+        "value": "Project A",
+        "focused": true,
+        "border": "2px solid rgb(11, 12, 12)",
+        "shadow": "rgb(11, 12, 12) 0px 0px 0px 2px inset",
+        "outline": "rgb(255, 221, 0) solid 3px",
+        "background": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "font": "19px / 25px \"GDS Transport\", arial, sans-serif",
+        "scroll": [
+          0,
+          0
+        ]
+      },
+      "sha256": "3ab4ef8d4c3c25240980007d07f540672c48ebb98d8abb3288b5957a840fdabb"
+    },
+    {
+      "id": "different-size",
+      "width": 900,
+      "value": "Project A",
+      "viewport": [
+        900,
+        800
+      ],
+      "target": {
+        "box": [
+          30,
+          85,
+          870,
+          125
+        ],
+        "value": "Project A",
+        "focused": false,
+        "border": "2px solid rgb(11, 12, 12)",
+        "shadow": "none",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "background": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "font": "19px / 25px \"GDS Transport\", arial, sans-serif",
+        "scroll": [
+          0,
+          0
+        ]
+      },
+      "sha256": "5f5ee4b25631756dd66b9c2cf223e72b60ac5d20b21720bdf71b0e8ad1c6a409"
+    }
+  ],
+  "negative": {
+    "source": "https://designsystem.digital.gov/components/button/",
+    "sha256": "6125c9842abc7c7a9477a811ac166c566a4d6a6ed5963b21cd8d2b28a18a391c"
+  }
+}

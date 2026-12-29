@@ -1,0 +1,52 @@
+[
+  {
+    "case": "equal",
+    "tool": "compare_images",
+    "sha256": "635552d03b8d7ecbf9588b622f5aaeebe2177ef3c6913d7922c6df9dcbe9a568",
+    "all_exact": true
+  },
+  {
+    "case": "character",
+    "tool": "compare_images",
+    "sha256": "635552d03b8d7ecbf9588b622f5aaeebe2177ef3c6913d7922c6df9dcbe9a568",
+    "all_exact": true
+  },
+  {
+    "case": "one-pixel-line",
+    "tool": "compare_images",
+    "sha256": "635552d03b8d7ecbf9588b622f5aaeebe2177ef3c6913d7922c6df9dcbe9a568",
+    "all_exact": true
+  },
+  {
+    "case": "focused",
+    "tool": "compare_images",
+    "sha256": "635552d03b8d7ecbf9588b622f5aaeebe2177ef3c6913d7922c6df9dcbe9a568",
+    "all_exact": true
+  },
+  {
+    "case": "different-size",
+    "tool": "compare_images",
+    "sha256": "d2d4ae8538a8d57d6b3d75c0eedb668d5d6a22e68879ee215865343195e1a7f6",
+    "all_exact": true
+  },
+  {
+    "case": "unrelated",
+    "tool": "compare_images",
+    "sha256": "208fae84925ed3dd9b08865d8757bcfee2542e7a5c3dedbfb19e6dc75557c32d",
+    "all_exact": true
+  },
+  {
+    "case": "base",
+    "tool": "inspect_region",
+    "sha256": "3fffa367c1ae2140ecd2bb3301fb893f4d7c679f09357ebebb0990f2d01996a0",
+    "ocr_text": "ProjectA",
+    "all_exact": true
+  },
+  {
+    "case": "character",
+    "tool": "inspect_region",
+    "sha256": "f05000cdd8ded11c7c40229b095debe324a2116de1fe7d1b6270b8aaabc0e816",
+    "ocr_text": "Project B",
+    "all_exact": true
+  }
+]
