@@ -1,0 +1,104 @@
+{
+  "version": "0.41.3",
+  "base": "da6ae324d78cdb4d75bf677b28a0e7e6b583cda9",
+  "source": "a24ac3472c940ad6a5a73b8e4327f744acb1746f",
+  "source_tree": "a6bf2b8a37a1607e13ee3c8d05eb60e49e702b51",
+  "metadata_pinned_tree": "968bf102fdfc6bc120a97eebca7b984856e960a3",
+  "tests": {
+    "tests": 2341,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "coverage": {
+    "covered_lines": 6339,
+    "num_statements": 6723,
+    "percent_covered": 92.71647389809316,
+    "percent_covered_display": "92.72",
+    "missing_lines": 384,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.28826416778224,
+    "percent_statements_covered_display": "94.29",
+    "num_branches": 2874,
+    "num_partial_branches": 289,
+    "covered_branches": 2559,
+    "missing_branches": 315,
+    "percent_branches_covered": 89.03966597077245,
+    "percent_branches_covered_display": "89.04"
+  },
+  "changed_line_gate": true,
+  "coverage_gate_self_tests": 11,
+  "runtime_files": 49,
+  "runtime_version_only_changed": true,
+  "requirements_and_distribution_name_unchanged": true,
+  "base_source_checkout_install": true,
+  "clean_base_and_ocr_wheel_installed": true,
+  "pip_check_all_three": true,
+  "distribution_check": true,
+  "archives": {
+    "blindsight-0.41.3.tar.gz": {
+      "bytes": 311629,
+      "sha256": "070bf4e9f890f6b94ac36c697b259dbadf168b6e10e5af447801324a3db193d6"
+    },
+    "blindsight-0.41.3-py3-none-any.whl": {
+      "bytes": 184179,
+      "sha256": "5f0dbf4bfb7f9a80ab7341de12b62b40123f97badbd577032eac98c4bf37f3e4"
+    }
+  },
+  "build": {
+    "setuptools": "84.2.1",
+    "source_date_epoch": 1798556400,
+    "isolation": true
+  },
+  "readme_pins_checked": 33,
+  "readme_relative_links": 0,
+  "docs_files": 33,
+  "docs_relative_links_checked": 248,
+  "docs_relative_links_missing": [],
+  "parity": {
+    "base": {
+      "plans": 8,
+      "deps": {
+        "numpy": "2.5.5",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": null
+      },
+      "measurement_fields_equal": true,
+      "five_transport_paths": true,
+      "same_capabilities_except_version": true
+    },
+    "ocr": {
+      "plans": 8,
+      "deps": {
+        "numpy": "2.6.0",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": "0.3.13"
+      },
+      "measurement_fields_equal": true,
+      "five_transport_paths": true,
+      "same_capabilities_except_version": true
+    },
+    "prior_failure_controls_equal": true,
+    "all17_tools_schemas_normal_strict_unchanged": true
+  },
+  "registry_checks": {
+    "date_utc": "2026-12-29",
+    "blindsight": {
+      "status": 200,
+      "version": "0.1.1",
+      "repository": "https://github.com/willstull/blindsight"
+    },
+    "fyrlabs-blindsight": 404,
+    "blindsight-vision": 404,
+    "blindsight-image": 404,
+    "not_reserved": true
+  },
+  "receipt_hashes": {
+    "audit-0.41.3-base.json.gz": "fd3c5c003d61ef098976eac21f49fe4a1f4ccfdb70375eafe3ab3760eda1aa22",
+    "audit-0.41.3-ocr.json.gz": "fd3f0bf9815dddee4d7310f67d50075072c14c1fd7473c609b0db5dfa3976879",
+    "failures-0.41.3.json.gz": "00d1157bcb97f1fceba438aefe1f43b93440f9770f5bccd87a88ca56152aae82"
+  }
+}
