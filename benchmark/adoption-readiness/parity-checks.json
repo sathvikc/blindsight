@@ -1,0 +1,28 @@
+{
+  "base": {
+    "deps": {
+      "numpy": "2.5.5",
+      "Pillow": "13.0.0",
+      "opencv-python": "4.14.0.94",
+      "pytesseract": null
+    },
+    "identical_plans": 8,
+    "legacy_modern_strict": true,
+    "prior_recipe_equal": true,
+    "routing_guidance_changed": true
+  },
+  "ocr": {
+    "deps": {
+      "numpy": "2.6.0",
+      "Pillow": "13.0.0",
+      "opencv-python": "4.14.0.94",
+      "pytesseract": "0.3.13"
+    },
+    "identical_plans": 8,
+    "legacy_modern_strict": true,
+    "prior_recipe_equal": true,
+    "routing_guidance_changed": true
+  },
+  "invalid_and_refused_controls_equal": true,
+  "complete_modern_normal_and_strict_tool_schemas_equal": true
+}

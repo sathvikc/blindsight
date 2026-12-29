@@ -1,0 +1,76 @@
+{
+  "version": "0.41.1",
+  "reviewed_source": "865f5e1d8c50adf50001d17ebcb085aedafa0b86",
+  "source_tree": "d6b2895b888812e6ab356cff9a02700d80e6d9a0",
+  "base": "0b902587e494c2254e770a833aff816b2262cf78",
+  "tests": {
+    "tests": 2275,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "coverage": {
+    "covered_lines": 6271,
+    "num_statements": 6666,
+    "covered_branches": 2515,
+    "num_branches": 2836,
+    "strict_changed_line_gate": true
+  },
+  "runtime_files": 49,
+  "changed_runtime_files": [
+    "blindsight/__init__.py",
+    "blindsight/mcp_server.py"
+  ],
+  "archives": {
+    "blindsight-0.41.1-py3-none-any.whl": {
+      "bytes": 182633,
+      "sha256": "279af6cedbd1ace7f4d7d28961612170fe120d1747a1cd3ef37e96a79b20cbeb"
+    },
+    "blindsight-0.41.1.tar.gz": {
+      "bytes": 306918,
+      "sha256": "347112e493fae70ea2e743c278017c6d050031b6856a9ac2484d1b78c9cdfcbb"
+    }
+  },
+  "build": {
+    "setuptools": "84.2.1",
+    "source_date_epoch": 1798549200,
+    "isolation": true
+  },
+  "installed_distribution_check": true,
+  "pip_check_both": true,
+  "readme_pinned_targets_checked": 33,
+  "docs_files": 33,
+  "docs_relative_links_checked": 247,
+  "docs_relative_links_missing": [],
+  "readme_relative_links": 0,
+  "measurement_parity": {
+    "base": {
+      "deps": {
+        "numpy": "2.5.5",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": null
+      },
+      "identical_plans": 8,
+      "legacy_modern_strict": true,
+      "prior_recipe_equal": true,
+      "routing_guidance_changed": true
+    },
+    "ocr": {
+      "deps": {
+        "numpy": "2.6.0",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": "0.3.13"
+      },
+      "identical_plans": 8,
+      "legacy_modern_strict": true,
+      "prior_recipe_equal": true,
+      "routing_guidance_changed": true
+    },
+    "invalid_and_refused_controls_equal": true,
+    "complete_modern_normal_and_strict_tool_schemas_equal": true
+  },
+  "artifact_scope": "No evidence, benchmarks, examples, docs or publishing; both artifacts inspected, only recorded local builds."
+}

@@ -29,3 +29,11 @@ Invalid limit and axis fail before accessing a missing file. A selected out-of-b
 - The image proof is regenerated with `python make_proof.py`, which reads the baseline OCR receipt and actual fixture rasters.
 
 These are concrete example checks, not evidence of broader recognition accuracy, general speed advantage or proof of release quality. The recipe uses exact declared coordinates and explicit image scope; normal screenshots can differ in rendering, and OCR is fallible.
+
+## After the change
+
+The reviewed 0.41.1 source changes only the MCP guidance and version at runtime. Fresh installed base and extra-OCR environments used matching dependencies to their 0.41.0 baselines. All eight numerical/geometry/absence query outputs remain identical in each environment; Python, CLI, modern MCP, strict modern MCP and legacy MCP match. Prior crop/full OCR/salient recipes remain equal. Invalid options and wrong-depth abstention remain equal. Complete normal/strict modern MCP tool schemas and metadata are unchanged other than the intended overview description, and initialize/capabilities advertise the existing exact routes.
+
+[Candidate base receipt](audit-0.41.1-base.json.gz), [OCR receipt](audit-0.41.1-ocr.json.gz), [failure controls](failures-0.41.1.json.gz), [exact parity script](parity.py), [parity result](parity-checks.json), [release and artifact checks](release-checks.json). Use the parity script with the two installed MCP executable paths to additionally compare all advertised tool schemas.
+
+The 0.41.1 version is a guidance and documentation patch, not a new recognition feature.
