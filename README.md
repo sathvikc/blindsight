@@ -36,7 +36,7 @@ blindsight examples/scoped-diagram/whole.png -m scoped_diagram -f json
 
 For a closer look at original image pixels, add `--crop 0.1 0.2 0.8 0.9` (Python: `extract(..., crop=(0.1, 0.2, 0.8, 0.9))`). Edges are normalized to the analyzed source raster; the result records the actual crop boundaries.
 
-The example images live in the repository, not the wheel. The base package uses NumPy, Pillow and `opencv-python`. No GPU, desktop window or hosted model is required, but on minimal Linux systems the OpenCV wheel may need shared libraries such as `libGL.so.1`. For OCR, install `.[ocr]` plus system Tesseract. For the optional ZXing barcode reader, install `.[codes]`. [Installation options](https://github.com/sathvikc/blindsight/blob/a24ac3472c940ad6a5a73b8e4327f744acb1746f/docs/guides/installation.md).
+The example images live in the repository, not the wheel. The base package uses NumPy, Pillow and `opencv-python`. No GPU, desktop window or hosted model is required, but on minimal Linux systems the OpenCV wheel may need shared libraries such as `libGL.so.1`. For OCR, install `.[ocr]` plus system Tesseract. For the optional ZXing barcode reader, install `.[codes]`. [Installation options](https://github.com/sathvikc/blindsight/blob/b40fcaaacff2dc9b177ccbbb4f9a69e8f717a3cb/docs/guides/installation.md).
 
 Building from source? Your installer normally supplies the build tools. For an offline or `--no-build-isolation` build, provide setuptools 77.0.3 or newer. Installing a wheel does not require setuptools.
 
@@ -44,7 +44,7 @@ Building from source? Your installer normally supplies the build tools. For an o
 
 | Question | Start here |
 |---|---|
-| Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/reference/text-locations.md) with bounded OCR candidates and word boxes; batch several strings or request installed OCR languages. |
+| Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/b40fcaaacff2dc9b177ccbbb4f9a69e8f717a3cb/docs/reference/text-locations.md) with bounded OCR candidates and word boxes; batch several strings or request installed OCR languages. |
 | What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/reference/reading-images.md) |
 | Which exact RGB samples occur in a known region? | [Measure actual color counts](https://github.com/sathvikc/blindsight/blob/88fc1933fb807e70d9019221ee9bafaf1e1082d5/docs/reference/color-palette.md) (literal decoded colors and omitted tail) |
 | Which color appears in this region? | [Measure local color](https://github.com/sathvikc/blindsight/blob/33c29eda6c0dbdc811f4372db9d64215df79009b/docs/reference/color-regions.md); [experimental coarse color grid](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/indexed-color.md) |
@@ -92,10 +92,10 @@ A missing result is not proof that nothing is there. For example, the diagram me
 ## Documentation
 
 - [Python and CLI](https://github.com/sathvikc/blindsight/blob/88fc1933fb807e70d9019221ee9bafaf1e1082d5/docs/guides/usage.md): choose modules, set a text budget and inspect crops.
-- [MCP](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/guides/mcp.md): connect a client and request structured measurements.
+- [MCP](https://github.com/sathvikc/blindsight/blob/b40fcaaacff2dc9b177ccbbb4f9a69e8f717a3cb/docs/guides/mcp.md): connect a client and request structured measurements.
 - [Exact measurement walkthrough](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/guides/exact-measurements.md): use colors, runs, seed groups, text and screenshot comparisons together.
 - [What leaves your machine](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/model-handoff.md): review text, file names and metadata before sharing a descriptor.
 - [All modules](https://github.com/sathvikc/blindsight/blob/95f9c009cd515126dfed4afd34a5888f2db3cdb8/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/README.md).
-- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/f11e21e4853fbb06a1610e7adaf33e8e39884723/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/AGENTS.md).
+- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/b40fcaaacff2dc9b177ccbbb4f9a69e8f717a3cb/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/AGENTS.md).
 
 [MIT license](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/LICENSE).

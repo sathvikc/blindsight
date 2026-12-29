@@ -38,7 +38,7 @@ Tesseract's language listing alone is not sufficient. A deliberately corrupt dum
 
 The exact configured engine executable can initialize the requested ordered choice with `--print-parameters -l LANG` without an image, bounded to five seconds. Suppress its large stdout; nonzero status, any stderr bytes, timeout or OS error means that initialization was not verified. No raw stderr appears in the known-text result. A synthetic benign-looking success warning is rejected conservatively, not classified as definitely missing data; synthetic timeout/OS failure and actual bad pack controls are kept. The check is point-in-time, not atomic against local changes.
 
-[Initial per-code and combined initialization controls](preflight-results.json.gz), then [104 balanced visits](combined-probe-results.json.gz) covering thirteen valid single and ordered combined choices with clean initialization; all six missing/corrupt single and both combination orders rejected by either guard. Combined alone is sufficient for these measured failures and saves repeated initialization work. Examples median combined vs individual+combined: hin+eng 96→223ms (combined uses 96), tel+eng 108 vs 242ms, spa+eng 190 vs 342ms. Single median ~21–103ms. No default-path preflight, no universal initialization overhead claim, no global cache.
+[Initial per-code and combined initialization controls](preflight-results.json.gz), then [104 balanced visits](combined-probe-results.json.gz) covering thirteen valid single and ordered combined choices with clean initialization; all six missing/corrupt single and both combination orders rejected by either guard. Combined alone is sufficient for these measured failures and saves repeated initialization work. Examples median combined vs individual+combined: hin+eng 96 vs 223ms, tel+eng 108 vs 242ms, spa+eng 190 vs 342ms. Single median ~21–103ms. No default-path preflight, no universal initialization overhead claim, no global cache.
 
 ## Data and replay
 
@@ -60,4 +60,20 @@ python multilingual-ocr-study/compact.py
 python multilingual-ocr-study/make-proof.py
 ```
 
-The replay reference is the frozen manifest, not a newly selected source or corrected OCR result. Final installed 0.43.0 own-API confirmation follows.
+The replay reference is the frozen manifest, not a newly selected source or corrected OCR result. ## Installed 0.43.0 confirmation
+
+Fresh actual base and OCR wheels passed the package and dependency checks. The shipped API reproduces all **38 frozen language plans (248 query results)** exactly, plus the requested-language field only when explicit. Instrumentation observed one no-image initialization per explicit plan (28) and none for the ten defaults; all OCR passes used the same choice as the prototype. Sixteen representative plans (single and batch) independently matched Python, CLI, modern MCP, strict modern MCP and legacy MCP.
+
+All six actual missing/corrupt pack choices (single and with English in both orders) return unavailable, not zero counts, across all five entry points. A fresh base-only wheel returns unavailable with the same provenance across all five. Four old default queries reproduce 0.42.1 without the new field. Sixteen unrelated MCP tools and their definitions are identical; only the two known-text schemas gain the optional input and result field. Controlled loopback valid reads fetched once in each of the three MCP protocol modes. Invalid language syntax and unrelated tool usage caused no fetch, followed by successful ping. Valid inline and bare base64 agree, and explicit crop evidence agrees in the three protocols.
+
+[Full installed query and initialization receipts](installed-language-results.json.gz) · [Five-transport receipts](installed-language-transports.json.gz) · [Error/source/default controls](installed-controls-results.json.gz) · [Base-only controls](installed-base-controls.json.gz) · [Release checks, exact archives and file hashes](release-checks.json). No source images or language packs are in the package.
+
+To replay with these exact dependencies, extract the frozen compressed prototype receipt as `multilingual-ocr-study/compact-results.json`, copy these replay scripts into that same scratch directory, and use the actual candidate wheels in separate virtual environments:
+
+```sh
+/path/to/ocr-0430/bin/python -I multilingual-ocr-study/installed-language.py
+/path/to/ocr-0430/bin/python -I multilingual-ocr-study/installed-controls.py /path/to/ocr-0421/bin/python
+/path/to/base-0430/bin/python -I multilingual-ocr-study/installed-controls.py /path/to/base-0421/bin/python base
+```
+
+Use the explicit local language directory and invalid dummy directory above for OCR replay. These measurements are limited to the frozen inputs, engine and packs. A missing observed label is not proof that the source omits it.
