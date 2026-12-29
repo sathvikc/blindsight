@@ -446,3 +446,117 @@ def test_gray16_opened_source_changed_or_grown(tmp_path,monkeypatch):
         im.fp.seek(0,2);im.fp.write(b'xx')
         with pytest.raises(ValueError,match='source byte cap'):
             pixel_changes._validate_gray16_png(im)
+
+
+@pytest.mark.parametrize("tolerance",[0,1,2,8,16,254])
+def test_channel_tolerance_native_exact_boundary_and_crop(tmp_path,tolerance):
+    a=np.array([[[255,0,0],[0,0,255],[7,7,7],[0,0,0]],
+                [[255,255,255],[1,2,3],[100,110,120],[255,255,0]],
+                [[0,0,0],[255,0,255],[5,6,7],[0,0,0]]],dtype=np.uint8)
+    b=np.array([[[0,0,0],[0,0,254],[7,7,9],[0,0,0]],
+                [[254,253,247],[17,2,3],[100,110,120],[0,255,0]],
+                [[0,0,0],[255,1,255],[7,8,9],[0,0,0]]],dtype=np.uint8)
+    p=save(tmp_path,Image.fromarray(a));q=save(tmp_path,Image.fromarray(b),'b.png')
+    delta=np.abs(a.astype(np.int16)-b.astype(np.int16)).max(axis=2)
+    for crop,mask in ((None,delta>tolerance),([.25,0,1,1],delta[:,1:]>tolerance)):
+        r=compare_pixel_changes(p,q,crop=crop,channel_tolerance=tolerance);schema(r)
+        assert r["channel_tolerance"]==tolerance
+        assert r["method"]==("same_coordinate_decoded_rgb8_threshold" if tolerance else "same_coordinate_decoded_rgb8")
+        assert r["changed_pixels"]==int(mask.sum()) and r["changed_fraction"]==mask.mean()
+        assert compare_pixel_changes(q,p,crop=crop,channel_tolerance=tolerance)==r
+        if crop is not None:assert r["region"]["box_pixels"]==[1,0,4,3]
+        if tolerance==0:
+            old=compare_pixel_changes(p,q,crop=crop)
+            assert {k:v for k,v in r.items() if k!="channel_tolerance"}==old
+            assert "channel_tolerance" not in old
+    r=compare_pixel_changes(p,p,channel_tolerance=tolerance);schema(r)
+    assert r["changed_pixels"]==0 and r["regions"]==[]
+
+
+def test_channel_tolerance_can_increase_components_and_cap(tmp_path):
+    a=np.zeros((30,30,3),np.uint8);b=np.full_like(a,1)
+    coords=[(y,x) for y in range(0,30,2) for x in range(0,30,2)]
+    for y,x in coords[:128]:b[y,x]=255
+    p=save(tmp_path,Image.fromarray(a));q=save(tmp_path,Image.fromarray(b),'b.png')
+    assert compare_pixel_changes(p,q)["components"]==1
+    r=compare_pixel_changes(p,q,channel_tolerance=1);schema(r)
+    assert r["status"]=="compared" and r["changed_pixels"]==r["components"]==128
+    y,x=coords[128];b[y,x]=255;save(tmp_path,Image.fromarray(b),'b.png')
+    r=compare_pixel_changes(p,q,channel_tolerance=1);schema(r)
+    assert r["status"]=="component_cap" and r["changed_pixels"]==r["components"]==129
+    assert r["regions"]==[] and not r["regions_complete"]
+    assert "Component cap" in pixel_changes.render_pixel_changes(r)
+
+
+@pytest.mark.parametrize("shape",[(1,1),(1,7),(7,1)])
+def test_channel_tolerance_tiny_opaque_and_nonopaque(tmp_path,shape):
+    a=np.full((*shape,4),255,np.uint8);b=a.copy();b[...,2]=253
+    p=save(tmp_path,Image.fromarray(a));q=save(tmp_path,Image.fromarray(b),'b.png')
+    one=compare_pixel_changes(p,q,channel_tolerance=1);schema(one)
+    assert one["changed_pixels"]==np.prod(shape)
+    none=compare_pixel_changes(p,q,channel_tolerance=2);schema(none)
+    assert none["changed_pixels"]==0
+    b[...,3]=254;save(tmp_path,Image.fromarray(b),'b.png')
+    r=compare_pixel_changes(p,q,channel_tolerance=16);schema(r)
+    assert r["status"]=="abstain" and r["reason"]=="nonopaque_image" and r["channel_tolerance"]==16
+    assert r["changed_pixels"] is None and r["reason_source"]=="second"
+
+
+def test_channel_tolerance_refusal_provenance_and_unsupported_gray16(tmp_path,monkeypatch):
+    a,b=pair(tmp_path);q=save(tmp_path,Image.new("RGB",(1,1)),"diff.png")
+    for second,reason in ((q,"different_dimensions"),(save(tmp_path,Image.new("CMYK",(20,15)),"c.jpg"),"unsupported_mode")):
+        r=compare_pixel_changes(a,second,channel_tolerance=16);schema(r)
+        assert r["method"]=="same_coordinate_decoded_rgb8_threshold"
+        assert r["channel_tolerance"]==16 and r["status"]=="abstain" and r["reason"]==reason
+        assert r["changed_pixels"] is None and "Not measured" in pixel_changes.render_pixel_changes(r)
+    monkeypatch.setattr(color_regions,"_MAX_PIXELS",1)
+    r=compare_pixel_changes(a,b,channel_tolerance=0);schema(r)
+    assert r["reason"]=="input_cap" and r["channel_tolerance"]==0
+
+
+def test_channel_tolerance_invalid_before_source_io(monkeypatch):
+    def io(*args,**kwargs):pytest.fail("invalid option reached source I/O")
+    monkeypatch.setattr(color_regions,"_native_path",io)
+    for invalid in (-1,255,256,True,False,1.0,"1",[],{}):
+        with pytest.raises(ValueError,match="channel_tolerance"):
+            compare_pixel_changes("not-open","not-open",channel_tolerance=invalid)
+        r=call({"first":"not-open","second":"not-open","channel_tolerance":invalid,"format":"json"})
+        assert r["isError"] and "channel_tolerance" in r["content"][0]["text"]
+    for t in (0,16):
+        with pytest.raises(ValueError,match="only in rgb8"):
+            compare_pixel_changes("not-open","not-open",sample_mode="gray16",channel_tolerance=t)
+        r=call({"first":"not-open","second":"not-open","sample_mode":"gray16","channel_tolerance":t})
+        assert r["isError"] and "rgb8" in r["content"][0]["text"]
+    assert call({"first":"not-open","second":"not-open","channel_tolerance":None})["isError"]
+    for flags in (["--pixel-channel-tolerance","1"],["--compare-pixels-to","not-open","--pixel-channel-tolerance","1","--pixel-channel-tolerance","2"],["--compare-pixels-to","not-open","--pixel-channel-tolerance","-1"],["--compare-pixels-to","not-open","--pixel-channel-tolerance","255"],["--compare-pixels-to","not-open","--pixel-channel-tolerance","0","--pixel-sample-mode","gray16"]):
+        with pytest.raises(SystemExit) as e:main(["not-open",*flags])
+        assert e.value.code==2
+    for name in ("describe_image","read_text","compare_images","measure_color_regions"):
+        r=mcp_server.handle_message({"jsonrpc":"2.0","id":4,"method":"tools/call",
+             "params":{"name":name,"arguments":{"source":"not-open","channel_tolerance":1}}})["result"]
+        assert r["isError"] and "only by compare_pixel_changes" in r["content"][0]["text"]
+
+
+def test_channel_tolerance_cli_mcp_and_schema(tmp_path,capsys):
+    a,b=pair(tmp_path,(4,4));args=[str(a),"--compare-pixels-to",str(b)]
+    raw={"first":str(a),"second":str(b),"format":"json","crop":[0,0,.5,.5]}
+    for t in (0,1,16,254):
+        expected=compare_pixel_changes(a,b,crop=raw["crop"],channel_tolerance=t);schema(expected)
+        assert main(args+["--pixel-channel-tolerance",str(t),"--crop","0","0",".5",".5","-f","json"])==0
+        assert json.loads(capsys.readouterr().out)==expected
+        got=call({**raw,"channel_tolerance":t})
+        assert not got["isError"] and json.loads(got["content"][0]["text"])==expected
+        text=call({"first":str(a),"second":str(b),"channel_tolerance":t})
+        assert f"Channel tolerance {t}" in text["content"][0]["text"]
+        if t:assert "zero does not establish equality" in text["content"][0]["text"]
+    r=compare_pixel_changes(a,b,channel_tolerance=16)
+    for bad in ({**r,"channel_tolerance":0},{**r,"channel_tolerance":255},
+                {k:v for k,v in r.items() if k!="channel_tolerance"},
+                {**r,"method":"same_coordinate_decoded_rgb8"},
+                {**r,"method":"same_coordinate_decoded_gray16","color_space":"decoded-gray16","channel_tolerance":0}):
+        with pytest.raises(jsonschema.ValidationError):schema(bad)
+    tool_list=mcp_server.handle_message({"jsonrpc":"2.0","id":5,"method":"tools/list"})["result"]["tools"]
+    input_schema=next(t["inputSchema"] for t in tool_list if t["name"]=="compare_pixel_changes")
+    jsonschema.validate({**raw,"channel_tolerance":0},input_schema)
+    for invalid in ({**raw,"sample_mode":"gray16","channel_tolerance":0},{**raw,"channel_tolerance":255},{**raw,"channel_tolerance":None}):
+        with pytest.raises(jsonschema.ValidationError):jsonschema.validate(invalid,input_schema)

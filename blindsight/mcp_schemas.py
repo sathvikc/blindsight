@@ -197,7 +197,9 @@ _COLOR = _object({
 
 
 _PIXEL_CHANGES = _object({
-    "method": _enum("same_coordinate_decoded_rgb8", "same_coordinate_decoded_gray16"),
+    "method": _enum("same_coordinate_decoded_rgb8", "same_coordinate_decoded_gray16",
+                    "same_coordinate_decoded_rgb8_threshold"),
+    "channel_tolerance": {"type": "integer", "minimum": 0, "maximum": 254},
     "coordinate_frame": _enum("decoded-image-pixel-edges", "crop-local-decoded-image-pixel-edges"),
     "exif_applied": {"const": False}, "color_space": _enum("decoded-rgb8", "decoded-gray16"),
     "connectivity": {"const": 8}, "first_size": {"anyOf": [_SIZE, {"type": "null"}]},
@@ -217,8 +219,12 @@ _PIXEL_CHANGES = _object({
     "components", "regions_complete", "regions"], additionalProperties=False,
     allOf=[
         {"if": {"properties": {"method": {"const": "same_coordinate_decoded_gray16"}}},
-         "then": {"properties": {"color_space": {"const": "decoded-gray16"}}},
+         "then": {"properties": {"color_space": {"const": "decoded-gray16"}},
+                  "not": {"required": ["channel_tolerance"]}},
          "else": {"properties": {"color_space": {"const": "decoded-rgb8"}}}},
+        {"if": {"properties": {"method": {"const": "same_coordinate_decoded_rgb8_threshold"}}},
+         "then": {"required": ["channel_tolerance"], "properties": {"channel_tolerance": {"minimum": 1}}},
+         "else": {"properties": {"channel_tolerance": {"const": 0}}}},
         {"if": {"properties": {"coordinate_frame": {"const": "crop-local-decoded-image-pixel-edges"}}},
          "then": {"required": ["region"], "properties": {"status": {"not": {"const": "abstain"}}}},
          "else": {"not": {"required": ["region"]}}},

@@ -1,0 +1,755 @@
+{
+  "capture_freeze_sha256": "562eef730820ab2987f9ae7d452d056e73f43ab2d9f6ae27a5f20fedfac79b27",
+  "outputs": [
+    {
+      "source": "simple",
+      "original": "base",
+      "codec": "jpeg95",
+      "file": "simple-base-jpeg95.jpeg",
+      "sha256": "6ba5f4c106ea96095c1cb3d81ab0a956bb57f247211771e8c05faab30f2955a8",
+      "bytes": 71752,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "simple",
+      "original": "base",
+      "codec": "jpeg80",
+      "file": "simple-base-jpeg80.jpeg",
+      "sha256": "85901ab908f565a6159eabe0a3de8387628f42b51b5959724968ee6d4090f985",
+      "bytes": 39368,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "simple",
+      "original": "base",
+      "codec": "webp90",
+      "file": "simple-base-webp90.webp",
+      "sha256": "6b9e724946674ccaa4ab05284ed86d42de8664560bad4927ad670ff188537ef2",
+      "bytes": 15626,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "simple",
+      "original": "base",
+      "codec": "webp70",
+      "file": "simple-base-webp70.webp",
+      "sha256": "347c4971a50cd11feaed956e2b5980ef9b8b709fc19da4790ff43cff1d94f065",
+      "bytes": 10972,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "simple",
+      "original": "text-edit",
+      "codec": "jpeg95",
+      "file": "simple-text-edit-jpeg95.jpeg",
+      "sha256": "5bdf264aacab0f50ee3dcb7c9d6441579714f795c75aba5a2c32703e11a9d752",
+      "bytes": 71783,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "simple",
+      "original": "text-edit",
+      "codec": "jpeg80",
+      "file": "simple-text-edit-jpeg80.jpeg",
+      "sha256": "d78e3d9a77c099a20f8d23a9ebd77b12811ce43368a2dcf0c0f71e9c9bbc89f5",
+      "bytes": 39431,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "simple",
+      "original": "text-edit",
+      "codec": "webp90",
+      "file": "simple-text-edit-webp90.webp",
+      "sha256": "2df2390052f9971fde3376857283d1bca47bc31ca51c7c724148f30954f4a540",
+      "bytes": 15650,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "simple",
+      "original": "text-edit",
+      "codec": "webp70",
+      "file": "simple-text-edit-webp70.webp",
+      "sha256": "b7fd63e3e3759df6da54a4ccc759cc75dbcc5f726fa4d6f43c5a91caf6c5a9cf",
+      "bytes": 10988,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "simple",
+      "original": "accent-line",
+      "codec": "jpeg95",
+      "file": "simple-accent-line-jpeg95.jpeg",
+      "sha256": "13c097c76e34645af7d9384d0d05d4570cf8ab224c9f35946e5fd6bcf576f976",
+      "bytes": 72296,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "simple",
+      "original": "accent-line",
+      "codec": "jpeg80",
+      "file": "simple-accent-line-jpeg80.jpeg",
+      "sha256": "1ad302c2e7230b637b6b42888191d3d603e9a777bbc998dd930537ee8bc4472c",
+      "bytes": 39540,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "simple",
+      "original": "accent-line",
+      "codec": "webp90",
+      "file": "simple-accent-line-webp90.webp",
+      "sha256": "6bfee45cc7b16f58c309f0c60c023ef68361f138b012d613a132442dbeeac3bb",
+      "bytes": 15676,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "simple",
+      "original": "accent-line",
+      "codec": "webp70",
+      "file": "simple-accent-line-webp70.webp",
+      "sha256": "efd70b15061c8b6dc521c39c2846a1cddf409f8c0482b236eeea11d923f0993e",
+      "bytes": 11056,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "simple",
+      "original": "subtle-line",
+      "codec": "jpeg95",
+      "file": "simple-subtle-line-jpeg95.jpeg",
+      "sha256": "6b623644e2197d2715ba23afea3847e10cd6a9ba241f2b60de83d6017ad9e1db",
+      "bytes": 71724,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "simple",
+      "original": "subtle-line",
+      "codec": "jpeg80",
+      "file": "simple-subtle-line-jpeg80.jpeg",
+      "sha256": "b75c9d80ef77d752831a03dc63f8c6f4cd88ac8f90f69edc7bca434df2f1aad1",
+      "bytes": 39450,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "simple",
+      "original": "subtle-line",
+      "codec": "webp90",
+      "file": "simple-subtle-line-webp90.webp",
+      "sha256": "443918b1791e2304b4b89fe8dda9ba2fbffe85a1976edbca8ca16d65afca2e08",
+      "bytes": 15646,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "simple",
+      "original": "subtle-line",
+      "codec": "webp70",
+      "file": "simple-subtle-line-webp70.webp",
+      "sha256": "757fc824b5868b842e67292a846adf31919a7d0de3e277a7c86081cd1544e595",
+      "bytes": 10970,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "simple",
+      "original": "strong-fill",
+      "codec": "jpeg95",
+      "file": "simple-strong-fill-jpeg95.jpeg",
+      "sha256": "a51a871f2abc328bbde8ec5c9131a2b843748748c0bff1d287bc7281198e045a",
+      "bytes": 72581,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "simple",
+      "original": "strong-fill",
+      "codec": "jpeg80",
+      "file": "simple-strong-fill-jpeg80.jpeg",
+      "sha256": "23d28be60f790885bc53f278a079187c2d0f8705a6f31862ff37bcc1e0564053",
+      "bytes": 39609,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "simple",
+      "original": "strong-fill",
+      "codec": "webp90",
+      "file": "simple-strong-fill-webp90.webp",
+      "sha256": "63e510e7abf1915c3086caeb5ff1a1d7889524ea8c06f85ad015d02d02e64f84",
+      "bytes": 15762,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "simple",
+      "original": "strong-fill",
+      "codec": "webp70",
+      "file": "simple-strong-fill-webp70.webp",
+      "sha256": "7416cef8e9f6fcfaac769d8ea48eec04449b7ca66d32409516ec133e5365c05e",
+      "bytes": 11090,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "water",
+      "original": "base",
+      "codec": "jpeg95",
+      "file": "water-base-jpeg95.jpeg",
+      "sha256": "304da4116f5384135e9a1e49ceeb3199aa79205c2cc781c1514dac764b24d80f",
+      "bytes": 86546,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "water",
+      "original": "base",
+      "codec": "jpeg80",
+      "file": "water-base-jpeg80.jpeg",
+      "sha256": "d31810c529b3df1601c8a544ec8d19078135f964bf9b936431e29bbfa3eaba21",
+      "bytes": 49023,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "water",
+      "original": "base",
+      "codec": "webp90",
+      "file": "water-base-webp90.webp",
+      "sha256": "479186f0a3d6848320450671a78af15576aeae9d5c830d85c65d2ccd212bf6f3",
+      "bytes": 28862,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "water",
+      "original": "base",
+      "codec": "webp70",
+      "file": "water-base-webp70.webp",
+      "sha256": "f414c764d83f4af9ed333fcb060d962d1db94f8004849ee43fd30318a1ee35aa",
+      "bytes": 20746,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "water",
+      "original": "text-edit",
+      "codec": "jpeg95",
+      "file": "water-text-edit-jpeg95.jpeg",
+      "sha256": "e3010ff0775b5867af569da123f7f04cf6698c69cf8574360e958758de175a63",
+      "bytes": 86487,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "water",
+      "original": "text-edit",
+      "codec": "jpeg80",
+      "file": "water-text-edit-jpeg80.jpeg",
+      "sha256": "41652a030af17362349809b39633abe2a7806d26047abf21d2a6c8f5303a96dc",
+      "bytes": 49011,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "water",
+      "original": "text-edit",
+      "codec": "webp90",
+      "file": "water-text-edit-webp90.webp",
+      "sha256": "d6558ad7e948fd5936117de44c9c1c52a358e52e5eebeefcc244a60f63e4cc81",
+      "bytes": 28842,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "water",
+      "original": "text-edit",
+      "codec": "webp70",
+      "file": "water-text-edit-webp70.webp",
+      "sha256": "de70b434ca31ade463e505dfae5b1a2fd58443f8bff41fdc32a35f7067fd9c23",
+      "bytes": 20724,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "water",
+      "original": "accent-line",
+      "codec": "jpeg95",
+      "file": "water-accent-line-jpeg95.jpeg",
+      "sha256": "f7fe47e7f18215f152d872f11837f078aa2263611610c17b8a8beee3056e898a",
+      "bytes": 87647,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "water",
+      "original": "accent-line",
+      "codec": "jpeg80",
+      "file": "water-accent-line-jpeg80.jpeg",
+      "sha256": "51d873380274cbb4941906483fb2654032e07f24b89b64e60850a311d4403316",
+      "bytes": 49531,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "water",
+      "original": "accent-line",
+      "codec": "webp90",
+      "file": "water-accent-line-webp90.webp",
+      "sha256": "9ae4a0d4ec970e9645800d401a2fb3ae0403335d467238bb50a5f9f39d7a8abc",
+      "bytes": 28970,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "water",
+      "original": "accent-line",
+      "codec": "webp70",
+      "file": "water-accent-line-webp70.webp",
+      "sha256": "92099bffddc7adefcccd46c7957741d6b4a9d716f599838073bd28c449ec54ad",
+      "bytes": 20812,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "water",
+      "original": "subtle-line",
+      "codec": "jpeg95",
+      "file": "water-subtle-line-jpeg95.jpeg",
+      "sha256": "f7177340d26e0f05bd50b4ece17f7ba16313808efccb59c31bede5782113019e",
+      "bytes": 86419,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "water",
+      "original": "subtle-line",
+      "codec": "jpeg80",
+      "file": "water-subtle-line-jpeg80.jpeg",
+      "sha256": "56660c2b7bfce06e52b772042e7ae359715e8366be5755d88dfed1873b43b217",
+      "bytes": 48998,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "water",
+      "original": "subtle-line",
+      "codec": "webp90",
+      "file": "water-subtle-line-webp90.webp",
+      "sha256": "49c5f8eda539d25c1fb0da965a9459f42bec0e59ec7ee0d31b3fd2a0f0c113b3",
+      "bytes": 28840,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "water",
+      "original": "subtle-line",
+      "codec": "webp70",
+      "file": "water-subtle-line-webp70.webp",
+      "sha256": "675d63e528e263765e02cfe90f2665313c10a1f67bbd8df00df281ac7e3e0958",
+      "bytes": 20736,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "water",
+      "original": "strong-fill",
+      "codec": "jpeg95",
+      "file": "water-strong-fill-jpeg95.jpeg",
+      "sha256": "9f8be7b35a37279cf53584daa0f22cf50050b2f1eadfe548dab5fe29d3a5801c",
+      "bytes": 88509,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "water",
+      "original": "strong-fill",
+      "codec": "jpeg80",
+      "file": "water-strong-fill-jpeg80.jpeg",
+      "sha256": "ec099da4380ea9fd81a67b17aa51bb9159fb33d07807fadf9b29d1c34cac897e",
+      "bytes": 49886,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "water",
+      "original": "strong-fill",
+      "codec": "webp90",
+      "file": "water-strong-fill-webp90.webp",
+      "sha256": "b25250431a469106d70ba7ef987e32b7b4f4f5099d1bdc3934ea809ebb9eab58",
+      "bytes": 29110,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "water",
+      "original": "strong-fill",
+      "codec": "webp70",
+      "file": "water-strong-fill-webp70.webp",
+      "sha256": "f0cc70db8bbd86970e79b341d9e2cf35e00728e58c1d4707543145bb247cdd01",
+      "bytes": 20876,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "base",
+      "codec": "jpeg95",
+      "file": "sakura-base-jpeg95.jpeg",
+      "sha256": "5cc446fc68834f05e22ea339d1da4962d98363b08859d2164c37c3e71a407518",
+      "bytes": 70545,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "base",
+      "codec": "jpeg80",
+      "file": "sakura-base-jpeg80.jpeg",
+      "sha256": "979a2d5d1b6a4ccc25d059d7da0eb888072d6a25f7f40fa2fb45f2e5a95d4322",
+      "bytes": 40127,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "base",
+      "codec": "webp90",
+      "file": "sakura-base-webp90.webp",
+      "sha256": "99d0f2598d81420b9e5a8624ef51c02a1682aa695ada54f007e6c0e66782f053",
+      "bytes": 19030,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "base",
+      "codec": "webp70",
+      "file": "sakura-base-webp70.webp",
+      "sha256": "25fc902281ee2ffc3c6364151fae8301e6f0557ec5b56d333bec48a69afd4d56",
+      "bytes": 13928,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "text-edit",
+      "codec": "jpeg95",
+      "file": "sakura-text-edit-jpeg95.jpeg",
+      "sha256": "942426159bef3ed8266e7c39e1605cb48030fb27e1c45151e54bb1de9360e3dd",
+      "bytes": 70557,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "text-edit",
+      "codec": "jpeg80",
+      "file": "sakura-text-edit-jpeg80.jpeg",
+      "sha256": "b4270770d159282fce29aea69376c30b2f43f89b2f35b468a37088176f711541",
+      "bytes": 40115,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "text-edit",
+      "codec": "webp90",
+      "file": "sakura-text-edit-webp90.webp",
+      "sha256": "75c3e7c0d99308d8c923c361a119cec676234a0d42fcc9dff06df9dab3e7b8cb",
+      "bytes": 19034,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "text-edit",
+      "codec": "webp70",
+      "file": "sakura-text-edit-webp70.webp",
+      "sha256": "89717176bb8ae5fc9ebd142ee0bdf653ac2576528af0a0f29ec2b790022b3217",
+      "bytes": 13920,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "accent-line",
+      "codec": "jpeg95",
+      "file": "sakura-accent-line-jpeg95.jpeg",
+      "sha256": "377ae513d622eaeb6a5086ac9979d520e9098ca14cfdeb9f4a80a8de3f754050",
+      "bytes": 72030,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "accent-line",
+      "codec": "jpeg80",
+      "file": "sakura-accent-line-jpeg80.jpeg",
+      "sha256": "e4115bee4868eaa86a78d39e1248896af3882eac043275f0caf35875500e8eb7",
+      "bytes": 40758,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "accent-line",
+      "codec": "webp90",
+      "file": "sakura-accent-line-webp90.webp",
+      "sha256": "2ce21f64704502fde6cd09a4519823464d0fe0cbb7c9795af03ff11bda754b43",
+      "bytes": 19120,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "accent-line",
+      "codec": "webp70",
+      "file": "sakura-accent-line-webp70.webp",
+      "sha256": "a5e9f0e8e2c905553e4b349fbd00ef6699a54d739275ac71aa99544151339f82",
+      "bytes": 13960,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "subtle-line",
+      "codec": "jpeg95",
+      "file": "sakura-subtle-line-jpeg95.jpeg",
+      "sha256": "917c6b5503aff3949a063188642d31a3d6574d113a1d36de031ee24675e3f199",
+      "bytes": 70704,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "subtle-line",
+      "codec": "jpeg80",
+      "file": "sakura-subtle-line-jpeg80.jpeg",
+      "sha256": "a233cc5cd63a3f3a83e9b3b428f89cfd0c029609a364988e85d9b176da5e47b9",
+      "bytes": 40140,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "subtle-line",
+      "codec": "webp90",
+      "file": "sakura-subtle-line-webp90.webp",
+      "sha256": "c7f1ffba57215fc57fd79ddfb97502e91dc8faed102b6825c3a218b024dbbba6",
+      "bytes": 19024,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "subtle-line",
+      "codec": "webp70",
+      "file": "sakura-subtle-line-webp70.webp",
+      "sha256": "25fc902281ee2ffc3c6364151fae8301e6f0557ec5b56d333bec48a69afd4d56",
+      "bytes": 13928,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "strong-fill",
+      "codec": "jpeg95",
+      "file": "sakura-strong-fill-jpeg95.jpeg",
+      "sha256": "1f0342130bcc2a863e467d4a0e09c8e194305ee77ad2be0c959662697b3eb63b",
+      "bytes": 72061,
+      "options": {
+        "type": "JPEG",
+        "quality": 95,
+        "subsampling": 0
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "strong-fill",
+      "codec": "jpeg80",
+      "file": "sakura-strong-fill-jpeg80.jpeg",
+      "sha256": "5898e32fa2089c315269769f53b6c052e1dbf6b965ba1bf1f170fa8c4870a103",
+      "bytes": 40481,
+      "options": {
+        "type": "JPEG",
+        "quality": 80,
+        "subsampling": 2
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "strong-fill",
+      "codec": "webp90",
+      "file": "sakura-strong-fill-webp90.webp",
+      "sha256": "3613c5275b11c3e254aaadcc86c173a1c44747d473bec97cf2dacb42d9ca38a9",
+      "bytes": 19304,
+      "options": {
+        "type": "WEBP",
+        "quality": 90
+      }
+    },
+    {
+      "source": "sakura",
+      "original": "strong-fill",
+      "codec": "webp70",
+      "file": "sakura-strong-fill-webp70.webp",
+      "sha256": "a29533fc2c0a181991cc31a21d4490ac78387917d234e0e51748b4bd457e3689",
+      "bytes": 14018,
+      "options": {
+        "type": "WEBP",
+        "quality": 70
+      }
+    }
+  ]
+}

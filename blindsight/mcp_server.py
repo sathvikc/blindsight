@@ -349,7 +349,8 @@ _TOOLS: list[dict[str, Any]] = [
             "Count exact decoded RGB8 pixel changes (or explicit gray16 unsigned grayscale PNG16 samples) at matching native coordinates "
             "in two equal-size local opaque still rasters. Caller must already know "
             "the coordinates correspond. Optional same normalized crop; boxes are crop-local. "
-            "No alignment, resize, alpha canvas, tolerance, semantic change or identity."
+            "Optional RGB8 channel_tolerance 0–254 counts any channel difference greater than it. "
+            "No alignment, resize, alpha canvas, perceptual or semantic equality."
         ),
         "inputSchema": {
             "type": "object",
@@ -358,10 +359,14 @@ _TOOLS: list[dict[str, Any]] = [
                 "second": {"type": "string", "description": "Existing local second image path."},
                 "crop": _COLOR_QUERY_PROPS["crop"],
                 "sample_mode": {"type": "string", "enum": list(SAMPLE_MODES), "default": "rgb8"},
+                "channel_tolerance": {"type": "integer", "minimum": 0, "maximum": 254,
+                                      "description": "RGB8 only; count any channel difference greater than this integer."},
                 "format": _FORMAT_PROP,
             },
             "required": ["first", "second"],
             "additionalProperties": False,
+            "allOf": [{"if": {"required": ["sample_mode"], "properties": {"sample_mode": {"const": "gray16"}}},
+                       "then": {"not": {"required": ["channel_tolerance"]}}}],
         },
         "annotations": {"readOnlyHint": True},
     },
@@ -1043,8 +1048,10 @@ def _tool_compare_images(args: dict[str, Any], *, native=False) -> str | dict:
 
 
 def _tool_compare_pixel_changes(args: dict[str, Any], *, native=False) -> str | dict:
-    if set(args) - {"first", "second", "crop", "format", "sample_mode"}:
-        raise SourceError("compare_pixel_changes accepts only first, second, crop, sample_mode and format")
+    if set(args) - {"first", "second", "crop", "format", "sample_mode", "channel_tolerance"}:
+        raise SourceError("compare_pixel_changes accepts only first, second, crop, sample_mode, channel_tolerance and format")
+    if "channel_tolerance" in args and args["channel_tolerance"] is None:
+        raise SourceError("channel_tolerance must be an integer from 0 to 254")
     fmt = args.get("format", "text")
     if fmt not in ("text", "json"):
         raise SourceError("format must be text or json")
@@ -1052,7 +1059,8 @@ def _tool_compare_pixel_changes(args: dict[str, Any], *, native=False) -> str | 
     for name in ("first", "second"):
         if not isinstance(args[name], str):
             raise SourceError(f"{name} must be an existing local image file")
-    result = compare_pixel_changes(args["first"], args["second"], crop=crop, sample_mode=args.get("sample_mode", "rgb8"))
+    tolerance = {"channel_tolerance": args["channel_tolerance"]} if "channel_tolerance" in args else {}
+    result = compare_pixel_changes(args["first"], args["second"], crop=crop, sample_mode=args.get("sample_mode", "rgb8"), **tolerance)
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_pixel_changes(result)
 
 
@@ -1235,6 +1243,8 @@ def _handle_tools_call(params: dict[str, Any], *, structured=False, json_only=Fa
     if not isinstance(args, dict):
         return _tool_text("error: arguments must be an object", is_error=True)
     try:
+        if "channel_tolerance" in args and name != "compare_pixel_changes":
+            raise SelectionError("channel_tolerance is supported only by compare_pixel_changes")
         if "ocr_language" in args and name not in ("locate_text", "locate_text_batch"):
             raise SelectionError("ocr_language is supported only by locate_text and locate_text_batch")
         if structured and name in OUTPUT_SCHEMAS:

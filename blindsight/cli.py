@@ -68,6 +68,8 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="known-text only: one or two installed language codes, e.g. hin or eng+tel")
     parser.add_argument("--pixel-sample-mode", choices=SAMPLE_MODES, default=None,
                         help="exact comparison only: rgb8 (default) or unsigned grayscale PNG16")
+    parser.add_argument("--pixel-channel-tolerance", type=int, action="append", metavar="N",
+                        help="RGB8 comparison only: count any channel difference greater than N (0–254)")
     parser.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="inspect or measure a normalized region of the original analyzed image")
     parser.add_argument("--map-direction", choices=DIRECTIONS, default=None,
@@ -195,6 +197,15 @@ def main(argv: list[str] | None = None) -> int:
     if args.pixel_sample_mode is not None and args.compare_pixels_to is None:
         print("error: --pixel-sample-mode requires --compare-pixels-to", file=sys.stderr)
         return 2
+    if args.pixel_channel_tolerance is not None:
+        if len(args.pixel_channel_tolerance) != 1:
+            parser.error("--pixel-channel-tolerance requires one integer")
+        if args.compare_pixels_to is None:
+            parser.error("--pixel-channel-tolerance requires --compare-pixels-to")
+        if args.pixel_sample_mode == "gray16":
+            parser.error("--pixel-channel-tolerance requires rgb8 sample mode")
+        if not 0 <= args.pixel_channel_tolerance[0] <= 254:
+            parser.error("--pixel-channel-tolerance must be an integer from 0 to 254")
     if args.crop is not None and any(value is not None for value in (
             args.locate_in, args.compare_to, args.find_occurrences_in, args.overlap_with,
             args.map_region, args.measure_retention, args.measure_colors, args.measure_color_runs, args.measure_color_connectivity)):
@@ -337,7 +348,9 @@ def main(argv: list[str] | None = None) -> int:
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
-            result = (operation(args.image, reference, crop=args.crop, sample_mode=args.pixel_sample_mode or "rgb8") if option == "--compare-pixels-to"
+            tolerance = ({"channel_tolerance": args.pixel_channel_tolerance[0]}
+                         if args.pixel_channel_tolerance is not None else {})
+            result = (operation(args.image, reference, crop=args.crop, sample_mode=args.pixel_sample_mode or "rgb8", **tolerance) if option == "--compare-pixels-to"
                       else operation(args.image, reference))
             rendered=json.dumps(result,indent=2) if args.format=="json" else render(result)
         except Exception as exc:

@@ -60,7 +60,9 @@ python multilingual-ocr-study/compact.py
 python multilingual-ocr-study/make-proof.py
 ```
 
-The replay reference is the frozen manifest, not a newly selected source or corrected OCR result. ## Installed 0.43.0 confirmation
+The replay reference is the frozen manifest, not a newly selected source or corrected OCR result.
+
+## Installed 0.43.0 confirmation
 
 Fresh actual base and OCR wheels passed the package and dependency checks. The shipped API reproduces all **38 frozen language plans (248 query results)** exactly, plus the requested-language field only when explicit. Instrumentation observed one no-image initialization per explicit plan (28) and none for the ten defaults; all OCR passes used the same choice as the prototype. Sixteen representative plans (single and batch) independently matched Python, CLI, modern MCP, strict modern MCP and legacy MCP.
 

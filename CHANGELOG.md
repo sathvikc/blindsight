@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.44.0] — Unreleased
+
+### Added
+
+- Same-coordinate RGB8 pixel comparison accepts an explicit integer channel tolerance (`channel_tolerance` in Python/MCP, `--pixel-channel-tolerance` in CLI). Count only pixels with any channel difference greater than the chosen value, preserving native source, crop and component evidence. Exact remains default; positive tolerance can hide real changes and cannot establish equality. Gray16 stays exact.
+
 ## [0.43.0] — Unreleased
 
 ### Added

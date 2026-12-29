@@ -1,4 +1,4 @@
-"""Exact pixel changes at caller-asserted matching native coordinates."""
+"""Measure pixel changes at caller-asserted matching native coordinates."""
 from __future__ import annotations
 
 from os import PathLike
@@ -167,7 +167,8 @@ def _abstain(base, reason, source=None):
 
 def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str], *,
                           crop: tuple[float, float, float, float] | list[float] | None = None,
-                          sample_mode: str = "rgb8"
+                          sample_mode: str = "rgb8",
+                          channel_tolerance: int | None = None
                           ) -> dict[str, Any]:
     """Compare two equal-size opaque still rasters at identical native coordinates.
 
@@ -177,9 +178,17 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
     limits apply before cropping. A component cap withholds boxes, not exact
     counts. Default equality compares decoded RGB8 pixels; explicit gray16
     mode compares retained unsigned grayscale PNG16 samples without reduction.
+    Optional RGB8 channel_tolerance (0–254) counts a pixel only when any
+    decoded channel differs by more than that integer. Below-threshold
+    changes can be real; this is not perceptual or semantic equality.
     """
     if sample_mode not in SAMPLE_MODES:
         raise ValueError("sample_mode must be rgb8 or gray16")
+    if channel_tolerance is not None:
+        if type(channel_tolerance) is not int or not 0 <= channel_tolerance <= 254:
+            raise ValueError("channel_tolerance must be an integer from 0 to 254")
+        if sample_mode != "rgb8":
+            raise ValueError("channel_tolerance is supported only in rgb8 sample mode")
     if crop is not None:
         crop = validate_crop(crop)
     if color_regions.cv2 is None:
@@ -188,6 +197,10 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
     base = {"method": f"same_coordinate_decoded_{sample_mode}", "coordinate_frame": "decoded-image-pixel-edges",
             "exif_applied": False, "color_space": f"decoded-{sample_mode}", "connectivity": 8,
             "first_size": None, "second_size": None, "image_size": None}
+    if channel_tolerance is not None:
+        base["channel_tolerance"] = channel_tolerance
+        if channel_tolerance:
+            base["method"] = "same_coordinate_decoded_rgb8_threshold"
     names = ("first", "second")
     for name, path in zip(names, paths):
         if path.stat().st_size > color_regions._MAX_SOURCE_BYTES:
@@ -219,8 +232,17 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
             base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
             base["region"] = {"original_width": w, "original_height": h, "box_pixels": list(box)}
         base["image_size"] = [left.shape[1], left.shape[0]]
-        changed = left != right
-        mask = (changed if sample_mode == "gray16" else np.any(changed, axis=2)).astype(np.uint8)
+        if channel_tolerance:
+            # Native unsigned RGB8 absolute differences; inRange includes
+            # both endpoints, so inversion implements any delta > tolerance.
+            difference = color_regions.cv2.absdiff(left, right)
+            uniform = (channel_tolerance,) * 3
+            mask = color_regions.cv2.inRange(difference, (0, 0, 0), uniform)
+            color_regions.cv2.bitwise_not(mask, dst=mask)
+            del difference
+        else:
+            changed = left != right
+            mask = (changed if sample_mode == "gray16" else np.any(changed, axis=2)).astype(np.uint8)
         measured = color_regions._measure_mask(mask, 1)
     cap = measured["status"] == "component_cap"
     return {**base, "status": "component_cap" if cap else "compared",
@@ -231,7 +253,11 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
 
 
 def render_pixel_changes(result: dict[str, Any]) -> str:
-    lines = ["=== EXACT PIXEL CHANGES ===", "Same native coordinates supplied by caller; no alignment."]
+    tolerance = result.get("channel_tolerance")
+    lines = ["=== PIXEL CHANGES ABOVE CHANNEL TOLERANCE ===" if tolerance else "=== EXACT PIXEL CHANGES ===",
+             "Same native coordinates supplied by caller; no alignment."]
+    if tolerance is not None:
+        lines.append(f"Channel tolerance {tolerance}: any decoded RGB8 channel difference > {tolerance}.")
     if result["status"] == "abstain":
         source = result.get("reason_source")
         lines.append(f"Not measured: {result['reason']}" + (f" ({source} image)" if source else ""))
@@ -249,4 +275,6 @@ def render_pixel_changes(result: dict[str, Any]) -> str:
         lines.append("Decoded opaque unsigned grayscale PNG16 sample evidence only; not physical intensity, encoded-byte equality, alignment, or semantic change.")
     else:
         lines.append("Decoded opaque RGB8 evidence only; not encoded-byte equality, alignment, or semantic change.")
+        if tolerance:
+            lines.append("Differences at or below tolerance are not counted; zero does not establish equality.")
     return "\n".join(lines)

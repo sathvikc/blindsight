@@ -1,0 +1,695 @@
+{
+  "protocol": "Separate offline 1000x800 native Chromium captures; caller known same viewport, CSS source and selected DOM box. Source demos are fixed public MIT code; Simple and Sakura share HTML5 test-page lineage but CSS distinct. All external resources aborted; no live-site change claim. Base text assigned locally, identical independent browser repeat and LCD-disabled variation, one-character change, one-pixel conspicuous and subtle change, strong fill. Clean edit oracle is native decoded difference of uncompressed base and edited view, not a semantic or glyph mask. Before measuring, preselect thresholds [0,1,2,4,8,16,32,64], encode both clean and edited views as JPEG q95/q80 and WebP q90/q70, mixed encode baseline PNG vs edited codec and same-codec baseline vs edited. No automatic tolerance, no threshold tuning. Record exact counts, clean edit retained vs missed and non-oracle differences. Direct NumPy+ImageMagick mask and SciPy geometry independently. Existing exact and salient results distinct contracts.",
+  "sources": [
+    {
+      "id": "simple",
+      "repo": "kevquirk/simple.css",
+      "commit": "3f33398dda1e724ec7a8edd2cb529c01a544e94c",
+      "html": "index.html",
+      "css": [
+        "simple.css"
+      ],
+      "license": "LICENSE",
+      "target": "#input__text",
+      "source_sha256": {
+        "index.html": "b7d59212e6543aeda9542429846313fa02578a9bf85bc5039e6112bebfc095a0",
+        "simple.css": "edc0b78504284d667a8b1dbcb5e12ec852eb49360ca66b650a513ec18d375d11",
+        "LICENSE": "1ef4fc06668c7a5158662e118b3c56ab8ef3cadfb69e6056a58c03c094e15290"
+      },
+      "captures": [
+        {
+          "mode": "base",
+          "raster": "simple-base.png",
+          "sha256": "14631c920ab4e2ad28dee58f7fd88012e5965a1d4da66937eae55a69120dd178",
+          "target": {
+            "box": [
+              175,
+              379,
+              429,
+              421
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              16733
+            ],
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(33, 33, 33)",
+            "shadow": "none",
+            "border": "1px solid rgb(137, 142, 164)",
+            "font": "18.4px -apple-system, BlinkMacSystemFont, \"Avenir Next\", Avenir, \"Nimbus Sans L\", Roboto, \"Noto Sans\", \"Segoe UI\", Arial, Helvetica, \"Helvetica Neue\", sans-serif"
+          },
+          "served": [
+            "/index.html",
+            "/simple.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "repeat",
+          "raster": "simple-repeat.png",
+          "sha256": "14631c920ab4e2ad28dee58f7fd88012e5965a1d4da66937eae55a69120dd178",
+          "target": {
+            "box": [
+              175,
+              379,
+              429,
+              421
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              16733
+            ],
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(33, 33, 33)",
+            "shadow": "none",
+            "border": "1px solid rgb(137, 142, 164)",
+            "font": "18.4px -apple-system, BlinkMacSystemFont, \"Avenir Next\", Avenir, \"Nimbus Sans L\", Roboto, \"Noto Sans\", \"Segoe UI\", Arial, Helvetica, \"Helvetica Neue\", sans-serif"
+          },
+          "served": [
+            "/index.html",
+            "/simple.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "lcd-disabled",
+          "raster": "simple-lcd-disabled.png",
+          "sha256": "14631c920ab4e2ad28dee58f7fd88012e5965a1d4da66937eae55a69120dd178",
+          "target": {
+            "box": [
+              175,
+              379,
+              429,
+              421
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              16733
+            ],
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(33, 33, 33)",
+            "shadow": "none",
+            "border": "1px solid rgb(137, 142, 164)",
+            "font": "18.4px -apple-system, BlinkMacSystemFont, \"Avenir Next\", Avenir, \"Nimbus Sans L\", Roboto, \"Noto Sans\", \"Segoe UI\", Arial, Helvetica, \"Helvetica Neue\", sans-serif"
+          },
+          "served": [
+            "/index.html",
+            "/simple.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "text-edit",
+          "raster": "simple-text-edit.png",
+          "sha256": "9fdbc47566293a0bb7ad1ec1717463758063e50a7834740cb0feb4d09a9508ed",
+          "target": {
+            "box": [
+              175,
+              379,
+              429,
+              421
+            ],
+            "text": "Project B",
+            "scroll": [
+              0,
+              16733
+            ],
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(33, 33, 33)",
+            "shadow": "none",
+            "border": "1px solid rgb(137, 142, 164)",
+            "font": "18.4px -apple-system, BlinkMacSystemFont, \"Avenir Next\", Avenir, \"Nimbus Sans L\", Roboto, \"Noto Sans\", \"Segoe UI\", Arial, Helvetica, \"Helvetica Neue\", sans-serif"
+          },
+          "served": [
+            "/index.html",
+            "/simple.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "accent-line",
+          "raster": "simple-accent-line.png",
+          "sha256": "4cd5a821caab9a0ddce480d7506313db9c88f3bd48ae29d23e1aee053be2ce55",
+          "target": {
+            "box": [
+              175,
+              379,
+              429,
+              421
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              16733
+            ],
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(33, 33, 33)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "border": "1px solid rgb(137, 142, 164)",
+            "font": "18.4px -apple-system, BlinkMacSystemFont, \"Avenir Next\", Avenir, \"Nimbus Sans L\", Roboto, \"Noto Sans\", \"Segoe UI\", Arial, Helvetica, \"Helvetica Neue\", sans-serif"
+          },
+          "served": [
+            "/index.html",
+            "/simple.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "subtle-line",
+          "raster": "simple-subtle-line.png",
+          "sha256": "f286f6ae96dc653cd498290aefc697e8a9cb41812493844116e7b752daccb041",
+          "target": {
+            "box": [
+              175,
+              379,
+              429,
+              421
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              16733
+            ],
+            "background": "rgb(255, 255, 255)",
+            "color": "rgb(33, 33, 33)",
+            "shadow": "rgb(253, 253, 253) 0px 1px 0px 0px inset",
+            "border": "1px solid rgb(137, 142, 164)",
+            "font": "18.4px -apple-system, BlinkMacSystemFont, \"Avenir Next\", Avenir, \"Nimbus Sans L\", Roboto, \"Noto Sans\", \"Segoe UI\", Arial, Helvetica, \"Helvetica Neue\", sans-serif"
+          },
+          "served": [
+            "/index.html",
+            "/simple.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "strong-fill",
+          "raster": "simple-strong-fill.png",
+          "sha256": "fb1e7793bf163480efc4bf6b0988c0d143260545b6336b593f2e004c1b593ff3",
+          "target": {
+            "box": [
+              175,
+              379,
+              429,
+              421
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              16733
+            ],
+            "background": "rgb(226, 161, 202)",
+            "color": "rgb(33, 33, 33)",
+            "shadow": "none",
+            "border": "1px solid rgb(137, 142, 164)",
+            "font": "18.4px -apple-system, BlinkMacSystemFont, \"Avenir Next\", Avenir, \"Nimbus Sans L\", Roboto, \"Noto Sans\", \"Segoe UI\", Arial, Helvetica, \"Helvetica Neue\", sans-serif"
+          },
+          "served": [
+            "/index.html",
+            "/simple.css"
+          ],
+          "browser": "156.0.8078.4"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "repo": "kognise/water.css",
+      "commit": "d950cbc9f8607521587fae1aa523f85e25f8396f",
+      "html": "docs/index.html",
+      "css": [
+        "docs/style.css"
+      ],
+      "license": "LICENSE.md",
+      "target": "#id",
+      "pinned_css": "https://cdn.jsdelivr.net/npm/water.css@2.1.1/out/light.min.css",
+      "source_sha256": {
+        "docs/index.html": "7fe66cfbafebd5c4a37a91a3f76534f5c5c687fa3bf21622ed77ddfa9bf39a1a",
+        "docs/style.css": "dfb543e0ce24f09f50e60ffea5810f7f379ec1de58dce61d6d47edb36507caf8",
+        "LICENSE.md": "c735ac00393aaf00f7196482f728a9d3ff7ac401b241df67b16ea91dd45b76e8",
+        "water-light.min.css": "9884f007fe7aebf13435f9b16361ef8c26d257b5bf7da9004fb97693fb81946d"
+      },
+      "captures": [
+        {
+          "mode": "base",
+          "raster": "water-base.png",
+          "sha256": "5217cf35cf59284b87520c116b79a22b04e70616168e0c8ac285eede46763c44",
+          "target": {
+            "box": [
+              100,
+              379,
+              351,
+              422
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              1119
+            ],
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(29, 29, 29)",
+            "shadow": "none",
+            "border": "0px none rgb(29, 29, 29)",
+            "font": "16px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", \"Segoe UI Emoji\", \"Apple Color Emoji\", \"Noto Color Emoji\", sans-serif"
+          },
+          "served": [
+            "/docs/index.html",
+            "/docs/style.css",
+            "/docs/water.css/water.min.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "repeat",
+          "raster": "water-repeat.png",
+          "sha256": "5217cf35cf59284b87520c116b79a22b04e70616168e0c8ac285eede46763c44",
+          "target": {
+            "box": [
+              100,
+              379,
+              351,
+              422
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              1119
+            ],
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(29, 29, 29)",
+            "shadow": "none",
+            "border": "0px none rgb(29, 29, 29)",
+            "font": "16px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", \"Segoe UI Emoji\", \"Apple Color Emoji\", \"Noto Color Emoji\", sans-serif"
+          },
+          "served": [
+            "/docs/index.html",
+            "/docs/style.css",
+            "/docs/water.css/water.min.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "lcd-disabled",
+          "raster": "water-lcd-disabled.png",
+          "sha256": "65e8f23518e9ae8e9951ecbd471c87000c2f5f91d9563cc0be7bedd8c2fc9214",
+          "target": {
+            "box": [
+              100,
+              379,
+              351,
+              422
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              1119
+            ],
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(29, 29, 29)",
+            "shadow": "none",
+            "border": "0px none rgb(29, 29, 29)",
+            "font": "16px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", \"Segoe UI Emoji\", \"Apple Color Emoji\", \"Noto Color Emoji\", sans-serif"
+          },
+          "served": [
+            "/docs/index.html",
+            "/docs/style.css",
+            "/docs/water.css/water.min.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "text-edit",
+          "raster": "water-text-edit.png",
+          "sha256": "e093993cbfbf0ccea62e04586df9ba84c8f94dd315264214c5fbdc907bd5da11",
+          "target": {
+            "box": [
+              100,
+              379,
+              351,
+              422
+            ],
+            "text": "Project B",
+            "scroll": [
+              0,
+              1119
+            ],
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(29, 29, 29)",
+            "shadow": "none",
+            "border": "0px none rgb(29, 29, 29)",
+            "font": "16px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", \"Segoe UI Emoji\", \"Apple Color Emoji\", \"Noto Color Emoji\", sans-serif"
+          },
+          "served": [
+            "/docs/index.html",
+            "/docs/style.css",
+            "/docs/water.css/water.min.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "accent-line",
+          "raster": "water-accent-line.png",
+          "sha256": "b0046d17ca0e1dd599f4772e9b7dfb46b3c063b3abf3d4311af6eb930b6036a9",
+          "target": {
+            "box": [
+              100,
+              379,
+              351,
+              422
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              1119
+            ],
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(29, 29, 29)",
+            "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+            "border": "0px none rgb(29, 29, 29)",
+            "font": "16px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", \"Segoe UI Emoji\", \"Apple Color Emoji\", \"Noto Color Emoji\", sans-serif"
+          },
+          "served": [
+            "/docs/index.html",
+            "/docs/style.css",
+            "/docs/water.css/water.min.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "subtle-line",
+          "raster": "water-subtle-line.png",
+          "sha256": "0597563cc444a0b9c0b6ccb291057634b7fdb48bdbfbe59c4b5fe51c54182886",
+          "target": {
+            "box": [
+              100,
+              379,
+              351,
+              422
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              1119
+            ],
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(29, 29, 29)",
+            "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px inset",
+            "border": "0px none rgb(29, 29, 29)",
+            "font": "16px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", \"Segoe UI Emoji\", \"Apple Color Emoji\", \"Noto Color Emoji\", sans-serif"
+          },
+          "served": [
+            "/docs/index.html",
+            "/docs/style.css",
+            "/docs/water.css/water.min.css"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "strong-fill",
+          "raster": "water-strong-fill.png",
+          "sha256": "316f0fd3f44805e43d03dcf13a0a70528d919004fee30359af3fba921bb0e56d",
+          "target": {
+            "box": [
+              100,
+              379,
+              351,
+              422
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              1119
+            ],
+            "background": "rgb(239, 239, 239)",
+            "color": "rgb(29, 29, 29)",
+            "shadow": "none",
+            "border": "0px none rgb(29, 29, 29)",
+            "font": "16px system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", \"Segoe UI Emoji\", \"Apple Color Emoji\", \"Noto Color Emoji\", sans-serif"
+          },
+          "served": [
+            "/docs/index.html",
+            "/docs/style.css",
+            "/docs/water.css/water.min.css"
+          ],
+          "browser": "156.0.8078.4"
+        }
+      ]
+    },
+    {
+      "id": "sakura",
+      "repo": "oxalorg/sakura",
+      "commit": "1eab9fd871abc74ec74d1a6f18ee56148f5a4b8f",
+      "html": "test.html",
+      "css": [
+        "css/normalize.css",
+        "css/sakura.css"
+      ],
+      "license": "LICENSE.txt",
+      "target": "#input__text",
+      "source_sha256": {
+        "test.html": "e0c105183fb91152d12c799ecc90b9db24f90ebce63de457baf36d26bb8c67dc",
+        "css/normalize.css": "b87bb63007752ef08e544021bcc95de0ba498bb754192ec6573bc6ff9077865a",
+        "css/sakura.css": "ac5a320089feaed50ac9646c77a8436f3967266925211ae8b333311bf9a3c5e6",
+        "LICENSE.txt": "2b225c797073b287572ceefd27af71cf209d413c90938ddc87b5cb58b8e69209"
+      },
+      "captures": [
+        {
+          "mode": "base",
+          "raster": "sakura-base.png",
+          "sha256": "8b67a7e0a44fe21c293ea0f98a2bfc378e75a7f5bb443c86aa9629fc0858a391",
+          "target": {
+            "box": [
+              172,
+              382,
+              427,
+              418
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              7550
+            ],
+            "background": "rgb(241, 241, 241)",
+            "color": "rgb(74, 74, 74)",
+            "shadow": "none",
+            "border": "1px solid rgb(241, 241, 241)",
+            "font": "18px / 20.7px sans-serif"
+          },
+          "served": [
+            "/css/normalize.css",
+            "/css/sakura.css",
+            "/test.html"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "repeat",
+          "raster": "sakura-repeat.png",
+          "sha256": "8b67a7e0a44fe21c293ea0f98a2bfc378e75a7f5bb443c86aa9629fc0858a391",
+          "target": {
+            "box": [
+              172,
+              382,
+              427,
+              418
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              7550
+            ],
+            "background": "rgb(241, 241, 241)",
+            "color": "rgb(74, 74, 74)",
+            "shadow": "none",
+            "border": "1px solid rgb(241, 241, 241)",
+            "font": "18px / 20.7px sans-serif"
+          },
+          "served": [
+            "/css/normalize.css",
+            "/css/sakura.css",
+            "/test.html"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "lcd-disabled",
+          "raster": "sakura-lcd-disabled.png",
+          "sha256": "47613c60b389354e0b7af363a506ab189f5371010544c0f4b25fa900f9d26c93",
+          "target": {
+            "box": [
+              172,
+              382,
+              427,
+              418
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              7550
+            ],
+            "background": "rgb(241, 241, 241)",
+            "color": "rgb(74, 74, 74)",
+            "shadow": "none",
+            "border": "1px solid rgb(241, 241, 241)",
+            "font": "18px / 20.7px sans-serif"
+          },
+          "served": [
+            "/css/normalize.css",
+            "/css/sakura.css",
+            "/test.html"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "text-edit",
+          "raster": "sakura-text-edit.png",
+          "sha256": "8ecf5431d4786f91420fa6546da0cd32208d4edba0ddb1b4ca45086a97f102fb",
+          "target": {
+            "box": [
+              172,
+              382,
+              427,
+              418
+            ],
+            "text": "Project B",
+            "scroll": [
+              0,
+              7550
+            ],
+            "background": "rgb(241, 241, 241)",
+            "color": "rgb(74, 74, 74)",
+            "shadow": "none",
+            "border": "1px solid rgb(241, 241, 241)",
+            "font": "18px / 20.7px sans-serif"
+          },
+          "served": [
+            "/css/normalize.css",
+            "/css/sakura.css",
+            "/test.html"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "accent-line",
+          "raster": "sakura-accent-line.png",
+          "sha256": "67717e29b448d349fe1bb46ee3bad9a6aa7a153bbfb86253a1b810d5d30fb66c",
+          "target": {
+            "box": [
+              172,
+              382,
+              427,
+              418
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              7550
+            ],
+            "background": "rgb(241, 241, 241)",
+            "color": "rgb(74, 74, 74)",
+            "shadow": "rgb(216, 57, 51) 0px 1px 0px 0px inset",
+            "border": "1px solid rgb(241, 241, 241)",
+            "font": "18px / 20.7px sans-serif"
+          },
+          "served": [
+            "/css/normalize.css",
+            "/css/sakura.css",
+            "/test.html"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "subtle-line",
+          "raster": "sakura-subtle-line.png",
+          "sha256": "9583f543b9c5c5f26bfc87d36da5292f1817fc5762b1a21f7b96cfa3f5c645a9",
+          "target": {
+            "box": [
+              172,
+              382,
+              427,
+              418
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              7550
+            ],
+            "background": "rgb(241, 241, 241)",
+            "color": "rgb(74, 74, 74)",
+            "shadow": "rgb(243, 243, 243) 0px 1px 0px 0px inset",
+            "border": "1px solid rgb(241, 241, 241)",
+            "font": "18px / 20.7px sans-serif"
+          },
+          "served": [
+            "/css/normalize.css",
+            "/css/sakura.css",
+            "/test.html"
+          ],
+          "browser": "156.0.8078.4"
+        },
+        {
+          "mode": "strong-fill",
+          "raster": "sakura-strong-fill.png",
+          "sha256": "5597aae0904c56dc4071d75602b3dce18a025835b9eef1f621feb7fc631b216d",
+          "target": {
+            "box": [
+              172,
+              382,
+              427,
+              418
+            ],
+            "text": "Project A",
+            "scroll": [
+              0,
+              7550
+            ],
+            "background": "rgb(226, 161, 202)",
+            "color": "rgb(74, 74, 74)",
+            "shadow": "none",
+            "border": "1px solid rgb(241, 241, 241)",
+            "font": "18px / 20.7px sans-serif"
+          },
+          "served": [
+            "/css/normalize.css",
+            "/css/sakura.css",
+            "/test.html"
+          ],
+          "browser": "156.0.8078.4"
+        }
+      ]
+    }
+  ],
+  "thresholds": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "codec_modes": [
+    {
+      "type": "JPEG",
+      "quality": 95,
+      "subsampling": 0
+    },
+    {
+      "type": "JPEG",
+      "quality": 80,
+      "subsampling": 2
+    },
+    {
+      "type": "WEBP",
+      "quality": 90
+    },
+    {
+      "type": "WEBP",
+      "quality": 70
+    }
+  ]
+}
