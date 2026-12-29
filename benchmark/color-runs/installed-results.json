@@ -1,0 +1,108 @@
+{
+  "version": "0.39.0",
+  "deps": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "opencv-python": "4.14.0.94"
+  },
+  "plans": {
+    "energy-red": {
+      "canonical_sha256": "5fafec7904c3a69fa9cd06f20199f8c7c39ec5b44a1df5c7c9cce6b95430862c",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "temperature-red": {
+      "canonical_sha256": "741f1d931d25abc981f1a1e787dfadc71230c8297e47cab86eed61555b9c8704",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "line-blue": {
+      "canonical_sha256": "c1c8f04194003b2d0c157e7856fbce785dc4bc729eb9332a58c03a32cbf84bc9",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "circuit-blue": {
+      "canonical_sha256": "65b62c6910521c4b6328410b957e5a28dae30638e3e2e8988ebda951e6da043c",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "bulma-row-lines": {
+      "canonical_sha256": "f1de24b58d0c6ee20c3a8babe2a63e62c8b8a311f09b8c5ef7c2eb8566271d28",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "bulma-tiny": {
+      "canonical_sha256": "ad60436fc10870f5da9e4303997f90048b756f87358c0e15e9b9e62378c55221",
+      "strips": 16,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "absent-color": {
+      "canonical_sha256": "d01526fe8428557c19f7acd23122abd3a305d21b94d679f520badfc396ba2ca9",
+      "strips": 8,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "white-background": {
+      "canonical_sha256": "75f3cf4c815f43214538909f4ff83cd5016f0ebb9bc5837ea1451885addd0bf1",
+      "strips": 8,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "run-cap": {
+      "canonical_sha256": "400ee45b6d3624073f523f029d96b49a9a63ac7fc6585b3031ab358883cd1c8e",
+      "strips": 1,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "single-pixel": {
+      "canonical_sha256": "c91b010fb30d3731a4a922e6ba667d1daa82d9079883844adffae52a6600af03",
+      "strips": 2,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "energy-red-tol16": {
+      "canonical_sha256": "814f83748f0569cbd703e4a6168bdb54bc1de83124497202281268775fd1a413",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "temperature-red-tol16": {
+      "canonical_sha256": "d0b14978692909fa83ef60366b1083140efff928ccc6f9651f905236077dc2aa",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "circuit-blue-tol16": {
+      "canonical_sha256": "b0756a6fbb0b34c60a0936a428eff6519b0bd8a2c61399aeb3e81e0cc09580be",
+      "strips": 32,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    },
+    "absent-color-tol16": {
+      "canonical_sha256": "6ff93f1a3026870193953db4179d894c9aef736a2815077b338349c49318fefc",
+      "strips": 8,
+      "python_cli_equal": true,
+      "2025-06-18": true,
+      "2024-11-05": true
+    }
+  }
+}

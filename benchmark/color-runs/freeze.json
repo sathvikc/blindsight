@@ -1,0 +1,424 @@
+{
+  "source_sha256": {
+    "inputs/bulma-LICENSE": "10ecf152e6235bd8d3fdeb88918272b9b6bab957750069db9af3012cc3383f7e",
+    "inputs/bulma-table.html": "892e0f9a0ff34b114e26a7d82faa1024c71a6bf42f62c6d7abacf12a16bfd84f",
+    "inputs/bulma.min.css": "ad3a5d3b41d7042369ade00772eead0763e9839d79568fb91ad612b2734bcfef",
+    "inputs/circuit.svg": "65993b8e791b89738b6366149965ef8efb2d9bdf8de1647cf2e07b624da57bb6",
+    "inputs/energy.svg": "ffe396b724d44ebc61f13b676e1e14fb93fc01277ebe237300f58941e1afede0",
+    "inputs/line.svg": "da0d916f9b99d1ae5c7b74d4037aacb4d8a1759bf3e806a0e81c3de841cc42fe",
+    "inputs/temperature.svg": "ff8eb87a4e4c1520e522ddff95370fc0582879d1a19c54322ecb0c802101c653"
+  },
+  "vector_sha256": {
+    "bulma-full-vector.json": "bf4940162252144080d5a7775a1e2f83d0bb7e627c0f02ddf2606ddb0d2417be",
+    "bulma-vector.json": "a0196ad349381f4bfdf9fbe7c15290d7a7db7096f62e61436a6fb6f4ceb84199",
+    "circuit-vector.json": "f6367d407f7ec2c7626786dddbd4144ad1fa4c87fb8df6af070657d17799ee5a",
+    "energy-vector.json": "34562cd7adc616cf234df06f6033c9831f6d3a03279f46d36f01bdbab0b88ac8",
+    "line-vector.json": "59c7c3486f49c9041dbe53e069f07c37ad16000cd95a24a7ffdc6a9652943d84",
+    "temperature-vector.json": "51e1ec6519244a6e64ea818b1ce18e40d63f7f3942a42b93d9fde3aa9d3d4c06"
+  },
+  "rasters": {
+    "rasters/alternating.png": {
+      "sha256": "0acbf88f31fccea14accea4acf50f887c6c716d075b73a0de94853926ff74c8f",
+      "size": [
+        320,
+        1
+      ]
+    },
+    "rasters/bulma-full.png": {
+      "sha256": "1cc218ce0104fe3dc106bfd5dda6ed47bce3aeda8f202fbc4535250f10f8b9e7",
+      "size": [
+        960,
+        1071
+      ]
+    },
+    "rasters/bulma.png": {
+      "sha256": "5f2bd9ff433b518b425e59052423452f443bae89cbc5749d75ef589edb4b7a66",
+      "size": [
+        124,
+        83
+      ]
+    },
+    "rasters/circuit.png": {
+      "sha256": "498cc9609605054718663f2ec1733077082937b99807042968270a55fd2585bc",
+      "size": [
+        1200,
+        527
+      ]
+    },
+    "rasters/energy.png": {
+      "sha256": "3ca44beaf184051432d2ce6982b0ad4dcc0f1f88bfb53e6d42c8237bd95bbda1",
+      "size": [
+        1000,
+        750
+      ]
+    },
+    "rasters/line.png": {
+      "sha256": "a37b2ffe743557a98dc2578fe76490a8640816d3d30e526f0b6fb00d2460e312",
+      "size": [
+        715,
+        630
+      ]
+    },
+    "rasters/single.png": {
+      "sha256": "fce481932ea5d07a91c7991c09fdadb4bf78f9b4cc8f927188384231f9d12679",
+      "size": [
+        1,
+        1
+      ]
+    },
+    "rasters/temperature.png": {
+      "sha256": "bd4b3269837f19851124d39cc3e184b740e44e12753ff5a8f7a75fd0c48792fd",
+      "size": [
+        768,
+        576
+      ]
+    }
+  },
+  "plans": [
+    {
+      "id": "energy-red",
+      "source": "energy",
+      "axis": "columns",
+      "color": "#dd4444",
+      "tolerance": 0,
+      "span": [
+        100,
+        630
+      ],
+      "positions": [
+        155,
+        176,
+        198,
+        219,
+        241,
+        262,
+        283,
+        305,
+        326,
+        347,
+        369,
+        390,
+        412,
+        433,
+        454,
+        476,
+        497,
+        519,
+        540,
+        561,
+        583,
+        604,
+        626,
+        647,
+        668,
+        690,
+        711,
+        732,
+        754,
+        775,
+        797,
+        818
+      ],
+      "source_basis": "Published energy plot rect x150..950,y100..630; actual selected path stroke rgb(221,68,68), bounds x149.7..823.8.",
+      "primary": true
+    },
+    {
+      "id": "temperature-red",
+      "source": "temperature",
+      "axis": "columns",
+      "color": "#ff0000",
+      "tolerance": 0,
+      "span": [
+        17,
+        547
+      ],
+      "positions": [
+        108,
+        127,
+        146,
+        165,
+        184,
+        203,
+        222,
+        241,
+        260,
+        279,
+        298,
+        317,
+        336,
+        355,
+        374,
+        393,
+        411,
+        430,
+        449,
+        468,
+        487,
+        506,
+        525,
+        544,
+        563,
+        582,
+        601,
+        620,
+        639,
+        658,
+        677,
+        696
+      ],
+      "source_basis": "Source plot x96..737,y17..547; actual red path bounds x105.5..699.3; source legend may contain same color.",
+      "primary": true
+    },
+    {
+      "id": "line-blue",
+      "source": "line",
+      "axis": "columns",
+      "color": "#4f81bd",
+      "tolerance": 0,
+      "span": [
+        21,
+        570
+      ],
+      "positions": [
+        60,
+        80,
+        99,
+        119,
+        139,
+        158,
+        178,
+        198,
+        217,
+        237,
+        257,
+        276,
+        296,
+        316,
+        335,
+        355,
+        375,
+        395,
+        414,
+        434,
+        454,
+        473,
+        493,
+        513,
+        532,
+        552,
+        572,
+        591,
+        611,
+        631,
+        650,
+        670
+      ],
+      "source_basis": "Source path262 stroke rgb(79,129,189), bbox x56.8..675.3,y112.7..477.8; plot base y569.1; same-color marks may overlap.",
+      "primary": true
+    },
+    {
+      "id": "circuit-blue",
+      "source": "circuit",
+      "axis": "rows",
+      "color": "#0000ff",
+      "tolerance": 0,
+      "span": [
+        0,
+        1200
+      ],
+      "positions": [
+        110,
+        120,
+        131,
+        141,
+        151,
+        162,
+        172,
+        182,
+        193,
+        203,
+        213,
+        224,
+        234,
+        244,
+        255,
+        265,
+        275,
+        285,
+        296,
+        306,
+        316,
+        327,
+        337,
+        347,
+        358,
+        368,
+        378,
+        389,
+        399,
+        409,
+        420,
+        430
+      ],
+      "source_basis": "Multiple author-declared blue paths in independent electrical diagram. Preserve all intervals, no vector identity.",
+      "primary": true
+    },
+    {
+      "id": "bulma-row-lines",
+      "source": "bulma-full",
+      "axis": "columns",
+      "color": "#dbdbdb",
+      "tolerance": 0,
+      "span": [
+        0,
+        1071
+      ],
+      "positions": [
+        3,
+        34,
+        64,
+        95,
+        126,
+        157,
+        187,
+        218,
+        249,
+        280,
+        310,
+        341,
+        372,
+        403,
+        433,
+        464,
+        495,
+        526,
+        556,
+        587,
+        618,
+        649,
+        679,
+        710,
+        741,
+        772,
+        802,
+        833,
+        864,
+        895,
+        925,
+        956
+      ],
+      "source_basis": "Published standings table exact CSS; 198 authored cells declare 1px bottom borders rgb(219,219,219), plus 11 2px edges and other styles.",
+      "primary": true
+    },
+    {
+      "id": "bulma-tiny",
+      "source": "bulma",
+      "axis": "rows",
+      "color": "#dbdbdb",
+      "tolerance": 0,
+      "span": [
+        0,
+        124
+      ],
+      "positions": [
+        2,
+        7,
+        12,
+        18,
+        23,
+        28,
+        33,
+        38,
+        44,
+        49,
+        54,
+        59,
+        64,
+        70,
+        75,
+        80
+      ],
+      "source_basis": "Small authored bordered table, four cells declare 1px rgb(219,219,219) border; correlated same UI source.",
+      "primary": false
+    },
+    {
+      "id": "absent-color",
+      "source": "energy",
+      "axis": "columns",
+      "color": "#ff00ff",
+      "tolerance": 0,
+      "span": [
+        100,
+        630
+      ],
+      "positions": [
+        155,
+        250,
+        344,
+        439,
+        534,
+        629,
+        723,
+        818
+      ],
+      "source_basis": "Explicit color absent from authored SVG palette; still check raster, no absence beyond this color/strip.",
+      "primary": false
+    },
+    {
+      "id": "white-background",
+      "source": "energy",
+      "axis": "columns",
+      "color": "#ffffff",
+      "tolerance": 0,
+      "span": [
+        100,
+        630
+      ],
+      "positions": [
+        155,
+        250,
+        344,
+        439,
+        534,
+        629,
+        723,
+        818
+      ],
+      "source_basis": "Explicit white plot fill; multiple interruptions may occur, no semantic series.",
+      "primary": false
+    },
+    {
+      "id": "run-cap",
+      "source": "alternating",
+      "axis": "rows",
+      "color": "#0000ff",
+      "tolerance": 0,
+      "span": [
+        0,
+        320
+      ],
+      "positions": [
+        0
+      ],
+      "source_basis": "Authored 1\u00d7320 alternating blue and white; 160 runs intentionally exceed old component cap.",
+      "primary": false
+    },
+    {
+      "id": "single-pixel",
+      "source": "single",
+      "axis": "columns",
+      "color": "#0000ff",
+      "tolerance": 0,
+      "span": [
+        0,
+        1
+      ],
+      "positions": [
+        0,
+        0
+      ],
+      "source_basis": "Authored 1\u00d71 blue pixel, repeated strip order control.",
+      "primary": false
+    }
+  ]
+}
