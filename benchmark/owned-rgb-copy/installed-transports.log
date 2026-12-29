@@ -1,0 +1,15 @@
+arboretum {'modules': ['stats', 'structure', 'shapes']} base exact
+vondelpark {'modules': ['stats', 'structure', 'shapes']} base exact
+golden-hours {'modules': ['stats', 'structure', 'shapes']} base exact
+nist-page {'modules': ['stats', 'structure', 'shapes']} base exact
+golden-hours {} base exact
+nist-page {} base exact
+arboretum {'modules': ['stats', 'tables'], 'table_text': False, 'crop': [0.1, 0.2, 0.8, 0.9]} base exact
+orientation6 {'modules': ['stats', 'colors', 'tables'], 'table_text': False, 'coordinate_frame': 'display'} base exact
+icc-profile {'modules': ['stats', 'colors', 'tables'], 'table_text': False, 'color_mode': 'icc-srgb'} base exact
+gif-later {'modules': ['stats', 'colors', 'tables'], 'table_text': False, 'frame_index': 1} base exact
+tiff-page {'modules': ['stats', 'colors', 'tables'], 'table_text': False, 'page_index': 1} base exact
+mode-RGB-key {'modules': ['stats', 'colors']} base exact
+nist-page {'modules': ['ocr']} ocr exact
+nist-page {'modules': ['ocr', 'tables', 'stats'], 'table_text': False} ocr exact
+done 14
