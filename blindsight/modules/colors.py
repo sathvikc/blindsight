@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from typing import Any
 
+import cv2
 import numpy as np
 from PIL import Image
 
@@ -110,11 +111,19 @@ def _cell_dominant(cell: np.ndarray) -> tuple[int, int, int]:
     pixels coarsely, take the fullest bucket and average its pixels. The
     representative average need not be an exact sample present in the cell.
     """
-    pixels = cell.reshape(-1, 3)
-    buckets = (pixels >> 5).astype(np.int32)
-    keys = buckets[:, 0] * 64 + buckets[:, 1] * 8 + buckets[:, 2]
-    top = int(np.bincount(keys, minlength=512).argmax())
-    return tuple(int(v) for v in pixels[keys == top].mean(axis=0))
+    # Eight equal bins per RGB channel preserve the old 9-bit bucket
+    # ordering and argmax tie rule. The bounded 1600px working raster
+    # keeps every count exactly representable in the float32 histogram.
+    hist = cv2.calcHist([cell], [0, 1, 2], None, [8, 8, 8], [0, 256] * 3)
+    top = int(hist.argmax())
+    count = int(hist.flat[top])
+    low = ((top >> 6) * 32, ((top >> 3) & 7) * 32, (top & 7) * 32)
+    high = tuple(value + 31 for value in low)
+    mask = cv2.inRange(cell, low, high)
+    # Sum original uint8 samples, not bucket centers. Exact integer
+    # division gives the same floor of the previous channel-wise mean.
+    sums = cv2.sumElems(cv2.bitwise_and(cell, cell, mask=mask))
+    return tuple(int(value) // count for value in sums[:3])
 
 
 def _grid(rgb: np.ndarray) -> list[list[dict[str, str]]]:

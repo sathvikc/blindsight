@@ -167,3 +167,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Decision:** retain strict explicit display validation and identify known optional orientation metadata failures with a typed error and stable reason. For JPEG/PNG, tell the caller when a new native-pixel request may help; never substitute it.
 - **Reason:** conflicting orientation metadata can make display geometry unknowable even when the decoded pixels remain usable. Returning coordinates in a different frame silently would make subsequent crops misleading.
 - **Limits:** an explicit retry can still fail if the decoder cannot read the image; TIFF may already be transformed by the decoder. Other raster, profile and transparency failures retain their existing diagnostics. No partial success, repair or additional decode probe.
+
+## Identical color-grid buckets with less local work (0.41.4)
+
+- **Decision:** use the existing OpenCV histogram, mask and integer sample sums for each grid cell. The 8×8×8 RGB buckets, tie order and floor of the representative mean are unchanged. The bounded working raster makes histogram counts exactly representable.
+- **Reason:** actual document/UI color queries spent substantial time constructing repeated integer key arrays and selected RGB copies.
+- **Alternatives:** NumPy packed keys reduce some scratch use but did not improve measured end-to-end time. Changing the quantizer or representative samples would change evidence.
+- **Trade-off:** native histogram/mask work uses the existing dependency. It speeds many color-heavy queries, not every photo, default OCR workload or total process memory. [Measured evidence](../../benchmark/color-grid-performance/README.md).

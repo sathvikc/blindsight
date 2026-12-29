@@ -1,0 +1,9 @@
+chart {'baseline': 568.483819, 'opencv': 480.895185} 0.154
+gnome {'baseline': 399.848258, 'opencv': 386.359437} 0.034
+cdc {'baseline': 1087.341216, 'opencv': 1352.829075} -0.244
+bootstrap {'baseline': 619.053982, 'opencv': 498.303137} 0.195
+Traceback (most recent call last):
+  File "<workspace>/performance-next/default.py", line 24, in <module>
+    result=call(variants[v],path);assert result['json_sha256']==first['json_sha256'] and result['text_sha256']==first['text_sha256']
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

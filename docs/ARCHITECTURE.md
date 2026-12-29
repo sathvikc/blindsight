@@ -141,7 +141,7 @@ The separate `locate_image(query, reference)` API does not use the module regist
 |---|---|---|
 | `numpy` | array math everywhere | No |
 | `Pillow` | decoding, EXIF, median-cut quantiser (avoids a colour-science dep) | No |
-| `opencv-python` | connected components, Canny/Hough, contours, Haar cascades, QR decoding (avoids zbar) | No. Current CI and package metadata use `opencv-python`; Linux may need GUI-linked system libraries even though Blindsight never opens a window. Do not use `cv2.imshow` or other GUI functions. |
+| `opencv-python` | connected components, Canny/Hough, contours, bounded color-grid histogram, Haar cascades, QR decoding (avoids zbar) | No. Current CI and package metadata use `opencv-python`; Linux may need GUI-linked system libraries even though Blindsight never opens a window. Do not use `cv2.imshow` or other GUI functions. |
 | `pytesseract` (optional extra) | OCR; also needs the system `tesseract` binary | Yes — OCR degrades to `unavailable` |
 | `pytest` (dev extra) | tests | dev only |
 | `tiktoken` (uninstalled, soft) | exact token counts in `benchmark/token_savings.py`; falls back to len/4 | soft |

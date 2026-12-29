@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.41.4] — Unreleased
+
+### Changed
+
+- Compute the existing dominant color in each grid cell using a bounded OpenCV histogram and exact sample sums. Preserve the same bucket order, ties, representative RGB values and output. This reduces local work for many color-heavy images; no new API or dependency.
+
 ## [0.41.3] — Unreleased
 
 ### Documentation

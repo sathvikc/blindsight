@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.41.4](0.41.4.md) | Identical color-grid buckets with less local work |
 | [0.41.3](0.41.3.md) | Linux/OpenCV installation and distribution-name release guidance |
 | [0.41.2](0.41.2.md) | Reject incomplete HTTP responses and malformed base64 data URIs |
 | [0.41.1](0.41.1.md) | Direct MCP callers to the right exact measurement; real adoption workflow checks |

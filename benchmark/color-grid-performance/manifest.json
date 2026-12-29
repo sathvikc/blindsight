@@ -1,0 +1,172 @@
+[
+  {
+    "id": "chart",
+    "path": "adoption-study/rasters/chart.png",
+    "kind": "real-chart",
+    "size": [
+      511,
+      341
+    ],
+    "sha256": "4628f558dabd7eef9ea678849b581ba937d9f48cb2d964058b90d1c39232aabe"
+  },
+  {
+    "id": "cdc",
+    "path": "adoption-study/rasters/document.png",
+    "kind": "real-document",
+    "size": [
+      1224,
+      1584
+    ],
+    "sha256": "65a5fa8749747209e19ffe47cca6ff4d1f5ed8a9adcba86e85ea829dc2000666"
+  },
+  {
+    "id": "gnome",
+    "path": "adoption-study/rasters/ui-before.png",
+    "kind": "real-ui",
+    "size": [
+      776,
+      494
+    ],
+    "sha256": "bda4b688c83b69c57fa4c3a568f528e4c4aaa1163e4768c11993df0111803ff6"
+  },
+  {
+    "id": "alpha",
+    "path": "adoption-study/rasters/ui-alpha-before.png",
+    "kind": "real-ui-alpha",
+    "size": [
+      776,
+      494
+    ],
+    "sha256": "be165f14251145a7b034eae38aff7341b407172dd6f8513db457f7ad2791adcb"
+  },
+  {
+    "id": "bootstrap",
+    "path": "palette-study/rasters/bootstrap-solid.png",
+    "kind": "real-authored-css",
+    "size": [
+      1000,
+      800
+    ],
+    "sha256": "d33466fa8f8e8bb638df20bb7594212e4658dea6eee245d08894eb2554af7084"
+  },
+  {
+    "id": "pico",
+    "path": "palette-study/rasters/pico-outline.png",
+    "kind": "real-authored-css",
+    "size": [
+      1000,
+      800
+    ],
+    "sha256": "632571ac2ad9b408a34ee3793bdfe26ac5423ae4e81985bdf6bf32af92987268"
+  },
+  {
+    "id": "stacked",
+    "path": "palette-study/rasters/stacked.png",
+    "kind": "real-chart",
+    "size": [
+      692,
+      395
+    ],
+    "sha256": "6575b82377d7391d872ce298f1e136133a4e2c70a579d88b12f7fb06beb4e5c2"
+  },
+  {
+    "id": "swatches",
+    "path": "palette-study/rasters/swatches.png",
+    "kind": "real-swatches",
+    "size": [
+      610,
+      410
+    ],
+    "sha256": "af4f95ee800f7a310c2c2f09e98e0560cb86201fe315813cf87900011bf91f41"
+  },
+  {
+    "id": "dither",
+    "path": "palette-study/rasters/dither.png",
+    "kind": "real-test-chart",
+    "size": [
+      258,
+      200
+    ],
+    "sha256": "2eeb8a7552a100626708727946a7c043f253b7c69c8baacffc6f1cc8cc697ddb"
+  },
+  {
+    "id": "photo",
+    "path": "palette-study/inputs/photo.jpg",
+    "kind": "real-photo",
+    "size": [
+      1504,
+      2256
+    ],
+    "sha256": "a6a19810cf4bde80ad3344262f1f909872a935af6b173c9d54fea9a95e46f262"
+  },
+  {
+    "id": "w9",
+    "path": "literal-text-study/rasters/fw9.png",
+    "kind": "real-document",
+    "size": [
+      1275,
+      1650
+    ],
+    "sha256": "05ebe549fcd6805423e1757b45b9901bd3d14ccd5d80281c06ce249f05948dda"
+  },
+  {
+    "id": "random-large",
+    "path": "performance-next/random-large.png",
+    "kind": "seeded-control",
+    "size": [
+      1600,
+      1600
+    ],
+    "sha256": "fd384f97c1f25117af6078ae6a2bc393e2fb91c4a2af9b2dd6b9d2d0e7813235"
+  },
+  {
+    "id": "odd",
+    "path": "performance-next/odd.png",
+    "kind": "seeded-control",
+    "size": [
+      1599,
+      1501
+    ],
+    "sha256": "e05b6b983765f2b636d717f512a846c08425bb1805684fddd15b4716d8f8e35e"
+  },
+  {
+    "id": "tiny",
+    "path": "performance-next/tiny.png",
+    "kind": "seeded-control",
+    "size": [
+      2,
+      1
+    ],
+    "sha256": "dad5fda9437ddbdc2ece183b73638639f85064ecd0d83da0110409fe344e5384"
+  },
+  {
+    "id": "thin",
+    "path": "performance-next/thin.png",
+    "kind": "seeded-control",
+    "size": [
+      1,
+      1600
+    ],
+    "sha256": "9ea31f0ccc88958cb5683ace8695d5ce10c10d78cf9febac2eda7f784bc18eee"
+  },
+  {
+    "id": "small",
+    "path": "performance-next/small.png",
+    "kind": "seeded-control",
+    "size": [
+      47,
+      31
+    ],
+    "sha256": "c46501e6970956799f916ce6112b2fa6cca4fa351e95a0bfa7c01404369bc5ca"
+  },
+  {
+    "id": "solid",
+    "path": "performance-next/solid.png",
+    "kind": "seeded-control",
+    "size": [
+      1600,
+      1600
+    ],
+    "sha256": "88550d4e387d20b8299693f9f4857ad61d3e3ce917f9de2e02f7f1a5cc11ca88"
+  }
+]
