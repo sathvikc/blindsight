@@ -39,3 +39,16 @@ python benchmark/native-color-roi/study.py /tmp/color-roi /path/to/blindsight
 [Real query receipt](real.json), [control receipt](controls.json). A second installed replay reproduced all 11 public-source and 13 controlled receipts field-for-field, with repository fixture paths normalized. These are measurement results, not a speed benchmark. No runtime, package metadata, version or dependency changed.
 
 If a direct option is justified after review, keep it native decoded coordinates, reuse the existing normalized crop-edge and source-size rules, retain crop-local boxes plus original source dimensions/actual bounds, and define the fraction denominator as the measured ROI. No new detector is needed, and the safe manual export remains valid.
+
+
+## Direct crop, 0.34.0
+
+The reviewed implementation adds an optional native crop, not a detector. Its results on all 19 measurable cases match the existing manual crop and independent masks **exactly**, and all five abstention controls are unchanged. Default whole-image outputs remain equal. No source caps were widened.
+
+After preparing the frozen sources using the baseline study, install the 0.33.1 and 0.34.0 wheels in separate target directories with the pinned dependencies available to the interpreter. Run:
+
+```sh
+python benchmark/native-color-roi/verify_direct.py /tmp/color-roi /path/to/blindsight /tmp/before /tmp/after /tmp/direct.json
+```
+
+The script compares actual installed Python, CLI, legacy MCP and both structured MCP modes (including JSON-only schema validation). It checks the old and new whole-image results and the new cropped result against the frozen manual-crop receipts, including exact boxes and denominator. [Complete direct query receipt](direct.json). [Version evidence](../../evidence/releases/0.34.0.md).
