@@ -12,6 +12,8 @@ from __future__ import annotations
 
 import base64
 import binascii
+from email.errors import (FirstHeaderLineIsContinuationDefect, InvalidHeaderDefect,
+                          MissingHeaderBodySeparatorDefect)
 import http.client
 import json
 import os
@@ -573,6 +575,13 @@ def _declared_length(headers, url: str) -> int | None:
 def _fetch_url(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "blindsight-mcp"})
     with urllib.request.urlopen(request, timeout=_FETCH_TIMEOUT) as resp:
+        # HTTPMessage uses the email parser. A structurally broken header can
+        # hide declared framing from get_all(); MIME-body defects alone are
+        # irrelevant to this header-only parser.
+        if any(isinstance(defect, (FirstHeaderLineIsContinuationDefect,
+                                   InvalidHeaderDefect, MissingHeaderBodySeparatorDefect))
+               for defect in resp.headers.defects):
+            raise SourceError("malformed HTTP image response headers")
         length = _declared_length(resp.headers, url)
         transfer = [part.strip().lower()
                     for header in resp.headers.get_all("Transfer-Encoding", [])
@@ -608,9 +617,23 @@ def _decode_base64(payload: str) -> bytes:
 
 
 def _mime_token(value: str) -> bool:
-    # MIME tokens exclude control characters, space and RFC 2045 tspecials.
-    return bool(value) and all(33 <= ord(char) <= 126 and char not in '()<>@,;:\\"/[]?='
-                               for char in value)
+    # Intersection of MIME tokens and RFC 2397's URL characters.
+    # Escaped octets stay opaque; no percent-decoding of metadata.
+    if not value:
+        return False
+    i = 0
+    while i < len(value):
+        char = value[i]
+        if char == "%":
+            escaped = value[i + 1:i + 3]
+            if len(escaped) != 2 or any(c not in "0123456789abcdefABCDEF" for c in escaped):
+                return False
+            i += 3
+        elif char.isascii() and (char.isalnum() or char in "-_.!~*'&+$"):
+            i += 1
+        else:
+            return False
+    return True
 
 
 def _data_uri_payload(source: str) -> bytes:
