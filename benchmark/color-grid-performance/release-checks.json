@@ -1,0 +1,723 @@
+{
+  "version": "0.41.4",
+  "base": "bc781ad3f213e3c0bf9014145fe7a3d6a352199c",
+  "source": "829532d01c35cd2ef00f759eb3d3e4e6bbe848aa",
+  "source_tree": "fbfa19ac4756297b352847aa6c826b94ac892089",
+  "metadata_pinned_tree": "43063206d70f717590b29bf4ce57801085946d98",
+  "tests": {
+    "tests": 2351,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "focused_tests": 36,
+  "coverage": {
+    "covered_lines": 6343,
+    "num_statements": 6727,
+    "percent_covered": 92.71950838454327,
+    "percent_covered_display": "92.72",
+    "missing_lines": 384,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.29166047272187,
+    "percent_statements_covered_display": "94.29",
+    "num_branches": 2874,
+    "num_partial_branches": 289,
+    "covered_branches": 2559,
+    "missing_branches": 315,
+    "percent_branches_covered": 89.03966597077245,
+    "percent_branches_covered_display": "89.04"
+  },
+  "colors_coverage": {
+    "covered_lines": 104,
+    "num_statements": 105,
+    "percent_covered": 97.74436090225564,
+    "percent_covered_display": "97.74",
+    "missing_lines": 1,
+    "excluded_lines": 0,
+    "percent_statements_covered": 99.04761904761905,
+    "percent_statements_covered_display": "99.05",
+    "num_branches": 28,
+    "num_partial_branches": 2,
+    "covered_branches": 26,
+    "missing_branches": 2,
+    "percent_branches_covered": 92.85714285714286,
+    "percent_branches_covered_display": "92.86"
+  },
+  "strict_changed_line_gate": true,
+  "coverage_gate_self_tests": 11,
+  "runtime_files": 49,
+  "changed_runtime_files": [
+    "blindsight/__init__.py",
+    "blindsight/modules/colors.py"
+  ],
+  "dependencies_unchanged": true,
+  "installed_distribution_pass": true,
+  "pip_check_all_three": true,
+  "archives": {
+    "blindsight-0.41.4.tar.gz": {
+      "bytes": 312895,
+      "sha256": "b9f294aeb256194b577dfdfced4e8d866a25f02d01bef120b4aa354963488a7d"
+    },
+    "blindsight-0.41.4-py3-none-any.whl": {
+      "bytes": 184447,
+      "sha256": "f5abb7b04f02fd3e129f3dac50e08e62b0f987c4efac11e20891ad1364be2cf6"
+    }
+  },
+  "build": {
+    "setuptools": "84.2.1",
+    "source_date_epoch": 1798560000,
+    "isolation": true
+  },
+  "readme_pins_checked": 33,
+  "prior_plans": {
+    "base": {
+      "plans": 8,
+      "deps": {
+        "numpy": "2.5.5",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": null
+      },
+      "five_transport_paths": true,
+      "exact": true
+    },
+    "ocr": {
+      "plans": 8,
+      "deps": {
+        "numpy": "2.6.0",
+        "Pillow": "13.0.0",
+        "opencv-python": "4.14.0.94",
+        "pytesseract": "0.3.13"
+      },
+      "five_transport_paths": true,
+      "exact": true
+    }
+  },
+  "prior_failure_controls_equal": true,
+  "all17_tool_schemas_ns_unchanged": true,
+  "all17_installed_color_five_transport_equal": true,
+  "installed_pair_rows": 204,
+  "installed_pair_exact_json_text": true,
+  "installed_pair": {
+    "alpha/color": {
+      "baseline": {
+        "median": 38.833267,
+        "min": 32.310759,
+        "max": 40.522922
+      },
+      "candidate": {
+        "median": 21.366664,
+        "min": 20.576343,
+        "max": 23.884107
+      }
+    },
+    "alpha/visual": {
+      "baseline": {
+        "median": 60.065092,
+        "min": 55.670027,
+        "max": 60.43174
+      },
+      "candidate": {
+        "median": 48.446338,
+        "min": 45.316589,
+        "max": 49.235938
+      }
+    },
+    "bootstrap/color": {
+      "baseline": {
+        "median": 60.741195,
+        "min": 58.879614,
+        "max": 62.380108
+      },
+      "candidate": {
+        "median": 29.58025,
+        "min": 28.755577,
+        "max": 34.977983
+      }
+    },
+    "bootstrap/visual": {
+      "baseline": {
+        "median": 104.731666,
+        "min": 87.007701,
+        "max": 205.034801
+      },
+      "candidate": {
+        "median": 72.891746,
+        "min": 68.451358,
+        "max": 77.09746
+      }
+    },
+    "cdc/color": {
+      "baseline": {
+        "median": 132.079494,
+        "min": 107.877434,
+        "max": 133.203593
+      },
+      "candidate": {
+        "median": 83.798329,
+        "min": 78.537534,
+        "max": 117.09307
+      }
+    },
+    "cdc/visual": {
+      "baseline": {
+        "median": 198.900275,
+        "min": 191.262963,
+        "max": 237.647396
+      },
+      "candidate": {
+        "median": 174.675984,
+        "min": 167.413398,
+        "max": 182.229057
+      }
+    },
+    "chart/color": {
+      "baseline": {
+        "median": 14.01801,
+        "min": 13.705688,
+        "max": 16.44655
+      },
+      "candidate": {
+        "median": 11.218381,
+        "min": 11.160884,
+        "max": 12.277
+      }
+    },
+    "chart/visual": {
+      "baseline": {
+        "median": 41.598235,
+        "min": 35.904676,
+        "max": 46.695091
+      },
+      "candidate": {
+        "median": 37.949887,
+        "min": 35.603078,
+        "max": 44.148626
+      }
+    },
+    "dither/color": {
+      "baseline": {
+        "median": 24.604577,
+        "min": 24.413253,
+        "max": 30.080805
+      },
+      "candidate": {
+        "median": 23.400632,
+        "min": 21.791987,
+        "max": 23.980401
+      }
+    },
+    "dither/visual": {
+      "baseline": {
+        "median": 71.690733,
+        "min": 68.282224,
+        "max": 82.985352
+      },
+      "candidate": {
+        "median": 111.039648,
+        "min": 69.812008,
+        "max": 118.817188
+      }
+    },
+    "gnome/color": {
+      "baseline": {
+        "median": 30.779288,
+        "min": 29.4244,
+        "max": 35.312768
+      },
+      "candidate": {
+        "median": 26.119014,
+        "min": 23.424925,
+        "max": 27.50208
+      }
+    },
+    "gnome/visual": {
+      "baseline": {
+        "median": 56.667645,
+        "min": 56.037342,
+        "max": 63.273478
+      },
+      "candidate": {
+        "median": 48.045945,
+        "min": 47.333208,
+        "max": 49.934996
+      }
+    },
+    "odd/color": {
+      "baseline": {
+        "median": 143.810902,
+        "min": 140.493403,
+        "max": 180.346889
+      },
+      "candidate": {
+        "median": 141.397719,
+        "min": 122.581057,
+        "max": 144.311369
+      }
+    },
+    "odd/visual": {
+      "baseline": {
+        "median": 821.328761,
+        "min": 776.21156,
+        "max": 827.367077
+      },
+      "candidate": {
+        "median": 695.333917,
+        "min": 671.808113,
+        "max": 701.438112
+      }
+    },
+    "photo/color": {
+      "baseline": {
+        "median": 172.420307,
+        "min": 164.34031,
+        "max": 181.059534
+      },
+      "candidate": {
+        "median": 196.502427,
+        "min": 160.937155,
+        "max": 214.022969
+      }
+    },
+    "photo/visual": {
+      "baseline": {
+        "median": 444.184269,
+        "min": 392.20697,
+        "max": 533.996465
+      },
+      "candidate": {
+        "median": 329.625009,
+        "min": 302.870969,
+        "max": 339.362599
+      }
+    },
+    "pico/color": {
+      "baseline": {
+        "median": 52.624381,
+        "min": 51.211295,
+        "max": 56.89394
+      },
+      "candidate": {
+        "median": 29.013059,
+        "min": 28.90607,
+        "max": 44.056839
+      }
+    },
+    "pico/visual": {
+      "baseline": {
+        "median": 86.274615,
+        "min": 83.983227,
+        "max": 146.300564
+      },
+      "candidate": {
+        "median": 63.618218,
+        "min": 60.177849,
+        "max": 66.551697
+      }
+    },
+    "random-large/color": {
+      "baseline": {
+        "median": 158.344084,
+        "min": 151.648302,
+        "max": 163.630045
+      },
+      "candidate": {
+        "median": 132.187785,
+        "min": 126.924887,
+        "max": 142.936304
+      }
+    },
+    "random-large/visual": {
+      "baseline": {
+        "median": 842.288522,
+        "min": 842.263005,
+        "max": 938.720121
+      },
+      "candidate": {
+        "median": 915.743519,
+        "min": 777.427252,
+        "max": 1057.643464
+      }
+    },
+    "small/color": {
+      "baseline": {
+        "median": 1.488827,
+        "min": 1.461967,
+        "max": 1.730395
+      },
+      "candidate": {
+        "median": 1.88845,
+        "min": 1.630368,
+        "max": 1.896031
+      }
+    },
+    "small/visual": {
+      "baseline": {
+        "median": 4.37128,
+        "min": 3.864689,
+        "max": 6.867982
+      },
+      "candidate": {
+        "median": 4.049824,
+        "min": 3.831341,
+        "max": 4.463398
+      }
+    },
+    "solid/color": {
+      "baseline": {
+        "median": 178.526848,
+        "min": 168.798875,
+        "max": 309.999005
+      },
+      "candidate": {
+        "median": 103.052582,
+        "min": 102.766558,
+        "max": 108.491176
+      }
+    },
+    "solid/visual": {
+      "baseline": {
+        "median": 221.933041,
+        "min": 210.939051,
+        "max": 298.870727
+      },
+      "candidate": {
+        "median": 142.062137,
+        "min": 135.843347,
+        "max": 145.450184
+      }
+    },
+    "stacked/color": {
+      "baseline": {
+        "median": 27.799643,
+        "min": 27.797841,
+        "max": 28.667681
+      },
+      "candidate": {
+        "median": 14.106473,
+        "min": 12.838153,
+        "max": 16.332243
+      }
+    },
+    "stacked/visual": {
+      "baseline": {
+        "median": 52.718765,
+        "min": 41.592452,
+        "max": 60.054862
+      },
+      "candidate": {
+        "median": 36.84982,
+        "min": 30.394581,
+        "max": 36.871403
+      }
+    },
+    "swatches/color": {
+      "baseline": {
+        "median": 15.736058,
+        "min": 15.259663,
+        "max": 18.729617
+      },
+      "candidate": {
+        "median": 13.993986,
+        "min": 13.724087,
+        "max": 14.595057
+      }
+    },
+    "swatches/visual": {
+      "baseline": {
+        "median": 40.508545,
+        "min": 40.414064,
+        "max": 45.589377
+      },
+      "candidate": {
+        "median": 39.545953,
+        "min": 37.211221,
+        "max": 45.862452
+      }
+    },
+    "thin/color": {
+      "baseline": {
+        "median": 0.836631,
+        "min": 0.721289,
+        "max": 1.265586
+      },
+      "candidate": {
+        "median": 0.98439,
+        "min": 0.746597,
+        "max": 1.218186
+      }
+    },
+    "thin/visual": {
+      "baseline": {
+        "median": 3.135047,
+        "min": 2.528739,
+        "max": 3.415013
+      },
+      "candidate": {
+        "median": 6.824028,
+        "min": 4.122032,
+        "max": 17.448678
+      }
+    },
+    "tiny/color": {
+      "baseline": {
+        "median": 0.497558,
+        "min": 0.327265,
+        "max": 0.585529
+      },
+      "candidate": {
+        "median": 0.31018,
+        "min": 0.287426,
+        "max": 0.468465
+      }
+    },
+    "tiny/visual": {
+      "baseline": {
+        "median": 0.868408,
+        "min": 0.68798,
+        "max": 1.51729
+      },
+      "candidate": {
+        "median": 0.558147,
+        "min": 0.552589,
+        "max": 0.779705
+      }
+    },
+    "w9/color": {
+      "baseline": {
+        "median": 193.465931,
+        "min": 180.93208,
+        "max": 193.717664
+      },
+      "candidate": {
+        "median": 128.280157,
+        "min": 119.707249,
+        "max": 241.686639
+      }
+    },
+    "w9/visual": {
+      "baseline": {
+        "median": 358.67008,
+        "min": 343.697089,
+        "max": 396.620764
+      },
+      "candidate": {
+        "median": 264.31499,
+        "min": 248.689797,
+        "max": 300.755189
+      }
+    }
+  },
+  "adverse_repeat_rows": 224,
+  "adverse_repeat_exact_json_text": true,
+  "adverse_repeat": {
+    "dither/visual": {
+      "baseline": {
+        "median": 82.5889035,
+        "min": 63.202249,
+        "max": 171.855422,
+        "stage_medians": {
+          "load_context": 1.5520960000000001,
+          "stats": 0.5978815,
+          "colors": 26.033741499999998,
+          "regions": 42.354363,
+          "structure": 6.117424,
+          "shapes": 0.4800215
+        }
+      },
+      "candidate": {
+        "median": 83.8689765,
+        "min": 64.771356,
+        "max": 278.307717,
+        "stage_medians": {
+          "load_context": 1.709399,
+          "stats": 0.656258,
+          "colors": 26.881873499999998,
+          "regions": 44.142863500000004,
+          "structure": 6.7752645000000005,
+          "shapes": 0.4370825
+        }
+      }
+    },
+    "photo/color": {
+      "baseline": {
+        "median": 179.1867705,
+        "min": 164.497459,
+        "max": 244.702388,
+        "stage_medians": {
+          "load_context": 120.9469005,
+          "colors": 55.431075
+        }
+      },
+      "candidate": {
+        "median": 180.932628,
+        "min": 154.961812,
+        "max": 341.220588,
+        "stage_medians": {
+          "load_context": 130.052341,
+          "colors": 47.260882
+        }
+      }
+    },
+    "random-large/visual": {
+      "baseline": {
+        "median": 878.202942,
+        "min": 722.71949,
+        "max": 1090.996161,
+        "stage_medians": {
+          "load_context": 95.8388185,
+          "stats": 30.935126500000003,
+          "colors": 53.2164445,
+          "regions": 70.16026500000001,
+          "structure": 578.284067,
+          "shapes": 16.8515085
+        }
+      },
+      "candidate": {
+        "median": 871.1680365,
+        "min": 730.284928,
+        "max": 1013.463111,
+        "stage_medians": {
+          "load_context": 85.629794,
+          "stats": 29.3769425,
+          "colors": 48.473692,
+          "regions": 68.10216,
+          "structure": 602.2395045000001,
+          "shapes": 15.587774
+        }
+      }
+    },
+    "small/color": {
+      "baseline": {
+        "median": 1.542532,
+        "min": 1.403491,
+        "max": 2.033104,
+        "stage_medians": {
+          "load_context": 0.1661915,
+          "colors": 1.3189705
+        }
+      },
+      "candidate": {
+        "median": 1.6454345,
+        "min": 1.363642,
+        "max": 2.312138,
+        "stage_medians": {
+          "load_context": 0.1698065,
+          "colors": 1.3936665000000001
+        }
+      }
+    },
+    "small/visual": {
+      "baseline": {
+        "median": 4.309274,
+        "min": 3.528491,
+        "max": 6.965432,
+        "stage_medians": {
+          "load_context": 0.21365699999999999,
+          "stats": 0.1217055,
+          "colors": 1.5417505,
+          "regions": 1.5824354999999999,
+          "structure": 0.3868285,
+          "shapes": 0.17142449999999998
+        }
+      },
+      "candidate": {
+        "median": 4.263479,
+        "min": 3.573628,
+        "max": 5.000573,
+        "stage_medians": {
+          "load_context": 0.2053545,
+          "stats": 0.12725350000000002,
+          "colors": 1.533343,
+          "regions": 1.624263,
+          "structure": 0.340956,
+          "shapes": 0.151129
+        }
+      }
+    },
+    "thin/color": {
+      "baseline": {
+        "median": 0.7620644999999999,
+        "min": 0.699978,
+        "max": 1.07284,
+        "stage_medians": {
+          "load_context": 0.244648,
+          "colors": 0.5235665
+        }
+      },
+      "candidate": {
+        "median": 0.863981,
+        "min": 0.650104,
+        "max": 2.837226,
+        "stage_medians": {
+          "load_context": 0.256976,
+          "colors": 0.5237765
+        }
+      }
+    },
+    "thin/visual": {
+      "baseline": {
+        "median": 3.503599,
+        "min": 2.968561,
+        "max": 6.757208,
+        "stage_medians": {
+          "load_context": 0.29546249999999996,
+          "stats": 0.117855,
+          "colors": 0.547086,
+          "regions": 1.2919654999999999,
+          "structure": 0.5196155,
+          "shapes": 0.4470825
+        }
+      },
+      "candidate": {
+        "median": 3.3739369999999997,
+        "min": 2.869275,
+        "max": 4.987665,
+        "stage_medians": {
+          "load_context": 0.31992,
+          "stats": 0.1160665,
+          "colors": 0.5586685,
+          "regions": 1.295791,
+          "structure": 0.611667,
+          "shapes": 0.42617700000000003
+        }
+      }
+    }
+  },
+  "older_cv_control": {
+    "opencv": "4.8.0",
+    "numpy": "1.26.4",
+    "Pillow": "10.4.0",
+    "blindsight": "0.41.4",
+    "scalar_control_cases": 700,
+    "max_cell_and_all_bucket_tie": true
+  },
+  "receipt_hashes": {
+    "audit-0.41.4-base.json.gz": "25c5a5d50aad197a575f63b198afdeabb06d67b8c7d505299af5e4d26aa7c5ef",
+    "audit-0.41.4-ocr.json.gz": "c1d077fdf57d6ab5b0f34100b8c66b09f81d7406e2364628f5d160c69129e16c",
+    "color-grid-timing.png": "1b6a6fee080006f58fcf3b71c31339822873884a938253b3a749863f8aa43eca",
+    "default-diagnose.py": "ceb85f31ff97aa1254d6183af8d159c5c7500aba0a5b65da535c3df6ec10b3ce",
+    "default-diagnostic-results.json.gz": "e857463c955320085556bf65632230cbdf6dc12c734f5c509bd7a148abd5da63",
+    "default-first-attempt.log": "63aeddd3ad70cfb43e3b01d9a05adc3096b942ca92cc0d297b85d535257f3426",
+    "default.py": "664708021f53006868f9d59a9f111c63bdeb4e63b416af3956d13d5c12a5dda4",
+    "face-control.json.gz": "261cc71a6433cbb2ac2902b16ec28a83f468ba3ac533f449da2a8eb52ba4369d",
+    "face-control.py": "a6b955ce09d1a7a12a29308f05cd14dae31c367f193b39524cff670b01a100d2",
+    "failures-0.41.4.json.gz": "00d1157bcb97f1fceba438aefe1f43b93440f9770f5bccd87a88ca56152aae82",
+    "installed-adverse-results.json.gz": "e5b2f0aff74436116a9feec406eca43c15350c5d9f8340359286171505e93387",
+    "installed-adverse.py": "63bc6bb9212304b4c3808162a226e82879a30b9279caf1594524f1e8da46f52e",
+    "installed-pair-results.json.gz": "5bb905e3fb8be7a8562729d277249a07f22b94e5d0dbd96faa72b8a31b389ac9",
+    "installed-pair.py": "704b8504ec41b07e3d5e3a1c88c325b178c6950310e73bd70e59267c728e44a1",
+    "installed-transport-results.json.gz": "09e19fde682c8fc9a0e82eb20dc6777504060644c4d688a0e0ed2afab2228ec8",
+    "installed-transport.py": "27a73c3ac340f0a551218846d5979c9c80a0cc2ade0c1d9c4b49daffd59256e9",
+    "manifest.json": "a389f518c7e996b9dd8163ca6ecbf1183d66dfd2bffe44294348725ceebaa0ab",
+    "measure.py": "c54774601554b16f08415c51ee07903c70163ec6883fcb6a413460beee550bbe",
+    "memory.json.gz": "ce4b735c13671a51ead6e3a262eaf380bbfd94584e1b86c58836b2f979803f21",
+    "memory.py": "f2bc92092dab3005f95ca2d8f82478ef0a1174a6f940a183a86f595109d68710",
+    "old-cv-control.py": "05071854205f3e418d50b2591f087ef6ced8075b4c07730f704fca4410047175",
+    "old-cv-results.json": "70f3e9e0cfdaaa378311df206afefa0ea577d7b46a5f042c8b23d688869ddac9",
+    "protocol.md": "93b6f4165fa530202fcdf21932cbde3ec5be2e361e9b73c7caaf8e7d041b5ceb",
+    "results.json.gz": "72a0dba9af5ca7c8b709959f9f9ece0bd94ae2f8793507914add3f61e86c83c6",
+    "summary.json": "219ee6f9f3a0527b65eab1aee5a095f4c2f5481cd01c3ad0685a487d205c152b"
+  }
+}
