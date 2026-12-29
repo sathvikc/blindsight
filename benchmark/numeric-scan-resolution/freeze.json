@@ -1,0 +1,313 @@
+{
+  "source_url": "https://www2.census.gov/econ/bps/Customer%20Request/Scanned%20PDFs%20by%20State%20and%20MSA/State_Annual%201969.pdf",
+  "pdf_sha256": "4402aa0360441f5000ed346b72f833ed264bc02ca09ca97458dd03005590148b",
+  "page": 1,
+  "master_size": [
+    2550,
+    3300
+  ],
+  "numeric_targets": [
+    {
+      "row": "US",
+      "column": "total",
+      "printed": "1 352 372",
+      "box": [
+        872,
+        761,
+        1053,
+        789
+      ]
+    },
+    {
+      "row": "US",
+      "column": "one-unit",
+      "printed": "624 767",
+      "box": [
+        1255,
+        767,
+        1407,
+        793
+      ]
+    },
+    {
+      "row": "US",
+      "column": "three-four-units",
+      "printed": "40 495",
+      "box": [
+        1577,
+        771,
+        1725,
+        797
+      ]
+    },
+    {
+      "row": "US",
+      "column": "public",
+      "printed": "30 043",
+      "box": [
+        1892,
+        773,
+        2025,
+        801
+      ]
+    },
+    {
+      "row": "Maine",
+      "column": "total",
+      "printed": "2 911",
+      "box": [
+        870,
+        1028,
+        1052,
+        1052
+      ]
+    },
+    {
+      "row": "Maine",
+      "column": "one-unit",
+      "printed": "2 248",
+      "box": [
+        1253,
+        1032,
+        1405,
+        1056
+      ]
+    },
+    {
+      "row": "Maine",
+      "column": "three-four-units",
+      "printed": "42",
+      "box": [
+        1575,
+        1037,
+        1723,
+        1060
+      ]
+    },
+    {
+      "row": "Maine",
+      "column": "public",
+      "printed": "-",
+      "box": [
+        1891,
+        1047,
+        2025,
+        1060
+      ]
+    },
+    {
+      "row": "Ohio",
+      "column": "total",
+      "printed": "58 489",
+      "box": [
+        867,
+        1423,
+        1048,
+        1448
+      ]
+    },
+    {
+      "row": "Ohio",
+      "column": "one-unit",
+      "printed": "26 909",
+      "box": [
+        1250,
+        1427,
+        1401,
+        1453
+      ]
+    },
+    {
+      "row": "Ohio",
+      "column": "three-four-units",
+      "printed": "1 885",
+      "box": [
+        1570,
+        1431,
+        1719,
+        1456
+      ]
+    },
+    {
+      "row": "Ohio",
+      "column": "public",
+      "printed": "162",
+      "box": [
+        1887,
+        1435,
+        2020,
+        1461
+      ]
+    },
+    {
+      "row": "Texas",
+      "column": "total",
+      "printed": "94 185",
+      "box": [
+        857,
+        2428,
+        1036,
+        2452
+      ]
+    },
+    {
+      "row": "Texas",
+      "column": "one-unit",
+      "printed": "33 246",
+      "box": [
+        1239,
+        2430,
+        1390,
+        2455
+      ]
+    },
+    {
+      "row": "Texas",
+      "column": "three-four-units",
+      "printed": "1 640",
+      "box": [
+        1560,
+        2435,
+        1708,
+        2458
+      ]
+    },
+    {
+      "row": "Texas",
+      "column": "public",
+      "printed": "1 996",
+      "box": [
+        1875,
+        2437,
+        2008,
+        2462
+      ]
+    },
+    {
+      "row": "California",
+      "column": "total",
+      "printed": "184 864",
+      "box": [
+        857,
+        2878,
+        1035,
+        2903
+      ]
+    },
+    {
+      "row": "California",
+      "column": "one-unit",
+      "printed": "80 107",
+      "box": [
+        1237,
+        2881,
+        1389,
+        2906
+      ]
+    },
+    {
+      "row": "California",
+      "column": "three-four-units",
+      "printed": "12 313",
+      "box": [
+        1560,
+        2884,
+        1708,
+        2909
+      ]
+    },
+    {
+      "row": "California",
+      "column": "public",
+      "printed": "421",
+      "box": [
+        1875,
+        2888,
+        2008,
+        2912
+      ]
+    },
+    {
+      "row": "Alaska",
+      "column": "total",
+      "printed": "1 534",
+      "box": [
+        857,
+        2904,
+        1037,
+        2929
+      ]
+    },
+    {
+      "row": "Alaska",
+      "column": "one-unit",
+      "printed": "648",
+      "box": [
+        1238,
+        2908,
+        1389,
+        2931
+      ]
+    },
+    {
+      "row": "Alaska",
+      "column": "three-four-units",
+      "printed": "388",
+      "box": [
+        1560,
+        2911,
+        1708,
+        2935
+      ]
+    },
+    {
+      "row": "Alaska",
+      "column": "public",
+      "printed": "16",
+      "box": [
+        1875,
+        2914,
+        2008,
+        2939
+      ]
+    }
+  ],
+  "negative_boxes": [
+    [
+      50,
+      150,
+      150,
+      250
+    ],
+    [
+      2350,
+      800,
+      2440,
+      900
+    ],
+    [
+      150,
+      2200,
+      250,
+      2300
+    ]
+  ],
+  "methods": [
+    "full default 80",
+    "full expanded 2000",
+    "manual isolated cell crop current OCR",
+    "manual isolated cell crop with explicit Tesseract PSM7 evaluation only"
+  ],
+  "resolutions": [
+    "native 300dpi direct render",
+    "160dpi direct render",
+    "160dpi bicubic to native dimensions"
+  ],
+  "raster_hashes": {
+    "page1-300.png": "9075bfc2027d27788d892b33d0da83cf3379d734ae40e3bdb410725275516890",
+    "page1-160.png": "96e5aa849ee8f843af9eab23f34248bc4aa20314b01ec324bf0f16ed25723de6",
+    "page1-160-bicubic.png": "268d904942e1303cf3369fbc9be10ce49da0f69f6ca47382475485f44fb99fe1"
+  },
+  "score_policy": "Select full-image OCR words whose reported centers fall inside literal cell box, sort by x. For manual isolated crop use all OCR text tokens. Numeric exact requires every whitespace-delimited token entirely ASCII digits and all digits concatenated exactly equal printed digits (literal thousands spaces are accepted as separate tokens). No other punctuation stripped; dash exact only literal -; empty = missing; all else wrong-or-fragment. Report exact single token and exact grouped distinct. Blank controls record any nonempty text. No numeric reconstruction beyond fixed cell annotations; no tuning.",
+  "source_render": "Poppler 26.05.0 pdftoppm direct 160/300dpi. Bicubic RGB resize of 160dpi same raster to 2550x3300; no new source data. Native embedded scan 300dpi."
+}
