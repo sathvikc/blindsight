@@ -1,0 +1,92 @@
+[
+  {
+    "image": "title.png",
+    "word_count": 17,
+    "word_boxes_count": 17,
+    "word_boxes_truncated": false,
+    "confidence": 80.2,
+    "ocr_pass": "original",
+    "text_sha256": "5b56f6cb7c3a1c13e36ae7f0f3c6816f6876a28aa107b5527b4e94858a361778",
+    "line_boxes_sha256": "be7208c8ed3d207de4e32fc24eab393ec4d3b0bbf4e09a988af89a35a793ceed"
+  },
+  {
+    "image": "columns.png",
+    "word_count": 1232,
+    "word_boxes_count": 1232,
+    "word_boxes_truncated": false,
+    "confidence": 93.3,
+    "ocr_pass": "original",
+    "text_sha256": "e7533861949a8e67d0d8dc43009cb99465fd98536806aecd4fb51bd795755d75",
+    "line_boxes_sha256": "b4f67dbfe83cfe3e3c285e4fd5dd0dd788dd6a9149d4c467a3b5559b77659657"
+  },
+  {
+    "image": "cotton-table.png",
+    "word_count": 738,
+    "word_boxes_count": 738,
+    "word_boxes_truncated": false,
+    "confidence": 83.0,
+    "ocr_pass": "original",
+    "text_sha256": "929f7c51b4a6661a46b0085f5a3bf57e8fbcc360a34967086226c0cb69d2e3ff",
+    "line_boxes_sha256": "c3ca879e2571273a910c54d5aa4d1b344d4223cb0463834682c0587667e6abfd"
+  },
+  {
+    "image": "cotton-table-crop.png",
+    "word_count": 202,
+    "word_boxes_count": 202,
+    "word_boxes_truncated": false,
+    "confidence": 76.8,
+    "ocr_pass": "original",
+    "text_sha256": "a2a1a5876fd8702a2c3ca9447efd8ec2d1fc5085d274d2ec13e32e6d53b33b86",
+    "line_boxes_sha256": "f29caa25cf4df9aadfeba44b3c6bbd9d661e8850bd640eff974ac5d1cf2ffeaa"
+  },
+  {
+    "image": "county-table.png",
+    "word_count": 1232,
+    "word_boxes_count": 1232,
+    "word_boxes_truncated": false,
+    "confidence": 60.3,
+    "ocr_pass": "binarized",
+    "text_sha256": "d8adbb34b79d3d24073296bf906772e4284dafff145c01447ae14003440be337",
+    "line_boxes_sha256": "6b2d1b5fc391d44ee5418893469d51ead5c903d241aeff65b896d0ca488d5c94"
+  },
+  {
+    "image": "general-form.png",
+    "word_count": 931,
+    "word_boxes_count": 931,
+    "word_boxes_truncated": false,
+    "confidence": 63.7,
+    "ocr_pass": "binarized",
+    "text_sha256": "1a899409f536a3d37e44aef44fa92832fc7c0bfb3654592a1d04aac687b2fb6e",
+    "line_boxes_sha256": "8439898fb39cb88d88951a2ac1c35554179085af8c87375af35bbdf18619fd60"
+  },
+  {
+    "image": "plantation-form.png",
+    "word_count": 198,
+    "word_boxes_count": 198,
+    "word_boxes_truncated": false,
+    "confidence": 47.2,
+    "ocr_pass": "binarized",
+    "text_sha256": "8414aa1835561915d6addd61e53a813416212a748320ff835a2118553356e0f7",
+    "line_boxes_sha256": "bf1b9abc0aed06def4f854a46698e73e9f5f56444fd7f7f4e50e68729c36d705"
+  },
+  {
+    "image": "paper-margin.png",
+    "word_count": 0,
+    "word_boxes_count": 0,
+    "word_boxes_truncated": false,
+    "confidence": null,
+    "ocr_pass": "original",
+    "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "line_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "image": "blank-grid.png",
+    "word_count": 0,
+    "word_boxes_count": 0,
+    "word_boxes_truncated": false,
+    "confidence": null,
+    "ocr_pass": "original",
+    "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "line_boxes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  }
+]
