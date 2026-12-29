@@ -1,0 +1,158 @@
+{
+  "version": "0.44.0",
+  "base": "da8ef4401fecf97ad5dda24c89e9091817b21e39",
+  "source": "2ca8bdf20fc9b729a524769907320ac29c182060",
+  "source_tree": "05ac704c4b76ec820904d5cd6b42a253cfefa070",
+  "metadata_pinned_tree": "382b590d5f64ad5152c3316afdf3a6187e3e2ed4",
+  "tests": {
+    "tests": 2443,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "warnings": 17,
+  "focused_new_tests": 13,
+  "coverage": {
+    "covered_lines": 6537,
+    "num_statements": 6921,
+    "percent_covered": 92.92151898734177,
+    "percent_covered_display": "92.92",
+    "missing_lines": 384,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.45166883398353,
+    "percent_statements_covered_display": "94.45",
+    "num_branches": 2954,
+    "num_partial_branches": 289,
+    "covered_branches": 2639,
+    "missing_branches": 315,
+    "percent_branches_covered": 89.33649289099526,
+    "percent_branches_covered_display": "89.34"
+  },
+  "strict_changed_line_gate": true,
+  "coverage_gate_self_tests": 11,
+  "runtime_files": 49,
+  "changed_runtime_files": [
+    "blindsight/__init__.py",
+    "blindsight/cli.py",
+    "blindsight/mcp_schemas.py",
+    "blindsight/mcp_server.py",
+    "blindsight/pixel_changes.py"
+  ],
+  "dependencies_unchanged": true,
+  "mcp_other_17_tool_definitions_exact": true,
+  "mcp_compare_pixel_changes_single_additive_property_and_method_enum": true,
+  "installed_distribution_pass": true,
+  "pip_check": true,
+  "freeze_pairs": 126,
+  "freeze_threshold_geometry_checks": 1008,
+  "freeze_crop_plans": 108,
+  "mask_integer_controls": 384,
+  "fresh_mask_processes": 60,
+  "installed_full_plans": 126,
+  "installed_full_result_checks": 1260,
+  "installed_crop_plans": 108,
+  "installed_crop_result_checks": 972,
+  "installed_extra_full_and_crop_independent_payload_sha256_geometry_checks": 990,
+  "installed_five_transport_plans": 16,
+  "installed_five_transport_results": 80,
+  "installed_invalid_and_unrelated_before_io_ping_three_protocols": true,
+  "archives": {
+    "blindsight-0.44.0-py3-none-any.whl": {
+      "bytes": 189279,
+      "sha256": "e7e48b3e0b65587ef03047aec60f77331415f03611ff873788e28cff8adade4e"
+    },
+    "blindsight-0.44.0.tar.gz": {
+      "bytes": 328798,
+      "sha256": "0fa5bdb02d9e77c405824904a4009fa2380861d90da55da6ce3dc7620b4e8cf1"
+    }
+  },
+  "build": {
+    "setuptools": "84.2.1",
+    "source_date_epoch": 1798575600,
+    "Python": "3.12.16"
+  },
+  "installed_environment": {
+    "numpy": "2.6.0",
+    "Pillow": "13.0.0",
+    "opencv-python": "4.14.0.94"
+  },
+  "pinned_README_links_checked": 32,
+  "sdist_members": 151,
+  "evidence_excluded_from_archives": true,
+  "evidence_sha256": {
+    "LICENSE-sakura.txt": "2b225c797073b287572ceefd27af71cf209d413c90938ddc87b5cb58b8e69209",
+    "LICENSE-simple.txt": "1ef4fc06668c7a5158662e118b3c56ab8ef3cadfb69e6056a58c03c094e15290",
+    "LICENSE-water.md": "c735ac00393aaf00f7196482f728a9d3ff7ac401b241df67b16ea91dd45b76e8",
+    "capture-freeze-initial.json": "9aa3a705e8ed40433b1b9b65356aa60d7ce396278eb1accb8c0055332860193f",
+    "capture.py": "3896a4238f2f6bb7198a5212762ebb98525ccc35420107f4f9726c8bbbb3cf5f",
+    "check-installed-geometry.py": "1d28af04ef23351b26b38f5539962ee5180dae1ad43d633242380bea5b789392",
+    "encode.py": "070a28685940292225b748be972ed23ae0143fbb74bb1166c160bbe1661048e2",
+    "encoded-freeze.json": "ec9e4616b7bff60ad4483f17136e43e283fc6ae7fe8cfe7b975fd78ac565acdd",
+    "freeze.json": "562eef730820ab2987f9ae7d452d056e73f43ab2d9f6ae27a5f20fedfac79b27",
+    "installed-crop-results-sakura.json.gz": "10d35eb149e5bd31c5429faa762615f2311ea7c22aba76b095df45b9b18e29fd",
+    "installed-crop-results-simple.json.gz": "d1bd75022065b578b7ceaadffc5838db64d9542be4c0baefc086316e57cb1e6c",
+    "installed-crop-results-water.json.gz": "0b36dc4a0c0db23a7ffeb0efe49d327b5e09cc4a446a4a44d547261033ca595a",
+    "installed-geometry-checks-sakura.json.gz": "e4dc35a932fb1a2a579fc753f80a01e13f0cfc8000dac69df17136c5748bb7a1",
+    "installed-geometry-checks-simple.json.gz": "b5ca5df890812ca0eb868f1d2f580b924e8e37309f91d85059f53bbd43b24cf5",
+    "installed-geometry-checks-water.json.gz": "d8a690ffe83e32e73affb201bbed3129c14bb0400e4148bffad3f117a323a22b",
+    "installed-results-sakura.json.gz": "b24d7966e483da4238735f4ba6c6742e4248d9c6152aecde2fe58535f11256b4",
+    "installed-results-simple.json.gz": "f907ba57163b62fca1817e79b209e38c773bf9768400ef0d9fca5c22142e3cb2",
+    "installed-results-water.json.gz": "88a9918fdb1abab7480a559e6ba066d8aa20845a99c21e5559962a01425267a9",
+    "installed-transport-results.json.gz": "3a4beb7a0a13e8db94fe4e8f15f888a9e82b470dd93aac813d3bcd37a01bc5b9",
+    "installed.py": "64d5d884219ff19e96c7d0f00ab0bfe9d486c282f3488040b88266731d64dd1b",
+    "make-proof.py": "48384fdb89178c8b3091070b92664dd508d3b63fc3d5ba20abd4937abe208616",
+    "mask-stress.py": "2ba237867acc41ffbfacc93be477ee2f240d46fd03605f1285264023f678518a",
+    "mask-timing-results.json.gz": "9cb6a255ba2f97965ef24f97d2d2b6037f581fdf0e6f23b8214f8b3ec1dfa481",
+    "mask-timing.py": "e37118c0824a3f01a8ff3b5e5853bc5a6f73d9dc0244ac422246939388a7f7f5",
+    "measure.py": "f4c8bf1c97b18db84280a7fab2eb4bbaa3a04919aff5c03b9a589cb42f330d93",
+    "proof.png": "f8211c23877d2262287f84be12f1c4b710753bdc85839ff62638fdc1a083187f",
+    "results-index.json": "a4465c3c6b4e4b1df9a6d10d54d8dfa316fa41977baec3b723d727a704a08777",
+    "results-sakura-1.json.gz": "04b341fed13a2146e3db8cf5bd37e221b252339495caceddaf485fc662792b38",
+    "results-sakura-2.json.gz": "9a4c89461aca38ec14a857ee40d3a9a412a2943df7623e4942031f1b03a013af",
+    "results-sakura-3.json.gz": "ff11110850cdd2017ced856d9abf7ccf3a30d474c938eaf16e8f386026c9ce03",
+    "results-sakura-4.json.gz": "3580a2173b22c79ae87afde0c9ad4beaed348c1767dc644ac5965f830a0b5548",
+    "results-simple-1.json.gz": "679cf3e82b6efeaeaef17c31924a997e88a5179bdb274baf9e9fad88f6d8dea9",
+    "results-simple-2.json.gz": "f404e973764ede1ddc351e54686ddd866b06698e64ec97a854a8e330cc5c40eb",
+    "results-simple-3.json.gz": "8791527ec425bfbff09d3df0010ed5ac1ecff182edb461e7f46bfac88fd79b41",
+    "results-simple-4.json.gz": "57a40717de56e59c6d5c8cf3877607faa218b3834f923b8869781a041f7871d8",
+    "results-water-1.json.gz": "776981bdd48151aed0960f84e174deab58a4eaf3644166aaa2207acaadf16231",
+    "results-water-2.json.gz": "5c73a6cacbc5906fe11d90a81104b97a483f5d844e4d6a9edaa22b5ac65eb014",
+    "results-water-3.json.gz": "4594b3b4d74afcb3ca979f70182a65da4dd2c6e90401e547b4a24deb8fa58403",
+    "results-water-4.json.gz": "4cac5ccc1d1bde2a985dcc7b0fbca66ee987bbb09c977361b0b2aba0f72bf614",
+    "roi-results.json.gz": "9ce4f89218a1ea898c3652ba5c3c24f312f59ee9136469abcfa2aa3175fae609",
+    "roi.py": "54193638e175298da38881730898da79fc64fe850c5ce3a4e2acd89dc51f90e1"
+  },
+  "final_evidence_tree_rebuild": {
+    "wheel_byte_identical": true,
+    "sdist_member_names_contents_modes_identical": true,
+    "sdist_members": 151,
+    "sdist_mtime_changes": [
+      "blindsight-0.44.0",
+      "blindsight-0.44.0/PKG-INFO",
+      "blindsight-0.44.0/blindsight",
+      "blindsight-0.44.0/blindsight/modules",
+      "blindsight-0.44.0/blindsight.egg-info",
+      "blindsight-0.44.0/blindsight.egg-info/PKG-INFO",
+      "blindsight-0.44.0/blindsight.egg-info/SOURCES.txt",
+      "blindsight-0.44.0/blindsight.egg-info/dependency_links.txt",
+      "blindsight-0.44.0/blindsight.egg-info/entry_points.txt",
+      "blindsight-0.44.0/blindsight.egg-info/requires.txt",
+      "blindsight-0.44.0/blindsight.egg-info/top_level.txt",
+      "blindsight-0.44.0/setup.cfg",
+      "blindsight-0.44.0/tests",
+      "blindsight-0.44.0/tests/fixtures",
+      "blindsight-0.44.0/tests/fixtures/apng-palettes",
+      "blindsight-0.44.0/tests/fixtures/icc"
+    ],
+    "archives": {
+      "blindsight-0.44.0-py3-none-any.whl": {
+        "bytes": 189279,
+        "sha256": "e7e48b3e0b65587ef03047aec60f77331415f03611ff873788e28cff8adade4e"
+      },
+      "blindsight-0.44.0.tar.gz": {
+        "bytes": 328811,
+        "sha256": "dfa5ba25eb9a05df02306bc36ad5446e4f81eaecdca816f1026e0451b4142e6b"
+      }
+    }
+  }
+}

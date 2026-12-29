@@ -66,4 +66,20 @@ python tolerance-study/mask-timing.py
 python tolerance-study/make-proof.py
 ```
 
-The split full-result files concatenate in manifest order to reconstruct the original JSON array. The feature adds no alignment, decoder formats, alpha fallback, dependencies or default threshold. Final installed candidate confirmation follows.
+The split full-result files concatenate in manifest order to reconstruct the original JSON array. The feature adds no alignment, decoder formats, alpha fallback, dependencies or default threshold. ## Actual installed 0.44.0
+
+Fresh local wheel, Python3.12.16, NumPy2.6.0, Pillow13.0.0 and OpenCV4.14.0.94. All126 frozen full plans match the older default and every frozen threshold's precise count, fraction, cap and complete box list. Ten calls per plan: omitted, explicit0, seven positive frozen thresholds and extra254. All108 known ROI plans repeat the old exact result and eight threshold counts/provenance. In addition, independent SciPy reconstruction matches full returned payload hashes for every extra254 case and all864 ROI threshold cases (990 extra geometry checks). No old default output changes.
+
+Sixteen actual five-transport plans: eleven from the source study (including exact, explicit0, threshold1/2/8/16/254 and crop), plus five authored cap, alpha, dimension, high-depth refusal and unchanged exact gray16 controls. Python, CLI, modern MCP, strict modern MCP and legacy MCP agree. The other17 MCP tool definitions are identical; only compare_pixel_changes gains the optional argument/property, new method and conditional schema. Malformed options and unrelated usage return errors before opening the missing path, followed by successful ping on all three MCP protocol modes.
+
+[Exact release checks and evidence hashes](release-checks.json) · [actual five-transport receipts](installed-transport-results.json.gz) · [full results Simple](installed-results-simple.json.gz), [Water](installed-results-water.json.gz), [Sakura](installed-results-sakura.json.gz) · [ROI results Simple](installed-crop-results-simple.json.gz), [Water](installed-crop-results-water.json.gz), [Sakura](installed-crop-results-sakura.json.gz) · independent full254+ROI complete geometry digest receipts by the same three source families (see release-checks filenames).
+
+To replay with the exact old and new wheel environments, reconstruct the frozen `results.json` by concatenating the arrays in results-index order and decompress `roi-results.json.gz` into scratch. Verify actual source/codec raster hashes. Then run:
+
+```sh
+/path/to/0440/bin/python -I tolerance-study/installed.py /path/to/0430/bin/python
+# Independent SciPy evaluation environment (not package dependency):
+python tolerance-study/check-installed-geometry.py
+```
+
+These receipts prove this discrete sample-count contract on fixed inputs, not a general visual similarity score, automatic threshold selection, or stronger recognition.
