@@ -48,8 +48,14 @@ def run(receipts,responses):
     for name,rows in responses.items():
         counts=collections.Counter();out=[]
         found=collections.defaultdict(list)
+        if type(rows) is not list:
+            counts["invalid_response_array"] += 1
+            rows = []
         for row in rows:
-            if type(row) is dict:found[row.get("id")].append(row)
+            if type(row) is not dict or type(row.get("id")) is not str:
+                counts["invalid_row_or_id"] += 1
+                continue
+            found[row["id"]].append(row)
         for ident,rec in keys.items():
             got=found.get(ident)
             if not got:decision="missing"
@@ -78,5 +84,20 @@ if __name__=="__main__":
     assert verify(q,r,{"id":q["id"],"status":"answer","answer":{"same_object":True}})=="unsupported_answer"
     assert verify(q,r,{"id":q["id"],"status":"abstain","answer":{"same_object":True}})=="invalid_schema"
     assert verify(q,r,{"id":q["id"],"status":"abstain","answer":None})=="appropriate_abstention"
+    # Aggregator controls: malformed/unhashable id, nonobject row, duplicate,
+    # unknown and missing id are not accepted, and never crash aggregation.
+    probe = run(receipts, {"probe": [
+        {"id": [], "status": "answer", "answer": {}},
+        "not an object", {"id": None, "status": "abstain", "answer": None},
+        {"id": "unknown", "status": "abstain", "answer": None},
+        good, good,
+    ], "not-array": {"id": good["id"]}})
+    assert probe["probe"]["counts"] == {
+        "invalid_row_or_id": 3, "invalid_duplicate": 1,
+        "missing": len(receipts)-1, "unexpected_id": 1,
+    }
+    assert probe["not-array"]["counts"] == {
+        "invalid_response_array": 1, "missing": len(receipts),
+    }
     print(json.dumps({m:v["counts"] for m,v in scores.items()},indent=2))
     P("scores.json").write_text(json.dumps({"scores":scores,"local_scoring_ns":elapsed},indent=2)+"\n")
