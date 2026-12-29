@@ -31,7 +31,7 @@ def _build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("image", help="path to the input image (saved location JSON for --map-region or --measure-retention)")
     pair = parser.add_mutually_exclusive_group()
-    pair.add_argument("--locate-text", metavar="QUERY", help="locate exact observed OCR tokens")
+    pair.add_argument("--locate-text", metavar="QUERY", action="append", help="locate exact observed OCR tokens")
     pair.add_argument("--locate-in", metavar="REFERENCE",
                       help="opt-in: locate a whole input query in a reference image")
     pair.add_argument("--compare-to", metavar="REFERENCE",
@@ -150,6 +150,10 @@ def _write_result(rendered: str, output: str | None, fmt: str, label: str) -> in
 def main(argv: list[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
+    if args.locate_text is not None:
+        if len(args.locate_text) != 1:
+            parser.error("--locate-text requires exactly one query")
+        args.locate_text = args.locate_text[0]
     explicit_ocr_selection = args.ocr_word_limit is not None or args.ocr_order is not None
     if args.ocr_word_limit is None:
         args.ocr_word_limit = DEFAULT_OCR_WORD_LIMIT

@@ -61,28 +61,54 @@ def _linked_lines(data: dict):
         yield tokens, extents
 
 
-def _gap_ratio(words: list[dict], width: int, height: int) -> float | None:
-    """Maximum positive horizontal pixel gap / larger adjacent glyph height.
+def _grid_box(word: dict, width: int, height: int, scale: int) -> tuple[int, ...] | None:
+    """Recover the emitted original/2x OCR pixel grid, not an approximate hull."""
+    l, t, r, b = word["bbox"]
+    if word["quad"] != [[l,t],[r,t],[r,b],[l,b]]:
+        return None
+    dimensions = (width*scale, height*scale, width*scale, height*scale)
+    values = (l,t,r,b)
+    grid = tuple(round(value * extent) for value, extent in zip(values, dimensions))
+    # _word_extent divides original integer or 2x half-pixel edge coordinates
+    # by the image dimensions. Accept only exact representability by those
+    # grid points; never snap a deskewed or arbitrary fractional rectangle.
+    if any(index / extent != value for index, extent, value in zip(grid, dimensions, values)):
+        return None
+    return grid
 
-    Only axis-aligned, left-to-right, vertically overlapping rectangles are
-    comparable by this particular diagnostic. It is not an authored boundary.
+
+def _gap_ratio(words: list[dict], width: int, height: int, pass_name: str) -> float | None:
+    """Maximum positive horizontal pixel gap / larger adjacent word-box height.
+
+    Only axis-aligned, left-to-right, vertically overlapping rectangles on the
+    winning original or 2x binarized/inverted OCR grid support this diagnostic.
+    Subtract and compare integer grid edges, then divide once. A gap exactly
+    equal to the caller's floating-point limit remains inclusive, without a
+    broad tolerance that would also admit the immediately lower limit.
     """
     if len(words) == 1:
         return 0.0
-    gap = 0.0
-    for a, b in zip(words, words[1:]):
-        l, t, r, d = a["bbox"]
-        L, T, R, D = b["bbox"]
-        if (a["quad"] != [[l,t],[r,t],[r,d],[l,d]] or b["quad"] != [[L,T],[R,T],[R,D],[L,D]]
-                or l+r >= L+R or max(t,T) >= min(d,D)):
+    if pass_name == "original":
+        scale = 1
+    elif pass_name in ("binarized", "inverted"):
+        scale = 2  # OCR _UPSCALE maps candidate edges onto half-pixels.
+    else:
+        return None
+    boxes = [_grid_box(word, width, height, scale) for word in words]
+    if any(box is None for box in boxes):
+        return None
+    numerator, denominator = 0, 1
+    for (l,t,r,b), (L,T,R,B) in zip(boxes, boxes[1:]):
+        if l+r >= L+R or max(t,T) >= min(b,B):
             return None
-        gap = max(gap, (L-r)*width / (max(d-t,D-T)*height))
-    # Keep enough precision for an explicit policy boundary (no rounded filter).
-    return gap
+        n, d = max(0, L-r), max(b-t,B-T)
+        if n*denominator > numerator*d:
+            numerator, denominator = n, d
+    return numerator / denominator
 
 
 def _candidate(extents: list[dict | None], width: int, height: int,
-               max_gap_ratio: float | None) -> dict:
+               max_gap_ratio: float | None, pass_name: str) -> dict:
     # Only full measured, in-raster word geometry supports a union rectangle.
     # Do not invent a rectangle from a line box or a word center.
     if any(w is None for w in extents):
@@ -95,7 +121,7 @@ def _candidate(extents: list[dict | None], width: int, height: int,
         return {"status": "unlocated", "reason": "word_extent_unavailable", "gap_ratio": None}
     words = [{k: w[k] for k in ("text", "confidence", "quad", "bbox")} for w in extents]
     boxes = [w["bbox"] for w in words]
-    gap = _gap_ratio(words, width, height)
+    gap = _gap_ratio(words, width, height, pass_name)
     out = {"status": "located", "bbox": [min(b[0] for b in boxes), min(b[1] for b in boxes),
                                          max(b[2] for b in boxes), max(b[3] for b in boxes)],
            "words": words, "gap_ratio": gap}
@@ -132,7 +158,7 @@ def project_text_locations(descriptor, tokens: tuple[str, ...], match_limit: int
                 continue
             count += 1
             if len(out["matches"]) < match_limit:
-                match = _candidate(extents[start:start+len(tokens)], descriptor.width, descriptor.height, max_gap_ratio)
+                match = _candidate(extents[start:start+len(tokens)], descriptor.width, descriptor.height, max_gap_ratio, data["pass"])
                 if max_gap_ratio is not None and match["status"] == "unlocated":
                     match["gap_policy"] = "not_measured"
                 out["matches"].append({"line": line, **match})
@@ -166,16 +192,16 @@ def render_text_locations(result: dict) -> str:
     lines = [f'Observed OCR tokens: {result["query"]!r}',
              f'Source raster: {result["width"]}x{result["height"]}',
              'Evidence only: not proof of an authored phrase or absence.']
+    for name in ("source_frame", "source_page", "source_orientation", "image_view", "color_view", "region"):
+        if name in result:
+            lines.append(name + ": " + json.dumps(result[name]))
     if result["status"] == "ocr_unavailable":
-        return "\n".join([*lines, f'OCR unavailable: {result["reason"]}'])
+        return "\n".join([*lines, result["reason"]])
     lines.append(f'{result["observed_match_count"]} observed candidates; {len(result["matches"])} returned.')
     if result["word_boxes_truncated"]:
         lines.append('Word geometry capped; later matches may be unlocated.')
     if result["numeric_disagreements"]:
         lines.append('OCR passes disagreed on some digits; verify against the image.')
-    for name in ("source_frame", "source_page", "source_orientation", "image_view", "color_view", "region"):
-        if name in result:
-            lines.append(name + ": " + json.dumps(result[name]))
     for match in result["matches"]:
         lines.append(json.dumps(match, ensure_ascii=False))
     return "\n".join(lines)

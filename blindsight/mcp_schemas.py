@@ -9,7 +9,7 @@ from __future__ import annotations
 from typing import Any
 
 from .color_regions import _MAX_BATCH_QUERIES
-from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO
+from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS
 
 
 def _object(properties: dict, required=None, **extra) -> dict:
@@ -294,12 +294,14 @@ _TEXT_MATCH = _object({
     "line": _COUNT, "status": _enum("located", "unlocated"),
     "bbox": _BBOX,
     "words": _array(_object({"text": _TEXT, "confidence": {"type": ["number", "null"]},
-                             "bbox": _BBOX, "quad": _QUAD}), minItems=1, maxItems=32),
+                             "bbox": _BBOX, "quad": _QUAD}, additionalProperties=False), minItems=1, maxItems=MAX_QUERY_WORDS),
     "gap_ratio": {"type": ["number", "null"], "minimum": 0},
     "gap_policy": _enum("within_limit", "exceeds_limit", "not_measured"),
     "reason": _enum("word_link_unavailable", "word_extent_unavailable"),
 }, ["line", "status", "gap_ratio"], additionalProperties=False,
-    oneOf=[_state("located", "bbox", "words"), _state("unlocated", "reason")])
+    oneOf=[{**_state("located", "bbox", "words"), "not": {"required": ["reason"]}},
+           {**_state("unlocated", "reason", gap_ratio={"type": "null"}, gap_policy={"const": "not_measured"}),
+            "not": {"anyOf": [{"required": ["bbox"]}, {"required": ["words"]}]}}])
 _TEXT_LOCATIONS = _object({
     **{k: v for k, v in _DESCRIPTOR_PROPERTIES.items() if k != "modules"}, "region": _REGION,
     "query": _TEXT, "match_limit": {"type": "integer", "minimum": 1, "maximum": MAX_MATCH_LIMIT},
@@ -310,9 +312,14 @@ _TEXT_LOCATIONS = _object({
     "word_boxes_count": _COUNT, "word_boxes_truncated": _BOOL,
     "ocr_confidence": {"type": ["number", "null"]}, "ocr_pass": _TEXT, "numeric_disagreements": _BOOL,
 }, ["source", "width", "height", "query", "match_limit", "max_gap_ratio", "method", "status", "matches"],
-    additionalProperties=False, oneOf=[_state("observed", "observed_match_count", "matches_truncated", "ocr_word_count",
-        "word_boxes_count", "word_boxes_truncated", "ocr_confidence", "ocr_pass", "numeric_disagreements"),
-        _state("ocr_unavailable", "reason", matches={"maxItems": 0})])
+    additionalProperties=False, oneOf=[
+        {**_state("observed", "observed_match_count", "matches_truncated", "ocr_word_count",
+                  "word_boxes_count", "word_boxes_truncated", "ocr_confidence", "ocr_pass", "numeric_disagreements"),
+         "not": {"required": ["reason"]}},
+        {**_state("ocr_unavailable", "reason", matches={"maxItems": 0}),
+         "not": {"anyOf": [{"required": [key]} for key in ("observed_match_count", "matches_truncated",
+                   "ocr_word_count", "word_boxes_count", "word_boxes_truncated", "ocr_confidence", "ocr_pass",
+                   "numeric_disagreements")]}}])
 
 
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {

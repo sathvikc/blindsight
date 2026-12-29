@@ -8,7 +8,7 @@ For example, after initialization, send:
 {"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"describe_image","arguments":{"source":"/absolute/path/qr.png","modules":["codes"],"format":"json"}}}
 ```
 
-Use `format: "json"` when your code needs exact measured fields. After negotiating MCP `2025-06-18`, the nine tools that support JSON also return the same object as native `result.structuredContent`. The original pretty-printed JSON remains in `result.content[0].text` for clients that render it. Text requests are unchanged; clients using `2025-03-26` or `2024-11-05` still receive only the old text block. Python `to_json()` and CLI `-f json` are unchanged.
+Use `format: "json"` when your code needs exact measured fields. After negotiating MCP `2025-06-18`, the tools that support JSON also return the same object as native `result.structuredContent`. The original pretty-printed JSON remains in `result.content[0].text` for clients that render it. Text requests are unchanged; clients using `2025-03-26` or `2024-11-05` still receive only the old text block. Python `to_json()` and CLI `-f json` are unchanged.
 
 ## Opt in to output schemas
 
@@ -25,9 +25,9 @@ If your client discovers and validates output schemas, set this server environme
 }
 ```
 
-In this opt-in mode, a modern session advertises an `outputSchema` for each of the nine JSON tools and defaults them to JSON. Explicit text requests fail instead of returning an invalid schema result; `max_chars` is text-only. `read_text` and `capabilities` remain text tools. Older negotiated versions ignore the opt-in.
+In this opt-in mode, a modern session advertises an `outputSchema` for each tool that supports JSON and defaults them to JSON. Explicit text requests fail instead of returning an invalid schema result; `max_chars` is text-only. `read_text` and `capabilities` remain text tools. Older negotiated versions ignore the opt-in.
 
-For machine-readable OCR, request `describe_image` with `modules: ["ocr", "tables"]`. To use compact text and native JSON in the same session, omit the environment variable; the normal tool definitions do not advertise an output schema because an ordinary successful text call has no structured result.
+For machine-readable OCR, request `describe_image` with `modules: ["ocr", "tables"]`; for a known literal query, use `locate_text` to return only its observed candidates. To use compact text and native JSON in the same session, omit the environment variable; the normal tool definitions do not advertise an output schema because an ordinary successful text call has no structured result.
 
 For text-only OCR, `read_text` with `include_positions: true` returns the same three-decimal line coordinates as the JSON descriptor. Use the same source, orientation and frame/page selection with `inspect_region`. These are approximate OCR line boxes, not exact glyph bounds; a very small or out-of-image box may still be refused.
 

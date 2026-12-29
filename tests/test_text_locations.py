@@ -202,3 +202,89 @@ def test_native_structured_and_legacy_roundtrip(scene,monkeypatch):
     assert invalid["isError"] and "structuredContent" not in invalid
     monkeypatch.setattr(ocr,"pytesseract",None)
     assert mcp_server._handle_tools_call(params,structured=True,json_only=True)["structuredContent"]["status"]=="ocr_unavailable"
+
+
+@pytest.mark.parametrize("ratio,height,gap",[(.5,10,5),(1.,23,23),(.3,10,3)])
+def test_inclusive_native_spacing_exact_and_adjacent_limits(scene, monkeypatch, ratio, height, gap):
+    # W-9 ZIP code witness: pixel edges [255,631,277,641] and [282,631,314,641].
+    # Odd native dimensions make normalized subtraction slightly too large.
+    import math
+    Image.new("RGB",(1275,1650),"white").save(scene)
+    monkeypatch.setattr(ocr,"_extract_words",lambda image:[
+        word("ZIP",255,y=631,width=22,height=height),word("code",277+gap,y=631,width=32,height=height)])
+    for limit,policy in [(math.nextafter(ratio,0.),"exceeds_limit"),(ratio,"within_limit"),
+                         (math.nextafter(ratio,float('inf')),"within_limit")]:
+        match=locate_text(scene,"ZIP code",max_gap_ratio=limit)["matches"][0]
+        assert match["gap_ratio"]==ratio and match["gap_policy"]==policy
+        assert match["bbox"][0]==255/1275 and match["bbox"][1]==631/1650
+
+
+@pytest.mark.parametrize("pass_name",["binarized","inverted"])
+def test_half_pixel_winning_pass_grid(scene,monkeypatch,pass_name):
+    import math
+    Image.new("RGB",(701,503),"white").save(scene)
+    monkeypatch.setattr(ocr,"_candidates",lambda gray:iter([(pass_name,*ocr._binarized_pass(gray,invert=pass_name=="inverted"))]))
+    calls=[]
+    def words(image):
+        calls.append(image.size);conf=30 if image.size==(701,503) else 96
+        return [word("half",21,y=41,width=20,height=10,conf=conf),word("pixel",46,y=41,width=20,height=10,conf=conf)]
+    monkeypatch.setattr(ocr,"_extract_words",words)
+    for limit,policy in [(math.nextafter(.5,0.),"exceeds_limit"),(.5,"within_limit"),(math.nextafter(.5,1.),"within_limit")]:
+        result=locate_text(scene,"half pixel",max_gap_ratio=limit)
+        m=result["matches"][0]
+        assert result["ocr_pass"]==pass_name and m["gap_ratio"]==.5 and m["gap_policy"]==policy
+        assert m["words"][0]["bbox"]==[10.5/701,20.5/503,20.5/701,25.5/503]
+    assert calls==[(701,503),(1402,1006)]*3
+
+
+def test_equal_centers_and_maximum_across_pairs(scene,monkeypatch):
+    Image.new("RGB",(700,101),"white").save(scene)
+    monkeypatch.setattr(ocr,"_extract_words",lambda image:[word("X",25,y=10,width=6,height=8),word("Y",23,y=17,width=10,height=8)])
+    m=locate_text(scene,"X Y",max_gap_ratio=1)["matches"][0]
+    assert m["status"]=="located" and m["gap_ratio"] is None and m["gap_policy"]=="not_measured"
+    monkeypatch.setattr(ocr,"_extract_words",lambda image:[word("X",10),word("Y",40),word("Z",65)])
+    assert locate_text(scene,"X Y Z")["matches"][0]["gap_ratio"]==.5
+
+
+def test_never_snap_non_grid_or_nonrectangular_extent(scene):
+    # Protect the projection boundary from a future unsupported mapper.
+    # Preserve actual located geometry, do not snap it to the nearest grid.
+    for quad in ([[10.25/400,20/200],[30.25/400,20/200],[30.25/400,40/200],[10.25/400,40/200]],
+                 [[10/400,20/200],[30/400,21/200],[30/400,40/200],[10/400,39/200]]):
+        d=extract(scene,modules=["ocr"],ocr_word_extents=True,ocr_order="engine")
+        w=d.get("ocr").data["word_extents"][0];w["quad"]=quad
+        w["bbox"]=[min(v[0] for v in quad),min(v[1] for v in quad),max(v[0] for v in quad),max(v[1] for v in quad)]
+        m=project_text_locations(d,("Café","menu:"),8,1)["matches"][0]
+        assert m["status"]=="located" and m["gap_ratio"] is None and m["gap_policy"]=="not_measured"
+        assert m["words"][0]["quad"]==quad
+
+
+def test_schema_blocks_impossible_states(scene,monkeypatch):
+    import copy
+    located=locate_text(scene,"Café menu:",max_gap_ratio=1)
+    invalid=copy.deepcopy(located);invalid["matches"][0]["words"][0]["unrelated_text"]="secret"
+    with pytest.raises(jsonschema.ValidationError):schema(invalid)
+    invalid=copy.deepcopy(located);invalid["matches"][0]["reason"]="wrong"
+    with pytest.raises(jsonschema.ValidationError):schema(invalid)
+    invalid=copy.deepcopy(located);invalid["reason"]="wrong"
+    with pytest.raises(jsonschema.ValidationError):schema(invalid)
+    monkeypatch.setattr(ocr,"_extract_words",lambda image:[word("zero",10,width=0)])
+    unlocated=schema(locate_text(scene,"zero",max_gap_ratio=1))
+    for prop,value in [("bbox",[0.,0.,1.,1.]),("words",located["matches"][0]["words"]),("gap_ratio",1.),("gap_policy","within_limit")]:
+        invalid=copy.deepcopy(unlocated);invalid["matches"][0][prop]=value
+        with pytest.raises(jsonschema.ValidationError):schema(invalid)
+    monkeypatch.setattr(ocr,"pytesseract",None)
+    unavailable=schema(locate_text(scene,"zero"))
+    for prop in ("observed_match_count","matches_truncated","ocr_word_count","word_boxes_count","word_boxes_truncated","ocr_confidence","ocr_pass","numeric_disagreements"):
+        invalid=copy.deepcopy(unavailable);invalid[prop]=located[prop]
+        with pytest.raises(jsonschema.ValidationError):schema(invalid)
+
+
+def test_duplicate_query_rejected_and_unavailable_crop_text(scene,capsys,monkeypatch):
+    with pytest.raises(SystemExit) as exc:
+        main(["/missing","--locate-text","first","--locate-text","second"])
+    assert exc.value.code==2 and "exactly one query" in capsys.readouterr().err
+    monkeypatch.setattr(ocr,"pytesseract",None)
+    assert main([str(scene),"--locate-text","first","--crop","0","0",".5",".5"])==0
+    text=capsys.readouterr().out
+    assert text.count("OCR unavailable:")==1 and "region:" in text
