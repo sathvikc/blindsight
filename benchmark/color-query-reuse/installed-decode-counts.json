@@ -1,0 +1,364 @@
+[
+  {
+    "case": "chart",
+    "mode": "single",
+    "counts": {
+      "Image.open": 6,
+      "load_measured_source": 6
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "no_match",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "chart",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "no_match",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "ui",
+    "mode": "single",
+    "counts": {
+      "Image.open": 6,
+      "load_measured_source": 6
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "ui",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "photo",
+    "mode": "single",
+    "counts": {
+      "Image.open": 6,
+      "load_measured_source": 6
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "no_match",
+      "component_cap",
+      "component_cap",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "photo",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 6,
+    "statuses": [
+      "measured",
+      "no_match",
+      "component_cap",
+      "component_cap",
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "alpha",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "alpha",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "palette",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "palette",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "gray16",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "gray16",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "icc",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "no_match"
+    ]
+  },
+  {
+    "case": "icc",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "no_match"
+    ]
+  },
+  {
+    "case": "jpeg",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 2
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "jpeg",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1
+    },
+    "queries": 2,
+    "statuses": [
+      "measured",
+      "measured"
+    ]
+  },
+  {
+    "case": "area-cap.png",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "area-cap.png",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "side-cap.png",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "side-cap.png",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "bytes-cap.png",
+    "mode": "single",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "bytes-cap.png",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "unsupported.tiff",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "unsupported.tiff",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "animated.gif",
+    "mode": "single",
+    "counts": {
+      "Image.open": 2,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  },
+  {
+    "case": "animated.gif",
+    "mode": "batch",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0
+    },
+    "queries": 2,
+    "statuses": [
+      "abstain",
+      "abstain"
+    ]
+  }
+]

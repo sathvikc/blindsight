@@ -1,6 +1,6 @@
 # Reuse one native decode for several exact color queries
 
-The existing public Python, CLI and MCP operation measures one color and optional crop per call. It opens and decodes the source again for each call. This research evaluates a bounded one-decode sequence on actual workflows; it adds **no public API or runtime code**. A future implementation would share the same loader, not keep the research duplicate.
+The existing public Python, CLI and MCP operation measures one color and optional crop per call. It opens and decodes the source again for each call. The original research below evaluates a bounded one-decode sequence on actual workflows; that evidence-only checkpoint added no public API or runtime code. The independently reviewed 0.35.0 implementation now appears in [the installed results](#0350-installed-implementation) at the end.
 
 ## Frozen workloads and correctness
 
@@ -54,3 +54,35 @@ done
 ```
 
 No product source, dependencies, default behavior or version changed.
+
+## 0.35.0 installed implementation
+
+The final product uses a shared loader and preserves the same single-query result fields. The original analysis and timings above remain unchanged. The actual installed 0.35.0 batch replayed the same frozen cases: all 38 results are identical across the old single path and the new single and batch Python, CLI and MCP paths. The batch was also independently checked with legacy and structured/JSON-only MCP; no change to the 28 independent pixel-mask oracles.
+
+| Workload | Candidate single A1/A2 median ms | Installed batch median ms | Less elapsed |
+| --- | ---: | ---: | ---: |
+| Chart, six queries | 125.09 / 129.00 | 92.82 | 26.9% |
+| UI, six queries | 311.89 / 313.81 | 248.01 | 20.7% |
+| Photo, six queries | 215.87 / 219.87 | 61.74 | 71.7% |
+
+A/A differences 3.1%, 0.6%, 1.8%; same nine-round controlled local procedure, not a claim for all images. One-query medians and fresh process RSS are in the raw receipts; no memory-saving claim. Open and measured-source calls fall 6→1 for each real image. The invalid-query, later physical crop, aggregate, source path and decoder controls return no partial results.
+
+- [Installed frozen payload replay](installed-proof.json)
+- [Actual open and load counters](installed-decode-counts.json), [actual errors](installed-errors.json)
+- [Nine-round timing samples](installed-timings.json), [standalone RSS in KiB](installed-fresh-rss.txt)
+- [Version evidence and package hashes](../../evidence/releases/0.35.0.md)
+
+To reproduce, prepare the same frozen scratch inputs and extra generated error controls using the earlier commands and the 0.34.0 package. Use two separately installed package directories (0.34.0 and final 0.35.0; same pinned dependencies). From the frozen working directory, with `D` set to this benchmark's path:
+
+```sh
+OMP_THREAD_LIMIT=1 python "$D/verify_installed.py" . /path/to/0.34-target /path/to/0.35-target installed-proof.json
+OMP_THREAD_LIMIT=1 PYTHONPATH=/path/to/0.35-target python "$D/verify_performance.py"
+for case in chart ui photo; do
+  for mode in A B; do
+    printf '%s %s ' "$case" "$mode"
+    OMP_THREAD_LIMIT=1 PYTHONPATH=/path/to/0.35-target python "$D/verify_performance.py" --rss "$case" "$mode"
+  done
+done
+```
+
+The installed correctness receipt should reproduce exactly; timing and RSS will vary.

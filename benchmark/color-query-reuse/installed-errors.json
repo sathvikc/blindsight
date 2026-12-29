@@ -1,0 +1,82 @@
+[
+  {
+    "case": "max-count",
+    "error_type": "ValueError",
+    "message": "queries must be a list of 1 to 8 query objects",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0,
+      "measure": 0
+    }
+  },
+  {
+    "case": "invalid-later-option",
+    "error_type": "ValueError",
+    "message": "query 2: tolerance must be an integer from 0 to 255",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0,
+      "measure": 0
+    }
+  },
+  {
+    "case": "aggregate",
+    "error_type": "ValueError",
+    "message": "batch exceeds 8000000 measured pixels",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0,
+      "measure": 0
+    }
+  },
+  {
+    "case": "physical-empty-later",
+    "error_type": "ValueError",
+    "message": "region (0.0, 0.0, 0.0001, 0.0001) is smaller than 1x1 pixels of this 975x675 image \u2014 widen it",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 0,
+      "measure": 0
+    }
+  },
+  {
+    "case": "missing-path",
+    "error_type": "FileNotFoundError",
+    "message": "missing.png",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0,
+      "measure": 0
+    }
+  },
+  {
+    "case": "directory",
+    "error_type": "ValueError",
+    "message": "source must be an existing regular local image file",
+    "counts": {
+      "Image.open": 0,
+      "load_measured_source": 0,
+      "measure": 0
+    }
+  },
+  {
+    "case": "truncated",
+    "error_type": "OSError",
+    "message": "image file is truncated",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1,
+      "measure": 0
+    }
+  },
+  {
+    "case": "keyed16",
+    "error_type": "ValueError",
+    "message": "16-bit PNG transparency keys are unsupported; composite using a decoder that preserves the original key first",
+    "counts": {
+      "Image.open": 1,
+      "load_measured_source": 1,
+      "measure": 0
+    }
+  }
+]
