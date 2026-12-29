@@ -1,0 +1,32 @@
+{
+  "source_sha256": "cb8eb58eac87088c5781efe7e6593c43ac4ef767e2bec1a6022bef29f1e2aa37",
+  "image_sha256": "4b13bd0d01fbfbf9aea79ec3615891913fad0283cf931d632236a7cbe652b2fc",
+  "size": [
+    420,
+    120
+  ],
+  "query": "Alpha Beta",
+  "max_gap_ratio": 1,
+  "authored_labels": [
+    {
+      "tag": "BUTTON",
+      "text": "Alpha",
+      "box": [
+        20,
+        30,
+        122.359375,
+        71
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "text": "Beta",
+      "box": [
+        130.359375,
+        30,
+        213.390625,
+        71
+      ]
+    }
+  ]
+}

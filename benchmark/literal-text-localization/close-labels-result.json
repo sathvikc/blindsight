@@ -1,0 +1,90 @@
+{
+  "source": "close-labels.png",
+  "width": 420,
+  "height": 120,
+  "query": "Alpha Beta",
+  "match_limit": 8,
+  "max_gap_ratio": 1,
+  "method": "exact-observed-ocr-tokens",
+  "matches": [
+    {
+      "line": 0,
+      "status": "located",
+      "bbox": [
+        0.047619047619047616,
+        0.3,
+        0.5,
+        0.5833333333333334
+      ],
+      "words": [
+        {
+          "text": "Alpha",
+          "confidence": 96.0,
+          "quad": [
+            [
+              0.047619047619047616,
+              0.3
+            ],
+            [
+              0.2833333333333333,
+              0.3
+            ],
+            [
+              0.2833333333333333,
+              0.5833333333333334
+            ],
+            [
+              0.047619047619047616,
+              0.5833333333333334
+            ]
+          ],
+          "bbox": [
+            0.047619047619047616,
+            0.3,
+            0.2833333333333333,
+            0.5833333333333334
+          ]
+        },
+        {
+          "text": "Beta",
+          "confidence": 96.0,
+          "quad": [
+            [
+              0.319047619047619,
+              0.30833333333333335
+            ],
+            [
+              0.5,
+              0.30833333333333335
+            ],
+            [
+              0.5,
+              0.5333333333333333
+            ],
+            [
+              0.319047619047619,
+              0.5333333333333333
+            ]
+          ],
+          "bbox": [
+            0.319047619047619,
+            0.30833333333333335,
+            0.5,
+            0.5333333333333333
+          ]
+        }
+      ],
+      "gap_ratio": 0.4411764705882353,
+      "gap_policy": "within_limit"
+    }
+  ],
+  "status": "observed",
+  "observed_match_count": 1,
+  "matches_truncated": false,
+  "ocr_word_count": 2,
+  "word_boxes_count": 2,
+  "word_boxes_truncated": false,
+  "ocr_confidence": 96.0,
+  "ocr_pass": "original",
+  "numeric_disagreements": false
+}
