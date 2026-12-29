@@ -44,6 +44,7 @@ Building from source? Your installer normally supplies the build tools. For an o
 
 | Question | Start here |
 |---|---|
+| How many row and column bands make up a visible grid? | [Grid estimates without reading cells](https://github.com/sathvikc/blindsight/blob/43dd1938c3bc4467323099ab1ab527ef4617eedd/docs/reference/modules.md#grid-geometry-without-ocr) (existing rough geometry; skip only table OCR) |
 | Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/b40fcaaacff2dc9b177ccbbb4f9a69e8f717a3cb/docs/reference/text-locations.md) with bounded OCR candidates and word boxes; batch several strings or request installed OCR languages. |
 | What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/reference/reading-images.md) |
 | Which exact RGB samples occur in a known region? | [Measure actual color counts](https://github.com/sathvikc/blindsight/blob/88fc1933fb807e70d9019221ee9bafaf1e1082d5/docs/reference/color-palette.md) (literal decoded colors and omitted tail) |
@@ -91,11 +92,11 @@ A missing result is not proof that nothing is there. For example, the diagram me
 
 ## Documentation
 
-- [Python and CLI](https://github.com/sathvikc/blindsight/blob/88fc1933fb807e70d9019221ee9bafaf1e1082d5/docs/guides/usage.md): choose modules, set a text budget and inspect crops.
-- [MCP](https://github.com/sathvikc/blindsight/blob/e122630c54762db2097c8eb0cffa766c7577ce8e/docs/guides/mcp.md): connect a client and request structured measurements.
+- [Python and CLI](https://github.com/sathvikc/blindsight/blob/43dd1938c3bc4467323099ab1ab527ef4617eedd/docs/guides/usage.md): choose modules, set a text budget and inspect crops.
+- [MCP](https://github.com/sathvikc/blindsight/blob/43dd1938c3bc4467323099ab1ab527ef4617eedd/docs/guides/mcp.md): connect a client and request structured measurements.
 - [Exact measurement walkthrough](https://github.com/sathvikc/blindsight/blob/e122630c54762db2097c8eb0cffa766c7577ce8e/docs/guides/exact-measurements.md): use colors, runs, seed groups, text and screenshot comparisons together.
 - [What leaves your machine](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/model-handoff.md): review text, file names and metadata before sharing a descriptor.
-- [All modules](https://github.com/sathvikc/blindsight/blob/95f9c009cd515126dfed4afd34a5888f2db3cdb8/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/README.md).
-- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/e122630c54762db2097c8eb0cffa766c7577ce8e/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/AGENTS.md).
+- [All modules](https://github.com/sathvikc/blindsight/blob/43dd1938c3bc4467323099ab1ab527ef4617eedd/docs/reference/modules.md), [plugins](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/plugins.md) and [full documentation](https://github.com/sathvikc/blindsight/blob/761354a2e74e9f8e2564f0db4812b58698e29a60/docs/README.md).
+- [Benchmarks](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/benchmarks.md), [changelog](https://github.com/sathvikc/blindsight/blob/43dd1938c3bc4467323099ab1ab527ef4617eedd/CHANGELOG.md) and [maintainer guide](https://github.com/sathvikc/blindsight/blob/43dd1938c3bc4467323099ab1ab527ef4617eedd/AGENTS.md).
 
 [MIT license](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/LICENSE).

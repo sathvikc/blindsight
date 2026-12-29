@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/e5e5993e32be/table-geometry-study/installed-transports.py", line 109, in <module>
+    print('done',len(rows),len(mixed),len(transport))
+                     ^^^^
+NameError: name 'rows' is not defined

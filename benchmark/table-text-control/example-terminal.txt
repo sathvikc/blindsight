@@ -1,0 +1,11 @@
+=== IMAGE DESCRIPTOR ===
+source: examples/images/price_table.png
+size: 560x400
+modules: 1/1 available
+
+[Tables]
+  count: 1
+  cell text: not requested
+  table 1: 5 rows x 3 cols (center, ruled)
+
+=========================
