@@ -42,6 +42,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="map a normalized region using saved location/comparison JSON")
     pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="estimate reference-region geometry retained in a located query using saved JSON")
+    pair.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
+                      help="inspect a normalized region of the original analyzed image")
     parser.add_argument("--map-direction", choices=DIRECTIONS, default=None,
                         help="mapping direction (default query_to_reference)")
     parser.add_argument("--map-crop", metavar="CROP_JSON",
@@ -209,7 +211,7 @@ def main(argv: list[str] | None = None) -> int:
                              enable_plugins=args.enable_plugins, ocr_word_limit=args.ocr_word_limit,
                              ocr_word_extents=args.ocr_word_extents, frame_index=args.frame_index,
                              coordinate_frame=args.coordinate_frame, ocr_order=args.ocr_order,
-                             color_mode=args.color_mode, page_index=args.page_index)
+                             color_mode=args.color_mode, page_index=args.page_index, crop=args.crop)
     except SelectionError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

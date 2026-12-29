@@ -20,18 +20,16 @@ import binascii
 import json
 import os
 import sys
-import tempfile
 import urllib.request
 from typing import Any
 
 from . import __version__
 from .tiff_pages import MAX_PAGE_INDEX
-from .animation import MAX_FRAME_INDEX, check_frame_request, frame_notice
-from .context import (DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT,
-                      has_alpha_data, load_measured_image, load_tiff_page, visual_rgba, orient_visual,
-                      gray16_visual_rgb)
+from .animation import MAX_FRAME_INDEX, frame_notice
+from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .formatter import alpha_notice, color_notice, orientation_notice, page_notice, validate_budget
-from .color_management import (check_color_request, prepare_icc_source, convert_icc_srgb)
+from .crop_extraction import (SourceError, _generated_path_error, crop_coordinate, validate_crop,
+                              extract_resolved)
 from .extractor import SelectionError, extract_selected, resolve_modules, validate_ocr_word_limit, validate_ocr_word_extents, validate_frame_index, validate_coordinate_frame, validate_ocr_order, validate_color_mode, validate_page_index
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
@@ -390,44 +388,6 @@ _TOOLS: list[dict[str, Any]] = [
 # Image source handling
 
 
-class SourceError(Exception):
-    """The image argument could not be turned into a readable local file."""
-
-
-def _mask_generated_paths(message: str, paths: list[str]) -> str:
-    for path in paths:
-        message = message.replace(repr(path), repr("<temporary image>"))
-        message = message.replace(repr(path)[1:-1], "<temporary image>")
-        message = message.replace(path, "<temporary image>")
-    return message
-
-
-def _generated_path_error(exc: Exception, paths: list[str]) -> SourceError | None:
-    """Keep the error detail but hide exact server-created image filenames.
-
-    This is not general error-message redaction: caller-supplied paths, URLs and
-    arbitrary messages retain their existing behavior. Decoder errors may quote
-    a filename with repr, including escapes for unusual directory names.
-    """
-    # A built-in single-string KeyError adds repr around its argument. If that
-    # argument already quotes a filename, str(exc) escapes it a second time.
-    # Substitute in the argument first, then use Python's normal rendering.
-    if type(exc) is KeyError and len(exc.args) == 1 and isinstance(exc.args[0], str):
-        argument = exc.args[0]
-        clean = _mask_generated_paths(argument, paths)
-        if clean != argument:
-            return SourceError(f"missing required argument {KeyError(clean)}")
-    message = str(exc)
-    clean = _mask_generated_paths(message, paths)
-    if clean == message:
-        return None
-    if isinstance(exc, (SourceError, SelectionError)):
-        return SourceError(clean)
-    if isinstance(exc, KeyError):
-        return SourceError(f"missing required argument {clean}")
-    return SourceError(f"could not process image: {clean}")
-
-
 def _fetch_url(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "blindsight-mcp"})
     with urllib.request.urlopen(request, timeout=_FETCH_TIMEOUT) as resp:
@@ -496,139 +456,15 @@ def _extract_from_source(source: str, modules: list[str] | None = None,
     validate_color_mode(color_mode, frame_index)
     validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
     selected = resolve_modules(_REGISTRY, modules, codes_backend)
+    if crop is not None:
+        crop = validate_crop(crop)
     data, label = _source_bytes(source)
 
-    tmp_path: str | None = None
-    generated_paths: list[str] = []
-    region_info = None
-    source_orientation = None
-    source_frame = None
-    source_page = None
-    color_view = None
-    try:
-        path = source
-        if data is not None:
-            fd, tmp_path = tempfile.mkstemp(prefix="blindsight-", suffix=".img")
-            generated_paths.append(tmp_path)
-            with os.fdopen(fd, "wb") as fh:
-                fh.write(data)
-            path = tmp_path
-
-        if crop is not None:
-            from PIL import Image
-            from contextlib import ExitStack
-
-            x0, y0, x1, y1 = crop
-            check_frame_request(path, frame_index)
-            check_color_request(path, color_mode, frame_index)
-            with ExitStack() as images:
-                if page_index is not None:
-                    img, gray_key, source_orientation, source_page = load_tiff_page(path, page_index)
-                    images.callback(img.close)
-                    profile = None
-                else:
-                    original = images.enter_context(Image.open(path))
-                    profile = prepare_icc_source(original) if color_mode == "icc-srgb" else None
-                    img, gray_key, source_orientation, source_frame = load_measured_image(
-                        original, frame_index, coordinate_frame=coordinate_frame)
-                    if img is not original:
-                        images.callback(img.close)
-                display = coordinate_frame == "display"
-                if profile is not None or display:
-                    # Preserve alpha until after ICC conversion, orientation
-                    # and crop, so the same local pixels are composited as in
-                    # the full descriptor. The temporary raster is already RGB.
-                    if profile is not None:
-                        rgba = visual_rgba(img, gray_key) if has_alpha_data(img) else None
-                        raster = convert_icc_srgb(img, profile, rgba)
-                        color_view = profile.view()
-                        del rgba
-                    else:
-                        raster = gray16_visual_rgb(img) if source_frame is None and source_page is None else None
-                        if raster is None:
-                            raster = visual_rgba(img, gray_key) if has_alpha_data(img) else img.convert("RGB")
-                    if display:
-                        raster = orient_visual(raster, source_orientation)
-                    w, h = raster.size
-                    if display and [w, h] != source_orientation["analyzed_size"]:
-                        raise ValueError("display transform dimensions do not match source orientation")
-                else:
-                    w, h = img.size
-                box = (round(x0 * w), round(y0 * h),
-                       round(x1 * w), round(y1 * h))
-                if box[2] - box[0] < 4 or box[3] - box[1] < 4:
-                    raise SourceError(
-                        f"region {crop} is smaller than 4x4 pixels of this "
-                        f"{w}x{h} image — widen it")
-                if profile is not None or display:
-                    region = raster.crop(box)
-                    del raster
-                    if region.mode == "RGBA" and region.getchannel("A").getextrema() == (255, 255):
-                        region = region.convert("RGB")
-                elif has_alpha_data(img):
-                    # Convert while the source transparency key is still present.
-                    region = visual_rgba(img.crop(box), gray_key)
-                    if region.getchannel("A").getextrema() == (255, 255):
-                        region = region.convert("RGB")
-                else:
-                    region = gray16_visual_rgb(img, box) if source_frame is None and source_page is None else None
-                    if region is None:
-                        region = img.convert("RGB").crop(box)
-                # Do not mistake copied source metadata for crop metadata.
-                region.info.clear()
-                applied = source_orientation is not None and source_orientation["exif_applied"]
-                region_info = {"original_width": w, "original_height": h,
-                               "box_pixels": list(box),
-                               "coordinate_frame": "crop-local-display" if applied or display else "crop-local-encoded",
-                               "exif_applied": applied}
-                if page_index is not None:
-                    region_info.update(coordinate_frame="crop-local-tiff-page", page_index=page_index)
-                if display:
-                    region_info["requested_frame"] = "display"
-            fd, crop_path = tempfile.mkstemp(prefix="blindsight-crop-",
-                                             suffix=".png")
-            generated_paths.append(crop_path)
-            os.close(fd)
-            try:
-                region.save(crop_path)
-            except Exception:
-                os.unlink(crop_path)
-                raise
-            if tmp_path is not None:
-                os.unlink(tmp_path)
-            tmp_path, path = crop_path, crop_path
-            label = (f"{label} [region x={x0:.2f}-{x1:.2f}, "
-                     f"y={y0:.2f}-{y1:.2f}]")
-
-        descriptor = extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
-                                      ocr_word_extents=ocr_word_extents,
-                                      frame_index=0 if region_info is not None else frame_index,
-                                      coordinate_frame="native" if region_info is not None else coordinate_frame,
-                                      ocr_order=ocr_order,
-                                      color_mode="decoded" if region_info is not None else color_mode,
-                                      page_index=None if region_info is not None else page_index)
-        descriptor.source = label
-        descriptor.region = region_info
-        if region_info is not None:
-            descriptor.source_orientation = source_orientation
-            descriptor.source_frame = source_frame
-            descriptor.source_page = source_page
-            descriptor.color_view = color_view
-        return descriptor
-    except Exception as exc:
-        clean = _generated_path_error(exc, generated_paths)
-        if clean is not None:
-            raise clean from None
-        raise
-    finally:
-        try:
-            if tmp_path is not None and os.path.exists(tmp_path):
-                os.unlink(tmp_path)
-        except Exception as exc:
-            clean = _generated_path_error(exc, generated_paths)
-            if clean is not None:
-                raise clean from None
-            raise
+    return extract_resolved(source, label, selected, codes_backend, extract_selected,
+                            data=data, crop=crop, ocr_word_limit=ocr_word_limit,
+                            ocr_word_extents=ocr_word_extents, frame_index=frame_index,
+                            coordinate_frame=coordinate_frame, ocr_order=ocr_order,
+                            color_mode=color_mode, page_index=page_index)
 
 
 # ---------------------------------------------------------------------------
@@ -752,15 +588,8 @@ def _tool_read_text(args: dict[str, Any]) -> str:
 
 def _tool_inspect_region(args: dict[str, Any], *, native=False) -> str | dict:
     _output_options(args)
-    coords = []
-    for key in ("x0", "y0", "x1", "y1"):
-        value = args[key]
-        if type(value) not in (int, float) or not 0 <= value <= 1:
-            raise SourceError(f"{key} must be a number between 0 and 1")
-        coords.append(float(value))
-    x0, y0, x1, y1 = coords
-    if x1 <= x0 or y1 <= y0:
-        raise SourceError("region is empty: need x0 < x1 and y0 < y1")
+    coords = [crop_coordinate(key, args[key]) for key in ("x0", "y0", "x1", "y1")]
+    x0, y0, x1, y1 = validate_crop(coords)
     descriptor = _extract_from_source(args["source"], modules=args.get("modules"),
                                       codes_backend=args.get("codes_backend", "opencv"),
                                       crop=(x0, y0, x1, y1),

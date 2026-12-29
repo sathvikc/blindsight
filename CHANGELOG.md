@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.33.0] — Unreleased
+
+### Added
+
+- Inspect original-image regions directly with Python `extract(..., crop=(x0, y0, x1, y1))` or CLI `--crop x0 y0 x1 y1`. Both use the existing MCP crop implementation and preserve original source dimensions, crop boundaries, and selected frame or page metadata. Full-image behavior and the MCP tool contract are unchanged.
+
 ## [0.32.13] — Unreleased
 
 ### Fixed

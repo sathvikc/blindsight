@@ -92,6 +92,21 @@ def main():
         sample = api["modules"]["stats"]["data"]["channels"]
         require((api["width"], api["height"]) == (12, 8)
                 and [sample[c]["mean"] for c in "rgb"] == [100, 120, 140], "Synthetic pixel oracle failed.")
+        box = (.25, .25, .75, .75)
+        local = blindsight.extract(str(file), modules=["stats"], crop=box).to_json()
+        crop_cli = json.loads(run("blindsight", [str(file), "--crop", *map(str, box),
+                                               "-m", "stats", "-f", "json"]))
+        request = requests[-1]
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "inspect_region", "arguments": {
+                "source": str(file), "modules": ["stats"], "format": "json",
+                **dict(zip(("x0", "y0", "x1", "y1"), box))}}}
+        crop_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not crop_reply["isError"] and local == crop_cli == crop_reply["structuredContent"],
+                "Installed crop entrypoints disagree.")
+        require((local["width"], local["height"]) == (6, 4)
+                and local["region"]["box_pixels"] == [3, 2, 9, 6], "Installed crop geometry differs.")
+        requests[-1] = request
         # These are two different states: the image has measurable pixels;
         # OCR and ZXing were not run because their optional readers are absent.
         readers = ["stats", "ocr", "codes"]

@@ -23,7 +23,8 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
             enable_plugins: bool = False, *, codes_backend: str = "opencv",
             ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
             ocr_word_extents: bool = False, frame_index: int = 0,
-            coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None) -> ImageDescriptor:
+            coordinate_frame: str = "native", ocr_order: str = "spatial", color_mode: str = "decoded", page_index: int | None = None,
+            crop: tuple[float, float, float, float] | list[float] | None = None) -> ImageDescriptor:
     """Extract a structured descriptor from the image at ``path``.
 
     Args:
@@ -44,6 +45,8 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
         page_index: Explicit classic TIFF main-directory index (0–511); None keeps default behavior.
         coordinate_frame: "native" (default decoder raster) or explicit "display" (still JPEG/PNG/single-page classic TIFF).
         color_mode: "decoded" (default) or "icc-srgb" (still JPEG/8-bit PNG with matching RGB/gray matrix ICC).
+        crop: Optional normalized (x0, y0, x1, y1) in the analyzed source raster;
+            the crop uses original pixels and returns crop-local evidence and source-region metadata.
 
     Returns:
         An :class:`ImageDescriptor` with one result per requested module.
@@ -55,8 +58,20 @@ def extract(path: str | PathLike[str], modules: Iterable[str] | None = None,
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
     validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
+    if crop is not None:
+        from .crop_extraction import SourceError, extract_resolved, validate_crop
+        crop = validate_crop(crop)
     registry = load_registry(enable_plugins=enable_plugins)
     selected = resolve_modules(registry, modules, codes_backend)
+    if crop is not None:
+        path = _path_string(path)
+        try:
+            return extract_resolved(path, path, selected, codes_backend, extract_selected, crop=crop,
+                                    ocr_word_limit=ocr_word_limit, ocr_word_extents=ocr_word_extents,
+                                    frame_index=frame_index, coordinate_frame=coordinate_frame,
+                                    ocr_order=ocr_order, color_mode=color_mode, page_index=page_index)
+        except SourceError as exc:
+            raise ValueError(str(exc)) from None
     return extract_selected(path, selected, codes_backend, ocr_word_limit=ocr_word_limit,
                             ocr_word_extents=ocr_word_extents, frame_index=frame_index, coordinate_frame=coordinate_frame,
                             ocr_order=ocr_order, color_mode=color_mode, page_index=page_index)
@@ -131,6 +146,19 @@ def resolve_modules(registry: list, modules: Iterable[str] | None,
     return [m for m in registry if m.NAME in selected]
 
 
+def _path_string(path):
+    # Resolve the path protocol once before I/O, not the filesystem path:
+    # selected frames/pages may open or stat it more than once. The same
+    # lexical string must identify the decoded file and serialize as source.
+    path = fspath(path)
+    if not isinstance(path, str):
+        raise TypeError("path must be a string or a str-backed PathLike")
+    # Avoid a str subclass's overridden __str__ in text rendering; retain
+    # the underlying string without expanding or resolving any path.
+    path = str.__str__(path)
+    return path
+
+
 def extract_selected(path: str | PathLike[str], selected: list, codes_backend: str, *,
                      ocr_word_limit: int = DEFAULT_OCR_WORD_LIMIT,
                      ocr_word_extents: bool = False, frame_index: int = 0,
@@ -143,15 +171,7 @@ def extract_selected(path: str | PathLike[str], selected: list, codes_backend: s
     validate_coordinate_frame(coordinate_frame, frame_index)
     validate_color_mode(color_mode, frame_index)
     validate_page_index(page_index, frame_index, coordinate_frame, color_mode)
-    # Resolve the path protocol once before I/O, not the filesystem path:
-    # selected frames/pages may open or stat it more than once. The same
-    # lexical string must identify the decoded file and serialize as source.
-    path = fspath(path)
-    if not isinstance(path, str):
-        raise TypeError("path must be a string or a str-backed PathLike")
-    # Avoid a str subclass's overridden __str__ in text rendering; retain
-    # the underlying string without expanding or resolving any path.
-    path = str.__str__(path)
+    path = _path_string(path)
     ctx = load_context(path, composite_alpha=True, frame_index=frame_index, coordinate_frame=coordinate_frame,
                        color_mode=color_mode, page_index=page_index)
     ctx.codes_backend = codes_backend

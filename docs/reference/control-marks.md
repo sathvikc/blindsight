@@ -15,7 +15,7 @@ if result.available:
 blindsight checklist.png -m control_marks -f json
 ```
 
-MCP: `describe_image` with `modules:["control_marks"]`. Use `inspect_region` to inspect a high-resolution crop if the full image loses small detail; coordinates are relative to the resulting crop.
+MCP: `describe_image` with `modules:["control_marks"]`. If the full image loses small detail, inspect a high-resolution crop with Python `extract(..., crop=(x0, y0, x1, y1))`, CLI `--crop x0 y0 x1 y1` or MCP `inspect_region`. Coordinates are relative to the resulting crop. Cropping cannot restore detail missing from the original raster.
 
 ## Read the evidence
 

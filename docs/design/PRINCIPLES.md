@@ -152,3 +152,11 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Decision:** share the existing full-range grayscale sample proxy with decoder-supported single-image opaque unsigned MINISBLACK TIFF16, checking the retained unsigned mode and declared sample layout. Leave the strict selected-page adapter and TIFF color-query refusal alone.
 - **Reason:** an actual NASA unsigned TIFF displacement map was described entirely white even though the decoder retained varied 16-bit data. Generic integer-to-RGB conversion clips those samples, so use the same explicit nearest-code rule as PNG16.
 - **Trade-off:** a decoded RGB8 proxy, not scientific sample interpretation or color-managed appearance. Preserve the existing coordinate frame, format limits and all other sample layouts. No new decoder or dependency. [Frozen evidence](../../benchmark/gray16-tiff/README.md).
+
+
+## Local original-pixel regions (0.33.0)
+
+- **Decision:** use the existing MCP crop implementation for local Python and CLI extraction, with a normalized four-edge option. Preserve the analyzed source frame, crop rectangle, and source metadata. MCP alone resolves URLs and inline images.
+- **Reason:** saving a manual crop can lose source geometry and selected-frame provenance; decoded and displayed coordinates can refer to different pixels. The original-pixel crop also helps when overview resampling loses detail.
+- **Alternatives:** require a saved crop or a running MCP server. Both can work, but the saved crop alone does not carry the original evidence scope.
+- **Limits:** identical crop validation and measurements, not a new detector or universal OCR improvement. No automatic crop or display fallback, no pairwise crop option, no additional dependency.

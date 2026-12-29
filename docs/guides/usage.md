@@ -36,7 +36,7 @@ if ocr is not None and ocr.available:
     print(ocr.data["text"])
 ```
 
-The Python path can be a string or a string-backed `pathlib.Path` (or other `os.PathLike`). The returned `source` is the exact filesystem path string, so `json.dumps(descriptor.to_json())` works without a custom path serializer. It is not resolved to an absolute path or expanded. Byte paths and file-like objects are not part of this filesystem API; use a string path. MCP has a separate source transport for URLs and inline images.
+The Python path can be a string or a string-backed `pathlib.Path` (or other `os.PathLike`). For a full image, the returned `source` is the exact filesystem path string, so `json.dumps(descriptor.to_json())` works without a custom path serializer. It is not resolved to an absolute path or expanded. Byte paths and file-like objects are not part of this filesystem API; use a string path. MCP has a separate source transport for URLs and inline images.
 
 Before sending a descriptor to a model, [choose and review the fields you share](model-handoff.md). The default includes EXIF and the source label.
 
@@ -66,7 +66,18 @@ Each omitted module is named together with its availability; omission is not a n
 
 JSON is always full for the selected modules; a text budget with JSON is rejected. For exact selected fields instead of a whole-section text budget, select modules first, then pick fields in your caller (and retain required coordinate scope or availability). [Measured examples and limits](../../benchmark/budget-feasibility/README.md).
 
-For MCP `inspect_region`, coordinates are fractions of the **analyzed source raster** (encoded JPEG/PNG or decoder-oriented TIFF by default). Set `coordinate_frame: "display"` consistently in overview and crop to follow EXIF display coordinates for supported still images. See [source orientation](../reference/reading-images.md#source-orientation-and-coordinates) before using coordinates from a photo viewer. Crop boundaries are rounded to integer source pixels. Text includes original size and actual crop bounds; `format: "json"` returns the same information in `region`, alongside the crop-local module output.
+Inspect only a region without first saving a new image:
+
+```python
+detail = extract("report.png", modules=["ocr"], crop=(0.1, 0.2, 0.8, 0.9))
+print(detail.region)
+```
+
+```sh
+blindsight report.png --crop 0.1 0.2 0.8 0.9 -m ocr -f json
+```
+
+The same four edges are `x0`, `y0`, `x1`, `y1` in MCP `inspect_region`. Coordinates are fractions of the **analyzed source raster** (encoded JPEG/PNG or decoder-oriented TIFF by default). Set `coordinate_frame: "display"` consistently in overview and crop to follow EXIF display coordinates for supported still images. See [source orientation](../reference/reading-images.md#source-orientation-and-coordinates) before using coordinates from a photo viewer. Crop boundaries are rounded to integer source pixels. A crop smaller than 4×4 source pixels is rejected. Text and JSON preserve the original size, frame/page scope and actual crop bounds; JSON returns them in `region` and source metadata, alongside crop-local module output. The source label includes the requested region. The same rules apply to all three entry points. Python and CLI remain local-file operations.
 
 For a normalized crop coordinate `(u, v)`, map back using `x=(left + u*(right-left))/original_width` and `y=(top + v*(bottom-top))/original_height`. Right and bottom are exclusive. Reported normalized geometry is approximate and some modules round their positions.
 
@@ -90,7 +101,7 @@ Use `blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f jso
 
 ## Profile-managed colors
 
-Keep decoded colors by default, or use `extract("photo.jpg", color_mode="icc-srgb")` / `blindsight photo.jpg --color-mode icc-srgb -f json` for an explicit embedded RGB/gray matrix ICC conversion. It is independent of EXIF coordinate selection. For crops use the same MCP color_mode. [Supported profiles and refusals](../reference/reading-images.md#profile-managed-colors).
+Keep decoded colors by default, or use `extract("photo.jpg", color_mode="icc-srgb")` / `blindsight photo.jpg --color-mode icc-srgb -f json` for an explicit embedded RGB/gray matrix ICC conversion. It is independent of EXIF coordinate selection. For crops use the same color mode as the overview. [Supported profiles and refusals](../reference/reading-images.md#profile-managed-colors).
 
 ## Experimental indexed color
 
