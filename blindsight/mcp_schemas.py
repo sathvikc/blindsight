@@ -8,7 +8,8 @@ from __future__ import annotations
 
 from typing import Any
 
-from .color_regions import _MAX_BATCH_QUERIES
+from .color_regions import _MAX_BATCH_QUERIES, _MAX_SIDE
+from .color_runs import MAX_STRIPS, MAX_RUNS_PER_STRIP
 from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS
 
 
@@ -322,6 +323,38 @@ _TEXT_LOCATIONS = _object({
                    "numeric_disagreements")]}}])
 
 
+_RUN_EDGE = {"type": "integer", "minimum": 0, "maximum": _MAX_SIDE}
+_RUN_INDEX = {"type": "integer", "minimum": 0, "maximum": _MAX_SIDE-1}
+_RUN_STRIP = _object({
+    "index": _RUN_INDEX, "matched_pixels": _RUN_EDGE, "run_count": _RUN_EDGE,
+    "runs_complete": _BOOL, "runs": _array(_array(_RUN_EDGE, 2), maxItems=MAX_RUNS_PER_STRIP),
+}, additionalProperties=False, oneOf=[
+    {"properties": {"runs_complete": {"const": True},
+                    "run_count": {"maximum": MAX_RUNS_PER_STRIP}}},
+    {"properties": {"runs_complete": {"const": False},
+                    "run_count": {"minimum": MAX_RUNS_PER_STRIP + 1},
+                    "runs": {"maxItems": 0}}},
+])
+_COLOR_RUNS = _object({
+    "image_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "coordinate_frame": {"const": "decoded-image-pixel-edges"},
+    "color_space": {"const": "decoded-rgb8"}, "alpha_canvas": {"const": "#ffffff"},
+    "exif_applied": {"const": False}, "color": {"type": "string", "pattern": "^#[0-9a-f]{6}$"},
+    "tolerance": {"type": "integer", "minimum": 0, "maximum": 255},
+    "axis": _enum("rows", "columns"),
+    "positions": _array(_RUN_INDEX, minItems=1, maxItems=MAX_STRIPS),
+    "span": {"anyOf": [_array(_RUN_EDGE, 2), {"type": "null"}]},
+    "status": _enum("measured", "abstain"), "reason": _REASON,
+    "strips": _array(_RUN_STRIP, maxItems=MAX_STRIPS),
+}, ["image_size", "coordinate_frame", "color_space", "alpha_canvas", "exif_applied",
+    "color", "tolerance", "axis", "positions", "span", "status", "strips"],
+    additionalProperties=False, oneOf=[
+        {**_state("measured", image_size=_SIZE, span=_array(_RUN_EDGE, 2), strips={"minItems": 1}),
+         "not": {"required": ["reason"]}},
+        _state("abstain", "reason", strips={"maxItems": 0}),
+    ])
+
+
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "describe_image": _DESCRIPTOR,
     "locate_text": _TEXT_LOCATIONS,
@@ -333,6 +366,7 @@ OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "measure_viewport_overlap": _VIEWPORT,
     "measure_color_regions": _COLOR,
     "measure_color_regions_batch": _object({"results": _array(_COLOR, minItems=1, maxItems=_MAX_BATCH_QUERIES)}, additionalProperties=False),
+    "measure_color_runs": _COLOR_RUNS,
     "map_region": _MAP_REGION,
     "measure_region_retention": _RETENTION,
 }

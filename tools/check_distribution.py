@@ -131,6 +131,17 @@ def main():
                 "Installed native color batch entrypoints disagree.")
         require(batch_api == {"results": [color_api, blindsight.measure_color_regions(file, "#ffffff")]},
                 "Installed batch result differs from individual queries.")
+        run_query = {"color": color, "axis": "columns", "positions": [0, 11, 0], "span": [1, 7]}
+        run_api = blindsight.measure_color_runs(file, **run_query)
+        run_cli = json.loads(run("blindsight", [str(file), "--measure-color-runs", json.dumps(run_query), "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "measure_color_runs", "arguments": {"source": str(file), **run_query, "format": "json"}}}
+        run_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not run_reply["isError"] and run_api == run_cli == run_reply["structuredContent"],
+                "Installed native color run entrypoints disagree.")
+        require(run_api["strips"] == [
+            {"index": x, "matched_pixels": 6, "run_count": 1, "runs_complete": True, "runs": [[1, 7]]}
+            for x in [0, 11, 0]], "Installed scanline geometry differs.")
         text_api = blindsight.locate_text(file, "known words")
         text_cli = json.loads(run("blindsight", [str(file), "--locate-text", "known words", "-f", "json"]))
         requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {

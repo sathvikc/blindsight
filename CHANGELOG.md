@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.39.0] — Unreleased
+
+### Added
+
+- Measure a selected color's native half-open intervals on up to 32 rows or columns with `measure_color_runs`, CLI `--measure-color-runs` or MCP. One decode, exact counts, up to 128 intervals per strip. Existing color queries are unchanged; the result does not reconstruct chart values or paths.
+
 ## [0.38.0] — Unreleased
 
 ### Added

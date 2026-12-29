@@ -45,10 +45,13 @@ def _abstain(reason: str) -> dict[str, Any]:
 
 def _measure(rgb: np.ndarray, color: tuple[int, int, int], tolerance: int,
              min_pixels: int) -> dict[str, Any]:
+    return _measure_mask(_color_mask(rgb, color, tolerance), min_pixels)
+
+
+def _color_mask(rgb: np.ndarray, color: tuple[int, int, int], tolerance: int) -> np.ndarray:
     lower = tuple(max(0, c - tolerance) for c in color)
     upper = tuple(min(255, c + tolerance) for c in color)
-    mask = cv2.inRange(rgb, lower, upper)
-    return _measure_mask(mask, min_pixels)
+    return cv2.inRange(rgb, lower, upper)
 
 
 def _measure_mask(mask: np.ndarray, min_pixels: int) -> dict[str, Any]:
@@ -129,11 +132,11 @@ def _native_header_reason(image):
     return animation_abstention_reason(image)
 
 
-def _load_native_rgb(source, *, batch_crops=None):
+def _load_native_rgb(source, *, batch_crops=None, preflight=None):
     """One source snapshot; preflight batch geometry before loading pixels.
 
     Return source dimensions, the native visual RGB array, an abstention
-    reason, and any preflighted batch boxes. The single query deliberately
+    reason, and any preflighted geometry. The single query deliberately
     resolves its crop after decoding, as before.
     """
     if cv2 is None:
@@ -154,6 +157,8 @@ def _load_native_rgb(source, *, batch_crops=None):
                        for box in boxes)
             if area > _MAX_BATCH_PIXELS:
                 raise ValueError(f"batch exceeds {_MAX_BATCH_PIXELS} measured pixels")
+        elif preflight is not None:
+            boxes = preflight(w, h)
         gray_key, _, frame_scope = load_measured_source(im, coordinate_frame="native")
         if frame_scope is not None:
             return size, None, "animated_image", None

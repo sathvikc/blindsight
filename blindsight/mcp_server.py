@@ -38,8 +38,9 @@ from .text_locations import (DEFAULT_MATCH_LIMIT, MAX_MATCH_LIMIT, MAX_QUERY_CHA
                              validate_text_query, project_text_locations, render_text_locations)
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
-from .color_regions import (_MAX_BATCH_QUERIES, measure_color_regions, measure_color_regions_batch,
+from .color_regions import (_MAX_SIDE, _MAX_BATCH_QUERIES, measure_color_regions, measure_color_regions_batch,
                             render_color_regions, render_color_regions_batch)
+from .color_runs import MAX_STRIPS, run_color_query, render_color_runs
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import codes, load_registry
@@ -417,6 +418,34 @@ _TOOLS: list[dict[str, Any]] = [
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "queries"],
+            "additionalProperties": False,
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "measure_color_runs",
+        "description": (
+            "Measure a supplied color along 1–32 ordered native pixel rows or columns "
+            "of a local still raster. Optional half-open span and inclusive per-channel "
+            "tolerance (default exact). Reports matching counts and half-open runs; "
+            "more than 128 runs on a strip withholds its intervals, not its counts. "
+            "No interpolation, chart interpretation or object recognition."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": "Existing local image path."},
+                "color": _COLOR_QUERY_PROPS["color"],
+                "tolerance": _COLOR_QUERY_PROPS["tolerance"],
+                "axis": {"enum": ["rows", "columns"], "description": "Rows scan x; columns scan y."},
+                "positions": {"type": "array", "minItems": 1, "maxItems": MAX_STRIPS,
+                              "items": {"type": "integer", "minimum": 0, "maximum": _MAX_SIDE-1}},
+                "span": {"type": "array", "minItems": 2, "maxItems": 2,
+                         "items": {"type": "integer", "minimum": 0, "maximum": _MAX_SIDE},
+                         "description": "Half-open native start/end. Omit for full strips."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["source", "color", "axis", "positions"],
             "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
@@ -862,6 +891,17 @@ def _tool_measure_color_regions_batch(args: dict[str, Any], *, native=False) -> 
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_regions_batch(result)
 
 
+def _tool_measure_color_runs(args: dict[str, Any], *, native=False) -> str | dict:
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    source = args["source"]
+    if not isinstance(source, str):
+        raise SourceError("source must be an existing local image file")
+    result = run_color_query(source, {k: v for k, v in args.items() if k not in ("source", "format")})
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_runs(result)
+
+
 def _tool_map_region(args: dict[str, Any], *, native=False) -> str | dict:
     if set(args) - {"location", "region", "direction", "crop", "format"}:
         raise SourceError("map_region accepts only location, region, direction, crop and format")
@@ -902,6 +942,7 @@ _TOOL_HANDLERS = {
     "measure_viewport_overlap": _tool_measure_viewport_overlap,
     "measure_color_regions": _tool_measure_color_regions,
     "measure_color_regions_batch": _tool_measure_color_regions_batch,
+    "measure_color_runs": _tool_measure_color_runs,
     "map_region": _tool_map_region,
     "measure_region_retention": _tool_measure_region_retention,
 }

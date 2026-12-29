@@ -91,6 +91,10 @@ For AVIF, report only the installed decoder's selected RGB8/RGBA8 raster, index,
 
 In a bounded private copy, redirect only the first/selected-next pointers. Decode one page using native TIFF orientation and label its page and crops. No inferred count, later traversal, pairwise mapping or display/ICC option.
 
+## Native color measurements
+
+- Region, batch and run queries share one decoded RGB8 color policy and native raster limits. For runs, preflight all 1–32 ordered row or column indices and half-open span against the open source header before decoding. Count all matching pixels and runs; withhold only interval geometry on strips above the 128-run cap. Keep coordinates absolute and retain duplicates. Do not infer paths, interpolate or treat matching color as a semantic object.
+
 ## Comparing images and mapping regions
 
 - Location and comparison are local-file operations outside the module registry. Preserve bounded search, the established feature/fit/pixel predicates, explicit ambiguity and abstention. The exact-RGB duplicate check may reject only when it observes two complete integer translations. Otherwise retain the earlier result. Resampled equality is not evidence; a bounded search cannot prove uniqueness.

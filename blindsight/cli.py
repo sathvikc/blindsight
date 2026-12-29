@@ -16,6 +16,7 @@ from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (measure_color_regions, measure_color_regions_batch,
                             render_color_regions, render_color_regions_batch)
+from .color_runs import run_color_query, render_color_runs
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import REGISTRY, codes
@@ -46,6 +47,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: report native RGB pixel occupancy and connected regions")
     pair.add_argument("--measure-colors", metavar="JSON_LIST", action="append",
                       help="opt-in: measure 1–8 native color queries from one decode")
+    pair.add_argument("--measure-color-runs", metavar="JSON_OBJECT", action="append",
+                      help="opt-in: measure color intervals on up to 32 native rows or columns")
     pair.add_argument("--map-region", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="map a normalized region using saved location/comparison JSON")
     pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
@@ -164,6 +167,8 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     if args.measure_colors is not None and len(args.measure_colors) != 1:
         parser.error("--measure-colors requires one JSON list")
+    if args.measure_color_runs is not None and len(args.measure_color_runs) != 1:
+        parser.error("--measure-color-runs requires one JSON object")
     if args.compare_pixels_to is not None and len(args.compare_pixels_to) != 1:
         parser.error("--compare-pixels-to requires one second image")
     if args.pixel_sample_mode is not None and args.compare_pixels_to is None:
@@ -171,9 +176,11 @@ def main(argv: list[str] | None = None) -> int:
         return 2
     if args.crop is not None and any(value is not None for value in (
             args.locate_in, args.compare_to, args.find_occurrences_in, args.overlap_with,
-            args.map_region, args.measure_retention, args.measure_colors)):
+            args.map_region, args.measure_retention, args.measure_colors, args.measure_color_runs)):
         if args.measure_colors is not None:
             parser.error("--crop is not allowed with --measure-colors; use crop in each query")
+        if args.measure_color_runs is not None:
+            parser.error("--crop is not allowed with --measure-color-runs; use native positions and span")
         parser.error("--crop is not allowed with pairwise or mapping operations")
 
     if args.measure_color is None and (args.color_tolerance is not None or args.color_min_pixels is not None):
@@ -236,17 +243,21 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         return _write_result(rendered, args.output, args.format, "mapped region")
 
-    if args.measure_color is not None or args.measure_colors is not None:
+    if args.measure_color is not None or args.measure_colors is not None or args.measure_color_runs is not None:
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
                 or args.page_index is not None or args.frame_index != 0 or args.coordinate_frame != "native"
                 or args.ocr_order != "spatial" or args.color_mode != "decoded"):
-            option = "--measure-color" if args.measure_colors is None else "--measure-colors"
+            option = ("--measure-color-runs" if args.measure_color_runs is not None
+                      else "--measure-color" if args.measure_colors is None else "--measure-colors")
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
-            if args.measure_colors is not None:
+            if args.measure_color_runs is not None:
+                result = run_color_query(args.image, _batch_queries_json(args.measure_color_runs[0]))
+                render = render_color_runs
+            elif args.measure_colors is not None:
                 result = measure_color_regions_batch(args.image, _batch_queries_json(args.measure_colors[0]))
                 render = render_color_regions_batch
             else:
