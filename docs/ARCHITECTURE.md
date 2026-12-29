@@ -60,7 +60,7 @@ The diagram above shows the built-in path (`modules.REGISTRY`); when a caller op
 
 | File | Role | Notes |
 |---|---|---|
-| `context.py` | `ImageContext` dataclass + `load_context()` + `ModuleUnavailable` | Rec. 601 luma grayscale; native default; opt-in display EXIF transform; TIFF decoding may rotate; source orientation and coordinate frame reported |
+| `context.py` | `ImageContext` dataclass + `load_context()` + `ModuleUnavailable` | Rec. 601 luma grayscale with identical bounded row-block float-dot truncation; native default; opt-in display EXIF transform; TIFF decoding may rotate; source orientation and coordinate frame reported |
 | `extractor.py` | `extract(path, modules=None)` orchestrator | Validates selections before image I/O, runs modules in registry order, catches module failures and derives layout |
 | `descriptor.py` | `ModuleResult`, `ImageDescriptor` | Each result carries its own `render` callable, keeping presentation next to the logic that produced the data. `descriptor.get(name)` looks up a section |
 | `formatter.py` | `to_text()` / `to_json()` | Text: `=== IMAGE DESCRIPTOR ===` header, `source/size/modules` lines, one `[Section]` per result. JSON mirrors the same structure keyed by module name |

@@ -26,6 +26,7 @@ from .color_management import (check_color_request, prepare_icc_source,
 DEFAULT_OCR_WORD_LIMIT = 80
 MAX_OCR_WORD_LIMIT = 2000
 _MAX_PNG_METADATA_CHUNKS = 16_384
+_GRAY_BATCH_PIXELS = 256 * 1024
 
 
 class ModuleUnavailable(Exception):
@@ -627,6 +628,24 @@ def load_tiff_page(path, page_index):
         raise
 
 
+def _luma8(rgb: np.ndarray) -> np.ndarray:
+    """Rec. 601 luma with the existing float-dot truncation.
+
+    Row blocks bound the temporary float64 channel conversion on the
+    working raster. Keep the same dot/cast operation: fixed-point or a
+    different summation order changes some integer-boundary RGB values.
+    """
+    height, width = rgb.shape[:2]
+    rows = max(1, _GRAY_BATCH_PIXELS // width)
+    weights = [0.299, 0.587, 0.114]
+    if rows >= height:
+        return np.dot(rgb[..., :3], weights).astype(np.uint8)
+    gray = np.empty((height, width), dtype=np.uint8)
+    for start in range(0, height, rows):
+        gray[start:start + rows] = np.dot(rgb[start:start + rows, ..., :3], weights).astype(np.uint8)
+    return gray
+
+
 def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = False, frame_index: int = 0, coordinate_frame: str = "native", color_mode: str = "decoded", page_index: int | None = None) -> ImageContext:
     """Load an image into an :class:`ImageContext`.
 
@@ -732,8 +751,7 @@ def load_context(path: str, max_side: int = 1600, *, composite_alpha: bool = Fal
         rgb_pil = rgb_pil.resize(new_size, Image.LANCZOS)
 
     rgb = np.asarray(rgb_pil, dtype=np.uint8)
-    # Rec. 601 luma — matches what most CV tooling expects for grayscale.
-    gray = np.dot(rgb[..., :3], [0.299, 0.587, 0.114]).astype(np.uint8)
+    gray = _luma8(rgb)
 
     return ImageContext(
         path=path,

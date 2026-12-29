@@ -174,3 +174,10 @@ These are the signals that the descriptor is *insufficient* and the real image s
 - **Reason:** actual document/UI color queries spent substantial time constructing repeated integer key arrays and selected RGB copies.
 - **Alternatives:** NumPy packed keys reduce some scratch use but did not improve measured end-to-end time. Changing the quantizer or representative samples would change evidence.
 - **Trade-off:** native histogram/mask work uses the existing dependency. It speeds many color-heavy queries, not every photo, default OCR workload or total process memory. [Measured evidence](../../benchmark/color-grid-performance/README.md).
+
+## Bound grayscale scratch without changing its values (0.41.5)
+
+- **Decision:** apply the original float dot and uint8 truncation in row blocks of at most approximately 256 Ki pixels on the normal working raster. Small rasters retain the single call.
+- **Reason:** the full float64 conversion of RGB working pixels dominated native peak memory on larger actual document and photo queries.
+- **Alternatives:** direct per-channel float arithmetic and fixed-point integer floor changed some colors near exact integer-luma boundaries. Do not substitute those or OpenCV rounding.
+- **Trade-off:** bounded scratch reduces context/selected-extraction memory; it does not reduce every default OCR peak or the pre-existing full-resolution decoder allocation. [Exhaustive and real-workflow evidence](../../benchmark/context-gray-memory/README.md).
