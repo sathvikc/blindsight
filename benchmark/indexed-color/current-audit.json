@@ -1,0 +1,110 @@
+{
+  "version": "0.34.0",
+  "source_commit": "6090bdcb409900984278cce529e7d1bab53b1cb6",
+  "indexed_module_blob": "3cfb8e20d5b4d4ebac0773f1be893c30c1deb927",
+  "original_module_matches_0_31_3": true,
+  "source_preparation": "../native-color-roi/study.py",
+  "default_omits_indexed_color": true,
+  "results": [
+    {
+      "source": "bars.png",
+      "crop": null,
+      "grid_size": [
+        26,
+        18
+      ],
+      "palette": 12,
+      "body_bytes": 738,
+      "compact_json_bytes": 1167,
+      "body_sha256": "84aa12769d7b9ca0c22ef74b4769ebc9ce9e17d6c5980595da58b940b6b9cd7f",
+      "all_interfaces_equal": true
+    },
+    {
+      "source": "bars.png",
+      "crop": [
+        0.1,
+        0.2,
+        0.8,
+        0.9
+      ],
+      "grid_size": [
+        26,
+        18
+      ],
+      "palette": 12,
+      "body_bytes": 752,
+      "compact_json_bytes": 1181,
+      "body_sha256": "c8f6e81fa3fccbf5be9534cbe067645c361036424f2e3aff6fd3dbe0aec3190b",
+      "all_interfaces_equal": true
+    },
+    {
+      "source": "dust.png",
+      "crop": null,
+      "grid_size": [
+        22,
+        21
+      ],
+      "palette": 12,
+      "body_bytes": 736,
+      "compact_json_bytes": 1171,
+      "body_sha256": "95d855f5e6fbf4d317813c60cd284e72d90c6da1799748ab81dceccb14127799",
+      "all_interfaces_equal": true
+    },
+    {
+      "source": "dust.png",
+      "crop": [
+        0.1,
+        0.2,
+        0.8,
+        0.9
+      ],
+      "grid_size": [
+        22,
+        21
+      ],
+      "palette": 12,
+      "body_bytes": 725,
+      "compact_json_bytes": 1160,
+      "body_sha256": "514449222e1420094e01b824fd3b7ca5caf086161a6f68400b74782cce8f51d7",
+      "all_interfaces_equal": true
+    },
+    {
+      "source": "nist-ui.png",
+      "crop": null,
+      "grid_size": [
+        24,
+        19
+      ],
+      "palette": 12,
+      "body_bytes": 709,
+      "compact_json_bytes": 1140,
+      "body_sha256": "e6c3e13a3521421edbfb6861cf51b8b12c48474dfa596645e60967d919183052",
+      "all_interfaces_equal": true
+    },
+    {
+      "source": "nist-ui.png",
+      "crop": [
+        0.1,
+        0.2,
+        0.8,
+        0.9
+      ],
+      "grid_size": [
+        24,
+        19
+      ],
+      "palette": 12,
+      "body_bytes": 709,
+      "compact_json_bytes": 1140,
+      "body_sha256": "d1ab9b414eafe762b26c376ba0ecdc82ea5bba297d84572c6753d4b2a1e7f61a",
+      "all_interfaces_equal": true
+    }
+  ],
+  "docs_only_archive_check": {
+    "wheel_members_identical": 50,
+    "wheel_sha256_equal": "e1ca4821f2fdc1a475d5590a24a9c0df4e3964f06c8c85faa42a5c778bbf4af4",
+    "sdist_file_contents_identical": 127,
+    "sdist_baseline_sha256": "466356e66dda1def5ec0102d643b3dad19931254eb36fb724badd6f0cd7626af",
+    "sdist_rebuild_sha256": "d76990909d1aa8cd20a9811b5fc09071f754280af70e6253607a797a729d2767"
+  }
+}

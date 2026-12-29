@@ -83,6 +83,8 @@ In Python: `extract("document.png", modules=["ocr"], ocr_word_limit=2000)`. For 
 
 Centers are normalized fractions, not bounding rectangles, and follow the OCR engine's word order. Expanding the limit does not rerun OCR, alter recognized text, or change existing derived layout. The cap only bounds the number of returned word centers, not the size of the entire descriptor. A confidently recognized number may still be wrong. Verify important text and amounts against the image.
 
+For a scanned document, render from the highest-resolution original you have instead of enlarging a low-resolution image. In one [printed-table scan](../../benchmark/numeric-scan-resolution/README.md), the 2000-word limit exposed 19/24 exact cell readings (18 numbers and a printed dash) at native 300 dpi, versus 13/24 at 160 dpi and 9/24 after enlarging the 160-dpi image. A [different archival scan family](../../benchmark/real_documents/longitudinal/README.md) still yielded only 2/24 exact numeric positions. More word locations do not guarantee correct text; verify important numbers against the original.
+
 ## Ordinary photographs and diagrams
 
 Select stats, colors, regions, structure and shapes to inspect ordinary photographs and diagrams. Color swatches sample the analyzed visual raster. The grid describes a representative color in each third of the image when the working raster has at least three pixels on both axes; on smaller axes it uses halves or a single whole-axis cell.
