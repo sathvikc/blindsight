@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import base64
 import binascii
+import http.client
 import json
 import os
 import sys
@@ -65,8 +66,8 @@ _REGISTRY = load_registry(enable_plugins=_ENABLE_PLUGINS)
 _MODULE_NAMES = [m.NAME for m in _REGISTRY]
 
 _SOURCE_DESC = (
-    "The image: a local file path, an http(s) URL, a data: URI, or a bare "
-    "base64-encoded image."
+    "The image: a local file path, an http(s) URL, a base64 data: URI "
+    "(data:image/png;base64,...), or a bare base64-encoded image."
 )
 
 _FRAME_PROP = {"type": "integer", "minimum": 0, "maximum": MAX_FRAME_INDEX, "default": 0,
@@ -548,16 +549,50 @@ _TOOLS: list[dict[str, Any]] = [
 # Image source handling
 
 
+def _declared_length(headers, url: str) -> int | None:
+    # HTTP permits normalizing identical repeated decimal lengths. Never
+    # interpret signed, empty, conflicting or unbounded integer fields.
+    declared = None
+    for header in headers.get_all("Content-Length", []):
+        for part in header.split(","):
+            value = part.strip(" \t")
+            if not value or not value.isascii() or not value.isdecimal():
+                raise SourceError("invalid Content-Length in HTTP image response")
+            canonical = value.lstrip("0") or "0"
+            if declared is not None and declared != canonical:
+                raise SourceError("conflicting Content-Length values in HTTP image response")
+            declared = canonical
+    if declared is None:
+        return None
+    cap = str(_MAX_DOWNLOAD)
+    if len(declared) > len(cap) or (len(declared) == len(cap) and declared > cap):
+        raise SourceError(f"image at {url} exceeds {_MAX_DOWNLOAD} bytes")
+    return int(declared)
+
+
 def _fetch_url(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": "blindsight-mcp"})
     with urllib.request.urlopen(request, timeout=_FETCH_TIMEOUT) as resp:
-        length = resp.headers.get("Content-Length")
-        if length and int(length) > _MAX_DOWNLOAD:
+        length = _declared_length(resp.headers, url)
+        transfer = [part.strip().lower()
+                    for header in resp.headers.get_all("Transfer-Encoding", [])
+                    for part in header.split(",")]
+        if transfer and length is not None:
+            raise SourceError("ambiguous HTTP image response: both Transfer-Encoding and Content-Length")
+        if transfer and (transfer != ["chunked"] or not resp.chunked):
+            raise SourceError("unsupported HTTP image transfer encoding")
+        try:
+            # Read a normalized declared length explicitly: urllib may not
+            # recognize a comma-combined length and might otherwise wait for
+            # connection closure. Unknown-length reads remain capped.
+            data = resp.read(length if length is not None else _MAX_DOWNLOAD + 1)
+        except http.client.IncompleteRead as exc:
+            raise SourceError("incomplete HTTP image response") from exc
+        if len(data) > _MAX_DOWNLOAD:
             raise SourceError(f"image at {url} exceeds {_MAX_DOWNLOAD} bytes")
-        data = resp.read(_MAX_DOWNLOAD + 1)
-    if len(data) > _MAX_DOWNLOAD:
-        raise SourceError(f"image at {url} exceeds {_MAX_DOWNLOAD} bytes")
-    return data
+        if length is not None and len(data) != length:
+            raise SourceError(f"incomplete HTTP image response: declared {length} bytes, received {len(data)}")
+        return data
 
 
 def _decode_base64(payload: str) -> bytes:
@@ -572,6 +607,33 @@ def _decode_base64(payload: str) -> bytes:
         raise SourceError(f"invalid base64 image data: {exc}") from exc
 
 
+def _mime_token(value: str) -> bool:
+    # MIME tokens exclude control characters, space and RFC 2045 tspecials.
+    return bool(value) and all(33 <= ord(char) <= 126 and char not in '()<>@,;:\\"/[]?='
+                               for char in value)
+
+
+def _data_uri_payload(source: str) -> bytes:
+    head, separator, payload = source.partition(",")
+    if not separator:
+        raise SourceError("malformed data: URI (no comma)")
+    fields = head[5:].split(";")
+    if len(fields) < 2 or fields[-1].lower() != "base64":
+        raise SourceError("data: URI requires a terminal ;base64 marker")
+    # An omitted media type is legal; actual format detection remains the
+    # image decoder's job. Allow MIME parameters with URL-escaped tokens,
+    # not a second bare base64 marker or malformed parameter.
+    if fields[0]:
+        media = fields[0].split("/")
+        if len(media) != 2 or not all(_mime_token(part) for part in media):
+            raise SourceError("malformed data: URI media type")
+    for parameter in fields[1:-1]:
+        key, equals, value = parameter.partition("=")
+        if not equals or not _mime_token(key) or not _mime_token(value):
+            raise SourceError("malformed data: URI media parameter")
+    return _decode_base64(payload.strip())
+
+
 def _source_bytes(source: str) -> tuple[bytes | None, str]:
     """Resolve a source argument to (raw bytes, display label).
 
@@ -580,10 +642,7 @@ def _source_bytes(source: str) -> tuple[bytes | None, str]:
     if not isinstance(source, str):
         raise SourceError("source must be a string")
     if source.startswith("data:"):
-        _head, _sep, payload = source.partition(",")
-        if not _sep:
-            raise SourceError("malformed data: URI (no comma)")
-        return _decode_base64(payload.strip()), "<data URI>"
+        return _data_uri_payload(source), "<data URI>"
     if source.startswith(("http://", "https://")):
         return _fetch_url(source), source
     if os.path.exists(source):

@@ -4,6 +4,11 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.41.2](0.41.2.md) | Reject incomplete HTTP responses and malformed base64 data URIs |
+| [0.41.1](0.41.1.md) | Direct MCP callers to the right exact measurement; real adoption workflow checks |
+| [0.41.0](0.41.0.md) | List exact native RGB8 sample colors and counts |
+| [0.40.0](0.40.0.md) | Measure matching-color connectivity at selected native pixels |
+| [0.39.0](0.39.0.md) | Measure exact color runs on selected rows and columns |
 | [0.38.0](0.38.0.md) | Locate exact observed OCR words with measured geometry and optional spacing evidence |
 | [0.37.0](0.37.0.md) | Compare exact unsigned grayscale PNG16 samples without reduction |
 | [0.36.0](0.36.0.md) | Compare exact pixel changes at caller-known native coordinates |
@@ -26,4 +31,4 @@ This removable index records actual version increments, not tags or publications
 | [0.32.1](0.32.1.md) | Exact PNG16 color-region query |
 | [0.32.0](0.32.0.md) | Explicit later AVIF frames |
 
-Earlier records are backfilled from the existing verified receipts, not newly measured results. Evidence-only research commits do not receive another version.
+Earlier records are backfilled from the existing verified receipts, not newly measured results. Evidence-only research commits do not receive another version. [0.41.1 review guide](review-0.41.1.md) gives a verified candidate walkthrough.

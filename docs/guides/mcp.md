@@ -52,13 +52,19 @@ For a quick overview, use `describe_image` with the modules that answer your que
 
 Read `modules.codes` from the returned descriptor. A missed code is not proof that no code exists. Use `inspect_region` for a closer look. The server never opens a URL just because a barcode contained one.
 
+## Image sources
+
+Overview, text and region inspection accept local paths, explicit HTTP(S) URLs, base64 data URIs (for example, `data:image/png;base64,...`) or bare base64 image data. For a data URI use the terminal `;base64` marker and raw base64 payload; plain or percent-encoded payloads are not supported. The header must have valid media-type and parameter token structure, including any URL-escaped parameter values. These labels are not interpreted as an image format declaration: the image decoder determines the actual format.
+
+URL and inline downloads are bounded to 30 MiB (31,457,280 bytes). Incomplete declared HTTP bodies and invalid or ambiguous response framing are errors, not partial image evidence. Lengthless responses and standard chunked framing recognized by Python's HTTP decoder are supported; other transfer codings are refused. The 30-second network timeout applies to blocking socket operations, not a guaranteed whole-transfer deadline. Use trusted clients and explicit URLs; the server does not automatically fetch links found in an image. Exact native color and pairwise pixel tools take existing local files.
+
 ## Pick a tool
 
 For an exact color, row, seed, or known text query, go directly to the matching tool instead of requesting a full descriptor. The [measurement walkthrough](exact-measurements.md) shows how these tools work together.
 
 | Tool | What it does |
 |---|---|
-| `describe_image` | Measure the selected modules for an image path, URL, data URI or base64 input |
+| `describe_image` | Measure the selected modules for an image path, URL, base64 data URI or bare base64 input |
 | `read_text` | Read OCR text and paragraphs, plus cells in supported ruled tables |
 | `locate_text` | Find exact observed token candidates with measured word geometry and optional spacing evidence ([contract](../reference/text-locations.md)) |
 | `inspect_region` | Measure a region of the original pixels, within the usual analysis-size cap |

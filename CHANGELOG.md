@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.41.2] — Unreleased
+
+### Fixed
+
+- MCP URL sources now refuse incomplete or malformed declared HTTP responses before decoding image bytes. Identical repeated lengths are normalized; conflicting or ambiguous transfer framing is rejected. Valid bounded URL and chunked inputs keep their existing measurement results.
+- Inline data URIs require a terminal base64 marker. Malformed media-type/parameter token structure is refused instead of interpreting a plain URI payload as base64. Valid base64 data URIs and bare base64 images remain supported.
+
 ## [0.41.1] — Unreleased
 
 ### Fixed

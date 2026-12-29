@@ -1,5 +1,7 @@
 # Blindsight 0.36.0: review guide
 
+Historical candidate. See the [0.41.1 review guide](review-0.41.1.md) for a newer verified walkthrough.
+
 **Candidate, not a release.** The reviewed package is [21ab3623](https://github.com/sathvikc/blindsight/tree/21ab3623472bec3f1b39b5da6b27c94ad9e3ffed); later evidence-only work ends at [b624fe6e](https://github.com/sathvikc/blindsight/tree/b624fe6e9f05b73d792d0db7f579f51c1ed9f997) on `evolution/accurate-descriptors`. This guide does not merge, tag or publish. Main remains [b1d77c88](https://github.com/sathvikc/blindsight/tree/b1d77c8895b145d71b052fdd1d9476ca1639ae5b). All 45 current runtime files equal the reviewed wheel byte-for-byte.
 
 ## What improved
