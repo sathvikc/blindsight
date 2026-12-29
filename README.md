@@ -25,7 +25,7 @@ Cut one stroke and the same query returns `None`. [Try both drawings](https://gi
 
 ## Install
 
-From a source checkout, with Python 3.10 or later:
+From a source checkout, with Python 3.10 or later. Use a fresh environment. The package currently named `blindsight` on PyPI is unrelated; do not use `pip install blindsight` for this project.
 
 ```sh
 python -m venv .venv
@@ -36,7 +36,7 @@ blindsight examples/scoped-diagram/whole.png -m scoped_diagram -f json
 
 For a closer look at original image pixels, add `--crop 0.1 0.2 0.8 0.9` (Python: `extract(..., crop=(0.1, 0.2, 0.8, 0.9))`). Edges are normalized to the analyzed source raster; the result records the actual crop boundaries.
 
-The example images live in the repository, not the wheel. The base package uses NumPy, Pillow and OpenCV. No GPU or hosted model is required. For OCR, install `.[ocr]` plus system Tesseract. For the optional ZXing barcode reader, install `.[codes]`. [Installation options](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/installation.md).
+The example images live in the repository, not the wheel. The base package uses NumPy, Pillow and `opencv-python`. No GPU, desktop window or hosted model is required, but on minimal Linux systems the OpenCV wheel may need shared libraries such as `libGL.so.1`. For OCR, install `.[ocr]` plus system Tesseract. For the optional ZXing barcode reader, install `.[codes]`. [Installation options](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/guides/installation.md).
 
 Building from source? Your installer normally supplies the build tools. For an offline or `--no-build-isolation` build, provide setuptools 77.0.3 or newer. Installing a wheel does not require setuptools.
 

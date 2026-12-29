@@ -15,7 +15,7 @@ python -m blindsight examples/images/qr_code.png
 python -m blindsight.mcp_server
 ```
 
-OCR needs the separate Tesseract executable. ZXing needs the codes extra **and** explicit selection. CI checks Python 3.10 and 3.12 with OpenCV, plus an installed wheel with no optional packages. Keep dependencies minimal: local CPU, no GUI requirement, no implicit installs or model downloads. Justify new dependencies. OpenCV must stay below 5 because the library uses APIs changed in 5.
+OCR needs the separate Tesseract executable. ZXing needs the codes extra **and** explicit selection. CI checks Python 3.10 and 3.12 with OpenCV, plus an installed wheel with no optional packages. Keep dependencies minimal: local CPU, no desktop session, no implicit installs or model downloads. The current OpenCV distribution is GUI-capable and can require Linux shared libraries such as libGL; do not silently substitute a second OpenCV distribution. Justify new dependencies. OpenCV must stay below 5 because the library uses APIs changed in 5.
 
 ## Before a push
 

@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.41.3] — Unreleased
+
+### Documentation
+
+- Explain the Linux shared-library prerequisites of the current OpenCV wheel, recommend isolated installs and warn against mixing OpenCV variants.
+- Clarify that the PyPI project named `blindsight` is unrelated; install from this checkout until a distribution name is chosen. No dependency or measurement behavior changed.
+
 ## [0.41.2] — Unreleased
 
 ### Fixed

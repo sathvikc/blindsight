@@ -2,6 +2,20 @@
 
 Use Python 3.10 or later with compatible dependency wheels. CI checks Python 3.10 and 3.12; 3.12 is a good choice for the examples below.
 
+Use the source checkout or a locally built wheel. The public PyPI project [blindsight](https://pypi.org/project/blindsight/) belongs to a different project; `pip install blindsight` does not install this library. A distribution name must be chosen before any PyPI release. The Python import and CLI names below refer to this checkout. If you already have the unrelated package installed, use a fresh environment rather than overwriting it.
+
+## Linux system libraries
+
+Blindsight does not open desktop windows. Its current dependency is nevertheless `opencv-python`, the GUI-capable OpenCV wheel, which may need system libraries on minimal Linux hosts. On Ubuntu/Debian, if importing OpenCV fails with `libGL.so.1: cannot open shared object file`, install [libgl1](https://packages.ubuntu.com/noble/libgl1) using your system package manager:
+
+```sh
+sudo apt-get install libgl1
+```
+
+If the loader reports a different missing shared library, install its distribution-provided runtime package. For example, on Ubuntu 24.04, `libglib-2.0.so.0` is provided by [libglib2.0-0t64](https://packages.ubuntu.com/noble/libglib2.0-0t64). These are Linux prerequisites, not Python extras. No desktop session is required.
+
+After installing in your chosen environment, check `python -c "import cv2; print(cv2.__version__)"` and `python -m pip check`. Keep only one OpenCV distribution in that environment. The [OpenCV maintainers](https://pypi.org/project/opencv-python/) warn that the GUI, headless and contrib packages share the `cv2` namespace. Do not add headless OpenCV alongside the current dependency or replace it manually; the current package metadata requires `opencv-python`. Use a fresh virtualenv or pipx environment if another application needs a different OpenCV variant.
+
 There are three install paths — pick based on what you need:
 
 ## Run it from anywhere (recommended for just using the CLI)
