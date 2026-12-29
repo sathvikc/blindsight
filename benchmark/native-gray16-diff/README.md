@@ -32,4 +32,8 @@ python benchmark/native-gray16-diff/acquire.py /tmp/gray16
 python benchmark/native-gray16-diff/proof.py /tmp/gray16 /tmp/proof.png
 ```
 
-Source images are CC0. The raw test files remain outside the repository and package. No color management, physical units, inferred alignment or TIFF support. PNG16 alpha, tRNS, different depth or dimensions, animation and malformed decoder inputs remain unsupported or error; no silent fallback.
+Source images are CC0. The raw test files remain outside the repository and package. No color management, physical units, inferred alignment or TIFF support. PNG16 alpha, tRNS, different depth or dimensions, animation and malformed decoder inputs remain unsupported or error; no silent fallback. Independent review found corrupt containers accepted by the first prototype. Strict validation now checks all bounded chunk CRCs and structure, complete zlib stream, exact scanlines and legal filter codes, including Adam7. Unknown ancillary chunks with valid CRCs are allowed, but their semantic content is not certified. [Installed corrupt-file proof](malformed.json).
+
+The [installed verification script](verify_installed.py) takes the generated raster directory and two absolute or working-directory-relative virtual-environment Python paths (0.36.0, 0.37.0), and requires jsonschema in the driver environment. Its [receipt](installed.json) verifies all 14 cases through installed Python, CLI and MCP structured/strict/legacy responses and 14 unchanged default responses.
+
+The [timing driver](cost.py) compares the initial permissive source checkpoint and the final strict source using the same Python/dependencies, separate fresh processes and the same first CC0 source plus a bounded 4M tiled derivative. Supply the generated raster directory and two source checkout paths. [Raw measurements](cost.json); the validity checks have real cost and no speedup claim.

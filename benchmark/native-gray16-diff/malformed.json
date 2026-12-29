@@ -1,0 +1,62 @@
+{
+  "idat-crc": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "iend-crc": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "missing-iend": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "trailing-iend": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "unknown-critical": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "duplicate-ihdr": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "nonempty-iend": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "missing-adler": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "extra-raw": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  },
+  "trailing-compressed": {
+    "python_error": "ValueError",
+    "cli_status": 1,
+    "mcp_error": true,
+    "compared": false
+  }
+}

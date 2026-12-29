@@ -1,0 +1,184 @@
+[
+  {
+    "workload": "1M actual",
+    "source_bytes": 1866752,
+    "edited_bytes": 1554472,
+    "raw": {
+      "permissive": [
+        {
+          "ms": 352.22355200016864,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 382.6252139999724,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 383.8664279999193,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 482.28562899998906,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 377.3090839999895,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        }
+      ],
+      "strict": [
+        {
+          "ms": 543.1963529999848,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 424.6124910000617,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 434.75390100002187,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 413.19496599999184,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 418.8606319999053,
+          "peak_kib": 108124,
+          "changed_pixels": 1044527,
+          "components": 1,
+          "status": "compared"
+        }
+      ]
+    },
+    "medians": {
+      "permissive": {
+        "ms": 382.6252139999724,
+        "peak_kib": 108124
+      },
+      "strict": {
+        "ms": 424.6124910000617,
+        "peak_kib": 108124
+      }
+    }
+  },
+  {
+    "workload": "4M tiled",
+    "source_bytes": 7528109,
+    "edited_bytes": 5916689,
+    "raw": {
+      "permissive": [
+        {
+          "ms": 1656.8058549999023,
+          "peak_kib": 152944,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1712.3228400000698,
+          "peak_kib": 152892,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1443.096966999974,
+          "peak_kib": 153008,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1323.968964999949,
+          "peak_kib": 153004,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1606.7939120000574,
+          "peak_kib": 153008,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        }
+      ],
+      "strict": [
+        {
+          "ms": 1888.898367000138,
+          "peak_kib": 160656,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1605.605679999826,
+          "peak_kib": 160516,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1428.6892339998758,
+          "peak_kib": 160660,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1445.3883860001042,
+          "peak_kib": 160664,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        },
+        {
+          "ms": 1666.0538650000944,
+          "peak_kib": 160692,
+          "changed_pixels": 3984638,
+          "components": 1,
+          "status": "compared"
+        }
+      ]
+    },
+    "medians": {
+      "permissive": {
+        "ms": 1606.7939120000574,
+        "peak_kib": 153004
+      },
+      "strict": {
+        "ms": 1605.605679999826,
+        "peak_kib": 160660
+      }
+    }
+  }
+]
