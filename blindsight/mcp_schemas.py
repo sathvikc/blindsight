@@ -10,6 +10,7 @@ from typing import Any
 
 from .color_regions import _MAX_BATCH_QUERIES, _MAX_SIDE
 from .color_runs import MAX_STRIPS, MAX_RUNS_PER_STRIP
+from .color_connectivity import MAX_POINTS
 from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS
 
 
@@ -355,6 +356,37 @@ _COLOR_RUNS = _object({
     ])
 
 
+_SEED_POINT = _array(_RUN_INDEX, 2)
+_SEED_GROUP_ID = {"type": "integer", "minimum": 1, "maximum": MAX_POINTS}
+_SEED = _object({
+    "point": _SEED_POINT, "matches_color": _BOOL,
+    "group": {"anyOf": [_SEED_GROUP_ID, {"type": "null"}]},
+}, additionalProperties=False, oneOf=[
+    {"properties": {"matches_color": {"const": True}, "group": _SEED_GROUP_ID}},
+    {"properties": {"matches_color": {"const": False}, "group": {"type": "null"}}},
+])
+_COLOR_CONNECTIVITY = _object({
+    "image_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "coordinate_frame": {"const": "decoded-image-pixel-edges"},
+    "color_space": {"const": "decoded-rgb8"}, "alpha_canvas": {"const": "#ffffff"},
+    "exif_applied": {"const": False}, "connectivity": {"const": 8},
+    "color": {"type": "string", "pattern": "^#[0-9a-f]{6}$"},
+    "tolerance": {"type": "integer", "minimum": 0, "maximum": 255},
+    "points": _array(_SEED_POINT, minItems=1, maxItems=MAX_POINTS),
+    "status": _enum("measured", "abstain"), "reason": _REASON,
+    "seeds": _array(_SEED, maxItems=MAX_POINTS),
+    "groups": _array(_object({
+        "group": _SEED_GROUP_ID, "matched_pixels": {"type": "integer", "minimum": 1, "maximum": 4_000_000},
+        "box_pixels": _array(_RUN_EDGE, 4),
+    }, additionalProperties=False), maxItems=MAX_POINTS),
+}, ["image_size", "coordinate_frame", "color_space", "alpha_canvas", "exif_applied", "connectivity",
+    "color", "tolerance", "points", "status", "seeds", "groups"], additionalProperties=False,
+    oneOf=[
+        {**_state("measured", image_size=_SIZE, seeds={"minItems": 1}), "not": {"required": ["reason"]}},
+        _state("abstain", "reason", seeds={"maxItems": 0}, groups={"maxItems": 0}),
+    ])
+
+
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "describe_image": _DESCRIPTOR,
     "locate_text": _TEXT_LOCATIONS,
@@ -367,6 +399,7 @@ OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "measure_color_regions": _COLOR,
     "measure_color_regions_batch": _object({"results": _array(_COLOR, minItems=1, maxItems=_MAX_BATCH_QUERIES)}, additionalProperties=False),
     "measure_color_runs": _COLOR_RUNS,
+    "measure_color_connectivity": _COLOR_CONNECTIVITY,
     "map_region": _MAP_REGION,
     "measure_region_retention": _RETENTION,
 }

@@ -54,10 +54,14 @@ def _color_mask(rgb: np.ndarray, color: tuple[int, int, int], tolerance: int) ->
     return cv2.inRange(rgb, lower, upper)
 
 
+def _label_mask(mask: np.ndarray):
+    return cv2.connectedComponentsWithAlgorithm(mask, 8, cv2.CV_32S, cv2.CCL_SAUF)
+
+
 def _measure_mask(mask: np.ndarray, min_pixels: int) -> dict[str, Any]:
     """Count foreground pixels and bounded eight-connected component geometry."""
     h, w = mask.shape
-    n, labels = cv2.connectedComponentsWithAlgorithm(mask, 8, cv2.CV_32S, cv2.CCL_SAUF)
+    n, labels = _label_mask(mask)
     # Count every label, including those too small for the requested list.
     # Avoid per-label centroid/statistics allocations from a parallel CCL.
     counts = np.bincount(labels.ravel(), minlength=n)

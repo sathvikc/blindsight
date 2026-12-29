@@ -41,6 +41,7 @@ from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (_MAX_SIDE, _MAX_BATCH_QUERIES, measure_color_regions, measure_color_regions_batch,
                             render_color_regions, render_color_regions_batch)
 from .color_runs import MAX_STRIPS, run_color_query, render_color_runs
+from .color_connectivity import MAX_POINTS, run_connectivity_query, render_color_connectivity
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import codes, load_registry
@@ -446,6 +447,32 @@ _TOOLS: list[dict[str, Any]] = [
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "color", "axis", "positions"],
+            "additionalProperties": False,
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "measure_color_connectivity",
+        "description": (
+            "Group 1–32 caller-selected native [x,y] pixel indices by eight-neighbor "
+            "matching decoded RGB8 color across one local still image. Returns only "
+            "selected matching components and their exact counts and half-open boxes; "
+            "nonmatching points have no group. Local group IDs follow first matching "
+            "seed order. No path, semantic object or physical connection is inferred."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": "Existing local image path."},
+                "color": _COLOR_QUERY_PROPS["color"],
+                "tolerance": _COLOR_QUERY_PROPS["tolerance"],
+                "points": {"type": "array", "minItems": 1, "maxItems": MAX_POINTS,
+                           "items": {"type": "array", "minItems": 2, "maxItems": 2,
+                                     "items": {"type": "integer", "minimum": 0, "maximum": _MAX_SIDE-1}},
+                           "description": "Ordered native [x,y] indices, including duplicates."},
+                "format": _FORMAT_PROP,
+            },
+            "required": ["source", "color", "points"],
             "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
@@ -902,6 +929,17 @@ def _tool_measure_color_runs(args: dict[str, Any], *, native=False) -> str | dic
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_runs(result)
 
 
+def _tool_measure_color_connectivity(args: dict[str, Any], *, native=False) -> str | dict:
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    source = args["source"]
+    if not isinstance(source, str):
+        raise SourceError("source must be an existing local image file")
+    result = run_connectivity_query(source, {k: v for k, v in args.items() if k not in ("source", "format")})
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_connectivity(result)
+
+
 def _tool_map_region(args: dict[str, Any], *, native=False) -> str | dict:
     if set(args) - {"location", "region", "direction", "crop", "format"}:
         raise SourceError("map_region accepts only location, region, direction, crop and format")
@@ -943,6 +981,7 @@ _TOOL_HANDLERS = {
     "measure_color_regions": _tool_measure_color_regions,
     "measure_color_regions_batch": _tool_measure_color_regions_batch,
     "measure_color_runs": _tool_measure_color_runs,
+    "measure_color_connectivity": _tool_measure_color_connectivity,
     "map_region": _tool_map_region,
     "measure_region_retention": _tool_measure_region_retention,
 }

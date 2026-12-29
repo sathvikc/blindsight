@@ -101,6 +101,8 @@ Use `blindsight chart.png --measure-color '#002b5c' --color-min-pixels 16 -f jso
 
 For caller-selected native rows or columns, use `measure_color_runs` or `--measure-color-runs` to return exact matching intervals rather than repeated component boxes. [Color runs contract](../reference/color-runs.md).
 
+For selected native pixel indices, `measure_color_connectivity` or `--measure-color-connectivity` groups matching seeds by exact eight-neighbor connected color, without returning unrelated regions. [Connectivity contract](../reference/color-connectivity.md).
+
 ## Profile-managed colors
 
 Keep decoded colors by default, or use `extract("photo.jpg", color_mode="icc-srgb")` / `blindsight photo.jpg --color-mode icc-srgb -f json` for an explicit embedded RGB/gray matrix ICC conversion. It is independent of EXIF coordinate selection. For crops use the same color mode as the overview. [Supported profiles and refusals](../reference/reading-images.md#profile-managed-colors).

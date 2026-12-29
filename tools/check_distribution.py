@@ -142,6 +142,16 @@ def main():
         require(run_api["strips"] == [
             {"index": x, "matched_pixels": 6, "run_count": 1, "runs_complete": True, "runs": [[1, 7]]}
             for x in [0, 11, 0]], "Installed scanline geometry differs.")
+        seed_query = {"color": color, "points": [[11,7],[0,0],[11,7]]}
+        seed_api = blindsight.measure_color_connectivity(file, **seed_query)
+        seed_cli = json.loads(run("blindsight", [str(file), "--measure-color-connectivity", json.dumps(seed_query), "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "measure_color_connectivity", "arguments": {"source": str(file), **seed_query, "format": "json"}}}
+        seed_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not seed_reply["isError"] and seed_api == seed_cli == seed_reply["structuredContent"],
+                "Installed native color connectivity entrypoints disagree.")
+        require(seed_api["groups"] == [{"group": 1, "matched_pixels": 96, "box_pixels": [0,0,12,8]}]
+                and [seed["group"] for seed in seed_api["seeds"]] == [1,1,1], "Installed seed geometry differs.")
         text_api = blindsight.locate_text(file, "known words")
         text_cli = json.loads(run("blindsight", [str(file), "--locate-text", "known words", "-f", "json"]))
         requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {

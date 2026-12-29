@@ -91,6 +91,9 @@ def cases(tmp_path):
         ("measure_color_regions_batch", {"source": local(blank), "queries": [{"color": "#ffffff"}, {"color": "#010203", "crop": [.1, .2, .8, .9]}]}),
         ("measure_color_runs", {"source": local(blank), "color": "#ffffff", "axis": "rows", "positions": [0, 2, 0]}),
         ("measure_color_runs", {"source": local(gif), "color": "#ffffff", "axis": "columns", "positions": [0]}),
+        ("measure_color_connectivity", {"source": local(blank), "color": "#ffffff", "points": [[0,0],[1,2],[0,0]]}),
+        ("measure_color_connectivity", {"source": local(blank), "color": "#000000", "points": [[0,0]]}),
+        ("measure_color_connectivity", {"source": local(gif), "color": "#ffffff", "points": [[0,0]]}),
         ("measure_color_regions_batch", {"source": local(gif), "queries": [{"color": "#000000"}, {"color": "#ffffff"}]}),
     ]
 
@@ -100,7 +103,7 @@ def test_schema_and_native_evidence_roundtrip(monkeypatch, cases):
     _, tools, *results = _exchange(_initialize(), _LIST, *(_call(name, **args) for name, args in cases))
     schemas = {t["name"]: t["outputSchema"] for t in tools["tools"] if "outputSchema" in t}
     assert set(schemas) == {"describe_image", "inspect_region", "locate_text", "locate_image", "compare_images", "compare_pixel_changes",
-                            "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "measure_color_regions_batch", "measure_color_runs", "map_region", "measure_region_retention"}
+                            "find_occurrences", "measure_viewport_overlap", "measure_color_regions", "measure_color_regions_batch", "measure_color_runs", "measure_color_connectivity", "map_region", "measure_region_retention"}
     for schema in schemas.values():
         jsonschema.Draft202012Validator.check_schema(schema)
     for (name, args), result in zip(cases, results):

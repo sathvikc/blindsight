@@ -95,6 +95,8 @@ In a bounded private copy, redirect only the first/selected-next pointers. Decod
 
 - Region, batch and run queries share one decoded RGB8 color policy and native raster limits. For runs, preflight all 1–32 ordered row or column indices and half-open span against the open source header before decoding. Count all matching pixels and runs; withhold only interval geometry on strips above the 128-run cap. Keep coordinates absolute and retain duplicates. Do not infer paths, interpolate or treat matching color as a semantic object.
 
+- Connectivity queries use the same eight-neighbor label mask and full native raster. Group only caller-supplied matching points in first-seen order, with null for nonmatching seeds. Compute exact count and box only for touched labels with a reused byte mask, never expose full label maps or allocate per-component statistics. No graph, source object identity or physical connection is implied.
+
 ## Comparing images and mapping regions
 
 - Location and comparison are local-file operations outside the module registry. Preserve bounded search, the established feature/fit/pixel predicates, explicit ambiguity and abstention. The exact-RGB duplicate check may reject only when it observes two complete integer translations. Otherwise retain the earlier result. Resampled equality is not evidence; a bounded search cannot prove uniqueness.

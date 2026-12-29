@@ -25,6 +25,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Measure outlined interior marks](reference/control-marks.md): repeated squares and circles with local ink evidence.
 - [Experimental indexed color grid](reference/indexed-color.md): compact spatial color approximation, explicit opt-in.
 - [Measure color intervals along selected rows or columns](reference/color-runs.md).
+- [Check whether selected color pixels belong to the same connected set](reference/color-connectivity.md).
 - [Locate known text without returning unrelated OCR text](reference/text-locations.md).
 - [Codes, word positions and photos](reference/reading-images.md): choose the right evidence.
 - [Image-to-data showcase](../examples/SHOWCASE.md#image-to-measured-data): actual measured examples and historical descriptor snapshots; not a universal accuracy claim.
