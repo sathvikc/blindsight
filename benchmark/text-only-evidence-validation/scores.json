@@ -1,0 +1,266 @@
+{
+  "scores": {
+    "luna-low-terse": {
+      "counts": {
+        "verified_answer": 9,
+        "wrong_answer": 1,
+        "appropriate_abstention": 3,
+        "missing": 1
+      },
+      "decisions": [
+        {
+          "id": "H08",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H04",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H10",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H09",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H06",
+          "decision": "wrong_answer"
+        },
+        {
+          "id": "H02",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H13",
+          "decision": "appropriate_abstention"
+        },
+        {
+          "id": "H11",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H07",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H01",
+          "decision": "missing"
+        },
+        {
+          "id": "H05",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H12",
+          "decision": "appropriate_abstention"
+        },
+        {
+          "id": "H03",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H14",
+          "decision": "appropriate_abstention"
+        }
+      ]
+    },
+    "terra-low-terse": {
+      "counts": {
+        "verified_answer": 11,
+        "appropriate_abstention": 3
+      },
+      "decisions": [
+        {
+          "id": "H08",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H04",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H10",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H09",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H06",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H02",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H13",
+          "decision": "appropriate_abstention"
+        },
+        {
+          "id": "H11",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H07",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H01",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H05",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H12",
+          "decision": "appropriate_abstention"
+        },
+        {
+          "id": "H03",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H14",
+          "decision": "appropriate_abstention"
+        }
+      ]
+    },
+    "luna-low-typed": {
+      "counts": {
+        "unnecessary_abstention": 6,
+        "verified_answer": 5,
+        "invalid_schema": 2,
+        "unsupported_payload_on_negative": 2,
+        "appropriate_abstention": 1
+      },
+      "decisions": [
+        {
+          "id": "H08",
+          "decision": "unnecessary_abstention"
+        },
+        {
+          "id": "H04",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H10",
+          "decision": "unnecessary_abstention"
+        },
+        {
+          "id": "H09",
+          "decision": "unnecessary_abstention"
+        },
+        {
+          "id": "H06",
+          "decision": "unnecessary_abstention"
+        },
+        {
+          "id": "H02",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H13",
+          "decision": "invalid_schema"
+        },
+        {
+          "id": "H11",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H07",
+          "decision": "unnecessary_abstention"
+        },
+        {
+          "id": "H01",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H05",
+          "decision": "unnecessary_abstention"
+        },
+        {
+          "id": "H12",
+          "decision": "invalid_schema"
+        },
+        {
+          "id": "H03",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H14",
+          "decision": "appropriate_abstention"
+        }
+      ]
+    },
+    "terra-low-typed": {
+      "counts": {
+        "verified_answer": 11,
+        "appropriate_abstention": 3
+      },
+      "decisions": [
+        {
+          "id": "H08",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H04",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H10",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H09",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H06",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H02",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H13",
+          "decision": "appropriate_abstention"
+        },
+        {
+          "id": "H11",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H07",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H01",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H05",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H12",
+          "decision": "appropriate_abstention"
+        },
+        {
+          "id": "H03",
+          "decision": "verified_answer"
+        },
+        {
+          "id": "H14",
+          "decision": "appropriate_abstention"
+        }
+      ]
+    }
+  },
+  "local_scoring_ns": 297341
+}

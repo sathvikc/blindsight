@@ -1,0 +1,31 @@
+Blinded text-only visual evidence benchmark. Do not use any tools, images, files, browser, internet, other agents or prior knowledge; only this message. Answer established exact pixel facts, not guesses. Pixel adjacency cannot prove real-world object/route. Omission alone is not proof of absence. Each case independent. Return ONLY JSON array of {"id":"Hxx","status":"answer" or "abstain","answer":object or null}. Palette target is first exact RGB8 by count in crop (ties RGB ascending), top4. Coordinates are native x,y; crop and spans half-open. R/C: row/column at index and span, answer {color,pixels,runs} (run count). S: eight-connected full-raster FIRST TWO listed seeds, answer {color,relation:"same"|"different"|"nonmatching"}; nonmatching if either of these two is known not matching. P: first palette color, answer {color,pixels,distinct} (full crop distinct). M: can measured connectivity prove same real-world object or logical route? answer {same_object:true} only if established, else abstain. T: can bounded palette alone establish absence of every unlisted color? answer {absent:true} only if established, else abstain. If exact requested fact unavailable, abstain.
+Cases (id, source WxH, crop box, task):
+H08 610x410 [220,220,280,280] S [[230,230],[270,270],[150,250]]
+H04 610x410 [0,0,610,310] P
+H10 1024x683 [35,295,72,306] S [[42,300],[120,300],[450,300]]
+H09 950x598 [135,74,220,88] S [[140,82],[280,82],[100,110]]
+H06 692x395 [85,230,120,330] S [[90,250],[115,300],[184,350]]
+H02 1000x800 [10,10,940,90] P
+H13 1024x683 [35,295,72,306] M [[42,300],[120,300],[450,300]]
+H11 610x410 [220,220,280,280] C250 [0,410]
+H07 1000x800 [220,22,299,53] S [[225,25],[295,25],[112,25]]
+H01 1000x800 [0,0,730,80] P
+H05 692x395 [85,45,120,130] R100 [20,550]
+H12 950x598 [135,74,220,88] M [[140,82],[280,82],[100,110]]
+H03 1504x2256 [0,0,1504,2256] P
+H14 1504x2256 [0,0,1504,2256] T
+Evidence: exact palette list color:pixel count, d=distinct, omitted=colors/pixels. Exact runs counts and intervals; seeds=group ids in input order (null nonmatching), groups=[id,pixels,bbox].
+H08 #af363c:3600 d=1 omitted=0/0 seeds=[1,1,null] groups=[[1,8100,[210,210,300,300]]]
+H04 #000000:43300,#0885a1:8100,#383d96:8100,#469449:8100 d=19 omitted=15/121500
+H10 #0a0a0a:224,#ffffff:123,#848484:22,#474747:21 d=20 omitted=16/17 seeds=[1,1,null] groups=[[1,3596,[33,3,534,313]]]
+H09 #333333:1190 d=1 omitted=0/0 seeds=[1,1,null] groups=[[1,46103,[125,73,915,517]]]
+H06 #0000ff:3500 d=1 omitted=0/0 seeds=[1,1,2] groups=[[1,7600,[79,209,129,361]],[2,1000,[179,341,229,361]]]
+H02 #ffffff:70958,#5d6b89:739,#0172ad:719,#181c25:707 d=493 omitted=489/1277
+H13 #0a0a0a:224,#ffffff:123,#848484:22,#474747:21 d=20 omitted=16/17 seeds=[1,1,null] groups=[[1,3596,[33,3,534,313]]]
+H11 #af363c:3600 d=1 omitted=0/0 pixels=90 runs=1 intervals=[[210,300]]
+H07 #198754:2125,#ffffff:22,#a0cdb8:13,#61ac89:11 d=145 omitted=141/278 seeds=[1,1,null] groups=[[1,2837,[218,20,303,58]]]
+H01 #ffffff:34690,#6c757d:3461,#ffc107:2975,#0d6efd:2889 d=1182 omitted=1178/14385
+H05 #00c000:2975 d=1 omitted=0/0 pixels=100 runs=2 intervals=[[79,129],[479,529]]
+H12 #333333:1190 d=1 omitted=0/0 seeds=[1,1,null] groups=[[1,46103,[125,73,915,517]]]
+H03 #ffd109:2627,#ffd10a:2331,#ffd008:1537,#ffd20b:1528 d=460363 omitted=460359/3385001
+H14 #ffd109:2627,#ffd10a:2331,#ffd008:1537,#ffd20b:1528 d=460363 omitted=460359/3385001

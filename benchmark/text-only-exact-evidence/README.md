@@ -17,7 +17,7 @@ The direct pixel recipe produced the **same evidence**. It is a useful compariso
 | Terra | BlindSight exact measurements | 17 | 3 | 0 | 0 |
 | Terra | Independent direct pixels | 17 | 3 | 0 | 0 |
 
-Eight fresh native helper sessions with explicitly selected model IDs `gpt-6-luna` and `gpt-6.1-terra`, reasoning effort Low, no inherited context, answer key, image, tools or web access. Each condition ran once per model. All eight responses parsed and contained exactly 20 IDs. No retries or discarded responses. The exact and direct packets used identical text. They are effectively two independent draws with the same evidence, not evidence of performance differences.
+Eight fresh native helper sessions with explicitly selected model IDs `gpt-6-luna` and `gpt-6.1-terra`, reasoning effort Low, no inherited context, answer key or image supplied; each was instructed to use no tools or web, and no tool calls were observed. Each condition ran once per model. All eight responses parsed and contained exactly 20 IDs. No retries or discarded responses. The exact and direct packets used identical text. They are effectively two independent draws with the same evidence, not evidence of performance differences.
 
 Approximate descriptors are doing a different job; this is deliberately a test of **exact sample counts, runs and eight-connected group membership**. Correctly abstaining from insufficient measurements is desirable. It is not a recognition or perception benchmark, proof of semantic understanding, or a representative estimate of all developer tasks. Six source families and 20 deliberately selected queries are a small correlated cohort.
 

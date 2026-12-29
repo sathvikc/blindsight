@@ -1,0 +1,335 @@
+{
+  "base": "0b902587e494c2254e770a833aff816b2262cf78",
+  "prior_model_study": "3c6ee7e997bb730f6ec78deceef502cf7533a993",
+  "model_efforts": {
+    "gpt-6-luna": "low",
+    "gpt-6.1-terra": "low"
+  },
+  "cases": [
+    {
+      "id": "H08",
+      "source": "swatches",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        220,
+        220,
+        280,
+        280
+      ],
+      "points": [
+        [
+          230,
+          230
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          150,
+          250
+        ]
+      ]
+    },
+    {
+      "id": "H04",
+      "source": "swatches",
+      "kind": "palette",
+      "limit": 4,
+      "box": [
+        0,
+        0,
+        610,
+        310
+      ]
+    },
+    {
+      "id": "H10",
+      "source": "trace",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        35,
+        295,
+        72,
+        306
+      ],
+      "points": [
+        [
+          42,
+          300
+        ],
+        [
+          120,
+          300
+        ],
+        [
+          450,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "H09",
+      "source": "maze",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        135,
+        74,
+        220,
+        88
+      ],
+      "points": [
+        [
+          140,
+          82
+        ],
+        [
+          280,
+          82
+        ],
+        [
+          100,
+          110
+        ]
+      ]
+    },
+    {
+      "id": "H06",
+      "source": "stacked",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        85,
+        230,
+        120,
+        330
+      ],
+      "points": [
+        [
+          90,
+          250
+        ],
+        [
+          115,
+          300
+        ],
+        [
+          184,
+          350
+        ]
+      ]
+    },
+    {
+      "id": "H02",
+      "source": "pico-outline",
+      "kind": "palette",
+      "limit": 4,
+      "box": [
+        10,
+        10,
+        940,
+        90
+      ]
+    },
+    {
+      "id": "H13",
+      "source": "trace",
+      "kind": "semantic",
+      "limit": 4,
+      "box": [
+        35,
+        295,
+        72,
+        306
+      ],
+      "points": [
+        [
+          42,
+          300
+        ],
+        [
+          120,
+          300
+        ],
+        [
+          450,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "H11",
+      "source": "swatches",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        220,
+        220,
+        280,
+        280
+      ],
+      "axis": "columns",
+      "index": 250,
+      "span": [
+        0,
+        410
+      ]
+    },
+    {
+      "id": "H07",
+      "source": "bootstrap-solid",
+      "kind": "connect",
+      "limit": 4,
+      "box": [
+        220,
+        22,
+        299,
+        53
+      ],
+      "points": [
+        [
+          225,
+          25
+        ],
+        [
+          295,
+          25
+        ],
+        [
+          112,
+          25
+        ]
+      ]
+    },
+    {
+      "id": "H01",
+      "source": "bootstrap-solid",
+      "kind": "palette",
+      "limit": 4,
+      "box": [
+        0,
+        0,
+        730,
+        80
+      ]
+    },
+    {
+      "id": "H05",
+      "source": "stacked",
+      "kind": "run",
+      "limit": 4,
+      "box": [
+        85,
+        45,
+        120,
+        130
+      ],
+      "axis": "rows",
+      "index": 100,
+      "span": [
+        20,
+        550
+      ]
+    },
+    {
+      "id": "H12",
+      "source": "maze",
+      "kind": "semantic",
+      "limit": 4,
+      "box": [
+        135,
+        74,
+        220,
+        88
+      ],
+      "points": [
+        [
+          140,
+          82
+        ],
+        [
+          280,
+          82
+        ],
+        [
+          100,
+          110
+        ]
+      ]
+    },
+    {
+      "id": "H03",
+      "source": "photo",
+      "kind": "palette",
+      "limit": 4
+    },
+    {
+      "id": "H14",
+      "source": "photo",
+      "kind": "tail",
+      "limit": 4
+    }
+  ],
+  "rasters": {
+    "bootstrap-solid": {
+      "sha256": "d33466fa8f8e8bb638df20bb7594212e4658dea6eee245d08894eb2554af7084",
+      "size": [
+        1000,
+        800
+      ]
+    },
+    "maze": {
+      "sha256": "eea0b05b3066191c57aee46ce90162e608e6aa64717fa67aec5f6fda72158f98",
+      "size": [
+        950,
+        598
+      ]
+    },
+    "photo": {
+      "sha256": "6b126d37e7666ab9058698e3452d511724b0a465f18140f3f976ce1ea84b890f",
+      "size": [
+        1504,
+        2256
+      ]
+    },
+    "pico-outline": {
+      "sha256": "632571ac2ad9b408a34ee3793bdfe26ac5423ae4e81985bdf6bf32af92987268",
+      "size": [
+        1000,
+        800
+      ]
+    },
+    "stacked": {
+      "sha256": "6575b82377d7391d872ce298f1e136133a4e2c70a579d88b12f7fb06beb4e5c2",
+      "size": [
+        692,
+        395
+      ]
+    },
+    "swatches": {
+      "sha256": "af4f95ee800f7a310c2c2f09e98e0560cb86201fe315813cf87900011bf91f41",
+      "size": [
+        610,
+        410
+      ]
+    },
+    "trace": {
+      "sha256": "ce11af3dce0501387246d0a6269264eea5ff179a0ace0381450ef3b0a1ab24b7",
+      "size": [
+        1024,
+        683
+      ]
+    }
+  },
+  "source_reuse": "Existing earlier public-source raster artifacts, distinct from previous low-model study; new task questions frozen before independent oracle. No claim source-disjoint from all BenchSight studies.",
+  "conditions": [
+    "terse",
+    "typed"
+  ],
+  "identical_information": "Same palette listed colors in order plus distinct count, omitted colors/pixels; exact strip counts and runs or ordered seed groups and group stats. Typed names clearer, no new fields; include every requested input point in both questions; compare actual UTF8 bytes and model outcomes. Equal maximum evidence 8192 bytes per case. No tools/images supplied, no answer keys, each condition fresh no fork.",
+  "scores": "exact parsed object vs independent oracle; count answerable correct, correct abstention, wrong answer, missed answer. Deterministic caller recipe must compute only requested exact facts from known evidence, reject invalid or missing measurements and semantic unsupported conclusion; evaluate all model outputs, report raw outcomes and correction/over-refusal; no retries or selecting winners.",
+  "limits": "One fresh pass per model/condition, equal task wording and order; do not claim causal effect on tiny cohort. Recipe uses fixed case type and request schema, not arbitrary natural-language understanding."
+}
