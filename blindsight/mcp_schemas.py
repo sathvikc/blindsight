@@ -8,9 +8,10 @@ from __future__ import annotations
 
 from typing import Any
 
-from .color_regions import _MAX_BATCH_QUERIES, _MAX_SIDE
+from .color_regions import _MAX_BATCH_QUERIES, _MAX_SIDE, _MAX_PIXELS
 from .color_runs import MAX_STRIPS, MAX_RUNS_PER_STRIP
 from .color_connectivity import MAX_POINTS
+from .color_palette import MAX_COLOR_LIMIT
 from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS
 
 
@@ -387,6 +388,45 @@ _COLOR_CONNECTIVITY = _object({
     ])
 
 
+_PALETTE_POSITIVE = {"type": "integer", "minimum": 1, "maximum": _MAX_PIXELS}
+_PALETTE_COUNT = {"type": ["integer", "null"], "minimum": 0, "maximum": _MAX_PIXELS}
+_COLOR_PALETTE = _object({
+    "limit": {"type": "integer", "minimum": 1, "maximum": MAX_COLOR_LIMIT},
+    "color_space": {"const": "decoded-rgb8"}, "alpha_canvas": {"const": "#ffffff"},
+    "coordinate_frame": _enum("decoded-image-pixel-edges", "crop-local-decoded-image-pixel-edges"),
+    "exif_applied": {"const": False}, "image_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "region": _object({"original_width": {"type": "integer", "minimum": 1, "maximum": _MAX_SIDE},
+                       "original_height": {"type": "integer", "minimum": 1, "maximum": _MAX_SIDE},
+                       "box_pixels": _array(_RUN_EDGE, 4)}, additionalProperties=False),
+    "status": _enum("measured", "abstain"), "reason": _REASON,
+    "colors": _array(_object({"color": {"type": "string", "pattern": "^#[0-9a-f]{6}$"},
+                             "pixels": _PALETTE_POSITIVE}, additionalProperties=False), maxItems=MAX_COLOR_LIMIT),
+    "measured_pixels": _PALETTE_COUNT, "distinct_colors": _PALETTE_COUNT,
+    "colors_complete": _BOOL, "listed_fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "omitted_colors": _PALETTE_COUNT, "omitted_pixels": _PALETTE_COUNT,
+}, ["limit", "color_space", "alpha_canvas", "coordinate_frame", "exif_applied", "image_size",
+    "status", "colors", "measured_pixels", "distinct_colors", "colors_complete",
+    "listed_fraction", "omitted_colors", "omitted_pixels"], additionalProperties=False,
+    allOf=[{"if": {"properties": {"coordinate_frame": {"const": "crop-local-decoded-image-pixel-edges"}}},
+            "then": {"required": ["region"], "properties": {"status": {"const": "measured"}, "image_size": _SIZE}},
+            "else": {"not": {"required": ["region"]}}}],
+    oneOf=[
+        {**_state("measured", image_size=_SIZE, measured_pixels=_PALETTE_POSITIVE,
+                  distinct_colors=_PALETTE_POSITIVE, colors={"minItems": 1},
+                  colors_complete={"const": True}, listed_fraction={"const": 1},
+                  omitted_colors={"const": 0}, omitted_pixels={"const": 0}),
+         "not": {"required": ["reason"]}},
+        {**_state("measured", image_size=_SIZE, measured_pixels=_PALETTE_POSITIVE,
+                  distinct_colors=_PALETTE_POSITIVE, colors={"minItems": 1},
+                  colors_complete={"const": False}, listed_fraction={"type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 1},
+                  omitted_colors=_PALETTE_POSITIVE, omitted_pixels=_PALETTE_POSITIVE),
+         "not": {"required": ["reason"]}},
+        _state("abstain", "reason", colors={"maxItems": 0}, colors_complete={"const": False},
+               measured_pixels={"type": "null"}, distinct_colors={"type": "null"},
+               listed_fraction={"type": "null"}, omitted_colors={"type": "null"}, omitted_pixels={"type": "null"}),
+    ])
+
+
 OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "describe_image": _DESCRIPTOR,
     "locate_text": _TEXT_LOCATIONS,
@@ -400,6 +440,7 @@ OUTPUT_SCHEMAS: dict[str, dict[str, Any]] = {
     "measure_color_regions_batch": _object({"results": _array(_COLOR, minItems=1, maxItems=_MAX_BATCH_QUERIES)}, additionalProperties=False),
     "measure_color_runs": _COLOR_RUNS,
     "measure_color_connectivity": _COLOR_CONNECTIVITY,
+    "measure_color_palette": _COLOR_PALETTE,
     "map_region": _MAP_REGION,
     "measure_region_retention": _RETENTION,
 }

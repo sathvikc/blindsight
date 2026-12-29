@@ -97,6 +97,8 @@ In a bounded private copy, redirect only the first/selected-next pointers. Decod
 
 - Connectivity queries use the same eight-neighbor label mask and full native raster. Group only caller-supplied matching points in first-seen order, with null for nonmatching seeds. Compute exact count and box only for touched labels with a reused byte mask, never expose full label maps or allocate per-component statistics. No graph, source object identity or physical connection is implied.
 
+- Exact palettes use actual native RGB8 pixels, not quantized representative RGB values. The explicit count limit is 1–64, descending exact frequency then ascending packed RGB ties. Always retain complete distinct and omitted pixel/color counts. Bound cutoff-tie index work by chunks; no inferred background removal, perception, semantic color or contrast claim.
+
 ## Comparing images and mapping regions
 
 - Location and comparison are local-file operations outside the module registry. Preserve bounded search, the established feature/fit/pixel predicates, explicit ambiguity and abstention. The exact-RGB duplicate check may reject only when it observes two complete integer translations. Otherwise retain the earlier result. Resampled equality is not evidence; a bounded search cannot prove uniqueness.

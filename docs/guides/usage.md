@@ -103,6 +103,8 @@ For caller-selected native rows or columns, use `measure_color_runs` or `--measu
 
 For selected native pixel indices, `measure_color_connectivity` or `--measure-color-connectivity` groups matching seeds by exact eight-neighbor connected color, without returning unrelated regions. [Connectivity contract](../reference/color-connectivity.md).
 
+When the RGB code is unknown, `measure_color_palette` or `--measure-color-palette` reports actual exact RGB8 sample frequencies, a bounded list and omitted counts from the full native image or an explicit native crop. [Exact palette contract](../reference/color-palette.md).
+
 ## Profile-managed colors
 
 Keep decoded colors by default, or use `extract("photo.jpg", color_mode="icc-srgb")` / `blindsight photo.jpg --color-mode icc-srgb -f json` for an explicit embedded RGB/gray matrix ICC conversion. It is independent of EXIF coordinate selection. For crops use the same color mode as the overview. [Supported profiles and refusals](../reference/reading-images.md#profile-managed-colors).

@@ -104,12 +104,11 @@ def _accent_colors(
 
 
 def _cell_dominant(cell: np.ndarray) -> tuple[int, int, int]:
-    """Most common colour in a cell — a colour that actually exists there.
+    """Estimate the dominant color in a cell from its largest bucket.
 
-    Averaging a cell that straddles an edge invents a colour present nowhere
-    in the image (red bars on white average to pink). Instead, bucket the
-    pixels coarsely (8 levels per channel), take the fullest bucket, and
-    average only the pixels inside it.
+    Averaging an entire cell can blend distinct colors. Instead bucket the
+    pixels coarsely, take the fullest bucket and average its pixels. The
+    representative average need not be an exact sample present in the cell.
     """
     pixels = cell.reshape(-1, 3)
     buckets = (pixels >> 5).astype(np.int32)

@@ -46,6 +46,7 @@ Building from source? Your installer normally supplies the build tools. For an o
 |---|---|
 | Where are these known words? | [Locate known text](https://github.com/sathvikc/blindsight/blob/2dae4ac00c3a1aaf8ca988bfc98a8a2ac74aa06d/docs/reference/text-locations.md) with bounded OCR candidates and word boxes. |
 | What text or code was read, and where? | [OCR, codes and their limits](https://github.com/sathvikc/blindsight/blob/13037712340055b3793368fd0718cc6ed8763d8d/docs/reference/reading-images.md) |
+| Which exact RGB samples occur in a known region? | [Measure actual color counts](https://github.com/sathvikc/blindsight/blob/review/blindsight-native-palette-20261229/docs/reference/color-palette.md) (literal decoded colors and omitted tail) |
 | Which color appears in this region? | [Measure local color](https://github.com/sathvikc/blindsight/blob/33c29eda6c0dbdc811f4372db9d64215df79009b/docs/reference/color-regions.md); [experimental coarse color grid](https://github.com/sathvikc/blindsight/blob/f7c2113ecd1b70df1c857b9a4dd444d8300f907e/docs/reference/indexed-color.md) |
 | Where does a known color cross selected rows or columns? | [Measure color runs](https://github.com/sathvikc/blindsight/blob/d6c09625933122479bd955ee1189b1ca774791d2/docs/reference/color-runs.md) (native pixel intervals, no interpolation) |
 | Are selected pixels connected through a known color? | [Measure color connectivity](https://github.com/sathvikc/blindsight/blob/999bcaa7367162c6d70da1b236093d866adcea4d/docs/reference/color-connectivity.md) (literal matching pixel membership) |

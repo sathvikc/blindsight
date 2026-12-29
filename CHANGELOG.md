@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.41.0] — Unreleased
+
+### Added
+
+- List actual decoded RGB8 sample colors and exact counts with `measure_color_palette`, CLI `--measure-color-palette` or MCP. Up to 64 colors, descending count with ascending RGB ties, exact distinct and omitted pixel/color counts. Optional native crop down to one pixel. Ordinary approximate palettes are unchanged.
+
 ## [0.40.0] — Unreleased
 
 ### Added

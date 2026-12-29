@@ -18,6 +18,7 @@ from .color_regions import (measure_color_regions, measure_color_regions_batch,
                             render_color_regions, render_color_regions_batch)
 from .color_runs import run_color_query, render_color_runs
 from .color_connectivity import run_connectivity_query, render_color_connectivity
+from .color_palette import DEFAULT_COLOR_LIMIT, measure_color_palette, render_color_palette
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import REGISTRY, codes
@@ -52,6 +53,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="opt-in: measure color intervals on up to 32 native rows or columns")
     pair.add_argument("--measure-color-connectivity", metavar="JSON_OBJECT", action="append",
                       help="opt-in: group up to 32 native points by connected matching color")
+    pair.add_argument("--measure-color-palette", action="store_true",
+                      help="opt-in: list actual decoded RGB8 colors by exact frequency")
     pair.add_argument("--map-region", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="map a normalized region using saved location/comparison JSON")
     pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
@@ -66,6 +69,8 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="mapping direction (default query_to_reference)")
     parser.add_argument("--map-crop", metavar="CROP_JSON",
                         help="saved native inspect_region JSON or region metadata for crop-local input")
+    parser.add_argument("--palette-limit", type=int, default=None,
+                        help="maximum exact palette colors (1–64; default 16)")
     parser.add_argument("--color-tolerance", type=int, default=None,
                         help="inclusive per-channel difference (0–255; color query only)")
     parser.add_argument("--color-min-pixels", type=int, default=None,
@@ -190,6 +195,9 @@ def main(argv: list[str] | None = None) -> int:
             parser.error("--crop is not allowed with --measure-color-connectivity; points use the full native image")
         parser.error("--crop is not allowed with pairwise or mapping operations")
 
+    if not args.measure_color_palette and args.palette_limit is not None:
+        print("error: --palette-limit requires --measure-color-palette", file=sys.stderr)
+        return 2
     if args.measure_color is None and (args.color_tolerance is not None or args.color_min_pixels is not None):
         print("error: color options require --measure-color", file=sys.stderr)
         return 2
@@ -250,20 +258,25 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         return _write_result(rendered, args.output, args.format, "mapped region")
 
-    if any(value is not None for value in (args.measure_color, args.measure_colors,
+    if args.measure_color_palette or any(value is not None for value in (args.measure_color, args.measure_colors,
                                            args.measure_color_runs, args.measure_color_connectivity)):
         if (args.modules is not None or args.max_chars is not None
                 or args.codes_backend != "opencv" or args.enable_plugins
                 or args.ocr_word_limit != DEFAULT_OCR_WORD_LIMIT or args.ocr_word_extents
                 or args.page_index is not None or args.frame_index != 0 or args.coordinate_frame != "native"
                 or args.ocr_order != "spatial" or args.color_mode != "decoded"):
-            option = ("--measure-color-connectivity" if args.measure_color_connectivity is not None
+            option = ("--measure-color-palette" if args.measure_color_palette else
+                      "--measure-color-connectivity" if args.measure_color_connectivity is not None
                       else "--measure-color-runs" if args.measure_color_runs is not None
                       else "--measure-color" if args.measure_colors is None else "--measure-colors")
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
-            if args.measure_color_connectivity is not None:
+            if args.measure_color_palette:
+                result = measure_color_palette(args.image, crop=args.crop,
+                    limit=DEFAULT_COLOR_LIMIT if args.palette_limit is None else args.palette_limit)
+                render = render_color_palette
+            elif args.measure_color_connectivity is not None:
                 result = run_connectivity_query(args.image, _batch_queries_json(args.measure_color_connectivity[0]))
                 render = render_color_connectivity
             elif args.measure_color_runs is not None:

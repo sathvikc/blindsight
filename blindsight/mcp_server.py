@@ -42,6 +42,7 @@ from .color_regions import (_MAX_SIDE, _MAX_BATCH_QUERIES, measure_color_regions
                             render_color_regions, render_color_regions_batch)
 from .color_runs import MAX_STRIPS, run_color_query, render_color_runs
 from .color_connectivity import MAX_POINTS, run_connectivity_query, render_color_connectivity
+from .color_palette import DEFAULT_COLOR_LIMIT, MAX_COLOR_LIMIT, measure_color_palette, render_color_palette
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import codes, load_registry
@@ -473,6 +474,28 @@ _TOOLS: list[dict[str, Any]] = [
                 "format": _FORMAT_PROP,
             },
             "required": ["source", "color", "points"],
+            "additionalProperties": False,
+        },
+        "annotations": {"readOnlyHint": True},
+    },
+    {
+        "name": "measure_color_palette",
+        "description": (
+            "List the most frequent actual decoded RGB8 colors and exact counts in a "
+            "local still image or explicit normalized native crop. Limit 1–64 colors, "
+            "default 16; ties by ascending RGB. Reports full distinct color count and "
+            "omitted color/pixel counts. No quantization, inferred background, "
+            "perceptual labels or semantic color meaning."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": "Existing local image path."},
+                "limit": {"type": "integer", "minimum": 1, "maximum": MAX_COLOR_LIMIT, "default": DEFAULT_COLOR_LIMIT},
+                "crop": _COLOR_QUERY_PROPS["crop"],
+                "format": _FORMAT_PROP,
+            },
+            "required": ["source"],
             "additionalProperties": False,
         },
         "annotations": {"readOnlyHint": True},
@@ -940,6 +963,20 @@ def _tool_measure_color_connectivity(args: dict[str, Any], *, native=False) -> s
     return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_connectivity(result)
 
 
+def _tool_measure_color_palette(args: dict[str, Any], *, native=False) -> str | dict:
+    if set(args) - {"source", "limit", "crop", "format"}:
+        raise SourceError("measure_color_palette accepts only source, limit, crop and format")
+    fmt = args.get("format", "text")
+    if fmt not in ("text", "json"):
+        raise SourceError("format must be text or json")
+    source = args["source"]
+    if not isinstance(source, str):
+        raise SourceError("source must be an existing local image file")
+    crop = validate_crop(args["crop"]) if "crop" in args else None
+    result = measure_color_palette(source, limit=args.get("limit", DEFAULT_COLOR_LIMIT), crop=crop)
+    return (result if native else json.dumps(result, indent=2)) if fmt == "json" else render_color_palette(result)
+
+
 def _tool_map_region(args: dict[str, Any], *, native=False) -> str | dict:
     if set(args) - {"location", "region", "direction", "crop", "format"}:
         raise SourceError("map_region accepts only location, region, direction, crop and format")
@@ -982,6 +1019,7 @@ _TOOL_HANDLERS = {
     "measure_color_regions_batch": _tool_measure_color_regions_batch,
     "measure_color_runs": _tool_measure_color_runs,
     "measure_color_connectivity": _tool_measure_color_connectivity,
+    "measure_color_palette": _tool_measure_color_palette,
     "map_region": _tool_map_region,
     "measure_region_retention": _tool_measure_region_retention,
 }

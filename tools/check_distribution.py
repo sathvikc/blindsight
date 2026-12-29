@@ -152,6 +152,17 @@ def main():
                 "Installed native color connectivity entrypoints disagree.")
         require(seed_api["groups"] == [{"group": 1, "matched_pixels": 96, "box_pixels": [0,0,12,8]}]
                 and [seed["group"] for seed in seed_api["seeds"]] == [1,1,1], "Installed seed geometry differs.")
+        palette_api = blindsight.measure_color_palette(file, limit=1, crop=box)
+        palette_cli = json.loads(run("blindsight", [str(file), "--measure-color-palette", "--palette-limit", "1",
+                                                      "--crop", *map(str,box), "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "measure_color_palette", "arguments": {"source": str(file), "limit": 1, "crop": box, "format": "json"}}}
+        palette_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not palette_reply["isError"] and palette_api == palette_cli == palette_reply["structuredContent"],
+                "Installed exact palette entrypoints disagree.")
+        require(palette_api["colors"] == [{"color": color, "pixels": 24}]
+                and palette_api["distinct_colors"] == 1 and palette_api["omitted_pixels"] == 0
+                and palette_api["region"]["box_pixels"] == [3,2,9,6], "Installed palette oracle differs.")
         text_api = blindsight.locate_text(file, "known words")
         text_cli = json.loads(run("blindsight", [str(file), "--locate-text", "known words", "-f", "json"]))
         requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
