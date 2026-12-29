@@ -311,7 +311,8 @@ def gray16_visual_rgb(image: Image.Image, box: tuple[int, int, int, int] | None 
     return _gray16_rgb(image, box)
 
 
-def _gray16_rgb(image: Image.Image, box: tuple[int, int, int, int] | None) -> Image.Image:
+def gray16_samples(image: Image.Image, box: tuple[int, int, int, int] | None = None) -> np.ndarray:
+    """Validate retained unsigned 16-bit samples after explicit source checks."""
     # A native crop can reduce just its decoded source rectangle because
     # sample mapping is pointwise. Display orientation still uses the full view.
     samples = np.asarray(image if box is None else image.crop(box))
@@ -323,6 +324,11 @@ def _gray16_rgb(image: Image.Image, box: tuple[int, int, int, int] | None) -> Im
     if (samples.dtype.kind, samples.dtype.itemsize) != ("u", 2):
         if samples.min() < 0 or samples.max() > 65535:
             raise ValueError(error)
+    return samples
+
+
+def _gray16_rgb(image: Image.Image, box: tuple[int, int, int, int] | None) -> Image.Image:
+    samples = gray16_samples(image, box)
     # 65535 / 255 == 257; no half-integer ties, and uint32 avoids overflow.
     lookup = ((np.arange(65536, dtype=np.uint32) + 128) // 257).astype(np.uint8)
     return Image.fromarray(lookup[samples]).convert("RGB")

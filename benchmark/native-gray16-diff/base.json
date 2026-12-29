@@ -1,0 +1,356 @@
+[
+  {
+    "file": "wood_floor.png",
+    "variant": "lossless-rewrite",
+    "crop": null,
+    "expected": {
+      "changed_pixels": 0,
+      "components": 0,
+      "regions": []
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor.png",
+    "variant": "lossless-rewrite",
+    "crop": [
+      0.029296875,
+      0.01953125,
+      0.044921875,
+      0.03515625
+    ],
+    "expected": {
+      "changed_pixels": 0,
+      "components": 0,
+      "regions": []
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor.png",
+    "variant": "8-bit-roundtrip",
+    "crop": null,
+    "expected": {
+      "changed_pixels": 1044527,
+      "components": 1,
+      "regions": [
+        [
+          0,
+          0,
+          1024,
+          1024,
+          1044527
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor.png",
+    "variant": "8-bit-roundtrip",
+    "crop": [
+      0.029296875,
+      0.01953125,
+      0.044921875,
+      0.03515625
+    ],
+    "expected": {
+      "changed_pixels": 256,
+      "components": 1,
+      "regions": [
+        [
+          0,
+          0,
+          16,
+          16,
+          256
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor.png",
+    "variant": "sub-code-local-edit",
+    "crop": null,
+    "expected": {
+      "changed_pixels": 256,
+      "components": 1,
+      "regions": [
+        [
+          30,
+          20,
+          46,
+          36,
+          256
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor.png",
+    "variant": "sub-code-local-edit",
+    "crop": [
+      0.029296875,
+      0.01953125,
+      0.044921875,
+      0.03515625
+    ],
+    "expected": {
+      "changed_pixels": 256,
+      "components": 1,
+      "regions": [
+        [
+          0,
+          0,
+          16,
+          16,
+          256
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor_worn.png",
+    "variant": "lossless-rewrite",
+    "crop": null,
+    "expected": {
+      "changed_pixels": 0,
+      "components": 0,
+      "regions": []
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor_worn.png",
+    "variant": "lossless-rewrite",
+    "crop": [
+      0.029296875,
+      0.01953125,
+      0.044921875,
+      0.03515625
+    ],
+    "expected": {
+      "changed_pixels": 0,
+      "components": 0,
+      "regions": []
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor_worn.png",
+    "variant": "8-bit-roundtrip",
+    "crop": null,
+    "expected": {
+      "changed_pixels": 1044454,
+      "components": 1,
+      "regions": [
+        [
+          0,
+          0,
+          1024,
+          1024,
+          1044454
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor_worn.png",
+    "variant": "8-bit-roundtrip",
+    "crop": [
+      0.029296875,
+      0.01953125,
+      0.044921875,
+      0.03515625
+    ],
+    "expected": {
+      "changed_pixels": 256,
+      "components": 1,
+      "regions": [
+        [
+          0,
+          0,
+          16,
+          16,
+          256
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor_worn.png",
+    "variant": "sub-code-local-edit",
+    "crop": null,
+    "expected": {
+      "changed_pixels": 256,
+      "components": 1,
+      "regions": [
+        [
+          30,
+          20,
+          46,
+          36,
+          256
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "wood_floor_worn.png",
+    "variant": "sub-code-local-edit",
+    "crop": [
+      0.029296875,
+      0.01953125,
+      0.044921875,
+      0.03515625
+    ],
+    "expected": {
+      "changed_pixels": 256,
+      "components": 1,
+      "regions": [
+        [
+          0,
+          0,
+          16,
+          16,
+          256
+        ]
+      ]
+    },
+    "observed": {
+      "status": "abstain",
+      "changed_pixels": null,
+      "components": null,
+      "regions": [],
+      "reason": "unsupported_sample_depth"
+    }
+  },
+  {
+    "file": "rock_01.png",
+    "variant": "unsupported-gray-alpha16",
+    "observed": {
+      "method": "same_coordinate_decoded_rgb8",
+      "coordinate_frame": "decoded-image-pixel-edges",
+      "exif_applied": false,
+      "color_space": "decoded-rgb8",
+      "connectivity": 8,
+      "first_size": [
+        1024,
+        1024
+      ],
+      "second_size": [
+        1024,
+        1024
+      ],
+      "image_size": null,
+      "status": "abstain",
+      "reason": "unsupported_sample_depth",
+      "reason_source": "first",
+      "changed_pixels": null,
+      "changed_fraction": null,
+      "components": null,
+      "regions_complete": false,
+      "regions": []
+    }
+  },
+  {
+    "file": "rock_ground.png",
+    "variant": "unsupported-gray-alpha16",
+    "observed": {
+      "method": "same_coordinate_decoded_rgb8",
+      "coordinate_frame": "decoded-image-pixel-edges",
+      "exif_applied": false,
+      "color_space": "decoded-rgb8",
+      "connectivity": 8,
+      "first_size": [
+        1024,
+        1024
+      ],
+      "second_size": [
+        1024,
+        1024
+      ],
+      "image_size": null,
+      "status": "abstain",
+      "reason": "unsupported_sample_depth",
+      "reason_source": "first",
+      "changed_pixels": null,
+      "changed_fraction": null,
+      "components": null,
+      "regions_complete": false,
+      "regions": []
+    }
+  }
+]

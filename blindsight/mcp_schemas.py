@@ -192,9 +192,9 @@ _COLOR = _object({
 
 
 _PIXEL_CHANGES = _object({
-    "method": {"const": "same_coordinate_decoded_rgb8"},
+    "method": _enum("same_coordinate_decoded_rgb8", "same_coordinate_decoded_gray16"),
     "coordinate_frame": _enum("decoded-image-pixel-edges", "crop-local-decoded-image-pixel-edges"),
-    "exif_applied": {"const": False}, "color_space": {"const": "decoded-rgb8"},
+    "exif_applied": {"const": False}, "color_space": _enum("decoded-rgb8", "decoded-gray16"),
     "connectivity": {"const": 8}, "first_size": {"anyOf": [_SIZE, {"type": "null"}]},
     "second_size": {"anyOf": [_SIZE, {"type": "null"}]},
     "image_size": {"anyOf": [_SIZE, {"type": "null"}]},
@@ -211,6 +211,9 @@ _PIXEL_CHANGES = _object({
     "first_size", "second_size", "image_size", "status", "changed_pixels", "changed_fraction",
     "components", "regions_complete", "regions"], additionalProperties=False,
     allOf=[
+        {"if": {"properties": {"method": {"const": "same_coordinate_decoded_gray16"}}},
+         "then": {"properties": {"color_space": {"const": "decoded-gray16"}}},
+         "else": {"properties": {"color_space": {"const": "decoded-rgb8"}}}},
         {"if": {"properties": {"coordinate_frame": {"const": "crop-local-decoded-image-pixel-edges"}}},
          "then": {"required": ["region"], "properties": {"status": {"not": {"const": "abstain"}}}},
          "else": {"not": {"required": ["region"]}}},

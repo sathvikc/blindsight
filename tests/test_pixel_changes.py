@@ -247,3 +247,109 @@ def test_png_sample_fields_require_original_header(tmp_path):
         with pytest.raises(ValueError,match='invalid PNG header for sample depth decoding'):
             png_sample_fields(SimpleNamespace(fp=stream),purpose='sample depth')
         assert stream.tell()==2
+
+
+def test_gray16_exact_precision_and_transport(tmp_path, capsys):
+    source = np.array([[32768, 0, 65535], [257, 128, 129]], np.uint16)
+    a = save(tmp_path, Image.fromarray(source))
+    changed = source.copy()
+    changed[0, 0] += 1
+    changed[1, 1] -= 1
+    b = save(tmp_path, Image.fromarray(changed), 'b.png')
+    assert compare_pixel_changes(a, b)['reason'] == 'unsupported_sample_depth'
+    assert compare_pixel_changes(a, b, sample_mode='rgb8') == compare_pixel_changes(a,b)
+    r = compare_pixel_changes(a, b, sample_mode="gray16")
+    schema(r)
+    assert r['method'] == 'same_coordinate_decoded_gray16'
+    assert r['color_space'] == 'decoded-gray16'
+    assert r['changed_pixels'] == 2 and r['components'] == 1
+    assert r['regions'][0]['box_pixels'] == [0, 0, 2, 2]
+    assert compare_pixel_changes(b, a, sample_mode="gray16") == r
+    zero = compare_pixel_changes(a, a, sample_mode="gray16")
+    schema(zero)
+    assert zero['changed_pixels'] == 0
+    crop = [0, 0, 1/3, .5]
+    local = compare_pixel_changes(a, b, sample_mode="gray16", crop=crop)
+    schema(local)
+    assert local['changed_pixels'] == 1 and local['image_size'] == [1, 1]
+    assert main([str(a), '--compare-pixels-to', str(b), '--pixel-sample-mode', 'gray16',
+                 '--crop', *map(str,crop), '-f','json']) == 0
+    assert json.loads(capsys.readouterr().out) == local
+    result=call({'first':str(a),'second':str(b),'format':'json','sample_mode':'gray16','crop':crop})
+    assert not result['isError'] and json.loads(result['content'][0]['text'])==local
+    text=call({'first':str(a),'second':str(b),'sample_mode':'gray16'})
+    assert 'grayscale PNG16 sample' in text['content'][0]['text']
+    for args in ([], ['--measure-color','#ffffff'], ['--compare-to',str(b)], ['--overlap-with',str(b)], ['--locate-in',str(b)], ['--measure-colors','[]']):
+        assert main([str(a),'--pixel-sample-mode','gray16',*args])==2
+        assert 'requires --compare-pixels-to' in capsys.readouterr().err
+    result=call({'first':str(a),'second':str(b),'sample_mode':'bad'})
+    assert result['isError']
+    invalid=copy.deepcopy(r);invalid['color_space']='decoded-rgb8'
+    with pytest.raises(jsonschema.ValidationError):schema(invalid)
+
+
+@pytest.mark.parametrize("depth,mode,channels", [(8,0,1),(16,2,3),(16,4,2),(16,6,4)])
+def test_gray16_source_mismatch(tmp_path,monkeypatch,depth,mode,channels):
+    a=png_raw(tmp_path,16,0,b'\x00\x01'*2,name='first.png')
+    b=png_raw(tmp_path,depth,mode,b'\0'*(2*channels*(depth//8)))
+    monkeypatch.setattr(pixel_changes,'load_measured_source',lambda *a,**k:pytest.fail('unsupported source decoded'))
+    r=compare_pixel_changes(a,b,sample_mode="gray16")
+    schema(r)
+    assert r['reason']=='unsupported_sample_depth' and r['reason_source']=='second'
+    assert r['changed_pixels'] is None
+    assert compare_pixel_changes(b,a,sample_mode="gray16")['reason_source']=='first'
+
+
+def test_gray16_keyed_animated_and_format(tmp_path):
+    a=save(tmp_path,Image.fromarray(np.zeros((1,2),np.uint16)))
+    b=png_raw(tmp_path,16,0,b'\0\x01'*2,pre=[(b'tRNS',b'\0\1')])
+    with pytest.raises(ValueError,match='16-bit PNG transparency'):compare_pixel_changes(a,b,sample_mode='gray16')
+    b=png_raw(tmp_path,16,0,b'\0\x01'*2,post=[(b'tRNS',b'\0\1')])
+    with pytest.raises(ValueError,match='transparency key'):compare_pixel_changes(a,b,sample_mode='gray16')
+    other=save(tmp_path,Image.new('RGB',(2,1)),'other.jpg')
+    assert compare_pixel_changes(a,other,sample_mode='gray16')['reason']=='unsupported_format'
+    other=save(tmp_path,Image.fromarray(np.zeros((1,2),np.uint16)),'other.tiff')
+    assert compare_pixel_changes(a,other,sample_mode='gray16')['reason']=='unsupported_format'
+    p=save(tmp_path,Image.new('RGB',(2,1)), 'animated.png', save_all=True,
+           append_images=[Image.new('RGB',(2,1),'red')],duration=50)
+    assert compare_pixel_changes(a,p,sample_mode='gray16')['reason']=='animated_image'
+
+
+def test_gray16_defensive_and_preflight(tmp_path, monkeypatch):
+    a=save(tmp_path,Image.fromarray(np.zeros((2,3),np.uint16)))
+    b=save(tmp_path,Image.fromarray(np.zeros((2,2),np.uint16)), 'b.png')
+    class Unread:
+        def __fspath__(self):pytest.fail('invalid mode reached path')
+    for option in (None, [], True, 'unknown'):
+        with pytest.raises(ValueError,match='sample_mode'):compare_pixel_changes(Unread(),Unread(),sample_mode=option)
+    with monkeypatch.context() as m:
+        m.setattr(pixel_changes,'load_measured_source',lambda *a,**k:pytest.fail('different dimensions decoded'))
+        assert compare_pixel_changes(a,b,sample_mode='gray16')['reason']=='different_dimensions'
+    for mode,size,alpha,frame,expected in [('RGB',(3,2),False,None,'unsupported_mode'),
+                                          ('I',(2,2),False,None,'decoded_size_changed'),
+                                          ('I',(3,2),True,None,'nonopaque_image'),
+                                          ('I',(3,2),False,{},'animated_image')]:
+        class Dummy:
+            pass
+        im=Dummy();im.mode=mode;im.size=size
+        monkeypatch.setattr(pixel_changes,'has_alpha_data',lambda _ : alpha)
+        monkeypatch.setattr(pixel_changes,'load_measured_source',lambda *a,**k:(None,None,frame))
+        assert pixel_changes._opaque_gray16(im,(3,2))==(None,expected)
+    class OddPNG:
+        format='PNG';size=(3,2);mode='RGB';is_animated=False;default_image=False
+    monkeypatch.setattr(pixel_changes,'png_sample_fields',lambda *a,**k:(16,0))
+    assert pixel_changes._header_reason(OddPNG(),"gray16")=="unsupported_mode"
+
+
+def test_gray16_legacy_signed_decoder_exact_values():
+    # Older Pillow versions retain unsigned PNG16 codes in a signed I raster.
+    # Exercise that valid representation directly on the reference build too.
+    values = np.array([[0, 32769, 65535]], dtype=np.int32)
+    image = Image.fromarray(values)
+    assert image.mode == 'I'
+    retained = pixel_changes.gray16_samples(image)
+    np.testing.assert_array_equal(retained, values)
+    for invalid in (-1, 65536):
+        image = Image.fromarray(np.array([[invalid]], dtype=np.int32))
+        with pytest.raises(ValueError, match='invalid decoded unsigned'):
+            pixel_changes.gray16_samples(image)

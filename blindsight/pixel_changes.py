@@ -8,18 +8,28 @@ import numpy as np
 from PIL import Image
 
 from . import color_regions
-from .context import has_alpha_data, load_measured_source, png_sample_fields, visual_rgba
+from .context import gray16_samples, has_alpha_data, load_measured_source, png_sample_fields, visual_rgba
 from .crop_extraction import validate_crop
 
 # Lossless expansion to RGB8 is supported; CMYK, high-depth and unusual
 # associated-alpha modes are not implicitly converted into this contract.
 _MODES = {"1", "L", "LA", "P", "RGB", "RGBA"}
+_GRAY16_MODES = {"I", "I;16", "I;16L", "I;16B", "I;16N"}
+SAMPLE_MODES = ("rgb8", "gray16")
 
 
-def _header_reason(image):
+def _header_reason(image, sample_mode="rgb8"):
     reason = color_regions._native_header_reason(image)
     if reason is not None:
         return reason
+    if sample_mode == "gray16":
+        if image.format != "PNG":
+            return "unsupported_format"
+        if png_sample_fields(image, purpose="sample depth") != (16, 0):
+            return "unsupported_sample_depth"
+        if image.mode not in _GRAY16_MODES:
+            return "unsupported_mode"
+        return None
     if image.format == "PNG":
         depth, color_type = png_sample_fields(image, purpose="sample depth")
         allowed = {0: (1, 2, 4, 8), 2: (8,), 3: (1, 2, 4, 8), 4: (8,), 6: (8,)}
@@ -48,6 +58,19 @@ def _opaque_rgb(image, size):
     return np.asarray(image.convert("RGB")), None
 
 
+def _opaque_gray16(image, size):
+    _, _, frame_scope = load_measured_source(image, coordinate_frame="native")
+    if frame_scope is not None:
+        return None, "animated_image"
+    if image.size != size:
+        return None, "decoded_size_changed"
+    if image.mode not in _GRAY16_MODES:
+        return None, "unsupported_mode"
+    if has_alpha_data(image):
+        return None, "nonopaque_image"
+    return gray16_samples(image), None
+
+
 def _abstain(base, reason, source=None):
     return {**base, "status": "abstain", "reason": reason,
             **({"reason_source": source} if source is not None else {}),
@@ -56,23 +79,27 @@ def _abstain(base, reason, source=None):
 
 
 def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str], *,
-                          crop: tuple[float, float, float, float] | list[float] | None = None
+                          crop: tuple[float, float, float, float] | list[float] | None = None,
+                          sample_mode: str = "rgb8"
                           ) -> dict[str, Any]:
-    """Compare two equal-size opaque still native RGB8 rasters at identical coordinates.
+    """Compare two equal-size opaque still rasters at identical native coordinates.
 
     The caller must already know these coordinates correspond. Never aligns,
     resizes, applies EXIF/profile conversion, or chooses an alpha canvas.
     Optional normalized crop edges apply to both original rasters. Source
     limits apply before cropping. A component cap withholds boxes, not exact
-    counts. Equality refers only to measured decoded RGB8 pixels.
+    counts. Default equality compares decoded RGB8 pixels; explicit gray16
+    mode compares retained unsigned grayscale PNG16 samples without reduction.
     """
+    if sample_mode not in SAMPLE_MODES:
+        raise ValueError("sample_mode must be rgb8 or gray16")
     if crop is not None:
         crop = validate_crop(crop)
     if color_regions.cv2 is None:
         raise RuntimeError("pixel change comparison requires OpenCV")
     paths = (color_regions._native_path(first), color_regions._native_path(second))
-    base = {"method": "same_coordinate_decoded_rgb8", "coordinate_frame": "decoded-image-pixel-edges",
-            "exif_applied": False, "color_space": "decoded-rgb8", "connectivity": 8,
+    base = {"method": f"same_coordinate_decoded_{sample_mode}", "coordinate_frame": "decoded-image-pixel-edges",
+            "exif_applied": False, "color_space": f"decoded-{sample_mode}", "connectivity": 8,
             "first_size": None, "second_size": None, "image_size": None}
     names = ("first", "second")
     for name, path in zip(names, paths):
@@ -82,17 +109,18 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
         first_size, second_size = a.size, b.size
         base.update(first_size=list(first_size), second_size=list(second_size))
         for name, image in zip(names, (a, b)):
-            reason = _header_reason(image)
+            reason = _header_reason(image, sample_mode)
             if reason is not None:
                 return _abstain(base, reason, name)
         if first_size != second_size:
             return _abstain(base, "different_dimensions")
         w, h = first_size
         box = color_regions._crop_box(crop, w, h) if crop is not None else None
-        left, reason = _opaque_rgb(a, first_size)
+        load = _opaque_gray16 if sample_mode == "gray16" else _opaque_rgb
+        left, reason = load(a, first_size)
         if reason is not None:
             return _abstain(base, reason, "first")
-        right, reason = _opaque_rgb(b, second_size)
+        right, reason = load(b, second_size)
         if reason is not None:
             return _abstain(base, reason, "second")
         if box is not None:
@@ -101,7 +129,8 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
             base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
             base["region"] = {"original_width": w, "original_height": h, "box_pixels": list(box)}
         base["image_size"] = [left.shape[1], left.shape[0]]
-        mask = np.any(left != right, axis=2).astype(np.uint8)
+        changed = left != right
+        mask = (changed if sample_mode == "gray16" else np.any(changed, axis=2)).astype(np.uint8)
         measured = color_regions._measure_mask(mask, 1)
     cap = measured["status"] == "component_cap"
     return {**base, "status": "component_cap" if cap else "compared",
@@ -126,5 +155,8 @@ def render_pixel_changes(result: dict[str, Any]) -> str:
         else:
             for region in result["regions"]:
                 lines.append(f"  pixels {region['box_pixels']}: {region['pixels']} changed pixels")
-    lines.append("Decoded opaque RGB8 evidence only; not encoded-byte equality, alignment, or semantic change.")
+    if result["color_space"] == "decoded-gray16":
+        lines.append("Decoded opaque unsigned grayscale PNG16 sample evidence only; not physical intensity, encoded-byte equality, alignment, or semantic change.")
+    else:
+        lines.append("Decoded opaque RGB8 evidence only; not encoded-byte equality, alignment, or semantic change.")
     return "\n".join(lines)

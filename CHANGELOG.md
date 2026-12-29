@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.37.0] — Unreleased
+
+### Added
+
+- Compare exact unsigned grayscale PNG16 samples with `compare_pixel_changes(..., sample_mode="gray16")`, CLI `--pixel-sample-mode gray16` or the MCP option. Both sources must be supported opaque still grayscale PNG16. This detects changes an 8-bit reduction can erase, without changing default RGB8 behavior.
+
 ## [0.36.0] — Unreleased
 
 ### Added

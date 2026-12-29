@@ -61,7 +61,7 @@ Read `modules.codes` from the returned descriptor. A missed code is not proof th
 | `inspect_region` | Measure a region of the original pixels, within the usual analysis-size cap |
 | `locate_image` | Compare two local image files; locate a whole query or abstain, with measured image-space evidence ([contract](../reference/image-location.md)) |
 | `compare_images` | Report supported salient local differences after bounded alignment; never a proof of equality ([contract](../reference/image-changes.md)) |
-| `compare_pixel_changes` | Exact decoded RGB8 changes at caller-known matching native coordinates; no alignment ([contract](../reference/pixel-changes.md)) |
+| `compare_pixel_changes` | Exact decoded RGB8 changes, or opt-in unsigned grayscale PNG16 samples, at known matching native coordinates; no alignment ([contract](../reference/pixel-changes.md)) |
 | `find_occurrences` | Find distinct same-scale raster patches using full RGB pixel checks; not an object count ([contract](../reference/image-occurrences.md)) |
 | `measure_viewport_overlap` | Measure witnessed vertical displacement between two same-size local screenshot rasters; no stitching ([contract](../reference/viewport-overlap.md)) |
 | `measure_color_regions` | Count pixels and list connected regions of an explicit RGB color in a local still raster or native crop ([contract](../reference/color-regions.md)) |

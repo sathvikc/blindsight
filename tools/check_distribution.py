@@ -146,6 +146,26 @@ def main():
                 "Installed exact pixel-change entrypoints disagree.")
         require(exact_api["changed_pixels"] == 1 and exact_api["region"]["box_pixels"] == [3, 2, 9, 6]
                 and exact_api["regions"][0]["box_pixels"] == [0, 0, 1, 1], "Installed pixel-change geometry differs.")
+        gray = directory / "gray16.png"
+        changed_gray = directory / "changed-gray16.png"
+        image = Image.new("I;16", (4, 3), 32768)
+        image.save(gray)
+        image.putpixel((1, 1), 32769)
+        image.save(changed_gray)
+        gray_api = blindsight.compare_pixel_changes(gray, changed_gray, sample_mode="gray16")
+        gray_cli = json.loads(run("blindsight", [str(gray), "--compare-pixels-to", str(changed_gray),
+                                    "--pixel-sample-mode", "gray16", "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "compare_pixel_changes", "arguments": {"first": str(gray), "second": str(changed_gray),
+                                                               "sample_mode": "gray16", "format": "json"}}}
+        gray_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not gray_reply["isError"] and gray_api == gray_cli == gray_reply["structuredContent"],
+                "Installed grayscale sample-change entrypoints disagree.")
+        require(gray_api["changed_pixels"] == 1 and gray_api["color_space"] == "decoded-gray16"
+                and gray_api["regions"][0]["box_pixels"] == [1, 1, 2, 2],
+                "Installed unsigned grayscale sample geometry differs.")
+        require(blindsight.compare_pixel_changes(gray, changed_gray)["status"] == "abstain",
+                "Default RGB8 comparison accepted high depth.")
         requests[-1] = request
         # These are two different states: the image has measurable pixels;
         # OCR and ZXing were not run because their optional readers are absent.

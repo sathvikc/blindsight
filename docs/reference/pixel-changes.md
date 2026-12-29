@@ -1,6 +1,6 @@
 # Compare exact pixels at the same coordinates
 
-Use this when you already have two screenshots or rasters of the same size and know that corresponding pixel positions should be compared. It counts every decoded RGB8 pixel whose red, green or blue value differs. It does **not** discover alignment.
+Use this when you already have two screenshots or rasters of the same size and know that corresponding pixel positions should be compared. By default it counts every decoded RGB8 pixel whose red, green or blue value differs. It does **not** discover alignment.
 
 ```python
 from blindsight import compare_pixel_changes
@@ -17,6 +17,25 @@ MCP: call `compare_pixel_changes` with `{"first":"before.png","second":"after.pn
 
 For a specific known region, supply the same normalized source edges to both rasters: Python `crop=(0.1, 0.2, 0.9, 0.7)`, CLI `--crop 0.1 0.2 0.9 0.7`, or an MCP `crop` array. Edges round to native integer pixels; at least one pixel each side is required. Original source limits and equal dimensions still apply. The result gives the actual original half-open box and crop-local geometry.
 
+## Compare full 16-bit grayscale samples
+
+For two same-size unsigned grayscale PNG16 heightmaps or other data rasters, opt in explicitly:
+
+```python
+result = compare_pixel_changes("master.png", "edited.png", sample_mode="gray16")
+print(result["changed_pixels"], result["regions"])
+```
+
+```sh
+blindsight master.png --compare-pixels-to edited.png --pixel-sample-mode gray16 -f json
+```
+
+MCP accepts `"sample_mode":"gray16"` with the same local-file arguments. The default remains `rgb8`. Both files must contain still opaque PNG color type 0 and sample depth 16. Mixed bit depths, keyed transparency, alpha, color PNG16, animation, TIFF and other formats are outside this mode. The same crop and original-source limits apply.
+
+In this mode `method` is `same_coordinate_decoded_gray16` and `color_space` is `decoded-gray16`, including on refusal. Counts and boxes measure changed unsigned sample codes, not physical intensity, elevation, color-managed appearance or file byte equality. No normalization, reduction, alpha matte or fallback.
+
+A one-code change can be invisible after reduction to eight bits. [Real displacement-map evidence](../../benchmark/native-gray16-diff/README.md) shows a 16×16 change producing 256 changed samples but an identical 8-bit proxy; a lossless rewrite produces zero.
+
 ## Which comparison should I use?
 
 - If the two images may be cropped, rotated, or resized, use [salient image comparison](image-changes.md) to attempt alignment. It intentionally ignores some small differences; zero returned regions is not equality.
@@ -29,6 +48,6 @@ For a specific known region, supply the same normalized source edges to both ras
 
 `first_size` and `second_size` describe the original opened dimensions, or null if unavailable. `image_size` describes the measured region, `region` (if cropped) records original width, height and actual box. No change geometry or counts are returned for `status: abstain`; the reason identifies unsupported sources or incompatible dimensions. Bad paths, invalid crop options or decoder failures can raise instead. No automatic fallback.
 
-Only opaque still PNG, JPEG, GIF and WebP with supported decoded RGB8 samples; fully opaque RGBA and lossless expansion of lower-bit grayscale/palette colors are allowed. Nonopaque or ambiguous alpha, high-depth sources and unsupported modes (including CMYK) are rejected rather than converted silently. ICC profiles and EXIF display orientation are not applied. No resampling, smoothing or tolerance. Both original images must satisfy 32 MiB source bytes, 4,096 pixels per side and 4,000,000 pixels per original raster. Limits bound measured pixels, not all decoder work or memory.
+In default RGB8 mode, only opaque still PNG, JPEG, GIF and WebP with supported decoded RGB8 samples; fully opaque RGBA and lossless expansion of lower-bit grayscale/palette colors are allowed. Nonopaque or ambiguous alpha, high-depth sources and unsupported modes (including CMYK) are rejected rather than converted silently. ICC profiles and EXIF display orientation are not applied. No resampling, smoothing or tolerance. Both original images must satisfy 32 MiB source bytes, 4,096 pixels per side and 4,000,000 pixels per original raster. Limits bound measured pixels, not all decoder work or memory.
 
 Unrelated equal-size images can differ at their coordinates too: the result is not proof of common origin, geometric alignment, intent or semantic change. If the caller does not know the coordinate relationship, do not interpret this as aligned visual regression evidence.

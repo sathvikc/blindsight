@@ -11,7 +11,7 @@ from .context import DEFAULT_OCR_WORD_LIMIT, MAX_OCR_WORD_LIMIT
 from .extractor import SelectionError, extract
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
-from .pixel_changes import compare_pixel_changes, render_pixel_changes
+from .pixel_changes import SAMPLE_MODES, compare_pixel_changes, render_pixel_changes
 from .image_occurrences import find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (measure_color_regions, measure_color_regions_batch,
@@ -48,6 +48,8 @@ def _build_parser() -> argparse.ArgumentParser:
                       help="map a normalized region using saved location/comparison JSON")
     pair.add_argument("--measure-retention", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="estimate reference-region geometry retained in a located query using saved JSON")
+    parser.add_argument("--pixel-sample-mode", choices=SAMPLE_MODES, default=None,
+                        help="exact comparison only: rgb8 (default) or unsigned grayscale PNG16")
     parser.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="inspect or measure a normalized region of the original analyzed image")
     parser.add_argument("--map-direction", choices=DIRECTIONS, default=None,
@@ -148,6 +150,9 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("--measure-colors requires one JSON list")
     if args.compare_pixels_to is not None and len(args.compare_pixels_to) != 1:
         parser.error("--compare-pixels-to requires one second image")
+    if args.pixel_sample_mode is not None and args.compare_pixels_to is None:
+        print("error: --pixel-sample-mode requires --compare-pixels-to", file=sys.stderr)
+        return 2
     if args.crop is not None and any(value is not None for value in (
             args.locate_in, args.compare_to, args.find_occurrences_in, args.overlap_with,
             args.map_region, args.measure_retention, args.measure_colors)):
@@ -239,7 +244,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"error: {option} does not accept extraction options", file=sys.stderr)
             return 2
         try:
-            result = (operation(args.image, reference, crop=args.crop) if option == "--compare-pixels-to"
+            result = (operation(args.image, reference, crop=args.crop, sample_mode=args.pixel_sample_mode or "rgb8") if option == "--compare-pixels-to"
                       else operation(args.image, reference))
             rendered=json.dumps(result,indent=2) if args.format=="json" else render(result)
         except Exception as exc:
