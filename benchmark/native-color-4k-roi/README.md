@@ -65,3 +65,33 @@ This removable benchmark contains frozen sources and exact computed DOM boxes/ha
 - [Bootstrap bordered table evidence](../table-rgb-crop/README.md), docs CC BY 3.0, code MIT. Actual prior 4K original source and exact DOM box.
 
 The composite proof image depicting the Energy SVG crop annotation is CC BY-SA 4.0 (source RCraig09 credited); other project code remains MIT. The graph compares numerical resource/workflow receipts, not invented chart data. No third-party endorsement or publication.
+
+## Actual corrected candidate package
+
+The first implementation was held for independent review, which found a real legacy Pillow 10.4 source lifetime bug. See [the initial NO-GO and corrected close order](legacy-close-review.md). This is not a color/math discrepancy. Corrected exact source `826ac1e02bc4defc6f9ab0f8e78c5b4da10af999`, tree `4688022aa4dd56eb4a8042f8e10732afc6bdbb17`; first source `646a3f45aeb04cc08e6b0a07a04ced6a4f531bee` is not a release candidate. The actual corrected source-tested wheel is 192,302 bytes, SHA256 `133a630368e5d74730953881c7d7feeaf1bfc5a563ecee`, compared with 191,050 bytes for 0.46.2. No new dependency or runtime file; one bounded larger-source crop lane and shared existing source validation. The exact archive manifest and final evidence rebuild are recorded separately.
+
+Fresh unmodified installed wheel verification: 144 actual common-dependency visits (45 old, 99 corrected, all exact expected output hashes including old ordinary unchanged and old larger explicit source refusal). 15 fresh installed native palette-to-top-three-region workflow visits return the exact frozen whole result. Before-call parent HWM 55.0–57.2 MiB. Actual corrected parent-process peaks in tested cases (three fresh corrected repeats on selected cases, one on other named sources):
+
+| Source | Palette MiB | Region MiB | Batch MiB |
+| --- | ---: | ---: | ---: |
+| Pure UI | 87.22 | 87.22 | 87.23 |
+| Skeleton UI | 89.80 | 89.89 | 89.86 |
+| Energy plot | 103.11 | 103.11 | 103.10 |
+| Stacked chart | 97.22 | 97.23 | 97.19 |
+| Bootstrap table | 91.86 | 91.82 | 91.95 |
+| Near9M high-entropy RGB / 4M ROI | 171.35 | 128.31 | 145.19 |
+| Near9M RGBA / 4M ROI | 171.09 | 143.59 | 154.93 |
+| Near9M LA / 4M ROI | 158.93 | 158.92 | 170.42 |
+| Near9M grayscale keyed / 4M ROI | 121.66 | 125.98 | 157.00 |
+| 9M fragmented / 1M matching components | 127.57 | 127.61 | 139.06 |
+| Ordinary near4M source (old path unchanged) | 170.92 | 126.71 | 126.61 |
+
+Batch rows above include up to two explicit 4M crops totaling 8M visits in stress inputs. The LA/gray-key batch scratch adverse relative to direct export remains documented. Installed resource measurements are corroboration of the local preparation comparison, not paired against a new current direct-export run; the separate balanced scratch and fair workflow runs supply that comparison. No general timing, total-memory or decoder bound claim.
+
+Actual unmodified corrected wheel exercised all 40 identified source/crop/precision/matte/error controls on both current Pillow13/OpenCV4.14/NumPy2.5.5 and older Pillow10.4/OpenCV4.8/NumPy1.26.4. Both cases return the same required boundaries and exact prepared crop bytes as the frozen oracle. Actual 17 eligible synthetic standards on each dependency version ran all three public APIs (51 per version), witnessing managed context exit, explicit source pixel close, and only then histogram/CCL. Palette, region, batch and duplicate results identical across both dependency versions. The first actual failed legacy package is not hidden: the independent NO-GO, its raw traceback, first current package controls/results, and the corrected exact source/installed proof are separate. Legacy handling now works without changing the ordinary managed path. No blanket guarantee about all third-party decoders.
+
+The first installed-control receipt script itself had a path-concatenation error before any library call; the failed invocation is retained separately. The corrected script subsequently produced the initial current 40-control pass and found the genuine legacy runtime failure, then produced the corrected package evidence on both dependency versions.
+
+Corrected installed five-transport verification used 35 old/new plans (350 endpoint responses) over actual 4K native positive, direct crop/white matte, source-specific abstention, full/strip/connectivity unchanged, ordinary ROI, JPEG/alpha and strict output. Old and new independently match their expected payloads; intended larger crop admission differs from the old refusal. Only the three affected tool descriptions changed, all 18 input/output schemas and the other 15 definitions are identical. Clean base distribution verification passed. Final reference tests: 2,535 passed, 17 prior warnings and no skips/errors; exact changed-line coverage gate passed (6,655/7,036 statements, 2,714/3,026 branch exits). No exclusions.
+
+The evidence-only rebuild wheel has the same 192,302 bytes, SHA256 `ce4410ab78d394575b43e95adbc1dc02bbb466b841c8e6fe5e5031ce831a2341`; six archive member timestamps differ. All 55 wheel and 155 sdist member names, file bytes and modes identical to the corrected source-tested package; both archive/distribution checks passed. See `release-checks.json` for complete artifact and evidence hashes.
