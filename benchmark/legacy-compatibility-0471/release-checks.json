@@ -1,0 +1,192 @@
+{
+  "version": "0.47.1",
+  "source_remote_commit": "77e6f969750849ecf1b4866897c1045707c39f8e",
+  "source_tree": "09dc6168ef69e0ce1efa13cf6cd15993f92e8039",
+  "promoted_parent": "1b742b327fdb8a50671974cb5af393cb782a9be9",
+  "current_reference": {
+    "tests": 2543,
+    "passed": 2543,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "warnings": 17,
+    "statements": [
+      6661,
+      7042
+    ],
+    "branch_exits": [
+      2714,
+      3026
+    ],
+    "changed_code_gate": "pass",
+    "coverage_checker_tests": 11
+  },
+  "legacy_reference": {
+    "tests": 2543,
+    "passed": 2523,
+    "skipped": 20,
+    "skip_reason": "existing AVIF decoder capability",
+    "failures": 0,
+    "errors": 0,
+    "warnings": 13
+  },
+  "old_legacy": {
+    "tests": 2535,
+    "passed": 2506,
+    "skipped": 20,
+    "failures": 9,
+    "errors": 0,
+    "warnings": 13
+  },
+  "fresh_base_only_environment_versions": {
+    "old-current": {
+      "blindsight": "0.47.0",
+      "pillow": "13.0.0",
+      "opencv": "4.14.0",
+      "numpy": "2.5.5",
+      "python": "3.12.16"
+    },
+    "old-legacy": {
+      "blindsight": "0.47.0",
+      "pillow": "10.4.0",
+      "opencv": "4.8.1",
+      "numpy": "1.26.4",
+      "python": "3.12.16"
+    },
+    "new-current": {
+      "blindsight": "0.47.1",
+      "pillow": "13.0.0",
+      "opencv": "4.14.0",
+      "numpy": "2.5.5",
+      "python": "3.12.16"
+    },
+    "new-legacy": {
+      "blindsight": "0.47.1",
+      "pillow": "10.4.0",
+      "opencv": "4.8.1",
+      "numpy": "1.26.4",
+      "python": "3.12.16"
+    }
+  },
+  "all_pip_checks_pass": true,
+  "all_four_distribution_checks_pass": true,
+  "installed_plans": 22,
+  "four_stack_five_interface_observations": 440,
+  "final_reinstalled_plan_stack_checks": 18,
+  "final_five_interface_observations": 90,
+  "tool_definitions_unchanged": 18,
+  "protocol_modes": 3,
+  "all_mcp_ping_followups_pass": true,
+  "actual_installed_paired_timing_visits": 100,
+  "archive": {
+    "rebuilt_old": {
+      "wheel": {
+        "name": "blindsight-0.47.0-py3-none-any.whl",
+        "bytes": 192302,
+        "sha256": "ef6323d85fd048dbb34eeb4fd07d91371871babd5795599e2d625103461de76f",
+        "files": 55
+      },
+      "sdist": {
+        "name": "blindsight-0.47.0.tar.gz",
+        "bytes": 342943,
+        "sha256": "146a55df4ff39c7bdbe0c04b7e8773c11e8678a3f228f8dfb563a38e54e0e9e0",
+        "files": 147
+      }
+    },
+    "tested_source": {
+      "wheel": {
+        "name": "blindsight-0.47.1-py3-none-any.whl",
+        "bytes": 192627,
+        "sha256": "a56cf077979d4beb45caef39d4235b267d698fa21e7f8652ce5034e4599f9d3d",
+        "files": 55
+      },
+      "sdist": {
+        "name": "blindsight-0.47.1.tar.gz",
+        "bytes": 344388,
+        "sha256": "ed7811ac6047ab3115188d94cb77ff1e3297113ef42da474159144cf8c2a56f7",
+        "files": 147
+      }
+    },
+    "final_evidence_rebuild": {
+      "wheel": {
+        "name": "blindsight-0.47.1-py3-none-any.whl",
+        "bytes": 192627,
+        "sha256": "5d6377ba9068198382ab7f80357e31ddb730045cda6d037921a5302d60faf7c4",
+        "files": 55
+      },
+      "sdist": {
+        "name": "blindsight-0.47.1.tar.gz",
+        "bytes": 344391,
+        "sha256": "93b2adafbada817599b65c3ac3d382ec95fef81454a9ca3d09df8836133f27db",
+        "files": 147
+      }
+    }
+  },
+  "changed_runtime_paths": [
+    "blindsight/__init__.py",
+    "blindsight/color_connectivity.py",
+    "blindsight/pixel_changes.py"
+  ],
+  "source_final_member_content_modes_equal": true,
+  "evidence_sha256": {
+    "README.md": "bd30cc81877e228177d7ceb70d3f140ef331a124e5329d20d5be9780959a61c4",
+    "api-freeze.json": "deca8bf2bf41853cec40502e8d43efc729ce6263d8eadbce95f76b7512e8ef7c",
+    "archive-manifest.json.gz": "6a3c16cf70d0fecda0750306993f5b5c47f4b69860f531f0d099816d9fbbae84",
+    "archive_check.py": "47117025d24285806c51bc38d6a42be8e411b77029853900731f35ebc49cd47e",
+    "build-candidate.log.gz": "38aa2f500e7ea4a58100e463fc04fa2c5a1b4e91fe71777feb669fd3e9b8a2e7",
+    "build-final.log.gz": "933a5b75919674cdda70e9b610e3b00890833e4c73ca91bcf83bd3a4b88d82eb",
+    "build-old.log.gz": "a29f93cd881c6d32a2138202a2fe0cc64f5bdc29cbe2d588dbe304c456aa2bf9",
+    "combined-freeze.json": "bffac99be88e4153ef2aeeb4dc1aca2010a6452d346760342467686dd01ff6ac",
+    "combined-results.json.gz": "741588066f27c626445bc42a7d131aab35eb81369f69c628ffa9ecdfc64d6561",
+    "combined-summary.json": "4ab57290c923292a4fad9e308f725d5e2d4ff47a89fc4c637269e1281226223d",
+    "combined.log": "be8a15124e735c896ab9e1e9558b40dd070da039be7441e89012721e5c881cbb",
+    "combined_timing.py": "dde5bce1f609dbce22a4375cf97dd6f5472d1ccee1adb37cbe66d16479755622",
+    "coverage-after.json.gz": "d169fdbfdd1b04c066ec0fe0c5974640534bff6e70fc75d3faaf66eae1b72b13",
+    "coverage-after.log.gz": "518ecd6e056f3ac97108c54524ce45c41ee3ea2642a53bb9df1775bfd64f3aa6",
+    "coverage-gate.log": "bb863a4e124cacfaa18b3b745a346d5b1f5eeb8dcbc2347afcb64ad6b5b7700f",
+    "coverage-tests.log": "f5ba08ab211b11e123e53acaa7df5332d3176de0d643a2fcdf3a2f24fbb6a1ba",
+    "distribution-current.log": "74765041eb4509c4cdcf0d18b78a93edb265d791084ff99fa2c832361275c645",
+    "distribution-final-new-current.log": "74765041eb4509c4cdcf0d18b78a93edb265d791084ff99fa2c832361275c645",
+    "distribution-final-new-legacy.log": "74765041eb4509c4cdcf0d18b78a93edb265d791084ff99fa2c832361275c645",
+    "distribution-legacy.log": "74765041eb4509c4cdcf0d18b78a93edb265d791084ff99fa2c832361275c645",
+    "final-replay-results.json.gz": "273cc4678d83cadf062096da8922759a4c9c9877b3db0abc7c18b5b5f4b0dff0",
+    "final-replay.log": "00a6f930446eb9cc6196cea0ac6958742016c28f6127fd67b76ed48f671b64fe",
+    "final_replay.py": "a71b4b8da2aa8598e01d134d4b9bf7b6c37ca18b12592bcd38c615c105650991",
+    "freeze_api.py": "df3aa43b4d0fced1486056301711a17312715b41ebf07c6220ee7065a8005594",
+    "full-current-after.log.gz": "9dc7ae7b7f6743564be3b0e02b8bb0ec743147401de472d6ff63cd740050e04d",
+    "full-current-after.xml.gz": "21573676fcf17ee0700e7fb88c5c6fac0f93fc101d835f79cb11708da7aaa32a",
+    "full-current-before.log.gz": "c17ae9e1cbf384c86f6cd970bc8360177f9f6135fcf64c7768421998aea4b9b9",
+    "full-current-before.xml.gz": "4b902555dede561729fe76718c069c2090103f9ebcc8f8961baa5af2c94a40d6",
+    "full-legacy-after.log.gz": "e77dcfc24c84309fec5a6ec9f0831382e1628c4c4132b19e875e105d35c38548",
+    "full-legacy-after.xml.gz": "b1a2cdb435b414c452ce381ec2725ba85852d07a0f26250efdccd3b3e8847955",
+    "full-legacy.log.gz": "9b7f453060ebae9839e98a22c104d10a01ce72799af4e5d3d5817b3b694912fd",
+    "full-legacy.xml.gz": "d0fdd37d4c1ba9479dea1c84c26d55dccd9df2f17346365fe1c5b6b848a3775d",
+    "geometry-current.json.gz": "bb737196db4ca513fa2b438786de20fa4f2489f29334bb77847882ef2da4c31f",
+    "geometry-legacy-repeat.json.gz": "1a43971b1b95e206562c965b58727f418dbb553b842611110f8502b87187f708",
+    "geometry-legacy.json.gz": "a8c274b31ff0cb230b7776c1066d4491c2ee44fce7a2148d622996b4fdaa11e3",
+    "geometry-reference.json.gz": "16b694cebf510f6d821840c9a249a53238e62608a0863c0547eec580bb20d1b6",
+    "geometry_probe.py": "7ba9815950ce0f7faa61632e7a82ff05e51086d7c48006e4617eb74c3e243c7f",
+    "installed-results.json.gz": "039b573a131bd587aff2bdbb9e2ba596766c4645231691c1de995e1cb5c7bc13",
+    "installed-tools.json": "75d8ac3f2ff1ca5cf46ef28de240380b76fbebc5d4238833120a0eea76aec59d",
+    "installed.log.gz": "4d1b64ced586930c92fff59e38797899691e0f47bea94173a9eca76ffc349220",
+    "installed.py": "42b7b380aec6798fd3a09bb33b965f94e545a9ec85ed5ce709289a5b177752c4",
+    "legacy-targets-fixed.log.gz": "3720e7a30ffd004c71caf1d9cd6f8d6f6d2506b20a6860f7ebc859e6188b342f",
+    "legacy-targets-fixed2.log.gz": "aa28cc1cb314e3c68d82affc545b8552fb116b847a6b22fb708fc22457312ca8",
+    "legacy-targets-fixed2.xml.gz": "97e59be263dc45ce9ac1148df101e0bed25928bf401afe0bce6ce94a0cbcd155",
+    "legacy-targets.log.gz": "a2b0cde57c0be8f7ae83c7ddd6f90fa1ba1d158ab75aeab83d9314e8b881df48",
+    "legacy-targets.xml.gz": "93a8bc3c3811e19e6ab042fdc1addb3bb227ac6db79acafd4ca2ff706f9e00e1",
+    "make_proof.py": "675094daec528d38f609e61e5285372c5e18cacf860070a545f8568f42cf987d",
+    "mask-current.json.gz": "3836a39f78914d1edc9ce7a50a203d9b92c6c81806cebeac583beeb24b870621",
+    "mask-legacy-repeat.json.gz": "e9d0a34786c44fcd0f077d08b685e8915c4b2f89fb4b607e6c3a00acebf67f32",
+    "mask-legacy.json.gz": "bd2448cc0d9c8802779b3e28db9d33de0c9282e13a6599fe6c1cfa39d0a9df8c",
+    "mask-reference.json.gz": "3397fa825758f401f3cd967ba710e5bad3552bb8e19259cd3712a20a930b4e06",
+    "mask_compare_probe.py": "e08f34b88ba1f212562046cbdd62730c13c4761a34e16438229c1f72fec69543",
+    "prepare_real.py": "1b64158a43026d7669df63a3e25c4179a4e4c15e949b520d7a08904193d52380",
+    "proof.png": "edf80fd8f6428f0debb8b35f93a0d0634384ec48d5cd20a38a6b43a2a2e1fa8e",
+    "real-freeze.json": "59430847c4233212e6637106f60987863ed943064f57b2e619c00907f132df2c",
+    "xml-anonymization.json": "b17f41030fff93c7a4596ffafab20e6dc439c0b2f9a98df7850bc272f61f557e"
+  },
+  "release_guide_sha256": "42538f65f4fc735412e24a0153d0f9adcefc23241620a0ba5e86721e7386529a",
+  "release_decision_sha256": "025ee2e444041c6d51da689285029082c976dae4abe720448ce0ef1fa589fdb7",
+  "publication": false
+}

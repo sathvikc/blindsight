@@ -1,0 +1,75 @@
+{
+  "visits": 100,
+  "paired_medians": [
+    {
+      "case": "actual-govuk",
+      "stack": "current",
+      "old_median_ms": 20.22,
+      "new_median_ms": 16.34,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "actual-govuk",
+      "stack": "legacy",
+      "old_median_ms": 20.81,
+      "new_median_ms": 22.86,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "actual-uswds",
+      "stack": "current",
+      "old_median_ms": 17.13,
+      "new_median_ms": 27.52,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "actual-uswds",
+      "stack": "legacy",
+      "old_median_ms": 21.32,
+      "new_median_ms": 19.25,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "dense",
+      "stack": "current",
+      "old_median_ms": 97.89,
+      "new_median_ms": 90.66,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "dense",
+      "stack": "legacy",
+      "old_median_ms": 82.95,
+      "new_median_ms": 83.26,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "fragment",
+      "stack": "current",
+      "old_median_ms": 111.31,
+      "new_median_ms": 102.61,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "fragment",
+      "stack": "legacy",
+      "old_median_ms": 141.94,
+      "new_median_ms": 116.27,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "odd-fragment",
+      "stack": "current",
+      "old_median_ms": 168.1,
+      "new_median_ms": 117.08,
+      "all_outputs_equal": true
+    },
+    {
+      "case": "odd-fragment",
+      "stack": "legacy",
+      "old_median_ms": 153.12,
+      "new_median_ms": 116.35,
+      "all_outputs_equal": true
+    }
+  ]
+}

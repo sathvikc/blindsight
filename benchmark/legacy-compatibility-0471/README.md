@@ -1,5 +1,7 @@
 # Native pixel measurements on older dependencies
 
+![Actual 4K edit and exact minimal connectivity controls](proof.png)
+
 Two small correctness fixes. They do not change recognition, input caps, API fields or default dependency ranges.
 
 - Large native PNG pair comparisons on Pillow 10.4 could fail after decoding a valid crop: the managed decoder attempted to close a file handle already invalidated by `close()`. Exit each decoder context before closing the pixel core; the first full image is still released before decoding the second. Small images, opacity checks outside the ROI, original source headers, crop limits and error/refusal precedence remain intact.
@@ -19,4 +21,24 @@ Raw [legacy geometry](geometry-legacy.json.gz), [current geometry](geometry-curr
 
 ## Actual installed validation plan
 
-Frozen 22 plans in `api-freeze.json` on real public USWDS 3840×2160 screenshot, one-pixel controlled edit (actual RGB changed by one channel level), real GOV.UK/USWDS ordinary screenshot, actual alpha/shape controls, and independent scalar BFS witnesses. Source hashes and capture assets in `real-freeze.json`. Screenshot comes from the [USWDS published button example](https://designsystem.digital.gov/components/button/) ([project public domain/CC0 terms](https://designsystem.digital.gov/about/contribute/)); [GOV.UK button examples](https://design-system.service.gov.uk/components/button/) (public MIT design system example). Replays use the frozen `known-text-layout` research sources (separate evidence-only branch d913e691def18811197219f6de950ba42826b22a); source and pack files not redistributed. Actual installed proof will compare both versions on both dependency stacks through Python, CLI, modern structured MCP, strict MCP and legacy MCP. Independent prior/new evidence includes explicit cap/alpha outside crop, both source orders, tolerance1 (one-level edit hidden only by explicit threshold), old small-image behavior and singleton/edge geometry. No new API claims.
+Frozen 22 plans in `api-freeze.json` on real public USWDS 3840×2160 screenshot, one-pixel controlled edit (actual RGB changed by one channel level), real GOV.UK/USWDS ordinary screenshot, actual alpha/shape controls, and independent scalar BFS witnesses. Source hashes and capture assets in `real-freeze.json`. Screenshot comes from the [USWDS published button example](https://designsystem.digital.gov/components/button/) ([project public domain/CC0 terms](https://designsystem.digital.gov/about/contribute/)); [GOV.UK button examples](https://design-system.service.gov.uk/components/button/) (public MIT design system example). Replays use the frozen `known-text-layout` research sources (separate evidence-only branch d913e691def18811197219f6de950ba42826b22a); source and pack files not redistributed. Actual installed proof compares both versions on both dependency stacks through Python, CLI, modern structured MCP, strict MCP and legacy MCP: all **440 endpoint observations (22 plans × 4 environments × 5 interfaces)** agree within each environment. Both new dependency environments return byte-equivalent parsed JSON across all22 plans. All old valid payloads agree except the known old OpenCV edge box; old large PNG / second-source refusal errors and matching-singleton errors are preserved in the receipts. All18 MCP tool definitions and schemas match under all3 protocol modes and every MCP ping succeeds. Independent prior/new evidence includes explicit cap/alpha outside crop, both source orders, tolerance1 (one-level edit hidden only by explicit threshold), old small-image behavior and singleton/edge geometry. No new API claims.
+
+## Final actual proof
+
+[Installed receipts](installed-results.json.gz) · [18-tool schema parity](installed-tools.json) · [Current distribution check](distribution-current.log) · [Legacy distribution check](distribution-legacy.log) · [Changed-code coverage gate](coverage-gate.log) · [Valid anonymized JUnit receipts](xml-anonymization.json). The peer identified malformed XML introduced by the first host-path anonymization (literal angle brackets). Regenerated all six archives from original valid receipts using plain bracket markers; parsed every document, exact per-test names/classifications and suite counts preserved. Source runtime and actual original test outcome unchanged.
+
+Sequential repeat with exact pinned reference NumPy2.5.5 confirms all 27,324 mask projection and 13,662 equality-oracle records per stack; legacy OpenCV still 289 incorrect rectangles; both CV versions still 18 singleton compare errors. NumPy zero errors. [Reference geometry](geometry-reference.json.gz) · [Legacy repeated geometry](geometry-legacy-repeat.json.gz) · [Reference comparison](mask-reference.json.gz) · [Legacy repeated comparison](mask-legacy-repeat.json.gz). First timing series retained; same-host variation explicit.
+
+### Actual installed whole-call timing (five paired visits each)
+
+| Selected group workload | Current old → new | Legacy old → new |
+|---|---:|---:|
+| Public GOV.UK screenshot | 20.22 → 16.34 ms | 20.81 → 22.86 ms |
+| Public USWDS screenshot | 17.13 → 27.52 ms | 21.32 → 19.25 ms |
+| Dense native almost4M pixels | 97.89 → 90.66 ms | 82.95 → 83.26 ms |
+| Fragmented almost4M, 32 selected groups | 111.31 → 102.61 ms | 141.94 → 116.27 ms |
+| Odd width almost4M, 32 groups | 168.10 → 117.08 ms | 153.12 → 116.35 ms |
+
+All 100 visits produced exact old/new payloads on these timing cases; they are fresh-process end-to-end API calls after import, not general performance measurements. Actual adverse USWDS current and GOV.UK legacy retained. Correctness is the reason for the change. [Timing freeze](combined-freeze.json) · [raw paired results](combined-results.json.gz) · [summary](combined-summary.json).
+
+Final rebuilt wheel reinstalled in both base-only stacks, archive/distribution checks passed again and [18 representative final wheel plan/stack checks](final-replay-results.json.gz) (90 actual interfaces) are exact to source-tested wheel. Source exact reviewed commit `77e6f969750849ecf1b4866897c1045707c39f8e`, tree `09dc6168ef69e0ce1efa13cf6cd15993f92e8039`. [Archive and final evidence hashes](release-checks.json). The source-tested candidate wheel and sdist contain the same member paths/content/modes as the final evidence-only rebuild; no runtime/package change in evidence correction. No source images, raw private data, evidence or benchmark files shipped in the archives. No main/evolution merge, tag or publication by this review.

@@ -1,0 +1,92 @@
+[
+  {
+    "file": "full-legacy-after.xml.gz",
+    "original_sha256": "c2b8e05ce7c89f3f9bf4b2fb52323097f28588125bba1dd16b95c3c953046745",
+    "sanitized_sha256": "e5c91b2c70d874fdcedf2b62eab3deb4eda4db8119472b7171a7a52a86b463d3",
+    "counts": [
+      {
+        "tests": "2543",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "20"
+      }
+    ],
+    "names_and_status_equal": true,
+    "well_formed_xml": true
+  },
+  {
+    "file": "legacy-targets.xml.gz",
+    "original_sha256": "325eca4e79d50eb6a023cf248effb41f3dda07f09d25961b90814f8cf43ec404",
+    "sanitized_sha256": "40ef9aa1997c3771bc6d2beb5fd48a96e8e651a94d273fc53274be5687f3b487",
+    "counts": [
+      {
+        "tests": "123",
+        "failures": "9",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "names_and_status_equal": true,
+    "well_formed_xml": true
+  },
+  {
+    "file": "full-current-before.xml.gz",
+    "original_sha256": "385c5b0167e0251fc00b682f7745e864e788b60bd372445a705f23f2917bf0b9",
+    "sanitized_sha256": "385c5b0167e0251fc00b682f7745e864e788b60bd372445a705f23f2917bf0b9",
+    "counts": [
+      {
+        "tests": "2535",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "names_and_status_equal": true,
+    "well_formed_xml": true
+  },
+  {
+    "file": "full-current-after.xml.gz",
+    "original_sha256": "920f078f769e0eb6fbc7694b266bd88ed154baac76ec7eab1f105481ae889627",
+    "sanitized_sha256": "920f078f769e0eb6fbc7694b266bd88ed154baac76ec7eab1f105481ae889627",
+    "counts": [
+      {
+        "tests": "2543",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "names_and_status_equal": true,
+    "well_formed_xml": true
+  },
+  {
+    "file": "full-legacy.xml.gz",
+    "original_sha256": "07a628dd713d2c414ea7c4599d0ae01b74ebfb4df65771fae235f527fcc72767",
+    "sanitized_sha256": "8e8a4895f470494e0c4374f2fa277326e57867e09b11c5c60c7c22ea6f4546f6",
+    "counts": [
+      {
+        "tests": "2535",
+        "failures": "9",
+        "errors": "0",
+        "skipped": "20"
+      }
+    ],
+    "names_and_status_equal": true,
+    "well_formed_xml": true
+  },
+  {
+    "file": "legacy-targets-fixed2.xml.gz",
+    "original_sha256": "c5e4ec4b466f3660988f95918458e68870c1fc207aa6a52b3343263070abb9e1",
+    "sanitized_sha256": "c5e4ec4b466f3660988f95918458e68870c1fc207aa6a52b3343263070abb9e1",
+    "counts": [
+      {
+        "tests": "131",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "names_and_status_equal": true,
+    "well_formed_xml": true
+  }
+]
