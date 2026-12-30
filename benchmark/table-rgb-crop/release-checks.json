@@ -1,0 +1,131 @@
+{
+  "version": "0.46.2",
+  "source_commit": "afe77e359cb255560d3e640b8fbcefcf4218ffd6",
+  "source_tree": "86536073f0e6accbc6dee92fb85d793b2e0b60ab",
+  "old_commit": "1007c9af706d7fb76db339a190e69cdad87b10e0",
+  "old_wheel_sha256": "6a3d0a6c519cf32eba7969558718589337d7d65ac0298a434ad2f5ecbbbf2af3",
+  "source_tested_artifacts": {
+    "blindsight-0.46.2-py3-none-any.whl": {
+      "bytes": 191050,
+      "sha256": "a04d82df918973e5b0750a00e423ba0e2fe4dc3aabee7d188d54bf4301349357"
+    },
+    "blindsight-0.46.2.tar.gz": {
+      "bytes": 337831,
+      "sha256": "32816c4f8928d311493b123f6ef703ecfed1ce174ba01b9eb971018cf89cd444"
+    }
+  },
+  "evidence_rebuild_artifacts": {
+    "blindsight-0.46.2-py3-none-any.whl": {
+      "bytes": 191050,
+      "sha256": "dc1c1fdafb241981f3230e5b36f94056c105bbb35ae56cd4045dbe974aee5205"
+    },
+    "blindsight-0.46.2.tar.gz": {
+      "bytes": 337869,
+      "sha256": "aa40621987fca694c9bfd4fa70221a010654e8f2ff723eed611fdbbd18cdabaf"
+    }
+  },
+  "archive_names_contents_modes_identical": true,
+  "wheel_member_count": 55,
+  "sdist_member_count": 154,
+  "wheel_timestamp_diffs": [
+    "blindsight-0.46.2.dist-info/licenses/LICENSE",
+    "blindsight-0.46.2.dist-info/METADATA",
+    "blindsight-0.46.2.dist-info/WHEEL",
+    "blindsight-0.46.2.dist-info/entry_points.txt",
+    "blindsight-0.46.2.dist-info/top_level.txt",
+    "blindsight-0.46.2.dist-info/RECORD"
+  ],
+  "runtime_package_files": 49,
+  "test_counts": {
+    "tests": 2511,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "statements": 6594,
+    "statement_total": 6976,
+    "branch_exits": 2681,
+    "branch_exit_total": 2994,
+    "strict_changed_gate": "passed"
+  },
+  "primary_freeze_sha256": "61a67f9b409d82557f6d6298de1c52119468bb956670bc0622b07626e30b219b",
+  "primary_full_grid_and_resource_gate": "FAIL",
+  "supplement_freeze_sha256": "4ec7662c85d06d8d8e9569fb1f4231437dbc032a3f6953a107c31f55c5fd6155",
+  "supplement_gate": "PASS",
+  "supplement_independent_families": [
+    "W3C",
+    "MediaWiki"
+  ],
+  "research_primary_visits": 42,
+  "installed_primary_visits": 54,
+  "installed_supplement_visits": 60,
+  "installed_selector_pairs": 13,
+  "installed_plugin_pairs": 2,
+  "installed_control_records_current": 43,
+  "installed_control_records_legacy": 43,
+  "old_new_transports": 120,
+  "tools_identical": 18,
+  "evidence_sha256": {
+    ".gitignore": "e2a3f54ad9198b693c53148537ae66abdcaeb33ce73fca108e53629b159e4ed8",
+    "README.md": "1d9d30ba833b1c589763946e32ffff9ff9a2997234f8ed49f51a5c21207a1074",
+    "archive-manifest.json.gz": "e48622c6ba7bda117b445196940d51f6b68aba8fa6e5cf5296535ba9d530f91b",
+    "capture.py": "44f596530c417d21f3db691b7a92981f6506c3ab3503c7e3c46d576e7b2e05a6",
+    "controls-current.json.gz": "2a8087e0119360b3e06359f3ae9c408a43fffa8c04e1319a7cf7f28148257f01",
+    "controls-legacy.json.gz": "97b4469a34a1c99970c75f3b4b90359c99773b3a07bb09b6475f123a75beade9",
+    "controls.py": "b9b965d3b85894cdc55cbd5871255bdaa0b479177d7581d089d24b274e8f9dd5",
+    "coverage-gate.log": "c36441f73b7f6e5d3f3ea8c337c0943b9fca89dc264ca7517b42e4326d6eb37a",
+    "distribution-final.log": "9455e57a3ef3737c66063ca755f0bde11f9386565ada44b109efcc48fbf6bb3f",
+    "distribution.log": "9455e57a3ef3737c66063ca755f0bde11f9386565ada44b109efcc48fbf6bb3f",
+    "failed-build-no-isolation.log": "f9373fcd7cb72078ad68024c903b633633a89bf291d5c1f4876fea66aec6c0b8",
+    "failed-selector-filename.log": "ccfbf0ecab6f958db89dd5152e57605c9b1271d989fc50147fbe58cb827b8f3a",
+    "first-baseline.json.gz": "c3d020667552985139d9e6242e18ed3b2116eb0e76ab8fff9a066e936f934e4e",
+    "frozen-cases.json.gz": "6f09b67e07432f019f4f8971de3b4f61efb4aa95767ec292b721a9deb0a38f80",
+    "installed-controls-current.json.gz": "9145a85bdbb39f0f10c447f784337f230732a7ee3bbbe894f96a83859962a843",
+    "installed-controls-legacy.json.gz": "b057f834d6c9779156107262097660466baaf8a399634fa2a7e842be86ad5341",
+    "installed-controls.py": "f99daded5186e061db0029e1c929d7325a4aef45bdb0dc5a05040b2e82cf5fd1",
+    "installed-plugin-new.json.gz": "fd366ac1c2504865a25bdebb01f801a992b3126a75bc2e089fe7a6671f67dbb4",
+    "installed-plugin-old.json.gz": "fd366ac1c2504865a25bdebb01f801a992b3126a75bc2e089fe7a6671f67dbb4",
+    "installed-plugin-probe.py": "b92c046a2b22e41a92f9e7500bc0048491082bff1e59690326eadbc2f1fc0e7e",
+    "installed-proof.png": "b7a2a90090ef693c7ddb58af96b4dd34723a42c044410b5f3d9b4e711cf6b0d7",
+    "installed-results.json.gz": "e82d0e648abfac9d256ddbce59415f038bc1bb6ca7d54fa8baa4852436d2cba8",
+    "installed-selector-probe.py": "136f0a3e0a7907327d88bbce0661df9df6e9fde083668618fade5005ffedde29",
+    "installed-selectors-new.json.gz": "6cd0de0e39d4e604801c50c11f196d715e5f9ef68a6fc2b3fca438ca188304f4",
+    "installed-selectors-old.json.gz": "6cd0de0e39d4e604801c50c11f196d715e5f9ef68a6fc2b3fca438ca188304f4",
+    "installed-selectors.log": "a1bdda19f0171d4b4ebe2ff28e521b596c14bf60811ee33e97d511868883d36e",
+    "installed-transports.json.gz": "c7667e7b76a599be2480b4865df4a95e6bff20030140af5380b42879210ef593",
+    "installed-transports.log": "b8962a18f11461d4081c5cf343d882cc145938a9ea226a22641c13c9e14bffe8",
+    "installed-transports.py": "b500be78f121dd3c2cb4835da0b74824979edc47ff79bd8d045afb4834015ca6",
+    "installed-worker.py": "19e969b9d954db9a4c4955742e5e62b9b5e82b66a45980b65ad8ebdb2c572222",
+    "installed.log": "9e88e1a23b812c1961cdcb4fbf63cba199f03bc4ddb24f5f9cbcd2ed130a5a70",
+    "installed.py": "673f4498c51ab6c47e45a2aba83021abda4abe8a2245782a6ebe4eec8dfe7345",
+    "make-proof.py": "83505a633bfdb94c4d69865ee780c536d852ff5f5870f5b49a785b0ac50429a1",
+    "measure.py": "c8af44dffc91fe64fb3767bb8e19110f8a6b5131568801c4a090803e78e575b0",
+    "mixed-and-no-text.jsonl.gz": "cefc74720a034ad4a5bdcda04a8dc0237879c653f192b516c7693db72e54bb28",
+    "paired.jsonl.gz": "f26bd62c752e8dd218b0dc0ee255868b290e84d6c86483e148a4a0d5516ca425",
+    "paired.log": "52bdbd490c80a1894b0c749690a6c32017210f53a03f48dc28b013b7fec3e245",
+    "plugin-probe.py": "e713e55e47b306c7eb35617005f974d6fd64686856a40efce191be418ca4a16e",
+    "plugin.json.gz": "fd366ac1c2504865a25bdebb01f801a992b3126a75bc2e089fe7a6671f67dbb4",
+    "proof.png": "280eb3dd0a8057d9f260f6cf8d7cc5e4332063a13fa97c12a8aa80fde9f395d4",
+    "selector-probe.py": "30410c2fbec573e54a42f261db0f97c4f9e7a19c3f91a73f05cf23d585b9fb6c",
+    "selectors.json.gz": "6cd0de0e39d4e604801c50c11f196d715e5f9ef68a6fc2b3fca438ca188304f4",
+    "selectors.log": "439e5eef14fcb9ed1ce121a355f4913f83420d112aee355bafcac78613088f6b",
+    "source_receipts.py": "c7928413e8dd1336a21e4d771a0c0b2504ab8317e4c82274038789610e57941c",
+    "supplement/.gitignore": "22803e8e9b1f07fcd8421a9c734b8f1ce39f2fb5c395fa45799e1480324afd03",
+    "supplement/README.md": "6877aece51e916f628928dfd71ef27b69bc30370ade0663f4f1ac9ea534ea1a5",
+    "supplement/assets.json": "f3f5c825f7c34fcb6ce21188c0a046b857b871e7c2ae7406b0a83d58b0bdcbff",
+    "supplement/capture.py": "11e071de421bbfdd71b2c38f081646b12e4174ef4af8f9f3d30f757f35f082d6",
+    "supplement/fetch-css.py": "e3fa84bc504c1cd1dfd2644aa268cfd51192d2a339d34cfd0e5de9ec835afd97",
+    "supplement/frozen-cases.json.gz": "cbc9132f460ee02fafa99a20ba21151b3e50c1521fd4f453a7e9d47a01888689",
+    "supplement/installed-results.json.gz": "eaea0b4df6e2938442b3c36d13d6bb1cc6bcaeb4d7672ebd820a1c5c0955a627",
+    "supplement/installed-worker.py": "19e969b9d954db9a4c4955742e5e62b9b5e82b66a45980b65ad8ebdb2c572222",
+    "supplement/installed.log": "28be883aea4107135bb76a757805c613de4878d9d9d7a3553a3965288f0bc5ea",
+    "supplement/installed.py": "a9fcc996dd8a6971757e60c92cd0063b20ba78ebb5c53c9f1bd3c8a6894926fd",
+    "supplement/make-proof.py": "c968c5d3ef7fbf3b3f874146d974437122a881b5be50fbd829a3e2b7db4c7176",
+    "supplement/proof.png": "086b53782ba928e0b013142c45a8d404965442ccd4380f90452dda5fdf2c955f",
+    "supplement/score.json": "7a233a50e95942d52627e20f9190754e626f2dcfaf2f20df3f616d61c5a4bd87",
+    "supplement/score.py": "b2a71b5ecf8f6518eebfbd0a6e62c30a5a91bd4c053f52646e77d28e28c16382",
+    "supplement/source_receipts.py": "38cb1bb94f52e1e5d5b73931ece85760c83c04bf5bffd0caec65d3a6b3570c33",
+    "worker.py": "eb814791ef39dc95810755df209aab05bbc9871a4a373eef37da3d708e623f20"
+  }
+}

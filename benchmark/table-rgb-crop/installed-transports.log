@@ -1,0 +1,13 @@
+bootstrap-standard {'modules': ['tables']} ocr exact
+bootstrap-primary-6k {'modules': ['tables']} ocr exact
+datatables-cell-border {'modules': ['tables']} ocr exact
+cms-compound-300 {'modules': ['tables']} ocr exact
+bootstrap-standard {'modules': ['tables'], 'table_text': False} ocr exact
+datatables-cell-border {'modules': ['ocr', 'tables']} ocr exact
+cms-compound-300 {'modules': ['ocr', 'tables'], 'table_text': False} ocr exact
+bootstrap-standard {'modules': ['tables'], 'crop': [0.3, 0.4, 0.71, 0.59]} ocr exact
+bootstrap-standard {'modules': ['tables'], 'coordinate_frame': 'display'} ocr exact
+bootstrap-standard {'modules': ['tables']} base exact
+datatables-cell-border {'modules': ['tables'], 'table_text': False} base exact
+bootstrap-standard {'modules': ['stats', 'colors', 'tables'], 'table_text': False} base exact
+done 12

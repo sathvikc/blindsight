@@ -1,0 +1,396 @@
+{
+  "primary_gate": "FAIL (unchanged)",
+  "supplement_gate": "PASS",
+  "qualified_families": [
+    "MediaWiki",
+    "USWDS",
+    "W3C"
+  ],
+  "exact_pairs": 30,
+  "cases": [
+    {
+      "id": "w3c-column-header",
+      "family": "W3C",
+      "expected": [
+        4,
+        3
+      ],
+      "target_area": 0.06316563786008231,
+      "prequalifies": true,
+      "observed_grid": [
+        4,
+        3
+      ],
+      "iou": 0.9799199171592043,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        55.99609375,
+        55.9921875
+      ],
+      "post_hwm_mib": [
+        173.36328125,
+        131.92578125
+      ],
+      "benefit_mib": 41.4375,
+      "wall_ms": [
+        571.2691349981469,
+        516.0394270023971
+      ],
+      "qualifies": true
+    },
+    {
+      "id": "w3c-row-header",
+      "family": "W3C",
+      "expected": [
+        3,
+        4
+      ],
+      "target_area": 0.05693981481481482,
+      "prequalifies": true,
+      "observed_grid": [
+        3,
+        4
+      ],
+      "iou": 0.9656053251732266,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        56.02734375,
+        55.96875
+      ],
+      "post_hwm_mib": [
+        173.19140625,
+        131.34765625
+      ],
+      "benefit_mib": 41.84375,
+      "wall_ms": [
+        573.1146739999531,
+        613.5044990005554
+      ],
+      "qualifies": true
+    },
+    {
+      "id": "w3c-shifted-header",
+      "family": "W3C",
+      "expected": [
+        4,
+        3
+      ],
+      "target_area": 0.04990740740740741,
+      "prequalifies": true,
+      "observed_grid": [
+        4,
+        3
+      ],
+      "iou": 0.977809706257982,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        56.0,
+        55.953125
+      ],
+      "post_hwm_mib": [
+        172.78515625,
+        130.16796875
+      ],
+      "benefit_mib": 42.6171875,
+      "wall_ms": [
+        630.3128670006117,
+        523.570606001158
+      ],
+      "qualifies": true
+    },
+    {
+      "id": "uswds-bordered",
+      "family": "USWDS",
+      "expected": [
+        5,
+        3
+      ],
+      "target_area": 0.19411796982167354,
+      "prequalifies": true,
+      "observed_grid": [
+        5,
+        3
+      ],
+      "iou": 0.9816332228656057,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        56.1171875,
+        56.12109375
+      ],
+      "post_hwm_mib": [
+        179.30859375,
+        150.265625
+      ],
+      "benefit_mib": 29.04296875,
+      "wall_ms": [
+        936.1057839996647,
+        904.5813679986168
+      ],
+      "qualifies": true
+    },
+    {
+      "id": "uswds-striped",
+      "family": "USWDS",
+      "expected": [
+        5,
+        3
+      ],
+      "target_area": 0.19411796982167354,
+      "prequalifies": true,
+      "observed_grid": [
+        5,
+        3
+      ],
+      "iou": 0.9844459255099198,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        56.08984375,
+        56.12890625
+      ],
+      "post_hwm_mib": [
+        179.3515625,
+        150.15625
+      ],
+      "benefit_mib": 29.1953125,
+      "wall_ms": [
+        856.3945059977414,
+        869.0554870008782
+      ],
+      "qualifies": true
+    },
+    {
+      "id": "uswds-borderless",
+      "family": "USWDS",
+      "expected": [
+        5,
+        3
+      ],
+      "target_area": 0.19401954732510288,
+      "prequalifies": false,
+      "observed_grid": null,
+      "iou": null,
+      "candidate_index": null,
+      "total_candidates": 0,
+      "reader_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pre_hwm_mib": [
+        56.09375,
+        56.13671875
+      ],
+      "post_hwm_mib": [
+        125.29296875,
+        125.4453125
+      ],
+      "benefit_mib": -0.15234375,
+      "wall_ms": [
+        325.8579159992223,
+        389.64580700121587
+      ],
+      "qualifies": false
+    },
+    {
+      "id": "nys-native-example",
+      "family": "NY State",
+      "expected": [
+        4,
+        4
+      ],
+      "target_area": 0.09153163580246913,
+      "prequalifies": false,
+      "observed_grid": null,
+      "iou": null,
+      "candidate_index": null,
+      "total_candidates": 0,
+      "reader_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pre_hwm_mib": [
+        56.046875,
+        55.96875
+      ],
+      "post_hwm_mib": [
+        125.50390625,
+        125.49609375
+      ],
+      "benefit_mib": 0.0078125,
+      "wall_ms": [
+        313.29985900083557,
+        385.97751799898106
+      ],
+      "qualifies": false
+    },
+    {
+      "id": "mediawiki-markup",
+      "family": "MediaWiki",
+      "expected": [
+        6,
+        2
+      ],
+      "target_area": 0.1605138888888889,
+      "prequalifies": true,
+      "observed_grid": [
+        6,
+        2
+      ],
+      "iou": 0.9817603420810841,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        56.41015625,
+        56.5
+      ],
+      "post_hwm_mib": [
+        177.7578125,
+        145.953125
+      ],
+      "benefit_mib": 31.8046875,
+      "wall_ms": [
+        890.8888869991642,
+        825.145982002141
+      ],
+      "qualifies": true
+    },
+    {
+      "id": "mediawiki-example",
+      "family": "MediaWiki",
+      "expected": [
+        4,
+        3
+      ],
+      "target_area": 0.03117283950617284,
+      "prequalifies": true,
+      "observed_grid": [
+        4,
+        3
+      ],
+      "iou": 0.9628378893678295,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        56.19921875,
+        56.16796875
+      ],
+      "post_hwm_mib": [
+        170.109375,
+        127.30078125
+      ],
+      "benefit_mib": 42.80859375,
+      "wall_ms": [
+        697.5198139989516,
+        658.2518859977426
+      ],
+      "qualifies": true
+    },
+    {
+      "id": "mediawiki-food",
+      "family": "MediaWiki",
+      "expected": [
+        3,
+        2
+      ],
+      "target_area": 0.011690072016460905,
+      "prequalifies": true,
+      "observed_grid": [
+        3,
+        2
+      ],
+      "iou": 0.941229630954985,
+      "candidate_index": 0,
+      "total_candidates": 1,
+      "reader_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pre_hwm_mib": [
+        56.109375,
+        56.1015625
+      ],
+      "post_hwm_mib": [
+        170.23828125,
+        126.1171875
+      ],
+      "benefit_mib": 44.12109375,
+      "wall_ms": [
+        557.2276919992873,
+        515.946351999446
+      ],
+      "qualifies": true
+    }
+  ]
+}

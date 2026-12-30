@@ -39,3 +39,29 @@ The `table_text=False` control remains an explicit opt-out, not changed by this 
 - [CMS Federal Register 2005 final rule](https://www.cms.gov/regulations-and-guidance/regulations-and-policies/quarterlyproviderupdates/downloads/dwnlds/cms1502fcpdf.pdf) page 8, Table 1 aggregate example; [CMS reuse policy](https://www.cms.gov/about-cms/web-policies-important-links/about-website/link-to-us). Government source credited, no endorsement. No patient data. Raw PDF not distributed.
 
 Use exact source bytes (`python source_receipts.py`), PyMuPDF 1.26.6, Chromium headless shell 156.0.8078.4, Python 3.12, the host fonts and Playwright. `CHROME_HEADLESS_PATH=/path/to/chrome-headless-shell python capture.py` produces local rasters and a rebuilt freeze; verify against the archived hashes before scoring. If the upstream bytes or browser rendering differ, do not claim this exact run. `BLINDSIGHT_PYTHON=/path/to/installed-0.46.1/bin/python python measure.py` repeats the scratch comparison using exact source hashes. `controls.py`, `selector-probe.py` and `plugin-probe.py` verify crop semantics with the same installed dependencies; plugin-probe expects selector controls created first. The initial selector-probe filename collided with the standard library `selectors` import; failed run retained, corrected filename used without changes to fixtures/protocol. Raw inputs and generated rasters are intentionally ignored. No model or dataset was downloaded at runtime.
+
+## Actual installed wheels
+
+Exact candidate runtime source `afe77e359cb255560d3e640b8fbcefcf4218ffd6`, tree `86536073f0e6accbc6dee92fb85d793b2e0b60ab`. The wheel is 191,050 bytes, SHA256 `a04d82df918973e5b0750a00e423ba0e2fe4dc3aabee7d188d54bf4301349357`. Old and new wheels were installed without dependencies into separate package-only targets and called via the same Python and actual OCR/dependency installation. No scratch replacement in these runs. Median pre-call HWM 56.0–57.2 MiB, matched within ~0.02 MiB per source. All 54 fresh visits / 27 pairs equally exact, including 6 mixed and no-text pairs. The ordinary primary table-only results:
+
+![Actual installed package parent memory measurements](installed-proof.png)
+
+| Actual source | Parent peak MiB old → new | Wall median ms old → new |
+| --- | ---: | ---: |
+| Bootstrap standard 4K | 144.68 → 114.66 | 637.2 → 597.1 |
+| Bootstrap primary 4K | 144.48 → 114.63 | 634.0 → 648.6 |
+| Bootstrap primary 6K | 226.48 → 161.89 | 1186.1 → 971.6 |
+| DataTables 4K | 147.79 → 124.89 | 880.9 → 890.5 |
+| DataTables 6K | 234.34 → 184.58 | 1324.3 → 1277.0 |
+| CMS compound PDF 300 dpi | 154.89 → 129.13 | 1043.2 → 800.0 |
+| CMS compound PDF 400 dpi | 209.07 → 166.45 | 1210.2 → 1217.2 |
+
+These installed numbers do not retroactively pass the primary full-grid gate. Bootstrap had two detected candidates; target qualification matched the maximum-IoU observed candidate (not a claim the table was the sole detected candidate). DataTables and CMS remain misses for the original recognition qualification. The resource savings are genuine on the actual unchanged table-reader workloads, but the frozen primary **optimization qualification criterion** also required two independent full grids; that criterion **failed**. No exception to it is inferred from the primary resource data alone.
+
+## Separate supplementary qualification: pass
+
+Because the primary qualification failed, the team held this candidate and froze a new independent cohort before running any detector or resource comparisons on those new sources. This is a separate prospective study motivated by the failed first pass, not a replacement or a pooled result. The original primary protocol and raw receipts remain byte-identical. [Supplementary freeze, score and actual visual proof](supplement/README.md) show that a new W3C WAI family and new MediaWiki family independently qualify with exact grid counts, IoU ≥ .9, real reader calls and ≥20 MiB parent memory peak savings. The USWDS family also qualifies, but its design-system lineage relates to previously seen NLM examples and is not needed for the gate. All negatives remain visible. No recognition change was made or claimed. The supplementary freeze chronology is documented locally, not backed by a separately notarized external timestamp.
+
+The package source change remains the same tiny crop helper; only final evidence was added after source review. 2,511 reference tests passed with 17 known warnings and no skips/errors; strict exact reference and changed-line coverage gate passed (6,594/6,976 statements, 2,681/2,994 branch exits), no exclusions. Clean installed base archive, CLI/Python/MCP checks passed. 12 actual old/new plans through five transports each (120 exact results) include real table OCR, disable-cell-reader, mixed OCR, crop, display and base missing reader. All 18 tool definitions are unchanged.
+
+Actual installed candidate on both current and older supported dependency environments passed 43 crop/reader controls each, retaining the original conversion fallback and both positive/control-failure bytes. Actual unmodified old and new installed wheels also passed the 13 real-source selector and 2 discovered-plugin probes with exact outputs/source bytes. Some derived selector rasters include locally generated ICC metadata; regenerate them once then compare both packages on the same bytes, not a claim of timestamp-independent ICC fixture hashes.
