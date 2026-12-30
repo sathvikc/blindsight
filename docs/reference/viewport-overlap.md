@@ -37,7 +37,7 @@ pixel rectangles, their mean absolute RGB error and fraction with any
 channel error over 24. Fixed-looking pixels at equal screen coordinates
 can be excluded; this does not identify a sticky header semantically.
 
-Equal-size opaque still images only: minimum 160×200 pixels, maximum
+Equal-size opaque still images only. For 1/2/4-bit grayscale PNG, the original transparency key is validated and expanded before checking opacity; malformed late keys are rejected. Minimum 160×200 pixels, maximum
 side 1600 and 2 million pixels, overlap at least 128 rows or 28% of
 height (whichever is larger). At most 32 candidate offsets are verified.
 No rotation, horizontal shift, resize, animation tracking, page identity

@@ -1,0 +1,202 @@
+{
+  "d1-opaque": {
+    "path": "fixtures/d1-opaque.png",
+    "depth": 1,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "1c201d19c6c4bbd310af014241f20846f0101e8d3ccac19809d7d2c99f0031e9",
+    "late": false
+  },
+  "d1-used": {
+    "path": "fixtures/d1-used.png",
+    "depth": 1,
+    "key": 1,
+    "expected_alpha_zero": 20000,
+    "sha256": "d10ec0f639c16cc2092740d01f285f6504b89cc35114cb9e84532771fd3e4aa5",
+    "late": false
+  },
+  "d1-zero": {
+    "path": "fixtures/d1-zero.png",
+    "depth": 1,
+    "key": 0,
+    "expected_alpha_zero": 20000,
+    "sha256": "732e76df8295c0b0ed7a78966eea50f15b02ae043ca0df9c7886d88972341040",
+    "late": false
+  },
+  "d2-opaque": {
+    "path": "fixtures/d2-opaque.png",
+    "depth": 2,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "c68f970179d72cef413676593859f121caee4aefa708b6129ba7a26f6837d6ee",
+    "late": false
+  },
+  "d2-used": {
+    "path": "fixtures/d2-used.png",
+    "depth": 2,
+    "key": 1,
+    "expected_alpha_zero": 20000,
+    "sha256": "68adf4d2c42a6cd766fccfae66142764d06a1df9a5584bf7fa557ff2086d94a6",
+    "late": false
+  },
+  "d2-zero": {
+    "path": "fixtures/d2-zero.png",
+    "depth": 2,
+    "key": 0,
+    "expected_alpha_zero": 20000,
+    "sha256": "6e5b44f141679d47e1cc48540515e67fcabac5a5978326a5afdfd875cd7c9c99",
+    "late": false
+  },
+  "d2-unused": {
+    "path": "fixtures/d2-unused.png",
+    "depth": 2,
+    "key": 3,
+    "expected_alpha_zero": 0,
+    "sha256": "3af6c14d7f83239264bc6fe206f64faf696646d507b9072c131b9f07d537b645",
+    "late": false
+  },
+  "d2-highbits": {
+    "path": "fixtures/d2-highbits.png",
+    "depth": 2,
+    "key": 257,
+    "expected_alpha_zero": 20000,
+    "sha256": "8f9305bc325916e2b11dd3aa54a3f94e6efc548814a27adc14838f960dc1569f",
+    "late": false
+  },
+  "d2-outside": {
+    "path": "fixtures/d2-outside.png",
+    "depth": 2,
+    "key": 1,
+    "expected_alpha_zero": 1,
+    "sha256": "074aea2c06a2eb50668ec04c0d2077ebf530e059bfc544ec94c3e5f6650478ea",
+    "late": false
+  },
+  "d2-unique-query": {
+    "path": "fixtures/d2-unique-query.png",
+    "depth": 2,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "0caa91c2a46c96e81988c546860502d83e464bb080fd81c45a5d8b26e9380e9c",
+    "late": false
+  },
+  "d2-outside-opaque": {
+    "path": "fixtures/d2-outside-opaque.png",
+    "depth": 2,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "a73de2734f84ee6d11e9c6d6e91741389fec9269d9c09cb3b6d45d2db8724c76",
+    "late": false
+  },
+  "d2-late": {
+    "path": "fixtures/d2-late.png",
+    "depth": 2,
+    "key": 1,
+    "expected_alpha_zero": 20000,
+    "sha256": "5704ff3931f187d27c4bedaff22275a8710f92851fbabaf1e0c83e19829064b5",
+    "late": true
+  },
+  "d4-opaque": {
+    "path": "fixtures/d4-opaque.png",
+    "depth": 4,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "92180d9f583dafd32908b80746de5df5efad3ee28fc110e2e030a6858fce4bcc",
+    "late": false
+  },
+  "d4-used": {
+    "path": "fixtures/d4-used.png",
+    "depth": 4,
+    "key": 1,
+    "expected_alpha_zero": 20000,
+    "sha256": "9e33a7bce77286a9ffe5f5a421681eefbf84c293380ff6fc393a8ccd2722a679",
+    "late": false
+  },
+  "d4-zero": {
+    "path": "fixtures/d4-zero.png",
+    "depth": 4,
+    "key": 0,
+    "expected_alpha_zero": 20000,
+    "sha256": "36393170d9b1872b189cce09cfb75ff5008f70ff0fd6761f1a27717aafa0d533",
+    "late": false
+  },
+  "d4-unused": {
+    "path": "fixtures/d4-unused.png",
+    "depth": 4,
+    "key": 15,
+    "expected_alpha_zero": 0,
+    "sha256": "252e70d54c78ed0259fd5bd5848a878b4312325dd450ce73cec5b92b5377394e",
+    "late": false
+  },
+  "d4-highbits": {
+    "path": "fixtures/d4-highbits.png",
+    "depth": 4,
+    "key": 257,
+    "expected_alpha_zero": 20000,
+    "sha256": "76f6360ed6782f4ae943e653595cef4866a43113ef57349082b0672a2a15351f",
+    "late": false
+  },
+  "d4-outside": {
+    "path": "fixtures/d4-outside.png",
+    "depth": 4,
+    "key": 1,
+    "expected_alpha_zero": 1,
+    "sha256": "107bfb4e801da118d74b611613dd456c76731632634d51cc9877e2954999f4a8",
+    "late": false
+  },
+  "d4-unique-query": {
+    "path": "fixtures/d4-unique-query.png",
+    "depth": 4,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "42967d2d8ab8331e96f63cf9257eac3850054482b5c23d17e55dfb23e358c1df",
+    "late": false
+  },
+  "d4-outside-opaque": {
+    "path": "fixtures/d4-outside-opaque.png",
+    "depth": 4,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "8c9184f37f55fcf8adc30b67b3affa509c9854bc68eb5192286f3f16c816cee0",
+    "late": false
+  },
+  "d4-late": {
+    "path": "fixtures/d4-late.png",
+    "depth": 4,
+    "key": 1,
+    "expected_alpha_zero": 20000,
+    "sha256": "52cbe9f94b75d70726fa00b0e40cdadd9c1eb396cc7ef25630d92710017041ef",
+    "late": true
+  },
+  "d8-opaque": {
+    "path": "fixtures/d8-opaque.png",
+    "depth": 8,
+    "key": null,
+    "expected_alpha_zero": 0,
+    "sha256": "23aae79ceba29c8c7e19c57df816be5cdbf654a2128b28e232ba34520435e128",
+    "late": false
+  },
+  "d8-used": {
+    "path": "fixtures/d8-used.png",
+    "depth": 8,
+    "key": 85,
+    "expected_alpha_zero": 20000,
+    "sha256": "5219c639d1f809c7702cd6c96e76833dc60bf730f87b214917628b13c5b61282",
+    "late": false
+  },
+  "d8-zero": {
+    "path": "fixtures/d8-zero.png",
+    "depth": 8,
+    "key": 0,
+    "expected_alpha_zero": 20000,
+    "sha256": "2babc0b5b9097f51e1cfc1f524eee64f55abff4562f93b235a42fcd9448df8cc",
+    "late": false
+  },
+  "d8-unused": {
+    "path": "fixtures/d8-unused.png",
+    "depth": 8,
+    "key": 255,
+    "expected_alpha_zero": 0,
+    "sha256": "431ace8cddcdbe45319f4790f6188496814816fbdb2d5cdd50fe2028c2b2fd77",
+    "late": false
+  }
+}

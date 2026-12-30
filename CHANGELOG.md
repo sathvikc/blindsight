@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Optional-reader installation hints now point to this project's checkout or a trusted local wheel, not the unrelated PyPI distribution. OCR still needs the separate Tesseract executable.
+- Appearance occurrence and viewport overlap now check original low-bit grayscale PNG transparency keys before reporting opaque matches. Malformed late keys fail instead of silently matching.
 
 ## [0.48.0] — Unreleased
 

@@ -10,7 +10,8 @@ from typing import Any
 import numpy as np
 from PIL import Image
 
-from .context import check_image_size, reject_unverified_encoded_source
+from .context import (check_image_size, load_visual_source, png_sample_fields,
+                      reject_unverified_encoded_source, visual_rgba)
 from .animation import animation_abstention_reason
 from .color_regions import _MAX_SOURCE_BYTES, _native_rgb8_sample_reason
 from .pixel_changes import _opaque_rgb
@@ -136,6 +137,15 @@ def _local_file(path: str | PathLike[str]) -> Path:
 
 
 def _opaque(image: Image.Image) -> bool:
+    if image.format == "PNG" and image.mode in ("1", "L"):
+        depth, color_type = png_sample_fields(image, purpose="transparency")
+        if color_type == 0 and depth in (1, 2, 4):
+            # Pillow expands low-bit grayscale samples, but its generic RGBA
+            # conversion can compare them to the unexpanded transparency key.
+            # Validate the original key before decoding, including late tRNS.
+            gray_key = load_visual_source(image)
+            return (gray_key is None
+                    or visual_rgba(image, gray_key).getchannel("A").getextrema() == (255, 255))
     if "A" not in image.getbands() and "a" not in image.getbands() and "transparency" not in image.info:
         return True
     return image.convert("RGBA").getchannel("A").getextrema() == (255, 255)

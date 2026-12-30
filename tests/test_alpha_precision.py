@@ -579,3 +579,90 @@ def test_rgb_key_after_optional_palette_unchanged(tmp_path):
     expected = np.tile(np.array([(255,255,255)]*16 + [second]*16, dtype="uint8"), (16,1,1))
     alpha = np.tile(np.array([0]*16 + [255]*16, dtype="uint8"), (16,1))
     _check(path, expected, alpha, tmp_path)
+
+
+@pytest.mark.parametrize("depth,key", [(1, 1), (2, 1), (4, 1), (2, 0x101), (4, 0x101),
+                                        (1, 0), (2, 0), (4, 0), (8, 85)])
+def test_appearance_pairwise_respects_used_gray_keys(depth, key, tmp_path):
+    from blindsight import find_occurrences, measure_viewport_overlap
+    sample = 85 if depth == 8 else 1
+    rows = [_packed([0, sample] * 100, depth)] * 200
+    opaque = _png(tmp_path / "opaque.png", depth, 0, rows, width=200)
+    keyed = _png(tmp_path / "keyed.png", depth, 0, rows, width=200, trns=struct.pack("!H", key))
+    assert extract(str(keyed), modules=["stats"]).image_view["alpha_zero_pixels"] == 20_000
+    for first, second in [(keyed, opaque), (opaque, keyed)]:
+        for result in (find_occurrences(first, second), measure_viewport_overlap(first, second),
+                       find_occurrences(first, second, match_mode="exact")):
+            assert result["status"] == "abstain" and result["reason"] == "nonopaque_image"
+            assert not result.get("matches") and "count" not in result and "offset" not in result
+
+
+@pytest.mark.parametrize("depth,key", [(1, 1), (2, 3), (4, 15), (8, 255)])
+def test_pairwise_unused_gray_key_keeps_opaque_result(depth, key, tmp_path):
+    from blindsight import find_occurrences, measure_viewport_overlap
+    sample = 0 if depth == 1 else 85 if depth == 8 else 1
+    rows = [_packed([0, sample] * 100, depth)] * 200
+    opaque = _png(tmp_path / "opaque.png", depth, 0, rows, width=200)
+    keyed = _png(tmp_path / "unused.png", depth, 0, rows, width=200, trns=struct.pack("!H", key))
+    assert extract(str(keyed), modules=["stats"]).image_view is None
+    baseline = find_occurrences(opaque, opaque)
+    assert baseline["status"] == ("abstain" if depth == 1 else "matches")
+    for first, second in [(keyed, opaque), (opaque, keyed)]:
+        assert find_occurrences(first, second) == baseline
+        overlap = measure_viewport_overlap(first, second)
+        assert overlap["status"] == "identical_raster" and "offset" not in overlap
+        exact = find_occurrences(first, second, match_mode="exact")
+        assert exact["status"] == "complete" and exact["count"] == 1
+
+
+@pytest.mark.parametrize("depth", [2, 4])
+def test_one_gray_key_outside_occurrence_and_pixel_crop_still_refuses(depth, tmp_path):
+    from blindsight import find_occurrences, measure_viewport_overlap, compare_pixel_changes
+    raw = np.random.default_rng(456 + depth).choice([0, 2, 3], size=(200, 200))
+    raw[-1, -1] = 1
+    rows = [_packed(r.tolist(), depth) for r in raw]
+    opaque = _png(tmp_path / "opaque.png", depth, 0, rows, width=200)
+    keyed = _png(tmp_path / "outside.png", depth, 0, rows, width=200, trns=b"\0\1")
+    query = _png(tmp_path / "query.png", depth, 0, [_packed(r.tolist(), depth) for r in raw[12:28,20:36]], width=16)
+    assert extract(str(keyed), modules=["stats"]).image_view["alpha_zero_pixels"] == 1
+    assert find_occurrences(query, opaque)["matches"][0]["box_pixels"] == [20, 12, 36, 28]
+    assert find_occurrences(query, keyed)["reason"] == "nonopaque_image"
+    assert find_occurrences(query, keyed, match_mode="exact")["reason"] == "nonopaque_image"
+    assert measure_viewport_overlap(keyed, opaque)["reason"] == "nonopaque_image"
+    assert compare_pixel_changes(keyed, opaque, crop=(0, 0, .1, .1))["reason"] == "nonopaque_image"
+
+
+@pytest.mark.parametrize("depth", [1, 2, 4])
+@pytest.mark.parametrize("malformed", ["late", "duplicate"])
+def test_pairwise_lowbit_gray_malformed_key_raises(depth, malformed, tmp_path):
+    from blindsight import find_occurrences, measure_viewport_overlap
+    rows = [_packed([0, 1] * 100, depth)] * 200
+    opaque = _png(tmp_path / "opaque.png", depth, 0, rows, width=200)
+    invalid = _png(tmp_path / "invalid.png", depth, 0, rows, width=200,
+                   trns=b"\0\1" if malformed == "duplicate" else None)
+    data = invalid.read_bytes()
+    pos = -12 if malformed == "late" else 33
+    invalid.write_bytes(data[:pos] + _chunk(b"tRNS", b"\0\1") + data[pos:])
+    for first, second in [(invalid, opaque), (opaque, invalid)]:
+        with pytest.raises((ValueError, OSError)):
+            find_occurrences(first, second)
+        with pytest.raises((ValueError, OSError)):
+            measure_viewport_overlap(first, second)
+
+
+def test_lowbit_opacity_does_not_precede_dimensions_and_animation(monkeypatch, tmp_path):
+    from blindsight import find_occurrences, measure_viewport_overlap
+    from blindsight import image_occurrences as mod
+    def unexpected(*args, **kwargs):
+        raise AssertionError("opacity must follow header/animation admission")
+    monkeypatch.setattr(mod, "load_visual_source", unexpected)
+    opaque = _png(tmp_path / "opaque.png", 2, 0, [_packed([0, 1] * 100, 2)] * 200, width=200)
+    too_wide = _png(tmp_path / "wide.png", 2, 0, [_packed([0] * 4100, 2)] * 200, width=4100)
+    anim = tmp_path / "motion.png"
+    Image.new("L", (200,200), 0).save(anim, save_all=True,
+                                      append_images=[Image.new("L", (200,200), 255)], duration=100)
+    assert find_occurrences(opaque, too_wide)["reason"] == "input_cap"
+    assert measure_viewport_overlap(opaque, too_wide)["reason"] == "different_dimensions"
+    assert measure_viewport_overlap(too_wide, too_wide)["reason"] == "input_cap"
+    assert find_occurrences(opaque, anim)["reason"] == "animated_image"
+    assert measure_viewport_overlap(opaque, anim)["reason"] == "animated_image"

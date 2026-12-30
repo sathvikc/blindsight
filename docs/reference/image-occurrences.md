@@ -35,7 +35,7 @@ quantities, not probabilities. No EXIF rotation, resizing or alpha
 compositing. The search checks local peaks after correlation; it does not
 certify every visually similar location or object in the image.
 
-Only opaque still images, query sides 8–256 pixels, reference sides <=4096
+Only opaque still images. For 1/2/4-bit grayscale PNG, the original transparency key is validated and expanded before checking opacity; malformed late keys are rejected. Other appearance inputs keep their prior decoder behavior. Query sides 8–256 pixels, reference sides <=4096
 pixels and <=8 million pixels. The library checks readable image dimensions
 before allocating the RGB arrays for search. Pillow can raise a protective
 `DecompressionBombError` while opening a very large image header, before
