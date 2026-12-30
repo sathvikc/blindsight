@@ -36,7 +36,8 @@ B=[0,61,1024,704]. Both are 1024×643 pixels; actual changed count
   including ±180; the two deliberately edited pairs also aligned.
   Different heights abstain in the current estimator; known geometry
   still permits the exact crop recipe. Blank/periodic identical rasters
-  asserted no displacement.
+  returned `identical_raster` without an offset estimate; identical pixels
+  do not establish zero scroll.
 - Naïve unshifted Picnic count 29,253–341,442 for same-size moving pairs;
   full aligned overlap 8,138–44,445; six body crops zero. Milligram body
   variation was 882–1,958: not guaranteed repaint-free. The +16 edit
