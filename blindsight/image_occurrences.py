@@ -237,6 +237,10 @@ def _find_exact(query, reference):
             # need no frame enumeration merely to refuse their format.
             if image.format not in ("PNG", "JPEG", "GIF"):
                 return abstain("unsupported_format", name)
+            # A one-frame APNG may report n_frames=1 and is_animated=False.
+            # Its container is still known before decoding either image.
+            if getattr(image, "custom_mimetype", None) == "image/apng":
+                return abstain("animated_image", name)
             reason = animation_abstention_reason(image)
             if reason is not None:
                 return abstain(reason, name)

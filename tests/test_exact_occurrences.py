@@ -285,3 +285,26 @@ def test_cli_in_process_mode_contract(tmp_path, capsys):
             main(bad)
         assert raised.value.code==2
         assert "occurrence-match-mode" in capsys.readouterr().err
+
+
+def test_single_frame_apng_preflight_both_orders(tmp_path, monkeypatch):
+    def chunk(kind,data):
+        return struct.pack(">I",len(data))+kind+data+struct.pack(">I",zlib.crc32(kind+data))
+    header=chunk(b"IHDR",struct.pack(">2I5B",2,2,8,2,0,0,0))
+    raster=chunk(b"IDAT",zlib.compress((b"\0"+b"\x11\x22\x33"*2)*2))
+    ending=chunk(b"IEND",b"")
+    signature=b"\x89PNG\r\n\x1a\n"
+    static=tmp_path/"static.png";static.write_bytes(signature+header+raster+ending)
+    animated=tmp_path/"single-apng.png"
+    animated.write_bytes(signature+header+chunk(b"acTL",struct.pack(">2I",1,0))+
+                         chunk(b"fcTL",struct.pack(">5I2H2B",0,2,2,0,0,1,10,0,0))+raster+ending)
+    with Image.open(animated) as im:
+        assert im.n_frames==1 and not im.is_animated and im.custom_mimetype=="image/apng"
+    original=occ._opaque_rgb
+    monkeypatch.setattr(occ,"_opaque_rgb",lambda *a,**k:pytest.fail("decoded before APNG refusal"))
+    for first,second,source in ((animated,static,"query"),(static,animated,"reference")):
+        got=exact(first,second)
+        assert got["status"]=="abstain" and got["reason"]=="animated_image"
+        assert got["reason_source"]==source and "count" not in got
+    monkeypatch.setattr(occ,"_opaque_rgb",original)
+    assert exact(static,static)["count"]==1
