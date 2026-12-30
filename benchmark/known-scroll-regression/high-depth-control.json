@@ -1,0 +1,67 @@
+{
+  "rgb8": {
+    "method": "same_coordinate_decoded_rgb8",
+    "coordinate_frame": "decoded-image-pixel-edges",
+    "exif_applied": false,
+    "color_space": "decoded-rgb8",
+    "connectivity": 8,
+    "first_size": [
+      240,
+      320
+    ],
+    "second_size": [
+      240,
+      320
+    ],
+    "image_size": null,
+    "status": "abstain",
+    "reason": "unsupported_sample_depth",
+    "reason_source": "first",
+    "changed_pixels": null,
+    "changed_fraction": null,
+    "components": null,
+    "regions_complete": false,
+    "regions": []
+  },
+  "gray16": {
+    "method": "same_coordinate_decoded_gray16",
+    "coordinate_frame": "decoded-image-pixel-edges",
+    "exif_applied": false,
+    "color_space": "decoded-gray16",
+    "connectivity": 8,
+    "first_size": [
+      240,
+      320
+    ],
+    "second_size": [
+      240,
+      320
+    ],
+    "image_size": [
+      240,
+      320
+    ],
+    "status": "compared",
+    "changed_pixels": 1,
+    "changed_fraction": 1.3020833333333334e-05,
+    "components": 1,
+    "regions_complete": true,
+    "regions": [
+      {
+        "box_pixels": [
+          100,
+          100,
+          101,
+          101
+        ],
+        "pixels": 1,
+        "bbox": [
+          0.4166666666666667,
+          0.3125,
+          0.42083333333333334,
+          0.315625
+        ]
+      }
+    ]
+  }
+}

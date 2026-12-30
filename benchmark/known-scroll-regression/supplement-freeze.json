@@ -1,0 +1,71 @@
+[
+  {
+    "id": "picnic-wrong-offset-supplement",
+    "a": "raster/picnic-base.png",
+    "b": "raster/picnic-p16.png",
+    "sha_a": "d4c41a9a2523447a2a0c3331fec22de7c0dba6daa57cb0ccfb4f16f7f92c10f5",
+    "sha_b": "d157891a1af2186bf8433c5c7884418bd28d720b12ae668e79f03c0cc7a27bcb",
+    "offset": 16,
+    "boxes": [
+      [
+        0,
+        78,
+        1024,
+        720
+      ],
+      [
+        0,
+        61,
+        1024,
+        703
+      ]
+    ],
+    "mode": "body"
+  },
+  {
+    "id": "milligram-wrong-offset-supplement",
+    "a": "raster/milligram-base.png",
+    "b": "raster/milligram-p16.png",
+    "sha_a": "9c8c1abe8ec0de91c13d20c3906cc052f869ab9ab97b51655c028775c417943b",
+    "sha_b": "24bc73277237567b3394efaa3ac60c55469130ecfd77b44d297e1af8ff16cebe",
+    "offset": 16,
+    "boxes": [
+      [
+        0,
+        110,
+        1024,
+        720
+      ],
+      [
+        0,
+        93,
+        1024,
+        703
+      ]
+    ],
+    "mode": "body"
+  },
+  {
+    "id": "alpha-outside",
+    "a": "raster/alpha-outside.png",
+    "b": "raster/picnic-p16.png",
+    "sha_a": "3978815353c120276bc9b543cccfa3ed6bbcd186af567653533758130e83efc9",
+    "sha_b": "d157891a1af2186bf8433c5c7884418bd28d720b12ae668e79f03c0cc7a27bcb",
+    "offset": 16,
+    "boxes": [
+      [
+        0,
+        77,
+        1024,
+        720
+      ],
+      [
+        0,
+        61,
+        1024,
+        704
+      ]
+    ],
+    "mode": "body"
+  }
+]

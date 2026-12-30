@@ -1,0 +1,117 @@
+[
+  {
+    "id": "picnic-wrong-offset-supplement",
+    "source_result": null,
+    "result": {
+      "method": "same_coordinate_decoded_rgb8",
+      "coordinate_frame": "decoded-image-pixel-edges",
+      "exif_applied": false,
+      "color_space": "decoded-rgb8",
+      "connectivity": 8,
+      "first_size": [
+        1024,
+        642
+      ],
+      "second_size": [
+        1024,
+        642
+      ],
+      "image_size": [
+        1024,
+        642
+      ],
+      "status": "component_cap",
+      "reason": "too_many_components",
+      "changed_pixels": 28376,
+      "changed_fraction": 0.04316345404984424,
+      "components": 1006,
+      "regions_complete": false,
+      "regions": []
+    },
+    "direct": 28376
+  },
+  {
+    "id": "milligram-wrong-offset-supplement",
+    "source_result": null,
+    "result": {
+      "method": "same_coordinate_decoded_rgb8",
+      "coordinate_frame": "decoded-image-pixel-edges",
+      "exif_applied": false,
+      "color_space": "decoded-rgb8",
+      "connectivity": 8,
+      "first_size": [
+        1024,
+        610
+      ],
+      "second_size": [
+        1024,
+        610
+      ],
+      "image_size": [
+        1024,
+        610
+      ],
+      "status": "component_cap",
+      "reason": "too_many_components",
+      "changed_pixels": 15338,
+      "changed_fraction": 0.024554943647540985,
+      "components": 158,
+      "regions_complete": false,
+      "regions": []
+    },
+    "direct": 15338
+  },
+  {
+    "id": "alpha-outside",
+    "source_result": {
+      "method": "same_coordinate_decoded_rgb8",
+      "coordinate_frame": "decoded-image-pixel-edges",
+      "exif_applied": false,
+      "color_space": "decoded-rgb8",
+      "connectivity": 8,
+      "first_size": [
+        1024,
+        720
+      ],
+      "second_size": [
+        1024,
+        720
+      ],
+      "image_size": null,
+      "status": "abstain",
+      "reason": "nonopaque_image",
+      "reason_source": "first",
+      "changed_pixels": null,
+      "changed_fraction": null,
+      "components": null,
+      "regions_complete": false,
+      "regions": []
+    },
+    "result": {
+      "method": "same_coordinate_decoded_rgb8",
+      "coordinate_frame": "decoded-image-pixel-edges",
+      "exif_applied": false,
+      "color_space": "decoded-rgb8",
+      "connectivity": 8,
+      "first_size": [
+        1024,
+        643
+      ],
+      "second_size": [
+        1024,
+        643
+      ],
+      "image_size": [
+        1024,
+        643
+      ],
+      "status": "compared",
+      "changed_pixels": 0,
+      "changed_fraction": 0.0,
+      "components": 0,
+      "regions_complete": true,
+      "regions": []
+    },
+    "direct": 0
+  }
+]
