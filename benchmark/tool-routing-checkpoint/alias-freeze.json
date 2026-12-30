@@ -1,0 +1,202 @@
+{
+  "A01": {
+    "path": "data/A01.png",
+    "source": "form.png",
+    "kind": "actual",
+    "size": [
+      650,
+      50
+    ],
+    "sha256": "bd65f7f221ce1696b756fa457b5a87c05108b7dbe0414fb735ff7ae062e23fc0"
+  },
+  "A02": {
+    "path": "data/A02.png",
+    "source": "switch.png",
+    "kind": "actual",
+    "size": [
+      89,
+      153
+    ],
+    "sha256": "9a43468075b0aada1c16e7dcbdf9cd15be51da3d0d887a25c76490f145a28ce5"
+  },
+  "A03": {
+    "path": "data/A03.png",
+    "source": "A01",
+    "kind": "caller_known_crop",
+    "box": [
+      12,
+      16,
+      26,
+      30
+    ],
+    "size": [
+      14,
+      14
+    ],
+    "sha256": "5b168af285d89050be828a80911104dc1a29dd8506ec4ecaceda632fab4df188"
+  },
+  "A04": {
+    "path": "data/A04.png",
+    "source": "A02",
+    "kind": "caller_known_crop",
+    "box": [
+      12,
+      60,
+      77,
+      93
+    ],
+    "size": [
+      65,
+      33
+    ],
+    "sha256": "ee6ff0262b3de75c5317a139e1c155dc2904b4671341f314b0dd62bb33389935"
+  },
+  "A05": {
+    "path": "data/A05.png",
+    "kind": "prospective_one_channel_edit",
+    "size": [
+      89,
+      153
+    ],
+    "sha256": "40852dde033633bca1fc01de9d60436623cae5b8043f00699da33ff1d39ed935",
+    "source": "A02",
+    "edit_xy": [
+      44,
+      124
+    ],
+    "channel": "R",
+    "before": 202,
+    "after": 203
+  },
+  "A06": {
+    "path": "data/A06.png",
+    "source": "barplot.png",
+    "kind": "actual",
+    "size": [
+      723,
+      578
+    ],
+    "sha256": "100c12dde3fc56361c76d6a333fd6f76553c31ce3f8843426c66cd1e986d214b"
+  },
+  "A07": {
+    "path": "data/A07.png",
+    "kind": "prospective_two_channel_delta_edits",
+    "size": [
+      723,
+      578
+    ],
+    "sha256": "b2d2c88985b9f93f87ed025e828a216217743f6efa339b1d163cba5cfb08c460",
+    "source": "A06",
+    "edits": [
+      {
+        "x": 100,
+        "y": 480,
+        "channel": "R",
+        "before": 190,
+        "after": 191
+      },
+      {
+        "x": 200,
+        "y": 480,
+        "channel": "R",
+        "before": 190,
+        "after": 195
+      }
+    ]
+  },
+  "A08": {
+    "path": "data/A08.png",
+    "source": "barplot-large.png",
+    "kind": "actual_declared_large_svg_render",
+    "size": [
+      3000,
+      2399
+    ],
+    "sha256": "cbbd6fa78315cc2100a7507f066e1e7b1e3aced43448dc1f775038dff66c6cb2"
+  },
+  "A09": {
+    "path": "data/A09.png",
+    "source": "transit-corrected.png",
+    "kind": "actual",
+    "size": [
+      960,
+      1882
+    ],
+    "sha256": "b38fdfd24227e9fbbc92e1210f14f110774132a14000a9fb9eff6c51f5ca49e7"
+  },
+  "A10": {
+    "path": "data/A10.png",
+    "source": "card-1.png",
+    "kind": "actual",
+    "size": [
+      600,
+      1050
+    ],
+    "sha256": "f1aa1fe3f00129c332327251e1300df1edeee7b4a4ba7150c9a91bcc032ad393"
+  },
+  "A11": {
+    "path": "data/A11.png",
+    "source": "card-2.png",
+    "kind": "actual",
+    "size": [
+      600,
+      1050
+    ],
+    "sha256": "6161da8e54a9f326db34ff6ca2cdefdc353bedcf5e6fa6588bbbba8f02baa6ac"
+  },
+  "A12": {
+    "path": "data/A12.png",
+    "kind": "constructed_periodic_cap_query",
+    "size": [
+      8,
+      8
+    ],
+    "sha256": "79281f4fc4870d33d075762f4f8b9b42c98a510d8303cf991e35d790bbc2f0ac"
+  },
+  "A13": {
+    "path": "data/A13.png",
+    "kind": "constructed_periodic_cap_reference",
+    "size": [
+      256,
+      256
+    ],
+    "sha256": "a8b12e8698b2064949e7e5d09901b38e73d9ab6c62456dbd7f85e293fb5efff1"
+  },
+  "A14": {
+    "path": "data/A14.png",
+    "kind": "prospective_nonopaque_derivative",
+    "size": [
+      89,
+      153
+    ],
+    "sha256": "b985b640d9f752b29a68a27b70343e610343e1ce3e01391f378ad18f9d8c4b3c",
+    "source": "A02",
+    "edit_xy": [
+      88,
+      152
+    ],
+    "channel": "A",
+    "before": 255,
+    "after": 0
+  },
+  "A15": {
+    "path": "data/A15.png",
+    "source": "view1.png",
+    "kind": "actual",
+    "size": [
+      830,
+      770
+    ],
+    "sha256": "29bc22b805aafc54cdfcd9d69b3926b047d67fed54cc2247418bba76236b61f9"
+  },
+  "A16": {
+    "path": "data/A16.png",
+    "source": "view2.png",
+    "kind": "actual",
+    "size": [
+      830,
+      770
+    ],
+    "sha256": "f50f7c1ca29a0d77bfcf9429913240725713e4e8d73b6e8fcf41b8f3ff0c5af4"
+  }
+}

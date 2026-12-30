@@ -1,0 +1,33 @@
+{
+  "base": "ef46364dfa6f6ed5bebda1f3c2d52072f56ebdc7",
+  "hashes": {
+    "protocol.md": "7a49c6fd7f7fc53dd24028108117bb8ecada7ce76c7d54a85f4e1a071b0daf58",
+    "protocol-addendum.md": "633d62c96a060d1c5d8f25e7f9373167333376f5727b6f2260b7f84a6d89e2fe",
+    "source-freeze.json": "e6afd8171b1927de005280a18d5a8378b25daac6e8f1114d894583c8c190ac47",
+    "replacement-source-freeze.json": "a62641c3fa7121c621855cae4fe5cf44a637d5b44ad1f36ee303d0186aa67904",
+    "source-rights-notes.md": "c86a47a05e29e3b75f45df822de971a19b159ad72d22421ab380f9b6b46493ad",
+    "capture-freeze.json": "43fb1229dc2aa38f7a34ef2f978d224c24d697e26fee1e6d8f0d8c3e68bc91ec",
+    "extra-capture-freeze.json": "96a0801c083311b77c7cfb2d38d3a0c9167e16d9f53f935fac93fbdc8b54f613",
+    "alias-freeze.json": "adfe61201022ee118a8ede46bffa4664f7158b6b034b2c475e66ac802abfe49f",
+    "question-freeze.json": "c4a5f3033c6a1727b2884941866fd3ef55bd63d3110f0e099d96f8d943bd64d1",
+    "questions-public.json": "fb427b8922f7d6cb32be97327e9aa8f789624e9d61c68acc7c4cec88ce4ddd83",
+    "truth-private.json": "38efabc1a0c5b600f622ade0da3d07799f3b8b0cbc3bb849b17584508b4510dd",
+    "direct-evidence.json": "49bd48732a49938f4ea7b17e2dbf4bd8f3f0c1f4afcc4544cc83c78817746da7",
+    "direct-ocr-freeze.json": "49f574eee73c3cfcff0475bedd8bac817cd541d75b656ded8ffb94ea3686efeb",
+    "canonical-actual.json": "cc4d25d62cc474eeed485083eebbb8fd59a94e189328ecbd70513aa605e2e367",
+    "canonical-packet.json": "66d9a8f9900444bc1afafc0a19b4d8af768b06e22c02f69f95f6722c12d615b7",
+    "generic-actual.json": "740f2684c634f888b50b13b29228277dcef94deab7d2f0e467b5cc91bae2d41e",
+    "routing-catalog.json": "c8db96376dd3ebdf13f6024b04fed521f042f50090dad13d2fe8a130f91786c6",
+    "tool-catalog.json": "25bfbd85b9a1b86337d8358284f240694cdb11b5dac80ee25e713ea40c44d4a4",
+    "responses/luna-route.json": "d47ff9eb8ec9fc15509664235c352e6444b712043807b6be59beb132dd9406e4",
+    "luna-routed-actual.json": "e8820d5711d04c320596b1c276bff76d93ed225df02724948e640982a5a66a72",
+    "luna-routed-packet.json": "eea639daf86f0729a4417fa87080d5d1b5147f08bd60e02dcf82bf7ad455b4ab",
+    "packets/canonical.txt": "93165e2fed18f7f66d468ca9d5aac4994941f05a604fc491dd95ff4c16802647",
+    "packets/direct.txt": "b4c2adfd17f92e6537bc7aedcae1ca9e8840ee41424dc68d17589bd790c3e91e",
+    "packets/generic.txt": "5bbaf9b104a0ca3fb781f1644e7511037710f323812597c84a14fbf01b66f9af",
+    "packets/luna-routed-answer.txt": "bed3b882a8c2627c16cd49680dfe367872b500aa5636f0ae109adb43c177ebc1",
+    "packets/question-only.txt": "be55fb698a8bbe7ad6c8f59fffd78243eb2ca9d51ef11810d0370805e9206cf9",
+    "packets/route.txt": "5b4944c6ad138032b8aa7e74761932ba20e1072b623adfb81d5053c1ee9d688e"
+  },
+  "scope": "Hash witness only for private prompt, oracle and incomplete evaluation material. No answer key or raw evaluator output included in preservation."
+}

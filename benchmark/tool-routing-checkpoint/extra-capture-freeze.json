@@ -1,0 +1,78 @@
+[
+  {
+    "file": "raster/view1.png",
+    "source": "foundation-forms.html",
+    "scrollY": 800,
+    "crop": [
+      330,
+      90,
+      1160,
+      860
+    ],
+    "size": [
+      830,
+      770
+    ],
+    "sha256": "29bc22b805aafc54cdfcd9d69b3926b047d67fed54cc2247418bba76236b61f9"
+  },
+  {
+    "file": "raster/view2.png",
+    "source": "foundation-forms.html",
+    "scrollY": 980,
+    "crop": [
+      330,
+      90,
+      1160,
+      860
+    ],
+    "size": [
+      830,
+      770
+    ],
+    "sha256": "f50f7c1ca29a0d77bfcf9429913240725713e4e8d73b6e8fcf41b8f3ff0c5af4"
+  },
+  {
+    "file": "raster/barplot-large.png",
+    "source": "barplot.svg",
+    "source_sha256": "4a9cb372d3fdb8c94ade581f2142a04e22217174e786a66b0e408dd3d2188b90",
+    "size": [
+      3000,
+      2399
+    ],
+    "sha256": "cbbd6fa78315cc2100a7507f066e1e7b1e3aced43448dc1f775038dff66c6cb2",
+    "note": "Explicit native rasterized SVG viewport; corrected transit aspect to downloaded current viewBox before question freeze."
+  },
+  {
+    "file": "raster/transit-corrected.png",
+    "source": "transit.svg",
+    "source_sha256": "e319333ac40a30bb6b1c2b73a884f2d877520447fda452b45df4dbd13e872b7d",
+    "size": [
+      960,
+      1882
+    ],
+    "sha256": "b38fdfd24227e9fbbc92e1210f14f110774132a14000a9fb9eff6c51f5ca49e7",
+    "note": "Explicit native rasterized SVG viewport; corrected transit aspect to downloaded current viewBox before question freeze."
+  },
+  {
+    "file": "raster/card-1.png",
+    "source": "osha-cards.pdf",
+    "page": 1,
+    "dpi": 300,
+    "size": [
+      600,
+      1050
+    ],
+    "sha256": "f1aa1fe3f00129c332327251e1300df1edeee7b4a4ba7150c9a91bcc032ad393"
+  },
+  {
+    "file": "raster/card-2.png",
+    "source": "osha-cards.pdf",
+    "page": 2,
+    "dpi": 300,
+    "size": [
+      600,
+      1050
+    ],
+    "sha256": "6161da8e54a9f326db34ff6ca2cdefdc353bedcf5e6fa6588bbbba8f02baa6ac"
+  }
+]

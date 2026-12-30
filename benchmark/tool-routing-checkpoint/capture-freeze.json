@@ -1,0 +1,322 @@
+{
+  "files": {
+    "https://get.foundation/sites/docs/forms.html": {
+      "file": "foundation-forms.html",
+      "mime": "text/html",
+      "sha256": "de1df11e2e817db21ad5e296ba092ff36f1b56eb43526490c02f52c3ed8812f2"
+    },
+    "https://get.foundation/sites/docs/assets/css/docs.css?v=14a3fa7efc998087f8d2d5d4b74f7e5b": {
+      "file": "95b6a5de3685c2616a33.css",
+      "mime": "text/css",
+      "sha256": "8f1b503b5c28646f97ab1cc37f6c026c8ecee446f14aa1c99681438f00a7be3f"
+    },
+    "https://cdnjs.cloudflare.com/ajax/libs/foundicons/3.0.0/foundation-icons.css": {
+      "file": "ba6cdce89cf9108090d6.css",
+      "mime": "text/css",
+      "sha256": "09696d0bf5be7a592450a862b5cced3e249f137004a7302fae4984a81ebc2f1d"
+    },
+    "https://cdnjs.cloudflare.com/ajax/libs/foundicons/3.0.0/foundation-icons.woff": {
+      "file": "3261a715dc2e57f1348b.woff",
+      "mime": "application/octet-stream",
+      "sha256": "8c44c3feedae5331a281278ea3ba91d2255928a2f3010d316d6fbb9052e0c2ec"
+    },
+    "https://get.foundation/assets/fonts/zurb-webfont.woff": {
+      "file": "f54dc91429ee7bc5587a.woff",
+      "mime": "application/font-woff",
+      "sha256": "b11678b24c06e589e63479666a5ed4d8f6a728e16ba859c7032c6edb64277fc4"
+    },
+    "https://get.foundation/sites/docs/switch.html": {
+      "file": "foundation-switch.html",
+      "mime": "text/html",
+      "sha256": "6a362987ae924fbfdb4f7b55dab429c23e5e6c6d8634a704754ec5fd93acd3ce"
+    }
+  },
+  "failures": {},
+  "rasters": [
+    {
+      "family": "foundation",
+      "file": "raster/form.png",
+      "sha256": "bd65f7f221ce1696b756fa457b5a87c05108b7dbe0414fb735ff7ae062e23fc0",
+      "size": [
+        650,
+        50
+      ],
+      "viewport_crop": [
+        231,
+        164,
+        881,
+        214
+      ],
+      "authored": [
+        {
+          "selector": "#pokemonRed",
+          "box": [
+            12.5,
+            16.140625,
+            25.5,
+            29.140625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "text": ""
+        },
+        {
+          "selector": "#pokemonBlue",
+          "box": [
+            79.640625,
+            16.140625,
+            92.640625,
+            29.140625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "text": ""
+        },
+        {
+          "selector": "#pokemonYellow",
+          "box": [
+            149.125,
+            16.140625,
+            162.125,
+            29.140625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "text": ""
+        },
+        {
+          "selector": "#checkbox1",
+          "box": [
+            312.078125,
+            16.140625,
+            325.078125,
+            29.140625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "text": ""
+        },
+        {
+          "selector": "#checkbox2",
+          "box": [
+            427.46875,
+            16.140625,
+            440.46875,
+            29.140625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "text": ""
+        },
+        {
+          "selector": "#checkbox3",
+          "box": [
+            542.859375,
+            16.140625,
+            555.859375,
+            29.140625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(0, 0, 0)"
+          },
+          "text": ""
+        },
+        {
+          "selector": "label[for=pokemonRed]",
+          "box": [
+            33.5,
+            12.140625,
+            59.1875,
+            37.328125
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)"
+          },
+          "text": "Red"
+        },
+        {
+          "selector": "label[for=pokemonBlue]",
+          "box": [
+            100.640625,
+            12.140625,
+            128.671875,
+            37.328125
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)"
+          },
+          "text": "Blue"
+        },
+        {
+          "selector": "label[for=pokemonYellow]",
+          "box": [
+            170.125,
+            12.140625,
+            210.09375,
+            37.328125
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)"
+          },
+          "text": "Yellow"
+        },
+        {
+          "selector": "label[for=checkbox1]",
+          "box": [
+            333.078125,
+            12.140625,
+            407.015625,
+            37.328125
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)"
+          },
+          "text": "Checkbox 1"
+        },
+        {
+          "selector": "label[for=checkbox2]",
+          "box": [
+            448.46875,
+            12.140625,
+            522.40625,
+            37.328125
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)"
+          },
+          "text": "Checkbox 2"
+        },
+        {
+          "selector": "label[for=checkbox3]",
+          "box": [
+            563.859375,
+            12.140625,
+            637.796875,
+            37.328125
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgba(0, 0, 0, 0)",
+            "color": "rgb(10, 10, 10)"
+          },
+          "text": "Checkbox 3"
+        }
+      ],
+      "source": "https://get.foundation/sites/docs/forms.html",
+      "notes": "Published radio and checkbox live demo; all unchanged source styles."
+    },
+    {
+      "family": "foundation",
+      "file": "raster/switch.png",
+      "sha256": "9a43468075b0aada1c16e7dcbdf9cd15be51da3d0d887a25c76490f145a28ce5",
+      "size": [
+        89,
+        153
+      ],
+      "viewport_crop": [
+        216,
+        168,
+        305,
+        321
+      ],
+      "authored": [
+        {
+          "selector": "label[for=exampleRadioSwitch1]",
+          "box": [
+            12.5,
+            12.40625,
+            76.5,
+            44.40625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgb(23, 121, 186)",
+            "color": "rgb(254, 254, 254)"
+          },
+          "text": "Bulbasaur"
+        },
+        {
+          "selector": "label[for=exampleRadioSwitch2]",
+          "box": [
+            12.5,
+            60.40625,
+            76.5,
+            92.40625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgb(202, 202, 202)",
+            "color": "rgb(254, 254, 254)"
+          },
+          "text": "Charmander"
+        },
+        {
+          "selector": "label[for=exampleRadioSwitch3]",
+          "box": [
+            12.5,
+            108.40625,
+            76.5,
+            140.40625
+          ],
+          "style": {
+            "display": "inline-block",
+            "background": "rgb(202, 202, 202)",
+            "color": "rgb(254, 254, 254)"
+          },
+          "text": "Squirtle"
+        }
+      ],
+      "source": "https://get.foundation/sites/docs/switch.html",
+      "notes": "Published on/off radio switch demo; no interaction."
+    },
+    {
+      "family": "barplot",
+      "file": "raster/barplot.png",
+      "sha256": "100c12dde3fc56361c76d6a333fd6f76553c31ce3f8843426c66cd1e986d214b",
+      "size": [
+        723,
+        578
+      ],
+      "source_sha256": "4a9cb372d3fdb8c94ade581f2142a04e22217174e786a66b0e408dd3d2188b90",
+      "notes": "Rendered exact authored SVG on explicit white canvas; viewport size declared."
+    },
+    {
+      "family": "transit",
+      "file": "raster/transit.png",
+      "sha256": "b379170cc99082a1db0755529720cd2c2961f3cf9edc2ad9014ea9802d6defcf",
+      "size": [
+        960,
+        1818
+      ],
+      "source_sha256": "e319333ac40a30bb6b1c2b73a884f2d877520447fda452b45df4dbd13e872b7d",
+      "notes": "Rendered exact authored SVG on explicit white canvas; viewport size declared."
+    }
+  ]
+}
