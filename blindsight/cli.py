@@ -12,7 +12,7 @@ from .extractor import SelectionError, extract
 from .image_relation import locate_image, render_location
 from .image_changes import compare_images, render_changes
 from .pixel_changes import SAMPLE_MODES, compare_pixel_changes, render_pixel_changes
-from .image_occurrences import find_occurrences, render_occurrences
+from .image_occurrences import MATCH_MODES, find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (measure_color_regions, measure_color_regions_batch,
                             render_color_regions, render_color_regions_batch)
@@ -70,6 +70,8 @@ def _build_parser() -> argparse.ArgumentParser:
                         help="exact comparison only: rgb8 (default) or unsigned grayscale PNG16")
     parser.add_argument("--pixel-channel-tolerance", type=int, action="append", metavar="N",
                         help="RGB8 comparison only: count any channel difference greater than N (0–254)")
+    parser.add_argument("--occurrence-match-mode", choices=MATCH_MODES, action="append",
+                        help="occurrences only: appearance (default) or exact native RGB8 windows")
     parser.add_argument("--crop", type=float, nargs=4, metavar=("X0", "Y0", "X1", "Y1"),
                       help="inspect or measure a normalized region of the original analyzed image")
     parser.add_argument("--map-direction", choices=DIRECTIONS, default=None,
@@ -213,6 +215,11 @@ def main(argv: list[str] | None = None) -> int:
             parser.error("--pixel-channel-tolerance requires rgb8 sample mode")
         if not 0 <= args.pixel_channel_tolerance[0] <= 254:
             parser.error("--pixel-channel-tolerance must be an integer from 0 to 254")
+    if args.occurrence_match_mode is not None:
+        if len(args.occurrence_match_mode) != 1:
+            parser.error("--occurrence-match-mode requires one mode")
+        if args.find_occurrences_in is None:
+            parser.error("--occurrence-match-mode requires --find-occurrences-in")
     if args.crop is not None and any(value is not None for value in (
             args.locate_in, args.compare_to, args.find_occurrences_in, args.overlap_with,
             args.map_region, args.measure_retention, args.measure_colors, args.measure_color_runs, args.measure_color_connectivity)):
@@ -357,8 +364,12 @@ def main(argv: list[str] | None = None) -> int:
         try:
             tolerance = ({"channel_tolerance": args.pixel_channel_tolerance[0]}
                          if args.pixel_channel_tolerance is not None else {})
-            result = (operation(args.image, reference, crop=args.crop, sample_mode=args.pixel_sample_mode or "rgb8", **tolerance) if option == "--compare-pixels-to"
-                      else operation(args.image, reference))
+            if option == "--compare-pixels-to":
+                result = operation(args.image, reference, crop=args.crop, sample_mode=args.pixel_sample_mode or "rgb8", **tolerance)
+            elif args.occurrence_match_mode is not None:
+                result = operation(args.image, reference, match_mode=args.occurrence_match_mode[0])
+            else:
+                result = operation(args.image, reference)
             rendered=json.dumps(result,indent=2) if args.format=="json" else render(result)
         except Exception as exc:
             print(f"error: could not {verb} image: {exc}", file=sys.stderr)

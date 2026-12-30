@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.48.0] — Unreleased
+
+### Added
+
+- Opt into literal native RGB8 raster-window counts with `find_occurrences(..., match_mode="exact")`, CLI `--occurrence-match-mode exact`, or the MCP `match_mode` option. Exact counts include overlapping positions and return a preview of the first 128. If verification reaches a work cap, the result explicitly reports only a verified lower bound. Appearance mode remains the default.
+
 ## [0.47.1] — Unreleased
 
 ### Fixed

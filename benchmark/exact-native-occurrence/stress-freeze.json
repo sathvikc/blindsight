@@ -1,0 +1,75 @@
+[
+  {
+    "id": "max8m-random",
+    "query": "inputs/max8m-q.png",
+    "reference": "inputs/max8m-r.png",
+    "query_size": [
+      256,
+      256
+    ],
+    "reference_size": [
+      4000,
+      2000
+    ],
+    "query_sha256": "abcbe9163eebff85bc572c25ad1d0681c62b56ea2d30bd2be4897efe554b30b6",
+    "reference_sha256": "22786bb6a1c837b64bbc3e203fad6e54e15581db37568ca6472e13ed196ab80e",
+    "expected": {
+      "known_copies": [
+        [
+          129,
+          19,
+          385,
+          275
+        ],
+        [
+          3500,
+          1700,
+          3756,
+          1956
+        ]
+      ],
+      "edited_copy": [
+        1500,
+        1000,
+        1756,
+        1256
+      ]
+    }
+  },
+  {
+    "id": "max8m-flat",
+    "query": "inputs/max8m-flat-q.png",
+    "reference": "inputs/max8m-flat-r.png",
+    "query_size": [
+      1,
+      1
+    ],
+    "reference_size": [
+      4000,
+      2000
+    ],
+    "query_sha256": "7000693f9bee79a58b486f5e348eda1f8a3a87b9dded885ae62d3078335504ac",
+    "reference_sha256": "2b8a89d7887e472b0e64ee639fdbd4ff6c8d41ea5a31809e135590f58f486d80",
+    "expected": {
+      "count": 8000000
+    }
+  },
+  {
+    "id": "max8m-common-row-negative",
+    "query": "inputs/max8m-common-q.png",
+    "reference": "inputs/max8m-common-r.png",
+    "query_size": [
+      16,
+      16
+    ],
+    "reference_size": [
+      4000,
+      2000
+    ],
+    "query_sha256": "0508f811b40d0f2911b69369e7a148d911a64009519c79bbf247fb018228c2d7",
+    "reference_sha256": "e37b384e42b4555bdd4b25303e22c66ec8566efb22fea4fbfd05b68e15b33619",
+    "expected": {
+      "count": 0
+    }
+  }
+]

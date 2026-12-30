@@ -4,6 +4,7 @@ This removable index records actual version increments, not tags or publications
 
 | Version | Change |
 | --- | --- |
+| [0.48.0](0.48.0.md) | Explicit exact native raster-window counts |
 | [0.47.1](0.47.1.md) | Legacy PNG decoder lifetime and exact connectivity geometry |
 | [0.47.0](0.47.0.md) | Explicit bounded native color crops in larger RGB8 PNG/JPEG originals |
 | [0.46.2](0.46.2.md) | Copy only the required native RGB table crop |

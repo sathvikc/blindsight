@@ -1,0 +1,80 @@
+[
+  {
+    "id": "anchor-collision-negative",
+    "query": "inputs/supp-collision-q.png",
+    "reference": "inputs/supp-collision-r.png",
+    "query_sha256": "6d226943bec65725dc99062e84d1d4b3d457605b9e27569e2fc5861e73699022",
+    "reference_sha256": "a8b12e8698b2064949e7e5d09901b38e73d9ab6c62456dbd7f85e293fb5efff1",
+    "query_size": [
+      8,
+      8
+    ],
+    "reference_size": [
+      256,
+      256
+    ],
+    "scope": "admitted",
+    "expected": {
+      "count": 0,
+      "note": "all candidate stripes differ in unselected interior pixel; no new rare color"
+    }
+  },
+  {
+    "id": "max8m-periodic",
+    "query": "inputs/supp-periodic-q.png",
+    "reference": "inputs/supp-periodic-r.png",
+    "query_sha256": "79281f4fc4870d33d075762f4f8b9b42c98a510d8303cf991e35d790bbc2f0ac",
+    "reference_sha256": "e37b384e42b4555bdd4b25303e22c66ec8566efb22fea4fbfd05b68e15b33619",
+    "query_size": [
+      8,
+      8
+    ],
+    "reference_size": [
+      4000,
+      2000
+    ],
+    "scope": "admitted",
+    "expected": {
+      "count": 3980021,
+      "note": "even x starts across all valid y"
+    }
+  },
+  {
+    "id": "max8m-opaque-rgba",
+    "query": "inputs/supp-rgba-q.png",
+    "reference": "inputs/supp-rgba-r.png",
+    "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+    "reference_sha256": "323e97225e3b6499145298048be6c89a79aac1462bf5068c86d9f9c6df1c76f2",
+    "query_size": [
+      8,
+      8
+    ],
+    "reference_size": [
+      4000,
+      2000
+    ],
+    "scope": "admitted",
+    "expected": {
+      "count": 7958049
+    }
+  },
+  {
+    "id": "max8m-nonopaque-corner",
+    "query": "inputs/supp-rgba-q.png",
+    "reference": "inputs/supp-rgba-nonopaque.png",
+    "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+    "reference_sha256": "a877504af9d3de60165957b6c3cfb2adf6ba4871e69201c906b5e4dd8d4a761b",
+    "query_size": [
+      8,
+      8
+    ],
+    "reference_size": [
+      4000,
+      2000
+    ],
+    "scope": "nonopaque_image",
+    "expected": {
+      "note": "whole-source opacity must fail even though many other windows opaque"
+    }
+  }
+]

@@ -38,7 +38,7 @@ from .text_locations import (DEFAULT_MATCH_LIMIT, MAX_MATCH_LIMIT, MAX_QUERY_CHA
                              MAX_TEXT_BATCH_QUERIES, MAX_TEXT_BATCH_WORD_SLOTS,
                              validate_text_query, validate_text_queries, project_text_locations,
                              project_text_locations_batch, render_text_locations, render_text_locations_batch)
-from .image_occurrences import find_occurrences, render_occurrences
+from .image_occurrences import MATCH_MODES, find_occurrences, render_occurrences
 from .viewport_overlap import measure_viewport_overlap, render_viewport_overlap
 from .color_regions import (_MAX_SIDE, _MAX_BATCH_QUERIES, measure_color_regions, measure_color_regions_batch,
                             render_color_regions, render_color_regions_batch)
@@ -381,13 +381,16 @@ _TOOLS: list[dict[str, Any]] = [
             "Find distinct same-scale local raster patches in a reference, using "
             "full RGB pixel evidence. Existing local opaque still images only. "
             "May miss changed or occluded patches; overlap and caps abstain. "
-            "Not semantic object counting or proof of absence."
+            "Not semantic object counting or proof of absence in appearance mode. "
+            "Use match_mode=exact for literal native opaque RGB8 PNG/JPEG windows "
+            "with complete counts or explicit incomplete lower bounds."
         ),
         "inputSchema": {
             "type": "object",
             "properties": {
                 "query": {"type": "string", "description": "Local query image path."},
                 "reference": {"type": "string", "description": "Local reference image path."},
+                "match_mode": {"type": "string", "enum": list(MATCH_MODES), "default": "appearance"},
                 "format": _FORMAT_PROP,
             },
             "required": ["query", "reference"],
@@ -1071,7 +1074,17 @@ def _tool_compare_pixel_changes(args: dict[str, Any], *, native=False) -> str | 
 
 
 def _tool_find_occurrences(args: dict[str, Any], *, native=False) -> str | dict:
-    return _pair_tool(args, find_occurrences, render_occurrences, native=native)
+    mode = args.get("match_mode", "appearance")
+    if not isinstance(mode, str) or mode not in MATCH_MODES:
+        raise SelectionError("match_mode must be appearance or exact")
+    if mode == "appearance":
+        return _pair_tool(args, find_occurrences, render_occurrences, native=native)
+    if set(args) - {"query", "reference", "format", "match_mode", "coordinate_frame",
+                    "ocr_order", "color_mode", "frame_index", "page_index"}:
+        raise SelectionError("exact occurrences accept local query and reference without extraction options")
+    def operation(query, reference):
+        return find_occurrences(query, reference, match_mode=mode)
+    return _pair_tool(args, operation, render_occurrences, native=native)
 
 
 def _tool_measure_viewport_overlap(args: dict[str, Any], *, native=False) -> str | dict:
@@ -1249,6 +1262,8 @@ def _handle_tools_call(params: dict[str, Any], *, structured=False, json_only=Fa
     if not isinstance(args, dict):
         return _tool_text("error: arguments must be an object", is_error=True)
     try:
+        if "match_mode" in args and name != "find_occurrences":
+            raise SelectionError("match_mode is supported only by find_occurrences")
         if "channel_tolerance" in args and name != "compare_pixel_changes":
             raise SelectionError("channel_tolerance is supported only by compare_pixel_changes")
         if "ocr_language" in args and name not in ("locate_text", "locate_text_batch"):

@@ -1,0 +1,1813 @@
+{
+  "protocol_sha256": "303110bc8dea2c8384fa1f45ec3a199faa2ca13f5297c72ad2fa53490d553d82",
+  "capture_sha256": "d32afd6d5819c092cbed71466277dcdcdf617f84f33390ebfc226475b51d7008",
+  "manual_sha256": "e38097023deecad007d157a334de3e532219f5c2acf211a286e87e08cf8da8fb",
+  "cases": [
+    {
+      "id": "spectre-0-group-0",
+      "family": "spectre",
+      "reference": "spectre-0.png",
+      "reference_sha256": "ab19f7604d01e11376629bce34fc326eece397e1ac9b7bcc673bdbfd5ca0865e",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-0-group-0-query.png",
+      "query_sha256": "055fe755445a7a1156d6233828f613ac592595698ab85d905681ecd0f2b3214f",
+      "query_size": [
+        16,
+        17
+      ],
+      "query_box": [
+        328,
+        1915,
+        344,
+        1932
+      ],
+      "authored_boxes": [
+        [
+          328,
+          1915,
+          344,
+          1932
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('form-radio', True, False, 16, 17)"
+    },
+    {
+      "id": "spectre-0-group-1",
+      "family": "spectre",
+      "reference": "spectre-0.png",
+      "reference_sha256": "ab19f7604d01e11376629bce34fc326eece397e1ac9b7bcc673bdbfd5ca0865e",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-0-group-1-query.png",
+      "query_sha256": "760a7b01a172e9d969f82205702a0689e13578692dab541b5b4e0df5fe765d58",
+      "query_size": [
+        16,
+        17
+      ],
+      "query_box": [
+        328,
+        1947,
+        344,
+        1964
+      ],
+      "authored_boxes": [
+        [
+          328,
+          1947,
+          344,
+          1964
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('form-radio', False, False, 16, 17)"
+    },
+    {
+      "id": "spectre-1-group-0",
+      "family": "spectre",
+      "reference": "spectre-1.png",
+      "reference_sha256": "610fab7ecb57d350678ba5d3c9a1fa5a00c2a0cdc6b67ae97fdc85d58ba744cf",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-1-group-0-query.png",
+      "query_sha256": "81c37964365dc73e513d7f468872e2d1dbf8ad386815c78e934249ab363b3164",
+      "query_size": [
+        16,
+        17
+      ],
+      "query_box": [
+        328,
+        1059,
+        344,
+        1076
+      ],
+      "authored_boxes": [
+        [
+          328,
+          1059,
+          344,
+          1076
+        ],
+        [
+          328,
+          1091,
+          344,
+          1108
+        ]
+      ],
+      "kind": "actual_ui_repeated",
+      "scope": "admitted",
+      "note": "('form-radio', False, True, 16, 17)"
+    },
+    {
+      "id": "spectre-1-group-1",
+      "family": "spectre",
+      "reference": "spectre-1.png",
+      "reference_sha256": "610fab7ecb57d350678ba5d3c9a1fa5a00c2a0cdc6b67ae97fdc85d58ba744cf",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-1-group-1-query.png",
+      "query_sha256": "87b63ad66636a1c2a0623e10cd8b36a9ee9a1894db806487741e266a7efa3479",
+      "query_size": [
+        32,
+        19
+      ],
+      "query_box": [
+        328,
+        1170,
+        360,
+        1189
+      ],
+      "authored_boxes": [
+        [
+          328,
+          1170,
+          360,
+          1189
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('form-switch', False, True, 32, 19)"
+    },
+    {
+      "id": "spectre-1-group-2",
+      "family": "spectre",
+      "reference": "spectre-1.png",
+      "reference_sha256": "610fab7ecb57d350678ba5d3c9a1fa5a00c2a0cdc6b67ae97fdc85d58ba744cf",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-1-group-2-query.png",
+      "query_sha256": "82c2fe8b600ba9dad555267d029562a2dabc5467252d21ec025c328802f92abb",
+      "query_size": [
+        16,
+        17
+      ],
+      "query_box": [
+        328,
+        1335,
+        344,
+        1352
+      ],
+      "authored_boxes": [
+        [
+          328,
+          1335,
+          344,
+          1352
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('form-checkbox', False, True, 16, 17)"
+    },
+    {
+      "id": "spectre-2-group-0",
+      "family": "spectre",
+      "reference": "spectre-2.png",
+      "reference_sha256": "c8b0f5f8b3c3a0d8d009866f2fa0639ae118bb968cdab45a9f959ab34a041178",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-2-group-0-query.png",
+      "query_sha256": "b6833cf928b774146bbd2b454ac231f4a76ebfdbc83d6299ddf8f264398c5660",
+      "query_size": [
+        17,
+        17
+      ],
+      "query_box": [
+        567,
+        1239,
+        584,
+        1256
+      ],
+      "authored_boxes": [
+        [
+          567,
+          1239,
+          584,
+          1256
+        ],
+        [
+          800,
+          1241,
+          817,
+          1258
+        ]
+      ],
+      "kind": "actual_ui_repeated",
+      "scope": "admitted",
+      "note": "('form-icon icon icon-arrow-right', False, False, 17, 17)"
+    },
+    {
+      "id": "spectre-2-group-1",
+      "family": "spectre",
+      "reference": "spectre-2.png",
+      "reference_sha256": "c8b0f5f8b3c3a0d8d009866f2fa0639ae118bb968cdab45a9f959ab34a041178",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-2-group-1-query.png",
+      "query_sha256": "2110fd89ee2543823cf42177f60ae2340b1c12da10e9acec32fa804265382435",
+      "query_size": [
+        17,
+        17
+      ],
+      "query_box": [
+        523,
+        1291,
+        540,
+        1308
+      ],
+      "authored_boxes": [
+        [
+          523,
+          1291,
+          540,
+          1308
+        ],
+        [
+          756,
+          1295,
+          773,
+          1312
+        ],
+        [
+          989,
+          1297,
+          1006,
+          1314
+        ]
+      ],
+      "kind": "actual_ui_repeated",
+      "scope": "admitted",
+      "note": "('form-icon icon icon-check', False, False, 17, 17)"
+    },
+    {
+      "id": "spectre-2-group-2",
+      "family": "spectre",
+      "reference": "spectre-2.png",
+      "reference_sha256": "c8b0f5f8b3c3a0d8d009866f2fa0639ae118bb968cdab45a9f959ab34a041178",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-2-group-2-query.png",
+      "query_sha256": "b1d0ee58a870704bc7317acc681ea17f516c01553d5715c098e5a6d7c4899d80",
+      "query_size": [
+        17,
+        17
+      ],
+      "query_box": [
+        523,
+        1609,
+        540,
+        1626
+      ],
+      "authored_boxes": [
+        [
+          523,
+          1609,
+          540,
+          1626
+        ],
+        [
+          756,
+          1613,
+          773,
+          1630
+        ],
+        [
+          989,
+          1615,
+          1006,
+          1632
+        ]
+      ],
+      "kind": "actual_ui_repeated",
+      "scope": "admitted",
+      "note": "('form-icon loading', False, False, 17, 17)"
+    },
+    {
+      "id": "spectre-2-group-3",
+      "family": "spectre",
+      "reference": "spectre-2.png",
+      "reference_sha256": "c8b0f5f8b3c3a0d8d009866f2fa0639ae118bb968cdab45a9f959ab34a041178",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-2-group-3-query.png",
+      "query_sha256": "34fd4b6437e316767c507b336e69b92a1b63c5655532fed9fab99279df27134c",
+      "query_size": [
+        33,
+        19
+      ],
+      "query_box": [
+        455,
+        150,
+        488,
+        169
+      ],
+      "authored_boxes": [
+        [
+          455,
+          150,
+          488,
+          169
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('form-switch', False, False, 33, 19)"
+    },
+    {
+      "id": "spectre-2-group-4",
+      "family": "spectre",
+      "reference": "spectre-2.png",
+      "reference_sha256": "c8b0f5f8b3c3a0d8d009866f2fa0639ae118bb968cdab45a9f959ab34a041178",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-2-group-4-query.png",
+      "query_sha256": "a42137235fd0f5e1dd3e3aaf98831752c2c0cb8a4a4e576de61e5e2719133eb2",
+      "query_size": [
+        17,
+        17
+      ],
+      "query_box": [
+        455,
+        287,
+        472,
+        304
+      ],
+      "authored_boxes": [
+        [
+          455,
+          287,
+          472,
+          304
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('form-checkbox', False, False, 17, 17)"
+    },
+    {
+      "id": "spectre-tiny-check",
+      "family": "spectre",
+      "reference": "spectre-2.png",
+      "reference_sha256": "c8b0f5f8b3c3a0d8d009866f2fa0639ae118bb968cdab45a9f959ab34a041178",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/spectre-tiny-check-query.png",
+      "query_sha256": "40a2ef5467668c66e3a3c9f8780ced4b2150252abad19ae4f8146e0d69ac39e5",
+      "query_size": [
+        6,
+        6
+      ],
+      "query_box": [
+        527,
+        1295,
+        533,
+        1301
+      ],
+      "authored_boxes": [],
+      "kind": "actual_tiny",
+      "scope": "admitted",
+      "note": "Caller-known tiny check mark portion, no whole-icon identity claim."
+    },
+    {
+      "id": "uikit-0-group-0",
+      "family": "uikit",
+      "reference": "uikit-0.png",
+      "reference_sha256": "7e03fcf752f36a23e85c9d6b415df296f29470d34ec57d56e2b3c40f22bf9847",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/uikit-0-group-0-query.png",
+      "query_sha256": "4c934fab365111eb0bb937cbe2127ff1ebd3f9faac33d61545397a8584bb7e0c",
+      "query_size": [
+        16,
+        17
+      ],
+      "query_box": [
+        320,
+        1571,
+        336,
+        1588
+      ],
+      "authored_boxes": [
+        [
+          320,
+          1571,
+          336,
+          1588
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('uk-radio', True, False, 16, 17)"
+    },
+    {
+      "id": "uikit-0-group-1",
+      "family": "uikit",
+      "reference": "uikit-0.png",
+      "reference_sha256": "7e03fcf752f36a23e85c9d6b415df296f29470d34ec57d56e2b3c40f22bf9847",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/uikit-0-group-1-query.png",
+      "query_sha256": "4c2fee050c5bd39104a1b9b96648a46aecb254b42911f0d6aaaa1dbfbd539790",
+      "query_size": [
+        16,
+        17
+      ],
+      "query_box": [
+        365,
+        1571,
+        381,
+        1588
+      ],
+      "authored_boxes": [
+        [
+          365,
+          1571,
+          381,
+          1588
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('uk-radio', False, False, 16, 17)"
+    },
+    {
+      "id": "uikit-1-group-0",
+      "family": "uikit",
+      "reference": "uikit-1.png",
+      "reference_sha256": "f335f1a908c4c28f7c00007b17f252aec9dd23bfb80ec8ed500a21935075c754",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/uikit-1-group-0-query.png",
+      "query_sha256": "4c2fee050c5bd39104a1b9b96648a46aecb254b42911f0d6aaaa1dbfbd539790",
+      "query_size": [
+        16,
+        17
+      ],
+      "query_box": [
+        320,
+        498,
+        336,
+        515
+      ],
+      "authored_boxes": [
+        [
+          320,
+          498,
+          336,
+          515
+        ],
+        [
+          320,
+          520,
+          336,
+          537
+        ],
+        [
+          535,
+          1219,
+          551,
+          1236
+        ],
+        [
+          535,
+          1241,
+          551,
+          1258
+        ]
+      ],
+      "kind": "actual_ui_repeated",
+      "scope": "admitted",
+      "note": "('uk-radio', False, False, 16, 17)"
+    },
+    {
+      "id": "uikit-2-group-0",
+      "family": "uikit",
+      "reference": "uikit-2.png",
+      "reference_sha256": "1caea2dfc2ce8bd2f792e78b5e4a74c0865c8abb28364f25ca32781e3a180488",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/uikit-2-group-0-query.png",
+      "query_sha256": "7ca4e334c589bd7378e7a4eac521663289a8ba7d9d479342976a9a02d49234c6",
+      "query_size": [
+        22,
+        23
+      ],
+      "query_box": [
+        658,
+        1171,
+        680,
+        1194
+      ],
+      "authored_boxes": [
+        [
+          658,
+          1171,
+          680,
+          1194
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('uk-checkbox uk-form-large', False, False, 22, 23)"
+    },
+    {
+      "id": "uikit-2-group-1",
+      "family": "uikit",
+      "reference": "uikit-2.png",
+      "reference_sha256": "1caea2dfc2ce8bd2f792e78b5e4a74c0865c8abb28364f25ca32781e3a180488",
+      "reference_size": [
+        1100,
+        2500
+      ],
+      "query": "inputs/uikit-2-group-1-query.png",
+      "query_sha256": "cfc41b8f492323fe78c40ced44f996b404194ecef3fe097bb8f48a3e770a723d",
+      "query_size": [
+        22,
+        23
+      ],
+      "query_box": [
+        684,
+        1171,
+        706,
+        1194
+      ],
+      "authored_boxes": [
+        [
+          684,
+          1171,
+          706,
+          1194
+        ]
+      ],
+      "kind": "actual_ui_single",
+      "scope": "admitted",
+      "note": "('uk-radio uk-form-large', False, False, 22, 23)"
+    },
+    {
+      "id": "scatter-diamond",
+      "family": "scatter",
+      "reference": "scatter.png",
+      "reference_sha256": "a47f3a1ac4d2b682c504108aa41c457822435bfeb0e4eeba993d5453bb100516",
+      "reference_size": [
+        864,
+        457
+      ],
+      "query": "inputs/scatter-diamond-query.png",
+      "query_sha256": "28f43841086fb2b60d843b13693c5cdfe455a94eca0e92684d2775f7680338f3",
+      "query_size": [
+        13,
+        13
+      ],
+      "query_box": [
+        260,
+        151,
+        273,
+        164
+      ],
+      "authored_boxes": [
+        [
+          84,
+          160,
+          97,
+          173
+        ],
+        [
+          159,
+          130,
+          172,
+          143
+        ],
+        [
+          234,
+          99,
+          247,
+          112
+        ],
+        [
+          309,
+          71,
+          322,
+          84
+        ],
+        [
+          384,
+          79,
+          397,
+          92
+        ],
+        [
+          459,
+          55,
+          472,
+          68
+        ],
+        [
+          133,
+          189,
+          146,
+          201
+        ],
+        [
+          196,
+          171,
+          209,
+          184
+        ],
+        [
+          260,
+          151,
+          273,
+          164
+        ],
+        [
+          323,
+          164,
+          336,
+          177
+        ],
+        [
+          386,
+          112,
+          399,
+          125
+        ],
+        [
+          450,
+          55,
+          463,
+          68
+        ],
+        [
+          513,
+          76,
+          526,
+          89
+        ],
+        [
+          577,
+          103,
+          590,
+          116
+        ],
+        [
+          640,
+          86,
+          653,
+          99
+        ],
+        [
+          704,
+          28,
+          716,
+          41
+        ],
+        [
+          767,
+          55,
+          780,
+          68
+        ]
+      ],
+      "kind": "actual_marker",
+      "scope": "admitted",
+      "note": "Native rendered SVG marker; authored boxes from vector DOM, equality not assumed."
+    },
+    {
+      "id": "scatter-tiny-center",
+      "family": "scatter",
+      "reference": "scatter.png",
+      "reference_sha256": "a47f3a1ac4d2b682c504108aa41c457822435bfeb0e4eeba993d5453bb100516",
+      "reference_size": [
+        864,
+        457
+      ],
+      "query": "inputs/scatter-tiny-center-query.png",
+      "query_sha256": "f24d4c2910fed2c07050eeb1c3cdfec8343368cf7080fbb771014e15dc62c97a",
+      "query_size": [
+        5,
+        5
+      ],
+      "query_box": [
+        264,
+        155,
+        269,
+        160
+      ],
+      "authored_boxes": [],
+      "kind": "actual_tiny",
+      "scope": "admitted",
+      "note": "Tiny interior fragment, not a marker count."
+    },
+    {
+      "id": "gnometris-green-row",
+      "family": "gnometris",
+      "reference": "sources/gnometris.png",
+      "reference_sha256": "155b4eb6e09e2d51fb8b65bd813ed56d38ada84406730760f3be45f28401519e",
+      "reference_size": [
+        440,
+        550
+      ],
+      "query": "inputs/gnometris-green-row-query.png",
+      "query_sha256": "02372bd7c3cd624da9233434560056fe8e9c5e22fb9f42f50b60c6c4b02cda56",
+      "query_size": [
+        24,
+        23
+      ],
+      "query_box": [
+        123,
+        113,
+        147,
+        136
+      ],
+      "authored_boxes": [
+        [
+          123,
+          113,
+          147,
+          136
+        ],
+        [
+          148,
+          113,
+          172,
+          136
+        ],
+        [
+          173,
+          113,
+          197,
+          136
+        ],
+        [
+          173,
+          88,
+          197,
+          111
+        ],
+        [
+          23,
+          514,
+          47,
+          537
+        ],
+        [
+          123,
+          514,
+          147,
+          537
+        ],
+        [
+          148,
+          514,
+          172,
+          537
+        ],
+        [
+          173,
+          514,
+          197,
+          537
+        ],
+        [
+          249,
+          514,
+          273,
+          537
+        ],
+        [
+          274,
+          514,
+          298,
+          537
+        ]
+      ],
+      "kind": "actual_game",
+      "scope": "admitted",
+      "note": "Whole green tile including its native color-shaded edges; note same-looking different raster rows."
+    },
+    {
+      "id": "gnometris-tiny-corner",
+      "family": "gnometris",
+      "reference": "sources/gnometris.png",
+      "reference_sha256": "155b4eb6e09e2d51fb8b65bd813ed56d38ada84406730760f3be45f28401519e",
+      "reference_size": [
+        440,
+        550
+      ],
+      "query": "inputs/gnometris-tiny-corner-query.png",
+      "query_sha256": "60e2b61c859675068906dfb699f838412a063f2c5b1b0aa1054a5a15824a4cc5",
+      "query_size": [
+        6,
+        6
+      ],
+      "query_box": [
+        123,
+        113,
+        129,
+        119
+      ],
+      "authored_boxes": [
+        [
+          123,
+          113,
+          129,
+          119
+        ],
+        [
+          148,
+          113,
+          154,
+          119
+        ],
+        [
+          173,
+          113,
+          179,
+          119
+        ]
+      ],
+      "kind": "actual_tiny_or_flat",
+      "scope": "admitted",
+      "note": "Tiny exact corner witness, not a tile count."
+    },
+    {
+      "id": "gnometris-flat",
+      "family": "gnometris",
+      "reference": "sources/gnometris.png",
+      "reference_sha256": "155b4eb6e09e2d51fb8b65bd813ed56d38ada84406730760f3be45f28401519e",
+      "reference_size": [
+        440,
+        550
+      ],
+      "query": "inputs/gnometris-flat-query.png",
+      "query_sha256": "46738c316d84587a6ebae916779c3190f4f3d7c3d3228312488c0c14edbc09b8",
+      "query_size": [
+        6,
+        6
+      ],
+      "query_box": [
+        130,
+        119,
+        136,
+        125
+      ],
+      "authored_boxes": [],
+      "kind": "actual_tiny_or_flat",
+      "scope": "admitted",
+      "note": "Constant green interior, overlapping literal windows make count unsuitable for counting tiles."
+    },
+    {
+      "id": "gnometris-cyan",
+      "family": "gnometris",
+      "reference": "sources/gnometris.png",
+      "reference_sha256": "155b4eb6e09e2d51fb8b65bd813ed56d38ada84406730760f3be45f28401519e",
+      "reference_size": [
+        440,
+        550
+      ],
+      "query": "inputs/gnometris-cyan-query.png",
+      "query_sha256": "4c02891d443e5cfebb1b9193b5086f69c74c0830b482f56656965ae65c3046d9",
+      "query_size": [
+        24,
+        23
+      ],
+      "query_box": [
+        249,
+        464,
+        273,
+        487
+      ],
+      "authored_boxes": [
+        [
+          249,
+          464,
+          273,
+          487
+        ],
+        [
+          274,
+          464,
+          298,
+          487
+        ],
+        [
+          249,
+          489,
+          273,
+          512
+        ],
+        [
+          274,
+          489,
+          298,
+          512
+        ]
+      ],
+      "kind": "actual_game",
+      "scope": "admitted",
+      "note": "Whole repeated cyan tiles, potential exact-render differences."
+    },
+    {
+      "id": "kmines-one",
+      "family": "kmines",
+      "reference": "sources/kmines.png",
+      "reference_sha256": "03a45b1bf49a6a715af315a079b5c91dcd59edcdcf51a08892704817cd6c42ce",
+      "reference_size": [
+        319,
+        392
+      ],
+      "query": "inputs/kmines-one-query.png",
+      "query_sha256": "16261270716b92b752847c5270fac22c74a6795733f4771d2ff8fb5ba305dfa6",
+      "query_size": [
+        22,
+        22
+      ],
+      "query_box": [
+        79,
+        123,
+        101,
+        145
+      ],
+      "authored_boxes": [
+        [
+          79,
+          123,
+          101,
+          145
+        ],
+        [
+          102,
+          123,
+          124,
+          145
+        ],
+        [
+          125,
+          123,
+          147,
+          145
+        ],
+        [
+          171,
+          123,
+          193,
+          145
+        ],
+        [
+          217,
+          123,
+          239,
+          145
+        ],
+        [
+          79,
+          146,
+          101,
+          168
+        ],
+        [
+          125,
+          146,
+          147,
+          168
+        ],
+        [
+          79,
+          169,
+          101,
+          191
+        ],
+        [
+          102,
+          169,
+          124,
+          191
+        ],
+        [
+          125,
+          169,
+          147,
+          191
+        ],
+        [
+          171,
+          215,
+          193,
+          237
+        ],
+        [
+          79,
+          238,
+          101,
+          260
+        ],
+        [
+          102,
+          238,
+          124,
+          260
+        ],
+        [
+          125,
+          238,
+          147,
+          260
+        ],
+        [
+          79,
+          261,
+          101,
+          283
+        ],
+        [
+          125,
+          261,
+          147,
+          283
+        ],
+        [
+          56,
+          284,
+          78,
+          306
+        ],
+        [
+          102,
+          284,
+          124,
+          306
+        ],
+        [
+          125,
+          284,
+          147,
+          306
+        ],
+        [
+          79,
+          307,
+          101,
+          329
+        ],
+        [
+          217,
+          307,
+          239,
+          329
+        ]
+      ],
+      "kind": "actual_alpha_refusal",
+      "scope": "nonopaque_image",
+      "note": "Visible numeral1 tile, exact equality differs with shaded background. Original nonopaque, strict native refuses."
+    },
+    {
+      "id": "kmines-one-white-matte",
+      "family": "kmines",
+      "reference": "inputs/kmines-explicit-white.png",
+      "reference_sha256": "45890d108d6abdb4d1c3061f5971248fb174edc3d4bd6e65fab4f01cb48bf43f",
+      "reference_size": [
+        319,
+        392
+      ],
+      "query": "inputs/kmines-one-white-matte-query.png",
+      "query_sha256": "16261270716b92b752847c5270fac22c74a6795733f4771d2ff8fb5ba305dfa6",
+      "query_size": [
+        22,
+        22
+      ],
+      "query_box": [
+        79,
+        123,
+        101,
+        145
+      ],
+      "authored_boxes": [
+        [
+          79,
+          123,
+          101,
+          145
+        ],
+        [
+          102,
+          123,
+          124,
+          145
+        ],
+        [
+          125,
+          123,
+          147,
+          145
+        ],
+        [
+          171,
+          123,
+          193,
+          145
+        ],
+        [
+          217,
+          123,
+          239,
+          145
+        ],
+        [
+          79,
+          146,
+          101,
+          168
+        ],
+        [
+          125,
+          146,
+          147,
+          168
+        ],
+        [
+          79,
+          169,
+          101,
+          191
+        ],
+        [
+          102,
+          169,
+          124,
+          191
+        ],
+        [
+          125,
+          169,
+          147,
+          191
+        ],
+        [
+          171,
+          215,
+          193,
+          237
+        ],
+        [
+          79,
+          238,
+          101,
+          260
+        ],
+        [
+          102,
+          238,
+          124,
+          260
+        ],
+        [
+          125,
+          238,
+          147,
+          260
+        ],
+        [
+          79,
+          261,
+          101,
+          283
+        ],
+        [
+          125,
+          261,
+          147,
+          283
+        ],
+        [
+          56,
+          284,
+          78,
+          306
+        ],
+        [
+          102,
+          284,
+          124,
+          306
+        ],
+        [
+          125,
+          284,
+          147,
+          306
+        ],
+        [
+          79,
+          307,
+          101,
+          329
+        ],
+        [
+          217,
+          307,
+          239,
+          329
+        ]
+      ],
+      "kind": "explicit_rendered_derivative",
+      "scope": "admitted",
+      "note": "Explicit caller-chosen white matte, not raw source; supplementary."
+    },
+    {
+      "id": "kmines-flag",
+      "family": "kmines",
+      "reference": "sources/kmines.png",
+      "reference_sha256": "03a45b1bf49a6a715af315a079b5c91dcd59edcdcf51a08892704817cd6c42ce",
+      "reference_size": [
+        319,
+        392
+      ],
+      "query": "inputs/kmines-flag-query.png",
+      "query_sha256": "e295503c10d6009f9ada7d4f8c621d104b746615ff4dd027f0e83dc573412d00",
+      "query_size": [
+        22,
+        22
+      ],
+      "query_box": [
+        194,
+        123,
+        216,
+        145
+      ],
+      "authored_boxes": [
+        [
+          194,
+          123,
+          216,
+          145
+        ],
+        [
+          102,
+          146,
+          124,
+          168
+        ],
+        [
+          194,
+          169,
+          216,
+          191
+        ],
+        [
+          194,
+          192,
+          216,
+          214
+        ],
+        [
+          217,
+          238,
+          239,
+          260
+        ],
+        [
+          102,
+          261,
+          124,
+          283
+        ],
+        [
+          217,
+          261,
+          239,
+          283
+        ],
+        [
+          56,
+          307,
+          78,
+          329
+        ]
+      ],
+      "kind": "actual_alpha_refusal",
+      "scope": "nonopaque_image",
+      "note": "Visible flag tile native patch across a varying background. Original nonopaque, strict native refuses."
+    },
+    {
+      "id": "kmines-flag-white-matte",
+      "family": "kmines",
+      "reference": "inputs/kmines-explicit-white.png",
+      "reference_sha256": "45890d108d6abdb4d1c3061f5971248fb174edc3d4bd6e65fab4f01cb48bf43f",
+      "reference_size": [
+        319,
+        392
+      ],
+      "query": "inputs/kmines-flag-white-matte-query.png",
+      "query_sha256": "e295503c10d6009f9ada7d4f8c621d104b746615ff4dd027f0e83dc573412d00",
+      "query_size": [
+        22,
+        22
+      ],
+      "query_box": [
+        194,
+        123,
+        216,
+        145
+      ],
+      "authored_boxes": [
+        [
+          194,
+          123,
+          216,
+          145
+        ],
+        [
+          102,
+          146,
+          124,
+          168
+        ],
+        [
+          194,
+          169,
+          216,
+          191
+        ],
+        [
+          194,
+          192,
+          216,
+          214
+        ],
+        [
+          217,
+          238,
+          239,
+          260
+        ],
+        [
+          102,
+          261,
+          124,
+          283
+        ],
+        [
+          217,
+          261,
+          239,
+          283
+        ],
+        [
+          56,
+          307,
+          78,
+          329
+        ]
+      ],
+      "kind": "explicit_rendered_derivative",
+      "scope": "admitted",
+      "note": "Explicit caller-chosen white matte, not raw source; supplementary."
+    },
+    {
+      "id": "tiny-one",
+      "family": "synthetic",
+      "query": "inputs/tiny-one-q.png",
+      "query_sha256": "d1adec87d770dfb29dec4c6f1a929c7984f1795168293e6565835ccd48aa3cfb",
+      "query_size": [
+        1,
+        1
+      ],
+      "reference": "inputs/tiny-one-r.png",
+      "reference_sha256": "206d15f99b1ad1939fc5004094a36d5d8d5bbffe9e18c5bf85f5c5e8fb14857b",
+      "reference_size": [
+        32,
+        24
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_tiny",
+      "scope": "admitted",
+      "note": "Two exact 1\u00d71 positions, no identity."
+    },
+    {
+      "id": "flat-overlap",
+      "family": "synthetic",
+      "query": "inputs/flat-q.png",
+      "query_sha256": "4bb631d79949da73e858e1188503f2bcb0d1f280a79f5946bee4f5c3999d9b0b",
+      "query_size": [
+        6,
+        6
+      ],
+      "reference": "inputs/flat-r.png",
+      "reference_sha256": "5d37bed53f4fb56221389c0fffac56a590b7a79481e83f3e81e0e3321fe3821f",
+      "reference_size": [
+        100,
+        100
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_cap",
+      "scope": "admitted",
+      "note": "All 95\u00d795 offsets exact, overlapping not objects."
+    },
+    {
+      "id": "periodic-overlap",
+      "family": "synthetic",
+      "query": "inputs/periodic-q.png",
+      "query_sha256": "79281f4fc4870d33d075762f4f8b9b42c98a510d8303cf991e35d790bbc2f0ac",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/periodic-r.png",
+      "reference_sha256": "3f1ab40771aee0e7b163118e70740347f994c016b9ee75e3b31e0317ae292854",
+      "reference_size": [
+        100,
+        80
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_cap",
+      "scope": "admitted",
+      "note": "Periodic overlapping windows."
+    },
+    {
+      "id": "near-one-channel",
+      "family": "synthetic",
+      "query": "inputs/near-q.png",
+      "query_sha256": "7789019f9b70f87d0a7f5a663453fc8f8b417486003b456e95427acd8baa9f8a",
+      "query_size": [
+        12,
+        12
+      ],
+      "reference": "inputs/near-r.png",
+      "reference_sha256": "c24b354ea55ce14a8b6231cea5582afc49adec4d6930130159fba7b13017dff9",
+      "reference_size": [
+        100,
+        80
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_near",
+      "scope": "admitted",
+      "note": "Two exact placed patches plus one channel-bit changed copy."
+    },
+    {
+      "id": "work-cap-negative",
+      "family": "synthetic",
+      "query": "inputs/work-q.png",
+      "query_sha256": "f1111d0163c8c31f09ca218e935c5758bcf543e3b1261e462df0aafe34875874",
+      "query_size": [
+        12,
+        12
+      ],
+      "reference": "inputs/work-r.png",
+      "reference_sha256": "a8b12e8698b2064949e7e5d09901b38e73d9ab6c62456dbd7f85e293fb5efff1",
+      "reference_size": [
+        256,
+        256
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_cap",
+      "scope": "admitted",
+      "note": "Common anchor rows, every complete patch differs at least one pixel, no false absent if bounded work prevents completion."
+    },
+    {
+      "id": "absent",
+      "family": "synthetic",
+      "query": "inputs/absent-q.png",
+      "query_sha256": "4d3f72df542b0aa814af3c1a0b3ff7885931bf2f4f74846629193c3049a70120",
+      "query_size": [
+        9,
+        9
+      ],
+      "reference": "inputs/absent-r.png",
+      "reference_sha256": "37cbb8ae194e885ef3a4bf487df54290b5aa734abd4d7017658947db3ebf36ff",
+      "reference_size": [
+        23,
+        19
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_absent",
+      "scope": "admitted",
+      "note": ""
+    },
+    {
+      "id": "larger-than-source",
+      "family": "synthetic",
+      "query": "inputs/absent-r.png",
+      "query_sha256": "37cbb8ae194e885ef3a4bf487df54290b5aa734abd4d7017658947db3ebf36ff",
+      "query_size": [
+        23,
+        19
+      ],
+      "reference": "inputs/absent-q.png",
+      "reference_sha256": "4d3f72df542b0aa814af3c1a0b3ff7885931bf2f4f74846629193c3049a70120",
+      "reference_size": [
+        9,
+        9
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_absent",
+      "scope": "admitted",
+      "note": ""
+    },
+    {
+      "id": "opaque-rgba",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-rgba.png",
+      "reference_sha256": "891b43553d17765a80100476b320d014c404083d89b3df39650d588e36983899",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "admitted",
+      "note": ""
+    },
+    {
+      "id": "nonopaque-outside",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-nonopaque.png",
+      "reference_sha256": "7d9d220364b49d3b5759d7ae2d75b9fa51c612dd8e18e1abef0a3252c881530e",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "nonopaque_image",
+      "note": ""
+    },
+    {
+      "id": "gray16-source",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-gray16.png",
+      "reference_sha256": "c8c930693d5ab7dc2654fbf21859361f5c43f4182214aa6ca057dfb5b062a132",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "unsupported_sample_depth",
+      "note": ""
+    },
+    {
+      "id": "rgb16-source",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-rgb16.png",
+      "reference_sha256": "d93b0fe6656d32e715b055c81db2967f24cf25a001567c2e13dc432e21ec495a",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "unsupported_sample_depth",
+      "note": ""
+    },
+    {
+      "id": "animated",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-animation.gif",
+      "reference_sha256": "901b5cc3927139734b1ef62f053064532d3cd8eac4f5121cff63f6412aadee22",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "animated_image",
+      "note": ""
+    },
+    {
+      "id": "tiff",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy.tiff",
+      "reference_sha256": "373ca5a7ff917b365c2523890c051f2927eae2c7eb5480f17101f4ca347726f5",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "unsupported_format",
+      "note": ""
+    },
+    {
+      "id": "cmyk",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-cmyk.jpg",
+      "reference_sha256": "0e82b5bf943ba06b46961e4ac2508011f0e988a4b8769cace20a4b1c15fc1844",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "unsupported_mode",
+      "note": ""
+    },
+    {
+      "id": "jpeg-native-orientation",
+      "family": "synthetic",
+      "reference": "inputs/policy-orientation.jpg",
+      "reference_sha256": "d0f517668b0c7a06ff1a6b01930f623991a0a9c2e4a7963c8d7ee1d4d56e859e",
+      "reference_size": [
+        48,
+        32
+      ],
+      "query": "inputs/jpeg-native-orientation-query.png",
+      "query_sha256": "1431ad64fe1d8453967dc4dabd4c30f5025e238a470f103d81213156f58b190f",
+      "query_size": [
+        10,
+        10
+      ],
+      "query_box": [
+        5,
+        7,
+        15,
+        17
+      ],
+      "authored_boxes": [
+        [
+          5,
+          7,
+          15,
+          17
+        ]
+      ],
+      "kind": "synthetic_policy",
+      "scope": "admitted",
+      "note": "Decoded native sample crop; orientation tag not applied."
+    },
+    {
+      "id": "side-cap",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-over.png",
+      "reference_sha256": "1c49ab1d635d90ef78939b2d4a5aca330ebe7c237506cb17c2f71feadfda28cc",
+      "reference_size": [
+        4097,
+        16
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "input_cap",
+      "note": ""
+    },
+    {
+      "id": "area-cap",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-area.png",
+      "reference_sha256": "6f6c7eb6577534f5e10eef2d3e15f244e0f1dd55deaeda4cc7a508a1e270492b",
+      "reference_size": [
+        4096,
+        1954
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "input_cap",
+      "note": ""
+    },
+    {
+      "id": "query-cap",
+      "family": "synthetic",
+      "query": "inputs/policy-large-query.png",
+      "query_sha256": "b524db483a86aafa920236a65776c8e22f0f52ed96fb1c2e779e722be59cbc96",
+      "query_size": [
+        257,
+        3
+      ],
+      "reference": "inputs/policy-opaque.png",
+      "reference_sha256": "860deb7fdf95722fc8187e3399afa9e37738448945f608297e5d78e6b00aff16",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "input_cap",
+      "note": ""
+    },
+    {
+      "id": "byte-cap",
+      "family": "synthetic",
+      "query": "inputs/policy-q.png",
+      "query_sha256": "1d8fec9055bb44ab6407c16d4fba849fa29c9adaa30998ecd9ef61959f06cb71",
+      "query_size": [
+        8,
+        8
+      ],
+      "reference": "inputs/policy-byte-cap.png",
+      "reference_sha256": "69c66aa16d1930f88a1f9ed8d0972d8c11209e38fa18aba22b5746da515a1587",
+      "reference_size": [
+        20,
+        20
+      ],
+      "query_box": null,
+      "authored_boxes": [],
+      "kind": "synthetic_policy",
+      "scope": "source_bytes_cap",
+      "note": ""
+    }
+  ]
+}

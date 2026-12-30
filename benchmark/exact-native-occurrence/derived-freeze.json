@@ -1,0 +1,191 @@
+[
+  {
+    "id": "spectre-1-group-0-edit",
+    "family": "spectre",
+    "reference": "inputs/spectre-1-group-0-edited.png",
+    "reference_sha256": "d6f2a45fe632264fb510e3755e87a16a85af9088185689141cd8c75fdd07b0fc",
+    "reference_size": [
+      1100,
+      2500
+    ],
+    "query": "inputs/spectre-1-group-0-query.png",
+    "query_sha256": "81c37964365dc73e513d7f468872e2d1dbf8ad386815c78e934249ab363b3164",
+    "query_size": [
+      16,
+      17
+    ],
+    "query_box": [
+      328,
+      1059,
+      344,
+      1076
+    ],
+    "authored_boxes": [
+      [
+        328,
+        1059,
+        344,
+        1076
+      ],
+      [
+        328,
+        1091,
+        344,
+        1108
+      ]
+    ],
+    "kind": "derived_prospective_one_channel_edit",
+    "scope": "admitted",
+    "note": "('form-radio', False, True, 16, 17)",
+    "original": "spectre-1-group-0",
+    "edit_xy": [
+      336,
+      1099
+    ],
+    "channel": "R",
+    "before": 246,
+    "after": 247,
+    "unedited_authored_xy": [
+      328,
+      1059
+    ],
+    "edited_authored_xy": [
+      328,
+      1091
+    ]
+  },
+  {
+    "id": "uikit-1-group-0-edit",
+    "family": "uikit",
+    "reference": "inputs/uikit-1-group-0-edited.png",
+    "reference_sha256": "6e4c00969a67ba751761be95b4cdf0f9b752ed76b1ae6ba185c99ee72134f226",
+    "reference_size": [
+      1100,
+      2500
+    ],
+    "query": "inputs/uikit-1-group-0-query.png",
+    "query_sha256": "4c2fee050c5bd39104a1b9b96648a46aecb254b42911f0d6aaaa1dbfbd539790",
+    "query_size": [
+      16,
+      17
+    ],
+    "query_box": [
+      320,
+      498,
+      336,
+      515
+    ],
+    "authored_boxes": [
+      [
+        320,
+        498,
+        336,
+        515
+      ],
+      [
+        320,
+        520,
+        336,
+        537
+      ],
+      [
+        535,
+        1219,
+        551,
+        1236
+      ],
+      [
+        535,
+        1241,
+        551,
+        1258
+      ]
+    ],
+    "kind": "derived_prospective_one_channel_edit",
+    "scope": "admitted",
+    "note": "('uk-radio', False, False, 16, 17)",
+    "original": "uikit-1-group-0",
+    "edit_xy": [
+      543,
+      1227
+    ],
+    "channel": "R",
+    "before": 255,
+    "after": 254,
+    "unedited_authored_xy": [
+      320,
+      498
+    ],
+    "edited_authored_xy": [
+      535,
+      1219
+    ]
+  },
+  {
+    "id": "gnometris-cyan-edit",
+    "family": "gnometris",
+    "reference": "inputs/gnometris-cyan-edited.png",
+    "reference_sha256": "3595916a53e749125149665e97d1bc91ec1fade7e1fc62b129258b14c8153a00",
+    "reference_size": [
+      440,
+      550
+    ],
+    "query": "inputs/gnometris-cyan-query.png",
+    "query_sha256": "4c02891d443e5cfebb1b9193b5086f69c74c0830b482f56656965ae65c3046d9",
+    "query_size": [
+      24,
+      23
+    ],
+    "query_box": [
+      249,
+      464,
+      273,
+      487
+    ],
+    "authored_boxes": [
+      [
+        249,
+        464,
+        273,
+        487
+      ],
+      [
+        274,
+        464,
+        298,
+        487
+      ],
+      [
+        249,
+        489,
+        273,
+        512
+      ],
+      [
+        274,
+        489,
+        298,
+        512
+      ]
+    ],
+    "kind": "derived_prospective_one_channel_edit",
+    "scope": "admitted",
+    "note": "Whole repeated cyan tiles, potential exact-render differences.",
+    "original": "gnometris-cyan",
+    "edit_xy": [
+      261,
+      500
+    ],
+    "channel": "R",
+    "before": 0,
+    "after": 1,
+    "unedited_authored_xy": [
+      249,
+      464
+    ],
+    "edited_authored_xy": [
+      249,
+      489
+    ]
+  }
+]

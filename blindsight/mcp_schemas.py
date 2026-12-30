@@ -14,6 +14,7 @@ from .color_connectivity import MAX_POINTS
 from .color_palette import MAX_COLOR_LIMIT
 from .text_locations import MAX_MATCH_LIMIT, MAX_GAP_RATIO, MAX_QUERY_WORDS, MAX_TEXT_BATCH_QUERIES
 from .extractor import MAX_OCR_LANGUAGE_CHARS, OCR_LANGUAGE_PATTERN
+from .image_occurrences import _MAX_RESULTS, _EXACT_FULL_CHECK_CAP, _EXACT_PIXEL_BUDGET
 
 
 def _object(properties: dict, required=None, **extra) -> dict:
@@ -135,8 +136,8 @@ _CHANGE = _object({
     oneOf=[_state("compared", "regions", "region_count", "regions_truncated",
                   "checked_query_fraction", "minimum_region_pixels", "comparison_working_size", "method"),
            _state("abstain", "reason")])
-_OCCURRENCES = _object({
-    **_PAIR, "coordinate_frame": {"const": "encoded-image-pixel-edges"},
+_APPEARANCE_OCCURRENCES = _object({
+    **_PAIR, "method": {"const": "same_scale_rgb_pixel_witness"}, "coordinate_frame": {"const": "encoded-image-pixel-edges"},
     "status": _enum("matches", "no_match", "abstain"), "reason": _REASON,
     "matches": _array(_object({"box_pixels": _BOX, "reference_bbox": _BBOX,
                                "correlation": _NUMBER, "mean_rgb_error": _NUMBER,
@@ -147,6 +148,30 @@ _OCCURRENCES = _object({
     oneOf=[_state("matches", matches={"minItems": 1}),
            _state("no_match", matches={"maxItems": 0}),
            _state("abstain", "reason", matches={"maxItems": 0})])
+_EXACT_OCCURRENCES = _object({
+    "query_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "reference_size": {"anyOf": [_SIZE, {"type": "null"}]},
+    "method": {"const": "native_rgb8_exact_window"},
+    "coordinate_frame": {"const": "encoded-image-pixel-edges"},
+    "exif_applied": {"const": False}, "color_space": {"const": "decoded-rgb8"},
+    "status": _enum("complete", "incomplete", "abstain"),
+    "reason": _REASON, "reason_source": _enum("query", "reference"),
+    "matches": _array(_object({"box_pixels": _BOX}, additionalProperties=False), maxItems=_MAX_RESULTS),
+    "preview_truncated": _BOOL, "full_checks": {"type": "integer", "minimum": 0, "maximum": _EXACT_FULL_CHECK_CAP},
+    "checked_pixels": {"type": "integer", "minimum": 0, "maximum": _EXACT_PIXEL_BUDGET},
+    "count": _COUNT, "verified_count_lower_bound": _COUNT,
+}, [*_PAIR, "color_space", "status", "matches"], additionalProperties=False,
+    oneOf=[
+        {**_state("complete", "count", "preview_truncated", "full_checks", "checked_pixels",
+                  query_size=_SIZE, reference_size=_SIZE),
+         "not": {"anyOf": [{"required": [key]} for key in ("verified_count_lower_bound", "reason", "reason_source")]}},
+        {**_state("incomplete", "verified_count_lower_bound", "reason", "preview_truncated", "full_checks", "checked_pixels",
+                  query_size=_SIZE, reference_size=_SIZE, reason={"const": "work_cap"}),
+         "not": {"anyOf": [{"required": [key]} for key in ("count", "reason_source")]}},
+        {**_state("abstain", "reason", "reason_source", matches={"maxItems": 0}),
+         "not": {"anyOf": [{"required": [key]} for key in ("count", "verified_count_lower_bound", "preview_truncated", "full_checks", "checked_pixels")]}},
+    ])
+_OCCURRENCES = {"type": "object", "oneOf": [_APPEARANCE_OCCURRENCES, _EXACT_OCCURRENCES]}
 _VIEWPORT = _object({
     "first_size": _SIZE, "second_size": _SIZE, "method": _TEXT,
     "coordinate_frame": {"const": "encoded-image-pixel-edges"}, "exif_applied": {"const": False},

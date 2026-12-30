@@ -18,7 +18,7 @@ Blindsight gives a caller measured image evidence without sending the image to a
 - [Follow box connections, measure containment and query a local graph](reference/geometry.md): runnable Python, CLI and MCP examples.
 - [Locate a transformed crop inside a reference](reference/image-location.md): explicit two-image comparison with measured geometry.
 - [Measure vertical viewport overlap](reference/viewport-overlap.md): signed raster displacement between two screenshots.
-- [Find repeated local raster patches](reference/image-occurrences.md): same-scale full-color appearance evidence.
+- [Find repeated local raster patches](reference/image-occurrences.md): same-scale appearance evidence or opt-in literal decoded RGB8 window counts.
 - [Map a previously measured region](reference/region-mapping.md): compose location, comparison and crop coordinates without image decoding.
 - [Measure required-region retention](reference/region-retention.md): estimated full, partial, outside or indeterminate master-to-derivative coverage.
 - [Compare visible local changes](reference/image-changes.md): independent residual comparison of two local images.
