@@ -654,7 +654,7 @@ def test_large_native_crop_preflight_source_boundaries(tmp_path,monkeypatch):
         r=compare_pixel_changes(first,second,crop=crop,sample_mode=mode);schema(r)
         assert r["reason"]==expected and r.get("reason_source")==source and r["status"]=="abstain"
         assert r["changed_pixels"] is None and loads==[]
-    assert measure_color_regions(p,"#ffffff",crop=crop)["reason"]=="input_cap" and loads==[]
+    assert measure_color_regions(p,"#ffffff")["reason"]=="input_cap" and loads==[]
     monkeypatch.setattr(Image,"MAX_IMAGE_PIXELS",8_999_999)
     with pytest.warns(Image.DecompressionBombWarning),pytest.raises(ValueError,match="exceeds 8999999 pixels"):
         compare_pixel_changes(p,p,crop=crop)

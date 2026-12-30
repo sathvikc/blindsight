@@ -421,7 +421,8 @@ _TOOLS: list[dict[str, Any]] = [
             "Count decoded native RGB8 pixels matching a supplied color and "
             "list their 8-connected regions. Local still PNG/JPEG/GIF/WebP. "
             "White canvas for alpha; inclusive maximum channel tolerance. "
-            "Optional normalized native crop; returned geometry is crop-local. "
+            "Optional normalized native crop; returned geometry is crop-local. Native RGB8 PNG/JPEG "
+            "crops can use originals up to 9M pixels (crop up to 4M). "
             "Component cap withholds all boxes but keeps exact counts. "
             "Not semantic object counts, geographic areas or chart values."
         ),
@@ -441,8 +442,8 @@ _TOOLS: list[dict[str, Any]] = [
         "name": "measure_color_regions_batch",
         "description": (
             "Measure 1–8 explicit native color queries from one local still raster decode. "
-            "The ordered results use the same fields as measure_color_regions; original source "
-            "limits and an aggregate 8 million measured pixel limit apply. No cache or partial "
+            "The ordered results use the same fields as measure_color_regions. Eligible larger PNG/JPEG "
+            "originals require every query to have an explicit crop; aggregate 8M measured pixels. No cache or partial "
             "result on a validation or processing error. Not semantic object counts."
         ),
         "inputSchema": {
@@ -524,7 +525,8 @@ _TOOLS: list[dict[str, Any]] = [
         "description": (
             "List the most frequent actual decoded RGB8 colors and exact counts in a "
             "local still image or explicit normalized native crop. Limit 1–64 colors, "
-            "default 16; ties by ascending RGB. Reports full distinct color count and "
+            "default 16; ties by ascending RGB. Native RGB8 PNG/JPEG crops can use originals "
+            "up to 9M pixels (crop up to 4M). Reports full distinct color count and "
             "omitted color/pixel counts. No quantization, inferred background, "
             "perceptual labels or semantic color meaning."
         ),

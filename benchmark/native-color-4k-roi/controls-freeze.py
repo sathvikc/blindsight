@@ -1,0 +1,16 @@
+"""Synthetic bounded format/precision/alpha, header and crop rejection controls."""
+from pathlib import Path
+from PIL import Image
+import numpy as np,json,hashlib
+P=Path(__file__).resolve().parent;R=P/'controls';R.mkdir(exist_ok=True);root=P.parent;rng=np.random.default_rng(4432);W,H=2048,2049
+base=np.zeros((H,W,3),dtype=np.uint8);base[:]=[45,67,123];base[3:99,5:100]=[200,31,80];base[500:800,200:600]=[0,0,0];base[3:99,100:150]=[255,255,255];base[-1,-1]=[16,32,64];a=Image.fromarray(base)
+alpha=np.full((H,W),255,np.uint8);alpha[5:70,10:50]=73;alpha[70:90,40:60]=0;alpha[-1,-1]=0;rgba=a.convert('RGBA');rgba.putalpha(Image.fromarray(alpha));gray=a.convert('L');la=gray.convert('LA');la.putalpha(Image.fromarray(alpha));palette=a.quantize(colors=8);pal_index=palette.getpixel((0,0));binary=gray.point(lambda v:255 if v>45 else 0,mode='1'); exif=Image.Exif();exif[274]=6
+files=[('rgb',a,'PNG',{}),('rgba',rgba,'PNG',{}),('la',la,'PNG',{}),('palette-key',palette,'PNG',{'transparency':pal_index}),('palette-table',palette,'PNG',{'transparency':bytes([0,127,255,255,255,255,255,255])}),('gray-key',gray,'PNG',{'transparency':int(gray.getpixel((0,0)))}),('rgb-key',a,'PNG',{'transparency':(45,67,123)}),('one-key',binary,'PNG',{'transparency':1}),('gray',gray,'PNG',{}),('palette',palette,'PNG',{}),('jpeg-exif',a,'JPEG',{'quality':91,'exif':exif.tobytes()}),('jpeg-gray',gray,'JPEG',{'quality':91}),('jpeg-cmyk',a.convert('CMYK'),'JPEG',{'quality':91}),('gray16',Image.fromarray(np.full((H,W),12345,np.uint16)),'PNG',{})]
+items=[];base_box=[2,3,160,101]
+for name,im,fmt,kw in files:
+ f=R/(name+('.jpg' if fmt=='JPEG' else '.png'));im.save(f,fmt,**kw);items.append({'id':name,'source':str(f.relative_to(root)),'sha':hashlib.sha256(f.read_bytes()).hexdigest(),'mode':im.mode,'format':fmt,'size':[W,H],'box':base_box,'expect':'unsupported_sample_depth' if name=='gray16' else 'unsupported_mode' if name=='jpeg-cmyk' else 'eligible'})
+# Actual previous synthetic malformed, raw precision, side/area/source bytes, format/animation, ordinary source.
+for name in ('area-over.png','side-over.png','bytes-over.png','extra-rgb16-header.png','extra-gif.gif','extra-apng.png','truncated.png','exact9m-a.png','old-cap-a.png'):
+ f=root/'roi4k-study/rasters'/name
+ if f.exists():items.append({'id':name,'source':str(f.relative_to(root)),'sha':hashlib.sha256(f.read_bytes()).hexdigest(),'prior':True})
+(P/'controls-freeze.json').write_text(json.dumps({'protocol':'Synthetic controls frozen before candidate-admission scratch evaluation. <9M PNG/JPEG recognized strict native RGB8 modes incl alpha/key, 1-bit and palette, native EXIF. Compare crop-first per-pixel composite against exact full-source native RGB8 policy. High-depth and CMYK large lane explicitly unsupported; <=4M old behavior not changed. Preserve malformed/oversize side/source byte/format/animation and caller-lowered Pillow cap. Check actual load_measured_source/image.load invocation, syntactic crop before opening input, ROI4M and full all-explicit batch≤8M before pixels, invalid/round-empty/out-of-bound crop. No new source or library code.','cases':items},indent=2)+'\n');print(hashlib.sha256((P/'controls-freeze.json').read_bytes()).hexdigest(),len(items))

@@ -280,7 +280,7 @@ def test_crop_rounding_one_pixel_and_zero_width(tmp_path):
 
 
 def test_crop_keeps_abstention_and_source_caps(tmp_path):
-    for size in [(4097, 1), (2001, 2000)]:
+    for size in [(4097, 1), (4000, 2251)]:
         p = save(tmp_path, Image.new("RGB", size, "white"))
         assert measure_color_regions(p, "#ffffff", crop=(0, 0, .001, 1)) == measure_color_regions(p, "#ffffff")
     p = tmp_path/"huge.bin"

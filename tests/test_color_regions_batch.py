@@ -85,9 +85,12 @@ def test_aggregate_and_later_physical_box_before_decode(tmp_path, monkeypatch):
 
 def test_original_caps_and_abstentions(tmp_path):
     q=[{"color":"#ff0000","crop":[0,0,.001,1]},{"color":"#ffffff"}]
-    for size in [(4097,1),(2001,2000)]:
+    for size in [(4097,1),(4000,2251)]:
         p=save(tmp_path,Image.new("RGB",size,"red"))
         assert measure_color_regions_batch(p,q)=={"results":[measure_color_regions(p,**x) for x in q]}
+    p=save(tmp_path,Image.new("RGB",(2001,2000),"red"))
+    assert measure_color_regions(p,**q[0])["status"]=="measured"
+    assert all(r["reason"]=="input_cap" for r in measure_color_regions_batch(p,q)["results"])
     large=tmp_path/"bytes.bin"
     with large.open("wb") as f:f.truncate(32*1024*1024+1)
     assert measure_color_regions_batch(large,q)=={"results":[measure_color_regions(large,**x) for x in q]}

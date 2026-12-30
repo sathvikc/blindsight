@@ -31,7 +31,7 @@ For example, two points with groups 1 and 1 are connected by some path of matchi
 
 ## Source and work limits
 
-Same [native RGB8 source policy and limits as color regions](color-regions.md#what-the-result-means): local still PNG/JPEG/GIF/WebP, 32 MiB, 4,096 pixels per side, 4 million raster pixels. Alpha is composited on white, opaque grayscale PNG16 uses the established RGB8 reduction; no ICC conversion, EXIF rotation or resampling. This does not measure native 16-bit sample equality.
+Same [native RGB8 policy and ordinary source limits as color regions](color-regions.md#what-the-result-means): local still PNG/JPEG/GIF/WebP, 32 MiB, 4,096 pixels per side, 4 million pixels in the full original raster. The larger explicit-crop allowance does not apply to connectivity; a derivative crop cannot establish connectivity across its original source. Alpha is composited on white, opaque grayscale PNG16 uses the established RGB8 reduction; no ICC conversion, EXIF rotation or resampling. This does not measure native 16-bit sample equality.
 
 The query labels the matching mask once, then measures at most 32 touched groups with a reused one-byte-per-pixel scratch mask. The label map is four bytes per pixel. Those account for the explicit arrays, not total decoder memory or execution time. No whole-image label map is returned.
 

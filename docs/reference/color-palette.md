@@ -17,7 +17,7 @@ blindsight chart.png --measure-color-palette --palette-limit 16 --crop 0.7 0.1 0
 
 MCP: call `measure_color_palette` with `source: "chart.png"`, optional `limit`, optional `crop` (four normalized native edges), and `format: "json"`.
 
-Once a color is known, use [color regions](color-regions.md), [color runs](color-runs.md) or [color connectivity](color-connectivity.md) to check where it occurs. Its frequency alone does not establish ownership or foreground/background meaning.
+Once a color is known, use [color regions](color-regions.md), [color runs](color-runs.md) or [color connectivity](color-connectivity.md) to check where it occurs. For a larger source, only the explicit-crop color region, palette and all-explicit region batch methods have the wider source allowance. Its frequency alone does not establish ownership or foreground/background meaning.
 
 ## Read the result
 
@@ -31,7 +31,7 @@ A photo can have hundreds of thousands of distinct RGB values. In a tested fruit
 
 ## Scope
 
-The same [native decoded-color policy and limits](color-regions.md#what-the-result-means) apply: local still PNG/JPEG/GIF/WebP, up to 32 MiB, 4,096 pixels per side, and 4 million raster pixels. Alpha is composited on white, including keyed/palette alpha. Opaque grayscale PNG16 is reduced to RGB8 using the existing policy; original 16-bit samples are not counted. No automatic EXIF rotation, ICC conversion, resampling or inferred canvas removal.
+The same [native decoded-color policy and limits](color-regions.md#what-the-result-means) apply: local still PNG/JPEG/GIF/WebP, up to 32 MiB, 4,096 pixels per side, and 4 million raster pixels by default. An explicit crop of a supported native RGB8 PNG/JPEG admits an original up to 9 million pixels and a measured crop up to 4 million pixels (the original fully decodes); other source formats/high-depth and full queries keep the prior cap. Alpha is composited on white, including keyed/palette alpha. Opaque grayscale PNG16 is reduced to RGB8 using the existing policy; original 16-bit samples are not counted. No automatic EXIF rotation, ICC conversion, resampling or inferred canvas removal.
 
 The palette examines bounded native raster samples. It keeps a packed four-byte-per-pixel array, exact frequency arrays bounded by the number of raster pixels, and a bounded result. The caps do not guarantee a total decoder memory or elapsed time. A direct local NumPy RGB histogram can answer the same question.
 

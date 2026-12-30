@@ -74,7 +74,8 @@ def measure_color_palette(source: str | PathLike[str], *,
     if crop is not None:
         crop = validate_crop(crop)
     size, rgb, reason, box = _native._load_native_rgb(
-        source, preflight=lambda w, h: _native._crop_box(crop, w, h) if crop is not None else None)
+        source, large_crop=crop,
+        preflight=lambda w, h: _native._crop_box(crop, w, h) if crop is not None else None)
     base = {"limit": limit, "color_space": "decoded-rgb8", "alpha_canvas": "#ffffff",
             "coordinate_frame": "decoded-image-pixel-edges", "exif_applied": False,
             "image_size": list(size) if size is not None else None}
@@ -85,7 +86,7 @@ def measure_color_palette(source: str | PathLike[str], *,
     if box is not None:
         w, h = size
         x0, y0, x1, y1 = box
-        rgb = rgb[y0:y1, x0:x1]
+        rgb = _native._crop_view(rgb, box)
         base["image_size"] = [x1-x0, y1-y0]
         base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
         base["region"] = {"original_width": w, "original_height": h, "box_pixels": list(box)}
@@ -96,6 +97,8 @@ def render_color_palette(result: dict[str, Any]) -> str:
     lines = ["=== EXACT COLOR PALETTE ===", f"status: {result['status']}"]
     if result["status"] == "abstain":
         lines.append("reason: " + result["reason"])
+        if result["reason"] == "crop_cap":
+            lines.append("Choose a smaller region of at most 4,000,000 pixels.")
     else:
         if "region" in result:
             r = result["region"]

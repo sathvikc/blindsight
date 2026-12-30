@@ -117,7 +117,7 @@ def test_native_abstain_no_inventory(tmp_path,name):
     elif name=="bytes.png":
         with p.open("wb") as fh:fh.truncate(32*1024*1024+1)
     else:
-        size=(4097,1) if name=="oversize.png" else (2001,2000) if name=="area.png" else (3,3)
+        size=(4097,1) if name=="oversize.png" else (4000,2251) if name=="area.png" else (3,3)
         Image.new("RGB",size,"red").save(p)
     out=measure_color_palette(p,crop=[0,0,.5,.5])
     assert out["status"]=="abstain" and out["colors"]==[] and not out["colors_complete"]

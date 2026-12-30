@@ -7,10 +7,10 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-from PIL import Image
+from PIL import Image, JpegImagePlugin, PngImagePlugin
 
 from .animation import animation_abstention_reason
-from .context import gray16_png_rgb, has_alpha_data, load_measured_source, visual_rgba
+from .context import gray16_png_rgb, has_alpha_data, load_measured_source, png_sample_fields, visual_rgba
 from .crop_extraction import SourceError, resolve_crop_box, validate_crop
 
 try:
@@ -20,11 +20,13 @@ except ImportError:  # preserve other descriptors when OpenCV is unavailable
 
 _MAX_SIDE = 4096
 _MAX_PIXELS = 4_000_000
+_MAX_RGB8_CROP_SOURCE_PIXELS = 9_000_000
 _MAX_SOURCE_BYTES = 32 * 1024 * 1024
 _MAX_REGIONS = 128
 _MAX_BATCH_QUERIES = 8
 _MAX_BATCH_PIXELS = 8_000_000
 _FORMATS = {"PNG", "JPEG", "GIF", "WEBP"}
+_RGB8_SOURCE_MODES = {"1", "L", "LA", "P", "RGB", "RGBA"}
 
 
 def _options(color: str, tolerance: int, min_pixels: int) -> tuple[str, tuple[int, int, int]]:
@@ -137,12 +139,84 @@ def _native_header_reason(image, *, max_pixels=None):
     return animation_abstention_reason(image)
 
 
-def _load_native_rgb(source, *, batch_crops=None, preflight=None):
+def _native_rgb8_sample_reason(image):
+    """Check lossless-to-RGB8 native samples without deciding alpha policy."""
+    if image.format == "PNG":
+        depth, color_type = png_sample_fields(image, purpose="sample depth")
+        allowed = {0: (1, 2, 4, 8), 2: (8,), 3: (1, 2, 4, 8), 4: (8,), 6: (8,)}
+        if depth not in allowed.get(color_type, ()):
+            return "unsupported_sample_depth"
+    if image.format == "JPEG" and getattr(image, "bits", None) != 8:
+        return "unsupported_sample_depth"
+    if image.mode not in _RGB8_SOURCE_MODES:
+        return "unsupported_mode"
+    return None
+
+
+def _large_crop_rgb(image, box, gray_key, alpha):
+    """Copy one independent RGB8 ROI using the existing white matte."""
+    local = image.crop(box)
+    if alpha:
+        rgba = visual_rgba(local, gray_key)
+        visual = Image.new("RGB", local.size, "white")
+        visual.paste(rgba, mask=rgba.getchannel("A"))
+    else:
+        visual = local if local.mode == "RGB" else local.convert("RGB")
+    return np.asarray(visual)
+
+
+def _large_crop_arrays(image, size, crops, *, batch):
+    """Decode/validate one bounded original, retain only requested RGB8 ROIs."""
+    if getattr(image, "custom_mimetype", None) == "image/apng":
+        return size, None, "animated_image", None
+    reason = _native_rgb8_sample_reason(image)
+    if reason is not None:
+        return size, None, reason, None
+    w, h = size
+    boxes = [_crop_box(crop, w, h) for crop in crops]
+    areas = []
+    for x0, y0, x1, y1 in boxes:
+        if not (0 <= x0 < x1 <= w and 0 <= y0 < y1 <= h):
+            raise ValueError("crop box lies outside native source bounds")
+        areas.append((x1-x0)*(y1-y0))
+    if any(area > _MAX_PIXELS for area in areas):
+        return size, None, "crop_cap", None
+    # Count requested visits, not distinct boxes: repeated queries cost work.
+    if sum(areas) > _MAX_BATCH_PIXELS:
+        raise ValueError(f"batch exceeds {_MAX_BATCH_PIXELS} measured pixels")
+    gray_key, _, frame_scope = load_measured_source(image, coordinate_frame="native")
+    if frame_scope is not None:
+        return size, None, "animated_image", None
+    if image.size != size:
+        return size, None, "decoded_size_changed", None
+    if image.mode not in _RGB8_SOURCE_MODES:
+        return size, None, "unsupported_mode", None
+    alpha = has_alpha_data(image)
+    arrays = {}
+    # Full-source metadata/decoder checks already ran. White matte is
+    # pointwise, so a fresh crop can be composited without a full RGB copy.
+    # Pillow's array interface snapshots bytes independent of the decoder.
+    for box in dict.fromkeys(boxes):
+        arrays[box] = _large_crop_rgb(image, box, gray_key, alpha)
+    # A Pillow context manager closes the file, not the decoded pixel core.
+    # Only bounded independent ROI arrays should remain during measurement.
+    image.close()
+    return size, arrays, None, boxes if batch else boxes[0]
+
+
+def _crop_view(rgb, box):
+    if isinstance(rgb, dict):
+        return rgb[box]
+    x0, y0, x1, y1 = box
+    return rgb[y0:y1, x0:x1]
+
+
+def _load_native_rgb(source, *, batch_crops=None, preflight=None, large_crop=None):
     """One source snapshot; preflight batch geometry before loading pixels.
 
-    Return source dimensions, the native visual RGB array, an abstention
-    reason, and any preflighted geometry. The single query deliberately
-    resolves its crop after decoding, as before.
+    Return dimensions, a native RGB array (or bounded large-source ROI
+    arrays), abstention reason and preflighted geometry. Ordinary single
+    queries still resolve their crop after decoding.
     """
     if cv2 is None:
         raise RuntimeError("color-region query requires OpenCV")
@@ -151,9 +225,14 @@ def _load_native_rgb(source, *, batch_crops=None, preflight=None):
         return None, None, "source_bytes_cap", None
     with Image.open(file) as im:
         w, h = size = im.size
-        reason = _native_header_reason(im)
+        crops = batch_crops if batch_crops is not None else [large_crop] if large_crop is not None else []
+        large_roi = (w*h > _MAX_PIXELS and bool(crops) and all(crop is not None for crop in crops)
+                     and type(im) in (JpegImagePlugin.JpegImageFile, PngImagePlugin.PngImageFile))
+        reason = _native_header_reason(im, max_pixels=_MAX_RGB8_CROP_SOURCE_PIXELS if large_roi else None)
         if reason is not None:
             return size, None, reason, None
+        if large_roi:
+            return _large_crop_arrays(im, size, crops, batch=batch_crops is not None)
         boxes = None
         if batch_crops is not None:
             boxes = [_crop_box(crop, w, h) if crop is not None else None
@@ -188,7 +267,7 @@ def _query_result(base, channels, size, rgb, reason, box):
     if box is not None:
         w, h = size
         x0, y0, x1, y1 = box
-        rgb = rgb[y0:y1, x0:x1]
+        rgb = _crop_view(rgb, box)
         base["image_size"] = [x1-x0, y1-y0]
         base["coordinate_frame"] = "crop-local-decoded-image-pixel-edges"
         base["region"] = {"original_width": w, "original_height": h,
@@ -208,13 +287,16 @@ def measure_color_regions(source: str | PathLike[str], color: str, *,
     objects. Min size filters only the list; a cap withholds every box but
     retains exact occupancy and component counts. Optional crop edges are
     normalized to the native decoded source; geometry and fraction are local
-    to the rounded pixel box. Original source limits still apply.
+    to the rounded pixel box. Explicit native RGB8 PNG/JPEG crops can use
+    originals up to 9M pixels and at most 4M measured pixels. Full originals
+    still decode and other source limits remain unchanged.
     """
     color, channels = _options(color, tolerance, min_pixels)
     if crop is not None:
         crop = validate_crop(crop)
-    size, rgb, reason, _ = _load_native_rgb(source)
-    box = _crop_box(crop, *size) if reason is None and crop is not None else None
+    size, rgb, reason, box = _load_native_rgb(source, large_crop=crop)
+    if box is None and reason is None and crop is not None:
+        box = _crop_box(crop, *size)
     return _query_result(_query_base(color, tolerance, min_pixels), channels,
                          size, rgb, reason, box)
 
@@ -242,7 +324,8 @@ def measure_color_regions_batch(source: str | PathLike[str],
 
     Omit optional fields to use the single-query defaults. Aggregate work
     is limited to eight million measured pixel visits (overlap counts
-    again). Original source caps apply. A source abstention is returned
+    again). A larger eligible PNG/JPEG source requires every query to have
+    an explicit crop of at most 4M pixels. A source abstention is returned
     for each query; invalid options or other errors return no partial batch.
     No source data is cached between calls.
     """
@@ -261,6 +344,8 @@ def render_color_regions(result: dict[str, Any]) -> str:
              f"status: {result['status']}"]
     if result["status"] == "abstain":
         lines.append("reason: " + result["reason"])
+        if result["reason"] == "crop_cap":
+            lines.append("Choose a smaller region of at most 4,000,000 pixels.")
     else:
         if "region" in result:
             region = result["region"]

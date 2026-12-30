@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.47.0] — Unreleased
+
+### Added
+
+- Measure explicit native color regions and palettes in eligible RGB8 PNG/JPEG originals up to 9 million pixels, with at most 4 million pixels per crop. A larger-source color batch needs an explicit crop in every query and keeps its 8 million aggregate measured-pixel cap. Source metadata and original native crop edges are retained; transparency uses the existing white matte. Full-source, run and connectivity limits remain unchanged.
+
 ## [0.46.2] — Unreleased
 
 ### Changed

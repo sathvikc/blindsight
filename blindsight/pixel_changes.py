@@ -16,10 +16,10 @@ from .crop_extraction import validate_crop
 
 # Lossless expansion to RGB8 is supported; CMYK, high-depth and unusual
 # associated-alpha modes are not implicitly converted into this contract.
-_MODES = {"1", "L", "LA", "P", "RGB", "RGBA"}
+_MODES = color_regions._RGB8_SOURCE_MODES
 _GRAY16_MODES = {"I", "I;16", "I;16L", "I;16B", "I;16N"}
 SAMPLE_MODES = ("rgb8", "gray16")
-_MAX_RGB8_CROP_SOURCE_PIXELS = 9_000_000
+_MAX_RGB8_CROP_SOURCE_PIXELS = color_regions._MAX_RGB8_CROP_SOURCE_PIXELS
 
 
 def _header_reason(image, sample_mode="rgb8", *, large_crop=False):
@@ -35,16 +35,7 @@ def _header_reason(image, sample_mode="rgb8", *, large_crop=False):
         if image.mode not in _GRAY16_MODES:
             return "unsupported_mode"
         return None
-    if image.format == "PNG":
-        depth, color_type = png_sample_fields(image, purpose="sample depth")
-        allowed = {0: (1, 2, 4, 8), 2: (8,), 3: (1, 2, 4, 8), 4: (8,), 6: (8,)}
-        if depth not in allowed.get(color_type, ()):
-            return "unsupported_sample_depth"
-    if image.format == "JPEG" and getattr(image, "bits", None) != 8:
-        return "unsupported_sample_depth"
-    if image.mode not in _MODES:
-        return "unsupported_mode"
-    return None
+    return color_regions._native_rgb8_sample_reason(image)
 
 
 def _opaque_rgb(image, size, *, box=None):
