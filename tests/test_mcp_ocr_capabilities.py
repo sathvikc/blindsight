@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import io
 import json
+import sys
 import types
 
 import pytest
@@ -32,9 +33,17 @@ def row(text, module):
 def test_missing_python_wrapper_is_not_a_missing_system_binary(monkeypatch):
     monkeypatch.setattr(ocr, "pytesseract", None)
     [cap] = exchange(("capabilities", {}))
-    assert "blindsight[ocr]" in row(cap, "ocr") and "UNAVAILABLE" in row(cap, "ocr")
+    assert "ocr extra from this project's checkout or a trusted local wheel" in row(cap, "ocr") and "UNAVAILABLE" in row(cap, "ocr")
     assert "needs the tesseract binary" not in row(cap, "ocr").lower()
     assert "grid geometry" in row(cap, "tables") and "available" in row(cap, "tables")
+
+
+def test_missing_zxing_has_qualified_local_install_hint(monkeypatch):
+    monkeypatch.setitem(sys.modules, "zxingcpp", None)
+    [cap] = exchange(("capabilities", {}))
+    notice = row(cap, "codes")
+    assert "codes extra from this project's checkout or a trusted local wheel" in notice
+    assert "opencv default" in notice and "blindsight[" not in notice
 
 
 def test_version_probe_error_does_not_assert_binary_is_missing(monkeypatch):

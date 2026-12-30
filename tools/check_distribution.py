@@ -172,6 +172,26 @@ def main():
                 "Installed unavailable OCR query entrypoints disagree.")
         require(text_api["status"] == "ocr_unavailable" and "observed_match_count" not in text_api,
                 "Missing OCR must not report absence.")
+        def qualified_hint(text, extra):
+            # The distribution name on PyPI belongs to an unrelated project.
+            # Check the user's installation guidance, not just unavailability.
+            wording = " ".join(text.split()).lower()
+            require(f"{extra} extra from this project's checkout or a trusted local wheel" in wording
+                    and "blindsight[" not in wording, f"Unqualified {extra} installation hint: {text}")
+        qualified_hint(text_api["reason"], "ocr")
+        require("system Tesseract" in text_api["reason"], "Missing the separate Tesseract requirement.")
+        queries = ["known words", "missing words"]
+        batch_api = blindsight.locate_text_batch(file, queries)
+        batch_cli = json.loads(run("blindsight", [str(file), "--locate-texts", json.dumps(queries), "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "locate_text_batch", "arguments": {"source": str(file), "queries": queries, "format": "json"}}}
+        batch_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not batch_reply["isError"] and batch_api == batch_cli == batch_reply["structuredContent"],
+                "Installed unavailable OCR batch entrypoints disagree.")
+        for result in batch_api["results"]:
+            require(result["status"] == "ocr_unavailable" and "observed_match_count" not in result,
+                    "Missing OCR batch must not report absence.")
+            qualified_hint(result["reason"], "ocr")
         changed = file.parent / "changed.png"
         with Image.open(file) as original:
             original.putpixel((3, 2), (100, 120, 141))
@@ -224,6 +244,37 @@ def main():
             result = modules[key]
             require(result["available"] is False and result["data"] == {} and hint in result["note"],
                     f"The missing {key} reader did not return an explicit availability notice.")
+        qualified_hint(modules["codes"]["note"], "codes")
+        qualified_hint(run("blindsight", ["--help"]), "codes")
+
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/list"}
+        listed = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        for name in ("describe_image", "inspect_region"):
+            tool = next(t for t in listed["tools"] if t["name"] == name)
+            qualified_hint(tool["inputSchema"]["properties"]["codes_backend"]["description"], "codes")
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "capabilities", "arguments": {}}}
+        cap = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not cap["isError"], "Installed capabilities failed.")
+        qualified_hint(cap["content"][0]["text"], "ocr")
+        qualified_hint(cap["content"][0]["text"], "codes")
+        require("UNAVAILABLE" in next(row for row in cap["content"][0]["text"].splitlines()
+                                      if row.strip().startswith("ocr ")),
+                "Missing reader must remain unavailable in capabilities.")
+
+        crop_missing = blindsight.extract(str(file), modules=readers, codes_backend="zxing", crop=box).to_json()
+        crop_missing_cli = json.loads(run("blindsight", [str(file), "-m", ",".join(readers),
+                                                        "--codes-backend", "zxing", "--crop",
+                                                        *map(str, box), "-f", "json"]))
+        requests[-1] = {"jsonrpc": "2.0", "id": 2, "method": "tools/call", "params": {
+            "name": "inspect_region", "arguments": {"source": str(file), "modules": readers,
+                "codes_backend": "zxing", "format": "json", **dict(zip(("x0","y0","x1","y1"), box))}}}
+        crop_missing_reply = json.loads(run("blindsight-mcp", stdin="".join(json.dumps(q) + "\n" for q in requests)).splitlines()[-1])["result"]
+        require(not crop_missing_reply["isError"] and crop_missing == crop_missing_cli == crop_missing_reply["structuredContent"],
+                "Installed optional-reader crop entrypoints disagree.")
+        require(crop_missing["modules"]["stats"] == local["modules"]["stats"],
+                "Missing optional readers changed cropped pixel evidence.")
+        qualified_hint(crop_missing["modules"]["codes"]["note"], "codes")
     print(f"Blindsight {version}: {len(payload)} package files; wheel, sdist, Python, CLI and MCP checks passed.")
 
 

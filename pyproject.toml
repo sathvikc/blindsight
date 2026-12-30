@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "blindsight"
-version = "0.48.0"
+version = "0.48.1"
 description = "Measure image colors and regions, compare screenshots, and read printed text locally with optional OCR."
 readme = "README.md"
 requires-python = ">=3.10"

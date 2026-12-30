@@ -17,6 +17,7 @@ from ..context import ImageContext, ModuleUnavailable
 NAME = "codes"
 TITLE = "Codes"
 BACKENDS = ("opencv", "zxing")
+INSTALL_EXTRA = "codes extra from this project's checkout or a trusted local wheel"
 
 try:
     import cv2
@@ -257,7 +258,7 @@ def _zxing(gray) -> Reading:
     try:
         import zxingcpp as zx
     except ImportError as exc:
-        raise ModuleUnavailable("ZXing unavailable. Install blindsight[codes]") from exc
+        raise ModuleUnavailable(f"ZXing unavailable. Install the {INSTALL_EXTRA}.") from exc
 
     formats = [zx.BarcodeFormat.QRCode, zx.BarcodeFormat.EAN13, zx.BarcodeFormat.Code128]
     symbols = zx.read_barcodes(gray, formats=formats, return_errors=True,

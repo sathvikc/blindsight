@@ -114,7 +114,7 @@ def test_missing_ocr_reader_retains_requested_provenance_without_preflight(contr
     r = locate_text(path, "Anchor", ocr_language="spa")
     jsonschema.validate(r, OUTPUT_SCHEMAS["locate_text"])
     assert r["status"] == "ocr_unavailable" and r["ocr_language"] == "spa"
-    assert "install blindsight[ocr]" in r["reason"] and "observed_match_count" not in r
+    assert "ocr extra from this project's checkout or a trusted local wheel" in r["reason"] and "observed_match_count" not in r
     assert not calls["init"] and not calls["ocr"]
 
 

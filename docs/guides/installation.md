@@ -16,7 +16,7 @@ If the loader reports a different missing shared library, install its distributi
 
 After installing in your chosen environment, check `python -c "import cv2; print(cv2.__version__)"` and `python -m pip check`. Keep only one OpenCV distribution in that environment. The [OpenCV maintainers](https://pypi.org/project/opencv-python/) warn that the GUI, headless and contrib packages share the `cv2` namespace. Do not add headless OpenCV alongside the current dependency or replace it manually; the current package metadata requires `opencv-python`. Use a fresh virtualenv or pipx environment if another application needs a different OpenCV variant.
 
-There are three install paths — pick based on what you need:
+There are three install paths — pick based on what you need. For a wheel you built from this checkout, use the actual local wheel path instead of a registry name. Extras work the same way, for example `python -m pip install "/path/to/blindsight-0.48.1-py3-none-any.whl[ocr,codes]"`. Replace the filename with your built wheel.
 
 ## Run it from anywhere (recommended for just using the CLI)
 

@@ -93,7 +93,7 @@ def _build_parser() -> argparse.ArgumentParser:
                              "(diagram, containment, scoped_diagram, page_outline, control_marks and indexed_color require explicit selection; add --enable-plugins for third-party modules)")
     parser.add_argument("--max-chars", type=int, help="optional text output character budget (whole sections only)")
     parser.add_argument("--codes-backend", choices=codes.BACKENDS, default="opencv",
-                        help="decoder for codes (zxing requires blindsight[codes])")
+                        help=f"decoder for codes (zxing requires the {codes.INSTALL_EXTRA})")
     parser.add_argument("--ocr-word-limit", type=int, default=None,
                         help=f"maximum OCR word centers in JSON ({DEFAULT_OCR_WORD_LIMIT}–{MAX_OCR_WORD_LIMIT})")
     parser.add_argument("--frame-index", type=int, default=0,

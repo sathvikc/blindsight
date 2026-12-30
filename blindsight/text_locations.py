@@ -10,7 +10,7 @@ from typing import Any
 from .context import MAX_OCR_WORD_LIMIT
 from .diagram_words import _extent
 from .extractor import SelectionError, extract, _extract_with_runner, extract_selected, validate_ocr_language
-from .modules.ocr import _LANGUAGE_INIT_UNVERIFIED
+from .modules.ocr import _LANGUAGE_INIT_UNVERIFIED, INSTALL_EXTRA
 
 MAX_QUERY_CHARS = 512
 MAX_QUERY_WORDS = 32
@@ -171,7 +171,7 @@ def project_text_locations(descriptor, tokens: tuple[str, ...], match_limit: int
         # Do not echo arbitrary OCR exception text in a query-specific result.
         reason = "OCR unavailable or failed; check OCR installation and source"
         if ocr is not None and ocr.note == "pytesseract is not installed (pip install pytesseract)":
-            reason = "OCR unavailable: install blindsight[ocr] and system Tesseract"
+            reason = f"OCR unavailable: install the {INSTALL_EXTRA} and system Tesseract"
         elif ocr is not None and isinstance(ocr.note, str) and ocr.note.startswith("tesseract binary not available:"):
             reason = "OCR unavailable: check system Tesseract installation and PATH"
         elif ocr is not None and ocr_language is not None and ocr.note == _LANGUAGE_INIT_UNVERIFIED:

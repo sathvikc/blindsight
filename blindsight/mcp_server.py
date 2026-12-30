@@ -48,7 +48,7 @@ from .color_palette import DEFAULT_COLOR_LIMIT, MAX_COLOR_LIMIT, measure_color_p
 from .region_mapping import DIRECTIONS, map_region, render_region_mapping
 from .region_retention import measure_region_retention, render_region_retention
 from .modules import codes, load_registry
-from .modules.ocr import ORDER_NOTICE
+from .modules.ocr import ORDER_NOTICE, INSTALL_EXTRA as OCR_INSTALL_EXTRA
 from .mcp_schemas import OUTPUT_SCHEMAS
 
 # Only 2025-06-18 supports native structured tool results. Unknown
@@ -147,7 +147,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "ocr_order": _OCR_ORDER_PROP,
                 "codes_backend": {
                     "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
-                    "description": "Reader for codes. zxing requires blindsight[codes].",
+                    "description": f"Reader for codes. zxing requires the {codes.INSTALL_EXTRA}.",
                 },
                 "modules": {
                     "minItems": 1,
@@ -282,7 +282,7 @@ _TOOLS: list[dict[str, Any]] = [
                 "max_chars": _BUDGET_PROP,
                 "codes_backend": {
                     "type": "string", "enum": list(codes.BACKENDS), "default": "opencv",
-                    "description": "Reader for codes. zxing requires blindsight[codes].",
+                    "description": f"Reader for codes. zxing requires the {codes.INSTALL_EXTRA}.",
                 },
                 "modules": {
                     "minItems": 1,
@@ -952,14 +952,14 @@ def _probe_module(module) -> tuple[bool, str]:
     if module.NAME == "codes":
         from importlib.util import find_spec
 
-        extra = "installed" if find_spec("zxingcpp") else "needs blindsight[codes]"
+        extra = "installed" if find_spec("zxingcpp") else f"needs the {codes.INSTALL_EXTRA}"
         return codes.cv2 is not None, f"opencv default, optional zxing {extra}"
     if module.NAME == "ocr":
         # Use the same wrapper the extractor actually loaded. A binary cannot
         # make OCR available if its optional Python dependency failed to import.
         reader = module.pytesseract
         if reader is None:
-            return False, "Python OCR support unavailable; install or check blindsight[ocr]"
+            return False, f"Python OCR support unavailable; install or check the {OCR_INSTALL_EXTRA}"
         try:
             version = reader.get_tesseract_version()
         except reader.TesseractNotFoundError:

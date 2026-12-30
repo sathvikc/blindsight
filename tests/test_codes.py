@@ -99,7 +99,7 @@ def test_zxing_absent_no_fallback(monkeypatch):
     desc = extract(QR, ["stats", "codes"], codes_backend="zxing")
     assert desc.get("stats").available
     assert not desc.get("codes").available
-    assert "blindsight[codes]" in desc.get("codes").note
+    assert "codes extra from this project's checkout or a trusted local wheel" in desc.get("codes").note
     assert extract(QR, ["codes"]).get("codes").data["backend"] == "opencv"
 
 

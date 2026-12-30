@@ -29,6 +29,7 @@ from ..geometry import region_name
 
 NAME = "ocr"
 TITLE = "OCR"
+INSTALL_EXTRA = "ocr extra from this project's checkout or a trusted local wheel"
 ORDER_NOTICE = "reading order: Tesseract engine sequence (not verified human order)"
 
 _LOW_CONF = 75.0   # below this mean confidence, candidate passes are attempted

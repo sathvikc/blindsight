@@ -2,7 +2,7 @@
 
 Use `locate_text` when you already know the words you want to find. For example, a screenshot may have three labels that say “Help center access.” This returns the observed candidates and their word boxes, without sending back the rest of the screenshot's recognized text.
 
-Install `blindsight[ocr]` and system Tesseract first.
+From this project's source checkout, run `python -m pip install ".[ocr]"` in the environment that runs Blindsight. Install system Tesseract separately. See [installation](../guides/installation.md) for local wheels and system requirements.
 
 ```python
 from blindsight import locate_text
