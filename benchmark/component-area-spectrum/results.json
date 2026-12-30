@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "dots-1024",
+    "components": 1000,
+    "matching_pixels": 19562,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        1000,
+        19562
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [
+      [
+        222,
+        11,
+        227,
+        16,
+        21
+      ],
+      [
+        304,
+        20,
+        309,
+        25,
+        21
+      ],
+      [
+        344,
+        31,
+        349,
+        36,
+        21
+      ],
+      [
+        260,
+        34,
+        265,
+        39,
+        21
+      ],
+      [
+        361,
+        37,
+        366,
+        42,
+        21
+      ],
+      [
+        321,
+        46,
+        326,
+        51,
+        21
+      ],
+      [
+        201,
+        60,
+        206,
+        65,
+        21
+      ],
+      [
+        105,
+        70,
+        110,
+        75,
+        21
+      ]
+    ],
+    "baseline_counts": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      0,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": false,
+    "baseline_requests": 2,
+    "baseline_json_bytes": 3251,
+    "compact_bytes": 319,
+    "direct_seconds": 0.06888313600001084,
+    "baseline_seconds": 0.06794199000000845
+  },
+  {
+    "id": "dots-256",
+    "components": 62,
+    "matching_pixels": 62,
+    "bins": [
+      [
+        1,
+        2,
+        62,
+        62
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [
+      [
+        72,
+        4,
+        73,
+        5,
+        1
+      ],
+      [
+        51,
+        11,
+        52,
+        12,
+        1
+      ],
+      [
+        76,
+        15,
+        77,
+        16,
+        1
+      ],
+      [
+        95,
+        24,
+        96,
+        25,
+        1
+      ],
+      [
+        60,
+        29,
+        61,
+        30,
+        1
+      ],
+      [
+        110,
+        31,
+        111,
+        32,
+        1
+      ],
+      [
+        101,
+        32,
+        102,
+        33,
+        1
+      ],
+      [
+        115,
+        34,
+        116,
+        35,
+        1
+      ]
+    ],
+    "baseline_counts": [
+      62,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 8487,
+    "compact_bytes": 289,
+    "direct_seconds": 0.004137464999985241,
+    "baseline_seconds": 0.003411373000005824
+  },
+  {
+    "id": "scatter-1728",
+    "components": 11,
+    "matching_pixels": 2673,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        11,
+        2673
+      ]
+    ],
+    "largest": [
+      [
+        775,
+        225,
+        797,
+        247,
+        253
+      ],
+      [
+        1409,
+        58,
+        1431,
+        79,
+        242
+      ],
+      [
+        902,
+        113,
+        924,
+        134,
+        242
+      ],
+      [
+        1536,
+        113,
+        1558,
+        134,
+        242
+      ],
+      [
+        1029,
+        155,
+        1051,
+        176,
+        242
+      ],
+      [
+        1283,
+        174,
+        1304,
+        196,
+        242
+      ],
+      [
+        1156,
+        208,
+        1177,
+        230,
+        242
+      ],
+      [
+        522,
+        304,
+        543,
+        326,
+        242
+      ]
+    ],
+    "baseline_counts": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 2,
+    "baseline_json_bytes": 14550,
+    "compact_bytes": 345,
+    "direct_seconds": 0.09346718700001588,
+    "baseline_seconds": 0.20672699600001465
+  },
+  {
+    "id": "unifont-0000",
+    "components": 3775,
+    "matching_pixels": 23572,
+    "bins": [
+      [
+        1,
+        2,
+        1475,
+        1475
+      ],
+      [
+        2,
+        4,
+        167,
+        337
+      ],
+      [
+        4,
+        8,
+        1442,
+        8579
+      ],
+      [
+        8,
+        16,
+        199,
+        2387
+      ],
+      [
+        16,
+        32,
+        489,
+        10687
+      ],
+      [
+        32,
+        64,
+        3,
+        107
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [
+      [
+        372,
+        491,
+        380,
+        501,
+        38
+      ],
+      [
+        405,
+        235,
+        412,
+        246,
+        37
+      ],
+      [
+        469,
+        298,
+        475,
+        310,
+        32
+      ],
+      [
+        437,
+        235,
+        444,
+        245,
+        31
+      ],
+      [
+        181,
+        43,
+        187,
+        53,
+        30
+      ],
+      [
+        213,
+        75,
+        220,
+        86,
+        30
+      ],
+      [
+        421,
+        12,
+        427,
+        22,
+        29
+      ],
+      [
+        533,
+        41,
+        539,
+        53,
+        29
+      ]
+    ],
+    "baseline_counts": [
+      3775,
+      2300,
+      2133,
+      691,
+      492,
+      3,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 4,
+    "baseline_top8_recoverable": false,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 3594,
+    "compact_bytes": 349,
+    "direct_seconds": 0.013833700000020599,
+    "baseline_seconds": 0.01358349799997427
+  },
+  {
+    "id": "unifont-0004",
+    "components": 2122,
+    "matching_pixels": 21921,
+    "bins": [
+      [
+        1,
+        2,
+        42,
+        42
+      ],
+      [
+        2,
+        4,
+        64,
+        142
+      ],
+      [
+        4,
+        8,
+        1396,
+        8324
+      ],
+      [
+        8,
+        16,
+        53,
+        676
+      ],
+      [
+        16,
+        32,
+        559,
+        12465
+      ],
+      [
+        32,
+        64,
+        8,
+        272
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [
+      [
+        245,
+        427,
+        252,
+        437,
+        39
+      ],
+      [
+        116,
+        331,
+        124,
+        343,
+        37
+      ],
+      [
+        117,
+        299,
+        124,
+        309,
+        34
+      ],
+      [
+        181,
+        170,
+        188,
+        183,
+        33
+      ],
+      [
+        277,
+        299,
+        284,
+        311,
+        33
+      ],
+      [
+        341,
+        235,
+        348,
+        247,
+        32
+      ],
+      [
+        373,
+        298,
+        379,
+        310,
+        32
+      ],
+      [
+        245,
+        461,
+        252,
+        469,
+        32
+      ]
+    ],
+    "baseline_counts": [
+      2122,
+      2080,
+      2016,
+      620,
+      567,
+      8,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 4,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 4207,
+    "compact_bytes": 350,
+    "direct_seconds": 0.01429298599998674,
+    "baseline_seconds": 0.014093376000005264
+  },
+  {
+    "id": "vega-labeled",
+    "components": 0,
+    "matching_pixels": 0,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [],
+    "baseline_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 2798,
+    "compact_bytes": 154,
+    "direct_seconds": 0.007226313000018081,
+    "baseline_seconds": 0.004994295000017246
+  },
+  {
+    "id": "mask-0",
+    "components": 95,
+    "matching_pixels": 63700,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        4,
+        420
+      ],
+      [
+        128,
+        4000001,
+        91,
+        63280
+      ]
+    ],
+    "largest": [
+      [
+        17,
+        66,
+        66,
+        108,
+        1442
+      ],
+      [
+        208,
+        348,
+        248,
+        391,
+        1308
+      ],
+      [
+        119,
+        404,
+        156,
+        450,
+        1285
+      ],
+      [
+        373,
+        147,
+        420,
+        181,
+        1215
+      ],
+      [
+        155,
+        295,
+        194,
+        343,
+        1209
+      ],
+      [
+        266,
+        182,
+        314,
+        214,
+        1073
+      ],
+      [
+        19,
+        26,
+        63,
+        58,
+        1043
+      ],
+      [
+        622,
+        255,
+        661,
+        291,
+        1032
+      ]
+    ],
+    "baseline_counts": [
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      91
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 98413,
+    "compact_bytes": 342,
+    "direct_seconds": 0.01669842600000493,
+    "baseline_seconds": 0.15510636299998737
+  },
+  {
+    "id": "mask-1",
+    "components": 65,
+    "matching_pixels": 44717,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        1,
+        42
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        64,
+        44675
+      ]
+    ],
+    "largest": [
+      [
+        188,
+        320,
+        242,
+        355,
+        1468
+      ],
+      [
+        91,
+        81,
+        134,
+        132,
+        1388
+      ],
+      [
+        102,
+        398,
+        147,
+        437,
+        1180
+      ],
+      [
+        339,
+        187,
+        387,
+        219,
+        1173
+      ],
+      [
+        106,
+        484,
+        161,
+        510,
+        1097
+      ],
+      [
+        113,
+        227,
+        148,
+        268,
+        1059
+      ],
+      [
+        621,
+        198,
+        669,
+        227,
+        1044
+      ],
+      [
+        30,
+        0,
+        66,
+        43,
+        1037
+      ]
+    ],
+    "baseline_counts": [
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      64,
+      64
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 68792,
+    "compact_bytes": 341,
+    "direct_seconds": 0.024000632999985783,
+    "baseline_seconds": 0.126670426000004
+  },
+  {
+    "id": "mask-2",
+    "components": 127,
+    "matching_pixels": 84024,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        1,
+        66
+      ],
+      [
+        128,
+        4000001,
+        126,
+        83958
+      ]
+    ],
+    "largest": [
+      [
+        5,
+        37,
+        55,
+        68,
+        1229
+      ],
+      [
+        1,
+        173,
+        45,
+        218,
+        1188
+      ],
+      [
+        605,
+        229,
+        640,
+        266,
+        951
+      ],
+      [
+        401,
+        417,
+        436,
+        451,
+        937
+      ],
+      [
+        217,
+        0,
+        252,
+        40,
+        933
+      ],
+      [
+        364,
+        68,
+        396,
+        111,
+        925
+      ],
+      [
+        0,
+        235,
+        35,
+        271,
+        925
+      ],
+      [
+        535,
+        160,
+        565,
+        201,
+        905
+      ]
+    ],
+    "baseline_counts": [
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      127,
+      126
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 130881,
+    "compact_bytes": 329,
+    "direct_seconds": 0.015942488000007415,
+    "baseline_seconds": 0.21672283499998457
+  },
+  {
+    "id": "mask-3",
+    "components": 29,
+    "matching_pixels": 12385,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        2,
+        19
+      ],
+      [
+        16,
+        32,
+        1,
+        24
+      ],
+      [
+        32,
+        64,
+        3,
+        155
+      ],
+      [
+        64,
+        128,
+        2,
+        207
+      ],
+      [
+        128,
+        4000001,
+        21,
+        11980
+      ]
+    ],
+    "largest": [
+      [
+        361,
+        437,
+        412,
+        470,
+        1262
+      ],
+      [
+        182,
+        283,
+        214,
+        337,
+        1198
+      ],
+      [
+        116,
+        348,
+        165,
+        391,
+        1191
+      ],
+      [
+        108,
+        423,
+        146,
+        462,
+        1125
+      ],
+      [
+        654,
+        453,
+        692,
+        498,
+        1065
+      ],
+      [
+        268,
+        0,
+        319,
+        24,
+        841
+      ],
+      [
+        218,
+        353,
+        252,
+        384,
+        628
+      ],
+      [
+        41,
+        49,
+        68,
+        77,
+        593
+      ]
+    ],
+    "baseline_counts": [
+      29,
+      29,
+      29,
+      29,
+      27,
+      26,
+      23,
+      21
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 30493,
+    "compact_bytes": 343,
+    "direct_seconds": 0.021188776999991887,
+    "baseline_seconds": 0.07325044800001024
+  },
+  {
+    "id": "mask-4",
+    "components": 114,
+    "matching_pixels": 77328,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        3,
+        132
+      ],
+      [
+        64,
+        128,
+        1,
+        119
+      ],
+      [
+        128,
+        4000001,
+        110,
+        77077
+      ]
+    ],
+    "largest": [
+      [
+        371,
+        200,
+        412,
+        243,
+        1354
+      ],
+      [
+        192,
+        108,
+        231,
+        149,
+        1152
+      ],
+      [
+        90,
+        364,
+        133,
+        398,
+        1118
+      ],
+      [
+        38,
+        68,
+        67,
+        119,
+        1080
+      ],
+      [
+        239,
+        204,
+        272,
+        249,
+        1052
+      ],
+      [
+        14,
+        135,
+        46,
+        186,
+        1039
+      ],
+      [
+        280,
+        245,
+        307,
+        297,
+        1031
+      ],
+      [
+        154,
+        485,
+        192,
+        520,
+        1029
+      ]
+    ],
+    "baseline_counts": [
+      114,
+      114,
+      114,
+      114,
+      114,
+      114,
+      111,
+      110
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 118046,
+    "compact_bytes": 347,
+    "direct_seconds": 0.01750537999998869,
+    "baseline_seconds": 0.19693467100000817
+  },
+  {
+    "id": "mask-5",
+    "components": 85,
+    "matching_pixels": 63423,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        1,
+        65
+      ],
+      [
+        128,
+        4000001,
+        84,
+        63358
+      ]
+    ],
+    "largest": [
+      [
+        324,
+        105,
+        363,
+        155,
+        1441
+      ],
+      [
+        158,
+        126,
+        207,
+        170,
+        1415
+      ],
+      [
+        297,
+        286,
+        341,
+        334,
+        1348
+      ],
+      [
+        59,
+        367,
+        106,
+        406,
+        1305
+      ],
+      [
+        164,
+        180,
+        199,
+        230,
+        1301
+      ],
+      [
+        206,
+        411,
+        251,
+        460,
+        1286
+      ],
+      [
+        409,
+        42,
+        439,
+        95,
+        1206
+      ],
+      [
+        649,
+        163,
+        696,
+        199,
+        1198
+      ]
+    ],
+    "baseline_counts": [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      84
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 89482,
+    "compact_bytes": 345,
+    "direct_seconds": 0.016693138000022145,
+    "baseline_seconds": 0.16243974799999705
+  },
+  {
+    "id": "mask-6",
+    "components": 95,
+    "matching_pixels": 65091,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        95,
+        65091
+      ]
+    ],
+    "largest": [
+      [
+        432,
+        422,
+        472,
+        479,
+        1644
+      ],
+      [
+        228,
+        124,
+        264,
+        170,
+        1159
+      ],
+      [
+        338,
+        50,
+        375,
+        90,
+        1066
+      ],
+      [
+        68,
+        56,
+        96,
+        105,
+        1064
+      ],
+      [
+        321,
+        290,
+        372,
+        317,
+        1052
+      ],
+      [
+        348,
+        480,
+        383,
+        520,
+        1048
+      ],
+      [
+        426,
+        83,
+        463,
+        118,
+        1011
+      ],
+      [
+        486,
+        71,
+        531,
+        100,
+        1007
+      ]
+    ],
+    "baseline_counts": [
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 100174,
+    "compact_bytes": 340,
+    "direct_seconds": 0.01807985400000689,
+    "baseline_seconds": 0.2143756739999958
+  },
+  {
+    "id": "mask-7",
+    "components": 94,
+    "matching_pixels": 55414,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        1,
+        21
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        2,
+        234
+      ],
+      [
+        128,
+        4000001,
+        91,
+        55159
+      ]
+    ],
+    "largest": [
+      [
+        240,
+        139,
+        283,
+        181,
+        1313
+      ],
+      [
+        572,
+        72,
+        617,
+        104,
+        1086
+      ],
+      [
+        626,
+        135,
+        664,
+        174,
+        1074
+      ],
+      [
+        181,
+        80,
+        209,
+        133,
+        1067
+      ],
+      [
+        247,
+        389,
+        279,
+        435,
+        1048
+      ],
+      [
+        129,
+        245,
+        172,
+        275,
+        988
+      ],
+      [
+        79,
+        210,
+        120,
+        241,
+        935
+      ],
+      [
+        20,
+        265,
+        63,
+        290,
+        806
+      ]
+    ],
+    "baseline_counts": [
+      94,
+      94,
+      94,
+      94,
+      94,
+      93,
+      93,
+      91
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 97190,
+    "compact_bytes": 342,
+    "direct_seconds": 0.01975448400000346,
+    "baseline_seconds": 0.14268182699998988
+  },
+  {
+    "id": "fragmented-max",
+    "components": 1000000,
+    "matching_pixels": 1000000,
+    "bins": [
+      [
+        1,
+        2,
+        1000000,
+        1000000
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [
+      [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        3,
+        1,
+        1
+      ],
+      [
+        4,
+        0,
+        5,
+        1,
+        1
+      ],
+      [
+        6,
+        0,
+        7,
+        1,
+        1
+      ],
+      [
+        8,
+        0,
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        11,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        13,
+        1,
+        1
+      ],
+      [
+        14,
+        0,
+        15,
+        1,
+        1
+      ]
+    ],
+    "baseline_counts": [
+      1000000,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": false,
+    "baseline_requests": 4,
+    "baseline_json_bytes": 2970,
+    "compact_bytes": 279,
+    "direct_seconds": 0.3333027040000047,
+    "baseline_seconds": 0.3104111869999997
+  },
+  {
+    "id": "solid-max",
+    "components": 1,
+    "matching_pixels": 4000000,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        1,
+        4000000
+      ]
+    ],
+    "largest": [
+      [
+        0,
+        0,
+        2000,
+        2000,
+        4000000
+      ]
+    ],
+    "baseline_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 4,
+    "baseline_json_bytes": 3438,
+    "compact_bytes": 189,
+    "direct_seconds": 0.2613648369999737,
+    "baseline_seconds": 9.429985677000019
+  },
+  {
+    "id": "missing",
+    "components": 0,
+    "matching_pixels": 0,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [],
+    "baseline_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 2782,
+    "compact_bytes": 154,
+    "direct_seconds": 0.004314422999982526,
+    "baseline_seconds": 0.0009186020000129247
+  },
+  {
+    "id": "alpha",
+    "components": 1,
+    "matching_pixels": 1,
+    "bins": [
+      [
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [
+      [
+        1,
+        1,
+        2,
+        2,
+        1
+      ]
+    ],
+    "baseline_counts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 2948,
+    "compact_bytes": 165,
+    "direct_seconds": 0.0007827080000026854,
+    "baseline_seconds": 0.0006320310000091922
+  },
+  {
+    "id": "diagonal-near",
+    "components": 2,
+    "matching_pixels": 4,
+    "bins": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        4,
+        2,
+        4
+      ],
+      [
+        4,
+        8,
+        0,
+        0
+      ],
+      [
+        8,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        32,
+        0,
+        0
+      ],
+      [
+        32,
+        64,
+        0,
+        0
+      ],
+      [
+        64,
+        128,
+        0,
+        0
+      ],
+      [
+        128,
+        4000001,
+        0,
+        0
+      ]
+    ],
+    "largest": [
+      [
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        4,
+        6,
+        6,
+        2
+      ]
+    ],
+    "baseline_counts": [
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline_complete": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "baseline_bins_pixel_sums_recoverable": 8,
+    "baseline_top8_recoverable": true,
+    "baseline_requests": 1,
+    "baseline_json_bytes": 3140,
+    "compact_bytes": 177,
+    "direct_seconds": 0.0004900480000173957,
+    "baseline_seconds": 0.0005318700000032095
+  }
+]

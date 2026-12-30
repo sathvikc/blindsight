@@ -1,0 +1,343 @@
+{
+  "thresholds": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "plans": [
+    {
+      "id": "dots-1024",
+      "source_file": "raster/dots-1024.png",
+      "sha256": "86278518e0e2788ce627c7c38d08c1fac62ddfec5dde239c68e12b97ab9fc0c2",
+      "source_ref": {
+        "url": "https://commons.wikimedia.org/wiki/File:1000_black_dots.svg",
+        "license": "CC BY4.0, Hunsvotti, public authored 1000 dots illustration, not natural scene",
+        "svg_sha": "5532f8078f4bdad5a2a83e5b03d93f129f5018bd0b9f47c5cb7315b77ba93acd"
+      },
+      "mode": "RGBA",
+      "size": [
+        1024,
+        1024
+      ],
+      "color": "#000000",
+      "kind": "published-render"
+    },
+    {
+      "id": "dots-256",
+      "source_file": "raster/dots-256.png",
+      "sha256": "f15ba73d53ac18e1a15af77012d23ea1c56291762be3e05d8132e837a4d93159",
+      "source_ref": {
+        "url": "https://commons.wikimedia.org/wiki/File:1000_black_dots.svg",
+        "license": "CC BY4.0, Hunsvotti, second raster size correlated",
+        "svg_sha": "5532f8078f4bdad5a2a83e5b03d93f129f5018bd0b9f47c5cb7315b77ba93acd"
+      },
+      "mode": "RGBA",
+      "size": [
+        256,
+        256
+      ],
+      "color": "#000000",
+      "kind": "published-render"
+    },
+    {
+      "id": "scatter-1728",
+      "source_file": "raster/scatter-1728.png",
+      "sha256": "2bdeddb3bbe6a1f118d5ee9ce3b0e3b5306ad9bf22bfc82012080d1e214d57ab",
+      "source_ref": {
+        "url": "https://commons.wikimedia.org/wiki/File:A_scatter_plot_without_missing_categories.svg",
+        "license": "CC0, Smallman12q, published scatter plot",
+        "svg_sha": "2ba0e85465d368339d6c9d0c3e300227e6fa106ba79b4a23c9d53efc41133b2d"
+      },
+      "mode": "RGBA",
+      "size": [
+        1728,
+        913
+      ],
+      "color": "#4f81bd",
+      "kind": "published-render"
+    },
+    {
+      "id": "unifont-0000",
+      "source_file": "sources/unifont-0000.png",
+      "sha256": "0b2990f1666af401a47699e1e20a16346e1f75f2c11839ec8e952cc9f46870a3",
+      "source_ref": {
+        "url": "https://unifoundry.com/unifont/png/plane00/uni0000.png",
+        "license": "GNU Unifont dual OFL1.1/GPL2+ with font embedding exception; no source redistributed",
+        "notice": "https://unifoundry.com/unifont/"
+      },
+      "mode": "P",
+      "size": [
+        560,
+        544
+      ],
+      "color": "#000000",
+      "kind": "authored-bitmap-glyph-page"
+    },
+    {
+      "id": "unifont-0004",
+      "source_file": "sources/unifont-0004.png",
+      "sha256": "d4debaa7c9edebbc2cc382038fc8bfb3bdf1ce5c1d6c4c38edfa4b9e72724c40",
+      "source_ref": {
+        "url": "https://unifoundry.com/unifont/png/plane00/uni0004.png",
+        "license": "GNU Unifont dual OFL1.1/GPL2+ with font embedding exception; no source redistributed",
+        "notice": "https://unifoundry.com/unifont/"
+      },
+      "mode": "P",
+      "size": [
+        560,
+        544
+      ],
+      "color": "#000000",
+      "kind": "authored-bitmap-glyph-page"
+    },
+    {
+      "id": "vega-labeled",
+      "source_file": "sources/vega-labeled.png",
+      "sha256": "df0092ef64fe0e53555d61c0d0a0511b43fd270fbf2f946b965bda2e4c1d5538",
+      "source_ref": {
+        "url": "https://vega.github.io/vega/examples/img/labeled-scatter-plot.png",
+        "page": "https://vega.github.io/vega/examples/labeled-scatter-plot/",
+        "license": "Vega BSD-3-Clause project, published chart thumbnail; no source redistributed"
+      },
+      "mode": "RGBA",
+      "size": [
+        360,
+        260
+      ],
+      "color": "#4c78a7",
+      "kind": "published-thumbnail"
+    },
+    {
+      "id": "mask-0",
+      "source_file": "raster/mask-0.png",
+      "sha256": "c56c246edcd456f81fb0d61d318c2b7a378afba207bd0b409834db16d30cfb72",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A02_s1_w1051DAA7C-7042-435F-99F0-1E847D9B42CB.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "mask-1",
+      "source_file": "raster/mask-1.png",
+      "sha256": "e0737550efe11dc9969971947d9095ac0971bf77cfd0f448eeb7592cea7969b3",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A06_s6_w1B9577918-4973-4A87-BA73-A168AA755527.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "mask-2",
+      "source_file": "raster/mask-2.png",
+      "sha256": "bf9897059aa3c4de8ce94b583eee7285dc9f9f90fc7848cf9a4b5f74ba4e2471",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A09_s1_w1CE70AD49-290D-4312-82E6-CDC717F32637.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "mask-3",
+      "source_file": "raster/mask-3.png",
+      "sha256": "471aa3c33f45be0ca829d7de49acebcc0fa4bcbf2d4dbadc2d6de0665d45c9c9",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A12_s7_w1EAEEA614-51ED-43B3-A4FF-088730911E4C.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "mask-4",
+      "source_file": "raster/mask-4.png",
+      "sha256": "63f218c282ea625b25254831b2f355cc0f89a4bf98c15fe8276d8f6fe8efa1cb",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A15_s5_w1825174D4-ED30-490C-9635-6196417D6C9D.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "mask-5",
+      "source_file": "raster/mask-5.png",
+      "sha256": "d5075a936788df5ebc48880685681949e74c33a26c3bdf6023e682a102830ad3",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A16_s2_w15AF20A10-82AE-48FA-AC50-7AE8AC3AA544.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "mask-6",
+      "source_file": "raster/mask-6.png",
+      "sha256": "7b3a66af713ed33b3d47e1382db3a372c14a6f2212c175935315ddfa7b101221",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A16_s3_w1032BE329-E21B-4E1B-B4B8-58700685EE0C.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "mask-7",
+      "source_file": "raster/mask-7.png",
+      "sha256": "ee46e8c7a734d1656493d6ad6f1e73a6b9c2cb037b333cd6d031a1086f1d4870",
+      "source_ref": {
+        "url": "https://bbbc.broadinstitute.org/BBBC039",
+        "archive": "https://data.broadinstitute.org/bbbc/BBBC039/masks.zip",
+        "archive_sha": "f9e6043d8ca56344a4886f96a700d804d6ee982f31e2b2cd3194af2a053c2710",
+        "member": "masks/IXMtest_A18_s1_w1BFDF1C94-9C1F-4F5F-BBC1-05196333B1BF.png",
+        "license": "CC0, Caicedo et al. 2018; original human-authored segmentation annotation"
+      },
+      "mode": "RGBA",
+      "size": [
+        696,
+        520
+      ],
+      "color": "#010000",
+      "kind": "authored-mask"
+    },
+    {
+      "id": "fragmented-max",
+      "source_file": "raster/fragmented-max.png",
+      "sha256": "e91beaf2ce8f9c4b6d48c7833fb7bf117b7ffcda3b8c64c06fbb286046592b96",
+      "source_ref": {
+        "license": "authored synthetic control"
+      },
+      "mode": "RGB",
+      "size": [
+        2000,
+        2000
+      ],
+      "color": "#000000",
+      "kind": "synthetic"
+    },
+    {
+      "id": "solid-max",
+      "source_file": "raster/solid-max.png",
+      "sha256": "7275be6421a6d65cee685fb391d5ac0854f1e269cbf583182581a66ae8f8847c",
+      "source_ref": {
+        "license": "authored synthetic control"
+      },
+      "mode": "RGB",
+      "size": [
+        2000,
+        2000
+      ],
+      "color": "#000000",
+      "kind": "synthetic"
+    },
+    {
+      "id": "missing",
+      "source_file": "raster/missing.png",
+      "sha256": "772b05e2e72c0b9bee0afbb1f243d53849cf8b481d50646c5d92f1d63dc65689",
+      "source_ref": {
+        "license": "authored synthetic control"
+      },
+      "mode": "RGB",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#000000",
+      "kind": "synthetic"
+    },
+    {
+      "id": "alpha",
+      "source_file": "raster/alpha.png",
+      "sha256": "1f8d6ec5c7b0081d8130afc625b98ca3ff059083fff93b7d110aaa5293212efe",
+      "source_ref": {
+        "license": "authored synthetic control; transparent black must composite white"
+      },
+      "mode": "RGBA",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#000000",
+      "kind": "synthetic"
+    },
+    {
+      "id": "diagonal-near",
+      "source_file": "raster/diagonal.png",
+      "sha256": "b26ca66179c90251a1a3e2ea8a7d0fc1d0f77db88ab0a515d0e03fb8a46ecd33",
+      "source_ref": {
+        "license": "authored synthetic control; exact vs near and 8-neighbor diagonal"
+      },
+      "mode": "RGB",
+      "size": [
+        64,
+        64
+      ],
+      "color": "#000000",
+      "kind": "synthetic"
+    }
+  ]
+}
