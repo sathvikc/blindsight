@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "version": "0.48.0",
+    "numpy": "2.5.5",
+    "opencv": "4.14.0",
+    "pillow": "13.0.0",
+    "python": "3.12.16",
+    "package_target": "corrected-target"
+  },
+  "rows": [
+    {
+      "id": "peer-apng-query",
+      "python": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "query",
+        "matches": []
+      },
+      "decode_calls": [],
+      "modern": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "query",
+        "matches": []
+      },
+      "strict": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "query",
+        "matches": []
+      },
+      "legacy": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "query",
+        "matches": []
+      },
+      "cli": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "query",
+        "matches": []
+      }
+    },
+    {
+      "id": "peer-apng-reference",
+      "python": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "reference",
+        "matches": []
+      },
+      "decode_calls": [],
+      "modern": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "reference",
+        "matches": []
+      },
+      "strict": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "reference",
+        "matches": []
+      },
+      "legacy": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "reference",
+        "matches": []
+      },
+      "cli": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "reference",
+        "matches": []
+      }
+    },
+    {
+      "id": "peer-static-control",
+      "python": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "complete",
+        "matches": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              2,
+              2
+            ]
+          }
+        ],
+        "preview_truncated": false,
+        "full_checks": 0,
+        "checked_pixels": 0,
+        "count": 1
+      },
+      "decode_calls": [
+        "PNG",
+        "PNG"
+      ],
+      "modern": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "complete",
+        "matches": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              2,
+              2
+            ]
+          }
+        ],
+        "preview_truncated": false,
+        "full_checks": 0,
+        "checked_pixels": 0,
+        "count": 1
+      },
+      "strict": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "complete",
+        "matches": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              2,
+              2
+            ]
+          }
+        ],
+        "preview_truncated": false,
+        "full_checks": 0,
+        "checked_pixels": 0,
+        "count": 1
+      },
+      "legacy": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "complete",
+        "matches": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              2,
+              2
+            ]
+          }
+        ],
+        "preview_truncated": false,
+        "full_checks": 0,
+        "checked_pixels": 0,
+        "count": 1
+      },
+      "cli": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "complete",
+        "matches": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              2,
+              2
+            ]
+          }
+        ],
+        "preview_truncated": false,
+        "full_checks": 0,
+        "checked_pixels": 0,
+        "count": 1
+      }
+    }
+  ]
+}

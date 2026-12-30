@@ -1,0 +1,121 @@
+{
+  "source_commit": "ab8f2b4e26f35755a9811d1c905e1973508be775",
+  "source_tree": "3927df78733e7c3232ca6d17ab1715ea436185ed",
+  "historical_no_go_source": "6088ab201bcfacd169347853babe9eaa16524924",
+  "base": "d31132768c8fa7a802216f27af3c86135f56f49e",
+  "version": "0.48.0",
+  "current_tests": {
+    "total": 2565,
+    "pass_": 2565,
+    "skip": 0,
+    "fail": 0
+  },
+  "legacy_tests": {
+    "total": 2565,
+    "pass_": 2545,
+    "skip": 20,
+    "fail": 0
+  },
+  "coverage": {
+    "covered_lines": 6805,
+    "num_statements": 7185,
+    "percent_covered": 93.28539500534447,
+    "percent_covered_display": "93.29",
+    "missing_lines": 380,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.71120389700765,
+    "percent_statements_covered_display": "94.71",
+    "num_branches": 3106,
+    "num_partial_branches": 285,
+    "covered_branches": 2795,
+    "missing_branches": 311,
+    "percent_branches_covered": 89.98712169993561,
+    "percent_branches_covered_display": "89.99"
+  },
+  "checker_tests": 11,
+  "changed_code_gate": "passed against exact d3113276",
+  "archives": {
+    "source": {
+      "wheel": {
+        "sha256": "da7d12a9db8ca1d7dc297a24b9206400ea712af28bff26d77103bceb5205733f",
+        "bytes": 195464,
+        "members": 55
+      },
+      "sdist": {
+        "sha256": "b92015325c2388b7f3cec2e0b30e60c117ab524a71efc57f88e1a6dabdffbb79",
+        "bytes": 351072,
+        "members": 148
+      }
+    },
+    "final": {
+      "wheel": {
+        "sha256": "4df717a5a74723802a247bb6140038bd373fcde679c39d2c21445a72f5d41d53",
+        "bytes": 195475,
+        "members": 55
+      },
+      "sdist": {
+        "sha256": "e6f7cb92ee00bedd402ab4a7b06eb3e73e38f496e21684642de978b1c23d12d9",
+        "bytes": 351165,
+        "members": 148
+      }
+    }
+  },
+  "archive_member_changes": {
+    "wheel": [
+      "blindsight-0.48.0.dist-info/METADATA",
+      "blindsight-0.48.0.dist-info/RECORD"
+    ],
+    "sdist": [
+      "PKG-INFO",
+      "README.md",
+      "blindsight.egg-info/PKG-INFO"
+    ]
+  },
+  "runtime_files_exact": 49,
+  "distribution_checks": {
+    "source": "passed",
+    "final": "passed"
+  },
+  "actual_final_installed": {
+    "plans_per_stack": 58,
+    "stacks": {
+      "current": {
+        "version": "0.48.0",
+        "numpy": "2.5.5",
+        "opencv": "4.14.0",
+        "pillow": "13.0.0",
+        "python": "3.12.16",
+        "package_target": "final-target"
+      },
+      "legacy": {
+        "version": "0.48.0",
+        "numpy": "1.26.4",
+        "opencv": "4.8.1",
+        "pillow": "10.4.0",
+        "python": "3.12.16",
+        "package_target": "final-target"
+      }
+    },
+    "transports": [
+      "Python",
+      "CLI",
+      "MCP modern structured",
+      "MCP strict JSON-only",
+      "MCP legacy"
+    ],
+    "exact_observations": 580,
+    "corrected_to_final_exact": true,
+    "cross_stack_exact": true,
+    "old_appearance_per_stack": 48,
+    "selected_appearance_transport_witnesses_per_stack": 5,
+    "unrelated_tool_schemas_exact": true
+  },
+  "apng_decode_calls": {
+    "prior_query": 1,
+    "prior_reference": 2,
+    "corrected_query": 0,
+    "corrected_reference": 0,
+    "static_control": 2
+  },
+  "publication": "not performed"
+}

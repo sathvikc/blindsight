@@ -1,0 +1,29 @@
+[
+  {
+    "id": "peer-apng-query",
+    "query": "inputs/peer-single-apng.png",
+    "reference": "inputs/peer-static.png",
+    "query_sha256": "75514eedf0d124d49cd00c966121d00e5dabe8a6dacf9bb58c7a08f2f8045336",
+    "reference_sha256": "e44c53d995048ed9946460ee419333f679240806c26632cf21c517eb934667a4",
+    "expected_source": "query",
+    "expected": "animated_image"
+  },
+  {
+    "id": "peer-apng-reference",
+    "query": "inputs/peer-static.png",
+    "reference": "inputs/peer-single-apng.png",
+    "query_sha256": "e44c53d995048ed9946460ee419333f679240806c26632cf21c517eb934667a4",
+    "reference_sha256": "75514eedf0d124d49cd00c966121d00e5dabe8a6dacf9bb58c7a08f2f8045336",
+    "expected_source": "reference",
+    "expected": "animated_image"
+  },
+  {
+    "id": "peer-static-control",
+    "query": "inputs/peer-static.png",
+    "reference": "inputs/peer-static.png",
+    "query_sha256": "e44c53d995048ed9946460ee419333f679240806c26632cf21c517eb934667a4",
+    "reference_sha256": "e44c53d995048ed9946460ee419333f679240806c26632cf21c517eb934667a4",
+    "expected": "complete",
+    "count": 1
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "version": "0.48.0",
+    "numpy": "1.26.4",
+    "opencv": "4.8.1",
+    "pillow": "10.4.0",
+    "python": "3.12.16",
+    "package_target": "candidate-target"
+  },
+  "rows": [
+    {
+      "id": "peer-apng-query",
+      "result": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "query",
+        "matches": []
+      },
+      "decode_calls": [
+        "PNG"
+      ]
+    },
+    {
+      "id": "peer-apng-reference",
+      "result": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "abstain",
+        "reason": "animated_image",
+        "reason_source": "reference",
+        "matches": []
+      },
+      "decode_calls": [
+        "PNG",
+        "PNG"
+      ]
+    },
+    {
+      "id": "peer-static-control",
+      "result": {
+        "query_size": [
+          2,
+          2
+        ],
+        "reference_size": [
+          2,
+          2
+        ],
+        "method": "native_rgb8_exact_window",
+        "coordinate_frame": "encoded-image-pixel-edges",
+        "exif_applied": false,
+        "color_space": "decoded-rgb8",
+        "status": "complete",
+        "matches": [
+          {
+            "box_pixels": [
+              0,
+              0,
+              2,
+              2
+            ]
+          }
+        ],
+        "preview_truncated": false,
+        "full_checks": 0,
+        "checked_pixels": 0,
+        "count": 1
+      },
+      "decode_calls": [
+        "PNG",
+        "PNG"
+      ]
+    }
+  ]
+}
