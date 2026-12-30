@@ -1,0 +1,856 @@
+{
+  "source_files": {
+    "https://picturepan2.github.io/spectre/elements/forms.html": {
+      "file": "spectre-forms.html",
+      "mime": "text/html",
+      "sha256": "71952a22311b6160158d2269f6ea2212ea3998292c7925c7cc0c5004207cb290"
+    },
+    "https://picturepan2.github.io/spectre/dist/spectre.min.css": {
+      "file": "dab561eb29c3e08701.css",
+      "mime": "text/css",
+      "sha256": "beb6e5817e7f1f16be8426abc571e4882ee5bfdbf3d24de63623ca5018d8f7aa"
+    },
+    "https://picturepan2.github.io/spectre/dist/spectre-icons.min.css": {
+      "file": "be6bafce5cc892bd6a.css",
+      "mime": "text/css",
+      "sha256": "2b9dbc4e3ab31dc403745b54ac6ca7f853ecd69084036b8be7de5a1890ccec49"
+    },
+    "https://picturepan2.github.io/spectre/dist/spectre-exp.min.css": {
+      "file": "55de59308823ad6fe9.css",
+      "mime": "text/css",
+      "sha256": "c53fc919da515cc21b389888f6d7a95f69303b518a7f735c11534473f4e2eec7"
+    },
+    "https://picturepan2.github.io/spectre/dist/docs.min.css": {
+      "file": "131aa78acdb05da0ef.css",
+      "mime": "text/css",
+      "sha256": "d0cd18fd09253aabb37be453e4a9b3173abc8fa3723b019c8cf6060f85e3a1dd"
+    },
+    "https://getuikit.com/docs/form": {
+      "file": "uikit-form.html",
+      "mime": "text/html",
+      "sha256": "8a15d1004c61424a10249606211b98b2d8dd9f533215c548ef1b2d4d2d418fbd"
+    },
+    "https://getuikit.com/fonts/ProximaNova-Reg-webfont.woff2": {
+      "file": "22b12eaaa1894d8e98.woff2",
+      "mime": "font/woff2",
+      "sha256": "295e4a33d252a0ba4125690ddc0bb1737dbc0b91c887eac0127fef1328817c9f"
+    },
+    "https://getuikit.com/fonts/ProximaNova-Light-webfont.woff2": {
+      "file": "841350988de7f3e65f.woff2",
+      "mime": "font/woff2",
+      "sha256": "2b4444d72174bfcb00a9a101e941c51700004ec4b61377d0c04de58c52a19d9d"
+    },
+    "https://getuikit.com/css/theme.css?mxxbndy8": {
+      "file": "5ab5d2ab383cec795d.css",
+      "mime": "text/css",
+      "sha256": "b3e824f5ef029febd356ea26094ceea57ed7eb36fc1baf2bf68c47fd22eaedbb"
+    },
+    "https://getuikit.com/fonts/roboto-mono-regular.woff2": {
+      "file": "a169cf8cb567ccdf42.woff2",
+      "mime": "font/woff2",
+      "sha256": "e432bb825ca3e0267d628fadb6a8ca63b0cca3fc7345f15c7f080f7a8b82165e"
+    }
+  },
+  "failures": {},
+  "captures": [
+    {
+      "family": "spectre",
+      "id": "spectre-0",
+      "url": "https://picturepan2.github.io/spectre/elements/forms.html",
+      "path": "spectre-0.png",
+      "size": [
+        1100,
+        2500
+      ],
+      "sha256": "ab19f7604d01e11376629bce34fc326eece397e1ac9b7bcc673bdbfd5ca0865e",
+      "scroll_y": 0,
+      "authored": [
+        {
+          "index": 0,
+          "kind": "form-radio",
+          "checked": true,
+          "disabled": false,
+          "box": [
+            328,
+            1915.421875,
+            344,
+            1931.421875
+          ],
+          "label": "Male",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 1,
+          "kind": "form-radio",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            328,
+            1947.421875,
+            344,
+            1963.421875
+          ],
+          "label": "Female",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 2,
+          "kind": "form-switch",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            328,
+            2431.109375,
+            360,
+            2449.109375
+          ],
+          "label": "Send me emails with news and tips",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 3,
+          "kind": "form-switch",
+          "checked": true,
+          "disabled": false,
+          "box": [
+            328,
+            2467.109375,
+            360,
+            2485.109375
+          ],
+          "label": "Send me emails with news and tips",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "family": "spectre",
+      "id": "spectre-1",
+      "url": "https://picturepan2.github.io/spectre/elements/forms.html",
+      "path": "spectre-1.png",
+      "size": [
+        1100,
+        2500
+      ],
+      "sha256": "610fab7ecb57d350678ba5d3c9a1fa5a00c2a0cdc6b67ae97fdc85d58ba744cf",
+      "scroll_y": 8726,
+      "authored": [
+        {
+          "index": 30,
+          "kind": "form-radio",
+          "checked": false,
+          "disabled": true,
+          "box": [
+            328,
+            1059.390625,
+            344,
+            1075.390625
+          ],
+          "label": "Male",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 31,
+          "kind": "form-radio",
+          "checked": false,
+          "disabled": true,
+          "box": [
+            328,
+            1091.390625,
+            344,
+            1107.390625
+          ],
+          "label": "Female",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 32,
+          "kind": "form-switch",
+          "checked": false,
+          "disabled": true,
+          "box": [
+            328,
+            1170.390625,
+            360,
+            1188.390625
+          ],
+          "label": "Send me emails with news and tips",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 33,
+          "kind": "form-checkbox",
+          "checked": false,
+          "disabled": true,
+          "box": [
+            328,
+            1335.390625,
+            344,
+            1351.390625
+          ],
+          "label": "Remember me",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "family": "spectre",
+      "id": "spectre-2",
+      "url": "https://picturepan2.github.io/spectre/elements/forms.html",
+      "path": "spectre-2.png",
+      "size": [
+        1100,
+        2500
+      ],
+      "sha256": "c8b0f5f8b3c3a0d8d009866f2fa0639ae118bb968cdab45a9f959ab34a041178",
+      "scroll_y": 4361,
+      "author_preview_activation": false,
+      "authored": [
+        {
+          "index": 13,
+          "kind": "form-switch",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            455.25,
+            150.21875,
+            487.25,
+            168.21875
+          ],
+          "label": "Send me emails with news and tips",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 14,
+          "kind": "form-checkbox",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            455.25,
+            287.21875,
+            471.25,
+            303.21875
+          ],
+          "label": "Remember me",
+          "class": "form-icon",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 15,
+          "kind": "has-icon-left",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            334,
+            1235.515625,
+            350,
+            1251.515625
+          ],
+          "label": "",
+          "class": "form-icon icon icon-arrow-right",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 16,
+          "kind": "has-icon-left tooltip",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            567.328125,
+            1239.515625,
+            583.328125,
+            1255.515625
+          ],
+          "label": "",
+          "class": "form-icon icon icon-arrow-right",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 17,
+          "kind": "has-icon-left",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            800.65625,
+            1241.515625,
+            816.65625,
+            1257.515625
+          ],
+          "label": "",
+          "class": "form-icon icon icon-arrow-right",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 18,
+          "kind": "has-icon-right",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            523.328125,
+            1291.515625,
+            539.328125,
+            1307.515625
+          ],
+          "label": "",
+          "class": "form-icon icon icon-check",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 19,
+          "kind": "has-icon-right",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            756.65625,
+            1295.515625,
+            772.65625,
+            1311.515625
+          ],
+          "label": "",
+          "class": "form-icon icon icon-check",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 20,
+          "kind": "has-icon-right",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            989.984375,
+            1297.515625,
+            1005.984375,
+            1313.515625
+          ],
+          "label": "",
+          "class": "form-icon icon icon-check",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 21,
+          "kind": "has-icon-right",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            523.328125,
+            1609.46875,
+            539.328125,
+            1625.46875
+          ],
+          "label": "",
+          "class": "form-icon loading",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 22,
+          "kind": "has-icon-right",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            756.65625,
+            1613.46875,
+            772.65625,
+            1629.46875
+          ],
+          "label": "",
+          "class": "form-icon loading",
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "index": 23,
+          "kind": "has-icon-right",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            989.984375,
+            1615.46875,
+            1005.984375,
+            1631.46875
+          ],
+          "label": "",
+          "class": "form-icon loading",
+          "display": "block",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "family": "uikit",
+      "id": "uikit-0",
+      "url": "https://getuikit.com/docs/form",
+      "path": "uikit-0.png",
+      "size": [
+        1100,
+        2500
+      ],
+      "sha256": "7e03fcf752f36a23e85c9d6b415df296f29470d34ec57d56e2b3c40f22bf9847",
+      "scroll_y": 0,
+      "author_preview_activation": true,
+      "authored": [
+        {
+          "index": 0,
+          "kind": "uk-radio",
+          "checked": true,
+          "disabled": false,
+          "box": [
+            320,
+            1571.15625,
+            336,
+            1587.15625
+          ],
+          "label": "A",
+          "class": "uk-radio",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 1,
+          "kind": "uk-radio",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            365,
+            1571.15625,
+            381,
+            1587.15625
+          ],
+          "label": "B",
+          "class": "uk-radio",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 2,
+          "kind": "uk-checkbox",
+          "checked": true,
+          "disabled": false,
+          "box": [
+            320,
+            1613.65625,
+            336,
+            1629.65625
+          ],
+          "label": "A",
+          "class": "uk-checkbox",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 3,
+          "kind": "uk-checkbox",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            365,
+            1613.65625,
+            381,
+            1629.65625
+          ],
+          "label": "B",
+          "class": "uk-checkbox",
+          "display": "inline-block",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "family": "uikit",
+      "id": "uikit-1",
+      "url": "https://getuikit.com/docs/form",
+      "path": "uikit-1.png",
+      "size": [
+        1100,
+        2500
+      ],
+      "sha256": "f335f1a908c4c28f7c00007b17f252aec9dd23bfb80ec8ed500a21935075c754",
+      "scroll_y": 4850,
+      "author_preview_activation": true,
+      "authored": [
+        {
+          "index": 10,
+          "kind": "uk-radio",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            320,
+            498.125,
+            336,
+            514.125
+          ],
+          "label": "Option 01",
+          "class": "uk-radio",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 11,
+          "kind": "uk-radio",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            320,
+            520.625,
+            336,
+            536.625
+          ],
+          "label": "Option 02",
+          "class": "uk-radio",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 12,
+          "kind": "uk-radio",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            535,
+            1219.125,
+            551,
+            1235.125
+          ],
+          "label": "Option 01",
+          "class": "uk-radio",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 13,
+          "kind": "uk-radio",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            535,
+            1241.625,
+            551,
+            1257.625
+          ],
+          "label": "Option 02",
+          "class": "uk-radio",
+          "display": "inline-block",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "family": "uikit",
+      "id": "uikit-2",
+      "url": "https://getuikit.com/docs/form",
+      "path": "uikit-2.png",
+      "size": [
+        1100,
+        2500
+      ],
+      "sha256": "1caea2dfc2ce8bd2f792e78b5e4a74c0865c8abb28364f25ca32781e3a180488",
+      "scroll_y": 1673,
+      "author_preview_activation": true,
+      "authored": [
+        {
+          "index": 4,
+          "kind": "uk-checkbox uk-form-large",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            658,
+            1171.46875,
+            680,
+            1193.46875
+          ],
+          "label": "Option 01\nOption 02\nOption A\nOption B",
+          "class": "uk-checkbox uk-form-large",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 5,
+          "kind": "uk-radio uk-form-large",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            684,
+            1171.46875,
+            706,
+            1193.46875
+          ],
+          "label": "Option 01\nOption 02\nOption A\nOption B",
+          "class": "uk-radio uk-form-large",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 6,
+          "kind": "uk-checkbox",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            658,
+            1241.96875,
+            674,
+            1257.96875
+          ],
+          "label": "Option 01\nOption 02\nOption A\nOption B",
+          "class": "uk-checkbox",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 7,
+          "kind": "uk-radio",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            678,
+            1241.96875,
+            694,
+            1257.96875
+          ],
+          "label": "Option 01\nOption 02\nOption A\nOption B",
+          "class": "uk-radio",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 8,
+          "kind": "uk-checkbox uk-form-small",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            658,
+            1297.96875,
+            672,
+            1311.96875
+          ],
+          "label": "Option 01\nOption 02\nOption A\nOption B",
+          "class": "uk-checkbox uk-form-small",
+          "display": "inline-block",
+          "visibility": "visible"
+        },
+        {
+          "index": 9,
+          "kind": "uk-radio uk-form-small",
+          "checked": false,
+          "disabled": false,
+          "box": [
+            676,
+            1297.96875,
+            690,
+            1311.96875
+          ],
+          "label": "Option 01\nOption 02\nOption A\nOption B",
+          "class": "uk-radio uk-form-small",
+          "display": "inline-block",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "id": "scatter",
+      "family": "scatter",
+      "url": "https://commons.wikimedia.org/wiki/File:A_scatter_plot_without_missing_categories.svg",
+      "path": "scatter.png",
+      "size": [
+        864,
+        457
+      ],
+      "sha256": "a47f3a1ac4d2b682c504108aa41c457822435bfeb0e4eeba993d5453bb100516",
+      "authored": [
+        {
+          "index": 0,
+          "d": "m 122.63,350.64 -4.79,4.79 4.79,4.79 4.78,-4.79 -4.78,-4.79 z",
+          "box": [
+            84.300048828125,
+            160.50320434570312,
+            96.26251220703125,
+            172.47817993164062
+          ]
+        },
+        {
+          "index": 1,
+          "d": "m 182.68,374.41 -4.79,4.78 4.79,4.79 4.78,-4.79 -4.78,-4.78 z",
+          "box": [
+            159.362548828125,
+            130.80319213867188,
+            171.32501220703125,
+            142.76571655273438
+          ]
+        },
+        {
+          "index": 2,
+          "d": "m 242.73,399.25 -4.78,4.79 4.78,4.79 4.79,-4.79 -4.79,-4.79 z",
+          "box": [
+            234.4375,
+            99.74069213867188,
+            246.4000244140625,
+            111.71572875976562
+          ]
+        },
+        {
+          "index": 3,
+          "d": "m 302.79,421.51 -4.79,4.79 4.79,4.78 4.78,-4.78 -4.78,-4.79 z",
+          "box": [
+            309.50006103515625,
+            71.92819213867188,
+            321.4625244140625,
+            83.89071655273438
+          ]
+        },
+        {
+          "index": 4,
+          "d": "m 362.84,415.46 -4.78,4.79 4.78,4.78 4.79,-4.78 -4.79,-4.79 z",
+          "box": [
+            384.57501220703125,
+            79.49075317382812,
+            396.53753662109375,
+            91.45321655273438
+          ]
+        },
+        {
+          "index": 5,
+          "d": "m 422.89,434.9 -4.78,4.79 4.78,4.79 4.79,-4.79 -4.79,-4.79 z",
+          "box": [
+            459.6375732421875,
+            55.17822265625,
+            471.60003662109375,
+            67.15322875976562
+          ]
+        },
+        {
+          "index": 6,
+          "d": "m 161.86,327.84 -4.78,4.78 4.78,4.79 4.79,-4.79 -4.79,-4.78 z",
+          "box": [
+            133.35003662109375,
+            189.01571655273438,
+            145.3125,
+            200.97824096679688
+          ]
+        },
+        {
+          "index": 7,
+          "d": "m 212.59,341.52 -4.78,4.78 4.78,4.78 4.79,-4.78 -4.79,-4.78 z",
+          "box": [
+            196.76251220703125,
+            171.92825317382812,
+            208.72503662109375,
+            183.87826538085938
+          ]
+        },
+        {
+          "index": 8,
+          "d": "m 263.32,357.93 -4.79,4.78 4.79,4.78 4.78,-4.78 -4.78,-4.78 z",
+          "box": [
+            260.16253662109375,
+            151.41574096679688,
+            272.12506103515625,
+            163.36575317382812
+          ]
+        },
+        {
+          "index": 9,
+          "d": "m 314.05,347.53 -4.79,4.79 4.79,4.78 4.78,-4.78 -4.78,-4.79 z",
+          "box": [
+            323.57501220703125,
+            164.40322875976562,
+            335.53753662109375,
+            176.36575317382812
+          ]
+        },
+        {
+          "index": 10,
+          "d": "m 364.77,389.38 -4.78,4.78 4.78,4.79 4.79,-4.79 -4.79,-4.78 z",
+          "box": [
+            386.98748779296875,
+            112.09072875976562,
+            398.95001220703125,
+            124.05325317382812
+          ]
+        },
+        {
+          "index": 11,
+          "d": "m 415.5,434.51 -4.78,4.79 4.78,4.78 4.78,-4.78 -4.78,-4.79 z",
+          "box": [
+            450.4000244140625,
+            55.678192138671875,
+            462.35003662109375,
+            67.64071655273438
+          ]
+        },
+        {
+          "index": 12,
+          "d": "m 466.23,417.55 -4.79,4.79 4.79,4.78 4.78,-4.78 -4.78,-4.79 z",
+          "box": [
+            513.7999877929688,
+            76.87820434570312,
+            525.7625122070312,
+            88.84072875976562
+          ]
+        },
+        {
+          "index": 13,
+          "d": "m 516.95,396.22 -4.78,4.78 4.78,4.79 4.79,-4.79 -4.79,-4.78 z",
+          "box": [
+            577.2124633789062,
+            103.54074096679688,
+            589.1749877929688,
+            115.50320434570312
+          ]
+        },
+        {
+          "index": 14,
+          "d": "m 567.68,409.9 -4.78,4.78 4.78,4.78 4.79,-4.78 -4.79,-4.78 z",
+          "box": [
+            640.6249389648438,
+            86.45321655273438,
+            652.5874633789062,
+            98.40322875976562
+          ]
+        },
+        {
+          "index": 15,
+          "d": "m 618.41,456.39 -4.79,4.79 4.79,4.78 4.78,-4.78 -4.78,-4.79 z",
+          "box": [
+            704.0249633789062,
+            28.328216552734375,
+            715.9874877929688,
+            40.29071044921875
+          ]
+        },
+        {
+          "index": 16,
+          "d": "m 669.14,434.51 -4.79,4.79 4.79,4.78 4.78,-4.78 -4.78,-4.79 z",
+          "box": [
+            767.4375610351562,
+            55.678192138671875,
+            779.4000854492188,
+            67.64071655273438
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "notes": "Manually read actual published game raster grid positions before matching. These are authored visible tile positions, not claims of exact pixel equality. Gnometris rows use approximate 25px pitch, KMines 23px; exact oracle will independently establish every literal offset.",
+  "sources": {
+    "gnometris": {"url": "https://commons.wikimedia.org/wiki/File:GNOME_Games_Gnometris.png", "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/GNOME_Games_Gnometris.png", "credit": "Mintz l, public domain dedication on Wikimedia Commons", "sha256": "155b4eb6e09e2d51fb8b65bd813ed56d38ada84406730760f3be45f28401519e", "size": [440,550]},
+    "kmines": {"url": "https://commons.wikimedia.org/wiki/File:KMines.png", "original": "https://upload.wikimedia.org/wikipedia/commons/1/17/KMines.png", "credit": "Ysangkok, KMines screenshot GPL per Wikimedia Commons; raw screenshot excluded from evidence", "sha256": "03a45b1bf49a6a715af315a079b5c91dcd59edcdcf51a08892704817cd6c42ce", "size": [319,392]},
+    "scatter": {"url": "https://commons.wikimedia.org/wiki/File:A_scatter_plot_without_missing_categories.svg", "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/A_scatter_plot_without_missing_categories.svg", "credit": "Smallman12q, CC0 public domain dedication", "sha256": "2ba0e85465d368339d6c9d0c3e300227e6fa106ba79b4a23c9d53efc41133b2d"},
+    "spectre": {"url": "https://picturepan2.github.io/spectre/elements/forms.html", "license_url": "https://github.com/picturepan2/spectre/blob/master/LICENSE", "credit": "Spectre.css authors, MIT software and associated documentation"},
+    "uikit": {"url": "https://getuikit.com/docs/form", "license_url": "https://github.com/uikit/uikit/blob/develop/LICENSE.md", "credit": "YOOtheme GmbH, UIkit component source MIT; website documentation repo has no separate explicit license found, raw site screenshot excluded from proof"}
+  },
+  "gnometris": [
+    {"id": "gnometris-green-row", "query": [123,113,147,136], "authored": [[123,113,147,136],[148,113,172,136],[173,113,197,136],[173,88,197,111],[23,514,47,537],[123,514,147,537],[148,514,172,537],[173,514,197,537],[249,514,273,537],[274,514,298,537]], "intent": "Whole green tile including its native color-shaded edges; note same-looking different raster rows."},
+    {"id": "gnometris-tiny-corner", "query": [123,113,129,119], "authored": [[123,113,129,119],[148,113,154,119],[173,113,179,119]], "intent": "Tiny exact corner witness, not a tile count."},
+    {"id": "gnometris-flat", "query": [130,119,136,125], "authored": [], "intent": "Constant green interior, overlapping literal windows make count unsuitable for counting tiles."},
+    {"id": "gnometris-cyan", "query": [249,464,273,487], "authored": [[249,464,273,487],[274,464,298,487],[249,489,273,512],[274,489,298,512]], "intent": "Whole repeated cyan tiles, potential exact-render differences."}
+  ],
+  "kmines": [
+    {"id": "kmines-one", "grid_anchor": [56,123], "pitch": 23, "size": [22,22], "query_rc": [0,1], "authored_rc": [[0,1],[0,2],[0,3],[0,5],[0,7],[1,1],[1,3],[2,1],[2,2],[2,3],[4,5],[5,1],[5,2],[5,3],[6,1],[6,3],[7,0],[7,2],[7,3],[8,1],[8,7]], "intent": "Visible numeral1 tile, exact equality differs with shaded background."},
+    {"id": "kmines-flag", "grid_anchor": [56,123], "pitch": 23, "size": [22,22], "query_rc": [0,6], "authored_rc": [[0,6],[1,2],[2,6],[3,6],[5,7],[6,2],[6,7],[8,0]], "intent": "Visible flag tile native patch across a varying background."}
+  ]
+}
