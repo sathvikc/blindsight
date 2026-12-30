@@ -218,3 +218,30 @@ def test_large_native_color_cli_mcp_schema(tmp_path,capsys):
         jsonschema.validate(expected,OUTPUT_SCHEMAS[name]);assert main([str(p),*flags,"-f","json"])==0;assert json.loads(capsys.readouterr().out)==expected
         r=mcp_server.handle_message({"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":name,"arguments":{"source":str(p),"format":"json",**args}}})["result"]
         assert not r["isError"] and json.loads(r["content"][0]["text"])==expected
+
+
+@pytest.mark.parametrize("path_kind",["large-success","large-refusal","large-error","ordinary"])
+def test_owned_large_source_context_exit_precedes_explicit_close(tmp_path,monkeypatch,path_kind):
+    size=(2001,2000) if path_kind!="ordinary" else (10,10)
+    path=save(tmp_path,Image.new("RGB",size,(1,2,3)))
+    events=[];real_exit=PngImagePlugin.PngImageFile.__exit__;real_close=PngImagePlugin.PngImageFile.close;real_measure=native._measure
+    def managed_exit(im,*a):
+        # Pillow10.4's actual managed exit raises if the core was already
+        # explicitly closed. Exercise the required release order on any Pillow.
+        assert not any(k=="explicit_close" and i==id(im) for k,i in events)
+        events.append(("context_exit",id(im)));return real_exit(im,*a)
+    def explicit_close(im,*a):
+        events.append(("explicit_close",id(im)));return real_close(im,*a)
+    def measure(rgb,*a):
+        if path_kind=="large-success":assert [k for k,_ in events]==["context_exit","explicit_close"]
+        return real_measure(rgb,*a)
+    monkeypatch.setattr(PngImagePlugin.PngImageFile,"__exit__",managed_exit)
+    monkeypatch.setattr(PngImagePlugin.PngImageFile,"close",explicit_close)
+    monkeypatch.setattr(native,"_measure",measure)
+    if path_kind=="large-error":
+        with pytest.raises(ValueError,match="smaller than 1x1"):
+            measure_color_regions(path,"#010203",crop=[0,0,1e-8,1e-8])
+    else:
+        r=measure_color_regions(path,"#010203",crop=[0,0,1,1] if path_kind=="large-refusal" else [0,0,.1,.1])
+        assert r["status"]==("abstain" if path_kind=="large-refusal" else "measured")
+    assert [k for k,_ in events]==(["context_exit"] if path_kind=="ordinary" else ["context_exit","explicit_close"])

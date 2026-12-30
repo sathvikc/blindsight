@@ -198,9 +198,6 @@ def _large_crop_arrays(image, size, crops, *, batch):
     # Pillow's array interface snapshots bytes independent of the decoder.
     for box in dict.fromkeys(boxes):
         arrays[box] = _large_crop_rgb(image, box, gray_key, alpha)
-    # A Pillow context manager closes the file, not the decoded pixel core.
-    # Only bounded independent ROI arrays should remain during measurement.
-    image.close()
     return size, arrays, None, boxes if batch else boxes[0]
 
 
@@ -223,41 +220,50 @@ def _load_native_rgb(source, *, batch_crops=None, preflight=None, large_crop=Non
     file = _native_path(source)
     if file.stat().st_size > _MAX_SOURCE_BYTES:
         return None, None, "source_bytes_cap", None
-    with Image.open(file) as im:
-        w, h = size = im.size
-        crops = batch_crops if batch_crops is not None else [large_crop] if large_crop is not None else []
-        large_roi = (w*h > _MAX_PIXELS and bool(crops) and all(crop is not None for crop in crops)
-                     and type(im) in (JpegImagePlugin.JpegImageFile, PngImagePlugin.PngImageFile))
-        reason = _native_header_reason(im, max_pixels=_MAX_RGB8_CROP_SOURCE_PIXELS if large_roi else None)
-        if reason is not None:
-            return size, None, reason, None
-        if large_roi:
-            return _large_crop_arrays(im, size, crops, batch=batch_crops is not None)
-        boxes = None
-        if batch_crops is not None:
-            boxes = [_crop_box(crop, w, h) if crop is not None else None
-                     for crop in batch_crops]
-            area = sum(w*h if box is None else (box[2]-box[0])*(box[3]-box[1])
-                       for box in boxes)
-            if area > _MAX_BATCH_PIXELS:
-                raise ValueError(f"batch exceeds {_MAX_BATCH_PIXELS} measured pixels")
-        elif preflight is not None:
-            boxes = preflight(w, h)
-        gray_key, _, frame_scope = load_measured_source(im, coordinate_frame="native")
-        if frame_scope is not None:
-            return size, None, "animated_image", None
-        if im.size != size:
-            return size, None, "decoded_size_changed", None
-        if has_alpha_data(im):
-            rgba = visual_rgba(im, gray_key)
-            visual = Image.new("RGB", im.size, "white")
-            visual.paste(rgba, mask=rgba.getchannel("A"))
-        else:
-            # Match the established native opaque grayscale PNG16 proxy.
-            visual = gray16_png_rgb(im)
-            if visual is None:
-                visual = im.convert("RGB")
-        return size, np.asarray(visual), None, boxes
+    large_source = None
+    try:
+        with Image.open(file) as im:
+            w, h = size = im.size
+            crops = batch_crops if batch_crops is not None else [large_crop] if large_crop is not None else []
+            large_roi = (w*h > _MAX_PIXELS and bool(crops) and all(crop is not None for crop in crops)
+                         and type(im) in (JpegImagePlugin.JpegImageFile, PngImagePlugin.PngImageFile))
+            reason = _native_header_reason(im, max_pixels=_MAX_RGB8_CROP_SOURCE_PIXELS if large_roi else None)
+            if reason is not None:
+                return size, None, reason, None
+            if large_roi:
+                large_source = im
+                return _large_crop_arrays(im, size, crops, batch=batch_crops is not None)
+            boxes = None
+            if batch_crops is not None:
+                boxes = [_crop_box(crop, w, h) if crop is not None else None
+                         for crop in batch_crops]
+                area = sum(w*h if box is None else (box[2]-box[0])*(box[3]-box[1])
+                           for box in boxes)
+                if area > _MAX_BATCH_PIXELS:
+                    raise ValueError(f"batch exceeds {_MAX_BATCH_PIXELS} measured pixels")
+            elif preflight is not None:
+                boxes = preflight(w, h)
+            gray_key, _, frame_scope = load_measured_source(im, coordinate_frame="native")
+            if frame_scope is not None:
+                return size, None, "animated_image", None
+            if im.size != size:
+                return size, None, "decoded_size_changed", None
+            if has_alpha_data(im):
+                rgba = visual_rgba(im, gray_key)
+                visual = Image.new("RGB", im.size, "white")
+                visual.paste(rgba, mask=rgba.getchannel("A"))
+            else:
+                # Match the established native opaque grayscale PNG16 proxy.
+                visual = gray16_png_rgb(im)
+                if visual is None:
+                    visual = im.convert("RGB")
+            return size, np.asarray(visual), None, boxes
+    finally:
+        # Pillow's context exits before the explicit close of the decoded
+        # pixel core. Older Pillow closes its file twice if close() precedes
+        # __exit__. No source pixels remain during large ROI measurement.
+        if large_source is not None:
+            large_source.close()
 
 
 def _query_result(base, channels, size, rgb, reason, box):
