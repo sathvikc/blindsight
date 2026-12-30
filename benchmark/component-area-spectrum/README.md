@@ -96,7 +96,11 @@ component dictionary. The area and geometry describe matching pixels only.
 
 - Exact promoted BlindSight 0.48.0 ef46364dfa6f6ed5bebda1f3c2d52072f56ebdc7.
 - Python 3.12.16, Pillow 13.0.0, NumPy 2.5.5, OpenCV 4.14.0;
-  direct OpenCV set one thread. Installed library unchanged.
+  measure.py set OpenCV to one thread process-wide, for both direct and
+  library batch measurements. The subsequent single.py run used the
+  environment default threading and a different workload; timings are
+  illustrative, not a matched performance comparison. Installed library
+  unchanged.
 - [Pre-engine protocol](prospective.md), [freeze](freeze.json)
   SHA256 c2a8daddf23fb93e76fdef660d26d1e70ec869e324d603cfcf1c2f545f9ae618,
   [all primary receipts](results.json) and [fair single-query
