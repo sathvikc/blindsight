@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.46.2] — Unreleased
+
+### Changed
+
+- Copy only the required RGB pixels from a native JPEG or PNG when reading a detected table. The table geometry, cell reader input and results stay the same. Parent-process memory peaks fell on the tested high-resolution table-reader workloads; this is not an accuracy change.
+
 ## [0.46.1] — Unreleased
 
 ### Changed

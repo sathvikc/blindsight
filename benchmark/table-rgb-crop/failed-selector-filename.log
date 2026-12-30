@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/e5e5993e32be/table-crop-study/selectors.py", line 3, in <module>
+    from PIL import Image,ImageCms,JpegImagePlugin,PngImagePlugin
+  File "/workspace/scratch/e5e5993e32be/rgb-copy-release/ocr/lib/python3.12/site-packages/PIL/JpegImagePlugin.py", line 52, in <module>
+    import subprocess
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 119, in <module>
+    import selectors
+  File "/workspace/scratch/e5e5993e32be/table-crop-study/selectors.py", line 10, in <module>
+    im.save(O/name,**kw)
+  File "/workspace/scratch/e5e5993e32be/rgb-copy-release/ocr/lib/python3.12/site-packages/PIL/Image.py", line 2665, in save
+    init()
+  File "/workspace/scratch/e5e5993e32be/rgb-copy-release/ocr/lib/python3.12/site-packages/PIL/Image.py", line 490, in init
+    __import__(f"{__spec__.parent}.{plugin}", globals(), locals(), [])
+  File "/workspace/scratch/e5e5993e32be/rgb-copy-release/ocr/lib/python3.12/site-packages/PIL/MpoImagePlugin.py", line 108, in <module>
+    class MpoImageFile(JpegImagePlugin.JpegImageFile):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: partially initialized module 'PIL.JpegImagePlugin' has no attribute 'JpegImageFile' (most likely due to a circular import)

@@ -11,6 +11,7 @@ from bisect import bisect_right
 from typing import Any
 
 import numpy as np
+from PIL import Image, JpegImagePlugin, PngImagePlugin
 
 from ..context import ImageContext, ModuleUnavailable
 from ..geometry import region_name
@@ -103,6 +104,14 @@ def _crossings_exist(h_mask: np.ndarray, v_mask: np.ndarray,
     return found >= _MIN_CROSSINGS * len(ys) * len(xs)
 
 
+def _rgb_crop(image: Image.Image, box: tuple[int, int, int, int]) -> Image.Image:
+    # Already-loaded native RGB decoders can copy just the requested pixels.
+    # Keep conversion for other modes/classes and transformed visual rasters.
+    if image.mode == "RGB" and type(image) in (JpegImagePlugin.JpegImageFile, PngImagePlugin.PngImageFile):
+        return image.crop(box)
+    return image.convert("RGB").crop(box)
+
+
 def _cell_texts(ctx: ImageContext, bbox: tuple[int, int, int, int],
                 ys: list[int], xs: list[int],
                 work_w: int, work_h: int) -> list[list[str]] | None:
@@ -114,7 +123,7 @@ def _cell_texts(ctx: ImageContext, bbox: tuple[int, int, int, int],
         return None
     x0, y0, x1, y1 = bbox
     full_w, full_h = ctx.visual_pil.size
-    crop = ctx.visual_pil.convert("RGB").crop((
+    crop = _rgb_crop(ctx.visual_pil, (
         int(x0 / work_w * full_w), int(y0 / work_h * full_h),
         int(x1 / work_w * full_w), int(y1 / work_h * full_h),
     ))
