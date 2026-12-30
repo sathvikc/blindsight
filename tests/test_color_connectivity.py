@@ -90,14 +90,16 @@ def test_near_max_fragmentation_bounded_scratch_and_single_decode(tmp_path,monke
     a[::2,::2]=(17,34,51)
     p=save(tmp_path,a)
     loads=[];sizes=[];ids=[]
-    old_load=native.load_measured_source;old_cmp=native.cv2.compare
+    old_load=native.load_measured_source;old_equal=np.equal
     def load(*args,**kwargs):
         loads.append(1);return old_load(*args,**kwargs)
-    def compare(labels,label,cmpop,*,dst):
-        sizes.append((labels.nbytes,dst.nbytes));ids.append(id(dst))
-        return old_cmp(labels,label,cmpop,dst=dst)
+    def equal(*args,**kwargs):
+        out=kwargs.get("out")
+        if isinstance(out,np.ndarray) and len(args)==2 and args[0].dtype==np.int32:
+            sizes.append((args[0].nbytes,out.nbytes));ids.append(id(out))
+        return old_equal(*args,**kwargs)
     monkeypatch.setattr(native,"load_measured_source",load)
-    monkeypatch.setattr(native.cv2,"compare",compare)
+    monkeypatch.setattr(np,"equal",equal)
     monkeypatch.setattr(native.cv2,"connectedComponentsWithStatsWithAlgorithm",
                         lambda *a,**k:pytest.fail("all-component statistics allocated"))
     pts=[[2*i,0] for i in range(32)]
@@ -208,3 +210,38 @@ def test_transport_and_schema_errors(tmp_path,capsys):
     assert main([str(p),"--measure-color-connectivity",json.dumps(q),"--modules","stats"])==2
     assert main([str(p),"--measure-color-connectivity",json.dumps(q),"--color-tolerance","1"])==2
     with pytest.raises(ValueError):run_connectivity_query(p,[])
+
+
+def test_legacy_bounding_rect_last_row_two_pixels(tmp_path):
+    # OpenCV 4.8's uint8 mask boundingRect can report width 1 here.
+    # The independently witnessed selected component has two actual pixels.
+    a=np.zeros((2,2,3),np.uint8);a[1,:]=(17,34,51)
+    p=save(tmp_path,a);points=[[0,1],[1,1],[0,0]]
+    out=measure_color_connectivity(p,"#112233",points=points)
+    seeds,groups=scalar_oracle(a,points,(17,34,51),0)
+    assert out["seeds"]==seeds and out["groups"]==groups==[{"group":1,"matched_pixels":2,"box_pixels":[0,1,2,2]}]
+    jsonschema.validate(out,OUTPUT_SCHEMAS["measure_color_connectivity"])
+
+
+def test_mask_projection_small_edge_geometry(tmp_path):
+    # Native image dimensions, including widths that misalign legacy OpenCV
+    # mask rows. Use actual decoded PNGs and independent scalar BFS.
+    for h in range(1,10):
+        for w in range(1,18):
+            a=np.zeros((h,w,3),np.uint8);a[-1,:min(w,3)]=(17,34,51)
+            if w>6:a[-1,-1]=(17,34,51)
+            p=save(tmp_path,a);points=[[min(w-1,2),h-1],[w-1,h-1],[0,0],[0,h-1]]
+            out=measure_color_connectivity(p,"#112233",points=points)
+            seeds,groups=scalar_oracle(a,points,(17,34,51),0)
+            assert out["seeds"]==seeds and out["groups"]==groups,(w,h,out,groups)
+
+
+def test_single_pixel_connectivity_match_and_miss(tmp_path):
+    p=save(tmp_path,np.array([[[17,34,51]]],np.uint8))
+    hit=measure_color_connectivity(p,"#112233",points=[[0,0],[0,0]])
+    assert hit["groups"]==[{"group":1,"matched_pixels":1,"box_pixels":[0,0,1,1]}]
+    assert [s["group"] for s in hit["seeds"]]==[1,1]
+    miss=measure_color_connectivity(p,"#ffffff",points=[[0,0]])
+    assert miss["groups"]==[] and miss["seeds"]==[{"point":[0,0],"matches_color":False,"group":None}]
+    jsonschema.validate(hit,OUTPUT_SCHEMAS["measure_color_connectivity"])
+    jsonschema.validate(miss,OUTPUT_SCHEMAS["measure_color_connectivity"])

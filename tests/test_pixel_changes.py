@@ -691,7 +691,7 @@ def test_large_crop_native_orientation_and_sequential_release(tmp_path,monkeypat
     def spy(im,sz,*,box=None):
         assert box==(100,100,103,103)
         if images:
-            with pytest.raises(ValueError):_ = images[0].im
+            with pytest.raises(ValueError):images[0].getpixel((0,0))
         images.append(im)
         return original(im,sz,box=box)
     monkeypatch.setattr(pixel_changes,"_opaque_rgb",spy)
@@ -712,3 +712,53 @@ def test_large_crop_cli_mcp_and_invalid_crop_before_paths(tmp_path,capsys,monkey
     monkeypatch.setattr(color_regions,"_native_path",fail)
     with pytest.raises(ValueError,match="between 0 and 1"):
         compare_pixel_changes("missing","missing",crop=[0,0,1.001,1])
+
+
+@pytest.mark.parametrize("formats",[("png","png"),("png","jpg"),("jpg","png")])
+def test_large_pairwise_managed_exit_precedes_core_release(tmp_path,monkeypatch,formats):
+    from PIL import JpegImagePlugin, PngImagePlugin
+    size=(2001,2000);crop=_large_crop(size,[100,100,103,103]);a=Image.new("RGB",size,"black")
+    p=save(tmp_path,a,"first."+formats[0]);q=save(tmp_path,a,"second."+formats[1]);images=[];events=[];indices={}
+    for cls in (PngImagePlugin.PngImageFile,JpegImagePlugin.JpegImageFile):
+        exit_method,close_method=cls.__exit__,cls.close
+        def exited(self,*args,original=exit_method):
+            if id(self) in indices:events.append(("exit",indices[id(self)]))
+            return original(self,*args)
+        def closed(self,*args,original=close_method):
+            if id(self) in indices:events.append(("close",indices[id(self)]))
+            return original(self,*args)
+        monkeypatch.setattr(cls,"__exit__",exited);monkeypatch.setattr(cls,"close",closed)
+    old_load=pixel_changes._opaque_rgb;old_measure=color_regions._measure_mask
+    def load(im,*args,**kwargs):
+        if images:
+            with pytest.raises(ValueError):images[0].getpixel((0,0))
+        events.append(("decode",len(images)));indices[id(im)]=len(images);images.append(im);return old_load(im,*args,**kwargs)
+    def measure(*args,**kwargs):
+        for image in images:
+            with pytest.raises(ValueError):image.getpixel((0,0))
+        events.append(("measure",None));return old_measure(*args,**kwargs)
+    monkeypatch.setattr(pixel_changes,"_opaque_rgb",load);monkeypatch.setattr(color_regions,"_measure_mask",measure)
+    result=compare_pixel_changes(p,q,crop=crop);schema(result)
+    assert result["changed_pixels"]==0
+    assert events==[("decode",0),("exit",0),("close",0),("decode",1),("exit",1),("close",1),("measure",None)]
+
+
+@pytest.mark.parametrize("bad_second",["transparent","truncated"])
+def test_large_pairwise_second_failure_keeps_original_reason_and_first_release(tmp_path,monkeypatch,bad_second):
+    size=(2001,2000);crop=_large_crop(size,[100,100,103,103]);p=save(tmp_path,Image.new("RGB",size,"black"));q=tmp_path/"bad.png"
+    if bad_second=="transparent":
+        im=Image.new("RGBA",size,(0,0,0,255));im.putpixel((0,0),(0,0,0,0));im.save(q)
+    else:_header_only_png(q,size)
+    images=[];old_load=pixel_changes._opaque_rgb
+    def load(im,*args,**kwargs):
+        if images:
+            with pytest.raises(ValueError):images[0].getpixel((0,0))
+        images.append(im);return old_load(im,*args,**kwargs)
+    monkeypatch.setattr(pixel_changes,"_opaque_rgb",load)
+    monkeypatch.setattr(color_regions,"_measure_mask",lambda *a,**k:pytest.fail("failed source reached comparison"))
+    if bad_second=="transparent":
+        result=compare_pixel_changes(p,q,crop=crop);schema(result)
+        assert result["reason"]=="nonopaque_image" and result["reason_source"]=="second"
+    else:
+        with pytest.raises(OSError):compare_pixel_changes(p,q,crop=crop)
+    assert len(images)==2

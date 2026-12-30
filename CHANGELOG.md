@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.47.1] — Unreleased
+
+### Fixed
+
+- Large native PNG pixel comparisons work with Pillow 10.4. Exit each decoder context before closing its decoded pixels, still releasing the first image before decoding the second.
+- Native color connectivity returns complete component boxes on older OpenCV versions and measures matching 1×1 images. Counts, group ordering and eight-neighbor rules remain unchanged.
+
+### Changed
+
+- CI also tests a pinned legacy NumPy, OpenCV and Pillow combination. Older Pillow lacks the AVIF decoder; the existing capability tests report those skips. The current reference coverage gate is unchanged.
+
 ## [0.47.0] — Unreleased
 
 ### Added

@@ -1,0 +1,826 @@
+{
+  "real_freeze_sha256": "59430847c4233212e6637106f60987863ed943064f57b2e619c00907f132df2c",
+  "files": {
+    "ordinary-edited.png": "6369db82d4e57083016c2dd603f0b801b4d7c919473ffa8763e77d5250ec7378",
+    "uswds-0-0.png": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+    "rgba-ok.png": "cc255b5f2bcf9796a3b16c0b0bb197ac904e03645facc806e3fb74ad7d8b5441",
+    "uswds4k.png": "28124feb0385df7b252946e43ddeb6268c294c786b0302635200847590f97a52",
+    "vertical.png": "f19c5044e73d9ccd71ebe98bce93ce702c5707a120141f3d22d5743fc772b854",
+    "rgba-outside.png": "3df4c1ca60d5501c15e90038decf85e256a958fec157f22343981ca6626c7136",
+    "one.png": "d1adec87d770dfb29dec4c6f1a929c7984f1795168293e6565835ccd48aa3cfb",
+    "horizontal.png": "841443441854df79e35ebd872c3df7636ab3115e589d7c7fdc903dccb5a0d05e",
+    "edge.png": "b2a0a3a9bd8a1f85015f36b0615c71d116f39bf4c821c1c231d90444a4bbe31d",
+    "uswds4k-edited.png": "f1953ee3a80349535020fb184a9d3d17ec30977a7b75addc0e8dd8604d1690fc",
+    "govuk-default.png": "9f7c1b9dc26b5f9eaa9bfd33c2ea19714b36e84ae8dac2582f0d3e2f784302c0"
+  },
+  "plans": [
+    {
+      "id": "large-None",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "uswds4k.png",
+        "uswds4k-edited.png"
+      ],
+      "options": {
+        "crop": [
+          0.39375,
+          0.2967592592592593,
+          0.4192708333333333,
+          0.31527777777777777
+        ]
+      },
+      "expected": {
+        "status": "compared",
+        "changed_pixels": 1
+      },
+      "old_legacy_error": true
+    },
+    {
+      "id": "large-0",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "uswds4k.png",
+        "uswds4k-edited.png"
+      ],
+      "options": {
+        "crop": [
+          0.39375,
+          0.2967592592592593,
+          0.4192708333333333,
+          0.31527777777777777
+        ],
+        "channel_tolerance": 0
+      },
+      "expected": {
+        "status": "compared",
+        "changed_pixels": 1
+      },
+      "old_legacy_error": true
+    },
+    {
+      "id": "large-1",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "uswds4k.png",
+        "uswds4k-edited.png"
+      ],
+      "options": {
+        "crop": [
+          0.39375,
+          0.2967592592592593,
+          0.4192708333333333,
+          0.31527777777777777
+        ],
+        "channel_tolerance": 1
+      },
+      "expected": {
+        "status": "compared",
+        "changed_pixels": 0
+      },
+      "old_legacy_error": true
+    },
+    {
+      "id": "large-16",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "uswds4k.png",
+        "uswds4k-edited.png"
+      ],
+      "options": {
+        "crop": [
+          0.39375,
+          0.2967592592592593,
+          0.4192708333333333,
+          0.31527777777777777
+        ],
+        "channel_tolerance": 16
+      },
+      "expected": {
+        "status": "compared",
+        "changed_pixels": 0
+      },
+      "old_legacy_error": true
+    },
+    {
+      "id": "large-reverse",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "uswds4k-edited.png",
+        "uswds4k.png"
+      ],
+      "options": {
+        "crop": [
+          0.39375,
+          0.2967592592592593,
+          0.4192708333333333,
+          0.31527777777777777
+        ]
+      },
+      "expected": {
+        "status": "compared",
+        "changed_pixels": 1
+      },
+      "old_legacy_error": true
+    },
+    {
+      "id": "large-full-cap",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "uswds4k.png",
+        "uswds4k-edited.png"
+      ],
+      "options": {},
+      "expected": {
+        "status": "abstain",
+        "reason": "input_cap"
+      },
+      "old_legacy_error": false
+    },
+    {
+      "id": "large-crop-cap",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "uswds4k.png",
+        "uswds4k-edited.png"
+      ],
+      "options": {
+        "crop": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "crop_cap"
+      },
+      "old_legacy_error": false
+    },
+    {
+      "id": "ordinary-exact",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "govuk-default.png",
+        "ordinary-edited.png"
+      ],
+      "options": {},
+      "expected": {
+        "status": "compared",
+        "changed_pixels": 1
+      },
+      "old_legacy_error": false
+    },
+    {
+      "id": "ordinary-crop",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "govuk-default.png",
+        "ordinary-edited.png"
+      ],
+      "options": {
+        "crop": [
+          0,
+          0,
+          0.1,
+          0.1
+        ]
+      },
+      "expected": {
+        "status": "compared",
+        "changed_pixels": 1
+      },
+      "old_legacy_error": false
+    },
+    {
+      "id": "alpha-first-refused",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "rgba-outside.png",
+        "rgba-ok.png"
+      ],
+      "options": {
+        "crop": [
+          0.04997501249375312,
+          0.05,
+          0.05147426286856572,
+          0.0515
+        ]
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "nonopaque_image",
+        "reason_source": "first"
+      },
+      "old_legacy_error": false
+    },
+    {
+      "id": "alpha-second-refused",
+      "tool": "compare_pixel_changes",
+      "files": [
+        "rgba-ok.png",
+        "rgba-outside.png"
+      ],
+      "options": {
+        "crop": [
+          0.04997501249375312,
+          0.05,
+          0.05147426286856572,
+          0.0515
+        ]
+      },
+      "expected": {
+        "status": "abstain",
+        "reason": "nonopaque_image",
+        "reason_source": "second"
+      },
+      "old_legacy_error": true
+    },
+    {
+      "id": "single-hit",
+      "tool": "measure_color_connectivity",
+      "files": [
+        "one.png"
+      ],
+      "options": {
+        "color": "#112233",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "tolerance": 0
+      },
+      "expected": {
+        "status": "measured",
+        "groups": [
+          {
+            "group": 1,
+            "matched_pixels": 1,
+            "box_pixels": [
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "seeds": [
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": true,
+            "group": 1
+          }
+        ]
+      },
+      "old_legacy_error": true,
+      "old_current_error": true,
+      "legacy_wrong_geometry": false
+    },
+    {
+      "id": "single-miss",
+      "tool": "measure_color_connectivity",
+      "files": [
+        "one.png"
+      ],
+      "options": {
+        "color": "#ffffff",
+        "points": [
+          [
+            0,
+            0
+          ]
+        ],
+        "tolerance": 0
+      },
+      "expected": {
+        "status": "measured",
+        "groups": [],
+        "seeds": [
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": false,
+            "group": null
+          }
+        ]
+      },
+      "old_legacy_error": false,
+      "old_current_error": false,
+      "legacy_wrong_geometry": false
+    },
+    {
+      "id": "edge",
+      "tool": "measure_color_connectivity",
+      "files": [
+        "edge.png"
+      ],
+      "options": {
+        "color": "#112233",
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "tolerance": 0
+      },
+      "expected": {
+        "status": "measured",
+        "groups": [
+          {
+            "group": 1,
+            "matched_pixels": 2,
+            "box_pixels": [
+              0,
+              1,
+              2,
+              2
+            ]
+          }
+        ],
+        "seeds": [
+          {
+            "point": [
+              0,
+              1
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              1,
+              1
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": false,
+            "group": null
+          }
+        ]
+      },
+      "old_legacy_error": false,
+      "old_current_error": false,
+      "legacy_wrong_geometry": true
+    },
+    {
+      "id": "vertical",
+      "tool": "measure_color_connectivity",
+      "files": [
+        "vertical.png"
+      ],
+      "options": {
+        "color": "#112233",
+        "points": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "tolerance": 0
+      },
+      "expected": {
+        "status": "measured",
+        "groups": [
+          {
+            "group": 1,
+            "matched_pixels": 1,
+            "box_pixels": [
+              0,
+              3,
+              1,
+              4
+            ]
+          },
+          {
+            "group": 2,
+            "matched_pixels": 2,
+            "box_pixels": [
+              0,
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "seeds": [
+          {
+            "point": [
+              0,
+              3
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": true,
+            "group": 2
+          },
+          {
+            "point": [
+              0,
+              2
+            ],
+            "matches_color": false,
+            "group": null
+          },
+          {
+            "point": [
+              0,
+              1
+            ],
+            "matches_color": true,
+            "group": 2
+          }
+        ]
+      },
+      "old_legacy_error": false,
+      "old_current_error": false,
+      "legacy_wrong_geometry": false
+    },
+    {
+      "id": "horizontal",
+      "tool": "measure_color_connectivity",
+      "files": [
+        "horizontal.png"
+      ],
+      "options": {
+        "color": "#112233",
+        "points": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "tolerance": 0
+      },
+      "expected": {
+        "status": "measured",
+        "groups": [
+          {
+            "group": 1,
+            "matched_pixels": 1,
+            "box_pixels": [
+              3,
+              0,
+              4,
+              1
+            ]
+          },
+          {
+            "group": 2,
+            "matched_pixels": 2,
+            "box_pixels": [
+              0,
+              0,
+              2,
+              1
+            ]
+          }
+        ],
+        "seeds": [
+          {
+            "point": [
+              3,
+              0
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": true,
+            "group": 2
+          },
+          {
+            "point": [
+              2,
+              0
+            ],
+            "matches_color": false,
+            "group": null
+          },
+          {
+            "point": [
+              1,
+              0
+            ],
+            "matches_color": true,
+            "group": 2
+          }
+        ]
+      },
+      "old_legacy_error": false,
+      "old_current_error": false,
+      "legacy_wrong_geometry": false
+    },
+    {
+      "id": "actual-govuk",
+      "tool": "measure_color_connectivity",
+      "files": [
+        "govuk-default.png"
+      ],
+      "options": {
+        "color": "#0f7a52",
+        "points": [
+          [
+            35,
+            35
+          ],
+          [
+            39,
+            39
+          ],
+          [
+            190,
+            60
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "tolerance": 0
+      },
+      "expected": {
+        "status": "measured",
+        "groups": [
+          {
+            "group": 1,
+            "matched_pixels": 5644,
+            "box_pixels": [
+              30,
+              30,
+              204,
+              68
+            ]
+          }
+        ],
+        "seeds": [
+          {
+            "point": [
+              35,
+              35
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              39,
+              39
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              190,
+              60
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": false,
+            "group": null
+          }
+        ]
+      },
+      "old_legacy_error": false,
+      "old_current_error": false,
+      "legacy_wrong_geometry": false
+    },
+    {
+      "id": "actual-uswds",
+      "tool": "measure_color_connectivity",
+      "files": [
+        "uswds-0-0.png"
+      ],
+      "options": {
+        "color": "#005ea2",
+        "points": [
+          [
+            40,
+            570
+          ],
+          [
+            45,
+            575
+          ],
+          [
+            115,
+            580
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "tolerance": 0
+      },
+      "expected": {
+        "status": "measured",
+        "groups": [
+          {
+            "group": 1,
+            "matched_pixels": 3299,
+            "box_pixels": [
+              36,
+              562,
+              133,
+              601
+            ]
+          }
+        ],
+        "seeds": [
+          {
+            "point": [
+              40,
+              570
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              45,
+              575
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              115,
+              580
+            ],
+            "matches_color": true,
+            "group": 1
+          },
+          {
+            "point": [
+              0,
+              0
+            ],
+            "matches_color": false,
+            "group": null
+          }
+        ]
+      },
+      "old_legacy_error": false,
+      "old_current_error": false,
+      "legacy_wrong_geometry": false
+    },
+    {
+      "id": "measure_color_regions",
+      "tool": "measure_color_regions",
+      "files": [
+        "uswds4k.png"
+      ],
+      "options": {
+        "color": "#005ea2",
+        "crop": [
+          0.39375,
+          0.2967592592592593,
+          0.4192708333333333,
+          0.31527777777777777
+        ]
+      },
+      "expected": {}
+    },
+    {
+      "id": "measure_color_palette",
+      "tool": "measure_color_palette",
+      "files": [
+        "uswds4k.png"
+      ],
+      "options": {
+        "crop": [
+          0.39375,
+          0.2967592592592593,
+          0.4192708333333333,
+          0.31527777777777777
+        ]
+      },
+      "expected": {}
+    },
+    {
+      "id": "measure_color_regions_batch",
+      "tool": "measure_color_regions_batch",
+      "files": [
+        "uswds4k.png"
+      ],
+      "options": {
+        "queries": [
+          {
+            "color": "#005ea2",
+            "crop": [
+              0.39375,
+              0.2967592592592593,
+              0.4192708333333333,
+              0.31527777777777777
+            ]
+          },
+          {
+            "color": "#010203",
+            "crop": [
+              0.39375,
+              0.2967592592592593,
+              0.4192708333333333,
+              0.31527777777777777
+            ]
+          }
+        ]
+      },
+      "expected": {}
+    },
+    {
+      "id": "measure_color_runs",
+      "tool": "measure_color_runs",
+      "files": [
+        "govuk-default.png"
+      ],
+      "options": {
+        "color": "#0f7a52",
+        "axis": "rows",
+        "positions": [
+          35
+        ],
+        "span": [
+          30,
+          204
+        ]
+      },
+      "expected": {}
+    }
+  ]
+}

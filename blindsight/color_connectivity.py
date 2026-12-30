@@ -36,10 +36,16 @@ def _selected_geometry(labels, groups):
     cv = _native.cv2
     result = []
     for label, group in groups.items():
-        cv.compare(labels, label, cv.CMP_EQ, dst=scratch)
-        x, y, w, h = cv.boundingRect(scratch)
+        # OpenCV scalar compare also rejects a 1x1 label array. NumPy
+        # writes the exact 0/1 mask into the same reusable byte buffer.
+        np.equal(labels, label, out=scratch)
+        # OpenCV 4.8 can omit edge pixels from a uint8-mask boundingRect
+        # (upstream #24217). Project nonzero presence onto each axis.
+        # Every selected label is present; only O(width + height) scratch.
+        xs = np.flatnonzero(scratch.any(axis=0))
+        ys = np.flatnonzero(scratch.any(axis=1))
         result.append({"group": group, "matched_pixels": cv.countNonZero(scratch),
-                       "box_pixels": [x, y, x+w, y+h]})
+                       "box_pixels": [int(xs[0]), int(ys[0]), int(xs[-1])+1, int(ys[-1])+1]})
     return result
 
 

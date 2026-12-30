@@ -12,6 +12,7 @@ jobs:
           - {python: "3.10", job: compatibility}
           - {python: "3.12", job: compatibility}
           - {python: "3.12.16", job: reference}
+          - {python: "3.12", job: legacy-compatibility}
     name: ${{ matrix.job }} (Python ${{ matrix.python }})
     steps:
       - uses: actions/checkout@v4
@@ -29,6 +30,12 @@ jobs:
         run: python -m pip install '.[dev,ocr,codes]'
       - name: Test current compatible dependencies
         if: matrix.job == 'compatibility'
+        run: python -m pytest tests -q -ra
+      - name: Install pinned legacy dependencies
+        if: matrix.job == 'legacy-compatibility'
+        run: python -m pip install -c tools/compat-legacy-py312.txt '.[dev,ocr,codes]'
+      - name: Test pinned legacy dependencies
+        if: matrix.job == 'legacy-compatibility'
         run: python -m pytest tests -q -ra
       - name: Install pinned coverage environment
         if: matrix.job == 'reference'

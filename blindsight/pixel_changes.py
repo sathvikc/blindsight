@@ -1,6 +1,7 @@
 """Measure pixel changes at caller-asserted matching native coordinates."""
 from __future__ import annotations
 
+from contextlib import ExitStack
 from os import PathLike
 import struct
 import zlib
@@ -206,7 +207,9 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
     for name, path in zip(names, paths):
         if path.stat().st_size > color_regions._MAX_SOURCE_BYTES:
             return _abstain(base, "source_bytes_cap", name)
-    with Image.open(paths[0]) as a, Image.open(paths[1]) as b:
+    with ExitStack() as first_scope, ExitStack() as second_scope:
+        a = first_scope.enter_context(Image.open(paths[0]))
+        b = second_scope.enter_context(Image.open(paths[1]))
         first_size, second_size = a.size, b.size
         base.update(first_size=list(first_size), second_size=list(second_size))
         # Only the matching, explicitly cropped RGB8 PNG/JPEG pair can use
@@ -238,11 +241,16 @@ def compare_pixel_changes(first: str | PathLike[str], second: str | PathLike[str
         if reason is not None:
             return _abstain(base, reason, "first")
         if large_roi:
+            # Pillow 10 cannot exit a PNG context after close() has
+            # invalidated its file handle. Exit first, then release the
+            # decoded pixel core before loading the other source.
+            first_scope.close()
             a.close()
         right, reason = load(b, second_size, **options)
         if reason is not None:
             return _abstain(base, reason, "second")
         if large_roi:
+            second_scope.close()
             b.close()
         if box is not None:
             if not large_roi:

@@ -12,7 +12,7 @@ A passing suite is not a release. Use this list to review a candidate on its dev
 
 ## Reproduce the checks
 
-For the reference run, use a clean Python 3.12.16 environment on Linux with the OCR system dependencies below. The compatibility jobs test Python 3.10 and 3.12 with current dependencies instead:
+For the reference run, use a clean Python 3.12.16 environment on Linux with the OCR system dependencies below. The compatibility jobs test Python 3.10 and 3.12 with current dependencies. The pinned older dependency job runs the same full suite separately:
 
 ```sh
 python -m pip install -c tools/coverage-py312.txt '.[dev,ocr,codes]' coverage
@@ -44,6 +44,13 @@ Build into a clean `dist/` containing one wheel and one source archive. On Ubunt
 
 Investigate an unexpected gap before adjusting the checked-in baseline. Nothing in the package is excluded, including optional-reader guards. Coverage measures the pytest interpreter; the additional installed-binary checks do not inflate its count. These are regression checks, not proof of release readiness.
 
-Floating Python versions do not check the oldest declared dependencies. When changing image loading, use the [same-file decoder comparison](../../evidence/maintenance/0.32.9/decoder-compatibility/README.md) or test the relevant older decoder directly. Report precise refusals and incorrect outputs separately.
+To run the older dependency check, use a fresh Python 3.12 environment:
+
+```sh
+python -m pip install -c tools/compat-legacy-py312.txt '.[dev,ocr,codes]'
+python -m pytest tests -q -ra
+```
+
+Pillow 10.4 does not include the AVIF decoder, so the existing decoder-dependent tests report skips there. The current reference must still run without skips. A pinned older combination is not every possible supported dependency version. When changing image loading, use the [same-file decoder comparison](../../evidence/maintenance/0.32.9/decoder-compatibility/README.md) or test the relevant older decoder directly. Report precise refusals and incorrect outputs separately.
 
 **License metadata:** The wheel and source archive must identify the project as MIT with `License-Expression: MIT` and `License-File: LICENSE`. Check that both contain the exact repository license text. Building from source requires setuptools 77.0.3 or newer; supply it yourself for offline builds without isolation. The runtime still supports Python 3.10 and does not depend on setuptools.
