@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "id": "blank",
+      "family": "synthetic",
+      "path": "blank.png",
+      "sha256": "efd204772e793eb58eab7713b8859ae07260477a7a3263d3d3183d06300881ba",
+      "size": [
+        400,
+        180
+      ],
+      "targets": [],
+      "roi": [
+        5,
+        5,
+        395,
+        175
+      ],
+      "kind": "synthetic_negative",
+      "eligible": "none"
+    },
+    {
+      "id": "icons",
+      "family": "synthetic",
+      "path": "icons.png",
+      "sha256": "6d54c9b38cf30b77747b1479b1db37cbbf1605642d5748fa9a2a78839d607d42",
+      "size": [
+        400,
+        180
+      ],
+      "targets": [],
+      "roi": [
+        5,
+        5,
+        395,
+        175
+      ],
+      "kind": "synthetic_negative",
+      "eligible": "none"
+    },
+    {
+      "id": "lines",
+      "family": "synthetic",
+      "path": "lines.png",
+      "sha256": "3a96243b94d67ebc82dbb55b9a21f2157af16a634fca684846c8dc88d67c45ca",
+      "size": [
+        400,
+        180
+      ],
+      "targets": [],
+      "roi": [
+        5,
+        5,
+        395,
+        175
+      ],
+      "kind": "synthetic_negative",
+      "eligible": "none"
+    }
+  ]
+}

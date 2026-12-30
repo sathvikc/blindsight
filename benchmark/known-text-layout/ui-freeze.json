@@ -1,0 +1,1387 @@
+{
+  "sources": {
+    "https://design-system.service.gov.uk/components/button/default/index.html": {
+      "file": "917879716f5350b7.html",
+      "mime": "text/html",
+      "sha256": "16806e1cbeb3803a28e590965ec65d4c7cc106c4067fce556925cabdb8aad45e"
+    },
+    "https://design-system.service.gov.uk/stylesheets/govuk-frontend-19425e5e83713c223caeea2a404a39b8.min.css": {
+      "file": "62dd66391d70eecb.css",
+      "mime": "text/css",
+      "sha256": "0f06a04719c0c0118bf62196adf3c8e59df933697fc1f810eacb151352a9b7d8"
+    },
+    "https://design-system.service.gov.uk/stylesheets/example-fefc95eb8efde8ae6167db60e417e88d.css": {
+      "file": "be17533881ff3c7a.css",
+      "mime": "text/css",
+      "sha256": "afcbc2b9c6e9d6ecc5f22424577c8b8f37a58539f11088d16a74aab54efcdba5"
+    },
+    "https://design-system.service.gov.uk/assets/fonts/light-94a07e06a1-v2.woff2": {
+      "file": "2f53d8c37e3b6d11.woff2",
+      "mime": "font/woff2",
+      "sha256": "eedfb3c2f7945caebd0b15522b59d6c7f01be17fecd6102fd76452ad4042f7b0"
+    },
+    "https://design-system.service.gov.uk/components/button/start/index.html": {
+      "file": "a938c16771e8b18e.html",
+      "mime": "text/html",
+      "sha256": "9b39ca1690ece8f28b687bee9c72ede75c641e01ed794724734098d4610def74"
+    },
+    "https://design-system.service.gov.uk/assets/fonts/bold-b542beb274-v2.woff2": {
+      "file": "4bd4935e2ef850da.woff2",
+      "mime": "font/woff2",
+      "sha256": "06eba01b1af0f4014b484c711771fef1db30becbf0edf481498da1e4958d3d47"
+    },
+    "https://design-system.service.gov.uk/components/button/secondary/index.html": {
+      "file": "6b41771509c90fc9.html",
+      "mime": "text/html",
+      "sha256": "f52773ca4256f94539179ca7424d8069d4ec7fd4221ae07f1e42dacb73173a20"
+    },
+    "https://design-system.service.gov.uk/components/button/warning/index.html": {
+      "file": "163d714c555bb356.html",
+      "mime": "text/html",
+      "sha256": "77919e29d1672caebc9d2db20a03b26cee5909c1765ddc4583d697def5443fe6"
+    },
+    "https://design-system.service.gov.uk/components/button/inverse/index.html": {
+      "file": "21c0ae5f7ef1e65d.html",
+      "mime": "text/html",
+      "sha256": "27884aa52d77ce00be0ff107c6c42fc65251fb8f81c1f730d481e1fbd7341bbd"
+    },
+    "https://design-system.service.gov.uk/stylesheets/example-inverse-b80ddee0a93f7f1b2cb6a81f182909a8.css": {
+      "file": "dd35060099d1065b.css",
+      "mime": "text/css",
+      "sha256": "d92841a75d151611fc7136a37f239deaa07fc057dee212d741c3646748917a9a"
+    },
+    "https://design-system.service.gov.uk/components/button/disabled/index.html": {
+      "file": "c16b22dbbfa4355f.html",
+      "mime": "text/html",
+      "sha256": "aa7f4822b30b0e2fdb481b867fa839ba8a24bb8d079f012abf348d1947ba151c"
+    },
+    "https://design-system.service.gov.uk/components/button/secondary-combo/index.html": {
+      "file": "2f77b0f3ce845943.html",
+      "mime": "text/html",
+      "sha256": "7b5fe62b2a3cd0894518bca365b3c394e8f7e9893c9c5650ba69fc132b79d90f"
+    },
+    "https://designsystem.digital.gov/components/button/": {
+      "file": "54c6b4e14afdaf12",
+      "mime": "text/html",
+      "sha256": "db0729665c3a29b74772e65acecf182ac0c31504c939a735719ab3016ddb1ff2"
+    },
+    "https://designsystem.digital.gov/assets/css/styles.css": {
+      "file": "08b7e5460e28988a.css",
+      "mime": "text/css",
+      "sha256": "4172a2386ddb32acc32093eafa9b4bf2dc9b826e4de9cfbb5a3c762d2b92b7ab"
+    },
+    "https://designsystem.digital.gov/assets/img/us_flag_small.png": {
+      "file": "15ce3064d7a68b2b.png",
+      "mime": "image/png",
+      "sha256": "5dcdf93abaf205e8a6cc8dea43c4f493fbc75cd7facb2e3e302a85ef6cf9274d"
+    },
+    "https://designsystem.digital.gov/assets/img/icon-dot-gov.svg": {
+      "file": "1aa6aeb796f226f3.svg",
+      "mime": "image/svg+xml",
+      "sha256": "d0228750c35aa8389308c85c3cd6a2175b5fdb950c4f048d731e05d3075cda15"
+    },
+    "https://designsystem.digital.gov/assets/img/icon-https.svg": {
+      "file": "d99a7bcda5a9ec23.svg",
+      "mime": "image/svg+xml",
+      "sha256": "912daff95ce9cabae7d0195d39aa98d49c4bec3b975d404ac266534c069cee20"
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/close.svg": {
+      "file": "6764dd626296415a.svg",
+      "mime": "image/svg+xml",
+      "sha256": "1abf0e0aa201160b9c6d6decca211d6b6ae67d73165fc7c57581db42ef274cf9"
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons-bg/search--white.svg": {
+      "file": "c30f623b71d0b5c4.svg",
+      "mime": "image/svg+xml",
+      "sha256": "d6620912fbb665e50155b0552dadf3adfbba54f8bc9e38c1bf3ab60a05de7b5f"
+    },
+    "https://designsystem.digital.gov/img/gsa-logo.svg": {
+      "file": "27333d911d369f97.svg",
+      "mime": "image/svg+xml",
+      "sha256": "db186311e98bf6cfdd36ff2ed43c08fa6db131c0ab76d9108706e2d8dfae3c43"
+    },
+    "https://designsystem.digital.gov/assets/img/sprite.svg": {
+      "file": "93d798c2570113c0.svg",
+      "mime": "image/svg+xml",
+      "sha256": "58ed4d18cc2ce6153f9c3838d83a4506de0d9c819a6cca6b455e3b072cfe790b"
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/expand_more.svg": {
+      "file": "498a7c16dae9ca7d.svg",
+      "mime": "image/svg+xml",
+      "sha256": "bc1d8378c2d4dabf3610d8a07fddfe50991d9662c991188b6ed0f7e13aaeea0b"
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Regular.woff2": {
+      "file": "4795181156bb5e47.woff2",
+      "mime": "font/woff2",
+      "sha256": "bea988eeadc7c0ddf9644c2dce7efb35f1767eac0187c0967f8a2567473cbbfe"
+    },
+    "https://designsystem.digital.gov/assets/img/uswds-logo/4c-lg-on-black.svg": {
+      "file": "b0fb48527bbdf360.svg",
+      "mime": "image/svg+xml",
+      "sha256": "2784a910a7a67fa1fd82b39b5dc0b5a74711e70d12d0832fb24388cd0272ef76"
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Light.woff2": {
+      "file": "1fc65485d8c52bd2.woff2",
+      "mime": "font/woff2",
+      "sha256": "cbe1f708107d44b5a5c9bc9486fcda5f7c091a261dc725a24697687f878bf150"
+    },
+    "https://designsystem.digital.gov/assets/img/icons/remove-white.svg": {
+      "file": "7f14af2a926ac9a6.svg",
+      "mime": "image/svg+xml",
+      "sha256": "94e0a2487b58be7c39f0e1d27a58c641184df3c4771d9f287afedde0752b9cbf"
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-regular-webfont.woff2": {
+      "file": "89efe1049a1b60f7.woff2",
+      "mime": "font/woff2",
+      "sha256": "8792619becd8b285e78f14bfcf1ad66e2adbae0f5ec8ad131246621f806ac535"
+    },
+    "https://designsystem.digital.gov/assets/fonts/roboto-mono/roboto-mono-v5-latin-regular.woff2": {
+      "file": "c4d78f325afb4aac.woff2",
+      "mime": "font/woff2",
+      "sha256": "e432bb825ca3e0267d628fadb6a8ca63b0cca3fc7345f15c7f080f7a8b82165e"
+    },
+    "https://designsystem.digital.gov/assets/img/usa-icons/launch.svg": {
+      "file": "4b6b324005fa86e4.svg",
+      "mime": "image/svg+xml",
+      "sha256": "eb2ab39390e600818a54d3fbc2184213b651fcc5605f3366d1fd1191c4397121"
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-Bold.woff2": {
+      "file": "2145b69e643ea2aa.woff2",
+      "mime": "font/woff2",
+      "sha256": "970fbaaebe5403cae84370f17f4303f91b317c0e7d44607fb2c7fed7571c013f"
+    },
+    "https://designsystem.digital.gov/assets/fonts/source-sans-pro/sourcesanspro-bold-webfont.woff2": {
+      "file": "79de4551960ffc32.woff2",
+      "mime": "font/woff2",
+      "sha256": "83f67df68dac5c435d964be278d39f70ad8605265b6b99918a46451b77552e92"
+    },
+    "https://designsystem.digital.gov/assets/fonts/public-sans/PublicSans-ExtraLight.woff2": {
+      "file": "59280a615a850e81.woff2",
+      "mime": "font/woff2",
+      "sha256": "eadd211347537f23e2de2602c0bc4c73550377215e10570397fc01b1439ccfe9"
+    }
+  },
+  "failures": {},
+  "cases": [
+    {
+      "id": "govuk-default",
+      "family": "govuk",
+      "path": "govuk-default.png",
+      "sha256": "9f7c1b9dc26b5f9eaa9bfd33c2ea19714b36e84ae8dac2582f0d3e2f784302c0",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Save and continue",
+          "bbox": [
+            42,
+            38,
+            192,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            204,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(15, 122, 82)"
+        }
+      ],
+      "roi": [
+        27,
+        27,
+        207,
+        71
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-default-tight",
+      "family": "govuk",
+      "path": "govuk-default-tight.png",
+      "sha256": "9f7c1b9dc26b5f9eaa9bfd33c2ea19714b36e84ae8dac2582f0d3e2f784302c0",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Save and continue",
+          "bbox": [
+            42,
+            38,
+            192,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            204,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(15, 122, 82)"
+        }
+      ],
+      "roi": [
+        39,
+        35,
+        195,
+        64
+      ],
+      "kind": "real_tight",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-start",
+      "family": "govuk",
+      "path": "govuk-start.png",
+      "sha256": "a26e85b894bfeb15820dded165c5625f2d43a9b9ca5dac02919ad85dc1c7c6ef",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Start now",
+          "bbox": [
+            42,
+            38,
+            178.84375,
+            65
+          ],
+          "element": [
+            30,
+            30,
+            190.84375,
+            73
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(15, 122, 82)"
+        }
+      ],
+      "roi": [
+        27,
+        27,
+        194,
+        76
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-start-tight",
+      "family": "govuk",
+      "path": "govuk-start-tight.png",
+      "sha256": "a26e85b894bfeb15820dded165c5625f2d43a9b9ca5dac02919ad85dc1c7c6ef",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Start now",
+          "bbox": [
+            42,
+            38,
+            178.84375,
+            65
+          ],
+          "element": [
+            30,
+            30,
+            190.84375,
+            73
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(15, 122, 82)"
+        }
+      ],
+      "roi": [
+        39,
+        35,
+        182,
+        68
+      ],
+      "kind": "real_tight",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-secondary",
+      "family": "govuk",
+      "path": "govuk-secondary.png",
+      "sha256": "488da826985718e7f79ca4ab797be613d55e66970de8b2dbb4a77b3cb329eeb3",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Find address",
+          "bbox": [
+            42,
+            38,
+            149,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            161,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(243, 243, 243)"
+        }
+      ],
+      "roi": [
+        27,
+        27,
+        164,
+        71
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-secondary-tight",
+      "family": "govuk",
+      "path": "govuk-secondary-tight.png",
+      "sha256": "488da826985718e7f79ca4ab797be613d55e66970de8b2dbb4a77b3cb329eeb3",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Find address",
+          "bbox": [
+            42,
+            38,
+            149,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            161,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(243, 243, 243)"
+        }
+      ],
+      "roi": [
+        39,
+        35,
+        152,
+        64
+      ],
+      "kind": "real_tight",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-warning",
+      "family": "govuk",
+      "path": "govuk-warning.png",
+      "sha256": "d18da5b7e77a4836d3f042ec55d76f03408ae06e809e8079f7cccfb9c7170b64",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Delete account",
+          "bbox": [
+            42,
+            38,
+            168,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            180,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(202, 53, 53)"
+        }
+      ],
+      "roi": [
+        27,
+        27,
+        183,
+        71
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-warning-tight",
+      "family": "govuk",
+      "path": "govuk-warning-tight.png",
+      "sha256": "d18da5b7e77a4836d3f042ec55d76f03408ae06e809e8079f7cccfb9c7170b64",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Delete account",
+          "bbox": [
+            42,
+            38,
+            168,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            180,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(202, 53, 53)"
+        }
+      ],
+      "roi": [
+        39,
+        35,
+        171,
+        64
+      ],
+      "kind": "real_tight",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-inverse",
+      "family": "govuk",
+      "path": "govuk-inverse.png",
+      "sha256": "c4b296bd6ef056c70174a77d488d64ac25753a02ff5f59a554773edbd9fa933e",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Create an account",
+          "bbox": [
+            42,
+            38,
+            194,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            206,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(255, 255, 255)"
+        }
+      ],
+      "roi": [
+        27,
+        27,
+        209,
+        71
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-inverse-tight",
+      "family": "govuk",
+      "path": "govuk-inverse-tight.png",
+      "sha256": "c4b296bd6ef056c70174a77d488d64ac25753a02ff5f59a554773edbd9fa933e",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Create an account",
+          "bbox": [
+            42,
+            38,
+            194,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            206,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(255, 255, 255)"
+        }
+      ],
+      "roi": [
+        39,
+        35,
+        197,
+        64
+      ],
+      "kind": "real_tight",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-disabled",
+      "family": "govuk",
+      "path": "govuk-disabled.png",
+      "sha256": "603dabd501f27d5a30e2c4f5b08f70cb34b80d6f45c3f29a74688dff9d105537",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Disabled button",
+          "bbox": [
+            42,
+            38,
+            174,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            186,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(15, 122, 82)"
+        }
+      ],
+      "roi": [
+        27,
+        27,
+        189,
+        71
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-disabled-tight",
+      "family": "govuk",
+      "path": "govuk-disabled-tight.png",
+      "sha256": "603dabd501f27d5a30e2c4f5b08f70cb34b80d6f45c3f29a74688dff9d105537",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Disabled button",
+          "bbox": [
+            42,
+            38,
+            174,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            186,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(15, 122, 82)"
+        }
+      ],
+      "roi": [
+        39,
+        35,
+        177,
+        64
+      ],
+      "kind": "real_tight",
+      "eligible": "line"
+    },
+    {
+      "id": "govuk-group",
+      "family": "govuk",
+      "path": "govuk-group.png",
+      "sha256": "688ebd3618939c96c0c3c91935bbfacb8d3b6d2781b57a798ec95e4ee48347cf",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Save and continue",
+          "bbox": [
+            42,
+            38,
+            192,
+            61
+          ],
+          "element": [
+            30,
+            30,
+            204,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(15, 122, 82)"
+        },
+        {
+          "text": "Save as draft",
+          "bbox": [
+            231,
+            38,
+            339,
+            61
+          ],
+          "element": [
+            219,
+            30,
+            351,
+            68
+          ],
+          "font": "\"GDS Transport\", arial, sans-serif",
+          "background": "rgb(243, 243, 243)"
+        }
+      ],
+      "roi": [
+        27,
+        27,
+        354,
+        71
+      ],
+      "kind": "real_sparse",
+      "eligible": "sparse"
+    },
+    {
+      "id": "uswds-0-0",
+      "family": "uswds",
+      "path": "uswds-0-0.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            571.75,
+            113.40625,
+            590.75
+          ],
+          "element": [
+            36,
+            561.75,
+            133.40625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(0, 94, 162)"
+        }
+      ],
+      "roi": [
+        33,
+        558,
+        137,
+        604
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-0-1",
+      "family": "uswds",
+      "path": "uswds-0-1.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            571.75,
+            213.390625,
+            590.75
+          ],
+          "element": [
+            145.375,
+            561.75,
+            233.390625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(26, 68, 128)"
+        }
+      ],
+      "roi": [
+        142,
+        558,
+        237,
+        604
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-0-2",
+      "family": "uswds",
+      "path": "uswds-0-2.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            571.75,
+            316.203125,
+            590.75
+          ],
+          "element": [
+            245.359375,
+            561.75,
+            336.203125,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(22, 46, 81)"
+        }
+      ],
+      "roi": [
+        242,
+        558,
+        340,
+        604
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-group-0",
+      "family": "uswds",
+      "path": "uswds-group-0.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            571.75,
+            113.40625,
+            590.75
+          ],
+          "element": [
+            36,
+            561.75,
+            133.40625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            571.75,
+            213.390625,
+            590.75
+          ],
+          "element": [
+            145.375,
+            561.75,
+            233.390625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(26, 68, 128)"
+        },
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            571.75,
+            316.203125,
+            590.75
+          ],
+          "element": [
+            245.359375,
+            561.75,
+            336.203125,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(22, 46, 81)"
+        },
+        {
+          "text": "Focus",
+          "bbox": [
+            368.171875,
+            571.75,
+            418.0625,
+            590.75
+          ],
+          "element": [
+            348.171875,
+            561.75,
+            438.0625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(0, 94, 162)"
+        },
+        {
+          "text": "Disabled",
+          "bbox": [
+            470.03125,
+            571.75,
+            540.640625,
+            590.75
+          ],
+          "element": [
+            450.03125,
+            561.75,
+            560.640625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "bbox": [
+            592.609375,
+            571.75,
+            697.109375,
+            590.75
+          ],
+          "element": [
+            572.609375,
+            561.75,
+            717.109375,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "bbox": [
+            729.078125,
+            571.75,
+            846.78125,
+            590.75
+          ],
+          "element": [
+            729.078125,
+            573.75,
+            846.78125,
+            589
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "roi": [
+        33,
+        558,
+        850,
+        604
+      ],
+      "kind": "real_sparse",
+      "eligible": "sparse"
+    },
+    {
+      "id": "uswds-1-0",
+      "family": "uswds",
+      "path": "uswds-1-0.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            675.890625,
+            113.40625,
+            694.890625
+          ],
+          "element": [
+            36,
+            665.890625,
+            133.40625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(216, 57, 51)"
+        }
+      ],
+      "roi": [
+        33,
+        662,
+        137,
+        709
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-1-1",
+      "family": "uswds",
+      "path": "uswds-1-1.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            675.890625,
+            213.390625,
+            694.890625
+          ],
+          "element": [
+            145.375,
+            665.890625,
+            233.390625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(181, 9, 9)"
+        }
+      ],
+      "roi": [
+        142,
+        662,
+        237,
+        709
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-1-2",
+      "family": "uswds",
+      "path": "uswds-1-2.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            675.890625,
+            316.203125,
+            694.890625
+          ],
+          "element": [
+            245.359375,
+            665.890625,
+            336.203125,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(139, 10, 3)"
+        }
+      ],
+      "roi": [
+        242,
+        662,
+        340,
+        709
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-group-1",
+      "family": "uswds",
+      "path": "uswds-group-1.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            675.890625,
+            113.40625,
+            694.890625
+          ],
+          "element": [
+            36,
+            665.890625,
+            133.40625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(216, 57, 51)"
+        },
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            675.890625,
+            213.390625,
+            694.890625
+          ],
+          "element": [
+            145.375,
+            665.890625,
+            233.390625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(181, 9, 9)"
+        },
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            675.890625,
+            316.203125,
+            694.890625
+          ],
+          "element": [
+            245.359375,
+            665.890625,
+            336.203125,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(139, 10, 3)"
+        },
+        {
+          "text": "Focus",
+          "bbox": [
+            368.171875,
+            675.890625,
+            418.0625,
+            694.890625
+          ],
+          "element": [
+            348.171875,
+            665.890625,
+            438.0625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(216, 57, 51)"
+        },
+        {
+          "text": "Disabled",
+          "bbox": [
+            470.03125,
+            675.890625,
+            540.640625,
+            694.890625
+          ],
+          "element": [
+            450.03125,
+            665.890625,
+            560.640625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "aria-disabled",
+          "bbox": [
+            592.609375,
+            675.890625,
+            697.109375,
+            694.890625
+          ],
+          "element": [
+            572.609375,
+            665.890625,
+            717.109375,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(201, 201, 201)"
+        },
+        {
+          "text": "Unstyled button",
+          "bbox": [
+            729.078125,
+            675.890625,
+            846.78125,
+            694.890625
+          ],
+          "element": [
+            729.078125,
+            677.890625,
+            846.78125,
+            693.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "roi": [
+        33,
+        662,
+        850,
+        709
+      ],
+      "kind": "real_sparse",
+      "eligible": "sparse"
+    },
+    {
+      "id": "uswds-2-0",
+      "family": "uswds",
+      "path": "uswds-2-0.png",
+      "sha256": "416f49c16ea3022a0627a42ea9cfc3fae96ad575c88973a8067514fe6a30d3cc",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            771.03125,
+            113.40625,
+            790.03125
+          ],
+          "element": [
+            36,
+            761.03125,
+            133.40625,
+            800.28125
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(0, 189, 227)"
+        }
+      ],
+      "roi": [
+        33,
+        758,
+        137,
+        800
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-2-1",
+      "family": "uswds",
+      "path": "uswds-2-1.png",
+      "sha256": "416f49c16ea3022a0627a42ea9cfc3fae96ad575c88973a8067514fe6a30d3cc",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            771.03125,
+            213.390625,
+            790.03125
+          ],
+          "element": [
+            145.375,
+            761.03125,
+            233.390625,
+            800.28125
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(40, 160, 203)"
+        }
+      ],
+      "roi": [
+        142,
+        758,
+        237,
+        800
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-2-2",
+      "family": "uswds",
+      "path": "uswds-2-2.png",
+      "sha256": "416f49c16ea3022a0627a42ea9cfc3fae96ad575c88973a8067514fe6a30d3cc",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            771.03125,
+            316.203125,
+            790.03125
+          ],
+          "element": [
+            245.359375,
+            761.03125,
+            336.203125,
+            800.28125
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(7, 100, 141)"
+        }
+      ],
+      "roi": [
+        242,
+        758,
+        340,
+        800
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-3-0",
+      "family": "uswds",
+      "path": "uswds-3-0.png",
+      "sha256": "19b8db76dad22771977acf1b66a6a0ae84e74481f6f4b263f6bd56d20ec5b9eb",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            390.171875,
+            113.40625,
+            409.171875
+          ],
+          "element": [
+            36,
+            380.171875,
+            133.40625,
+            419.421875
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(250, 148, 65)"
+        }
+      ],
+      "roi": [
+        33,
+        377,
+        137,
+        423
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-3-1",
+      "family": "uswds",
+      "path": "uswds-3-1.png",
+      "sha256": "19b8db76dad22771977acf1b66a6a0ae84e74481f6f4b263f6bd56d20ec5b9eb",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            390.171875,
+            213.390625,
+            409.171875
+          ],
+          "element": [
+            145.375,
+            380.171875,
+            233.390625,
+            419.421875
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(192, 86, 0)"
+        }
+      ],
+      "roi": [
+        142,
+        377,
+        237,
+        423
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "uswds-3-2",
+      "family": "uswds",
+      "path": "uswds-3-2.png",
+      "sha256": "19b8db76dad22771977acf1b66a6a0ae84e74481f6f4b263f6bd56d20ec5b9eb",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            390.171875,
+            316.203125,
+            409.171875
+          ],
+          "element": [
+            245.359375,
+            380.171875,
+            336.203125,
+            419.421875
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(119, 85, 64)"
+        }
+      ],
+      "roi": [
+        242,
+        377,
+        340,
+        423
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    }
+  ]
+}

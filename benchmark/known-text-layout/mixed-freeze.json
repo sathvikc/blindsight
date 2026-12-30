@@ -1,0 +1,122 @@
+{
+  "source": {
+    "sha256": "4dcaca7abf74d120eaee2885fa4c584a854c4fa2e3859c619dcb7a4909643b5f",
+    "url": "https://www.cms.gov/files/document/appendix-b-sample-translated-taglinespdf",
+    "previously studied": true
+  },
+  "packs": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "hin.traineddata": "4c73ffc59d497c186b19d1e90f5d721d678ea6b2e277b719bee4e2af12271825",
+    "osd.traineddata": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff",
+    "eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "spa.traineddata": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464"
+  },
+  "cases": [
+    {
+      "id": "cms-mixed-line",
+      "family": "cms_prior",
+      "path": "cms-hindi-page.png",
+      "sha256": "ccb73e7fde57449c68857b3656c9240c933315afe2f2f5abf3b902444b977381",
+      "size": [
+        1584,
+        1224
+      ],
+      "targets": [
+        {
+          "text": "यदि आपको,",
+          "bbox": [
+            377.20001220703125,
+            926.4675903320312,
+            488.0008239746094,
+            963.3384399414062
+          ],
+          "authored_count": 1
+        },
+        {
+          "text": "या आप जिस",
+          "bbox": [
+            504.0400085449219,
+            926.4675903320312,
+            623.1508178710938,
+            963.3384399414062
+          ],
+          "authored_count": 1
+        },
+        {
+          "text": "[insert Exchange, QHP",
+          "bbox": null,
+          "authored_count": 1
+        }
+      ],
+      "roi": [
+        370,
+        924,
+        1278,
+        964
+      ],
+      "kind": "language_supplement",
+      "eligible": "none",
+      "languages": [
+        null,
+        "hin",
+        "hin+eng",
+        "eng+hin",
+        "missing+eng",
+        "eng+missing"
+      ]
+    },
+    {
+      "id": "cms-mixed-multiline",
+      "family": "cms_prior",
+      "path": "cms-hindi-page.png",
+      "sha256": "ccb73e7fde57449c68857b3656c9240c933315afe2f2f5abf3b902444b977381",
+      "size": [
+        1584,
+        1224
+      ],
+      "targets": [
+        {
+          "text": "यदि आपको,",
+          "bbox": [
+            377.20001220703125,
+            926.4675903320312,
+            488.0008239746094,
+            963.3384399414062
+          ],
+          "authored_count": 1
+        },
+        {
+          "text": "या आप जिस",
+          "bbox": [
+            504.0400085449219,
+            926.4675903320312,
+            623.1508178710938,
+            963.3384399414062
+          ],
+          "authored_count": 1
+        },
+        {
+          "text": "[insert number here]",
+          "bbox": null,
+          "authored_count": 1
+        }
+      ],
+      "roi": [
+        364,
+        918,
+        1306,
+        1060
+      ],
+      "kind": "language_supplement",
+      "eligible": "none",
+      "languages": [
+        null,
+        "hin",
+        "hin+eng",
+        "eng+hin",
+        "missing+eng",
+        "eng+missing"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "note": "Post-primary exploratory: all 12 USWDS single-button targets using authored tighter ROI; does not replace, rescore, or augment primary gate. Motivation: border artifacts in first actual PSM7 reads.",
+  "cases": [
+    {
+      "id": "uswds-0-0-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-0-0.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            571.75,
+            113.40625,
+            590.75
+          ],
+          "element": [
+            36,
+            561.75,
+            133.40625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(0, 94, 162)"
+        }
+      ],
+      "roi": [
+        53,
+        568,
+        117,
+        594
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-0-1-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-0-1.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            571.75,
+            213.390625,
+            590.75
+          ],
+          "element": [
+            145.375,
+            561.75,
+            233.390625,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(26, 68, 128)"
+        }
+      ],
+      "roi": [
+        162,
+        568,
+        217,
+        594
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-0-2-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-0-2.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            571.75,
+            316.203125,
+            590.75
+          ],
+          "element": [
+            245.359375,
+            561.75,
+            336.203125,
+            601
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(22, 46, 81)"
+        }
+      ],
+      "roi": [
+        262,
+        568,
+        320,
+        594
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-1-0-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-1-0.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            675.890625,
+            113.40625,
+            694.890625
+          ],
+          "element": [
+            36,
+            665.890625,
+            133.40625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(216, 57, 51)"
+        }
+      ],
+      "roi": [
+        53,
+        672,
+        117,
+        698
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-1-1-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-1-1.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            675.890625,
+            213.390625,
+            694.890625
+          ],
+          "element": [
+            145.375,
+            665.890625,
+            233.390625,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(181, 9, 9)"
+        }
+      ],
+      "roi": [
+        162,
+        672,
+        217,
+        698
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-1-2-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-1-2.png",
+      "sha256": "863084872bca182af1ee0e01c55c1b559f7d2e5a260ad854cbad489133d3fc65",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            675.890625,
+            316.203125,
+            694.890625
+          ],
+          "element": [
+            245.359375,
+            665.890625,
+            336.203125,
+            705.140625
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(139, 10, 3)"
+        }
+      ],
+      "roi": [
+        262,
+        672,
+        320,
+        698
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-2-0-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-2-0.png",
+      "sha256": "416f49c16ea3022a0627a42ea9cfc3fae96ad575c88973a8067514fe6a30d3cc",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            771.03125,
+            113.40625,
+            790.03125
+          ],
+          "element": [
+            36,
+            761.03125,
+            133.40625,
+            800.28125
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(0, 189, 227)"
+        }
+      ],
+      "roi": [
+        53,
+        768,
+        117,
+        794
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-2-1-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-2-1.png",
+      "sha256": "416f49c16ea3022a0627a42ea9cfc3fae96ad575c88973a8067514fe6a30d3cc",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            771.03125,
+            213.390625,
+            790.03125
+          ],
+          "element": [
+            145.375,
+            761.03125,
+            233.390625,
+            800.28125
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(40, 160, 203)"
+        }
+      ],
+      "roi": [
+        162,
+        768,
+        217,
+        794
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-2-2-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-2-2.png",
+      "sha256": "416f49c16ea3022a0627a42ea9cfc3fae96ad575c88973a8067514fe6a30d3cc",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            771.03125,
+            316.203125,
+            790.03125
+          ],
+          "element": [
+            245.359375,
+            761.03125,
+            336.203125,
+            800.28125
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(7, 100, 141)"
+        }
+      ],
+      "roi": [
+        262,
+        768,
+        320,
+        794
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-3-0-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-3-0.png",
+      "sha256": "19b8db76dad22771977acf1b66a6a0ae84e74481f6f4b263f6bd56d20ec5b9eb",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Default",
+          "bbox": [
+            56,
+            390.171875,
+            113.40625,
+            409.171875
+          ],
+          "element": [
+            36,
+            380.171875,
+            133.40625,
+            419.421875
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(250, 148, 65)"
+        }
+      ],
+      "roi": [
+        53,
+        387,
+        117,
+        413
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-3-1-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-3-1.png",
+      "sha256": "19b8db76dad22771977acf1b66a6a0ae84e74481f6f4b263f6bd56d20ec5b9eb",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Hover",
+          "bbox": [
+            165.375,
+            390.171875,
+            213.390625,
+            409.171875
+          ],
+          "element": [
+            145.375,
+            380.171875,
+            233.390625,
+            419.421875
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(192, 86, 0)"
+        }
+      ],
+      "roi": [
+        162,
+        387,
+        217,
+        413
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    },
+    {
+      "id": "uswds-3-2-tight-supplement",
+      "family": "uswds",
+      "path": "uswds-3-2.png",
+      "sha256": "19b8db76dad22771977acf1b66a6a0ae84e74481f6f4b263f6bd56d20ec5b9eb",
+      "size": [
+        1000,
+        800
+      ],
+      "targets": [
+        {
+          "text": "Active",
+          "bbox": [
+            265.359375,
+            390.171875,
+            316.203125,
+            409.171875
+          ],
+          "element": [
+            245.359375,
+            380.171875,
+            336.203125,
+            419.421875
+          ],
+          "font": "\"Source Sans Pro Web\", \"Helvetica Neue\", Helvetica, Roboto, Arial, sans-serif",
+          "background": "rgb(119, 85, 64)"
+        }
+      ],
+      "roi": [
+        262,
+        387,
+        320,
+        413
+      ],
+      "kind": "supplement_tight_roi",
+      "eligible": "none"
+    }
+  ]
+}

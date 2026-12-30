@@ -1,0 +1,364 @@
+{
+  "source": {
+    "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+    "sha256": "46313fcddfb5c3f0d842c79f9a511e1aa61f5c561f02f7f29ed8e55aa43c269f",
+    "license": "US federal government blank document, source not redistributed"
+  },
+  "poppler_text_sha256": "233e1b2d5a7d66d7fbb420a23c3b18ac3ae51ec7978722f344b472d0a0a965d8",
+  "cases": [
+    {
+      "id": "w4-line-0",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "Form W-4",
+          "bbox": [
+            72.0,
+            59.61609649658203,
+            192.42800903320312,
+            117.31209564208984
+          ]
+        }
+      ],
+      "roi": [
+        69,
+        56,
+        196,
+        121
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-line-1",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "2027",
+          "bbox": [
+            1020.7999877929688,
+            104.87798309326172,
+            1124.7999267578125,
+            155.3579864501953
+          ]
+        }
+      ],
+      "roi": [
+        1017,
+        101,
+        1128,
+        159
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-line-2",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "OMB No. 1545-0074",
+          "bbox": [
+            1007.8200073242188,
+            74.7860107421875,
+            1137.782470703125,
+            91.11001586914062
+          ]
+        }
+      ],
+      "roi": [
+        1004,
+        71,
+        1141,
+        95
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-line-3",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "Last name",
+          "bbox": [
+            555.2000122070312,
+            168.666015625,
+            620.5660400390625,
+            184.99002075195312
+          ]
+        }
+      ],
+      "roi": [
+        552,
+        165,
+        624,
+        188
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-line-4",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "Address",
+          "bbox": [
+            195.1999969482422,
+            216.6680908203125,
+            250.94801330566406,
+            232.99209594726562
+          ]
+        }
+      ],
+      "roi": [
+        192,
+        213,
+        254,
+        236
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-line-5",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "City or town, state, and ZIP code",
+          "bbox": [
+            195.1999969482422,
+            264.6700439453125,
+            401.5880126953125,
+            280.9940490722656
+          ]
+        }
+      ],
+      "roi": [
+        192,
+        261,
+        405,
+        284
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-line-6",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "Credits",
+          "bbox": [
+            72.0,
+            910.781982421875,
+            146.8000030517578,
+            934.6419677734375
+          ]
+        }
+      ],
+      "roi": [
+        69,
+        907,
+        150,
+        938
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-line-7",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "Date",
+          "bbox": [
+            925.5999755859375,
+            1404.822021484375,
+            965.904052734375,
+            1423.9100341796875
+          ]
+        }
+      ],
+      "roi": [
+        922,
+        1401,
+        969,
+        1427
+      ],
+      "kind": "real_line",
+      "eligible": "line"
+    },
+    {
+      "id": "w4-sparse",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "(a) First name and middle initial",
+          "bbox": [
+            195.1999969482422,
+            168.34402465820312,
+            398.77398681640625,
+            185.0460205078125
+          ]
+        },
+        {
+          "text": "Last name",
+          "bbox": [
+            555.2000122070312,
+            168.666015625,
+            620.5660400390625,
+            184.99002075195312
+          ]
+        },
+        {
+          "text": "(b) Social security number",
+          "bbox": [
+            958.4000244140625,
+            168.34402465820312,
+            1140.1060791015625,
+            185.0460205078125
+          ]
+        }
+      ],
+      "roi": [
+        192,
+        165,
+        1144,
+        189
+      ],
+      "kind": "real_sparse",
+      "eligible": "sparse"
+    },
+    {
+      "id": "w4-multiline",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [
+        {
+          "text": "Step 1:",
+          "bbox": [
+            72.0,
+            173.1180419921875,
+            143.51998901367188,
+            196.97804260253906
+          ]
+        },
+        {
+          "text": "Enter",
+          "bbox": [
+            72.0,
+            202.778076171875,
+            126.97960662841797,
+            226.63807678222656
+          ]
+        },
+        {
+          "text": "Personal",
+          "bbox": [
+            72.0,
+            225.778076171875,
+            158.93141174316406,
+            249.63807678222656
+          ]
+        },
+        {
+          "text": "Information",
+          "bbox": [
+            72.0,
+            248.778076171875,
+            178.99099731445312,
+            272.6380615234375
+          ]
+        }
+      ],
+      "roi": [
+        69,
+        170,
+        182,
+        276
+      ],
+      "kind": "wrong_layout",
+      "eligible": "none"
+    },
+    {
+      "id": "w4-blank-field",
+      "family": "irs",
+      "path": "w4-page.png",
+      "sha256": "f6d8e85c1bec00203c80322085fba55bcadca31fdaaa88f0e81791776e29375f",
+      "size": [
+        1224,
+        1584
+      ],
+      "targets": [],
+      "roi": [
+        680,
+        190,
+        850,
+        205
+      ],
+      "kind": "real_blank",
+      "eligible": "none"
+    }
+  ]
+}

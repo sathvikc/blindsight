@@ -1,0 +1,72 @@
+{
+  "base": "ef46a52169e37c15ccd3be0cc572af31241aa533",
+  "initial_execution": "1b742b327fdb8a50671974cb5af393cb782a9be9",
+  "identical_runtime_files": {
+    "blindsight/__main__.py": "d0cd85ba661a0172270639dc16eb8c367a3566637c25c9f740e8c3d1c8e1a5aa",
+    "blindsight/animation.py": "4ae8e0bd5d6a5fd018975e858b7238cbb1c95453126b8f03191de0f269bd369a",
+    "blindsight/apng.py": "86ffc43fc4e407b47701d1ca70bb08852652cb2de68167153bef7344a8374abf",
+    "blindsight/cli.py": "6486a808d8a39427bdbe3ee831e014d3104cad172fed4541f19d41db6386c6c9",
+    "blindsight/color_connectivity.py": "27d1f9833fe0a8ba88856611a4fd5dae0833ef139e45080195752703f6becab7",
+    "blindsight/color_management.py": "f94efacafe945950d91e584aad73e0842e627299ccc207663c414b2c76263aef",
+    "blindsight/color_runs.py": "be2e714598e4d90a337675bdbe33be8f3e5cdf1155184aaabd7ef4c51eefd89c",
+    "blindsight/colornames.py": "0b40e0518f1b4911e2dd7f5d8f9b90acf68dd3d02f6d780776dada3785336961",
+    "blindsight/context.py": "c4bb500966bb1e0fb433c5113c856b5231d1283c9c3db48afb9b347d4cdd7b1a",
+    "blindsight/crop_extraction.py": "7430f0fa92c70ea2ad5c898b853f776d83877c899e488c8fc9e83975e4143d57",
+    "blindsight/descriptor.py": "6e3a3ea3fe1f3a1511446e310460a4d420d4420eb193d6ee8d9e7acb04a1f83b",
+    "blindsight/diagram_words.py": "24e52c734c3a138ac61992ca707f7126d0d874511b2a60b3fcbfecd024e5913a",
+    "blindsight/extractor.py": "32dcb1da8b975a50bf9866dfae008aca19eecb2190f7723d988e89f4de0479d3",
+    "blindsight/formatter.py": "003e03f1d41d82dc3132bcc7ed9726410d206f01656d979b407a285f576bbd1e",
+    "blindsight/geometry.py": "b835f73fe3a5f86cc69bf460af1aeb796ff4c2400df651dad711d069174ee4f0",
+    "blindsight/image_changes.py": "a811b9347c9bac4075561c8fed94a0fc5cd0f14864e6328927bbf8283ba3bc3a",
+    "blindsight/image_occurrences.py": "3e93d5d923d1bf8a15c686a79d13e7844be014e079819c007b2e64aff2fcc494",
+    "blindsight/image_relation.py": "693a0f1f22c88559489df2b020ec26b0ea0c24889d7d7c01661db85ab5af0f22",
+    "blindsight/layout.py": "868bcd364db2cd152179584e71139576e61dec5d74af07d361dd98e2c4218200",
+    "blindsight/mcp_schemas.py": "7d5fa0548651c54b46bf5469792435b8ddba4734e5fc29bfce8f69b14d5408ff",
+    "blindsight/modules/__init__.py": "870bcd6d48c0be46b5ff85fef4c6a8334fb87c17ced55f97b603bb281dc5c4a7",
+    "blindsight/modules/codes.py": "8d32d30433e0b29d8b3a31659510e1984316b99f33730d1d936e90597884ed2e",
+    "blindsight/modules/colors.py": "a8f05ae9f7e416106b07582a47c8d46fc53de535902f8150fd835182ab769bbd",
+    "blindsight/modules/containment.py": "e1ec44fe501bc1fb2fa289cc897e1f06e202f3b8ab389d229e0ec3c662881b04",
+    "blindsight/modules/control_marks.py": "81d4b5b063b7400f692b7f31368af16baf859e0c3f8d05e9f3e826d35b218570",
+    "blindsight/modules/diagram.py": "90a0c48fb636342f461676bf642b1d07865f95917d459f65764c80c344381e8e",
+    "blindsight/modules/exif.py": "344dbefe6d47e878298658db5541636a6c86c23fd69436d434f106fd257c8286",
+    "blindsight/modules/faces.py": "0e945442838005dd1cb5e452118c5508eb84f9065c31ba81be836c15bfa164c6",
+    "blindsight/modules/indexed_color.py": "9a76bfceef4d5205c4c4473e04477f9e1e53a28eb6faba2292dd938f36fc490e",
+    "blindsight/modules/ocr.py": "eee517300e24499b1209ff2a133e0c2c55686e33c32346deb523a40b73f94876",
+    "blindsight/modules/page_outline.py": "eaa6c122f127eae85228472c82009801ef52a60c7524dbf1c04508a3be860b30",
+    "blindsight/modules/regions.py": "0a61f915136f0fbc2e1df8599038c2a452d2c885d63c3bb9edcec22f9efd7797",
+    "blindsight/modules/scoped_diagram.py": "17fd728529714a72f79abb437d7a103bc0ba6050fcfc4a34d7e0fcbbd8a00fcc",
+    "blindsight/modules/shapes.py": "84031b5ec8819555fa9a573e3442cd0175f4f56726f9c0950329caa8079483cf",
+    "blindsight/modules/stats.py": "ff4880c92780b878e76c3c574a962cc52e45bb93fb6486a0c4daadf7f27271ee",
+    "blindsight/modules/structure.py": "657eb83118de1de642ad76a306861c807ee2e68a1269a8d78ba1001251956e05",
+    "blindsight/modules/tables.py": "f7bf424476a2448194d8813ad4260f27e566a4ab631c501061cf008a09383108",
+    "blindsight/plugins.py": "8f424d0d93f81525231f9c7bb38c0e3e56ec494d5d0825e6d9ad51ffdad961cf",
+    "blindsight/region_mapping.py": "fdee10d0348c19d6af7c06ab6dd7720c78f55887069ea053541566d99520a826",
+    "blindsight/region_retention.py": "a08edcc2b66501517dc50f905630686a235bdc57cd35837cd8016e1e120817d3",
+    "blindsight/relations.py": "a53b518ad6f043c186647dabae292edf41b783c4e7b4be46136a43a87e9c53c6",
+    "blindsight/text_locations.py": "9ea65baf51d180a7bfcb0cdba7d74772900e6cefdf339e962e1a66217e8d9783",
+    "blindsight/tiff_pages.py": "1be22e507010879e75561aa6b7daa1e087253b78b444b6a28ee3d2570bd8dd5b",
+    "blindsight/viewport_overlap.py": "ec5400b94f385ea1c6cc36f8ed3ba006475cff403be88fc6dafafc4649e46330"
+  },
+  "changed_runtime_files_base_candidate": {
+    "blindsight/__init__.py": [
+      "37cd6038dec220e70f8bf6b5ecfe8b301f7de43c388eb82e0fdcc4a83db48ca8",
+      "05c8a63a0077e5173bf6f150eb3954a6dc47514062ed8331fb9b75a19c93b0b8"
+    ],
+    "blindsight/color_palette.py": [
+      "2219b5bd75e5082f2c4c8f9cfb3dc3238efe84073f83b7dd634c7a608b0107ad",
+      "e7d31abcb47454a3576154de42a7e293c5888ba169b8c0361b7e9d2141fa97b1"
+    ],
+    "blindsight/color_regions.py": [
+      "a2efd15eee3f818b39946f3032878dbe40d43f6b8450c0ecee474a565a607267",
+      "215b765dd28ea5e558955f38e02d40ffaf4398d343389f00fefc400edc64861f"
+    ],
+    "blindsight/mcp_server.py": [
+      "2074bae85e81dd21218caad1278323c98964fe75c8ee21fb66e226173ceb7ac8",
+      "611f5e1fe6efeba53de754cd3cff9d4f15f54e0690d0e76e4939a00ee6a92402"
+    ],
+    "blindsight/pixel_changes.py": [
+      "bff5ee951724a89f3c2fed40ac636b82ba8ab697d21737ed375b68f888c018d4",
+      "09f5f315dc4ac8ece4cc686588885aed73980330f4fe07579177ca9b9c7dab85"
+    ]
+  }
+}
