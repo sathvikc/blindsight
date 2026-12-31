@@ -1,0 +1,40 @@
+{
+  "wheel": {
+    "source": {
+      "bytes": 195880,
+      "sha256": "5ec5404c98782c6fa36073256bc66fd4016b6199e51e75aec5393e6aab79c40b",
+      "file_members": 55
+    },
+    "final": {
+      "bytes": 195526,
+      "sha256": "a45f06be8969a05401446e273a43b58f4643af67cb15a4e55cd5aec4b9c74426",
+      "file_members": 55
+    },
+    "member_changes": [
+      "blindsight-0.48.1.dist-info/METADATA",
+      "blindsight-0.48.1.dist-info/RECORD"
+    ]
+  },
+  "sdist": {
+    "source": {
+      "bytes": 352980,
+      "sha256": "ba1e416cba706d152ef01c73b1b08a1e2d2c74a6df89b73f5e66b77144d2ca64",
+      "file_members": 148
+    },
+    "final": {
+      "bytes": 352255,
+      "sha256": "8736cc48653230282a9885129d9344f08ccfdd70355dfd21160ac705720c9658",
+      "file_members": 148
+    },
+    "member_changes": [
+      "blindsight-0.48.1/PKG-INFO",
+      "blindsight-0.48.1/README.md",
+      "blindsight-0.48.1/blindsight.egg-info/PKG-INFO"
+    ]
+  },
+  "readme_docs_pins": {
+    "count": 28,
+    "source": "b8fc86463a83180508747148a9ec7e641aed3e31",
+    "all_local_targets_exist": true
+  }
+}

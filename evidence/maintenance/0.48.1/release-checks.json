@@ -1,0 +1,116 @@
+{
+  "source_commit": "b8fc86463a83180508747148a9ec7e641aed3e31",
+  "baseline": "ef46364dfa6f6ed5bebda1f3c2d52072f56ebdc7",
+  "version": "0.48.1",
+  "tests": {
+    "current": {
+      "tests": 2588,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "legacy": {
+      "tests": 2588,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 20
+    }
+  },
+  "coverage": {
+    "covered_lines": 6812,
+    "num_statements": 7192,
+    "percent_covered": 93.2925645505727,
+    "percent_covered_display": "93.29",
+    "missing_lines": 380,
+    "excluded_lines": 0,
+    "percent_statements_covered": 94.71635150166853,
+    "percent_statements_covered_display": "94.72",
+    "num_branches": 3110,
+    "num_partial_branches": 285,
+    "covered_branches": 2799,
+    "missing_branches": 311,
+    "percent_branches_covered": 90.0,
+    "percent_branches_covered_display": "90.00"
+  },
+  "coverage_gate": "passed exact promoted base and 11 checker tests",
+  "archive_proof": {
+    "wheel": {
+      "source": {
+        "bytes": 195880,
+        "sha256": "5ec5404c98782c6fa36073256bc66fd4016b6199e51e75aec5393e6aab79c40b",
+        "file_members": 55
+      },
+      "final": {
+        "bytes": 195526,
+        "sha256": "a45f06be8969a05401446e273a43b58f4643af67cb15a4e55cd5aec4b9c74426",
+        "file_members": 55
+      },
+      "member_changes": [
+        "blindsight-0.48.1.dist-info/METADATA",
+        "blindsight-0.48.1.dist-info/RECORD"
+      ]
+    },
+    "sdist": {
+      "source": {
+        "bytes": 352980,
+        "sha256": "ba1e416cba706d152ef01c73b1b08a1e2d2c74a6df89b73f5e66b77144d2ca64",
+        "file_members": 148
+      },
+      "final": {
+        "bytes": 352255,
+        "sha256": "8736cc48653230282a9885129d9344f08ccfdd70355dfd21160ac705720c9658",
+        "file_members": 148
+      },
+      "member_changes": [
+        "blindsight-0.48.1/PKG-INFO",
+        "blindsight-0.48.1/README.md",
+        "blindsight-0.48.1/blindsight.egg-info/PKG-INFO"
+      ]
+    },
+    "readme_docs_pins": {
+      "count": 28,
+      "source": "b8fc86463a83180508747148a9ec7e641aed3e31",
+      "all_local_targets_exist": true
+    }
+  },
+  "final_transport_receipts": {
+    "current": {
+      "p2-current-new-expanded.json": {
+        "source_sha256": "760688ad81be2607cf75cc2be7715004851291d99e6345019d27aaf6cd6df446",
+        "final_sha256": "760688ad81be2607cf75cc2be7715004851291d99e6345019d27aaf6cd6df446",
+        "byte_equal": true
+      },
+      "late-current-errors.json": {
+        "source_sha256": "798121fb40a6c83498b115b1a077dcf47ddc101cb83fc830065757aa47a22e26",
+        "final_sha256": "798121fb40a6c83498b115b1a077dcf47ddc101cb83fc830065757aa47a22e26",
+        "byte_equal": true
+      },
+      "guidance-current-parity.json": {
+        "source_sha256": "a0b5ebcec64e2b82cb3846d789b41340e256a6fc842627366496b9498fee3533",
+        "final_sha256": "a0b5ebcec64e2b82cb3846d789b41340e256a6fc842627366496b9498fee3533",
+        "byte_equal": true
+      },
+      "base_distribution": "passed,49 runtime files; pip check passed; local wheel extras parsed"
+    },
+    "legacy": {
+      "p2-legacy-new-expanded.json": {
+        "source_sha256": "403de70f05e464a4a3331e715a414f0d56fa9257b0d7a4db8f5e0e64a7a63a70",
+        "final_sha256": "403de70f05e464a4a3331e715a414f0d56fa9257b0d7a4db8f5e0e64a7a63a70",
+        "byte_equal": true
+      },
+      "late-legacy-errors.json": {
+        "source_sha256": "798121fb40a6c83498b115b1a077dcf47ddc101cb83fc830065757aa47a22e26",
+        "final_sha256": "798121fb40a6c83498b115b1a077dcf47ddc101cb83fc830065757aa47a22e26",
+        "byte_equal": true
+      },
+      "guidance-legacy-parity.json": {
+        "source_sha256": "a0b5ebcec64e2b82cb3846d789b41340e256a6fc842627366496b9498fee3533",
+        "final_sha256": "a0b5ebcec64e2b82cb3846d789b41340e256a6fc842627366496b9498fee3533",
+        "byte_equal": true
+      },
+      "base_distribution": "passed,49 runtime files; pip check passed; local wheel extras parsed"
+    }
+  },
+  "independent_source_review": "GO on b8fc8646; final review pending",
+  "publication": "not performed"
+}
